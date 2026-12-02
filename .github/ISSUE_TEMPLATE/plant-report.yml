@@ -1,0 +1,56 @@
+name: Report a problem with a plant
+description: A value on the map or in the tables is wrong or missing.
+title: "[Plant report] "
+labels: ["plant-report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping. A checking agent compares your report with published sources (a report alone
+        never changes the data) and posts the result here, usually within a day. A source link makes it much faster.
+  - type: input
+    id: site_id
+    attributes:
+      label: Site ID
+      description: Filled in automatically from the map or the table.
+    validations:
+      required: true
+  - type: input
+    id: plant
+    attributes:
+      label: Plant
+  - type: dropdown
+    id: topic
+    attributes:
+      label: What is wrong?
+      options:
+        - Capacity
+        - Commissioning year
+        - Owner
+        - Operator
+        - Land area
+        - Technology or equipment
+        - Data center details (IT load, PUE, tier, floor area)
+        - Location (coordinates)
+        - Name
+        - Plant type
+        - Status: closed, cancelled or does not exist
+        - Duplicate of another plant
+        - Cost
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: correct
+    attributes:
+      label: Correct value
+      description: "For example: 120 MWac, 2019, 85 hectares, Enlight Renewable Energy"
+  - type: input
+    id: source
+    attributes:
+      label: Source link
+      description: A page or report that states the correct value (developer, regulator, news, annual report).
+  - type: textarea
+    id: note
+    attributes:
+      label: Note
