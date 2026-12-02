@@ -1,0 +1,21 @@
+name,url,weight,section,query
+# News agent feeds (news_agent_v1). weight: source weight in the ranking. section: the section of a single-topic feed
+# (used only when no keyword matches). Google News rows: url with {q} and the search words in query.
+pv magazine,https://www.pv-magazine.com/feed/,1.3,pv,
+PV Tech,https://www.pv-tech.org/feed/,1.2,pv,
+Solar Power World,https://www.solarpowerworldonline.com/feed/,1.0,pv,
+Energy-Storage.news,https://www.energy-storage.news/feed/,1.3,bess,
+Offshore Wind Biz,https://www.offshorewind.biz/feed/,1.1,wind,
+CleanTechnica,https://cleantechnica.com/feed/,0.8,,
+Utility Dive,https://www.utilitydive.com/feeds/news/,1.1,,
+Power Technology,https://www.power-technology.com/feed/,1.0,,
+Google News: solar,https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en,0.9,pv,solar power project when:7d
+Google News: solar + storage,https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en,0.9,pv_bess,"""solar-plus-storage"" OR ""solar and storage"" when:7d"
+Google News: battery storage,https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en,0.9,bess,battery energy storage project when:7d
+Google News: wind,https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en,0.9,wind,wind farm project when:7d
+Google News: gas power,https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en,0.9,gas,"""gas-fired"" power plant when:7d"
+Google News: pumped storage,https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en,0.9,hydro,pumped storage hydropower when:14d
+Google News: nuclear,https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en,0.9,nuclear,nuclear power plant when:7d
+Google News: hydrogen,https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en,0.9,hydrogen,green hydrogen project when:7d
+Google News: CSP,https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en,0.9,csp,concentrated solar power when:30d
+Google News: Israel energy,https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en,1.0,,Israel solar OR storage OR wind OR power plant when:14d
