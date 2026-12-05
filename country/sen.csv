@@ -1,0 +1,21 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+12229,Centrale Solaire Senergy II,Solar PV,20.0,"MW, basis not stated",,,,,16.516676,-15.467011,"gppd, osm"
+12230,Kahone,Solar PV,21.2,"MW, basis not stated",,2017.0,,Energy Resources Senegal SA,14.177914,-16.026081,"gppd, osm"
+12231,Centrale Solaire de Ten Merina,Solar PV,29.5,"MW, basis not stated",,2017.0,,,15.154948,-16.594451,"gppd, osm"
+12232,Centrale solaire Santhiou Mékhé,Solar PV,30.0,"MW, basis not stated",,,,,15.130043,-16.676385,"gppd, osm"
+24498,Kolda,Solar PV,20.0,"MW, basis not stated",,,,,12.813647,-15.007518,osm
+24499,NEA Minersol,Solar PV,15.0,"MW, basis not stated",,2024.0,,New Energy Africa,14.685912,-17.197226,osm
+24500,Centrale solaire de Malicounda,Solar PV,22.0,"MW, basis not stated",,2016.0,,,14.471767,-16.933579,osm
+24501,Centrale solaire de Diass,Solar PV,15.0,"MW, basis not stated",,2019.0,,SENELEC,14.652377,-17.103334,osm
+24502,Centrale Solaire Sococim,Solar PV,7.0,"MW, basis not stated",,,,,14.727849,-17.242607,osm
+24503,Centrale solaire du CICAD,Solar PV,2.0,"MW, basis not stated",,,,Senelec,14.743642,-17.194192,osm
+24505,Kahone II,Solar PV,30.0,"MW, basis not stated",,2019.0,,Engie-Meridiam,14.169067,-16.025043,osm
+24510,Centrale Solaire de Kael,Solar PV,30.0,"MW, basis not stated",,2023.0,,,14.77263,-15.92154,osm
+24511,Sakal solar power plant,Solar PV,20.0,"MW, basis not stated",,2018.0,,InnoVent,15.857405,-16.223888,osm
+24512,Centrale solaire photovoltaïque d’autoproduction de Swami Agri,Solar PV,15.0,"MW, basis not stated",,,,Swami Agri,16.174351,-15.79213,osm
+142389,Bel-Air,Oil,98.6,"MW, basis not stated",,,,,14.717,-17.478,gppd
+142390,Boutoute,Oil,19.0,"MW, basis not stated",,,,,12.5819,-16.2782,gppd
+142391,Cap Des Biches,Oil,327.0,"MW, basis not stated",,,,,17.7197,-17.2996,gppd
+142392,Kaolack,Oil,15.36,"MW, basis not stated",,,,,14.15,-16.0667,gppd
+142393,Saint-Louis,Oil,10.5,"MW, basis not stated",,,,,16.0333,-16.5,gppd
+142394,Sambangalou,Hydro,120.0,"MW, basis not stated",,,,,12.3664,-12.1901,gppd

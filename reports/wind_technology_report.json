@@ -1,0 +1,127 @@
+{
+ "tech": "wind",
+ "title": "Wind power: capacity and turbine size",
+ "name": "Wind",
+ "color": "#1971c2",
+ "scope": "Onshore and offshore wind turbines. The report follows installed capacity, annual additions and the size of the largest turbines.",
+ "generated": "2026-12-05",
+ "headlines": [
+  "Installed wind capacity reached 1,299 GW at the end of 2025, of which 92.3 GW offshore.",
+  "A record 165 GW was added in 2025; China alone has 640 GW installed.",
+  "The largest turbine rating is 26 MW (2025)."
+ ],
+ "facts": [
+  {
+   "key": "additions_gw",
+   "label": "New wind capacity",
+   "value": 165.0,
+   "unit": "GW",
+   "year": 2025,
+   "source": "GWEC Global Wind Report 2026",
+   "url": "https://www.gwec.net/news/global-wind-installations-rise-record-40-as-industry-charts-way-out-of-energy-crisis",
+   "quote": "A record 165 GW of new wind capacity was added",
+   "note": "",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "china_cumulative_gw",
+   "label": "China installed capacity",
+   "value": 640.5,
+   "unit": "GW",
+   "year": 2025,
+   "source": "GWEC via Eco-Business",
+   "url": "https://www.eco-business.com/news/china-leads-global-wind-power-installations-as-additions-surge-40-per-cent-in-2025/",
+   "quote": "China’s cumulative wind capacity has reached 640.5 GW",
+   "note": "",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "cumulative_gw",
+   "label": "Installed wind capacity",
+   "value": 1299.0,
+   "unit": "GW",
+   "year": 2025,
+   "source": "GWEC Global Wind Report 2026",
+   "url": "https://www.gwec.net/news/global-wind-installations-rise-record-40-as-industry-charts-way-out-of-energy-crisis",
+   "quote": "Global installed wind power hit 1,299 GW in 2025",
+   "note": "",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "offshore_additions_gw",
+   "label": "New offshore capacity",
+   "value": 9.3,
+   "unit": "GW",
+   "year": 2025,
+   "source": "GWEC Global Wind Report 2026",
+   "url": "https://www.gwec.net/news/global-wind-installations-rise-record-40-as-industry-charts-way-out-of-energy-crisis",
+   "quote": "plus 9.3 GW of new offshore wind",
+   "note": "",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "offshore_cumulative_gw",
+   "label": "Installed offshore capacity",
+   "value": 92.3,
+   "unit": "GW",
+   "year": 2025,
+   "source": "GWEC via Daily Guardian",
+   "url": "https://www.dailyguardian.com.ph/blog/global-wind-installations-surge-40-to-record-165-gw",
+   "quote": "Global cumulative offshore wind capacity reached 92.3 GW",
+   "note": "",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "turbine_mw",
+   "label": "Largest turbine (unit rating)",
+   "value": 12.0,
+   "unit": "MW",
+   "year": 2019,
+   "source": "GE (company news)",
+   "url": "https://www.ge.com/news/reports/power-up-the-worlds-most-powerful-wind-turbine-generates-first-electrons",
+   "quote": "The rotor diameter of the Haliade-X 12 MW spans 220 meters",
+   "note": "Manufacturer claim; prototype",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "turbine_mw",
+   "label": "Largest turbine (unit rating)",
+   "value": 26.0,
+   "unit": "MW",
+   "year": 2025,
+   "source": "Xinhua / Dongfang Electric",
+   "url": "https://en.people.cn/n3/2025/1031/c90000-20384953.html",
+   "quote": "A 26-megawatt offshore wind turbine that has been commissioned for grid-connected power generation",
+   "note": "Manufacturer claim; offshore, China",
+   "basis": "seed",
+   "added": ""
+  }
+ ],
+ "series": {
+  "turbine_mw": [
+   {
+    "year": 2019,
+    "value": 12.0,
+    "unit": "MW",
+    "label": "Largest turbine (unit rating)",
+    "source": "GE (company news)",
+    "url": "https://www.ge.com/news/reports/power-up-the-worlds-most-powerful-wind-turbine-generates-first-electrons"
+   },
+   {
+    "year": 2025,
+    "value": 26.0,
+    "unit": "MW",
+    "label": "Largest turbine (unit rating)",
+    "source": "Xinhua / Dongfang Electric",
+    "url": "https://en.people.cn/n3/2025/1031/c90000-20384953.html"
+   }
+  ]
+ },
+ "agent_added": []
+}

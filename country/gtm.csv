@@ -1,0 +1,77 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+10393,Planta Fotovoltáica Horus Energy,Solar PV,80.0,"MW, basis not stated",,2015.0,,Horus Energy,14.042609,-90.358977,"gppd, osm"
+10394,Horus II,Solar PV,30.0,"MW, basis not stated",,,,,14.037,-90.362,gppd
+10395,Sibo,Solar PV,5.0,"MW, basis not stated",,2014.0,Scati,,14.975081,-89.650671,"gppd, osm"
+138286,Aguacapa,Hydro,90.0,"MW, basis not stated",,1982.0,,,14.29,-90.505,gppd
+138287,Arizona Vapor,Oil,170.0,"MW, basis not stated",,2008.0,,,13.96,-90.798,gppd
+138288,Biomass,"Other (biomass, waste, geothermal, ...)",119.0,"MW, basis not stated",,2014.0,,,14.12,-90.93,gppd
+138289,Candelaria,Hydro,4.6,"MW, basis not stated",,2006.0,,,15.4,-89.763,gppd
+138290,Chixoy,Hydro,300.0,"MW, basis not stated",,1983.0,,,15.28,-90.491,gppd
+138291,Choloma,Hydro,9.7,"MW, basis not stated",,2011.0,,,15.44,-89.74,gppd
+138292,Concepcion,"Other (biomass, waste, geothermal, ...)",27.5,"MW, basis not stated",,1994.0,,,14.33,-90.787,gppd
+138293,Costa Sur,Coal,30.2,"MW, basis not stated",,2013.0,,,14.17,-90.672,gppd
+138294,DARSA,Oil,5.0,"MW, basis not stated",,2013.0,,,14.33,-91.01,gppd
+138295,El Canada,Hydro,48.1,"MW, basis not stated",,2003.0,,,14.69,-91.532,gppd
+138296,El Capulin,Hydro,3.5,"MW, basis not stated",,1990.0,,,14.36,-90.91,gppd
+138297,El Cobano,Hydro,11.0,"MW, basis not stated",,2015.0,,,14.18,-90.603,gppd
+138298,El Manantial,Hydro,3.8,"MW, basis not stated",,2015.0,,,14.66,-91.628,gppd
+138299,El Pilar,"Other (biomass, waste, geothermal, ...)",33.4,"MW, basis not stated",,2012.0,,,14.54,-91.588,gppd
+138300,El Porvenir,Hydro,2.3,"MW, basis not stated",,1968.0,,,14.96,-91.945,gppd
+138301,El Recreo,Hydro,26.0,"MW, basis not stated",,2007.0,,,14.65,-91.573,gppd
+138302,El Salto,Hydro,2.0,"MW, basis not stated",,1938.0,,,14.33,-90.749,gppd
+138303,Electro Generacion Cristal Bunker,Oil,10.0,"MW, basis not stated",,1905.0,,,15.53,-89.336,gppd
+138304,Electrogeneracion,Oil,15.8,"MW, basis not stated",,2003.0,,,14.46,-90.636,gppd
+138305,Escuintla Gas 3,Oil,35.0,"MW, basis not stated",,,,,14.26,-90.797,gppd
+138306,Escuintla Gas 5,Oil,41.9,"MW, basis not stated",,1985.0,,,14.26,-90.798,gppd
+138307,GECSA,Oil,53.5,"MW, basis not stated",,2007.0,,,14.66,-90.832,gppd
+138308,GENOR,Oil,46.2,"MW, basis not stated",,1998.0,,,15.69,-88.576,gppd
+138309,GENOSA,Oil,18.6,"MW, basis not stated",,2013.0,,,13.96,-90.81,gppd
+138310,Generadora Progreso,Oil,22.0,"MW, basis not stated",,,,,14.82,-90.289,gppd
+138311,Industria Textiles Del Lago,Oil,70.0,"MW, basis not stated",,,,,14.46,-90.637,gppd
+138312,Jaguar Energy power station,Coal,300.0,"MW, basis not stated",,2016.0,Jaguar Energy Guatemala,,14.1107,-90.7227,gppd
+138313,Jurun Marinala,Hydro,60.0,"MW, basis not stated",,1970.0,,,14.39,-90.711,gppd
+138314,La Libertad,Coal,20.0,"MW, basis not stated",,2008.0,,,14.5,-90.581,gppd
+138315,La Union,"Other (biomass, waste, geothermal, ...)",78.0,"MW, basis not stated",,1995.0,,,14.27,-91.096,gppd
+138316,Laguna Gas 1,Oil,17.0,"MW, basis not stated",,,,,14.46,-90.583,gppd
+138317,Laguna Gas 2,Oil,26.0,"MW, basis not stated",,,,,14.46,-90.582,gppd
+138318,Las Palmas,Oil,89.0,"MW, basis not stated",,1998.0,,,14.27,-90.803,gppd
+138319,Las Palmas II,Coal,83.0,"MW, basis not stated",,2012.0,,,14.26,-90.8,gppd
+138320,Las Vacas,Hydro,39.0,"MW, basis not stated",,2002.0,,,14.76,-90.5,gppd
+138321,Los Esclavos,Hydro,15.0,"MW, basis not stated",,1966.0,,,14.25,-90.277,gppd
+138322,Madre Tierra,"Other (biomass, waste, geothermal, ...)",28.0,"MW, basis not stated",,1996.0,,,14.35,-91.065,gppd
+138323,Magdalena,"Other (biomass, waste, geothermal, ...)",145.0,"MW, basis not stated",,1994.0,,,14.12,-90.932,gppd
+138324,Matanzas,Hydro,12.0,"MW, basis not stated",,2002.0,,,15.11,-90.191,gppd
+138325,Monte Cristo,Hydro,13.5,"MW, basis not stated",,2006.0,,,14.67,-91.547,gppd
+138326,Olmeca I,"Other (biomass, waste, geothermal, ...)",3.8,"MW, basis not stated",,2015.0,,,14.22,-91.399,gppd
+138327,Olmeca III,"Other (biomass, waste, geothermal, ...)",2.1,"MW, basis not stated",,2015.0,,,14.64,-92.149,gppd
+138328,Ortitlán,"Other (biomass, waste, geothermal, ...)",25.2,"MW, basis not stated",,2007.0,,,14.41,-90.607,gppd
+138329,Oxec,Hydro,26.1,"MW, basis not stated",,2015.0,,,15.59,-89.728,gppd
+138330,Palin II,Hydro,5.8,"MW, basis not stated",,2005.0,,,14.4,-90.703,gppd
+138331,Palo Gordo,"Other (biomass, waste, geothermal, ...)",76.9,"MW, basis not stated",,2014.0,,,14.49,-91.398,gppd
+138332,Palo Viejo,Hydro,85.0,"MW, basis not stated",,2012.0,,,15.5,-90.874,gppd
+138333,Panan,Hydro,7.3,"MW, basis not stated",,2011.0,,,14.56,-91.363,gppd
+138334,Pantaleon,"Other (biomass, waste, geothermal, ...)",82.0,"MW, basis not stated",,1991.0,,,14.33,-90.993,gppd
+138335,Pasabien,Hydro,12.8,"MW, basis not stated",,2000.0,,,15.06,-89.711,gppd
+138336,Poliwatt,Oil,129.4,"MW, basis not stated",,2000.0,,,13.92,-90.786,gppd
+138337,Poza Verde,Hydro,12.5,"MW, basis not stated",,2005.0,,,14.32,-90.463,gppd
+138338,Puerto Quetzal Power,Oil,59.0,"MW, basis not stated",,,,,13.92,-90.786,gppd
+138339,Renace,Hydro,68.1,"MW, basis not stated",,2004.0,,,15.5,-90.174,gppd
+138340,Rio Bobos,Hydro,10.0,"MW, basis not stated",,1995.0,,,15.36,-88.726,gppd
+138341,SIDEGUA,Oil,44.0,"MW, basis not stated",,,,,14.24,-90.817,gppd
+138342,San Antonio El Sitio,Wind,48.0,"MW, basis not stated",,2015.0,,,14.36,-90.556,gppd
+138343,San Diego,"Other (biomass, waste, geothermal, ...)",5.0,"MW, basis not stated",,2004.0,,,14.37,-90.806,gppd
+138344,San Isidro,Hydro,3.9,"MW, basis not stated",,2002.0,,,15.1,-90.118,gppd
+138345,San Jose,Coal,139.0,"MW, basis not stated",,2000.0,,,14.16,-90.787,gppd
+138346,Santa Ana,"Other (biomass, waste, geothermal, ...)",104.5,"MW, basis not stated",,1995.0,,,14.24,-90.842,gppd
+138347,Santa Lucia,"Other (biomass, waste, geothermal, ...)",44.0,"MW, basis not stated",,2014.0,,,14.35,-91.064,gppd
+138348,Santa Maria,Hydro,6.0,"MW, basis not stated",,1927.0,,,14.72,-91.523,gppd
+138349,Santa Teresa,Hydro,17.0,"MW, basis not stated",,2011.0,,,15.3,-90.143,gppd
+138350,Secacao,Hydro,16.5,"MW, basis not stated",,1998.0,,,15.41,-89.779,gppd
+138351,Stewart & Stevenson,Oil,51.0,"MW, basis not stated",,1995.0,,,14.26,-90.799,gppd
+138352,Tampa,Oil,80.0,"MW, basis not stated",,,,,14.25,-90.807,gppd
+138353,Trinidad,"Other (biomass, waste, geothermal, ...)",86.8,"MW, basis not stated",,2011.0,,,14.15,-90.841,gppd
+138354,Tulula,"Other (biomass, waste, geothermal, ...)",50.0,"MW, basis not stated",,2001.0,,,14.51,-91.586,gppd
+138355,Viento Blanco,Wind,23.1,"MW, basis not stated",,2015.0,,,14.36,-90.556,gppd
+138356,Vision de Aguila,Hydro,2.1,"MW, basis not stated",,2013.0,,,15.6,-90.398,gppd
+138357,Xacbal,Hydro,94.0,"MW, basis not stated",,2010.0,,,15.62,-91.085,gppd
+138358,Zunil,"Other (biomass, waste, geothermal, ...)",28.6,"MW, basis not stated",,1999.0,,,14.77,-91.505,gppd

@@ -1,0 +1,474 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Oil and gas infrastructure atlas · Gridscope Analytics</title>
+<meta name="description" content="Wells, pipelines, refineries, LNG facilities, compressor stations and platforms worldwide, with a profile of every country, from the OGIM database (EDF and MethaneSAT, CC BY 4.0).">
+<link rel="icon" href="data:image/svg+xml,<svg viewBox='0 0 40 40' width='30' height='30' aria-hidden='true'><rect width='40' height='40' rx='4' fill='%230e2240'/><path d='M14 6v28M26 6v28M6 14h28M6 26h28' stroke='%23ffffff' stroke-opacity='.28' stroke-width='1.4'/><rect x='26' y='14' width='8' height='12' fill='%232b8fd6'/><rect x='14' y='26' width='12' height='8' fill='%23ffffff' fill-opacity='.85'/></svg>">
+<style>@import url("https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap");
+.gs-top{background:#0e2240;color:#c9d6e6;font:12.5px/1 "Public Sans",system-ui,sans-serif;padding:8px 24px;display:flex;gap:18px;
+  justify-content:space-between;flex-wrap:wrap}
+.gs-top a{color:#fff;text-decoration:none}.gs-top a:hover{text-decoration:underline}
+.gs-head{background:#fff;color:#0e2240;display:flex;align-items:center;gap:22px;padding:0 24px;min-height:64px;flex-wrap:wrap;
+  font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;position:relative;z-index:1000;border-bottom:1px solid #d9e1ea}
+.gs-brand{display:flex;align-items:center;gap:11px;color:#0e2240;text-decoration:none;font:600 19px/1 "Source Serif 4",Georgia,serif}
+.gs-brand b{font:400 13px/1 "Public Sans",system-ui,sans-serif;color:#5b6b80;margin-left:2px}
+.gs-nav{display:flex;flex-wrap:wrap;gap:0;margin-left:auto;align-self:stretch}
+.gs-nav a{color:#0e2240;text-decoration:none;padding:0 11px;font-size:14px;font-weight:500;display:flex;align-items:center;
+  border-bottom:2px solid transparent;margin-bottom:-1px}
+.gs-nav a:hover{color:#1450a3}
+.gs-nav a.on{color:#1450a3;border-bottom-color:#1450a3}
+.gs-nav a:focus-visible,.gs-brand:focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+.gs-menu{display:none;margin-left:auto;background:none;border:1px solid #d9e1ea;color:#0e2240;border-radius:4px;
+  padding:4px 10px;font-size:18px;cursor:pointer}
+.gs-dd{position:relative;display:flex;align-items:stretch}
+.gs-dd>button{background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;color:#0e2240;font:500 14px "Public Sans",system-ui,sans-serif;
+  padding:0 11px;cursor:pointer;display:flex;align-items:center;gap:4px}
+.gs-dd>button:after{content:"";border:4px solid transparent;border-top-color:currentColor;margin-top:4px}
+.gs-dd.on>button{color:#1450a3;border-bottom-color:#1450a3}.gs-dd>button:hover{color:#1450a3}
+.gs-dd>button:focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+.gs-sub{display:none;position:absolute;top:100%;left:0;min-width:230px;background:#fff;border:1px solid #d9e1ea;border-radius:0 0 6px 6px;
+  box-shadow:0 8px 20px rgba(14,34,64,.12);padding:6px 0;z-index:1001}
+.gs-dd:hover .gs-sub,.gs-dd:focus-within .gs-sub{display:block}
+.gs-sub a{display:block;padding:8px 16px;border:0;margin:0;font-weight:400}.gs-sub a.on{color:#1450a3;font-weight:600;border:0}
+.gs-sub a small{display:block;color:#5b6b80;font-size:12px}
+@media(max-width:1020px){.gs-menu{display:block}.gs-nav{display:none;width:100%;padding-bottom:10px;flex-direction:column}
+  .gs-nav.open{display:flex}.gs-nav a{padding:9px 4px;border-bottom:0}
+  .gs-dd{flex-direction:column;align-items:stretch}.gs-dd>button{padding:9px 4px;border:0;justify-content:flex-start}
+  .gs-sub{display:block;position:static;box-shadow:none;border:0;padding:0 0 4px 14px;min-width:0}.gs-sub a{padding:7px 4px}}
+.gs-foot{background:#0e2240;color:#a9bbd0;font:13.5px/1.7 "Public Sans",system-ui,sans-serif;padding:40px 24px 30px;margin-top:64px}
+.gs-foot a{color:#e3ebf5;text-decoration:none}.gs-foot a:hover{text-decoration:underline}
+.gs-foot .in{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:24px 40px}
+.gs-foot h4{color:#fff;font:600 14px/1.3 "Public Sans",sans-serif;margin:0 0 8px}
+.gs-foot .nm{color:#fff;font:600 18px/1.3 "Source Serif 4",Georgia,serif;margin-bottom:6px}
+.gs-foot .legal{max-width:1200px;margin:28px auto 0;padding-top:16px;border-top:1px solid rgba(255,255,255,.12);font-size:12.5px}
+@media(max-width:760px){.gs-foot .in{grid-template-columns:1fr 1fr}.gs-top span+span{display:none}}
+
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 "Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color:#0e2240;background:#fff}
+main{max-width:1200px;margin:0 auto;padding:36px 24px}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;color:#0e2240}
+h1{font-size:38px;line-height:1.15;margin:4px 0 12px;letter-spacing:-.01em}
+h2{font-size:26px;line-height:1.25;margin:52px 0 12px;padding-top:22px;border-top:1px solid #d9e1ea}
+main>h2:first-child,main>h1+h2{border-top:0;padding-top:0}
+h3{font-size:17px;font-weight:600;margin:18px 0 6px;color:#0e2240}
+a{color:#1450a3}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+.lead{font-size:18.5px;line-height:1.55;color:#33465f;max-width:720px}
+.muted{color:#5b6b80}.small{font-size:13.5px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:0;border-top:2px solid #0e2240}
+.card{background:#fff;padding:20px 24px 22px 0;border-bottom:1px solid #d9e1ea}
+.card+.card{padding-left:24px;border-left:1px solid #d9e1ea}
+.card h3{margin-top:0;font-family:"Source Serif 4",Georgia,serif;font-size:20px}
+.card p{color:#33465f;margin:0}
+.btn{display:inline-block;padding:11px 20px;border-radius:3px;font-weight:600;text-decoration:none;border:1px solid #1450a3;
+  color:#1450a3;background:#fff;font-size:15px;cursor:pointer;line-height:1.2}
+.btn:hover{background:#eaf1fb}
+.btn.primary,.btn.amber{background:#1450a3;color:#fff;border-color:#1450a3}.btn.primary:hover,.btn.amber:hover{background:#0e3d80}
+.more{font-weight:600;text-decoration:none}.more:hover{text-decoration:underline}
+/* home */
+.hero{background:#fff;border-bottom:1px solid #d9e1ea}
+.hero .in{max-width:1200px;margin:0 auto;padding:56px 24px 52px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:56px;align-items:start}
+.hero h1{font-size:50px;line-height:1.08;max-width:560px;margin:0 0 18px}
+.hero p{color:#33465f;font-size:18.5px;max-width:540px;margin:0 0 26px}
+.hero .acts{display:flex;flex-wrap:wrap;gap:10px}
+.cover{margin-top:34px;display:grid;grid-template-columns:repeat(4,auto);justify-content:start;gap:4px 28px;font-size:13px;color:#5b6b80}
+.cover b{display:block;font:600 24px/1.2 "Source Serif 4",Georgia,serif;color:#0e2240;font-variant-numeric:lining-nums tabular-nums}
+.board{border-top:3px solid #1450a3;background:#fff}
+.board .bh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 0 10px;border-bottom:1px solid #0e2240}
+.board .bh h2{margin:0;padding:0;border:0;font-size:21px}
+.board .bh span{font-size:13px;color:#5b6b80}
+.board table{width:100%;border-collapse:collapse;font-size:14px}
+.board th{text-align:left;font-weight:500;font-size:12.5px;color:#5b6b80;padding:9px 8px 7px 0;border-bottom:1px solid #d9e1ea}
+.board th.n,.board td.n{text-align:right;font-variant-numeric:tabular-nums}
+.board td{padding:9px 8px 9px 0;border-bottom:1px solid #eef2f7;vertical-align:baseline}
+.board tr:hover td{background:#f3f6fa}
+.board td a{color:#0e2240;text-decoration:none;font-weight:600}.board td a:hover{color:#1450a3;text-decoration:underline}
+.board td .sg{display:block;font-size:12.5px;color:#5b6b80;font-weight:400}
+.board td.v{font:600 17px/1.2 "Source Serif 4",Georgia,serif}
+.board .gl{font-size:11.5px;color:#5b6b80;border:1px solid #d9e1ea;border-radius:2px;padding:0 5px;margin-left:6px;white-space:nowrap}
+.board .ft{font-size:12.5px;color:#5b6b80;padding-top:10px}
+.band{background:#f3f6fa;border-top:1px solid #d9e1ea;border-bottom:1px solid #d9e1ea}
+.band main{padding-top:8px;padding-bottom:44px}
+@media(max-width:960px){.hero .in{grid-template-columns:1fr;gap:36px}.hero h1{font-size:38px}.cover{grid-template-columns:repeat(2,auto)}}
+.tile{background:#fff;border:1px solid #d9e1ea;border-radius:3px;padding:14px 16px;text-decoration:none;color:#0e2240;display:block}
+.tile .t{font-size:13px;color:#5b6b80}.tile .v{font:600 26px/1.2 "Source Serif 4",Georgia,serif;color:#0e2240}.tile .d{font-size:13px;color:#5b6b80}
+.tile:hover{border-color:#1450a3}
+.news{display:grid;grid-template-columns:repeat(auto-fill,minmax(262px,1fr));gap:28px 24px}
+.nc{background:transparent;text-decoration:none;color:#0e2240;display:flex;flex-direction:column}
+.nc:hover .tt{color:#1450a3;text-decoration:underline}
+.nc .im{height:156px;background:#eaf1fb center/cover no-repeat;position:relative;border-radius:2px;overflow:hidden}
+.nc .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.nc .im img.art{z-index:0}.nc .im img:not(.art){z-index:1}
+.nc .src{font-style:italic}
+.nc .im .ph{position:absolute;inset:0;display:flex;align-items:flex-end;padding:12px;color:#fff;font:600 16px/1.2 "Source Serif 4",Georgia,serif}
+.nc .bd{padding:12px 0 0;display:flex;flex-direction:column;gap:6px;flex:1}
+.nc .tt{font:600 17px/1.32 "Source Serif 4",Georgia,serif}
+.nc .mt{font-size:12.5px;color:#5b6b80;margin-top:auto}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:0;color:#1450a3 !important;background:none !important;margin-right:10px}
+.tabs+h2{border-top:0;padding-top:0;margin-top:30px}
+.kinds{display:inline-flex;border:1px solid #1450a3;border-radius:3px;overflow:hidden;margin:6px 0 10px}
+.kinds button{border:0;background:#fff;color:#1450a3;font:600 15px/1 "Public Sans",sans-serif;padding:11px 20px;cursor:pointer}
+.kinds button+button{border-left:1px solid #1450a3}
+.kinds button.on{background:#1450a3;color:#fff}
+.kinds button span{font-weight:400;opacity:.75;margin-left:4px}
+.tabs{display:flex;flex-wrap:wrap;gap:0;margin:8px 0 22px;border-bottom:1px solid #d9e1ea}
+.tabs button{border:0;border-bottom:2px solid transparent;background:none;padding:9px 14px;cursor:pointer;font:inherit;font-size:14.5px;color:#33465f;margin-bottom:-1px}
+.tabs button:hover{color:#1450a3}
+.tabs button.on{color:#1450a3;border-bottom-color:#1450a3;font-weight:600}
+.list{background:#fff;border-top:2px solid #0e2240}
+.list a{display:flex;gap:12px;padding:12px 2px;border-bottom:1px solid #d9e1ea;text-decoration:none;color:#0e2240}
+.list a:hover{background:#f3f6fa}
+.list .src{color:#5b6b80;font-size:13px;white-space:nowrap;margin-left:auto}
+form.contact{display:grid;gap:14px;max-width:620px}
+form.contact input,form.contact textarea,form.contact select{font:inherit;padding:10px 12px;border:1px solid #b9c6d6;border-radius:3px;width:100%}
+form.contact label{font-size:14px;font-weight:600}
+.eq{font-family:ui-monospace,Consolas,monospace;font-size:13.5px;background:#f3f6fa;border-left:3px solid #1450a3;padding:12px 16px;overflow-x:auto;white-space:pre}
+.steps{counter-reset:s;display:grid;gap:0;border-top:2px solid #0e2240}
+.steps .card{position:relative;padding-left:58px !important;border-left:0 !important}
+.steps .card:before{counter-increment:s;content:counter(s);position:absolute;left:4px;top:18px;width:32px;height:32px;
+  border:1px solid #1450a3;color:#1450a3;display:flex;align-items:center;justify-content:center;font:600 16px "Source Serif 4",Georgia,serif}
+.pagehead{background:#f3f6fa;border-bottom:1px solid #d9e1ea}
+@media (prefers-reduced-motion:reduce){*{transition:none !important;animation:none !important}}
+</style></head><body>
+<div class="gs-top"><span>Free and open energy data, sourced value by value</span><span><a href="news.html">News</a> &nbsp; <a href="contact.html">Contact</a></span></div><header class="gs-head"><a class="gs-brand" href="index.html"><svg class="gs-logo" viewBox="0 0 40 40" width="30" height="30" aria-hidden="true"><rect width="40" height="40" rx="4" fill="#0e2240"/><path d="M14 6v28M26 6v28M6 14h28M6 26h28" stroke="#ffffff" stroke-opacity=".28" stroke-width="1.4"/><rect x="26" y="14" width="8" height="12" fill="#2b8fd6"/><rect x="14" y="26" width="12" height="8" fill="#ffffff" fill-opacity=".85"/></svg><span>Gridscope<b>Analytics</b></span></a><button class="gs-menu" aria-label="Menu" aria-expanded="false" onclick="var n=this.nextElementSibling;n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button><nav class="gs-nav" aria-label="Main"><a href="index.html">Home</a><div class="gs-dd"><button type="button" aria-haspopup="true">Maps</button><div class="gs-sub"><a href="map.html">Power plants<small>Every plant on one map, with sources</small></a><a href="datacenters.html">Data centers<small>Data-centre sites worldwide</small></a><a href="tables.html">Tables and downloads<small>The same records as tables and CSV</small></a><a href="countries.html">Country profiles<small>Plants, data centers, grid and oil and gas by country</small></a></div></div><div class="gs-dd"><button type="button" aria-haspopup="true">Research</button><div class="gs-sub"><a href="research/index.html">Lab studies<small>Pre-registered, verified studies</small></a><a href="reports-library.html">Reports<small>Technology and grid reviews</small></a><a href="reports.html">Cost intelligence<small>Cost index and projections</small></a><a href="methodology.html">Methodology<small>How every value is checked</small></a></div></div><a href="news.html">News</a><a href="tools.html" class=on>Tools</a><div class="gs-dd"><button type="button" aria-haspopup="true">Company</button><div class="gs-sub"><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html">Contact</a></div></div></nav></header>
+<link rel="stylesheet" href="vendor/maplibre-gl.css"><style>
+.og{max-width:1240px;margin:0 auto;padding:30px 24px 40px;color:#0e2240}
+.og h1{margin:0 0 6px}
+.og h2{font:600 24px/1.25 "Source Serif 4",Georgia,serif;margin:38px 0 10px;padding-top:0;border-top:0}
+.og h3{font:600 17px/1.3 "Public Sans",system-ui,sans-serif;margin:22px 0 8px}
+.og .lead{max-width:860px;color:#33465f;font-size:16.5px;line-height:1.55;margin:0 0 20px}
+.og-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:0 0 8px}
+.og-kpi{border:1px solid #d9e1ea;border-radius:4px;padding:12px 14px;background:#fff}
+.og-kpi b{display:block;font:600 26px/1.15 "Source Serif 4",Georgia,serif;font-variant-numeric:tabular-nums}
+.og-kpi span{font-size:13.5px;color:#5a6b80}
+.og-wrap{position:relative;display:grid;grid-template-columns:1fr 300px;border:1px solid #d9e1ea;border-radius:4px;overflow:hidden;background:#fff}
+#ogmap{height:68vh;min-height:520px;background:#e9eef4}
+.og-panel{padding:14px 16px;overflow-y:auto;max-height:68vh;border-left:1px solid #d9e1ea;font-size:14px;background:#fff}
+.og-panel h3{margin:14px 0 6px;font-size:14px}.og-panel h3:first-child{margin-top:0}
+.og-panel label{display:flex;align-items:flex-start;gap:8px;margin:0 0 7px;line-height:1.35;cursor:pointer}
+.og-panel label input{margin-top:3px;accent-color:#1450a3}
+.og-panel small{display:block;color:#5a6b80;font-size:12.5px}
+.og-dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1px solid #fff;box-shadow:0 0 0 1px #8a97a8}
+.og-line{display:inline-block;width:16px;height:0;border-top:3px solid;margin-right:6px;vertical-align:3px}
+.og-note{font-size:13px;color:#5a6b80;margin:8px 0 0}
+.og-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 14px}
+.og-row label{font-weight:600;font-size:14px}
+.og-row select,.og-row input[type=text]{padding:8px 10px;border:1px solid #b9c6d6;border-radius:3px;font:inherit;font-size:14.5px;color:#0e2240;background:#fff;min-width:200px}
+.og button.b{padding:8px 13px;border:1px solid #1450a3;background:#fff;color:#1450a3;border-radius:3px;font:inherit;font-size:14px;cursor:pointer}
+.og button.b:hover,.og button.b.on{background:#1450a3;color:#fff}
+.og :focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+.og-prof{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:26px}
+.og table{border-collapse:collapse;width:100%;font-size:14px}
+.og th,.og td{border-bottom:1px solid #d9e1ea;padding:7px 10px 7px 0;text-align:left;vertical-align:top}
+.og th{font-weight:600;color:#0e2240}
+.og td.n,.og th.n{text-align:right;font-variant-numeric:tabular-nums;padding-right:12px}
+.og table.cmp th{cursor:pointer;white-space:nowrap}
+.og table.cmp th[aria-sort]::after{content:" \25B2";font-size:10px;color:#1450a3}
+.og table.cmp th[aria-sort=descending]::after{content:" \25BC"}
+.og-bars{margin:0 0 16px}
+.og-bar{display:grid;grid-template-columns:170px 1fr 90px;gap:10px;align-items:center;margin:0 0 5px;font-size:13.5px}
+.og-bar i{display:block;height:15px;background:#1450a3;border-radius:2px}
+.og-bar span.v{text-align:right;font-variant-numeric:tabular-nums}
+.og-card{border:1px solid #d9e1ea;border-radius:4px;padding:14px 16px;background:#f7f9fc;margin:0 0 14px;font-size:14.5px;line-height:1.5}
+.og-card p{margin:0 0 8px}.og-card p:last-child{margin:0}
+.og ol.ops{margin:0;padding-left:20px}.og ol.ops li{margin:0 0 3px}
+.og ul.how{padding-left:20px;line-height:1.55;max-width:900px}.og ul.how li{margin:0 0 8px}
+.og .cite{font-size:13.5px;color:#33465f;line-height:1.5;border-left:3px solid #d9e1ea;padding-left:12px;margin:8px 0}
+.og .err{color:#a4262c}
+.og-scroll{overflow-x:auto}
+@media(max-width:900px){.og-wrap{grid-template-columns:1fr}.og-panel{border-left:0;border-top:1px solid #d9e1ea;max-height:none}
+  #ogmap{height:56vh;min-height:380px}.og-prof{grid-template-columns:1fr}.og-bar{grid-template-columns:110px 1fr 70px}}
+</style>
+<main class="og"><h1>Oil and gas infrastructure atlas</h1>
+<p class="lead">Wells, pipelines, refineries, LNG facilities, compressor stations, processing plants, terminals, offshore platforms and gas flares
+anywhere in the world, with a profile for every country and a note on how current its records are. The map shows what public sources have
+mapped; it is a count of mapped features, not a census, and coverage differs a great deal between countries.</p>
+<div id="ogstatus" role="status" class="og-note">Loading the data&hellip;</div>
+<div class="og-kpis" id="ogkpis"></div>
+<h2>Map</h2>
+<div class="og-wrap"><div id="ogmap" role="region" aria-label="Map of oil and gas infrastructure"></div><div class="og-panel" id="ogpanel"></div></div>
+<p class="og-note" id="ognote">Wells are too many to draw one by one, so the map shows how many fall in each 0.25-degree cell (about 28 km). Zoom in and click a
+cell or a dot for details.</p>
+<h2>Country profile</h2>
+<div class="og-row"><label for="ogcountry">Country</label><select id="ogcountry"></select><button type="button" class="b" id="ogisrael">Israel</button></div>
+<div id="ogprofile"></div>
+<h2>Compare countries</h2>
+<div class="og-row"><label for="ogmetric">Rank by</label><select id="ogmetric"></select><label for="ogfilter">Find a country</label>
+<input type="text" id="ogfilter" placeholder="Type a name" autocomplete="off"><a class="btn" href="ogim_data/ogim_countries.csv" download>Download the table (CSV)</a></div>
+<div class="og-bars" id="ogbars"></div>
+<div class="og-scroll"><table class="cmp" id="ogtable" aria-label="Countries compared; click a column heading to sort"></table></div>
+<p><button type="button" class="b" id="ogmore">Show all rows</button></p>
+<h2>About the data</h2>
+<p>The atlas is built from the <strong>Oil and Gas Infrastructure Mapping (OGIM) database</strong>, version Version 3.1 (published 2026-11-24), made by the
+Environmental Defense Fund (EDF) and MethaneSAT, LLC from public geospatial data of governments, industry, academics and others. Gridscope read the whole
+database and summarised it: counts per country and layer, pipeline lengths, wells as counts per cell and the longest pipelines of each country, simplified
+for the map. The numbers on this page are our summaries, not figures published by EDF. The database holds 6,737,414 features; this version of the atlas was built 2026-12-05 15:58 UTC.</p>
+<h3>How to read it</h3>
+<ul class="how">
+<li><strong>Counts are mapped features, not a census.</strong> The OGIM paper reports that open data are sparse for many countries in Africa, the Middle East,
+Eurasia and parts of Asia-Pacific, and that national oil companies often report less openly. A low count there more likely reflects missing public data than missing infrastructure.</li>
+<li><strong>Records have an age.</strong> Every record carries the date of its source, and some facilities will have changed status since. The profile shows how many dated records are five years old or more.</li>
+<li><strong>Status groups are ours.</strong> We sorted the status text of each record into operating, inactive, abandoned or plugged, planned or in construction, and unknown. Unknown includes records whose source gave no status.</li>
+<li><strong>Pipeline length</strong> is the sum of the great-circle distances between the mapped points of each pipeline record, so it follows the mapped route, not the engineering length. Records whose country field lists several countries are shown as &ldquo;Several countries&rdquo;.</li>
+<li><strong>Gaps and duplicates.</strong> About 300 Russian natural gas compressor stations are left out of the open version. The OGIM paper describes removing duplicates for compressor stations and gas processing plants in the United States; it describes no such check for other layers, so an asset listed by two sources may be counted twice.</li>
+<li><strong>Not an emissions estimate.</strong> OGIM was made to help trace sources of methane emissions. This atlas counts infrastructure and does not estimate emissions.</li>
+</ul>
+<h3>Licence and citation</h3>
+<p>The data are licensed <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>; we changed them as described above. Please cite both:</p>
+<div class="cite">O&#x27;Brien, M., Omara, M., Himmelberger, A. and Gautam, R. (2025). Oil and Gas Infrastructure Mapping (OGIM) database, version Version 3.1. Zenodo. https://doi.org/10.5281/zenodo.24505991</div><div class="cite">Omara, M., Gautam, R., O&#x27;Brien, M., Himmelberger, A., et al. (2023). Developing a spatially explicit global oil and gas infrastructure database for characterizing methane emission sources at high resolution. Earth System Science Data, 15, 3761. https://doi.org/10.5194/essd-15-3761-2023</div>
+<p class="og-note">Source: <a href="https://doi.org/10.5281/zenodo.24505991" target="_blank" rel="noopener">OGIM on Zenodo (DOI 10.5281/zenodo.24505991)</a> &middot; paper: <a href="https://doi.org/10.5194/essd-15-3761-2023" target="_blank" rel="noopener">Earth System Science Data 15, 3761</a>
+&middot; <a href="ogim_data/README.txt">how our summary files were made</a> &middot; base map &copy; Esri &middot; map library MapLibre GL JS (BSD 3-Clause).
+Also in Google Earth Engine through the <a href="https://gee-community-catalog.org/projects/ogim/" target="_blank" rel="noopener">community catalog</a>.
+For planned and under-construction pipelines and LNG terminals see the <a href="https://globalenergymonitor.org" target="_blank" rel="noopener">Global Energy Monitor</a> trackers (CC BY 4.0, download by form).</p>
+</main>
+<script src="vendor/maplibre-gl.js"></script>
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]; }); };
+  var fmt = function (n) { return n == null || isNaN(n) ? '–' : Number(n).toLocaleString('en'); };
+  var GROUPS = ['operating', 'inactive', 'abandoned', 'planned', 'unknown'];
+  var GLAB = {operating: 'Operating', inactive: 'Inactive', abandoned: 'Abandoned or plugged', planned: 'Planned or in construction', unknown: 'Status unknown'};
+  var COLORS = {wells: '#7a4b1e', refineries: '#c0392b', lng: '#1450a3', compressors: '#e8743b', processing: '#8e44ad', terminals: '#2c7a7b',
+    platforms: '#0e2240', flaring: '#f2a900', tank_batteries: '#6b7a90', injection: '#6b7a90', equipment: '#6b7a90', stations: '#6b7a90', well_pads: '#b5651d'};
+  var ON = {refineries: 1, lng: 1, terminals: 1};
+  var ESRI = 'https://server.arcgisonline.com/ArcGIS/rest/services/';
+  var BASES = {light: ESRI + 'Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', dark: ESRI + 'Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}',
+    sat: ESRI + 'World_Imagery/MapServer/tile/{z}/{y}/{x}'};
+  var FILES = ['meta', 'countries', 'facilities', 'grids', 'pipelines_major'];
+
+  Promise.all(FILES.map(function (f) {
+    return fetch('ogim_data/' + f + '.json').then(function (r) { if (!r.ok) throw new Error(f + ': HTTP ' + r.status); return r.json(); });
+  })).then(init).catch(function (e) {
+    $('ogstatus').innerHTML = '<span class="err">The data files could not be loaded (' + esc(e.message) + '). Try again later.</span>';
+  });
+
+  function init(d) {
+    var meta = d[0], cd = d[1], fac = d[2].kinds, grids = d[3], routes = d[4];
+    var countries = cd.countries, byName = {};
+    countries.forEach(function (c) { byName[c.name] = c; });
+    var label = {};
+    meta.kinds.forEach(function (k) { label[k.kind] = k.label; });
+    var kn = function (k) { var x = meta.kinds.filter(function (y) { return y.kind === k; })[0]; return x ? x.n : null; };
+    $('ogstatus').textContent = '';
+
+    // ---- key numbers
+    var kp = [[meta.features, 'mapped features'], [kn('wells'), 'wells'], [Math.round(meta.pipeline_km), 'km of pipeline'],
+      [kn('refineries'), 'crude oil refineries'], [kn('lng'), 'LNG facilities'], [kn('compressors'), 'compressor stations'], [meta.countries, 'countries and areas']];
+    $('ogkpis').innerHTML = kp.filter(function (x) { return x[0] != null; }).map(function (x) {
+      return '<div class="og-kpi"><b>' + fmt(x[0]) + '</b><span>' + esc(x[1]) + '</span></div>'; }).join('');
+
+    // ---- map
+    var map = null, layerDefs = [];
+    function geoGrid(g, cell, extra) {
+      return {type: 'FeatureCollection', features: g.i.map(function (i, x) {
+        var p = {n: g.n ? g.n[x] : 0, w: Math.log10((g.n ? g.n[x] : g.km[x]) + 1)};
+        if (g.op) p.op = g.op[x];
+        if (g.km) p.km = g.km[x];
+        return {type: 'Feature', geometry: {type: 'Point', coordinates: [-180 + (g.j[x] + 0.5) * cell, -90 + (i + 0.5) * cell]}, properties: p};
+      })};
+    }
+    function geoPoints(k, f) {
+      var feats = [];
+      for (var i = 0; i < f.lon.length; i++) {
+        feats.push({type: 'Feature', geometry: {type: 'Point', coordinates: [f.lon[i], f.lat[i]]}, properties: {
+          k: k, name: f.name[i], op: f.op[i], st: f.st[i], stx: f.stx[i], ty: f.ty[i], yr: f.yr[i], c1: f.c1[i], c2: f.c2[i], cty: f.countries[f.cty[i]]}});
+      }
+      return {type: 'FeatureCollection', features: feats};
+    }
+    function startMap() {
+      try {
+        map = new maplibregl.Map({container: 'ogmap', center: [15, 25], zoom: 1.5, maxZoom: 14, attributionControl: {compact: false},
+          style: {version: 8, sources: {base: {type: 'raster', tiles: [BASES.light], tileSize: 256, maxzoom: 16, attribution: 'Base map © Esri'}},
+                  layers: [{id: 'base', type: 'raster', source: 'base'}]}});
+      } catch (e) {
+        $('ognote').innerHTML = '<span class="err">Your browser could not start the map. The country profile and comparison below still work.</span>';
+        return;
+      }
+      map.addControl(new maplibregl.NavigationControl(), 'top-right');
+      map.addControl(new maplibregl.ScaleControl({unit: 'metric'}), 'bottom-right');
+      map.addControl(new maplibregl.FullscreenControl(), 'top-right');
+      map.on('load', addLayers);
+    }
+    function add(def, src, layers) {
+      map.addSource(def.id, {type: 'geojson', data: src});
+      layers.forEach(function (l) { l.source = def.id; if (!def.on) (l.layout = l.layout || {}).visibility = 'none'; map.addLayer(l); });
+      def.ids = layers.map(function (l) { return l.id; });
+      layerDefs.push(def);
+    }
+    function addLayers() {
+      var heat = function (rgb) { return ['interpolate', ['linear'], ['heatmap-density'], 0, 'rgba(' + rgb + ',0)', 0.2, 'rgba(' + rgb + ',0.35)', 0.5, 'rgba(' + rgb + ',0.65)',
+        0.8, 'rgba(' + rgb + ',0.85)', 1, 'rgba(' + rgb + ',1)']; };
+      var hw = ['interpolate', ['linear'], ['get', 'w'], 0, 0, 4, 1];
+      var hr = ['interpolate', ['linear'], ['zoom'], 0, 3, 4, 10, 8, 24];
+      var hi = ['interpolate', ['linear'], ['zoom'], 0, 0.7, 8, 2.2];
+      if (grids.kinds.wells) {
+        add({id: 'wells', label: 'Wells', color: COLORS.wells, n: kn('wells'), note: 'counts per ' + grids.cell + '° cell', on: true},
+          geoGrid(grids.kinds.wells, grids.cell), [
+            {id: 'wells-heat', type: 'heatmap', paint: {'heatmap-weight': hw, 'heatmap-intensity': hi, 'heatmap-radius': hr, 'heatmap-opacity': 0.9, 'heatmap-color': heat('140,70,20')}},
+            {id: 'wells-dot', type: 'circle', minzoom: 6, paint: {'circle-radius': ['interpolate', ['linear'], ['get', 'w'], 0, 2.5, 4, 13], 'circle-color': COLORS.wells,
+              'circle-opacity': 0.55, 'circle-stroke-color': '#fff', 'circle-stroke-width': 0.6}}]);
+      }
+      add({id: 'routes', label: 'Longest pipelines of each country', n: routes.length, note: 'simplified; gas, oil or other', on: true, line: true},
+        {type: 'FeatureCollection', features: routes.map(function (r) { return {type: 'Feature', properties: {km: r.km, g: r.g, name: r.name, op: r.op},
+          geometry: {type: 'MultiLineString', coordinates: r.lines}}; })}, [
+          {id: 'routes-line', type: 'line', layout: {'line-cap': 'round', 'line-join': 'round'}, paint: {'line-color': ['match', ['get', 'g'], 'gas', '#bf9b30', 'oil', '#6b4226', '#6b7a90'],
+            'line-width': ['interpolate', ['linear'], ['zoom'], 1, 0.9, 8, 2.6], 'line-opacity': 0.85}}]);
+      if (grids.pipes && grids.pipes.i.length) {
+        add({id: 'pipes', label: 'Pipeline density', n: null, note: 'kilometres per ' + grids.pipe_cell + '° cell', color: '#2a6f97', on: false},
+          geoGrid(grids.pipes, grids.pipe_cell), [{id: 'pipes-heat', type: 'heatmap', paint: {'heatmap-weight': hw, 'heatmap-intensity': hi, 'heatmap-radius': hr,
+            'heatmap-opacity': 0.85, 'heatmap-color': heat('20,90,160')}}]);
+      }
+      Object.keys(grids.kinds).forEach(function (k) {
+        if (k === 'wells') return;
+        var g = grids.kinds[k];
+        add({id: 'g-' + k, label: g.label + ' (counts)', color: COLORS[k] || '#6b7a90', n: g.total, note: 'counts per ' + grids.cell + '° cell', on: !!ON[k]},
+          geoGrid(g, grids.cell), [{id: 'g-' + k + '-heat', type: 'heatmap', paint: {'heatmap-weight': hw, 'heatmap-intensity': hi, 'heatmap-radius': hr,
+            'heatmap-opacity': 0.85, 'heatmap-color': heat('230,140,0')}}]);
+      });
+      Object.keys(fac).forEach(function (k) {
+        var big = (k === 'refineries' || k === 'lng') ? 1.6 : 1;
+        add({id: 'f-' + k, label: fac[k].label, color: COLORS[k] || '#6b7a90', n: fac[k].n, note: k === 'flaring' ? 'one dot per detection' : k === 'well_pads' ? 'one dot per model detection, not a reported record' : 'one dot per facility', on: !!ON[k]}, geoPoints(k, fac[k]), [
+          {id: 'f-' + k + '-dot', type: 'circle', paint: {'circle-radius': ['interpolate', ['linear'], ['zoom'], 1, 2.2 * big, 8, 5 * big, 12, 8 * big],
+            'circle-color': COLORS[k] || '#6b7a90', 'circle-opacity': 0.88, 'circle-stroke-color': '#fff', 'circle-stroke-width': 1}}]);
+      });
+      buildPanel();
+      var click = layerDefs.reduce(function (a, l) { return a.concat(l.ids.filter(function (i) { return i !== 'wells-heat' && i !== 'pipes-heat' && !/-heat$/.test(i); })); }, []);
+      map.on('click', function (e) {
+        var vis = click.filter(function (id) { return map.getLayoutProperty(id, 'visibility') !== 'none'; });
+        var bb = [[e.point.x - 5, e.point.y - 5], [e.point.x + 5, e.point.y + 5]];
+        var f = map.queryRenderedFeatures(bb, {layers: vis})[0];
+        if (!f) return;
+        new maplibregl.Popup({maxWidth: '320px'}).setLngLat(e.lngLat).setHTML(popup(f)).addTo(map);
+      });
+      map.on('mousemove', function (e) {
+        var vis = click.filter(function (id) { return map.getLayoutProperty(id, 'visibility') !== 'none'; });
+        map.getCanvas().style.cursor = map.queryRenderedFeatures(e.point, {layers: vis}).length ? 'pointer' : '';
+      });
+      if (location.hash.indexOf('#c=') === 0) pick(decodeURIComponent(location.hash.slice(3)), true);
+      window.__ogim = {map: map, layers: layerDefs};
+    }
+    function popup(f) {
+      var p = f.properties, id = f.layer.id, rows = '', title = '', sub = '';
+      var row = function (a, b) { if (b !== '' && b != null && b !== 0 && b !== 'null') rows += '<tr><td>' + esc(a) + '</td><td>' + esc(b) + '</td></tr>'; };
+      if (id.indexOf('wells') === 0) {
+        title = fmt(p.n) + ' wells'; sub = 'in this ' + grids.cell + '° cell';
+        row('Operating', fmt(p.op)); row('Other status', fmt(p.n - p.op));
+      } else if (id === 'routes-line') {
+        title = p.name || 'Pipeline'; sub = {gas: 'Gas pipeline', oil: 'Oil pipeline'}[p.g] || 'Pipeline';
+        row('Length', fmt(Math.round(p.km)) + ' km (all parts)'); row('Operator', p.op);
+      } else if (id.indexOf('f-') === 0) {
+        var cl = fac[p.k].cap_labels || [];
+        title = p.name || fac[p.k].label; sub = fac[p.k].label;
+        row('Type', p.ty); row('Status in the source', p.stx); row('Status group', GLAB[GROUPS[p.st]]); row('Operator', p.op); row('Country', p.cty);
+        if (p.c1 != null && cl[0]) row(cl[0].replace(/_/g, ' ').toLowerCase(), fmt(p.c1));
+        if (p.c2 != null && cl[1]) row(cl[1].replace(/_/g, ' ').toLowerCase(), fmt(p.c2));
+        row('Source date', p.yr ? 'in ' + p.yr : '');
+      } else { title = fmt(p.n) + ' features'; sub = 'in this ' + grids.cell + '° cell'; }
+      return '<strong>' + esc(title) + '</strong><div style="color:#666">' + esc(sub) + '</div><table>' + rows + '</table>';
+    }
+    function buildPanel() {
+      var h = '<h3>Layers</h3>';
+      layerDefs.forEach(function (l) {
+        var sw = l.line ? '<span class="og-line" style="border-color:#bf9b30"></span>' : '<span class="og-dot" style="background:' + (l.color || '#6b7a90') + '"></span>';
+        h += '<label><input type="checkbox" data-l="' + esc(l.id) + '"' + (l.on ? ' checked' : '') + '><span>' + sw + esc(l.label) +
+          '<small>' + (l.n != null ? fmt(l.n) + ' · ' : '') + esc(l.note) + '</small></span></label>';
+      });
+      h += '<h3>Pipeline colours</h3><div style="line-height:1.9"><span class="og-line" style="border-color:#bf9b30"></span>gas ' +
+        '<span class="og-line" style="border-color:#6b4226;margin-left:10px"></span>oil <span class="og-line" style="border-color:#6b7a90;margin-left:10px"></span>other or not stated</div>';
+      h += '<h3>Base map</h3><label><input type="radio" name="ogb" value="light" checked> Light</label><label><input type="radio" name="ogb" value="dark"> Dark</label>' +
+        '<label><input type="radio" name="ogb" value="sat"> Satellite</label>';
+      $('ogpanel').innerHTML = h;
+      Array.prototype.forEach.call($('ogpanel').querySelectorAll('input[data-l]'), function (cb) {
+        cb.addEventListener('change', function () {
+          var def = layerDefs.filter(function (l) { return l.id === cb.dataset.l; })[0];
+          def.ids.forEach(function (id) { map.setLayoutProperty(id, 'visibility', cb.checked ? 'visible' : 'none'); });
+        });
+      });
+      Array.prototype.forEach.call($('ogpanel').querySelectorAll('input[name=ogb]'), function (r) {
+        r.addEventListener('change', function () { map.getSource('base').setTiles([BASES[r.value]]); });
+      });
+    }
+    if (typeof maplibregl === 'undefined') $('ognote').innerHTML = '<span class="err">The map library did not load.</span>'; else startMap();
+
+    // ---- country profile
+    var sel = $('ogcountry');
+    countries.slice().sort(function (a, b) { return a.name.localeCompare(b.name); }).forEach(function (c) {
+      var o = document.createElement('option'); o.value = c.name; o.textContent = c.name + ' (' + fmt(c.total) + ')'; sel.appendChild(o);
+    });
+    function pick(name, fly) {
+      if (!byName[name]) return;
+      sel.value = name;
+      history.replaceState(null, '', '#c=' + encodeURIComponent(name));
+      profile(byName[name]);
+      var c = byName[name];
+      if (fly && map && c.bbox && !c.several && name !== 'Unknown') map.fitBounds([[c.bbox[0], c.bbox[1]], [c.bbox[2], c.bbox[3]]], {padding: 40, maxZoom: 7, duration: 700});
+    }
+    function profile(c) {
+      var ks = Object.keys(c.kinds).sort(function (a, b) { return c.kinds[b].n - c.kinds[a].n; });
+      var t = '<div class="og-scroll"><table><thead><tr><th>What is mapped</th><th class="n">Records</th>' + GROUPS.map(function (g) { return '<th class="n">' + GLAB[g] + '</th>'; }).join('') +
+        '</tr></thead><tbody>' + ks.map(function (k) { var v = c.kinds[k];
+          return '<tr><th scope="row">' + esc(label[k] || k) + '</th><td class="n">' + fmt(v.n) + '</td>' + v.g.map(function (x) { return '<td class="n">' + (x ? fmt(x) : '') + '</td>'; }).join('') + '</tr>'; }).join('') +
+        '</tbody></table></div>';
+      var km = c.km ? '<div class="og-card"><p><strong>' + fmt(Math.round(c.km.all)) + ' km</strong> of pipeline in ' + fmt(c.km.n) + ' mapped pipeline records.</p><p>Gas: ' +
+        fmt(Math.round(c.km.gas)) + ' km · oil: ' + fmt(Math.round(c.km.oil)) + ' km · other or not stated: ' + fmt(Math.round(c.km.other)) + ' km.</p></div>' : '<div class="og-card"><p>No pipelines are mapped for this entry.</p></div>';
+      var ops = c.ops.length ? '<h3>Most often named operators</h3><ol class="ops">' + c.ops.map(function (o) { return '<li>' + esc(o[0]) + ' <span style="color:#5a6b80">(' + fmt(o[1]) + ' records)</span></li>'; }).join('') + '</ol>' : '';
+      var unk = 0; ks.forEach(function (k) { unk += c.kinds[k].g[4]; });
+      var cur = '<div class="og-card"><p><strong>How current are these records?</strong> ' + (c.dated ? fmt(c.old) + ' of ' + fmt(c.dated) + ' records with a source date (' + Math.round(100 * c.old / c.dated) +
+        '%) come from ' + (cd.data_year - 5) + ' or earlier.' : 'No record has a usable source date.') + ' Status is unknown for ' + fmt(unk) + ' of ' + fmt(c.total) + ' records (' + Math.round(100 * unk / Math.max(1, c.total)) + '%).</p></div>';
+      var why = c.several ? '<p class="og-note">"Several countries" collects pipeline records whose country field lists more than one country.</p>' : name0(c) === 'Unknown' ? '<p class="og-note">"Unknown" collects records with no country in the source.</p>' : '';
+      $('ogprofile').innerHTML = '<h3 style="margin-top:0">' + esc(c.name) + ': ' + fmt(c.total) + ' mapped features</h3><div class="og-prof"><div>' + t + why + '</div><div>' + km + cur + ops + '</div></div>';
+    }
+    function name0(c) { return c.name; }
+    sel.addEventListener('change', function () { pick(sel.value, true); });
+    $('ogisrael').addEventListener('click', function () { pick('Israel', true); });
+    if (!byName['Israel']) $('ogisrael').style.display = 'none';
+    var start = byName['Israel'] ? 'Israel' : countries[0].name;
+    if (location.hash.indexOf('#c=') === 0 && byName[decodeURIComponent(location.hash.slice(3))]) start = decodeURIComponent(location.hash.slice(3));
+    pick(start, false);
+
+    // ---- comparison
+    var METRICS = [['total', 'All mapped features', function (c) { return c.total; }], ['wells', 'Wells', function (c) { return (c.kinds.wells || {}).n || 0; }],
+      ['km', 'Pipeline length, km', function (c) { return c.km ? c.km.all : 0; }], ['refineries', 'Crude oil refineries', function (c) { return (c.kinds.refineries || {}).n || 0; }],
+      ['lng', 'LNG facilities', function (c) { return (c.kinds.lng || {}).n || 0; }], ['compressors', 'Compressor stations', function (c) { return (c.kinds.compressors || {}).n || 0; }],
+      ['processing', 'Gathering and processing facilities', function (c) { return (c.kinds.processing || {}).n || 0; }], ['terminals', 'Petroleum terminals', function (c) { return (c.kinds.terminals || {}).n || 0; }],
+      ['platforms', 'Offshore platforms', function (c) { return (c.kinds.platforms || {}).n || 0; }], ['flaring', 'Flaring detections', function (c) { return (c.kinds.flaring || {}).n || 0; }],
+      ['old', 'Records from ' + (cd.data_year - 5) + ' or earlier, %', function (c) { return c.dated ? Math.round(100 * c.old / c.dated) : -1; }]];
+    METRICS = METRICS.filter(function (m) { return ['total', 'km', 'old'].indexOf(m[0]) >= 0 || kn(m[0]) != null; });
+    var ms = $('ogmetric'), sortKey = 'total', sortDir = -1, showAll = false;
+    METRICS.forEach(function (m) { var o = document.createElement('option'); o.value = m[0]; o.textContent = m[1]; ms.appendChild(o); });
+    var mfn = function (k) { return METRICS.filter(function (m) { return m[0] === k; })[0][2]; };
+    function realCountries() { return countries.filter(function (c) { return !c.several && c.name !== 'Unknown'; }); }
+    function compare() {
+      var q = $('ogfilter').value.trim().toLowerCase();
+      var rows = countries.filter(function (c) { return !q || c.name.toLowerCase().indexOf(q) >= 0; });
+      var f = mfn(sortKey);
+      rows.sort(function (a, b) { return sortDir * (f(a) - f(b)) || a.name.localeCompare(b.name); });
+      var m = METRICS.filter(function (x) { return x[0] === ms.value; })[0], mf = m[2];
+      var top = realCountries().filter(function (c) { return mf(c) > 0; }).sort(function (a, b) { return mf(b) - mf(a); }).slice(0, 12), mx = top.length ? mf(top[0]) : 1;
+      $('ogbars').innerHTML = '<h3>' + esc(m[1]) + ': top ' + top.length + '</h3>' + top.map(function (c) {
+        return '<div class="og-bar"><span>' + esc(c.name) + '</span><i style="width:' + Math.max(1, Math.round(100 * mf(c) / mx)) + '%"></i><span class="v">' + fmt(Math.round(mf(c))) + '</span></div>'; }).join('');
+      var cols = METRICS;
+      var shown = showAll || q ? rows : rows.slice(0, 25);
+      $('ogtable').innerHTML = '<thead><tr><th>Country</th>' + cols.map(function (x) { return '<th class="n" data-k="' + x[0] + '"' + (x[0] === sortKey ? ' aria-sort="' + (sortDir > 0 ? 'ascending' : 'descending') + '"' : '') +
+        ' tabindex="0">' + esc(x[1].replace('All mapped features', 'Features')) + '</th>'; }).join('') + '</tr></thead><tbody>' + shown.map(function (c) {
+          return '<tr><th scope="row"><a href="#c=' + encodeURIComponent(c.name) + '" data-c="' + esc(c.name) + '">' + esc(c.name) + '</a></th>' + cols.map(function (x) { var v = x[2](c);
+            return '<td class="n">' + (v < 0 ? '–' : fmt(Math.round(v)) + (x[0] === 'old' ? '%' : '')) + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody>';
+      $('ogmore').style.display = (!q && !showAll && rows.length > 25) ? '' : 'none';
+      $('ogmore').textContent = 'Show all ' + rows.length + ' rows';
+      Array.prototype.forEach.call($('ogtable').querySelectorAll('th[data-k]'), function (th) {
+        var go = function () { var k = th.dataset.k; if (k === sortKey) sortDir = -sortDir; else { sortKey = k; sortDir = -1; } compare(); };
+        th.addEventListener('click', go); th.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
+      });
+      Array.prototype.forEach.call($('ogtable').querySelectorAll('a[data-c]'), function (a) {
+        a.addEventListener('click', function (e) { e.preventDefault(); pick(a.dataset.c, true); $('ogprofile').scrollIntoView({behavior: 'smooth', block: 'start'}); });
+      });
+    }
+    ms.addEventListener('change', function () { sortKey = ms.value; sortDir = -1; compare(); });
+    $('ogfilter').addEventListener('input', compare);
+    $('ogmore').addEventListener('click', function () { showAll = true; compare(); });
+    compare();
+  }
+})();
+</script>
+<footer class="gs-foot"><div class="in"><div><div class="nm">Gridscope Analytics</div>Power-plant data, cost intelligence and energy studies.<br>Every value keeps its source and quote.</div><div><h4>Data</h4><a href="map.html">Power plants map</a><br><a href="datacenters.html">Data centers map</a><br><a href="tables.html">Tables</a><br><a href="tools.html">Tools</a><br><a href="sources.html">Sources and licences</a></div><div><h4>Research</h4><a href="reports-library.html">Reports</a><br><a href="reports.html">Cost intelligence</a><br><a href="methodology.html">Methodology</a><br><a href="news.html">News</a></div><div><h4>Company</h4><a href="services.html">Services</a><br><a href="about.html">About</a><br><a href="contact.html">Contact</a><br><a href="https://github.com/salmanabda/energy-database/issues/new?template=plant-report.yml">Report a problem with the data</a></div></div><div class="legal">Free and open. Not investment advice. © 2026 Gridscope Analytics.</div></footer>
+</body></html>

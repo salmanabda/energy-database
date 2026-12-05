@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Solar PV in Israel: cost index and outlook · Gridscope Analytics</title>
+<style>
+:root{--ink:#0e2240;--muted:#5b6b80;--line:#d9e1ea;--bg:#f3f6fa;--card:#fff;--accent:#1450a3;--accent2:#c0392b;
+  --s0:#c0392b;--s1:#e08e0b;--s2:#2e86c1;--s3:#27ae60;--s4:#1f4e79}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.55 "Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}
+@import url("https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap");
+.gs-top{background:#0e2240;color:#c9d6e6;font:12.5px/1 "Public Sans",system-ui,sans-serif;padding:8px 24px;display:flex;gap:18px;
+  justify-content:space-between;flex-wrap:wrap}
+.gs-top a{color:#fff;text-decoration:none}.gs-top a:hover{text-decoration:underline}
+.gs-head{background:#fff;color:#0e2240;display:flex;align-items:center;gap:22px;padding:0 24px;min-height:64px;flex-wrap:wrap;
+  font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;position:relative;z-index:1000;border-bottom:1px solid #d9e1ea}
+.gs-brand{display:flex;align-items:center;gap:11px;color:#0e2240;text-decoration:none;font:600 19px/1 "Source Serif 4",Georgia,serif}
+.gs-brand b{font:400 13px/1 "Public Sans",system-ui,sans-serif;color:#5b6b80;margin-left:2px}
+.gs-nav{display:flex;flex-wrap:wrap;gap:0;margin-left:auto;align-self:stretch}
+.gs-nav a{color:#0e2240;text-decoration:none;padding:0 11px;font-size:14px;font-weight:500;display:flex;align-items:center;
+  border-bottom:2px solid transparent;margin-bottom:-1px}
+.gs-nav a:hover{color:#1450a3}
+.gs-nav a.on{color:#1450a3;border-bottom-color:#1450a3}
+.gs-nav a:focus-visible,.gs-brand:focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+.gs-menu{display:none;margin-left:auto;background:none;border:1px solid #d9e1ea;color:#0e2240;border-radius:4px;
+  padding:4px 10px;font-size:18px;cursor:pointer}
+.gs-dd{position:relative;display:flex;align-items:stretch}
+.gs-dd>button{background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;color:#0e2240;font:500 14px "Public Sans",system-ui,sans-serif;
+  padding:0 11px;cursor:pointer;display:flex;align-items:center;gap:4px}
+.gs-dd>button:after{content:"";border:4px solid transparent;border-top-color:currentColor;margin-top:4px}
+.gs-dd.on>button{color:#1450a3;border-bottom-color:#1450a3}.gs-dd>button:hover{color:#1450a3}
+.gs-dd>button:focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+.gs-sub{display:none;position:absolute;top:100%;left:0;min-width:230px;background:#fff;border:1px solid #d9e1ea;border-radius:0 0 6px 6px;
+  box-shadow:0 8px 20px rgba(14,34,64,.12);padding:6px 0;z-index:1001}
+.gs-dd:hover .gs-sub,.gs-dd:focus-within .gs-sub{display:block}
+.gs-sub a{display:block;padding:8px 16px;border:0;margin:0;font-weight:400}.gs-sub a.on{color:#1450a3;font-weight:600;border:0}
+.gs-sub a small{display:block;color:#5b6b80;font-size:12px}
+@media(max-width:1020px){.gs-menu{display:block}.gs-nav{display:none;width:100%;padding-bottom:10px;flex-direction:column}
+  .gs-nav.open{display:flex}.gs-nav a{padding:9px 4px;border-bottom:0}
+  .gs-dd{flex-direction:column;align-items:stretch}.gs-dd>button{padding:9px 4px;border:0;justify-content:flex-start}
+  .gs-sub{display:block;position:static;box-shadow:none;border:0;padding:0 0 4px 14px;min-width:0}.gs-sub a{padding:7px 4px}}
+.gs-foot{background:#0e2240;color:#a9bbd0;font:13.5px/1.7 "Public Sans",system-ui,sans-serif;padding:40px 24px 30px;margin-top:64px}
+.gs-foot a{color:#e3ebf5;text-decoration:none}.gs-foot a:hover{text-decoration:underline}
+.gs-foot .in{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:24px 40px}
+.gs-foot h4{color:#fff;font:600 14px/1.3 "Public Sans",sans-serif;margin:0 0 8px}
+.gs-foot .nm{color:#fff;font:600 18px/1.3 "Source Serif 4",Georgia,serif;margin-bottom:6px}
+.gs-foot .legal{max-width:1200px;margin:28px auto 0;padding-top:16px;border-top:1px solid rgba(255,255,255,.12);font-size:12.5px}
+@media(max-width:760px){.gs-foot .in{grid-template-columns:1fr 1fr}.gs-top span+span{display:none}}
+
+.actions{background:#fff;border-bottom:1px solid var(--line);padding:8px 20px;position:sticky;top:0;z-index:5;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.actions a{color:var(--accent);text-decoration:none;font-weight:500}
+.actions .dl{margin-left:auto;display:flex;gap:8px}
+.btn{display:inline-block;padding:6px 12px;border-radius:6px;border:1px solid var(--accent);color:var(--accent);background:#fff;font-weight:600;text-decoration:none;font-size:14px;cursor:pointer}
+.btn.primary{background:var(--accent);color:#fff}
+main{max-width:1200px;margin:0 auto;padding:20px}
+h1{font:600 32px/1.15 "Source Serif 4",Georgia,serif;margin:10px 0 6px} h2{font:600 20px/1.25 "Source Serif 4",Georgia,serif;margin:0 0 12px;color:var(--ink)} h3{font-size:15px;margin:14px 0 6px}
+.sub{color:var(--muted);margin:0 0 18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;margin:0 0 18px}
+.controls{display:flex;flex-wrap:wrap;gap:18px;align-items:flex-end}
+.controls label{font-size:12px;color:var(--muted);display:block;margin-bottom:3px;}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);border-radius:16px;padding:3px 10px;cursor:pointer;font-size:13px;user-select:none;background:#fff}
+.chip.on{color:#fff;border-color:transparent}
+.toggle{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.toggle button{border:0;background:#fff;padding:5px 11px;cursor:pointer;font-size:13px;color:var(--ink)}
+.toggle button.on{background:var(--accent);color:#fff}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.kpi{border:1px solid var(--line);border-radius:8px;padding:10px 12px;background:#fff}
+.kpi .t{font-size:12.5px;color:var(--muted)} .kpi .v{font:600 24px/1.2 "Source Serif 4",Georgia,serif} .kpi .d{font-size:12.5px;color:var(--muted)}
+.chart{position:relative;width:100%} .chart svg{width:100%;height:auto;display:block}
+.tip{position:absolute;pointer-events:none;background:#1d2733;color:#fff;font-size:12.5px;padding:6px 9px;border-radius:6px;white-space:nowrap;z-index:3;display:none;max-width:420px;white-space:normal}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--muted);margin-top:6px}
+.legend i{display:inline-block;width:14px;height:3px;vertical-align:middle;margin-right:5px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:#f0f3f6;font-weight:600;position:sticky;top:0}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{max-height:460px;overflow:auto;border:1px solid var(--line);border-radius:8px}
+input[type=number]{width:78px;padding:3px 5px;border:1px solid #c9d2dc;border-radius:4px;font:inherit;font-size:13px;color:#0000c8}
+.assume td{padding:4px 8px}
+.muted{color:var(--muted)} .small{font-size:12.5px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px} @media(max-width:860px){.grid2{grid-template-columns:1fr}}
+.eq{font-family:ui-monospace,Consolas,monospace;font-size:13px;background:#f3f5f8;border-radius:6px;padding:8px 10px;overflow-x:auto;white-space:pre}
+a.src{color:var(--accent)}
+.badge{font-size:11.5px;padding:1px 7px;border-radius:9px;background:#eef2f6;color:var(--muted)}
+.badge.good{background:#e3f4e8;color:#1e7a3c}.badge.medium{background:#fff3d6;color:#8a6100}.badge.low{background:#fde5e2;color:#a3261a}
+</style>
+</head>
+<body>
+<div class="gs-top"><span>Free and open energy data, sourced value by value</span><span><a href="../news.html">News</a> &nbsp; <a href="../contact.html">Contact</a></span></div><header class="gs-head"><a class="gs-brand" href="../index.html"><svg class="gs-logo" viewBox="0 0 40 40" width="30" height="30" aria-hidden="true"><rect width="40" height="40" rx="4" fill="#0e2240"/><path d="M14 6v28M26 6v28M6 14h28M6 26h28" stroke="#ffffff" stroke-opacity=".28" stroke-width="1.4"/><rect x="26" y="14" width="8" height="12" fill="#2b8fd6"/><rect x="14" y="26" width="12" height="8" fill="#ffffff" fill-opacity=".85"/></svg><span>Gridscope<b>Analytics</b></span></a><button class="gs-menu" aria-label="Menu" aria-expanded="false" onclick="var n=this.nextElementSibling;n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button><nav class="gs-nav" aria-label="Main"><a href="../index.html">Home</a><div class="gs-dd"><button type="button" aria-haspopup="true">Maps</button><div class="gs-sub"><a href="../map.html">Power plants<small>Every plant on one map, with sources</small></a><a href="../datacenters.html">Data centers<small>Data-centre sites worldwide</small></a><a href="../tables.html">Tables and downloads<small>The same records as tables and CSV</small></a><a href="../countries.html">Country profiles<small>Plants, data centers, grid and oil and gas by country</small></a></div></div><div class="gs-dd on"><button type="button" aria-haspopup="true">Research</button><div class="gs-sub"><a href="../research/index.html">Lab studies<small>Pre-registered, verified studies</small></a><a href="../reports-library.html">Reports<small>Technology and grid reviews</small></a><a href="../reports.html" class=on>Cost intelligence<small>Cost index and projections</small></a><a href="../methodology.html">Methodology<small>How every value is checked</small></a></div></div><a href="../news.html">News</a><a href="../tools.html">Tools</a><div class="gs-dd"><button type="button" aria-haspopup="true">Company</button><div class="gs-sub"><a href="../services.html">Services</a><a href="../about.html">About</a><a href="../contact.html">Contact</a></div></div></nav></header>
+<div class="actions"><a href="../reports.html">← Cost intelligence</a>
+<span class="dl"><a class="btn primary" id="dlx" href="#">Download Excel</a><a class="btn" id="dlw" href="#">Download report (Word)</a></span></div>
+<main>
+<h1>Solar PV in Israel: cost index and outlook <span id="yrs"></span></h1>
+<p class="sub" id="subtitle"></p>
+
+<div class="card">
+  <div class="controls">
+    <div><label>Segments</label><div class="seg" id="segs"></div></div>
+    <div><label>Scenario</label><div class="toggle" id="scen"></div></div>
+    <div><label>Method</label><div class="toggle" id="meth"></div></div>
+    <div><label>Capacity basis</label><div class="toggle" id="basis"></div></div>
+    <div><label>Currency</label><div class="toggle" id="cur"></div></div>
+    <div><label>History</label><div class="toggle" id="hist"></div></div>
+  </div>
+</div>
+
+<div class="card"><h2>Summary</h2><div class="kpis" id="kpis"></div></div>
+
+<div class="card">
+  <h2>Base year: the cost index <span class="muted small" id="period"></span></h2>
+  <p class="small muted">Each dot is one observation (company filing, installer price or verified cost statement). Hover for
+    details, click to open the source. Diamond = index (weighted median); bar = range.</p>
+  <div class="chart" id="c_index"></div>
+</div>
+
+<div class="card">
+  <h2>CAPEX projection</h2>
+  <p class="small muted">Lines: selected scenario. Band: Advanced to Conservative. Dashed: Method B (NLR ATB rate) when shown. Hover for values.</p>
+  <div class="chart" id="c_capex"></div><div class="legend" id="lg_capex"></div>
+  <p class="small muted" id="histnote">History: ● Israel cost index of past quarters (same method, from the database's
+    observations; bar = range); ◆ global or U.S. averages from IRENA and EIA, converted to real 2026 US$ with U.S. CPI
+    (shown per kW as published, only in the per-kW-AC view). They measure different things — global average plants vs
+    Israeli developer cost — and are shown for context. Table below.</p>
+</div>
+<div class="card"><h2>Historical prices</h2><div class="tablewrap" style="max-height:340px"><table id="t_hist"></table></div></div>
+
+<div class="grid2">
+  <div class="card"><h2>Cost build-up <select id="bdseg"></select></h2>
+    <p class="small muted">Method A components for the selected scenario: module (global price), inverter, and the rest
+      (structures, electrical, labour, EPC, development, grid).</p>
+    <div class="chart" id="c_build"></div><div class="legend" id="lg_build"></div></div>
+  <div class="card"><h2>OPEX projection</h2>
+    <p class="small muted">O&amp;M, insurance, land or roof lease and administration, per kW AC per year.</p>
+    <div class="chart" id="c_opex"></div><div class="legend" id="lg_opex"></div></div>
+</div>
+
+<div class="card">
+  <h2>Projection table</h2>
+  <div class="tablewrap"><table id="t_proj"></table></div>
+</div>
+
+<div class="card">
+  <h2>Assumptions <button class="btn" id="reset" style="float:right;padding:3px 10px">Reset</button></h2>
+  <p class="small muted">Blue values can be changed here; every chart and table updates at once (the Excel workbook has the same inputs as live formulas).</p>
+  <div class="grid2">
+    <div><h3>Segments</h3><table class="assume" id="t_seg"></table></div>
+    <div><h3>Global drivers (<span id="scenname"></span> scenario)</h3><table class="assume" id="t_glob"></table></div>
+  </div>
+</div>
+
+<div class="card">
+  <h2>Method</h2>
+  <div class="eq">CAPEX_DC(t) = M(t) + I_s·Winv(t) + (Base_s − M(2026) − I_s)·Wrest(t)          (Method A)
+M(t)     = P_2026 · (Q_t/Q_2026)^log2(1 − LR_module)                     global module price
+Winv(t)  = (Q_t/Q_2026)^log2(1 − LR_inverter)
+Wrest(t) = [w·(Q_t/Q_2026)^log2(1 − LR_bos) + (1 − w)·(Q_t/Q_2026)^log2(1 − LR_soft)] · area(t)/area(2026)
+area(t)  = 1 − a + a·η_2025/η_t                                          module efficiency path (NLR ATB 2025)
+CAPEX(t) = Base_s · ATB(t)/ATB(2026)                                       (Method B, cross-check)
+CAPEX_AC = CAPEX_DC × ILR_s
+OPEX(t)  = O&amp;M_s·CAPEX(t)/CAPEX(2026) + insurance·CAPEX_AC(t) + land_s·η_2026/η_t + admin_s
+PV+storage projects in the index: PV cost = (C − b·E)/P, b = median price of standalone storage projects (same voltage)</div>
+  <p class="small">Base_s is the segment's cost index (US$/kWp DC); Q_t the cumulative global PV capacity of the scenario; real
+    2026 US$, excluding VAT. Values in NIS use the base-quarter exchange rate (<span id="fx"></span>).</p>
+</div>
+
+<div class="card">
+  <h2>Observations <select id="obsseg"></select></h2>
+  <div class="tablewrap"><table id="t_obs"></table></div>
+  <h3>Excluded</h3><div class="tablewrap" style="max-height:220px"><table id="t_exc"></table></div>
+</div>
+
+<div class="card"><h2>References</h2><ol id="refs" class="small"></ol></div>
+<p class="small muted" id="foot"></p>
+</main>
+<script>
+const D = {"version": "israel_pv_report_v1", "period": "2026Q4", "generated": "2026-12-05", "years": [2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036], "scen": ["Conservative", "Moderate", "Advanced"], "fx": 3.2575000000000003, "fx_note": "Bank of Israel representative rate RER_USD_ILS, monthly mean 2026-12", "insurance": 0.003, "segments": [{"seg": "residential_lv", "label": "Residential rooftop, low voltage", "short": "Residential (LV)", "ilr": 1.26, "ilr0": 1.26, "inv": 90, "om": 10, "land": 0, "admin": 0, "base_dc": 1470.4603388813914, "index_ac": 1852.7800269905533, "lo": 1454.790823211876, "hi": 2286.0998650472334, "n": 2, "conf": "low", "notes": ""}, {"seg": "commercial_rooftop", "label": "Commercial / industrial rooftop (MV)", "short": "Commercial (MV)", "ilr": 1.25, "ilr0": 1.25, "inv": 55, "om": 10, "land": 5, "admin": 1, "base_dc": 832.4171375174832, "index_ac": 1040.521421896854, "lo": 907.1824861298546, "hi": 1450.9576320371445, "n": 5, "conf": "good", "notes": ""}, {"seg": "mv_ground", "label": "Medium voltage utility, up to 16 MW", "short": "MV ≤16 MW", "ilr": 1.25, "ilr0": 1.25, "inv": 40, "om": 11, "land": 8, "admin": 2, "base_dc": 928.4089655485689, "index_ac": 1160.511206935711, "lo": 479.8748360558757, "hi": 1643.1774196735955, "n": 11, "conf": "medium", "notes": "storage removed at 0.512 NIS/Wh (range 0.435-0.700, 3 anchors); joint fit cross-check: PV 3.19 NIS/W, storage 0.486 NIS/Wh (n=14)"}, {"seg": "mv_agro", "label": "Medium voltage, agrivoltaic", "short": "MV agrivoltaic", "ilr": 1.25, "ilr0": 1.25, "inv": 40, "om": 13, "land": 4, "admin": 2, "base_dc": 1495.5683947041136, "index_ac": 1869.460493380142, "lo": 1869.460493380142, "hi": 2062.8529582125702, "n": 2, "conf": "low", "notes": ""}, {"seg": "hv_utility", "label": "High voltage utility, over 16 MW", "short": "HV >16 MW", "ilr": 1.3, "ilr0": 1.3, "inv": 35, "om": 11, "land": 6, "admin": 2, "base_dc": 831.5601216198355, "index_ac": 1081.0281581057861, "lo": 549.9890609729578, "hi": 1876.1606376597797, "n": 9, "conf": "medium", "notes": "storage removed at 0.468 NIS/Wh (range 0.409-0.537, 2 anchors); joint fit cross-check: PV 3.45 NIS/W, storage 0.313 NIS/Wh (n=10)"}], "params": [{"module_price_2026": 0.114, "lr_module": 0.15, "lr_inverter": 0.05, "lr_bos": 0.06, "lr_soft": 0.05, "area_share": 0.5, "eff_2025": 0.235, "atb_r1": -0.019, "atb_r2": -0.004, "w_bos": 0.44280442804428044}, {"module_price_2026": 0.114, "lr_module": 0.2, "lr_inverter": 0.1, "lr_bos": 0.11, "lr_soft": 0.11, "area_share": 0.5, "eff_2025": 0.235, "atb_r1": -0.044, "atb_r2": -0.032, "w_bos": 0.44280442804428044}, {"module_price_2026": 0.114, "lr_module": 0.26, "lr_inverter": 0.15, "lr_bos": 0.15, "lr_soft": 0.15, "area_share": 0.5, "eff_2025": 0.235, "atb_r1": -0.084, "atb_r2": -0.023, "w_bos": 0.44280442804428044}], "drivers": [{"Q": [3465, 4005.0, 4545.0, 5085.0, 5625.0, 6165.0, 6705.0, 7245.0, 7785.0, 8325.0, 8865.0], "eta": [0.236, 0.237, 0.238, 0.239, 0.24, 0.241, 0.242, 0.243, 0.244, 0.245, 0.246]}, {"Q": [3537, 4210.5, 4945.5, 5742.0, 6600.0, 7483.74, 8393.9922, 9331.551966, 10297.23852498, 11291.895680729402, 12316.392551151284], "eta": [0.236, 0.237, 0.238, 0.239, 0.24, 0.242, 0.244, 0.246, 0.248, 0.25, 0.252]}, {"Q": [3605, 4412.5, 5347.5, 6410.0, 7600.0, 8849.5, 10161.475, 11539.04875, 12985.5011875, 14504.276246875, 16098.990059218751], "eta": [0.238, 0.241, 0.244, 0.247, 0.25, 0.253, 0.256, 0.259, 0.262, 0.265, 0.268]}], "obs": [{"seg": "residential_lv", "company": null, "project": "Guide: typical installed price", "month": "2026-07", "kind": "market price", "cap": null, "mwh": null, "basis": "DC", "printed": "3500–5500 ILS per kW", "usd": 1870.4453441295548, "usd_lo": 1454.790823211876, "usd_hi": 2286.0998650472334, "how": "market price", "source": "N12/Bizportal: גג סולארי בישראל - כמה עולה (2026)", "url": "https://www.mako.co.il/news-money/2026_q3/Article-b3fc21b28d73f91026.htm", "quote": "כ-3,500 עד 5,500 שקל לקילוואט מותקן, לפני מע\"מ"}, {"seg": "residential_lv", "company": null, "project": "Market sample 27 Jul 2026", "month": "2026-07", "kind": "market price", "cap": null, "mwh": null, "basis": "DC", "printed": "3915–5000 ILS per kW", "usd": 1852.7800269905533, "usd_lo": 1627.2874493927125, "usd_hi": 2078.272604588394, "how": "market price", "source": "solar-portal: מימון מערכת סולארית 2026", "url": "https://solar-portal.co.il/%D7%91%D7%9C%D7%95%D7%92/%D7%9E%D7%99%D7%9E%D7%95%D7%9F-%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA-%D7%A1%D7%95%D7%9C%D7%90%D7%A8%D7%99%D7%AA/", "quote": "3,915–5,000 ש״ח לקילוואט, שנדגם ב-27 ביולי 2026"}, {"seg": "commercial_rooftop", "company": "Nofar Energy", "project": "Israel PV under construction / pre-construction (column mapping tentative)", "month": "2025-09", "kind": "project cost", "cap": "25.8", "mwh": null, "basis": "DC", "printed": "71.8 ILS million", "usd": 1040.521421896854, "usd_lo": 1040.521421896854, "usd_hi": 1040.521421896854, "how": "project without storage", "source": "Nofar Energy, Q3 2025 report", "url": "https://media.getmood.io/warehouse/dynamic/697904.pdf", "quote": "PV ישראל 25.8 MWp עלות הקמה 71.8"}, {"seg": "commercial_rooftop", "company": null, "project": "Factories 2026", "month": "2026-04", "kind": "market price", "cap": null, "mwh": null, "basis": "DC", "printed": "2200–3500 ILS per kW", "usd": 1181.4940718016749, "usd_lo": 912.0305115662052, "usd_hi": 1450.9576320371445, "how": "market price", "source": "dalkal-solar: מערכת סולארית למפעלים (2026)", "url": "https://dalkal-solar.co.il/%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA-%D7%A1%D7%95%D7%9C%D7%90%D7%A8%D7%99%D7%99%D7%9D-%D7%9C%D7%9E%D7%A4%D7%A2%D7%9C%D7%99%D7%9D/", "quote": "הטווח המקובל נע סביב 2,200 עד 3,500 ש\"ח לקילוואט, לא כולל מע\"מ"}, {"seg": "commercial_rooftop", "company": null, "project": "Price list 50-200 kW", "month": "2026-07", "kind": "market price", "cap": "0.05–0.2", "mwh": null, "basis": "DC", "printed": "2400–2900 ILS per kW", "usd": 1092.7425401109613, "usd_lo": 989.6536212325686, "usd_hi": 1195.8314589893537, "how": "market price", "source": "energycenter: סולאר מסחרי מחיר 2026", "url": "https://energycenter.co.il/services/solar-commercial", "quote": "מערכת מסחרית בינונית (50–200kW) ₪2,400–₪2,900 לקילוואט"}, {"seg": "commercial_rooftop", "company": null, "project": "Price list >200 kW", "month": "2026-07", "kind": "market price", "cap": "0.2–0.63", "mwh": null, "basis": "DC", "printed": "2200–2700 ILS per kW", "usd": 1010.2714050082471, "usd_lo": 907.1824861298546, "usd_hi": 1113.3603238866397, "how": "market price", "source": "energycenter: סולאר מסחרי מחיר 2026", "url": "https://energycenter.co.il/services/solar-commercial", "quote": "₪2,200–₪2,700 לקילוואט"}, {"seg": "commercial_rooftop", "company": "Ecotech", "project": "Installer quote, full system", "month": "2026-08", "kind": "market price", "cap": null, "mwh": null, "basis": "DC", "printed": "2200–2300 ILS per kW", "usd": 940.0216453661409, "usd_lo": 919.1322754691155, "usd_hi": 960.9110152631662, "how": "market price", "source": "ECOTECH: מערכות סולאריות מסחריות (Aug 2026)", "url": "https://ecot.co.il/commercial-solar", "quote": "בין 2,200 ל-2,300 שקלים לכל קילוואט מותקן, לפני מע״מ"}, {"seg": "mv_ground", "company": "Meshek Energy", "project": "Hamdia", "month": "2025-01", "kind": "project cost", "cap": "9.3", "mwh": "30.8", "basis": "DC", "printed": "47 ILS million", "usd": 1160.511206935711, "usd_lo": 945.8082686030589, "usd_hi": 1249.704365891609, "how": "cost minus storage", "source": "Meshek Energy, capital-market presentation Jan 2025", "url": "https://mayafiles.tase.co.il/rpdf/1641001-1642000/P1641461-00.pdf", "quote": "Hamdia 9.3 / 30.8 (MW DC / MWh) עלות הקמה צפויה 47,000 (אלפי ש\"ח)"}, {"seg": "mv_ground", "company": "Meshek Energy", "project": "Kfar HaHoresh", "month": "2025-01", "kind": "project cost", "cap": "9.4", "mwh": "41", "basis": "DC", "printed": "53.6 ILS million", "usd": 1198.6493069376854, "usd_lo": 915.8839353355846, "usd_hi": 1316.1173627192688, "how": "cost minus storage", "source": "Meshek Energy, capital-market presentation Jan 2025", "url": "https://mayafiles.tase.co.il/rpdf/1641001-1642000/P1641461-00.pdf", "quote": "Kfar HaHoresh 9.4 / 41.0 (MW DC / MWh) עלות הקמה צפויה 53,600 (אלפי ש\"ח)"}, {"seg": "mv_ground", "company": "Meshek Energy", "project": "Kfar Szold", "month": "2025-01", "kind": "project cost", "cap": "7", "mwh": "30", "basis": "DC", "printed": "38.8 ILS million", "usd": 1157.0456864097478, "usd_lo": 879.2065407937464, "usd_hi": 1272.4672603832896, "how": "cost minus storage", "source": "Meshek Energy, capital-market presentation Jan 2025", "url": "https://mayafiles.tase.co.il/rpdf/1641001-1642000/P1641461-00.pdf", "quote": "Kfar Szold 7.0 / 30.0 (MW DC / MWh) עלות הקמה צפויה 38,800 (אלפי ש\"ח)"}, {"seg": "mv_ground", "company": "Meshek Energy", "project": "Kisufim", "month": "2025-01", "kind": "project cost", "cap": "11.5", "mwh": "29.1", "basis": "DC", "printed": "67.3 ILS million", "usd": 1575.0285077361739, "usd_lo": 1410.9826121942046, "usd_hi": 1643.1774196735955, "how": "cost minus storage", "source": "Meshek Energy, capital-market presentation Jan 2025", "url": "https://mayafiles.tase.co.il/rpdf/1641001-1642000/P1641461-00.pdf", "quote": "Kisufim 11.5 / 29.1 (MW DC / MWh) עלות הקמה צפויה 67,300 (אלפי ש\"ח)"}, {"seg": "mv_ground", "company": "Meshek Energy", "project": "Lotan 2", "month": "2025-01", "kind": "project cost", "cap": "7.2", "mwh": "29", "basis": "DC", "printed": "46.6 ILS million", "usd": 1524.0849182201214, "usd_lo": 1262.9675730347126, "usd_hi": 1632.5598233897001, "how": "cost minus storage", "source": "Meshek Energy, capital-market presentation Jan 2025", "url": "https://mayafiles.tase.co.il/rpdf/1641001-1642000/P1641461-00.pdf", "quote": "Lotan 2 7.2 / 29.0 (MW DC / MWh) עלות הקמה צפויה 46,600 (אלפי ש\"ח)"}, {"seg": "mv_ground", "company": "Meshek Energy", "project": "Mizra", "month": "2025-01", "kind": "project cost", "cap": "7", "mwh": "30", "basis": "DC", "printed": "39.7 ILS million", "usd": 1201.4999497083083, "usd_lo": 923.6608040923068, "usd_hi": 1316.9215236818502, "how": "cost minus storage", "source": "Meshek Energy, capital-market presentation Jan 2025", "url": "https://mayafiles.tase.co.il/rpdf/1641001-1642000/P1641461-00.pdf", "quote": "Mizra 7.0 / 30.0 (MW DC / MWh) עלות הקמה צפויה 39,700 (אלפי ש\"ח)"}, {"seg": "mv_ground", "company": "Meshek Energy", "project": "Neot Mordechai", "month": "2025-01", "kind": "project cost", "cap": "8.7", "mwh": "30.8", "basis": "DC", "printed": "44.2 ILS million", "usd": 1129.2688686334766, "usd_lo": 899.7588311054695, "usd_hi": 1224.6132799311613, "how": "cost minus storage", "source": "Meshek Energy, capital-market presentation Jan 2025", "url": "https://mayafiles.tase.co.il/rpdf/1641001-1642000/P1641461-00.pdf", "quote": "Neot Mordechai 8.7 / 30.8 (MW DC / MWh) עלות הקמה צפויה 44,200 (אלפי ש\"ח)"}, {"seg": "mv_ground", "company": "Meshek Energy", "project": "Shomrat", "month": "2025-01", "kind": "project cost", "cap": "18.8", "mwh": "81", "basis": "DC", "printed": "100 ILS million", "usd": 1075.6578648180725, "usd_lo": 796.3408514062412, "usd_hi": 1191.6933833340265, "how": "cost minus storage", "source": "Meshek Energy, capital-market presentation Jan 2025", "url": "https://mayafiles.tase.co.il/rpdf/1641001-1642000/P1641461-00.pdf", "quote": "Shomrat 18.8 / 81.0 (MW DC / MWh) עלות הקמה צפויה 100,000 (אלפי ש\"ח)"}, {"seg": "mv_ground", "company": "Shikun & Binui Energy", "project": "Derech Eretz, Route 6 interchanges", "month": "2026-03", "kind": "project cost", "cap": "11–17", "mwh": "55–65", "basis": "unknown", "printed": "53–67 ILS million", "usd": 838.2356986959634, "usd_lo": 177.00301329929843, "usd_hi": 1571.8765492733476, "how": "cost minus storage; capacity basis not stated (treated as DC)", "source": "Shikun & Binui Energy, investor presentation Q1 2026", "url": "https://mayafiles.tase.co.il/rpdf/1742001-1743000/P1742093-00.pdf", "quote": "דרך ארץ – מחלפים כביש 6 11-17 MW 55-65 MWh עלות הקמה 53-67"}, {"seg": "mv_ground", "company": "Shikun & Binui Energy", "project": "Karkaim MV (advanced development)", "month": "2026-03", "kind": "project cost", "cap": "41–51", "mwh": "210–240", "basis": "unknown", "printed": "229–259 ILS million", "usd": 1122.397912049881, "usd_lo": 479.8748360558757, "usd_hi": 1641.3507867391672, "how": "cost minus storage; capacity basis not stated (treated as DC)", "source": "Shikun & Binui Energy, investor presentation Q1 2026", "url": "https://mayafiles.tase.co.il/rpdf/1742001-1743000/P1742093-00.pdf", "quote": "קרקעים – מתח גבוה 41-51 MW 210-240 MWh עלות הקמה 229-259"}, {"seg": "mv_ground", "company": "Shikun & Binui Energy", "project": "Karkaim MV (construction)", "month": "2026-03", "kind": "project cost", "cap": "106", "mwh": "438", "basis": "unknown", "printed": "540–570 ILS million", "usd": 1251.0272408839753, "usd_lo": 883.41202033831, "usd_hi": 1436.9330535179627, "how": "cost minus storage; capacity basis not stated (treated as DC)", "source": "Shikun & Binui Energy, investor presentation Q1 2026", "url": "https://mayafiles.tase.co.il/rpdf/1742001-1743000/P1742093-00.pdf", "quote": "קרקעים – מתח גבוה 106 MW 438 MWh עלות הקמה חזויה 540-570"}, {"seg": "mv_agro", "company": "Doral", "project": "Agro-solar systems, connected", "month": "2025-09", "kind": "project cost", "cap": "8.7", "mwh": null, "basis": "DC", "printed": "48 ILS million", "usd": 2062.8529582125702, "usd_lo": 2062.8529582125702, "usd_hi": 2062.8529582125702, "how": "project without storage", "source": "Doral, capital-market presentation Q3 2025", "url": "https://doral-energy.com/wp-content/uploads/2025/12/%D7%A8%D7%91%D7%A2%D7%95%D7%9F-3-%D7%9C%D7%A9%D7%A0%D7%AA-2025-%D7%92%D7%A8%D7%A1%D7%94-%D7%A1%D7%95%D7%A4%D7%99%D7%AA-%D7%9E%D7%95%D7%A0%D7%92%D7%A9.pdf", "quote": "אגרו סולאר 8.7 MWp עלות הקמה 48"}, {"seg": "mv_agro", "company": "Doral", "project": "Agro-solar systems, under construction", "month": "2025-09", "kind": "project cost", "cap": "1", "mwh": null, "basis": "DC", "printed": "5 ILS million", "usd": 1869.460493380142, "usd_lo": 1869.460493380142, "usd_hi": 1869.460493380142, "how": "project without storage", "source": "Doral, capital-market presentation Q3 2025", "url": "https://doral-energy.com/wp-content/uploads/2025/12/%D7%A8%D7%91%D7%A2%D7%95%D7%9F-3-%D7%9C%D7%A9%D7%A0%D7%AA-2025-%D7%92%D7%A8%D7%A1%D7%94-%D7%A1%D7%95%D7%A4%D7%99%D7%AA-%D7%9E%D7%95%D7%A0%D7%92%D7%A9.pdf", "quote": "מערכות אגרו-סולאר 1 MWp עלות הקמה 5"}, {"seg": "hv_utility", "company": "Doral", "project": "Hadrei Shean HV, solar part (Leumi financing)", "month": "2025-06", "kind": "project cost", "cap": "100", "mwh": null, "basis": "DC", "printed": "270 ILS million", "usd": 1007.8676850628841, "usd_lo": 1007.8676850628841, "usd_hi": 1007.8676850628841, "how": "project without storage", "source": "Calcalist: Doral to receive NIS 300m from Leumi for Hadrei Shean (2025)", "url": "https://www.calcalist.co.il/market/article/pvlp6hnz1", "quote": "חלק הפרויקט שלאומי תממן מוערך ב-270 מיליון שקל ... במתח עליון בהספק של 100 מגה-וואט"}, {"seg": "hv_utility", "company": "Doral", "project": "HV ground project, guaranteed tariff", "month": "2025-09", "kind": "project cost", "cap": "99", "mwh": "382", "basis": "DC", "printed": "467 ILS million", "usd": 1131.7514560615323, "usd_lo": 1027.7953890696133, "usd_hi": 1220.3599784529126, "how": "cost minus storage", "source": "Doral, capital-market presentation Q3 2025", "url": "https://doral-energy.com/wp-content/uploads/2025/12/%D7%A8%D7%91%D7%A2%D7%95%D7%9F-3-%D7%9C%D7%A9%D7%A0%D7%AA-2025-%D7%92%D7%A8%D7%A1%D7%94-%D7%A1%D7%95%D7%A4%D7%99%D7%AA-%D7%9E%D7%95%D7%A0%D7%92%D7%A9.pdf", "quote": "פרויקט קרקעי במתח עליון 99 MWp 382 MWh סך עלויות הקמה חזויות 467"}, {"seg": "hv_utility", "company": "Shikun & Binui Energy", "project": "Ashalim PV", "month": "2026-03", "kind": "project cost", "cap": "150", "mwh": "460", "basis": "unknown", "printed": "589–619 ILS million", "usd": 1081.0281581057861, "usd_lo": 950.6462104677538, "usd_hi": 1198.3213205963618, "how": "cost minus storage; capacity basis not stated (treated as DC)", "source": "Shikun & Binui Energy, investor presentation Q1 2026", "url": "https://mayafiles.tase.co.il/rpdf/1742001-1743000/P1742093-00.pdf", "quote": "אשלים PV 150 MW 460 MWh עלות הקמה חזויה 589-619"}, {"seg": "hv_utility", "company": "Shikun & Binui Energy", "project": "Orim", "month": "2026-03", "kind": "project cost", "cap": "102", "mwh": "360", "basis": "unknown", "printed": "364–394 ILS million", "usd": 860.8658478961967, "usd_lo": 697.4705404051467, "usd_hi": 1009.1973361638311, "how": "cost minus storage; capacity basis not stated (treated as DC)", "source": "Shikun & Binui Energy, investor presentation Q1 2026", "url": "https://mayafiles.tase.co.il/rpdf/1742001-1743000/P1742093-00.pdf", "quote": "אורים 102 MW 360 MWh עלות הקמה חזויה 364-394"}, {"seg": "hv_utility", "company": "Shikun & Binui Energy", "project": "Tzalim HV", "month": "2026-03", "kind": "project cost", "cap": "147", "mwh": "633", "basis": "unknown", "printed": "534–564 ILS million", "usd": 717.0548541559752, "usd_lo": 549.9890609729578, "usd_hi": 865.7417631368188, "how": "cost minus storage; capacity basis not stated (treated as DC)", "source": "Shikun & Binui Energy, investor presentation Q1 2026", "url": "https://mayafiles.tase.co.il/rpdf/1742001-1743000/P1742093-00.pdf", "quote": "צאלים – מתח עליון 147 MW 633 MWh עלות הקמה חזויה 534-564"}, {"seg": "hv_utility", "company": null, "project": "Ashalim PV", "month": "2026-07", "kind": "cost db", "cap": "30", "mwh": null, "basis": "unknown", "printed": "280 ILS million", "usd": 4002.599090318389, "usd_lo": 4002.599090318389, "usd_hi": 4002.599090318389, "how": "project without storage (cost database); capacity basis not stated (treated as DC)", "source": "https://he.wikipedia.org/wiki/%D7%AA%D7%97%D7%A0%D7%95%D7%AA_%D7%94%D7%9B%D7%95%D7%97_%D7%91%D7%90%D7%A9%D7%9C%D7%99%D7%9D", "url": "https://he.wikipedia.org/wiki/%D7%AA%D7%97%D7%A0%D7%95%D7%AA_%D7%94%D7%9B%D7%95%D7%97_%D7%91%D7%90%D7%A9%D7%9C%D7%99%D7%9D", "quote": "אורה קורן, תחנת הכוח הסולארית באשלים תיחנך היום בהשקעה של 280 מיליון שקל"}, {"seg": "hv_utility", "company": "Energix", "project": "Israel Photovoltaic", "month": "2026-12", "kind": "project cost", "cap": "417", "mwh": null, "basis": "DC", "printed": "1507 ILS million", "usd": 1442.235313821084, "usd_lo": 1442.235313821084, "usd_hi": 1442.235313821084, "how": "project without storage", "source": "https://energix-group.com/wp-content/uploads/2026/11/P1782464-00.pdf", "url": "https://energix-group.com/wp-content/uploads/2026/11/P1782464-00.pdf", "quote": "Israel (1, 7) Photovoltaic 417MWp 1,507 - 1,507"}, {"seg": "hv_utility", "company": "Energix", "project": "Israel Photovoltaic including storage capabilities", "month": "2026-12", "kind": "project cost", "cap": "111", "mwh": "411", "basis": "unknown", "printed": "690 ILS million", "usd": 1788.8945571514828, "usd_lo": 1686.5134512870509, "usd_hi": 1876.1606376597797, "how": "cost minus storage; capacity basis not stated (treated as DC)", "source": "https://energix-group.com/wp-content/uploads/2026/11/P1782464-00.pdf", "url": "https://energix-group.com/wp-content/uploads/2026/11/P1782464-00.pdf", "quote": "Israel Photovoltaic including storage capabilities 111MWp including 411MWh storage 690 - 690"}, {"seg": "hv_utility", "company": "Energix", "project": "PV projects including storage under construction in Israel", "month": "2026-12", "kind": "project cost", "cap": "17", "mwh": "80", "basis": "DC", "printed": "55–70 ILS million", "usd": 587.8865397276262, "usd_lo": 281.70285765879646, "usd_hi": 874.8600564662032, "how": "cost minus storage", "source": "https://energix-group.com/wp-content/uploads/2026/11/P1782464-00.pdf", "url": "https://energix-group.com/wp-content/uploads/2026/11/P1782464-00.pdf", "quote": "PV projects including storage under construction in Israel Photovoltaic including storage capabilities 17MWp including 80MWh storage - 55-70"}], "excluded": [{"seg": "Commercial (MV)", "company": "Doral", "project": "Tariff / behind-the-meter PV+storage, connected", "reason": "behind-the-meter storage cost unknown (no anchor)", "source": "Doral, capital-market presentation Q3 2025", "url": "https://doral-energy.com/wp-content/uploads/2025/12/%D7%A8%D7%91%D7%A2%D7%95%D7%9F-3-%D7%9C%D7%A9%D7%A0%D7%AA-2025-%D7%92%D7%A8%D7%A1%D7%94-%D7%A1%D7%95%D7%A4%D7%99%D7%AA-%D7%9E%D7%95%D7%A0%D7%92%D7%A9.pdf"}, {"seg": "MV ≤16 MW", "company": null, "project": "Meitar A", "reason": "outside the plausible range 0.5-12.0 NIS per W (16.67)", "source": "https://he.wikipedia.org/wiki/%D7%A2%D7%A8%D7%91%D7%94_%D7%A4%D7%90%D7%95%D7%95%D7%A8_%D7%A7%D7%95%D7%9E%D7%A4%D7%A0%D7%99", "url": "https://he.wikipedia.org/wiki/%D7%A2%D7%A8%D7%91%D7%94_%D7%A4%D7%90%D7%95%D7%95%D7%A8_%D7%A7%D7%95%D7%9E%D7%A4%D7%A0%D7%99"}, {"seg": "MV ≤16 MW", "company": "Energix", "project": "PV incl. storage under construction", "reason": "storage-dominated small sites: PV share not separable (implausible residual)", "source": "Energix, Q3 2026 report", "url": "https://energix-group.com/wp-content/uploads/2026/11/P1782464-00.pdf"}, {"seg": "MV agrivoltaic", "company": "Shikun & Binui Energy", "project": "Agro MV (advanced development)", "reason": "storage-dominated (6.6 MWh per MW)", "source": "Shikun & Binui Energy, investor presentation Q1 2026", "url": "https://mayafiles.tase.co.il/rpdf/1742001-1743000/P1742093-00.pdf"}], "refs": [{"text": "Israel cost index (this database, prices.py, price_index_v1): observations from company filings, installer prices, storage projects and the cost database, each with link and quote (Appendix A).", "url": null}, {"text": "Project setting given by the user (2 Dec 2026).", "url": null}, {"text": "National Laboratory of the Rockies (NLR, formerly NREL) (2025). Annual Technology Baseline 2025, utility-scale PV: R&D cost drivers case CAPEX changes per year 2024-2030 -1.9% / -4.4% / -8.4% and 2030-2040 -0.4% / -3.2% / -2.3% (Conservative / Moderate / Advanced); Expanded case +2.0% / -3.8% / -10.8% and -0.3% / -2.0% / -2.1%; blended module efficiency 24/24/25% (2030) and 25/26/28% (2040); FOM: system-related in proportion to CAPEX, property-related inversely to module efficiency, administration constant; ILR 1.32.", "url": "https://atb.nlr.gov/electricity/2025/utility-scale_pv"}, {"text": "PV Tech (2026). ITRPV 2026: module prices about US$0.09/Wp at end 2025; TOPCon module efficiency 23.5%.", "url": "https://www.pv-tech.org/itrpv-2026-solar-industry-maintains-historic-learning-curve-despite-market-turbulence/"}, {"text": "InfoLink Consulting (2026-11-11). PV spot prices: TOPCon module average outside China US$0.114/W.", "url": "https://www.infolink-group.com/energy-article/pv-spot-price-20261111"}, {"text": "pv magazine (2026-01-23). China TOPCon module prices climb over 30% since mid-December (OPIS).", "url": "https://www.pv-magazine.com/2026/01/23/china-topcon-module-prices-climb-over-30-since-mid-december/"}, {"text": "Fraunhofer ISE (2026). Photovoltaics Report, updated 14 July 2026: module prices fall about 26.7% per doubling of cumulative production.", "url": "https://www.ise.fraunhofer.de/en/publications/studies/photovoltaics-report.html"}, {"text": "Way, R., Ives, M.C., Mealy, P., Farmer, J.D. (2022). Empirically grounded technology forecasts and the energy transition. Joule 6, 2057-2082. doi:10.1016/j.joule.2022.08.009", "url": "https://doi.org/10.1016/j.joule.2022.08.009"}, {"text": "pv magazine (2026-06-25). ITRPV: module price learning rate about 26% (1976-2025).", "url": "https://www.pv-magazine.com/2026/06/25/itrpv-global-solar-module-shipments-reached-approximately-706-gw-in-2025/"}, {"text": "Navigant Consulting for NREL (2006). A review of PV inverter technology cost and performance projections: inverter prices fell about 10% per doubling of cumulative production.", "url": "https://www.nrel.gov/docs/fy06osti/38771.pdf"}, {"text": "Elshurafa, A.M., Albardi, S.R., Bigerna, S., Bollino, C.A. (2018). Estimating the learning curve of solar PV balance-of-system for over 20 countries: implications and policy recommendations. Journal of Cleaner Production (2018); KAPSARC: global BOS learning curve 89%, i.e. 11% per doubling.", "url": "https://www.kapsarc.org/?p=22902"}, {"text": "SolarPower Europe (2026). Global Solar Market Outlook 2026-2030: 664 GW installed in 2025; medium scenario 612 GW in 2026, about 864 GW in 2030 and 6.6 TW cumulative; high scenario 7.6 TW in 2030.", "url": "https://www.solarpowereurope.org/press-releases/new-report-global-solar-market-hits-new-record-of-664-gw-installation-in-2025-as-global-solar-fleet-passes-3-tw"}, {"text": "pv magazine USA (2025). IEA warns global solar growth may plateau through 2035 (World Energy Outlook 2025: additions average 540 GW a year to 2035).", "url": "https://pv-magazine-usa.com/?p=19307"}, {"text": "IEA PVPS (2025). Trends in Photovoltaic Applications 2025, fact sheet: 2,261 GWdc cumulative at end 2024.", "url": "https://iea-pvps.org/wp-content/uploads/2025/12/Trends-2025-FS.pdf"}, {"text": "Seel, J., Mulvaney Kemp, J. et al. (2026). U.S. Utility-Scale Solar, 2026 Edition. LBNL. Median O&M about $11/kWac-yr in 2025; CapEx $1.31/Wdc.", "url": "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf"}, {"text": "NREL (2024). Annual Technology Baseline 2024, utility-scale PV-plus-battery: PV component ILR 1.34.", "url": "https://atb.nrel.gov/electricity/2024/utility-scale_pv-plus-battery"}, {"text": "N12/Bizportal: גג סולארי בישראל - כמה עולה (2026)", "url": "https://www.mako.co.il/news-money/2026_q3/Article-b3fc21b28d73f91026.htm"}, {"text": "solar-portal: מימון מערכת סולארית 2026", "url": "https://solar-portal.co.il/%D7%91%D7%9C%D7%95%D7%92/%D7%9E%D7%99%D7%9E%D7%95%D7%9F-%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA-%D7%A1%D7%95%D7%9C%D7%90%D7%A8%D7%99%D7%AA/"}, {"text": "Doral, capital-market presentation Q3 2025", "url": "https://doral-energy.com/wp-content/uploads/2025/12/%D7%A8%D7%91%D7%A2%D7%95%D7%9F-3-%D7%9C%D7%A9%D7%A0%D7%AA-2025-%D7%92%D7%A8%D7%A1%D7%94-%D7%A1%D7%95%D7%A4%D7%99%D7%AA-%D7%9E%D7%95%D7%A0%D7%92%D7%A9.pdf"}, {"text": "Nofar Energy, Q3 2025 report", "url": "https://media.getmood.io/warehouse/dynamic/697904.pdf"}, {"text": "dalkal-solar: מערכת סולארית למפעלים (2026)", "url": "https://dalkal-solar.co.il/%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA-%D7%A1%D7%95%D7%9C%D7%90%D7%A8%D7%99%D7%99%D7%9D-%D7%9C%D7%9E%D7%A4%D7%A2%D7%9C%D7%99%D7%9D/"}, {"text": "energycenter: סולאר מסחרי מחיר 2026", "url": "https://energycenter.co.il/services/solar-commercial"}, {"text": "ECOTECH: מערכות סולאריות מסחריות (Aug 2026)", "url": "https://ecot.co.il/commercial-solar"}, {"text": "Meshek Energy, capital-market presentation Jan 2025", "url": "https://mayafiles.tase.co.il/rpdf/1641001-1642000/P1641461-00.pdf"}, {"text": "Shikun & Binui Energy, investor presentation Q1 2026", "url": "https://mayafiles.tase.co.il/rpdf/1742001-1743000/P1742093-00.pdf"}, {"text": "https://he.wikipedia.org/wiki/%D7%A2%D7%A8%D7%91%D7%94_%D7%A4%D7%90%D7%95%D7%95%D7%A8_%D7%A7%D7%95%D7%9E%D7%A4%D7%A0%D7%99", "url": "https://he.wikipedia.org/wiki/%D7%A2%D7%A8%D7%91%D7%94_%D7%A4%D7%90%D7%95%D7%95%D7%A8_%D7%A7%D7%95%D7%9E%D7%A4%D7%A0%D7%99"}, {"text": "Energix, Q3 2026 report", "url": "https://energix-group.com/wp-content/uploads/2026/11/P1782464-00.pdf"}, {"text": "Calcalist: Doral to receive NIS 300m from Leumi for Hadrei Shean (2025)", "url": "https://www.calcalist.co.il/market/article/pvlp6hnz1"}, {"text": "https://he.wikipedia.org/wiki/%D7%AA%D7%97%D7%A0%D7%95%D7%AA_%D7%94%D7%9B%D7%95%D7%97_%D7%91%D7%90%D7%A9%D7%9C%D7%99%D7%9D", "url": "https://he.wikipedia.org/wiki/%D7%AA%D7%97%D7%A0%D7%95%D7%AA_%D7%94%D7%9B%D7%95%D7%97_%D7%91%D7%90%D7%A9%D7%9C%D7%99%D7%9D"}, {"text": "Energix, 2025 annual report (summary translation)", "url": "https://energix-group.com/wp-content/uploads/2026/03/Translation-Summary-of-2025-Annual-Report-final-clean-9.3-2110_-%D7%9E%D7%95%D7%A0%D7%92%D7%A9-1.pdf"}, {"text": "IRENA (2025). Renewable Power Generation Costs in 2024, Table S1 (2024 USD/kW): solar PV 5,283 (2010) and 691 (2024); onshore wind 2,324 and 1,041; CSP 10,703 and 3,677; bioenergy 3,082 and 3,242; battery storage 2,571 and 192 USD/kWh.", "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2025/Jul/IRENA_TEC_RPGC_in_2024_Summary_2025.pdf"}, {"text": "U.S. EIA, Electric Generator Construction Costs (Form EIA-860), capacity-weighted average costs of generators built each year, nominal $/kW: combined cycle $614 (2015), $858 (2018), $948 (2019), $1,155 (2020), $722 (2022), $898 (2023); combustion turbine $779 (2015), $1,006 (2022), $562 (2023); onshore wind $1,661 (2015), $1,428 (2021), $1,738 (2023); solar PV (AC) $1,655 (2020), $1,617 (2023).", "url": "https://www.eia.gov/electricity/generatorcosts"}], "files": {"xlsx": "israel_PV_cost_report.xlsx", "docx": "israel_PV_cost_report.docx"}, "history": {"israel": {"hv_utility": [[2025.375, 1007.8676850628841, 1007.8676850628841, 1007.8676850628841, "2025Q2", 1], [2025.625, 1007.8676850628841, 1007.8676850628841, 1007.8676850628841, "2025Q3", 1], [2025.875, 1007.8676850628841, 1007.8676850628841, 1007.8676850628841, "2025Q4", 1], [2026.125, 1007.8676850628841, 727.5078504419715, 1220.3599784529126, "2026Q1", 5], [2026.375, 1007.8676850628841, 727.5078504419715, 1220.3599784529126, "2026Q2", 5], [2026.625, 1007.8676850628841, 697.4705404051467, 4002.599090318389, "2026Q3", 6], [2026.875, 1081.0281581057861, 549.9890609729578, 1876.1606376597797, "2026Q4", 9]], "commercial_rooftop": [[2025.625, 1040.521421896854, 1040.521421896854, 1040.521421896854, "2025Q3", 1], [2025.875, 1040.521421896854, 1040.521421896854, 1040.521421896854, "2025Q4", 1], [2026.125, 1040.521421896854, 1040.521421896854, 1040.521421896854, "2026Q1", 1], [2026.375, 1040.521421896854, 912.0305115662052, 1450.9576320371445, "2026Q2", 2], [2026.625, 1040.521421896854, 907.1824861298546, 1450.9576320371445, "2026Q3", 5], [2026.875, 1040.521421896854, 907.1824861298546, 1450.9576320371445, "2026Q4", 5]], "mv_agro": [[2025.625, 1869.460493380142, 1869.460493380142, 2062.8529582125702, "2025Q3", 2], [2025.875, 1869.460493380142, 1869.460493380142, 2062.8529582125702, "2025Q4", 2], [2026.125, 1869.460493380142, 1869.460493380142, 2062.8529582125702, "2026Q1", 2], [2026.375, 1869.460493380142, 1869.460493380142, 2062.8529582125702, "2026Q2", 2], [2026.625, 1869.460493380142, 1869.460493380142, 2062.8529582125702, "2026Q3", 2], [2026.875, 1869.460493380142, 1869.460493380142, 2062.8529582125702, "2026Q4", 2]], "mv_ground": [[2026.125, 1106.1309704828636, 479.8748360558757, 1643.1774196735955, "2026Q1", 11], [2026.375, 1106.1309704828636, 479.8748360558757, 1643.1774196735955, "2026Q2", 11], [2026.625, 1106.1309704828636, 479.8748360558757, 1643.1774196735955, "2026Q3", 11], [2026.875, 1160.511206935711, 479.8748360558757, 1643.1774196735955, "2026Q4", 11]], "residential_lv": [[2026.625, 1852.7800269905533, 1454.790823211876, 2286.0998650472334, "2026Q3", 2], [2026.875, 1852.7800269905533, 1454.790823211876, 2286.0998650472334, "2026Q4", 2]]}, "global": [{"name": "Global average, utility-scale (IRENA)", "ref": "IRENA25", "unit": "US$/kW", "dollar": 2024, "points": [[2010, 5283, 1.05, 5547.150000000001], [2024, 691, 1.05, 725.5500000000001]], "ref_text": "IRENA (2025). Renewable Power Generation Costs in 2024, Table S1 (2024 USD/kW): solar PV 5,283 (2010) and 691 (2024); onshore wind 2,324 and 1,041; CSP 10,703 and 3,677; bioenergy 3,082 and 3,242; battery storage 2,571 and 192 USD/kWh.", "ref_url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2025/Jul/IRENA_TEC_RPGC_in_2024_Summary_2025.pdf"}, {"name": "U.S. built plants, AC (EIA)", "ref": "EIA_CC", "unit": "US$/kWac", "dollar": "nominal", "points": [[2020, 1655, 1.28, 2118.4], [2023, 1617, 1.09, 1762.5300000000002]], "ref_text": "U.S. EIA, Electric Generator Construction Costs (Form EIA-860), capacity-weighted average costs of generators built each year, nominal $/kW: combined cycle $614 (2015), $858 (2018), $948 (2019), $1,155 (2020), $722 (2022), $898 (2023); combustion turbine $779 (2015), $1,006 (2022), $562 (2023); onshore wind $1,661 (2015), $1,428 (2021), $1,738 (2023); solar PV (AC) $1,655 (2020), $1,617 (2023).", "ref_url": "https://www.eia.gov/electricity/generatorcosts"}], "global_by_seg": {"residential_lv": [], "commercial_rooftop": [], "mv_ground": [], "mv_agro": [], "hv_utility": []}}};
+const COL = ["var(--s0)","var(--s1)","var(--s2)","var(--s3)","var(--s4)"];
+const HEX = ["#c0392b","#e08e0b","#2e86c1","#27ae60","#1f4e79"];
+const S = {segs: new Set(D.segments.filter(s=>s.base_dc).map(s=>s.seg)), scen: 1, meth: "A", basis: "AC", cur: "USD", hist: "on",
+           bd: (D.segments.find(s=>s.seg==="hv_utility")||D.segments[0]).seg, obs: "all"};
+const P0 = JSON.parse(JSON.stringify({segments: D.segments, params: D.params}));
+let SEG = JSON.parse(JSON.stringify(D.segments)), PAR = JSON.parse(JSON.stringify(D.params));
+const Y = D.years, i0 = 0;
+const fmt = (v, d=0) => v==null||isNaN(v) ? "–" : v.toLocaleString("en-US",{maximumFractionDigits:d,minimumFractionDigits:d});
+const segIdx = seg => D.segments.findIndex(s=>s.seg===seg);
+const unitLabel = () => (S.cur==="USD"?"US$":"NIS")+"/kW"+(S.basis==="AC"?"ac":"p DC");
+const k0 = s => s.ilr / s.ilr0;              // observations are stored at the published ILR
+function conv(usdAC, s){ let v = S.basis==="AC" ? usdAC : usdAC / s.ilr; return S.cur==="USD" ? v : v*D.fx; }
+// NIS per kW (×fx); shown per kW so numbers stay comparable
+function drivers(k){
+  const p = PAR[k], dr = D.drivers[k], Q0 = dr.Q[0], e0 = dr.eta[0];
+  const area = e => 1 - p.area_share + p.area_share*p.eff_2025/e;
+  const w = (q,lr) => Math.pow(q/Q0, Math.log2(1-lr));
+  return Y.map((t,i)=>{const q=dr.Q[i], e=dr.eta[i];
+    return {M: p.module_price_2026*1000*w(q,p.lr_module), Winv: w(q,p.lr_inverter),
+      Wrest:(p.w_bos*w(q,p.lr_bos)+(1-p.w_bos)*w(q,p.lr_soft))*area(e)/area(e0),
+      B: Math.pow(1+p.atb_r1, Math.min(t,2030)-2025)*Math.pow(1+p.atb_r2, Math.max(t-2030,0))/(1+p.atb_r1), eta:e};});
+}
+function project(s, k){
+  const d = drivers(k), rest0 = s.base_dc - d[0].M - s.inv;
+  const A = d.map(x=> x.M + s.inv*x.Winv + rest0*x.Wrest);
+  const parts = d.map(x=>({module:x.M, inverter:s.inv*x.Winv, rest:rest0*x.Wrest}));
+  const B = d.map(x=> s.base_dc*x.B);
+  const acA = A.map(v=>v*s.ilr), acB = B.map(v=>v*s.ilr);
+  const opex = A.map((v,i)=> s.om*v/A[0] + D.insurance*acA[i] + s.land*d[0].eta/d[i].eta + s.admin);
+  return {A, B, acA, acB, parts, opex};
+}
+// ------------------------------------------------------------- SVG chart helper
+function svgChart(el, o){
+  const W=o.w||1100, H=o.h||380, m={l:64,r:20,t:14,b:o.xcat?70:36};
+  const iw=W-m.l-m.r, ih=H-m.t-m.b;
+  const xs = o.xcat ? (i=> m.l + iw*(i+0.5)/o.xcat.length) : (v=> m.l + iw*(v-o.x0)/(o.x1-o.x0));
+  const ys = v=> m.t + ih*(1-(v-o.y0)/(o.y1-o.y0));
+  let g = `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg" font-size="12" font-family="system-ui,sans-serif">`;
+  const ticks = niceTicks(o.y0,o.y1,6);
+  ticks.forEach(v=>{g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${ys(v)}" y2="${ys(v)}" stroke="#e7ecf1"/><text x="${m.l-8}" y="${ys(v)+4}" text-anchor="end" fill="#5d6b7a">${fmt(v)}</text>`;});
+  if(o.xcat) o.xcat.forEach((c,i)=>{if(W<700 && o.xcat.length>8 && i%2) return; g+=`<text x="${xs(i)}" y="${H-m.b+18}" text-anchor="middle" fill="#1d2733">${c.split("|")[0]}</text><text x="${xs(i)}" y="${H-m.b+34}" text-anchor="middle" fill="#5d6b7a" font-size="11">${c.split("|")[1]||""}</text>`;});
+  else for(let t=o.x0;t<=o.x1;t+=((W<700||o.x1-o.x0>15)?2:1)) g+=`<text x="${xs(t)}" y="${H-m.b+18}" text-anchor="middle" fill="#5d6b7a">${t}</text>`;
+  g+=`<text transform="translate(14,${m.t+ih/2}) rotate(-90)" text-anchor="middle" fill="#5d6b7a">${o.ylab||""}</text>`;
+  g += o.body(xs,ys,m,iw,ih) + `<rect id="hit" x="${m.l}" y="${m.t}" width="${iw}" height="${ih}" fill="transparent"/></svg>`;
+  el.innerHTML = g + `<div class="tip"></div>`;
+  return {xs,ys,m,iw,ih,W,H,svg:el.querySelector("svg"),tip:el.querySelector(".tip")};
+}
+function niceTicks(a,b,n){const span=b-a, step0=span/n, mag=Math.pow(10,Math.floor(Math.log10(step0))), r=step0/mag;
+  const step=(r<1.5?1:r<3?2:r<7?5:10)*mag; const out=[]; for(let v=Math.ceil(a/step)*step; v<=b+1e-9; v+=step) out.push(v); return out;}
+function showTip(c, evt, html){const r=c.svg.getBoundingClientRect(), box=c.svg.parentNode.getBoundingClientRect();
+  c.tip.innerHTML=html; c.tip.style.display="block"; let x=evt.clientX-box.left+14, y=evt.clientY-box.top+10;
+  if(x+c.tip.offsetWidth>box.width) x=evt.clientX-box.left-c.tip.offsetWidth-14; c.tip.style.left=x+"px"; c.tip.style.top=y+"px";}
+// ------------------------------------------------------------- renderers
+function renderIndex(){
+  const segs = SEG.filter(s=>s.base_dc && S.segs.has(s.seg));
+  const vals=[]; segs.forEach(s=>{D.obs.filter(o=>o.seg===s.seg).forEach(o=>vals.push(conv(o.usd*k0(s),s))); vals.push(conv(s.hi*k0(s),s));});
+  const y1=Math.max(...vals,1)*1.08;
+  const el=document.getElementById("c_index");
+  const pts=[];
+  const c=svgChart(el,{h:360,xcat:segs.map(s=>s.short+"|ILR "+s.ilr.toFixed(2)+" · n="+s.n),y0:0,y1,ylab:unitLabel(),body:(xs,ys)=>{
+    let g=""; segs.forEach((s,i)=>{const col=HEX[segIdx(s.seg)], x=xs(i);
+      const hi=conv(s.hi*k0(s),s), lo=conv(s.lo*k0(s),s), ix=conv(s.base_dc*s.ilr,s);
+      g+=`<rect x="${x-9}" y="${ys(hi)}" width="18" height="${ys(lo)-ys(hi)}" fill="${col}" opacity=".16" rx="3"/>`;
+      const ob=D.obs.filter(o=>o.seg===s.seg);
+      ob.forEach((o,j)=>{const xx=x+18+j*Math.min(11,110/Math.max(ob.length,1)), yy=ys(conv(o.usd*k0(s),s));
+        pts.push({x:xx,y:yy,o,s}); g+=`<circle cx="${xx}" cy="${yy}" r="5" fill="${col}" fill-opacity=".55" stroke="${col}"/>`;});
+      const yi=ys(ix); g+=`<path d="M${x-9},${yi} L${x},${yi-9} L${x+9},${yi} L${x},${yi+9}Z" fill="${col}" stroke="#fff" stroke-width="1.5"/>`;
+      g+=`<text x="${x-14}" y="${yi+4}" text-anchor="end" font-weight="700" fill="${col}">${fmt(ix)}</text>`;});
+    return g;}});
+  c.svg.querySelector("#hit").remove();
+  c.svg.addEventListener("mousemove",e=>{const r=c.svg.getBoundingClientRect(), sx=(e.clientX-r.left)*c.W/r.width, sy=(e.clientY-r.top)*c.H/r.height;
+    let best=null,bd=144; pts.forEach(p=>{const d=(p.x-sx)**2+(p.y-sy)**2; if(d<bd){bd=d;best=p;}});
+    if(!best){c.tip.style.display="none"; c.svg.style.cursor="default"; return;}
+    c.svg.style.cursor="pointer"; const o=best.o;
+    showTip(c,e,`<b>${o.company||"Market price"}</b> · ${o.project||""}<br>${o.month} · ${o.kind}${o.cap?" · "+o.cap+" MW":""}${o.mwh?" · "+o.mwh+" MWh":""}<br>`+
+      `<b>${fmt(conv(o.usd*k0(best.s),best.s))} ${unitLabel()}</b> (${o.how})<br><span style="opacity:.75">${o.source||""}</span>`);
+    c.clicked=o.url;});
+  c.svg.addEventListener("mouseleave",()=>c.tip.style.display="none");
+  c.svg.addEventListener("click",()=>{if(c.clicked && c.tip.style.display==="block") window.open(c.clicked,"_blank");});
+}
+const HGREY=["#6c757d","#adb5bd","#495057"];
+function lineChart(id, series, band, ylab, legendId, dec=0, hist=null){
+  hist = hist || [];
+  const all=[]; series.forEach(s=>all.push(...s.v)); band.forEach(b=>{all.push(...b.lo,...b.hi)}); hist.forEach(h=>h.pts.forEach(p=>{all.push(p[1]); if(p[3]!=null) all.push(p[3]);}));
+  const y1=Math.max(...all)*1.08, y0=Math.min(0, Math.min(...all));
+  const x0=Math.min(Y[0], ...hist.flatMap(h=>h.pts.map(p=>Math.floor(p[0])))), x1=Y[Y.length-1];
+  const el=document.getElementById(id);
+  const c=svgChart(el,{w:id==="c_capex"?1100:560,h:id==="c_capex"?400:330,x0,x1,y0,y1,ylab,body:(xs,ys)=>{
+    let g="";
+    if(x0<Y[0]) g+=`<rect x="${xs(x0)}" y="14" width="${xs(Y[0])-xs(x0)}" height="${(id==="c_capex"?400:330)-50}" fill="#f3f5f8"/>`+
+      `<text x="${xs(Y[0])-6}" y="28" text-anchor="end" fill="#8a96a3" font-size="11">history</text><text x="${xs(Y[0])+6}" y="28" fill="#8a96a3" font-size="11">projection</text>`;
+    band.forEach(b=>{g+=`<path d="M${Y.map((t,i)=>xs(t)+","+ys(b.hi[i])).join(" L")} L${Y.map((t,i)=>xs(t)+","+ys(b.lo[i])).reverse().join(" L")}Z" fill="${b.col}" opacity=".1"/>`;});
+    hist.forEach(h=>{ if(h.israel && h.pts.length>1) g+=`<path d="M${h.pts.map(p=>xs(p[0])+","+ys(p[1])).join(" L")}" fill="none" stroke="${h.col}" stroke-width="1.6"/>`;
+      h.pts.forEach(p=>{ if(p[3]!=null) g+=`<line x1="${xs(p[0])}" x2="${xs(p[0])}" y1="${ys(p[2])}" y2="${ys(p[3])}" stroke="${h.col}" opacity=".35" stroke-width="3"/>`;
+        g+= h.israel ? `<circle cx="${xs(p[0])}" cy="${ys(p[1])}" r="3.5" fill="${h.col}"/>` : `<rect x="${xs(p[0])-4}" y="${ys(p[1])-4}" width="8" height="8" fill="#fff" stroke="${h.col}" stroke-width="1.8" transform="rotate(45 ${xs(p[0])} ${ys(p[1])})"/>`;});});
+    series.forEach(s=>{g+=`<path d="M${Y.map((t,i)=>xs(t)+","+ys(s.v[i])).join(" L")}" fill="none" stroke="${s.col}" stroke-width="${s.dash?1.6:2.6}" ${s.dash?'stroke-dasharray="6 4"':""}/>`;});
+    return g+`<line id="cross" y1="14" y2="344" stroke="#9aa7b4" stroke-dasharray="3 3" style="display:none"/>`;}});
+  const cross=c.svg.querySelector("#cross"); cross.setAttribute("y2", c.m.t+c.ih);
+  c.svg.addEventListener("mousemove",e=>{const r=c.svg.getBoundingClientRect(), sx=(e.clientX-r.left)*c.W/r.width;
+    const xv=x0+(sx-c.m.l)/c.iw*(x1-x0); if(xv<x0-0.5||xv>x1+0.5) return; const t=Math.round(xv);
+    cross.setAttribute("x1",c.xs(Math.min(Math.max(xv,x0),x1))); cross.setAttribute("x2",c.xs(Math.min(Math.max(xv,x0),x1))); cross.style.display="block";
+    let lines=[], hdr=t;
+    if(t>=Y[0]) {const i=t-Y[0]; lines=series.map(s=>`<span style="color:${s.col}">■</span> ${s.name}: <b>${fmt(s.v[i],dec)}</b>`);}
+    hist.forEach(h=>{let best=null; h.pts.forEach(p=>{const d=Math.abs(p[0]-xv); if(d<=0.6&&(!best||d<Math.abs(best[0]-xv))) best=p;});
+      if(best && t<Y[0]) hdr=Math.round(best[0]);
+      if(best) lines.push(`<span style="color:${h.col}">${h.israel?"●":"◆"}</span> ${h.name}${best[4]?" "+best[4]:""}: <b>${fmt(best[1],dec)}</b>${best[5]?` <span style="opacity:.7">(${best[5]})</span>`:""}`);});
+    showTip(c,e,`<b>${hdr}</b><br>`+(lines.join("<br>")||"<span style='opacity:.7'>no data this year</span>"));});
+  c.svg.addEventListener("mouseleave",()=>{c.tip.style.display="none"; cross.style.display="none";});
+  document.getElementById(legendId).innerHTML = series.filter(s=>!s.dash).map(s=>`<span><i style="background:${s.col}"></i>${s.name.replace(/ \(A\)$/,"")}</span>`).join("")
+    + (series.some(s=>s.dash)?`<span><i style="background:repeating-linear-gradient(90deg,#888 0 5px,transparent 5px 8px)"></i>Method B (NLR ATB)</span>`:"")
+    + (band.length?`<span><i style="background:#9aa7b4;height:10px;opacity:.4"></i>Advanced–Conservative</span>`:"")
+    + hist.map(h=>`<span><b style="color:${h.col}">${h.israel?"●":"◆"}</b> ${h.name}</span>`).join("");
+}
+function histSeries(){
+  if(!S.hist || !D.history) return [];
+  const out=[];
+  SEG.filter(s=>s.base_dc && S.segs.has(s.seg)).forEach(s=>{const h=(D.history.israel||{})[s.seg]; if(h&&h.length)
+    out.push({name:"Israel index, "+s.short, col:HEX[segIdx(s.seg)], israel:true,
+      pts:h.map(p=>[p[0], conv(p[1]*k0(s),s), conv(p[2]*k0(s),s), conv(p[3]*k0(s),s), p[4], "n="+p[5]])});});
+  if(S.basis==="AC") (D.history.global||[]).forEach((g,i)=>out.push({name:g.name, col:HGREY[i%3], israel:false,
+      pts:g.points.map(p=>[p[0], S.cur==="USD"?p[3]:p[3]*D.fx, null, null, "", p[1].toLocaleString()+" "+(g.dollar==="nominal"?"nominal $":g.dollar+" $")])}));
+  return out;
+}
+function renderCapex(){
+  const ser=[], band=[];
+  SEG.filter(s=>s.base_dc && S.segs.has(s.seg)).forEach(s=>{const col=HEX[segIdx(s.seg)], p=project(s,S.scen);
+    const pick = pr => (S.meth==="B"?pr.acB:pr.acA).map(v=>conv(v,s));
+    ser.push({name:s.short+(S.meth==="both"?" (A)":""), v:pick(p), col});
+    if(S.meth==="both") ser.push({name:s.short+" (B)", v:p.acB.map(v=>conv(v,s)), col, dash:true});
+    const lo=project(s,2), hi=project(s,0); band.push({lo:pick(lo), hi:pick(hi), col});});
+  lineChart("c_capex", ser, band, "CAPEX, "+unitLabel(), "lg_capex", 0, histSeries());
+  document.getElementById("histnote").style.display = S.hist ? "block" : "none";
+}
+function renderOpex(){
+  const ser=[], band=[];
+  SEG.filter(s=>s.base_dc && S.segs.has(s.seg)).forEach(s=>{const col=HEX[segIdx(s.seg)];
+    const f = v => S.cur==="USD"?v:v*D.fx;
+    ser.push({name:s.short, v:project(s,S.scen).opex.map(f), col}); band.push({lo:project(s,2).opex.map(f), hi:project(s,0).opex.map(f), col});});
+  lineChart("c_opex", ser, band, "OPEX, "+(S.cur==="USD"?"US$":"NIS")+"/kWac-yr", "lg_opex", 1);
+}
+function renderBuild(){
+  const s=SEG.find(x=>x.seg===S.bd); if(!s||!s.base_dc) return;
+  const p=project(s,S.scen), k = S.basis==="AC"? s.ilr:1, f = v => (S.cur==="USD"?v:v*D.fx)*k;
+  const parts=[["module","Module","#f2b600"],["inverter","Inverter","#8e44ad"],["rest","Structures, electrical, labour, EPC, development, grid","#2e86c1"]];
+  const tot=p.parts.map(x=>f(x.module+x.inverter+x.rest)); const y1=Math.max(...tot)*1.08;
+  const el=document.getElementById("c_build");
+  const c=svgChart(el,{w:560,h:330,xcat:Y.map(String),y0:0,y1,ylab:unitLabel(),body:(xs,ys)=>{let g="";
+    Y.forEach((t,i)=>{let acc=0; parts.forEach(([key,,col])=>{const v=f(p.parts[i][key]); g+=`<rect x="${xs(i)-12}" y="${ys(acc+v)}" width="24" height="${ys(acc)-ys(acc+v)}" fill="${col}"/>`; acc+=v;});});
+    return g;}});
+  c.svg.addEventListener("mousemove",e=>{const r=c.svg.getBoundingClientRect(), sx=(e.clientX-r.left)*c.W/r.width;
+    const i=Math.floor((sx-c.m.l)/c.iw*Y.length); if(i<0||i>=Y.length) return;
+    showTip(c,e,`<b>${Y[i]}</b> · ${s.short}<br>`+parts.map(([key,name,col])=>`<span style="color:${col}">■</span> ${name}: <b>${fmt(f(p.parts[i][key]))}</b>`).join("<br>")+`<br>Total: <b>${fmt(tot[i])}</b> ${unitLabel()}`);});
+  c.svg.addEventListener("mouseleave",()=>c.tip.style.display="none");
+  document.getElementById("lg_build").innerHTML=parts.map(([,n,col])=>`<span><i style="background:${col};height:10px"></i>${n}</span>`).join("");
+}
+function renderKpis(){
+  const end=Y.length-1;
+  document.getElementById("kpis").innerHTML = SEG.filter(s=>s.base_dc && S.segs.has(s.seg)).map(s=>{const p=project(s,S.scen);
+    const a=conv((S.meth==="B"?p.acB:p.acA)[0],s), b=conv((S.meth==="B"?p.acB:p.acA)[end],s);
+    return `<div class="kpi" style="border-top:3px solid ${HEX[segIdx(s.seg)]}"><div class="t">${s.label}</div>
+      <div class="v">${fmt(a)} <span class="small muted">→ ${fmt(b)}</span></div>
+      <div class="d">${unitLabel()} · ${Y[0]} → ${Y[end]} (${fmt((b/a-1)*100)}%) · ILR ${s.ilr.toFixed(2)} · <span class="badge ${s.conf}">${s.conf}</span></div></div>`;}).join("");
+}
+function renderTable(){
+  const show=[2026,2028,2030,2032,2034,2036].filter(t=>Y.includes(t));
+  let h=`<tr><th>Segment</th><th>Scenario</th><th>Method</th>${show.map(t=>`<th class="n">${t}</th>`).join("")}<th class="n">Change</th></tr>`;
+  SEG.filter(s=>s.base_dc && S.segs.has(s.seg)).forEach(s=>{[0,1,2].forEach(k=>{const p=project(s,k);
+    ["A","B"].forEach(m=>{const v=(m==="A"?p.acA:p.acB).map(x=>conv(x,s));
+      h+=`<tr${k===S.scen&&m===(S.meth==="B"?"B":"A")?' style="background:#fff8e1"':""}><td>${k===0&&m==="A"?s.label:""}</td><td>${m==="A"?D.scen[k]:""}</td><td>${m}</td>${show.map(t=>`<td class="n">${fmt(v[Y.indexOf(t)])}</td>`).join("")}<td class="n">${fmt((v[v.length-1]/v[0]-1)*100)}%</td></tr>`;});});});
+  document.getElementById("t_proj").innerHTML=h;
+}
+function renderAssumptions(){
+  let h=`<tr><th>Segment</th><th class="n">Base US$/kWp DC</th><th class="n">ILR</th><th class="n">Inverter US$/kWp</th><th class="n">O&amp;M</th><th class="n">Land</th><th class="n">Admin</th></tr>`;
+  SEG.forEach((s,i)=>{if(!s.base_dc) return; h+=`<tr><td>${s.short}</td><td class="n">${fmt(s.base_dc)}</td>`+
+    ["ilr","inv","om","land","admin"].map(k=>`<td class="n"><input type="number" step="${k==="ilr"?0.01:1}" data-s="${i}" data-k="${k}" value="${s[k]}"></td>`).join("")+`</tr>`;});
+  document.getElementById("t_seg").innerHTML=h+`<tr><td colspan="7" class="small muted">O&amp;M, land/roof lease and admin in US$/kWac-yr. Insurance ${(D.insurance*100).toFixed(1)}% of CAPEX per year.</td></tr>`;
+  const p=PAR[S.scen], rows=[["module_price_2026","Module price 2026 (US$/Wp)",0.001],["lr_module","Learning rate, modules",0.01],["lr_inverter","Learning rate, inverters",0.01],
+    ["lr_bos","Learning rate, BOS hardware",0.01],["lr_soft","Learning rate, installation / soft",0.01],["area_share","Share scaling with module area",0.05],["atb_r1","Method B: rate per year to 2030",0.001],["atb_r2","Method B: rate per year after 2030",0.001]];
+  document.getElementById("scenname").textContent=D.scen[S.scen];
+  document.getElementById("t_glob").innerHTML=rows.map(([k,n,st])=>`<tr><td>${n}</td><td class="n"><input type="number" step="${st}" data-p="${k}" value="${p[k]}"></td></tr>`).join("")
+    +`<tr><td>Cumulative global PV ${Y[0]} → ${Y[Y.length-1]} (GW)</td><td class="n">${fmt(D.drivers[S.scen].Q[0])} → ${fmt(D.drivers[S.scen].Q[Y.length-1])}</td></tr>`
+    +`<tr><td>Module efficiency ${Y[0]} → ${Y[Y.length-1]}</td><td class="n">${(D.drivers[S.scen].eta[0]*100).toFixed(1)}% → ${(D.drivers[S.scen].eta[Y.length-1]*100).toFixed(1)}%</td></tr>`;
+  document.querySelectorAll("#t_seg input").forEach(inp=>inp.onchange=()=>{SEG[+inp.dataset.s][inp.dataset.k]=+inp.value; renderAll(false);});
+  document.querySelectorAll("#t_glob input").forEach(inp=>inp.onchange=()=>{PAR[S.scen][inp.dataset.p]=+inp.value; renderAll(false);});
+}
+function renderObs(){
+  const rows=D.obs.filter(o=>S.obs==="all"||o.seg===S.obs);
+  document.getElementById("t_obs").innerHTML=`<tr><th>Segment</th><th>Company</th><th>Project</th><th>Month</th><th class="n">MW</th><th class="n">MWh</th><th>Cost as printed</th><th class="n">${unitLabel()}</th><th>Method</th><th>Source</th></tr>`+
+    rows.map(o=>{const s=SEG.find(x=>x.seg===o.seg); return `<tr><td>${s.short}</td><td>${o.company||"–"}</td><td>${o.project||""}</td><td>${o.month}</td><td class="n">${o.cap||""}${o.basis&&o.basis!=="unknown"?" "+o.basis:""}</td><td class="n">${o.mwh||""}</td><td>${o.printed}</td><td class="n"><b>${fmt(conv(o.usd*k0(s),s))}</b></td><td class="small">${o.how}</td><td class="small"><a class="src" href="${o.url}" target="_blank" title="${(o.quote||"").replace(/"/g,"&quot;")}">${o.source||"link"}</a></td></tr>`;}).join("");
+  document.getElementById("t_exc").innerHTML=`<tr><th>Segment</th><th>Company</th><th>Project</th><th>Reason</th><th>Source</th></tr>`+
+    D.excluded.map(o=>`<tr><td>${o.seg}</td><td>${o.company||"–"}</td><td>${o.project||""}</td><td>${o.reason}</td><td class="small"><a class="src" href="${o.url}" target="_blank">${o.source||"link"}</a></td></tr>`).join("");
+}
+function toggle(id, opts, key){const el=document.getElementById(id); el.innerHTML=opts.map(([v,n])=>`<button data-v="${v}">${n}</button>`).join("");
+  const upd=()=>el.querySelectorAll("button").forEach(b=>b.classList.toggle("on", String(S[key])===b.dataset.v));
+  el.querySelectorAll("button").forEach(b=>b.onclick=()=>{S[key]= typeof S[key]==="number"? +b.dataset.v : b.dataset.v; upd(); renderAll(key==="scen");}); upd();}
+function renderHist(){
+  const H=D.history||{}; let h=`<tr><th>Series</th><th>Year / quarter</th><th class="n">As published</th><th>Dollars</th><th class="n">${unitLabel()} (2026)</th><th>Source</th></tr>`;
+  SEG.filter(s=>s.base_dc).forEach(s=>((H.israel||{})[s.seg]||[]).forEach(p=>{h+=`<tr><td>Israel index, ${s.short}</td><td>${p[4]}</td><td class="n">${fmt(p[1]*k0(s))}</td><td>US$/kWac</td><td class="n"><b>${fmt(conv(p[1]*k0(s),s))}</b></td><td class="small">This database (n=${p[5]} observations)</td></tr>`;}));
+  (H.global||[]).forEach(g=>g.points.forEach(p=>{h+=`<tr><td>${g.name}</td><td>${p[0]}</td><td class="n">${fmt(p[1])}</td><td>${g.dollar==="nominal"?"nominal":g.dollar+" US$"} (${g.unit})</td><td class="n"><b>${S.basis==="AC"?fmt(S.cur==="USD"?p[3]:p[3]*D.fx):"–"}</b></td><td class="small">${g.ref_text||""}</td></tr>`;}));
+  document.getElementById("t_hist").innerHTML=h;
+}
+function renderAll(assume=true){renderHist(); renderKpis(); renderIndex(); renderCapex(); renderBuild(); renderOpex(); renderTable(); if(assume) renderAssumptions(); renderObs();}
+// ------------------------------------------------------------- init
+document.getElementById("yrs").textContent=Y[0]+"–"+Y[Y.length-1];
+document.getElementById("period").textContent="("+D.period+")";
+document.getElementById("subtitle").textContent=`Base year from the Israel PV cost index (${D.period}); projection to ${Y[Y.length-1]} in three scenarios. Real 2026 US$, excluding VAT. Prices per kW AC = per kWp DC × ILR (DC/AC ratio). Updated ${D.generated}.`;
+document.getElementById("fx").textContent=D.fx.toFixed(2)+" NIS per US$, "+D.fx_note;
+document.getElementById("dlx").href=D.files.xlsx; document.getElementById("dlw").href=D.files.docx;
+document.getElementById("segs").innerHTML=SEG.map((s,i)=>s.base_dc?`<span class="chip" data-s="${s.seg}" style="--c:${HEX[i]}">${s.short}</span>`:"").join("");
+const chips=()=>document.querySelectorAll("#segs .chip").forEach(c=>{const on=S.segs.has(c.dataset.s); c.classList.toggle("on",on); c.style.background=on?HEX[segIdx(c.dataset.s)]:"#fff";});
+document.querySelectorAll("#segs .chip").forEach(c=>c.onclick=()=>{S.segs.has(c.dataset.s)?S.segs.delete(c.dataset.s):S.segs.add(c.dataset.s); if(!S.segs.size) S.segs.add(c.dataset.s); chips(); renderAll(false);}); chips();
+toggle("scen", D.scen.map((n,i)=>[i,n]), "scen");
+toggle("meth", [["A","A: component drivers"],["B","B: NLR ATB"],["both","Both"]], "meth");
+toggle("basis", [["AC","per kW AC"],["DC","per kWp DC"]], "basis");
+toggle("cur", [["USD","US$"],["NIS","NIS"]], "cur");
+toggle("hist", [["on","Show"],["","Hide"]], "hist");
+const bd=document.getElementById("bdseg"); bd.innerHTML=SEG.filter(s=>s.base_dc).map(s=>`<option value="${s.seg}"${s.seg===S.bd?" selected":""}>${s.short}</option>`).join(""); bd.onchange=()=>{S.bd=bd.value; renderBuild();};
+const os=document.getElementById("obsseg"); os.innerHTML=`<option value="all">All segments</option>`+SEG.map(s=>`<option value="${s.seg}">${s.short}</option>`).join(""); os.onchange=()=>{S.obs=os.value; renderObs();};
+document.getElementById("reset").onclick=()=>{SEG=JSON.parse(JSON.stringify(P0.segments)); PAR=JSON.parse(JSON.stringify(P0.params)); renderAll();};
+document.getElementById("refs").innerHTML=D.refs.map(r=>`<li>${r.text}${r.url?` <a class="src" href="${r.url}" target="_blank">link</a>`:""}</li>`).join("");
+document.getElementById("foot").textContent=`${D.version} · generated ${D.generated} from the project database. Every observation keeps its link and a verbatim quote (hover the source link).`;
+renderAll();
+</script>
+</body>
+</html>

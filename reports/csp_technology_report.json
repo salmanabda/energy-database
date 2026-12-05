@@ -1,0 +1,87 @@
+{
+ "tech": "csp",
+ "title": "Concentrating solar power: installed capacity",
+ "name": "Solar thermal (CSP)",
+ "color": "#e8590c",
+ "scope": "Solar thermal power plants (towers, troughs) that can store heat. The market is small and concentrated; the report follows installed capacity and the pipeline.",
+ "generated": "2026-12-05",
+ "headlines": [
+  "Operational CSP capacity is 7.6 GW (2025 status report).",
+  "China's pipeline is 8.1 GW."
+ ],
+ "facts": [
+  {
+   "key": "additions_mw",
+   "label": "CSP connected to the grid",
+   "value": 350.0,
+   "unit": "MW",
+   "year": 2024,
+   "source": "REN21 Global Status Report 2025",
+   "url": "https://www.ren21.net/gsr-2025/technologies/csp/",
+   "quote": "grew by 350 Megawatt (MW)",
+   "note": "",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "china_pipeline_gw",
+   "label": "China pipeline (development to commissioning)",
+   "value": 8.1,
+   "unit": "GW",
+   "year": 2024,
+   "source": "REN21 Global Status Report 2025",
+   "url": "https://www.ren21.net/gsr-2025/technologies/csp/",
+   "quote": "some 8.1 GW of projects in various stages of development, construction and commissioning",
+   "note": "",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "cumulative_gw",
+   "label": "Installed CSP capacity",
+   "value": 7.2,
+   "unit": "GW",
+   "year": 2024,
+   "source": "REN21 Global Status Report 2025",
+   "url": "https://www.ren21.net/gsr-2025/technologies/csp/",
+   "quote": "reached 7.2 Gigawatt (GW)",
+   "note": "",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "cumulative_gw",
+   "label": "Operational CSP capacity",
+   "value": 7.6,
+   "unit": "GW",
+   "year": 2025,
+   "source": "JRC Clean Energy Technology Observatory",
+   "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC143924",
+   "quote": "Operational CSP plants now account for 7.6 GW of capacity worldwide",
+   "note": "2025 status report; counting basis differs from REN21",
+   "basis": "seed",
+   "added": ""
+  }
+ ],
+ "series": {
+  "cumulative_gw": [
+   {
+    "year": 2024,
+    "value": 7.2,
+    "unit": "GW",
+    "label": "Installed CSP capacity",
+    "source": "REN21 Global Status Report 2025",
+    "url": "https://www.ren21.net/gsr-2025/technologies/csp/"
+   },
+   {
+    "year": 2025,
+    "value": 7.6,
+    "unit": "GW",
+    "label": "Operational CSP capacity",
+    "source": "JRC Clean Energy Technology Observatory",
+    "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC143924"
+   }
+  ]
+ },
+ "agent_added": []
+}

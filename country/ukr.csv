@@ -1,0 +1,185 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+12760,Bolgrad,Solar PV,34.1,"MW, basis not stated",,,,,45.765,28.599,gppd
+12761,Cherniatka,Solar PV,7.7,"MW, basis not stated",,,,,48.480346,29.689213,"gppd, osm"
+12762,Дунайська СЕС,Solar PV,43.14,"MW, basis not stated",,,,,45.981048,29.464572,"gppd, osm"
+12763,"ФЕС ""Гнатків""",Solar PV,4.5,"MW, basis not stated",,,,Енергоінвест,48.465848,28.452597,"gppd, osm"
+12764,Скадовська сонячна електростанція,Solar PV,10.0,"MW, basis not stated",,,,,46.097146,32.477811,"gppd, osm"
+12765,Limanskaya solar power plant,Solar PV,43.4,"MW, basis not stated",,2013.0,,CNBM International Corporation (China),45.469415,28.249058,"gppd, osm"
+12766,СЭС Митяево,Solar PV,31.55,"MW, basis not stated",,2012.0,,,45.236628,33.674413,"gppd, osm"
+12767,СЭС Николаевка,Solar PV,69.7,"MW, basis not stated",,,,,44.967764,33.750806,"gppd, osm"
+12768,Nikopol,Solar PV,10.7,"MW, basis not stated",,,,,47.775,34.095,gppd
+12769,СЭС Охотниково,Solar PV,82.65,"MW, basis not stated",,2011.0,,Activ Solar,45.286852,33.597795,"gppd, osm"
+12770,Солнечная ЭС Перово,Solar PV,105.56,"MW, basis not stated",,,,Activ Solar,44.957885,33.926873,"gppd, osm"
+12771,Perovo I,Solar PV,20.0,"MW, basis not stated",,,,,44.958,33.923,gppd
+12772,Perovo II,Solar PV,20.0,"MW, basis not stated",,,,,44.958,33.923,gppd
+12773,Perovo III,Solar PV,20.0,"MW, basis not stated",,,,,44.958,33.923,gppd
+12774,Perovo IV,Solar PV,20.0,"MW, basis not stated",,,,,44.958,33.923,gppd
+12775,Perovo V,Solar PV,25.6,"MW, basis not stated",,,,,44.958,33.923,gppd
+12776,"СЕС ""Пороги""",Solar PV,4.5,"MW, basis not stated",,,,,48.251584,28.334005,"gppd, osm"
+12777,СЕС Приозерна,Solar PV,54.8,"MW, basis not stated",,,,,45.466912,29.292802,"gppd, osm"
+12778,СЭС Родниковое,Solar PV,7.5,"MW, basis not stated",,2011.0,,Activ Solar,45.038061,33.931142,"gppd, osm"
+12779,Sambyrska II,Solar PV,7.0,"MW, basis not stated",,,,,49.507,23.23,gppd
+12780,Shargorod,Solar PV,8.0,"MW, basis not stated",,,,,48.785,28.06,gppd
+12781,Starokozache,Solar PV,43.0,"MW, basis not stated",,,,,46.344,30.004,gppd
+12782,СЕС Слобідка,Solar PV,5.0,"MW, basis not stated",,2015.0,,"Тов ""Екотехнік-Нова Ушиця""",48.750415,27.313243,"gppd, osm"
+12783,Vesele,Solar PV,16.0,"MW, basis not stated",,,,,47.075,34.93,gppd
+12784,Vita,Solar PV,13.5,"MW, basis not stated",,,,,47.645,31.89,gppd
+12785,СЕС Вознесенськ,Solar PV,29.3,"MW, basis not stated",,,,,47.570889,31.395924,"gppd, osm"
+12786,Високопільська СЕС,Solar PV,4.0,"MW, basis not stated",,,,,47.494377,33.538157,"gppd, osm"
+80060,СЕС «Шаланки-3»,Solar PV,30.0,"MW, basis not stated",,,,,48.201104,22.880579,osm
+80061,СЕС «Шаланки»,Solar PV,15.0,"MW, basis not stated",,,,,48.208771,22.878386,osm
+80062,СЕС «Шаланки-2»,Solar PV,6.23,"MW, basis not stated",,,,,48.213826,22.885686,osm
+80198,СЕ-3,Solar PV,21.5,"MW, basis not stated",,,,,48.457158,22.217064,osm
+80207,Kurs,Solar PV,6.97,"MW, basis not stated",,2019.0,,"ТзОВ ""КУРС""",48.349874,22.40954,osm
+80208,Dobron,Solar PV,5.0,"MW, basis not stated",,2017.0,,ТОВ «Екотехнік Велика Добронь»,48.42449,22.368612,osm
+80211,СЕС Тайглаш 8 черга,Solar PV,2.27,"MW, basis not stated",,,,,48.491176,22.237148,osm
+80212,СЕ-1,Solar PV,5.4,"MW, basis not stated",,2012.0,,RENER,48.519776,22.27902,osm
+80213,,Solar PV,1.02,"MW, basis not stated",,,,,48.53439,22.281019,osm
+80216,СЕС «Ірлява»,Solar PV,9.6,"MW, basis not stated",,2013.0,,,48.52016,22.535944,osm
+80217,СЕС «Енерсан»,Solar PV,1.02,"MW, basis not stated",,,,,48.579054,22.574622,osm
+80229,СЕС «Уженергосервіс»,Solar PV,1.86,"MW, basis not stated",,,,,48.819803,22.486616,osm
+80263,Синтез Солар,Solar PV,1.44,"MW, basis not stated",,,,,49.284379,23.442626,osm
+80264,Самбірська СЕС,Solar PV,3.1,"MW, basis not stated",,,,,49.507493,23.231849,osm
+80265,Бориславська СЕС,Solar PV,8.5,"MW, basis not stated",,2019.0,,,49.308445,23.430106,osm
+80269,СЕС Нагірне,Solar PV,1.8,"MW, basis not stated",,2019.0,,,49.740609,23.121613,osm
+80307,,Solar PV,12.65,"MW, basis not stated",,,,,48.132769,23.605762,osm
+80317,СЕС Луквиця,Solar PV,4.5,"MW, basis not stated",,2018.0,,,48.754515,24.264052,osm
+80321,Ековат Плюс,Solar PV,2.42,"MW, basis not stated",,2019.0,,,48.882444,24.17746,osm
+80329,Черніїв-1,Solar PV,4.016,"MW, basis not stated",,,,Геліос Групп,48.835551,24.725506,osm
+80335,СЕС Павлівка,Solar PV,5.9,"MW, basis not stated",,,,,49.006426,24.658456,osm
+80336,Імпульс-Іва,Solar PV,1.382,"MW, basis not stated",,,,,48.740443,24.843407,osm
+80338,Сонячний порт,Solar PV,1.06,"MW, basis not stated",,,,"ТОВ ""Сонячний Порт""",48.825901,24.816872,osm
+80339,Аврора Солар,Solar PV,2.139,"MW, basis not stated",,2020.0,,,48.810056,24.839771,osm
+80340,СЕС Пшеничники,Solar PV,8.32,"MW, basis not stated",,2019.0,,"ТОВ ""Санні Сіті""",48.872444,24.897633,osm
+80347,Добрівляни СЕС,Solar PV,5.9,"MW, basis not stated",,,,Альтернативна енергетика Галичини,49.311969,23.867913,osm
+80349,СЕС Лайтдей,Solar PV,2.16,"MW, basis not stated",,2020.0,,,49.313664,24.102489,osm
+80350,СЕС Південна,Solar PV,9.95,"MW, basis not stated",,2019.0,,,49.446479,24.045639,osm
+80351,СЕС Південна,Solar PV,9.95,"MW, basis not stated",,2019.0,,,49.453271,24.050636,osm
+80352,СЕС Південна,Solar PV,9.95,"MW, basis not stated",,2019.0,,,49.452712,24.045379,osm
+80354,СЕС Північна,Solar PV,9.95,"MW, basis not stated",,2019.0,,,49.466759,24.08254,osm
+80358,СЕС Лемберг Солар,Solar PV,2.75,"MW, basis not stated",,2019.0,,,49.910211,24.246364,osm
+80359,Букачівці,Solar PV,3.064,"MW, basis not stated",,2019.0,,ТОВ «Солар Енерджі ЛКК»,49.246275,24.493365,osm
+80360,Залуквівська СЕС,Solar PV,14.0,"MW, basis not stated",,,,,49.115245,24.693036,osm
+80361,Сарники 2 черга,Solar PV,1.13,"MW, basis not stated",,2020.0,,Сан Вест Енерджі,49.304013,24.734011,osm
+80363,Галсан,Solar PV,4.14,"MW, basis not stated",,2019.0,,Галсан Інвест,49.12526,24.753862,osm
+80365,Глиняни СЕС,Solar PV,15.7,"MW, basis not stated",,2019.0,,Еко-Оптіма,49.82667,24.483102,osm
+80367,Шевченкове,Solar PV,10.573,"MW, basis not stated",,2019.0,,"ТОВ ""Снятиненергоінвест""",48.524633,25.412203,osm
+80370,Енергопарк сонячних електростанцій,Solar PV,2.332,"MW, basis not stated",,2019.0,,"ТОВ ""Альтернативна сонячна енергія""",48.67976,25.474422,osm
+80371,Литячівська СЕС,Solar PV,14.68,"MW, basis not stated",,2019.0,,,48.816697,25.499241,osm
+80372,Кам’янець-Подільська СЕС,Solar PV,60.0,"MW, basis not stated",,,,ПодільськЕнерго,48.626177,26.632466,osm
+80373,СЕС Іванків,Solar PV,1.2,"MW, basis not stated",,,,,48.835833,26.176545,osm
+80375,,Solar PV,2.376,"MW, basis not stated",,2018.0,,"ТОВ""ЗАХІД АГРОПРОДУКТ""",49.309474,25.393974,osm
+80376,СЕС Гукалівці,Solar PV,18.957,"MW, basis not stated",,2019.0,,,49.775601,25.207405,osm
+80383,СЕС Личівка Солар,Solar PV,2.69,"MW, basis not stated",,,,"ТОВ ""Личівка Солар""",49.631665,26.607365,osm
+84025,Озерна СЕС,Solar PV,9.9,"MW, basis not stated",,2017.0,,ЛігАгро,49.960537,23.475554,osm
+86121,Port-Solar,Solar PV,8.6,"MW, basis not stated",,2019.0,,UDP Renewables,45.325735,28.854055,osm
+86122,Safiany Solar Farm,Solar PV,1.13,"MW, basis not stated",,2016.0,,"ООО ""Талант-Солар""",45.394209,28.873773,osm
+86134,Starokozache SPP,Solar PV,21.77,"MW, basis not stated",,2012.0,,ТОВ «Франко Піві»,46.345736,30.001789,osm
+86142,"ФЕС ""Гальжбіївська""",Solar PV,1.446,"MW, basis not stated",,,,Енергоінвест,48.238852,28.223548,osm
+86188,СЕС,Solar PV,3.0,"MW, basis not stated",,2013.0,,Вінсолар,48.194222,28.643155,osm
+86209,СЕС Вендичани,Solar PV,2.03,"MW, basis not stated",,2017.0,,"ТОВ ""Солар Фючер""",48.604961,27.788647,osm
+86242,"ФЕС ""Глибочок-ІІ""",Solar PV,2.5,"MW, basis not stated",,,,,48.513857,29.397696,osm
+86243,"ФЕС ""Глибочок-І""",Solar PV,1.374,"MW, basis not stated",,,,,48.520887,29.396889,osm
+86247,СЕС Дашів,Solar PV,10.0,"MW, basis not stated",,,,KNESS Group,49.020113,29.414054,osm
+88254,Гута-2,Solar PV,3.0,"MW, basis not stated",,,,Акванова Гідроресурс,48.696052,22.372345,osm
+88255,Гута-3,Solar PV,5.498,"MW, basis not stated",,,,Акванова Гідроресурс,48.6979,22.371993,osm
+88256,Терновицька СЕС,Solar PV,20.0,"MW, basis not stated",,,,"ГК ""Грінвіль""",49.924796,23.466432,osm
+88259,СЕС «РАДЧА-2»,Solar PV,18.39,"MW, basis not stated",,,,Геліос Енерджі,48.844243,24.679221,osm
+88260,Еней Солар,Solar PV,2.74,"MW, basis not stated",,2019.0,,"ТОВ ""Еней Солар""",48.866909,24.727613,osm
+88261,Селена Солар,Solar PV,2.14,"MW, basis not stated",,,,"ТОВ ""Селена Солар""",48.866709,24.729801,osm
+88266,"СЕС ""Маків-1""",Solar PV,9.99,"MW, basis not stated",,,,,48.791993,26.711772,osm
+88472,Hudzovka-Solar-2,Solar PV,12.16,"MW, basis not stated",,2019.0,,,45.354929,28.87351,osm
+88473,Hudzovka-Solar-1,Solar PV,12.16,"MW, basis not stated",,2019.0,,,45.354818,28.869688,osm
+88475,"ФЕС ""Слобода-Бушанська""",Solar PV,1.875,"MW, basis not stated",,,,,48.346464,28.083841,osm
+88476,"ФЕС ""Енергосолар Про""",Solar PV,7.298,"MW, basis not stated",,,,,48.839767,27.828173,osm
+88477,ФЕС Бохоники,Solar PV,4.9,"MW, basis not stated",,2019.0,,"ТОВ ""БУ №7""",49.174565,28.371173,osm
+88478,"ФЕС ""Писарівка-1""",Solar PV,2.5,"MW, basis not stated",,,,,49.517591,28.47813,osm
+90180,,Solar PV,4.21,"MW, basis not stated",,,,,46.51263,30.317191,osm
+90184,Сонячна ЕС Каланчак,Solar PV,2.3,"MW, basis not stated",,,,Бі Енерджетикс,46.249325,33.47882,osm
+90189,СЕС Токарівка,Solar PV,17.0,"MW, basis not stated",,,,,47.314536,31.009614,osm
+90196,СЕС ТІУ-Зелений Гай,Solar PV,17.86,"MW, basis not stated",,2019.0,,,47.596303,31.262857,osm
+90198,Сонячна електростанція Таборівка,Solar PV,16.903,"MW, basis not stated",,,,"ТОВ ""СТАРВОЙТ""",47.60718,31.356519,osm
+90199,Сонячна електростанція,Solar PV,15.741,"MW, basis not stated",,,,"ТОВ ""ІНСОЛАР""",47.623163,31.344408,osm
+90204,СПП Одгрінь,Solar PV,7.5,"MW, basis not stated",,,,,47.519173,31.763213,osm
+90205,Сонячна електростанція Грінен,Solar PV,14.572,"MW, basis not stated",,,,"ТОВ ""ГРІНЕН""",47.699681,31.819476,osm
+90206,Сонячна електростанція Єланець 2,Solar PV,6.619,"MW, basis not stated",,,,"ТОВ ""СІТІ СОЛАР""",47.712151,31.837312,osm
+90207,Сонячна електростанція Єланець,Solar PV,13.091,"MW, basis not stated",,,,"ТОВ ""СІТІ СОЛАР""",47.706851,31.846928,osm
+90208,Сонячна електростанція Єланець 2,Solar PV,6.619,"MW, basis not stated",,,,"ТОВ ""СІТІ СОЛАР""",47.711692,31.850287,osm
+90222,,Solar PV,11.0,"MW, basis not stated",,2017.0,,"ООО ""Ренджи Бершадь""",46.629797,32.426379,osm
+90232,,Solar PV,6.41,"MW, basis not stated",,,,,47.009793,32.17168,osm
+90241,"СЕС ""Дібровка""",Solar PV,16.988,"MW, basis not stated",,2017.0,,"ТОВ ""СЕС Дібровка""",48.034993,32.16598,osm
+90242,СЕС Верхньоінгульська,Solar PV,22.6,"MW, basis not stated",,,,,47.952649,32.567725,osm
+90243,СЕС Молодіжне,Solar PV,5.0,"MW, basis not stated",,2018.0,,"НТЦВЕ ""Альтернатива""",48.156311,32.692821,osm
+90244,ГЕС Казанка,Solar PV,13.0,"MW, basis not stated",,,,,47.801951,32.834262,osm
+90260,Bohuslavenergy.com,Solar PV,54.0,"MW, basis not stated",,,,bohuslavenergy,49.564673,30.863935,osm
+90261,"СЕС ""Бубнівська Слобідка""",Solar PV,10.0,"MW, basis not stated",,2020.0,,,49.751023,31.746397,osm
+90263,,Solar PV,1.0,"MW, basis not stated",,,,,48.510309,32.202069,osm
+90267,"СЕС ""Кам'янка""",Solar PV,32.0,"MW, basis not stated",,2021.0,,Scatec Solar ASA,49.037006,32.086333,osm
+90277,Веліген-6.0,Solar PV,6.8,"MW, basis not stated",,,,,46.235709,34.615839,osm
+90278,Велітон-2.5,Solar PV,2.7,"MW, basis not stated",,,,,46.237383,34.617012,osm
+90279,,Solar PV,18.3,"MW, basis not stated",,,,ТОВ «Грін Агро Сервіс»,46.349386,34.766836,osm
+90284,СЕС Миколаївка,Solar PV,5.76,"MW, basis not stated",,2017.0,,"ООО ""РЕНДЖИ ТРОСТЯНЕЦЬ""",47.09167,34.233935,osm
+90285,СЕС Станція Солар-Січ,Solar PV,9.99,"MW, basis not stated",,2019.0,,"ООО ""Станція Солар-Січ""",47.308897,35.229135,osm
+90293,Нікопольська сонячна електростанція,Solar PV,246.154,"MW, basis not stated",,2019.0,,"ТОВ ""Солар Фарм-1""",47.673429,34.267728,osm
+90294,,Solar PV,10.5,"MW, basis not stated",,,,,47.630717,34.335381,osm
+90309,СЕС “Катеринівка”,Solar PV,13.5,"MW, basis not stated",,2019.0,,Солар Естейт,48.815638,34.369591,osm
+90315,,Solar PV,11.2,"MW, basis not stated",,2019.0,,"ООО ""САН ВОЛЬТ""",48.365565,35.182805,osm
+90322,Solar Park Pidhorodne LLC,Solar PV,2.8,"MW, basis not stated",,2013.0,,"ТОВ ""Солар Парк Підгородне""",48.606814,35.149934,osm
+90330,,Solar PV,2.0,"MW, basis not stated",,,,"Науково-виробниче об'єднання ""Сігма-Т""",48.606459,35.353382,osm
+90359,СЕС Лебедівка,Solar PV,10.0,"MW, basis not stated",,,,"ООО ""АСД ЛЕКС""",50.683077,30.543107,osm
+90367,Студениківська ФЕС,Solar PV,15.0,"MW, basis not stated",,,,"ТОВ ""Пелском""",50.186555,31.64931,osm
+90368,Грін Терра,Solar PV,3.0,"MW, basis not stated",,2019.0,,Грін Терра,50.482639,31.804375,osm
+90380,,Solar PV,5.0,"MW, basis not stated",,2019.0,,,51.079391,34.206654,osm
+90558,,Solar PV,148.0,"MW, basis not stated",,,,,46.925638,31.066519,osm
+90559,Восход-Солар,Solar PV,52.9,"MW, basis not stated",,2013.0,,,46.86601,31.417519,osm
+90561,СЕС Сирове,Solar PV,8.06,"MW, basis not stated",,,,,47.899751,30.455023,osm
+90566,"СЕС ""Іванівка-2""",Solar PV,3.078,"MW, basis not stated",,2016.0,,"ТОВ ""Агро-Трейд""",48.417539,31.848326,osm
+90567,"СЕС ""Іванівка""",Solar PV,1.591,"MW, basis not stated",,2013.0,,"ФГ ""Омельяненко""",48.426442,31.838541,osm
+90568,"СЕС ""Могутнє""",Solar PV,1.82,"MW, basis not stated",,2018.0,,"Тов ""Грін Тек""",48.683357,31.98838,osm
+90572,СЕС Морозівка,Solar PV,91.3,"MW, basis not stated",,2019.0,,"ТОВ ""САНВІН 5""",48.7033,32.936275,osm
+90577,СЕС Мала Лепетиха,Solar PV,5.52,"MW, basis not stated",,2017.0,,"ООО ""Фрі - Енерджи""",47.229912,34.015751,osm
+90579,Токмак Солар Енерджі,Solar PV,10.0,"MW, basis not stated",,,,ООО «Токмак Солар Энерджи»,47.338958,35.797195,osm
+90581,СЕС Межиріч,Solar PV,3.556,"MW, basis not stated",,2019.0,,,48.563668,35.757694,osm
+143901,Burshtyn power station,Coal,2334.0,"MW, basis not stated",,1979.0,DTEK,,49.2104,24.6665,gppd
+143902,Cherkasy power station,Coal,180.0,"MW, basis not stated",,1966.0,JSC Cherkasy CHP,,49.3905,32.0674,gppd
+143903,Chernihiv power station,Coal,200.0,"MW, basis not stated",,1968.0,Kyivenergo,,51.455,31.2602,gppd
+143904,Darnytska power station,Coal,150.0,"MW, basis not stated",,1965.0,JSC Darnytska TETS,,50.4478,30.6429,gppd
+143905,Dneipro HPP 2,Hydro,1538.0,"MW, basis not stated",,,Dnipro-SHEM PJSC,,47.8675,35.0897,gppd
+143906,Dniester,Hydro,702.0,"MW, basis not stated",,,Dnipro-SHEM PJSC,,48.5136,27.4733,gppd
+143907,Dniester (pumped storage),Hydro,648.0,"MW, basis not stated",,,Dnipro-SHEM PJSC,,48.5136,27.4733,gppd
+143908,Dniprodzerzhynsk,Hydro,357.0,"MW, basis not stated",,,Dnipro-SHEM PJSC,,48.5485,34.541,gppd
+143909,Dobrotvir power station,Coal,500.0,"MW, basis not stated",,1962.0,DTEK,,50.2133,24.375,gppd
+143910,Kakhovka,Hydro,343.0,"MW, basis not stated",,,Dnipro-SHEM PJSC,,46.7786,33.3697,gppd
+143911,Kalush power station,Coal,240.0,"MW, basis not stated",,1968.0,DTEK Zakhidenergo,,49.0705,24.3185,gppd
+143912,Kaniv,Hydro,528.0,"MW, basis not stated",,,Dnipro-SHEM PJSC,,49.7665,31.4717,gppd
+143913,Karkov CHP-5,Gas,540.0,"MW, basis not stated",,,Naftogaz Ukrainy,,49.9719,36.107,gppd
+143914,Khmelnytska,Nuclear,2000.0,"MW, basis not stated",,1987.0,Energoatom,,50.3024,26.6473,gppd
+143915,Kiev,Hydro,440.0,"MW, basis not stated",,,Dnipro-SHEM PJSC,,50.5883,30.5118,gppd
+143916,Kiev (pumped storage),Hydro,235.0,"MW, basis not stated",,,Dnipro-SHEM PJSC,,50.6113,30.4902,gppd
+143917,Kiev CHP-5,Gas,1200.0,"MW, basis not stated",,,Kyivenergo,,50.532,30.6625,gppd
+143918,Kramatorskaya power station,Coal,120.0,"MW, basis not stated",,1974.0,JSC Kramatorskteploenergo,,48.7477,37.5723,gppd
+143919,Kremenchug,Hydro,625.0,"MW, basis not stated",,,Dnipro-SHEM PJSC,,49.0748,33.2531,gppd
+143920,Kryvorizka power station,Coal,1764.0,"MW, basis not stated",,1967.0,DTEK,,47.5432,33.6583,gppd
+143921,Kurakhov power station,Coal,1517.0,"MW, basis not stated",,1973.0,DTEK,,47.9944,37.2402,gppd
+143922,Ladyzhyn power station,Coal,1800.0,"MW, basis not stated",,1971.0,DTEK,,48.706,29.2202,gppd
+143923,Luhanska,Coal,1210.0,"MW, basis not stated",,1965.0,DTEK,,48.7478,39.2624,gppd
+143924,Mironovskaya,Coal,815.0,"MW, basis not stated",,,Donbascenergo,,48.3407,38.4049,gppd
+143925,Prydniprovska power station,Coal,1195.0,"MW, basis not stated",,1963.0,DTEK,,48.4052,35.1135,gppd
+143926,Rivne (Rouno),Nuclear,2835.0,"MW, basis not stated",,1980.0,Energoatom,,51.3245,25.8974,gppd
+143927,Sievierodonetsk CHP power station,Coal,210.0,"MW, basis not stated",,1973.0,JSC Severodonetsk CHP,,48.9381,38.4563,gppd
+143928,Slavyansk power station,Coal,600.0,"MW, basis not stated",,1968.0,Donbascenergo,,48.872,37.7657,gppd
+143929,South Ukraine,Nuclear,3000.0,"MW, basis not stated",,1983.0,"SE NNEGC ""Energoatom""","SE NNEGC ""Energoatom""",47.812,31.22,gppd
+143930,Starobeshivska,Coal,1775.0,"MW, basis not stated",,,Donbascenergo,,47.7997,38.0061,gppd
+143931,Tashlyk,Hydro,313.0,"MW, basis not stated",,,Dnipro-SHEM PJSC,,47.7968,31.1811,gppd
+143932,Trypilska,Coal,1800.0,"MW, basis not stated",,1970.0,Centrenergo,,50.1344,30.7468,gppd
+143933,Vuglegirska power station,Coal,3600.0,"MW, basis not stated",,1973.0,Centrenergo,,48.4652,38.2027,gppd
+143934,Zaporizhia power station,Coal,2825.0,"MW, basis not stated",,1972.0,DTEK,,47.5089,34.6253,gppd
+143935,Zaporozhye,Nuclear,6000.0,"MW, basis not stated",,,Energoatom,,47.5119,34.5863,gppd
+143936,Zmiivska power station,Coal,2425.0,"MW, basis not stated",,1965.0,Centrenergo,,49.5853,36.5236,gppd
+143937,Zuevskaya power station,Coal,1290.0,"MW, basis not stated",,1985.0,DTEK,,48.0332,38.2887,gppd
+181278,,Data center,,,,,,Tucha,49.552016,25.60714,osm_dc
+179114,Парковий,Data center,,,,,,,50.449311,30.541238,osm_dc
+181395,,Data center,,,,,,,48.422028,22.391887,osm_dc
+181506,AirNet,Data center,,,,,,"ТОВ ""АІРНЕТ""",49.454774,35.137511,osm_dc
+181560,,Data center,,,,,,Apple Inc.,49.942075,23.383464,osm_dc
+182788,Main Communication Control Centre,Data center,,,,,,,51.303695,30.064602,osm_dc

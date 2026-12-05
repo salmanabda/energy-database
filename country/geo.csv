@@ -1,0 +1,23 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+137636,Atshesi (Atsi) Hydroelectric Power Plant Georgia,Hydro,16.0,"MW, basis not stated",,,,,41.5841,41.8903,gppd
+137637,Chitakhevi Hydroelectric Power Plant Georgia,Hydro,21.0,"MW, basis not stated",,,,,41.7914,43.302,gppd
+137638,Dzevrula (Tkibuki-II) Hydroelectric Power Plants Georgia,Hydro,80.0,"MW, basis not stated",,,,,42.2629,42.9582,gppd
+137639,Gardabani (Tbilisi) Thermal Power Plant Georgia,Gas,840.0,"MW, basis not stated",,,,,41.4728,45.0635,gppd
+137640,Gardabani OCGT Power Plant Georgia,Gas,110.0,"MW, basis not stated",,,,,41.4797,45.0667,gppd
+137641,Gumati I and II Hydroelectric Power Plants Georgia,Hydro,68.8,"MW, basis not stated",,,,,42.3202,42.704,gppd
+137642,Inguri (Enguri) Dam Hydroelectric Power Station Georgia,Hydro,1300.0,"MW, basis not stated",,,,,42.7584,42.0309,gppd
+137643,Khrami I Hydroelectric Power Plant Georgia,Hydro,112.0,"MW, basis not stated",,,,,41.5489,44.1235,gppd
+137644,Khrami II Hydroelectric Power Plant Georgia,Hydro,110.0,"MW, basis not stated",,,,,41.5461,44.1277,gppd
+137645,Lajanuri Hydroelectric Power Plant Georgia,Hydro,113.0,"MW, basis not stated",,,,,42.589,42.8519,gppd
+137646,Mtkvari Thermal Power Plant Georgia,Gas,300.0,"MW, basis not stated",,,,,41.4698,45.061,gppd
+137647,Ortachala Hydroelectric Power Plant Georgia,Hydro,18.0,"MW, basis not stated",,,,,41.6831,44.8266,gppd
+137648,Rioni Hydroelectric Power Plant Georgia,Hydro,48.0,"MW, basis not stated",,,,,42.2006,42.7258,gppd
+137649,Satskhenisi Hydroelectric Power Plant Georgia,Hydro,14.0,"MW, basis not stated",,,,,41.7048,44.9328,gppd
+137650,Shaori Hydroelectric Power Plants Georgia,Hydro,38.4,"MW, basis not stated",,,,,42.3637,43.0034,gppd
+137651,Vardnili I Hydroelectric Power Plant Georgia,Hydro,220.0,"MW, basis not stated",,,,,42.6524,41.7619,gppd
+137652,Vartsikhe Cascade Hydroelectric Power Plants Georgia,Hydro,256.0,"MW, basis not stated",,,,,42.1545,42.7088,gppd
+137653,Zahesi Hydroelectric Power Plant Georgia,Hydro,36.2,"MW, basis not stated",,,,,41.8226,44.76,gppd
+137654,Zhinvali Hydroelectric Power Plant Georgia,Hydro,130.0,"MW, basis not stated",,,,,42.1349,44.7721,gppd
+181536,Internet Exchange Point,Data center,,,,,,,42.188099,42.725492,osm_dc
+183370,Bitfury,Data center,,,,,,,41.808246,44.862779,osm_dc
+177638,Newtelco Datacenter,Data center,,,,,,,41.721072,44.712709,osm_dc

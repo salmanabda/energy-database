@@ -1,0 +1,5 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+65523,Eco Park,Solar PV,6.0,"MW, basis not stated",,2018.0,,,42.404889,20.381208,osm
+65530,Solar4Kosovo 1 PV - planned,Solar PV,100.0,"MW, basis not stated",,,,Korporata Energjetike e Kosovës – KEK,42.662737,21.096843,osm
+139994,Kosovo A Coal Power Plant Kosovo,Coal,800.0,"MW, basis not stated",,,,,42.6767,21.0867,gppd
+139995,Kosovo B Coal Power Plant Kosovo,Coal,678.0,"MW, basis not stated",,,,,42.6937,21.057,gppd

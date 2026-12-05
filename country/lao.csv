@@ -1,0 +1,27 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+33387,Sikhotthabong solar power plant,Solar PV,5.2,"MW, basis not stated",,2018.0,,,18.010332,102.45929,osm
+33393,Sangthong solar power plant,Solar PV,2.0,"MW, basis not stated",,,,,18.164704,102.253566,osm
+33395,Naxaythong 1 & 2 solar power plant,Solar PV,9.8,"MW, basis not stated",,2017.0,,,18.161521,102.503187,osm
+36272,Hadxayfong solar power plant,Solar PV,14.0,"MW, basis not stated",,2020.0,,,17.885972,102.682467,osm
+36273,Pak Ngum 1 & 2 solar power plant,Solar PV,15.0,"MW, basis not stated",,2018.0,,,18.160999,102.862882,osm
+140012,Hongsa,Coal,1878.0,"MW, basis not stated",,2016.0,Hongsa Power Company Limited,,19.691,101.28,gppd
+140013,Houay Ho,Hydro,157.0,"MW, basis not stated",,1999.0,Suez Energy,,18.2606,104.5625,gppd
+140014,Nam Leuk,Hydro,60.0,"MW, basis not stated",,2000.0,Electricite de Laos (EDL),,18.3149,102.3251,gppd
+140015,Nam Lik 1-2,Hydro,100.0,"MW, basis not stated",,2010.0,Nam Lik 1-2 Power Company Limited,,18.7942,102.1162,gppd
+140016,Nam Long,Hydro,5.0,"MW, basis not stated",,,"Nam Long Power Co., Ltd.",,20.9239,100.8979,gppd
+140017,Nam Nga,Hydro,14.5,"MW, basis not stated",,,Electricite de Laos (EDL),,20.1828,101.9338,gppd
+140018,Nam Ngiep 3A,Hydro,44.0,"MW, basis not stated",,,Phongsubthavy Road and Bridge Construction Company Ltd.,,19.2885,103.3417,gppd
+140019,Nam Ngum 1,Hydro,155.0,"MW, basis not stated",,1984.0,Electricite de Laos (EDL),,15.4919,106.2788,gppd
+140020,Nam Ngum 2,Hydro,735.0,"MW, basis not stated",,2011.0,,,19.3394,102.6107,gppd
+140021,Nam Pha Gnai,Hydro,19.2,"MW, basis not stated",,,Nam Pha Gnai Hydropower Company Ltd.,,19.0133,102.8733,gppd
+140022,Nam Samoy,Hydro,5.0,"MW, basis not stated",,,Nam Samoy Hydropower Co.  Ltd.,,19.2954,102.3441,gppd
+140023,Nam Sana,Hydro,14.0,"MW, basis not stated",,,Electricite de Laos (EDL),,19.2047,102.3109,gppd
+140024,Nam Sim,Hydro,9.36,"MW, basis not stated",,,Electricite de Laos (EDL),,20.3457,104.3813,gppd
+140025,Nam Theun 2,Hydro,1070.0,"MW, basis not stated",,2010.0,EDF,,18.4375,102.947,gppd
+140026,Nan Mang 3,Hydro,40.0,"MW, basis not stated",,2011.0,Electricite de Laos (EDL),,18.2997,102.4033,gppd
+140027,Theun Hinboun,Hydro,280.0,"MW, basis not stated",,2012.0,Electricite de Laos (EDL),,18.2098,104.5389,gppd
+140028,Xe Namnoy 2 - Xe Katam !,Hydro,15.0,"MW, basis not stated",,,SV Group Co.  Ltd.,,15.1217,106.6067,gppd
+140029,Xekaman 3,Hydro,250.0,"MW, basis not stated",,2012.0,Xekaman  3 Power Company Limited,,15.3755,107.4064,gppd
+140030,Xenamnoy 1,Hydro,14.8,"MW, basis not stated",,,Phongsubthavy Road and Bridge Construction Company Ltd.,,15.15,106.7103,gppd
+140031,Xeset 1,Hydro,121.0,"MW, basis not stated",,1991.0,,,15.5034,106.2764,gppd
+184023,LaoDC,Data center,,,,,,,17.924198,102.631191,osm_dc

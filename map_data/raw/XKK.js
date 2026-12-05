@@ -1,0 +1,1 @@
+window.__pvRaw("XKK",{"65532":[["type","way"],["id",1039461238],["lat",42.55337995],["lon",21.702414349999998],["area_m2",49414.5],["tag name","Solar Green Energy"],["tag plant:method","photovoltaic"],["tag plant:output:electricity","3 MW"],["tag plant:source","solar"],["tag power","plant"],["tag start_date","2019"]]});

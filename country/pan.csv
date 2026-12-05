@@ -1,0 +1,38 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11990,Divisa Solar,Solar PV,9.9,"MW, basis not stated",,,,,8.184962,-80.711017,"gppd, osm"
+11991,Estrella,Solar PV,8.0,"MW, basis not stated",,,,,8.17183,-80.668466,"gppd, osm"
+11992,Ingenio,Solar PV,10.0,"MW, basis not stated",,,,,8.190568,-80.721505,"gppd, osm"
+23491,Caoba Solar,Solar PV,10.0,"MW, basis not stated",,2022.0,,AES Panamá,8.530975,-82.574379,osm
+23492,Cedro Solar,Solar PV,10.0,"MW, basis not stated",,2022.0,,AES Panamá,8.531428,-82.579446,osm
+23493,Macano Solar,Solar PV,4.75,"MW, basis not stated",,2023.0,,Macano Solar,8.638531,-82.581367,osm
+23497,Parque Solar Paris,Solar PV,13.5,"MW, basis not stated",,2017.0,,Solar Panamá Venture,8.042186,-80.560836,osm
+23501,Llano Sánchez,Solar PV,2.0,"MW, basis not stated",,,,Generadora del Atlántico,8.193212,-80.692747,osm
+23674,Parque Solar El Espinal,Solar PV,9.0,"MW, basis not stated",,2017.0,,PSZ1,7.874985,-80.323989,osm
+23676,Oro Solar,Solar PV,5.0,"MW, basis not stated",,2022.0,,"Oro Solar, S.A.",7.997312,-80.500173,osm
+23677,Planta Fotovoltaica de Sarigua,Solar PV,2.4,"MW, basis not stated",,2014.0,,EGESA,8.067032,-80.508253,osm
+23678,Planta Fotovoltaica Avanzalia,Solar PV,120.0,"MW, basis not stated",,,,Avanzalia Panamá,8.385156,-80.391395,osm
+23679,Planta Solar Fotovoltaica Coclé,Solar PV,8.5,"MW, basis not stated",,2017.0,,"Solar Coclé Venture, S. de R.L.",8.455998,-80.412907,osm
+23680,,Solar PV,10.0,"MW, basis not stated",,,,,8.423551,-80.356386,osm
+23681,Parque Solar Rodeo,Solar PV,10.0,"MW, basis not stated",,2024.0,,"Solar Energy Park Enterprises, Inc.",8.510182,-79.960399,osm
+23683,Bejuco Solar,Solar PV,1.24,"MW, basis not stated",,2018.0,,"Concepto Solar, S.A.",8.612274,-79.884657,osm
+23685,Granja Solar Camarones,Solar PV,100.0,"MW, basis not stated",,,,Fotovoltaica Sajalices S.A.,8.632993,-79.913971,osm
+23686,Mendoza Solar,Solar PV,3.51,"MW, basis not stated",,2020.0,,"Electricidad Solar, S.A. Mendoza",9.016843,-79.872908,osm
+24338,Mayorca Solar Farm,Solar PV,10.0,"MW, basis not stated",,2021.0,,AES,7.677476,-80.164922,osm
+24339,Los Ángeles Solar Farm,Solar PV,9.0,"MW, basis not stated",,2017.0,,Solar Azuero Venture,7.883554,-80.339391,osm
+24340,Farallón Solar,Solar PV,12.0,"MW, basis not stated",,2015.0,,"Farallón Solar, S.A.",8.378698,-80.116836,osm
+24341,Pacora II,Solar PV,3.78,MWdc,,,,"Solpac Investment, S.A.",9.071838,-79.24591,osm
+141053,ACP Miraflores 3 and 4 Thermal Power Plant Panama,Oil,59.0,"MW, basis not stated",,,,,9.0012,-79.5909,gppd
+141054,ACP Miraflores IC Power Plant Panama,Oil,54.0,"MW, basis not stated",,,,,9.0003,-79.5907,gppd
+141055,Bahia las Minas Coal Power Plant Panama,Coal,120.0,"MW, basis not stated",,,,,9.3764,-79.8233,gppd
+141056,Bayano Hydroelectric Power Plant Panama,Hydro,260.0,"MW, basis not stated",,,,,9.1771,-78.8844,gppd
+141057,Central 9 de Enero (JB) CCGT Power Plant Panama,Gas,160.0,"MW, basis not stated",,,,,9.3796,-79.8219,gppd
+141058,Changuinola I Hydroelectric Power Plant Panama,Hydro,222.4,"MW, basis not stated",,,,,9.2703,-82.5154,gppd
+141059,Edwin Fabrega (Fortuna)  Hydroelectric Power Plant Panama,Hydro,300.0,"MW, basis not stated",,,,,8.679,-82.2626,gppd
+141060,Esti Hydroelectric Power Plant Panama,Hydro,120.0,"MW, basis not stated",,,,,8.543,-82.298,gppd
+141061,Gatun Hydroelectric Power Plant Panama,Hydro,22.5,"MW, basis not stated",,,,,9.2637,-79.9308,gppd
+141062,La Estrella Hydroelectric Power Plant Panama,Hydro,47.2,"MW, basis not stated",,,,,8.7164,-82.3646,gppd
+141063,Los Valles Hydroelectric Power Plant Panama,Hydro,54.8,"MW, basis not stated",,,,,8.6777,-82.3476,gppd
+141064,Madden Hydroelectric Power Plant Panama,Hydro,36.0,"MW, basis not stated",,,,,9.2106,-79.6165,gppd
+141065,PanAm IC Power Plant Panama,Oil,96.0,"MW, basis not stated",,,,,8.9091,-79.7809,gppd
+141066,Pedregal Pacora Power Plant Panama,Oil,53.4,"MW, basis not stated",,,,,9.1053,-79.2729,gppd
+184892,Cable & Wireless,Data center,,,,,,,9.00687,-79.532607,osm_dc

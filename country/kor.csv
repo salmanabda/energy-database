@@ -1,0 +1,169 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+12279,Asan Hyundai,Solar PV,10.0,"MW, basis not stated",,,,,36.849,126.874,gppd
+12280,Boogeo-seom,Solar PV,6.0,"MW, basis not stated",,,,,37.85893,127.679991,"gppd, osm"
+12281,Dong Yang,Solar PV,24.0,"MW, basis not stated",,,,,35.021136,126.250427,"gppd, osm"
+12282,Donghae PV,Solar PV,1.4,"MW, basis not stated",,,,,37.4853,129.147,gppd
+12283,Gimcheon,Solar PV,9.1,"MW, basis not stated",,,Gimcheon Enervix Co,,36.1581,128.0488,gppd
+12284,Gimcheon 2,Solar PV,9.3,"MW, basis not stated",,,,,36.1408,128.0403,gppd
+12285,Gimhae,Solar PV,1.5,"MW, basis not stated",,,,,35.2842,128.8226,gppd
+12286,Gochang,Solar PV,15.0,"MW, basis not stated",,,,,34.408992,126.510887,"gppd, osm"
+12287,Hwaseong,Solar PV,1.0,"MW, basis not stated",,,,,37.051505,126.441626,"gppd, osm"
+12288,LG Solar Taean PV,Solar PV,12.0,"MW, basis not stated",,,,,36.5893,126.3672,gppd
+12289,Samryangjin,Solar PV,2.0,"MW, basis not stated",,,Korea Western Power Company,,35.1355,128.5734,gppd
+12290,Seoul PV,Solar PV,1.3,"MW, basis not stated",,,,,35.2799,128.8676,gppd
+12291,Taean,Solar PV,2.0,"MW, basis not stated",,,,,36.8043,126.2005,gppd
+12292,Yeonggwang II,Solar PV,11.0,"MW, basis not stated",,,,,35.420318,126.42273,"gppd, osm"
+12293,Parking 7,Solar PV,13.0,"MW, basis not stated",,,,,34.743015,126.418232,"gppd, osm"
+12294,Yeongwol,Solar PV,38.9,"MW, basis not stated",,,,,37.174695,128.398262,"gppd, osm"
+12295,Yonggwang,Solar PV,3.0,"MW, basis not stated",,,Korea Hydro and Nuclear Power Company,,35.419147,126.428409,"gppd, osm"
+106324,Namjeong Floating Solar,Solar PV,25.0,"MW, basis not stated",,,,,34.765157,127.242437,osm
+106943,Gunsan Floating Solar PV Plant,Solar PV,18.7,MWdc,,,,,35.954739,126.526195,osm
+106944,새만금 공유수면매립지 태양광 3호 (새만금세빛발전소),Solar PV,98.993,"MW, basis not stated",,2022.0,,새만금개발공사,35.935178,126.599997,osm
+106945,새만금 공유수면매립지 태양광 1호 (새만금희망태양광),Solar PV,99.0,"MW, basis not stated",,2021.0,,새만금개발공사,35.940932,126.605152,osm
+106946,새만금 공유수면매립지 태양광 2호 (군산육상태양광),Solar PV,98.994,"MW, basis not stated",,2021.0,,새만금개발공사,35.944614,126.591472,osm
+108152,,Solar PV,1.402,"MW, basis not stated",,,,대전광역시,36.34661,127.359483,osm
+108153,판암차량기지 태양광,Solar PV,1.839,"MW, basis not stated",,,,대전교통공사,36.318956,127.471106,osm
+108169,도시환경ENG 태양광,Solar PV,1.198,"MW, basis not stated",,2013.0,,도시환경ENG,36.424059,127.406186,osm
+113146,,Solar PV,49.0,"MW, basis not stated",,2024.0,,,36.983262,126.47287,osm
+113200,,Solar PV,2.67,"MW, basis not stated",,,,,37.168098,126.926298,osm
+113271,신내차량기지  태양광,Solar PV,1.705,"MW, basis not stated",,2022.0,,케이서울햇빛발전소,37.613189,127.104725,osm
+127691,Boryeong Dam floating PV system,Solar PV,2.004,MWdc,,2016.0,,,36.242781,126.663215,osm
+127696,대전하수처리장 태양광,Solar PV,2.008,"MW, basis not stated",,2014.0,,코스콘태양광,36.384318,127.40804,osm
+127697,코레일 대전 태양광,Solar PV,2.356,"MW, basis not stated",,2012.0,,한전산업개발,36.427071,127.431047,osm
+127719,Hai Reservoir Floating Solar PV Plant (하이저수지 수상태양광),Solar PV,2.5,MWdc,,2017.0,,,34.947502,128.137696,osm
+127721,,Solar PV,3.0,MWdc,,,,,36.493392,128.126854,osm
+127792,서남물재생센터 태양광,Solar PV,2.995,"MW, basis not stated",,2013.0,,코스콘태양광,37.575194,126.829562,osm
+127793,서울 태양광,Solar PV,1.301,"MW, basis not stated",,,,한국중부발전,37.578269,126.830175,osm
+127794,코원ES햇빛 송파 태양광,Solar PV,1.315,"MW, basis not stated",,2019.0,,부산정관에너지,37.473836,127.122873,osm
+127797,서울나눔 1호 태양광,Solar PV,2.5,"MW, basis not stated",,2013.0,,불가리아나눔발전소,37.562814,127.140399,osm
+127798,암사 태양광,Solar PV,2.499,"MW, basis not stated",,2013.0,,OCI,37.561575,127.143159,osm
+142520,Andong Kowaco,Hydro,90.0,"MW, basis not stated",,,Korea Water Resources Corporation,,36.5847,128.7739,gppd
+142521,Ansan Project,Gas,834.0,"MW, basis not stated",,2014.0,POSCO,,37.2952,126.7788,gppd
+142522,Anyang CHP,Gas,493.0,"MW, basis not stated",,,GS Energy,,37.3936,126.9671,gppd
+142523,Asan Baebang CHP,Gas,113.9,"MW, basis not stated",,,Korea National Housing Corporation,,36.9909,126.7135,gppd
+142524,Baekje,Hydro,2.6,"MW, basis not stated",,,Korea Water Resources Corporation,,36.3174,126.9401,gppd
+142525,Boryeong (CC),Gas,1800.0,"MW, basis not stated",,2004.0,Korea Midland Power (KOMIPO),,36.3951,126.486,gppd
+142526,Boryeong (poryang),Coal,4000.0,"MW, basis not stated",,,Korea Midland Power (KOMIPO),,36.402,126.49,gppd
+142527,Boryeong Hydro Unit,Hydro,7.5,"MW, basis not stated",,,Korea Midland Power (KOMPIO),,36.3995,126.487,gppd
+142528,Bucheon Power,Gas,473.0,"MW, basis not stated",,,GS Energy,,37.5225,126.764,gppd
+142529,Bugok,Gas,1503.0,"MW, basis not stated",,,GS Energy,,36.959,126.7825,gppd
+142530,Bugok Biomass,"Other (biomass, waste, geothermal, ...)",105.0,"MW, basis not stated",,,GS Energy,,36.959,126.7825,gppd
+142531,Bukeju,Coal,150.0,"MW, basis not stated",,2000.0,Korea Midland Power (KOMIPO),,33.537,126.5974,gppd
+142532,Bukpyung power station,Coal,1190.0,"MW, basis not stated",,2017.0,GS E&R  Korea East-West Power Co  Samtan,,37.4805,129.1433,gppd
+142533,Bundang,Gas,922.0,"MW, basis not stated",,,Korea South East Power (KOSEP),,37.3642,127.1482,gppd
+142534,Busan (pusan),Gas,1800.0,"MW, basis not stated",,,Korea Southern Power,,35.0851,129.0003,gppd
+142535,Chan Cheon,Hydro,62.0,"MW, basis not stated",,1965.0,Korea Hydro and Nuclear,,37.9672,127.6699,gppd
+142536,ChangnyeongHaman,Hydro,5.0,"MW, basis not stated",,,Korea Water Resources Corporation,,35.3774,128.551,gppd
+142537,Cheongpyeong,Hydro,400.0,"MW, basis not stated",,1980.0,Korea Southern Power,,37.7232,127.421,gppd
+142538,Cheongsong,Hydro,600.0,"MW, basis not stated",,2000.0,Korea Western Power,,36.4052,129.016,gppd
+142539,Chilgok,Hydro,3.0,"MW, basis not stated",,,Korea Water Resources Corporation,,36.0154,128.4004,gppd
+142540,Chungju,Hydro,400.0,"MW, basis not stated",,,Korea Electric Power Company,,37.0071,127.9926,gppd
+142541,Daecheong,Hydro,90.0,"MW, basis not stated",,,Korea Electric Power Company,,36.4783,127.4801,gppd
+142542,Daegu Innovation City,Gas,415.0,"MW, basis not stated",,,Daegu City Gas,,35.8819,128.7051,gppd
+142543,Daesan Works,Gas,131.0,"MW, basis not stated",,,Marubeni Corporation,,37.0108,126.4099,gppd
+142544,Dalseong,Hydro,2.86,"MW, basis not stated",,,Korea Water Resources Corporation,,35.7324,128.415,gppd
+142545,Dangjin,Coal,4000.0,"MW, basis not stated",,,Korea East West Power,,37.0543,126.5133,gppd
+142546,Dongducheon,Gas,1900.0,"MW, basis not stated",,,"Dongducheon Dream Power Co., Ltd.",,37.903,127.09,gppd
+142547,Donghae power station,Coal,400.0,"MW, basis not stated",,1998.0,Korea East-West Power Co,,37.4863,129.1473,gppd
+142548,FINEX,Gas,146.0,"MW, basis not stated",,2007.0,POSCO,,36.0352,129.4011,gppd
+142549,Gangcheon,Hydro,5.0,"MW, basis not stated",,,Korea Water Resources Corporation,,37.2768,127.6815,gppd
+142550,Gangjeong Goryeong,Hydro,3.0,"MW, basis not stated",,,Korea Water Resources Corporation,,35.8417,128.4615,gppd
+142551,Gangwon,Wind,98.0,"MW, basis not stated",,2005.0,Eurus Energy Holdings,,37.7244,128.7369,gppd
+142552,Goesan,Hydro,2.8,"MW, basis not stated",,1957.0,Korea Hydro and Nuclear,,36.8108,127.7947,gppd
+142553,Gongju,Hydro,3.0,"MW, basis not stated",,,Korea Water Resources Corporation,,36.4634,127.0969,gppd
+142554,Gumi,Hydro,3.0,"MW, basis not stated",,,Korea Water Resources Corporation,,36.2387,128.3483,gppd
+142555,Gunsan,Gas,719.0,"MW, basis not stated",,2010.0,Korea Western Power,,35.9836,126.7307,gppd
+142556,Gwangju,"Other (biomass, waste, geothermal, ...)",2.0,"MW, basis not stated",,,,,35.0886,126.8863,gppd
+142557,Gwangyang POSCO,Gas,500.0,"MW, basis not stated",,2000.0,POSCO,,34.9073,127.7449,gppd
+142558,Gwangyang Works,Gas,830.0,"MW, basis not stated",,,POSCO,,34.9105,127.7424,gppd
+142559,Hadong,Coal,4000.0,"MW, basis not stated",,,Korea Southern Power,,34.9512,127.8213,gppd
+142560,Hanbit,Nuclear,5900.0,"MW, basis not stated",,,Korea Hydro and Nuclear,,35.4105,126.4175,gppd
+142561,Hangyeong,Wind,21.0,"MW, basis not stated",,,,,33.3416,126.1661,gppd
+142562,Hanul,Nuclear,5900.0,"MW, basis not stated",,,Korea Hydro and Nuclear,,37.0931,129.383,gppd
+142563,Hapcheon Changnyeong,Hydro,5.0,"MW, basis not stated",,,Korea Water Resources Corporation,,35.5901,128.3543,gppd
+142564,Hapchon,Hydro,100.0,"MW, basis not stated",,,Korea Electric Power Company,,35.5337,128.0316,gppd
+142565,Honam,Coal,500.0,"MW, basis not stated",,1973.0,Korea East West Power,,34.8545,127.7351,gppd
+142566,Hwacheon,Hydro,108.0,"MW, basis not stated",,1944.0,Korea Hydro and Nuclear,,38.1174,127.7785,gppd
+142567,Hwasung KDHC,Gas,510.0,"MW, basis not stated",,2008.0,Korea District Heating,,37.0065,126.793,gppd
+142568,Ilsan,Gas,900.0,"MW, basis not stated",,,Korea East West Power,,37.6475,126.7973,gppd
+142569,Imha,Hydro,50.0,"MW, basis not stated",,,Korea Electric Power Company,,36.5384,128.8813,gppd
+142570,Incheon,Gas,1462.447,"MW, basis not stated",,2005.0,Korea Midland Power,Korea Midland Power (KOMIPO),37.5111,126.6078,gppd
+142571,Ipo,Hydro,3.0,"MW, basis not stated",,,Korea Water Resources Corporation,,37.4041,127.5367,gppd
+142572,Jeju,Oil,255.0,"MW, basis not stated",,,Korea Midland Power (KOMIPO),,33.5352,126.5961,gppd
+142573,Jeju Offshore,Wind,30.0,"MW, basis not stated",,2017.0,"Doosan Enerbility Co., Ltd. (formerly Doosan Heavy Industries)","KOEN - Korea South East Power Co., Ltd (KOSEP) - 한국남동발전",33.369,126.191,gppd
+142574,Jeju Self Governing Wind Farm,Wind,15.0,"MW, basis not stated",,,Jeju Special Self-Governing Province Agency,,33.3924,126.7374,gppd
+142575,Jinju Landfill Gas,"Other (biomass, waste, geothermal, ...)",15.0,"MW, basis not stated",,,"Jinju City ; Nurieconet Co., Ltd.",,35.1195,128.017,gppd
+142576,Juksan,Hydro,1.0,"MW, basis not stated",,,Korea Water Resources Corporation,,34.9734,126.6313,gppd
+142577,KDHC Daegu,"Other (biomass, waste, geothermal, ...)",3.0,"MW, basis not stated",,,,,35.8311,128.4896,gppd
+142578,KOMIPO Incheon,Gas,1960.0,"MW, basis not stated",,,Korea Midland Power Company,,37.5109,126.609,gppd
+142579,Kori,Nuclear,3137.0,"MW, basis not stated",,,Korea Hydro and Nuclear,,35.3199,129.2948,gppd
+142580,Kwangyang,Gas,1071.0,"MW, basis not stated",,2006.0,SK Holdings,,34.8895,127.7747,gppd
+142581,Mokpo,"Other (biomass, waste, geothermal, ...)",2.12,"MW, basis not stated",,,,,34.8328,126.4096,gppd
+142582,Muju,Hydro,600.0,"MW, basis not stated",,,Korea Electric Power Company,,35.9632,127.705,gppd
+142583,Nakdan,Hydro,3.0,"MW, basis not stated",,,Korea Water Resources Corporation,,36.3591,128.3068,gppd
+142584,Oseong,Gas,830.0,"MW, basis not stated",,2013.0,SK Holdings,,37.0254,127.0027,gppd
+142585,Paju,Gas,515.0,"MW, basis not stated",,2016.0,Korea District Heating,,37.8285,126.787,gppd
+142586,Paldang,Hydro,120.0,"MW, basis not stated",,1973.0,Korea Hydro and Nuclear,,37.5286,127.2803,gppd
+142587,Pocheon,Gas,1560.0,"MW, basis not stated",,2014.0,,,37.9465,127.1689,gppd
+142588,Pohang Works,Gas,345.0,"MW, basis not stated",,2001.0,POSCO,,36.0321,129.417,gppd
+142589,Pyeongtaek,Oil,1400.0,"MW, basis not stated",,,Korea Western Power,,37.0041,126.7946,gppd
+142590,Pyeongtaek,Gas,1348.0,"MW, basis not stated",,,Korea Western Power,,37.0075,126.7953,gppd
+142591,Saemangeum Ocise,Coal,305.0,"MW, basis not stated",,2016.0,Doosan Group,,35.9399,126.5668,gppd
+142592,Samcheok Green power station,Coal,2044.0,"MW, basis not stated",,2016.0,Korea Southern Power,,37.186,129.3418,gppd
+142593,Samcheonpo,Coal,3240.0,"MW, basis not stated",,,Korea South East Power (KOSEP),,34.9103,128.1085,gppd
+142594,Samdal,Wind,33.0,"MW, basis not stated",,,,,33.3952,126.8213,gppd
+142595,Samnangjin,Hydro,600.0,"MW, basis not stated",,,Korea Electric Power Company,,35.4127,128.876,gppd
+142596,Sancheong,Hydro,700.0,"MW, basis not stated",,,Korea Electric Power Company,,35.2563,127.7763,gppd
+142597,Sangju,Hydro,3.0,"MW, basis not stated",,,Korea Water Resources Corporation,,36.1408,128.3525,gppd
+142598,Seagull power station,Coal,421.0,"MW, basis not stated",,2014.0,Gungjang Energy Co Ltd,,35.9779,126.6383,gppd
+142599,Sejong,Hydro,2.3,"MW, basis not stated",,,Korea Water Resources Corporation,,36.4727,127.26,gppd
+142600,Sejong City,Gas,550.0,"MW, basis not stated",,2013.0,Korea Midland Power Company,,36.4683,127.2479,gppd
+142601,Seocheon,Coal,400.0,"MW, basis not stated",,1983.0,Korea Midland Power (KOMIPO),,36.1358,126.4961,gppd
+142602,Seoincheon,Gas,1800.0,"MW, basis not stated",,1992.0,Korea Western Power,,37.5363,126.6027,gppd
+142603,Seungchon,Hydro,1.0,"MW, basis not stated",,,Korea Water Resources Corporation,,35.0673,126.7634,gppd
+142604,Shin Boryeong power station,Coal,2000.0,"MW, basis not stated",,2017.0,Korea Midland Power,,36.3846,126.4862,gppd
+142605,Shin-Kori,Nuclear,3340.0,"MW, basis not stated",,,Korea Hydro and Nuclear,,35.3271,129.3017,gppd
+142606,Shin-Wolsong,Nuclear,2000.0,"MW, basis not stated",,2012.0,Korea Hydro and Nuclear,,35.7221,129.4786,gppd
+142607,Shinan,Wind,3.0,"MW, basis not stated",,,,,38.0208,128.4965,gppd
+142608,Shinincheon,Gas,1800.0,"MW, basis not stated",,2012.0,Korea Southern Power,,37.508,126.6159,gppd
+142609,Sihwa Lake Tidal Power Plant,"Other (biomass, waste, geothermal, ...)",254.0,"MW, basis not stated",,,Korea Water Resources Corporation,,37.3142,126.6136,gppd
+142610,Somjingang (Chilbo),Hydro,34.0,"MW, basis not stated",,,Korea Electric Power Company,,34.9191,126.857,gppd
+142611,Song-do,Gas,211.0,"MW, basis not stated",,2010.0,Incheon total Energy Co.  LTD,,37.3496,126.6047,gppd
+142612,Soyang gang,Hydro,200.0,"MW, basis not stated",,,Korea Electric Power Company,,37.9445,127.8115,gppd
+142613,Sudokwon,"Other (biomass, waste, geothermal, ...)",50.0,"MW, basis not stated",,,Sudokwon Landfill site management Corporation,,37.5813,126.6464,gppd
+142614,Sungsan,Wind,20.0,"MW, basis not stated",,,Korea Southern Power Company,,33.4397,126.8348,gppd
+142615,Suwan Energy,Gas,118.0,"MW, basis not stated",,2011.0,KHDC,,35.1968,126.8305,gppd
+142616,Taean,Coal,4000.0,"MW, basis not stated",,,Korea Western Power,,36.904,126.233,gppd
+142617,Taebaek Wind park,Wind,18.0,"MW, basis not stated",,,"Taebaek Wind Power Co., Ltd.",,37.3437,129.0018,gppd
+142618,Taegisan,Wind,40.0,"MW, basis not stated",,,,,37.4395,128.2698,gppd
+142619,Uiam,Hydro,48.0,"MW, basis not stated",,1967.0,Korea Hydro and Nuclear,,37.836,127.6779,gppd
+142620,Ulsan,Oil,3000.0,"MW, basis not stated",,,Korea East West Power,,35.4754,129.3812,gppd
+142621,Wolsong,Nuclear,2799.0,"MW, basis not stated",,,Korea Hydro and Nuclear,,35.7111,129.4743,gppd
+142622,Yangyang,Hydro,1000.0,"MW, basis not stated",,,Korea Electric Power Company,,38.0163,128.5467,gppd
+142623,Yecheon,Hydro,800.0,"MW, basis not stated",,,Korea Electric Power Company,,36.5678,128.8761,gppd
+142624,Yeoju,Hydro,5.0,"MW, basis not stated",,,Korea Water Resources Corporation,,37.3263,127.6052,gppd
+142625,Yeong Yang,Wind,61.5,"MW, basis not stated",,2009.0,,,36.5692,129.2363,gppd
+142626,Yeongdong,Coal,325.0,"MW, basis not stated",,,Korea South East Power (KOSEP),,37.7386,128.9812,gppd
+142627,Yeongheung,Coal,5080.0,"MW, basis not stated",,,Korea South East Power (KOSEP),,37.2369,126.4361,gppd
+142628,Yeongheung,Wind,22.0,"MW, basis not stated",,,,,33.4397,126.8349,gppd
+142629,Yeongnam,Coal,400.0,"MW, basis not stated",,,Korea Southern Power,,35.5141,129.3835,gppd
+142630,Yeongwol,Gas,848.0,"MW, basis not stated",,2010.0,Korea Southern Power,,37.163,128.4924,gppd
+142631,Yeosu,Coal,678.0,"MW, basis not stated",,2011.0,Korea South East Power (KOSEP),,34.8393,127.6908,gppd
+142632,Yoesu Lotte,Gas,86.2,"MW, basis not stated",,2003.0,Lotte Group,,34.8414,127.6929,gppd
+142633,Youngduk,Wind,39.6,"MW, basis not stated",,,Youngduk Wind Power Co.  Ltd,,36.4149,129.4141,gppd
+142634,Yulchon,Gas,1475.0,"MW, basis not stated",,,CGN Meiya Power Holding Company,,34.913,127.593,gppd
+181543,하남IDC,Data center,,,,,,이지스자산운용,37.551324,127.194957,osm_dc
+178792,Dream Mark One Data Center,Data center,,,,2004.0,,,37.485912,126.891565,osm_dc
+179795,KT 용산 IDC,Data center,,,,,,KT,37.535337,126.958951,osm_dc
+183238,,Data center,,,,,,NHN,37.889264,127.773597,osm_dc
+183239,네이버데이터센터 각,Data center,,,,,,NHN,37.8893,127.773838,osm_dc
+183243,,Data center,,,,,,,34.77776,128.640974,osm_dc
+183760,,Data center,,,,,,,35.249855,128.863516,osm_dc
+184714,Gak Sejong,Data center,,,,,,네이버,36.508122,127.340633,osm_dc
+184774,하남데이터센터,Data center,,,,2023.0,,이지스자산운용,37.551267,127.195225,osm_dc
+184775,전상동,Data center,,,,,,,37.550277,127.195384,osm_dc
+185140,KR1 강남데이터센터,Data center,,,,,,엠피리온 디지털,37.458107,127.037832,osm_dc
+178793,SK Broadband IDC,Data center,,,,2021.0,,SK브로드밴드,37.475794,126.887834,osm_dc
+185419,국가정보자원관리원 대구센터,Data center,,,,,,,35.968579,128.706436,osm_dc
+185926,검단구 임시청사 정보통신센터,Data center,,,,,,,37.592347,126.680143,osm_dc
+186049,포스코DX 충주클라우드데이터센터,Data center,,,,,,,37.002868,127.817121,osm_dc

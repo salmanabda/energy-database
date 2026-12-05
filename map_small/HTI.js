@@ -1,0 +1,1 @@
+window.__pvSmall("HTI",{"23482":[18.48112,-73.95382,null,"Project de Centrale Electrique Solaire",90,"",23482,4,"",null,"l",0,null,0,null,null,"",0,null,"",""],"24038":[18.71535,-72.35443,null,"",90,"",24038,4,"",3.9,"l",0,null,0,null,null,"",0,null,"",""]});

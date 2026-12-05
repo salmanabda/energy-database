@@ -1,0 +1,520 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11312,Alfonsine Solar Park,Solar PV,36.2,"MW, basis not stated",,2010.0,,,44.572354,11.989736,"gppd, osm"
+11313,Acquacandida Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,OPDE Photovoltaics,,40.424272,17.498337,"gppd, osm"
+11314,Centrale Solare Eurelios,Solar PV,8.8,"MW, basis not stated",,,,,37.649088,14.803878,"gppd, osm"
+11315,Adriatic Arena Solar Power Plant,Solar PV,2.2,"MW, basis not stated",,,Solarig Holding,,43.902925,12.864946,"gppd, osm"
+11316,Akralux,Solar PV,4.4,"MW, basis not stated",,,,,37.21002,13.704486,"gppd, osm"
+11317,Alessandria AL47A Solar Power Plant,Solar PV,5.0,"MW, basis not stated",,,Envalue GmbH,,44.890364,8.741017,"gppd, osm"
+11318,Alessandria AL47B Solar Power Plant,Solar PV,1.2,"MW, basis not stated",,,OPDE Photovoltaics,,44.887701,8.74084,"gppd, osm"
+11319,Alessano Solar Power Plant,Solar PV,2.7,"MW, basis not stated",,,Solarig Holding,,39.904579,18.332593,"gppd, osm"
+11320,Reno Solar 2,Solar PV,25.0,"MW, basis not stated",,,,,44.576042,12.013101,"gppd, osm"
+11321,Altamura,Solar PV,5.0,"MW, basis not stated",,,,,40.352248,18.126346,"gppd, osm"
+11322,Altomonte,Solar PV,8.8,"MW, basis not stated",,,,,39.693329,16.231178,"gppd, osm"
+11323,Ana Rosa Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,9REN,,40.117654,18.124161,"gppd, osm"
+11324,Anagni,Solar PV,6.7,"MW, basis not stated",,,,,41.747154,13.074027,"gppd, osm"
+11325,Andria - Solaer Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Solaer,,41.219829,16.23391,"gppd, osm"
+11326,Anzi Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Solaer,,40.504832,15.900143,"gppd, osm"
+11327,Archimede,Solar PV,4.7,"MW, basis not stated",,,,,37.133,15.217,gppd
+11328,Assemini,Solar PV,26.0,"MW, basis not stated",,,,,39.315,9.03,gppd
+11329,Bagnaria Arsa,Solar PV,5.0,"MW, basis not stated",,,,,45.857449,13.292615,"gppd, osm"
+11330,Banna,Solar PV,9.4,"MW, basis not stated",,,,,44.946992,7.872763,"gppd, osm"
+11331,Barrafranca Solar Power Plant,Solar PV,5.0,"MW, basis not stated",,,Opde Photovoltaics,,37.3698,14.2189,gppd
+11332,Bellavista Solar Power Plant,Solar PV,6.0,"MW, basis not stated",,,Opde Photovoltaics,,41.657826,12.661786,"gppd, osm"
+11333,Bellpower Solar Power Plant,Solar PV,9.2,"MW, basis not stated",,2010.0,,,41.830716,15.848264,"gppd, osm"
+11334,Borgo San Lazzaro,Solar PV,10.5,"MW, basis not stated",,,,,40.564679,15.096375,"gppd, osm"
+11335,Borgo San Michele A,Solar PV,5.9,"MW, basis not stated",,,,,41.456001,12.981634,"gppd, osm"
+11336,Bosco Marengo Solar Power Plant,Solar PV,6.5,"MW, basis not stated",,,Opde Photovoltaics,,44.837351,8.749547,"gppd, osm"
+11337,Brindisi,Solar PV,7.2,"MW, basis not stated",,,,,40.63098,17.834123,"gppd, osm"
+11338,Brindisi A,Solar PV,15.0,"MW, basis not stated",,,,,40.585762,17.904052,"gppd, osm"
+11339,Brindisi B,Solar PV,30.0,"MW, basis not stated",,,,,40.612159,17.862716,"gppd, osm"
+11340,Brindisi C,Solar PV,6.0,"MW, basis not stated",,,,,40.57798,17.840829,"gppd, osm"
+11341,Brindisi D,Solar PV,10.0,"MW, basis not stated",,,,,40.602925,17.812235,"gppd, osm"
+11342,Brindisi ITA-3,Solar PV,5.0,"MW, basis not stated",,,,,40.548729,17.910449,"gppd, osm"
+11343,Brindisi Sud I,Solar PV,6.5,"MW, basis not stated",,,,,40.509046,17.973774,"gppd, osm"
+11344,Brindisi Sud II,Solar PV,6.6,"MW, basis not stated",,,,,40.507387,17.967762,"gppd, osm"
+11345,Bufalaro A,Solar PV,20.0,"MW, basis not stated",,,,,37.231327,15.1539,"gppd, osm"
+11346,Butera,Solar PV,6.0,"MW, basis not stated",,,,,37.143571,14.139856,"gppd, osm"
+11347,Caltagirone,Solar PV,11.0,"MW, basis not stated",,,,,37.175002,14.459478,"gppd, osm"
+11348,Canaro,Solar PV,6.0,"MW, basis not stated",,,,,44.9758,11.6264,gppd
+11349,Cangiano,Solar PV,4.8,"MW, basis not stated",,,,,41.723836,13.085541,"gppd, osm"
+11350,Carlino I,Solar PV,5.5,"MW, basis not stated",,,,,45.793961,13.204841,"gppd, osm"
+11351,Carlino II,Solar PV,9.9,"MW, basis not stated",,,,,45.787,13.159,gppd
+11352,Carlino III,Solar PV,6.1,"MW, basis not stated",,,,,45.788,13.138,gppd
+11353,Carpino 1 Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Montebalito EnergÌ_as Renovables (MTBren),,41.821275,15.853365,"gppd, osm"
+11354,Carpino 2 Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,,,41.8304,15.8484,gppd
+11355,Casale Monferrato Solar Power Plant,Solar PV,1.2,"MW, basis not stated",,,Opde Photovoltaics,,45.0468,8.4256,gppd
+11356,Casanova,Solar PV,4.1,"MW, basis not stated",,,,,44.876171,7.786489,"gppd, osm"
+11357,Cascina Bonaparte,Solar PV,4.3,"MW, basis not stated",,,,,45.133,8.821,gppd
+11358,Cascina Campagna,Solar PV,4.5,"MW, basis not stated",,,,,45.481839,8.145293,"gppd, osm"
+11359,Cascinotto,Solar PV,4.5,"MW, basis not stated",,,,,45.482,8.146,gppd
+11360,Cassano I,Solar PV,8.8,"MW, basis not stated",,,,,44.747813,8.852465,"gppd, osm"
+11361,Cassano II,Solar PV,4.3,"MW, basis not stated",,,,,44.750016,8.836666,"gppd, osm"
+11362,Cassiopea,Solar PV,20.0,"MW, basis not stated",,,,,42.380338,11.596655,"gppd, osm"
+11363,Castellaneta,Solar PV,14.0,"MW, basis not stated",,,,,40.6567,16.8981,gppd
+11364,Catania,Solar PV,9.9,"MW, basis not stated",,,,,37.398323,14.967199,"gppd, osm"
+11365,Catania A,Solar PV,8.5,"MW, basis not stated",,,,,37.409,14.95,gppd
+11366,Cellere A,Solar PV,8.0,"MW, basis not stated",,,,,42.533991,11.79239,"gppd, osm"
+11367,Cellino San Marco,Solar PV,42.7,"MW, basis not stated",,,,,40.515279,17.931551,"gppd, osm"
+11368,Centauro,Solar PV,8.0,"MW, basis not stated",,,,,42.366294,11.597502,"gppd, osm"
+11369,Chiappaporazzito,Solar PV,4.9,"MW, basis not stated",,,,,37.0162,14.5072,gppd
+11370,Chiaramonte Gulfi Solar Power Plant,Solar PV,4.0,"MW, basis not stated",,,OPDE Photovoltaics,,36.996931,14.64551,"gppd, osm"
+11371,Ciminna,Solar PV,6.8,"MW, basis not stated",,,,,37.871,13.507,gppd
+11372,Cisterna di Latina,Solar PV,5.2,"MW, basis not stated",,,,,41.576501,12.872016,"gppd, osm"
+11373,Colleferro,Solar PV,18.2,"MW, basis not stated",,,,,41.759238,13.013441,"gppd, osm"
+11374,Corinaldo II,Solar PV,5.7,"MW, basis not stated",,,,,43.661616,13.020446,"gppd, osm"
+11375,Corridonia,Solar PV,4.4,"MW, basis not stated",,,,,43.265096,13.569418,"gppd, osm"
+11376,Cozzi Battaglia,Solar PV,13.2,"MW, basis not stated",,,,,37.288604,15.10663,"gppd, osm"
+11377,Craco,Solar PV,12.0,"MW, basis not stated",,,,,40.3566,16.468,gppd
+11378,DE Stern,Solar PV,6.2,"MW, basis not stated",,,,,44.875138,10.410891,"gppd, osm"
+11379,Deliceto,Solar PV,12.6,"MW, basis not stated",,,,,41.217,15.487,gppd
+11380,Parco fotovoltaico di Rovigo,Solar PV,70.0,"MW, basis not stated",,2010.0,,SunEdison,45.037536,11.57003,"gppd, osm"
+11381,Enermill,Solar PV,16.0,"MW, basis not stated",,,,,45.274,8.041,gppd
+11382,Erika Solar Power Plant,Solar PV,18.4,"MW, basis not stated",,,,,37.689686,12.722959,"gppd, osm"
+11383,Fattoria Bancina A,Solar PV,8.0,"MW, basis not stated",,,,,37.21635,13.719955,"gppd, osm"
+11384,Impianto fotovoltaico di via Aranova,Solar PV,11.7,"MW, basis not stated",,,,Rete Solare,44.827693,11.573273,"gppd, osm"
+11385,Impianto Fotovoltaico Focomorto 2,Solar PV,12.0,"MW, basis not stated",,,,,44.836225,11.684411,"gppd, osm"
+11386,Fiumesanto,Solar PV,33.3,"MW, basis not stated",,,,,40.825105,8.320296,"gppd, osm"
+11387,Foggia - X-Helio Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,,,41.482047,15.608874,"gppd, osm"
+11388,Fosca,Solar PV,6.3,"MW, basis not stated",,,,,40.312607,17.997722,"gppd, osm"
+11389,Fossano Solar Power Plant,Solar PV,5.0,"MW, basis not stated",,,Enel Green Power SpA,,44.5725,7.7693,gppd
+11390,Francavilla,Solar PV,8.0,"MW, basis not stated",,,,,40.500132,17.499351,"gppd, osm"
+11391,GIRIFALCO,Solar PV,14.0,"MW, basis not stated",,,,,40.48,16.8005,gppd
+11392,Galatina,Solar PV,7.0,"MW, basis not stated",,,,,40.157715,18.14194,"gppd, osm"
+11393,Gamascia,Solar PV,9.6,"MW, basis not stated",,,,,40.15604,18.148261,"gppd, osm"
+11394,Genuini Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Gestamp Asetym Solar,,40.098993,18.144886,"gppd, osm"
+11395,Giarratana Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,Sunparking Pesaro Srl,,37.070452,14.78884,"gppd, osm"
+11396,Giave,Solar PV,16.0,"MW, basis not stated",,,,,40.467213,8.712825,"gppd, osm"
+11397,Giga,Solar PV,29.3,"MW, basis not stated",,,,,40.434125,16.850299,"gppd, osm"
+11398,Ginosa,Solar PV,6.5,"MW, basis not stated",,,,,40.491,16.735,gppd
+11399,Gioia del Colle,Solar PV,5.0,"MW, basis not stated",,,,,40.811987,16.883935,"gppd, osm"
+11400,Guagnano Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,,,40.413885,17.884362,"gppd, osm"
+11401,Guiglia,Solar PV,6.1,"MW, basis not stated",,2011.0,,Italgen,44.409689,10.985246,"gppd, osm"
+11402,Iglesias Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,Solar Asset Management,,39.295099,8.583248,"gppd, osm"
+11403,Ischia di Castro A,Solar PV,12.0,"MW, basis not stated",,,,,42.508054,11.695213,"gppd, osm"
+11404,Jesolo,Solar PV,5.2,"MW, basis not stated",,,,,45.5619,12.6294,gppd
+11405,La Brava Solar Power Plant,Solar PV,13.0,"MW, basis not stated",,,,,45.951439,13.402915,"gppd, osm"
+11406,Lady Lucrecia Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,9REN,,40.195463,18.214564,"gppd, osm"
+11407,Lanuvio,Solar PV,23.7,"MW, basis not stated",,,,,41.658,12.66,gppd
+11408,Lapedona Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Solaer,,43.122553,13.768007,"gppd, osm"
+11409,Lecce A,Solar PV,11.0,"MW, basis not stated",,,,,40.368,18.101,gppd
+11410,Librandello,Solar PV,9.1,"MW, basis not stated",,,,,37.010112,14.638025,"gppd, osm"
+11411,Loreo,Solar PV,12.6,"MW, basis not stated",,,,,45.02912,12.180718,"gppd, osm"
+11412,Lucera Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Envalue GmbH,,41.471,15.4122,gppd
+11413,MDC B,Solar PV,6.0,"MW, basis not stated",,,,,42.39209,11.613309,"gppd, osm"
+11414,Macchiareddu,Solar PV,7.2,"MW, basis not stated",,,,,39.245371,8.956538,"gppd, osm"
+11415,Macchie Parisi,Solar PV,4.5,"MW, basis not stated",,,,,40.535787,17.888418,"gppd, osm"
+11416,Mandrella Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Gestamp Asetym Solar,,40.113876,18.139825,"gppd, osm"
+11417,Manduria,Solar PV,7.6,"MW, basis not stated",,,,,40.444261,17.640495,"gppd, osm"
+11418,Manduria A,Solar PV,8.0,"MW, basis not stated",,,,,40.4522,17.6056,gppd
+11419,Manzano,Solar PV,11.0,MWdc,,,,,45.964504,13.372799,"gppd, osm"
+11420,Marrubiu 1+2,Solar PV,7.7,"MW, basis not stated",,,,,39.741726,8.668296,"gppd, osm"
+11421,Massazza A,Solar PV,4.0,"MW, basis not stated",,,,,45.481833,8.108221,"gppd, osm"
+11422,Masseria Martellotta Solar Power Plant,Solar PV,8.0,"MW, basis not stated",,,,,40.576902,16.971824,"gppd, osm"
+11423,Masseria Rossa 1 Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,9REN,,40.395224,17.416827,"gppd, osm"
+11424,Massoli Terni Solar Power Plant,Solar PV,2.3,"MW, basis not stated",,,,,42.510549,12.618891,"gppd, osm"
+11425,Maviglia Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,9REN,,40.3175,17.5873,gppd
+11426,MdC A,Solar PV,8.0,"MW, basis not stated",,,,,42.387479,11.569588,"gppd, osm"
+11427,MdC ENEL,Solar PV,6.0,"MW, basis not stated",,,,,42.3599,11.5203,gppd
+11428,MdC ESA,Solar PV,4.0,"MW, basis not stated",,,,,42.388125,11.60659,"gppd, osm"
+11429,MdC III+IV,Solar PV,44.0,"MW, basis not stated",,,,,42.408718,11.572552,"gppd, osm"
+11430,MdC Octopus,Solar PV,57.4,"MW, basis not stated",,,,,42.388474,11.577109,"gppd, osm"
+11431,MdC Octopus N,Solar PV,12.0,"MW, basis not stated",,,,,42.425808,11.580092,"gppd, osm"
+11432,MdC Octopus NW,Solar PV,17.0,"MW, basis not stated",,,,,42.414712,11.575245,"gppd, osm"
+11433,MdC Octopus S,Solar PV,12.0,"MW, basis not stated",,,,,42.385143,11.59256,"gppd, osm"
+11434,MdC Octopus SE,Solar PV,15.0,"MW, basis not stated",,,,,42.383368,11.601408,"gppd, osm"
+11435,MdC Octopus SW,Solar PV,14.0,"MW, basis not stated",,,,,42.395193,11.559388,"gppd, osm"
+11436,MdC SolarWorld,Solar PV,13.3,"MW, basis not stated",,,,,42.395361,11.595239,"gppd, osm"
+11437,Meatiri Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,9REN,,40.1563,18.2334,gppd
+11438,Mesagne 1,Solar PV,6.3,"MW, basis not stated",,,,,40.532502,17.889034,"gppd, osm"
+11439,Mesagne C,Solar PV,5.0,"MW, basis not stated",,,,,40.489404,17.843912,"gppd, osm"
+11440,Mesagne E,Solar PV,5.0,"MW, basis not stated",,,,,40.600627,17.796492,"gppd, osm"
+11441,Mesagne Greenhouses,Solar PV,9.4,"MW, basis not stated",,,,,40.598374,17.796087,"gppd, osm"
+11442,Mesagne ITA-3,Solar PV,5.0,"MW, basis not stated",,,,,40.542899,17.90456,"gppd, osm"
+11443,Monreale,Solar PV,5.0,"MW, basis not stated",,,,,37.867557,13.069404,"gppd, osm"
+11444,Monreale A,Solar PV,5.0,"MW, basis not stated",,,,,37.951362,13.265204,"gppd, osm"
+11445,Monreale B,Solar PV,4.0,"MW, basis not stated",,,,,37.946084,13.26228,"gppd, osm"
+11446,Monreale C,Solar PV,11.0,"MW, basis not stated",,,,,37.908245,13.315014,"gppd, osm"
+11447,Monreale D,Solar PV,6.5,"MW, basis not stated",,,,,37.923566,13.343321,"gppd, osm"
+11448,Montalto di Castro - Solaer Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Solaer,,42.406756,11.609989,"gppd, osm"
+11449,Monte San Pietrangeli Solar Power Plant,Solar PV,5.7,"MW, basis not stated",,,Solaria EnergÌ_a y Medio Ambiente SA,,43.195217,13.600022,"gppd, osm"
+11450,Impianto Fotovoltaico Monte di Eboli,Solar PV,24.0,"MW, basis not stated",,,,,40.629388,15.030516,"gppd, osm"
+11451,Nicoletto Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,GP Joule GmbH,,43.672435,10.736476,"gppd, osm"
+11452,Impianto Fotovoltaico,Solar PV,4.5,"MW, basis not stated",,,,,44.775691,10.176727,"gppd, osm"
+11453,Novi Fossati,Solar PV,4.6,"MW, basis not stated",,,,,44.809145,8.757392,"gppd, osm"
+11454,ORSA MAGGIORE,Solar PV,15.0,"MW, basis not stated",,2009.0,,Enel,42.360032,11.52118,"gppd, osm"
+11455,Oria,Solar PV,5.9,"MW, basis not stated",,,,,40.473773,17.646512,"gppd, osm"
+11456,PRIOLO GARGALLO,Solar PV,13.0,"MW, basis not stated",,,,,37.167872,15.163971,"gppd, osm"
+11457,Palo 7,Solar PV,7.0,"MW, basis not stated",,,,,41.05223,16.632262,"gppd, osm"
+11458,Panevino,Solar PV,5.0,"MW, basis not stated",,,,,41.542194,12.742273,"gppd, osm"
+11459,Pedale Solar Power Plant,Solar PV,2.99,"MW, basis not stated",,,,,41.078775,16.356326,"gppd, osm"
+11460,Petrosina,Solar PV,5.0,"MW, basis not stated",,,,,40.521927,17.839262,"gppd, osm"
+11461,Piadena,Solar PV,5.9,"MW, basis not stated",,,,,45.1212,10.3744,gppd
+11462,Pian del Medico Solar Power Plant,Solar PV,2.3,"MW, basis not stated",,,Solarig Holding,,43.487974,13.228463,"gppd, osm"
+11463,Piano Corallo,Solar PV,4.5,"MW, basis not stated",,,,Eni,37.051314,14.296673,"gppd, osm"
+11464,Piccolo Carlo Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Solaer,,40.036684,18.362932,"gppd, osm"
+11465,Pietrafitta,Solar PV,15.0,"MW, basis not stated",,,,,41.451082,15.469212,"gppd, osm"
+11466,Poggiorsini,Solar PV,5.0,"MW, basis not stated",,,,,40.9277,16.2486,gppd
+11467,Polesine,Solar PV,4.6,"MW, basis not stated",,,,,44.9877,10.1006,gppd
+11468,Pozzilli Solar Power Plant,Solar PV,2.9,"MW, basis not stated",,,Solaer,,41.504973,14.087646,"gppd, osm"
+11469,Pozzo d'Adda Solar Power Plant,Solar PV,3.0,"MW, basis not stated",,,,,45.5738,9.4927,gppd
+11470,Pozzolo Formigaro Solar Power Plant,Solar PV,4.1,"MW, basis not stated",,,Enel Green Power SpA,,44.830794,8.774037,"gppd, osm"
+11471,Quattordio Solar Power Plant,Solar PV,1.4,"MW, basis not stated",,,Carpevigo AG,,44.905913,8.434222,"gppd, osm"
+11472,Resinè,Solar PV,9.5,"MW, basis not stated",,,,,36.912136,14.479424,"gppd, osm"
+11473,Rinaldone,Solar PV,5.0,"MW, basis not stated",,,,,42.466332,12.101502,"gppd, osm"
+11474,Rovigo Solar Power Plant,Solar PV,15.0,"MW, basis not stated",,,,,45.0374,11.5705,gppd
+11475,Sabaudia,Solar PV,6.0,"MW, basis not stated",,,,,41.405355,13.029606,"gppd, osm"
+11476,Saint Lucia,Solar PV,9.3,"MW, basis not stated",,,,,39.372257,8.924731,"gppd, osm"
+11477,Sale Solar Power Plant,Solar PV,1.7,"MW, basis not stated",,,,,44.97162,8.833966,"gppd, osm"
+11478,San Benedetto di Marsi A,Solar PV,5.0,"MW, basis not stated",,,,,42.022627,13.602052,"gppd, osm"
+11479,San Benedetto di Marsi FS,Solar PV,4.8,"MW, basis not stated",,,,,42.028068,13.637286,"gppd, osm"
+11480,San Benedetto di Marsi SDX,Solar PV,5.2,"MW, basis not stated",,,,,42.027991,13.626442,"gppd, osm"
+11481,San Donaci - Geosol Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Solaer,,40.464484,17.881111,"gppd, osm"
+11482,San Floro,Solar PV,24.0,"MW, basis not stated",,,,,38.846232,16.479654,"gppd, osm"
+11483,San Gillio Solar Power Plant,Solar PV,4.8,"MW, basis not stated",,,Opde,,45.138742,7.50754,"gppd, osm"
+11484,San Pancrazio Salentino Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Solar Asset Management,,40.390508,17.855379,"gppd, osm"
+11485,San Quirico,Solar PV,4.5,"MW, basis not stated",,,,,44.921509,10.299356,"gppd, osm"
+11486,San Vito dei Normanni - BR08 Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Gestamp Asetym Solar,,40.6359,17.7149,gppd
+11487,San Vito dei Normanni - BR14 Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Gestamp Asetym Solar,,40.6777,17.704844,"gppd, osm"
+11488,Sant' Alberto,Solar PV,34.6,"MW, basis not stated",,,,,44.510127,12.156697,"gppd, osm"
+11489,Sant'Alberto 2,Solar PV,24.0,"MW, basis not stated",,,,,44.5097,12.1638,gppd
+11490,Santa Croce Camerina,Solar PV,8.4,"MW, basis not stated",,,,,36.814406,14.542482,"gppd, osm"
+11491,Santa Margherita del Belice,Solar PV,5.6,"MW, basis not stated",,,,,37.691501,13.055734,"gppd, osm"
+11492,Santa Maria VSL,Solar PV,5.0,"MW, basis not stated",,,,,41.518903,13.780407,"gppd, osm"
+11493,Santa Maria in Piana,Solar PV,4.9,"MW, basis not stated",,,,,43.279418,13.269062,"gppd, osm"
+11494,Sapeu Solar Power Plant,Solar PV,3.6,"MW, basis not stated",,,,,37.6036,14.3286,gppd
+11495,Sclafani Bagni,Solar PV,6.8,"MW, basis not stated",,,,,37.76354,13.882706,"gppd, osm"
+11496,Serenissima Solar Park,Solar PV,48.0,"MW, basis not stated",,,,,44.946089,11.655663,"gppd, osm"
+11497,Serre Persano Difesa Solar Power Plant,Solar PV,21.0,"MW, basis not stated",,,,,40.572605,15.111174,"gppd, osm"
+11498,Serre Persano Solar Power Plant,Solar PV,6.5,"MW, basis not stated",,,OPDE Photovoltaics,,40.575802,15.118887,"gppd, osm"
+11499,Campo Fotovoltaico di Sessa,Solar PV,7.0,"MW, basis not stated",,,,,41.219263,13.881668,"gppd, osm"
+11500,SiSen,Solar PV,8.0,"MW, basis not stated",,,,,41.560263,15.692906,"gppd, osm"
+11501,Soleto,Solar PV,4.9,"MW, basis not stated",,,,,40.1957,18.215836,"gppd, osm"
+11502,Spinazzola A,Solar PV,5.0,"MW, basis not stated",,,,,40.945917,16.221938,"gppd, osm"
+11503,Spineto,Solar PV,8.0,"MW, basis not stated",,,,,40.577463,15.104014,"gppd, osm"
+11504,Striano,Solar PV,6.0,"MW, basis not stated",,,,,40.826913,14.55691,"gppd, osm"
+11505,Su Scioffu,Solar PV,20.0,"MW, basis not stated",,,Enel Green Power SpA,,39.412406,8.966672,"gppd, osm"
+11506,Suvereto,Solar PV,6.1,"MW, basis not stated",,,,,43.050673,10.696212,"gppd, osm"
+11507,Ternavasso,Solar PV,7.8,"MW, basis not stated",,,,,44.856859,7.851414,"gppd, osm"
+11508,Torchiarolo,Solar PV,8.0,"MW, basis not stated",,,,,40.510099,18.010941,"gppd, osm"
+11509,Torrazza Piemonte A,Solar PV,10.0,"MW, basis not stated",,,,,45.224838,7.968669,"gppd, osm"
+11510,Tortona Pantaleona Solar Power Plant,Solar PV,7.0,"MW, basis not stated",,,9REN,,44.879721,8.789043,"gppd, osm"
+11511,Tortona Ponzana Solar Power Plant,Solar PV,6.2,"MW, basis not stated",,,Enel Green Power SpA,,44.839637,8.777445,"gppd, osm"
+11512,Centrale Fotovoltaica Treia 7 s.a.s. di Progetto Marche s.r.l.,Solar PV,9.991,"MW, basis not stated",,,,,43.337072,13.313333,"gppd, osm"
+11513,Treia 6A - Impianto fotovoltaico Collevago,Solar PV,3.2,"MW, basis not stated",,,,,43.340741,13.346219,"gppd, osm"
+11514,Troia,Solar PV,13.5,"MW, basis not stated",,,,,41.339609,15.262004,"gppd, osm"
+11515,Troia T1 Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Gestamp Asetym Solar,,41.361402,15.363182,"gppd, osm"
+11516,Troia T10 Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Solaer,,41.360828,15.383779,"gppd, osm"
+11517,Troia T3 Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Solaer,,41.36028,15.350777,"gppd, osm"
+11518,Troia T7 Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Solaer,,41.364008,15.341687,"gppd, osm"
+11519,Troia T8 Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Solaer,,41.359673,15.371063,"gppd, osm"
+11520,Troia T9 Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Solaer,,41.359584,15.380849,"gppd, osm"
+11521,Troina,Solar PV,5.2,"MW, basis not stated",,,,,37.739108,14.577259,"gppd, osm"
+11522,Tuttosole Solar Power Plant,Solar PV,1.5,"MW, basis not stated",,,Opde Photovoltaics,,43.671595,10.714887,"gppd, osm"
+11523,Uras 1+2,Solar PV,4.8,"MW, basis not stated",,,,,39.736357,8.665532,"gppd, osm"
+11524,Uta Solar Power Plant,Solar PV,5.8,"MW, basis not stated",,,9REN,,39.2848,8.9015,gppd
+11525,Vaglio Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,Carpevigo AG,,40.655945,15.966293,"gppd, osm"
+11526,Valentano,Solar PV,6.0,"MW, basis not stated",,,,,42.587419,11.806121,"gppd, osm"
+11527,Valmonte,Solar PV,6.8,"MW, basis not stated",,,,,41.764064,13.068827,"gppd, osm"
+11528,Vega Apulia,Solar PV,40.0,"MW, basis not stated",,,,,41.3598,15.3712,gppd
+11529,Viarolo,Solar PV,4.6,"MW, basis not stated",,,,,44.8575,10.2602,gppd
+11530,Villa Castelli Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Solaer,,40.570083,17.494262,"gppd, osm"
+11531,Villacidro REC,Solar PV,5.0,"MW, basis not stated",,,,,39.498219,8.786798,"gppd, osm"
+11532,Viniamari Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Gestamp Asetym Solar,,40.0216,18.3126,gppd
+11533,Viterbo KGAL,Solar PV,10.9,"MW, basis not stated",,,,,42.392075,11.713996,"gppd, osm"
+11534,Vittoria,Solar PV,9.3,"MW, basis not stated",,,,,36.987042,14.542229,"gppd, osm"
+55213,,Solar PV,1.0,"MW, basis not stated",,,,,43.210914,12.660696,osm
+55904,Impianto fotovoltaico di Milazzo,Solar PV,1.0,"MW, basis not stated",,2011.0,,Edison,38.204845,15.256579,osm
+56325,Rossi 1,Solar PV,20.0,"MW, basis not stated",,2022.0,,Acea,40.455851,16.377479,osm
+56759,"Parco Fotovoltaico ""Villareia""",Solar PV,8.899,"MW, basis not stated",,,,Absolute Energy,42.341022,14.093676,osm
+57077,,Solar PV,5.0,"MW, basis not stated",,,,SunCity,42.50231,14.089257,osm
+57340,,Solar PV,5.4,"MW, basis not stated",,,,ATI - IGIE,42.38439,14.291039,osm
+68390,Impianto fotovoltaico di Cascine Bianche,Solar PV,1.0,"MW, basis not stated",,,,Edison,44.754816,8.536265,osm
+68393,Impianto fotovoltaico di Oviglio,Solar PV,3.0,"MW, basis not stated",,,,Edison,44.868224,8.478828,osm
+68442,Centrale solare di Balangero,Solar PV,1.0,"MW, basis not stated",,,,,45.280397,7.539197,osm
+68464,,Solar PV,18.0,"MW, basis not stated",,2020.0,,Eni New Energy,45.177428,7.785689,osm
+68504,,Solar PV,16.0,"MW, basis not stated",,2024.0,,,45.375311,8.112699,osm
+68740,,Solar PV,3.7,"MW, basis not stated",,,,,43.684729,10.37935,osm
+68742,,Solar PV,1.0,"MW, basis not stated",,,,,43.889236,10.299683,osm
+68766,Parco Alival 1,Solar PV,1.0,"MW, basis not stated",,2010.0,,Alival Greenpower,43.813391,10.618369,osm
+68767,Parco Alival 2,Solar PV,1.0,"MW, basis not stated",,2010.0,,Alival Greenpower,43.812389,10.618416,osm
+68851,,Solar PV,16.75,"MW, basis not stated",,2024.0,,Altea Green Power SpA,44.732127,10.465616,osm
+68865,,Solar PV,2.0,"MW, basis not stated",,,,,44.572202,10.824775,osm
+68946,,Solar PV,2.0,"MW, basis not stated",,,,,44.58505,11.096593,osm
+68948,,Solar PV,2.0,"MW, basis not stated",,,,,44.614108,11.069894,osm
+69259,Centrale fotovoltaica Camporota s.r.l.,Solar PV,4.3,"MW, basis not stated",,,,,43.324038,13.355267,osm
+69466,,Solar PV,1.8,"MW, basis not stated",,,,,44.032246,12.608369,osm
+69793,Area ex Serbatoi,Solar PV,15.519,"MW, basis not stated",,,,Autorità di Sistema Portuale del Mare Adriatico centro settentrionale,44.429977,12.238467,osm
+69794,Area ex S.A.R.O.M.,Solar PV,21.636,"MW, basis not stated",,,,Autorità di Sistema Portuale del Mare Adriatico centro settentrionale,44.432107,12.2356,osm
+69795,Ponticelle,Solar PV,6.0,"MW, basis not stated",,,,Plenitude,44.458804,12.226268,osm
+69846,,Solar PV,1.0,"MW, basis not stated",,,,,44.84224,12.284231,osm
+70157,,Solar PV,1.0,"MW, basis not stated",,2011.0,,,45.67447,11.819535,osm
+70221,,Solar PV,1.122,"MW, basis not stated",,,,,45.93666,12.424597,osm
+70239,Ex Polveriera Mangiarotti,Solar PV,23.5,"MW, basis not stated",,,,,45.967777,12.95102,osm
+70257,Parco Solare Milleacque,Solar PV,3.0,"MW, basis not stated",,,,,46.021966,13.270804,osm
+70260,PV La Manganizza,Solar PV,8.16,"MW, basis not stated",,,,,45.990012,13.352499,osm
+70266,Fornasilla 1-4,Solar PV,31.91,"MW, basis not stated",,,,Envalue Italia srl,46.067878,13.312429,osm
+70269,,Solar PV,2.0,"MW, basis not stated",,,,,46.0544,13.413383,osm
+86467,Porto Torres photovoltaic park,Solar PV,31.0,"MW, basis not stated",,2020.0,,Eni New Energy,40.8367,8.341164,osm
+86477,Impianto fotovoltaico di Montalto di Castro,Solar PV,84.23,"MW, basis not stated",,2009.0,,,42.379457,11.591936,osm
+86542,Troia Solar Park,Solar PV,103.0,"MW, basis not stated",,,,Iren,41.397908,15.36724,osm
+87190,Ravenna,Solar PV,10.935,"MW, basis not stated",,,,FS Energy,44.433867,12.219754,osm
+139556,ACCEGLIO,Hydro,19.0,"MW, basis not stated",,,,,44.4742,7.0183,gppd
+139557,ACERRA,"Other (biomass, waste, geothermal, ...)",72.0,"MW, basis not stated",,,,,40.9319,14.385,gppd
+139558,ALTOMONTE,Gas,808.0,"MW, basis not stated",,2006.0,Edison,,39.7118,16.215,gppd
+139559,ANAPO C.LE,Hydro,500.0,"MW, basis not stated",,,,,37.1183,15.1394,gppd
+139560,API ENERGIA IGCC,Gas,280.0,"MW, basis not stated",,1999.0,Edipower,api raffineria di ancona,37.2814,13.521,gppd
+139561,ARDENNO,Hydro,56.0,"MW, basis not stated",,,,,46.1507,9.6301,gppd
+139562,ASSEMINI,Oil,177.0,"MW, basis not stated",,1992.0,Italy Ministry of Economy and Finance,,39.2269,8.9972,gppd
+139563,AUGUSTA C.LE,Oil,210.0,"MW, basis not stated",,1959.0,ENEL,,37.2083,15.1778,gppd
+139564,AVISE,Hydro,126.5,"MW, basis not stated",,,,,45.7089,7.1399,gppd
+139565,AZOTATI,Gas,240.0,"MW, basis not stated",,1993.0,Edison,,45.4511,12.2239,gppd
+139566,Andrea Palladio power station (FUSINA),Coal,976.0,"MW, basis not stated",,1971.0,Enel SpA,,45.4314,12.2468,gppd
+139567,BAGNORE 3,"Other (biomass, waste, geothermal, ...)",19.0,"MW, basis not stated",,1998.0,,,42.8416,11.5588,gppd
+139568,BAGNORE 4,"Other (biomass, waste, geothermal, ...)",39.0,"MW, basis not stated",,1998.0,,,42.8416,11.5588,gppd
+139569,BARGI CENTRALE,Hydro,281.0,"MW, basis not stated",,,,,44.1705,11.0888,gppd
+139570,BASCHI,Hydro,80.0,"MW, basis not stated",,,,,42.6564,12.2358,gppd
+139571,BOAZZO,Hydro,95.0,"MW, basis not stated",,,,,45.9955,10.5229,gppd
+139572,BRESSANONE,Hydro,89.0,"MW, basis not stated",,,Ghella,,46.7782,11.6321,gppd
+139573,BUSSI,Gas,125.0,"MW, basis not stated",,1994.0,Edison,,42.2002,13.8398,gppd
+139574,Brindisi Nord power station,Coal,640.0,"MW, basis not stated",,1974.0,Edipower SpA,,40.6432,17.9802,gppd
+139575,Brindisi Sud power station,Coal,2640.0,"MW, basis not stated",,1992.0,Enel SpA,,40.5632,18.0318,gppd
+139576,CADARESE,Hydro,68.0,"MW, basis not stated",,,,,46.2921,8.3038,gppd
+139577,CANDELA,Gas,400.0,"MW, basis not stated",,,Edison,,41.2014,15.4762,gppd
+139578,CAPRIATI,Hydro,113.0,"MW, basis not stated",,,,,41.4686,14.1454,gppd
+139579,CARBOLI 1,"Other (biomass, waste, geothermal, ...)",19.0,"MW, basis not stated",,1998.0,,,43.1369,10.8292,gppd
+139580,CARBOLI 2,"Other (biomass, waste, geothermal, ...)",19.0,"MW, basis not stated",,1997.0,,,43.1362,10.8289,gppd
+139581,CARDANO,Hydro,121.0,"MW, basis not stated",,,,,46.4927,11.3336,gppd
+139582,CASTELBELLO,Hydro,87.0,"MW, basis not stated",,,,,46.6253,10.9159,gppd
+139583,CASTROCUCCO,Hydro,83.0,"MW, basis not stated",,,,,39.9888,15.8085,gppd
+139584,CCGT APRILIA,Gas,787.0,"MW, basis not stated",,,,,41.5616,12.6337,gppd
+139585,CEDEGOLO,Hydro,130.0,"MW, basis not stated",,,,,46.0767,10.3496,gppd
+139586,CELANO,Gas,180.0,"MW, basis not stated",,1998.0,Grupo Industriale Maccaferri,,42.0458,13.5475,gppd
+139587,CENTRALE DI SCANDALE,Gas,826.0,"MW, basis not stated",,,Ergosud,,39.1022,17.0325,gppd
+139588,CENTRALE DI TEVEROLA,Gas,400.0,"MW, basis not stated",,2007.0,,,41.0092,14.2281,gppd
+139589,CENTRALE DI TURANO LODIGIANO - BERTONICO (LO),Gas,800.0,"MW, basis not stated",,2011.0,Ansalado Energia,,45.2268,9.6377,gppd
+139590,CENTRALE NATURNO,Hydro,175.0,"MW, basis not stated",,,,,46.6487,11.0051,gppd
+139591,CHIAVENNA,Hydro,60.0,"MW, basis not stated",,,,,46.3128,9.3963,gppd
+139592,CHIUSDINO 1,"Other (biomass, waste, geothermal, ...)",17.0,"MW, basis not stated",,2010.0,,,43.1601,11.0638,gppd
+139593,CHIVASSO,Gas,1123.0,"MW, basis not stated",,,,,45.1856,7.9016,gppd
+139594,CIMEGO,Hydro,229.9,"MW, basis not stated",,,,,45.9422,10.6403,gppd
+139595,COGOLO,Hydro,98.0,"MW, basis not stated",,,,,46.3371,10.6129,gppd
+139596,CORNIA 2,"Other (biomass, waste, geothermal, ...)",17.0,"MW, basis not stated",,1994.0,,,43.1658,10.8057,gppd
+139597,CTE DEL MINCIO,Gas,400.0,"MW, basis not stated",,1983.0,ASM Brescia,,45.3993,10.7142,gppd
+139598,CTE NUCE NORD,Gas,480.0,"MW, basis not stated",,,ERG,,37.1313,15.2014,gppd
+139599,CTE TAMARETE,Gas,104.0,"MW, basis not stated",,2013.0,Tamarete Energia,,42.3496,14.4039,gppd
+139600,Cassano d’Adda,Gas,969.0,"MW, basis not stated",,,A2A,,45.5115,9.5098,gppd
+139601,E.ON C.TE LIVORNO FERRARIS,Gas,800.0,"MW, basis not stated",,2008.0,E.ON Produzione Centrale Livorno Ferraris,E.ON Produzione Centrale Livorno Ferraris,45.2372,8.1932,gppd
+139602,EDOLO,Hydro,950.0,"MW, basis not stated",,,,,46.171,10.348,gppd
+139603,ENERGIA MOLISE,Gas,800.0,"MW, basis not stated",,2006.0,Energia Molise S.p.A.,,41.9369,15.0004,gppd
+139604,ENIPOWER BRINDISI,Gas,1260.0,"MW, basis not stated",,,Enipower,,40.6293,18.0033,gppd
+139605,ENIPOWER RAVENNA,Gas,972.0,"MW, basis not stated",,2000.0,Enipower,,45.512,9.509,gppd
+139606,ENTRACQUE ROVINA,Hydro,125.0,"MW, basis not stated",,,,,44.2256,7.3817,gppd
+139607,ENTRACQUE_CHRO,Hydro,1064.0,"MW, basis not stated",,,,,44.2256,7.3842,gppd
+139608,FADALTO,Hydro,210.0,"MW, basis not stated",,,,,45.9767,12.3033,gppd
+139609,FARINELLO,"Other (biomass, waste, geothermal, ...)",54.0,"MW, basis not stated",,1995.0,,,43.2388,10.9047,gppd
+139610,Fiume Santo power station,Coal,640.0,"MW, basis not stated",,1992.0,E.On Produzione SpA,,40.8461,8.3068,gppd
+139611,GALLETO,Hydro,295.0,"MW, basis not stated",,,,,42.5427,12.7208,gppd
+139612,GARGNANO,Hydro,137.2,"MW, basis not stated",,,,,45.6891,10.6609,gppd
+139613,GISSI,Gas,800.0,"MW, basis not stated",,2004.0,Abruzzoenergia,,42.0502,14.5639,gppd
+139614,GROSIO,Hydro,655.0,"MW, basis not stated",,,,,46.286,10.2653,gppd
+139615,GUADALAMI C.LE,Hydro,80.0,"MW, basis not stated",,,,,37.9544,13.2808,gppd
+139616,ISAB ENERGY,Gas,521.0,"MW, basis not stated",,1998.0,,,37.1399,15.2158,gppd
+139617,ISOLA SERAFINI,Hydro,76.0,"MW, basis not stated",,,,,45.0911,9.9052,gppd
+139618,ISOLATO SPLUGA,Hydro,117.6,"MW, basis not stated",,,,,46.4394,9.3595,gppd
+139619,JESI,Gas,140.0,"MW, basis not stated",,2001.0,Edison,,43.5537,13.285,gppd
+139620,LA CASELLA C.LE,Gas,1465.85,"MW, basis not stated",,,Enel,,45.0904,9.4805,gppd
+139621,LAGONI ROSSI,"Other (biomass, waste, geothermal, ...)",20.0,"MW, basis not stated",,1981.0,,,43.1666,10.7847,gppd
+139622,LAMARMORA,Oil,116.7,"MW, basis not stated",,,,,45.5248,10.2273,gppd
+139623,LANA,Hydro,120.0,"MW, basis not stated",,,,,46.6124,11.1559,gppd
+139624,LANZADA,Hydro,188.0,"MW, basis not stated",,,,,46.2693,9.8692,gppd
+139625,LARINO TG,Gas,250.0,"MW, basis not stated",,1992.0,ENEL,,41.8055,14.9193,gppd
+139626,LE PRATA,"Other (biomass, waste, geothermal, ...)",20.0,"MW, basis not stated",,1996.0,,,43.1962,10.8323,gppd
+139627,LEINI,Gas,379.5,"MW, basis not stated",,2007.0,,,45.163,7.7505,gppd
+139628,LEVANTE,Gas,752.5,"MW, basis not stated",,1992.0,,,45.4458,12.2552,gppd
+139629,LIVORNO MARZOCCO,Oil,310.0,"MW, basis not stated",,1965.0,ENEL,,43.5673,10.31,gppd
+139630,La Spezia power station,Coal,1300.0,"MW, basis not stated",,1967.0,Enel SpA,,44.1118,9.8743,gppd
+139631,MAGISANO,Hydro,75.0,"MW, basis not stated",,,,,39.0095,16.6206,gppd
+139632,MESE,Hydro,164.34,"MW, basis not stated",,,,,46.3063,9.3823,gppd
+139633,MILAZZO,Gas,162.9,"MW, basis not stated",,,,,38.2212,15.2383,gppd
+139634,MONASTERO,Hydro,56.0,"MW, basis not stated",,,,,46.1556,9.6439,gppd
+139635,MONCALIERI,Gas,780.0,"MW, basis not stated",,,,,44.993,7.6755,gppd
+139636,MONTALTO (Alessandro Volta),Gas,3446.0,"MW, basis not stated",,,ENEL,,42.3572,11.5373,gppd
+139637,MONTEFERRANTE,Wind,105.24,"MW, basis not stated",,,,,41.9547,14.3884,gppd
+139638,MONTEVERDI 1,"Other (biomass, waste, geothermal, ...)",17.0,"MW, basis not stated",,1997.0,,,43.1862,10.7657,gppd
+139639,MONTEVERDI 2,"Other (biomass, waste, geothermal, ...)",17.0,"MW, basis not stated",,1997.0,,,43.1971,10.7652,gppd
+139640,MONTORIO,Hydro,110.0,"MW, basis not stated",,,,,42.5831,13.6383,gppd
+139641,MUCONE 1S,Hydro,101.44,"MW, basis not stated",,,,,39.4929,16.3838,gppd
+139642,Maddaloni,Gas,352.0,"MW, basis not stated",,1977.0,,,41.0197,14.37,gppd
+139643,Monfalcone power station,Coal,336.0,"MW, basis not stated",,1968.0,A2A Spa,,45.7979,13.5455,gppd
+139644,NAPOLI L,Gas,400.0,"MW, basis not stated",,2009.0,Tirreno,,40.8339,14.3006,gppd
+139645,NOVEL,"Other (biomass, waste, geothermal, ...)",97.0,"MW, basis not stated",,,,,45.457,8.6496,gppd
+139646,NUOVA CASTELNUOVO,"Other (biomass, waste, geothermal, ...)",15.0,"MW, basis not stated",,2000.0,,,43.2166,10.9052,gppd
+139647,NUOVA GABBRO,"Other (biomass, waste, geothermal, ...)",19.0,"MW, basis not stated",,2002.0,,,42.2612,10.8853,gppd
+139648,NUOVA LAGO,"Other (biomass, waste, geothermal, ...)",11.0,"MW, basis not stated",,2002.0,,,43.2612,10.8853,gppd
+139649,NUOVA LARDERELLO,"Other (biomass, waste, geothermal, ...)",17.0,"MW, basis not stated",,2005.0,,,43.2271,10.8838,gppd
+139650,NUOVA MOLINETTO,"Other (biomass, waste, geothermal, ...)",18.0,"MW, basis not stated",,2002.0,,,43.2112,10.8585,gppd
+139651,NUOVA MONTEROTONDO,"Other (biomass, waste, geothermal, ...)",11.0,"MW, basis not stated",,2002.0,,,43.1519,10.8495,gppd
+139652,NUOVA RADICONDOLI,"Other (biomass, waste, geothermal, ...)",59.0,"MW, basis not stated",,2002.0,,,43.1935,11.0446,gppd
+139653,NUOVA SAN MARTINO,"Other (biomass, waste, geothermal, ...)",39.0,"MW, basis not stated",,2005.0,,,43.1452,10.8325,gppd
+139654,NUOVA SASSO,"Other (biomass, waste, geothermal, ...)",17.0,"MW, basis not stated",,1996.0,,,43.1763,10.8521,gppd
+139655,NUOVA SERRAZZANO,"Other (biomass, waste, geothermal, ...)",49.0,"MW, basis not stated",,2002.0,,,43.204,10.8003,gppd
+139656,OSTIGLIA,Gas,1457.0,"MW, basis not stated",,2013.0,E On,,45.0603,11.1374,gppd
+139657,PIACENZA,Gas,800.0,"MW, basis not stated",,2006.0,Edipower,,45.0543,9.7086,gppd
+139658,PIANACCE,"Other (biomass, waste, geothermal, ...)",18.0,"MW, basis not stated",,1987.0,,,43.2108,11.0308,gppd
+139659,PIANCASTAGNAIO 3,"Other (biomass, waste, geothermal, ...)",20.0,"MW, basis not stated",,1990.0,,,42.8333,11.7004,gppd
+139660,PIANCASTAGNAIO 4,"Other (biomass, waste, geothermal, ...)",20.0,"MW, basis not stated",,1991.0,,,42.8578,11.705,gppd
+139661,PIANCASTAGNAIO 5,"Other (biomass, waste, geothermal, ...)",20.0,"MW, basis not stated",,1996.0,,,42.8568,11.7028,gppd
+139662,PIETRAFITTA,Gas,365.0,"MW, basis not stated",,,ENEL,,42.9954,12.1995,gppd
+139663,PIOMBINO TERMICA,Oil,1280.0,"MW, basis not stated",,,ENEL,,42.9565,10.6034,gppd
+139664,POMIGLIANO D'ARCO,"Other (biomass, waste, geothermal, ...)",105.0,"MW, basis not stated",,,,,40.9507,14.3762,gppd
+139665,PONT VENTOUX,Hydro,150.0,"MW, basis not stated",,,,,45.0253,6.8573,gppd
+139666,PONTE MORASCO,Hydro,92.0,"MW, basis not stated",,,,,44.9121,9.3444,gppd
+139667,PORCARI,Gas,100.0,"MW, basis not stated",,1996.0,Edison,,43.8235,10.6023,gppd
+139668,PORTO CORSINI,Gas,750.0,"MW, basis not stated",,2002.0,ENEL,,44.4836,12.2652,gppd
+139669,PORTO EMPEDOCLE C.LE,Oil,140.0,"MW, basis not stated",,,ENEL,,37.3123,13.5071,gppd
+139670,PORTO TOLLE,Oil,2640.0,"MW, basis not stated",,,ENEL,,44.9569,12.4883,gppd
+139671,PORTO VIRO,Gas,125.0,"MW, basis not stated",,,Edison,,45.0178,12.2408,gppd
+139672,PRESENZANO,Hydro,1005.0,"MW, basis not stated",,,,,41.3816,14.0903,gppd
+139673,PRIOLO C.LE,Gas,750.0,"MW, basis not stated",,,ENEL,,37.14,15.2159,gppd
+139674,PROVVIDENZA,Hydro,139.0,"MW, basis not stated",,,,,44.55,11.1,gppd
+139675,Pietro Vannucci power station,Coal,150.0,"MW, basis not stated",,1990.0,Enel SpA,,42.8971,12.5381,gppd
+139676,Portoscuso,Oil,320.0,"MW, basis not stated",,1973.0,ENEL,,39.2047,8.3789,gppd
+139677,RANCIA 1,"Other (biomass, waste, geothermal, ...)",18.0,"MW, basis not stated",,1986.0,,,43.2141,11.0468,gppd
+139678,RANCIA 2,"Other (biomass, waste, geothermal, ...)",18.0,"MW, basis not stated",,1998.0,,,43.2101,11.0345,gppd
+139679,RIVA DEL GARDA - NUOVO,Hydro,117.0,"MW, basis not stated",,,,,45.8858,10.8412,gppd
+139680,RIZZICONI,Gas,760.0,"MW, basis not stated",,,EGL Italia,,38.4453,15.99,gppd
+139681,RONCOVALGRANDE,Hydro,1000.0,"MW, basis not stated",,,,,46.0702,8.7339,gppd
+139682,ROSONE,Hydro,135.0,"MW, basis not stated",,,,,45.4837,7.3693,gppd
+139683,ROSSANO TE,Oil,1200.0,"MW, basis not stated",,,,,39.6218,16.6084,gppd
+139684,S.FIORANO,Hydro,544.0,"MW, basis not stated",,,,,46.0442,10.3521,gppd
+139685,S.GIACOMO,Hydro,490.0,"MW, basis not stated",,,,,42.785,13.5111,gppd
+139686,S.MASSENZA 1 (Molveno),Hydro,377.0,"MW, basis not stated",,,,,46.0677,10.9826,gppd
+139687,SAN FILIPPO DEL MELA,Oil,866.0,"MW, basis not stated",,,Edipower,,38.2049,15.2818,gppd
+139688,SAN QUIRICO,Gas,137.0,"MW, basis not stated",,,Edison,,44.9167,10.25,gppd
+139689,SARLUX,Gas,548.0,"MW, basis not stated",,2000.0,Saras SpA,,39.1037,9.0063,gppd
+139690,SARMATO,Gas,180.0,"MW, basis not stated",,1998.0,EON,,45.0522,9.5072,gppd
+139691,SASSO 2,"Other (biomass, waste, geothermal, ...)",20.0,"MW, basis not stated",,2009.0,,,43.1753,10.8583,gppd
+139692,SELED GLORENZA,Hydro,101.6,"MW, basis not stated",,,,,46.6879,10.5466,gppd
+139693,SELVA 1,"Other (biomass, waste, geothermal, ...)",19.0,"MW, basis not stated",,1999.0,,,43.1805,10.8834,gppd
+139694,SERMIDE,Gas,1151.0,"MW, basis not stated",,2004.0,Edipower,,45.0265,11.2522,gppd
+139695,SESTA 1,"Other (biomass, waste, geothermal, ...)",18.0,"MW, basis not stated",,2002.0,,,43.2301,10.9471,gppd
+139696,SESTO SAN GIOVANNI,"Other (biomass, waste, geothermal, ...)",110.6,"MW, basis not stated",,,,,45.5417,9.2539,gppd
+139697,SIMERI CRICHI,Gas,760.0,"MW, basis not stated",,,Edison,,38.8759,16.6569,gppd
+139698,SOMPLAGO,Hydro,220.0,"MW, basis not stated",,,,,46.3706,13.0436,gppd
+139699,SONDRIO,Hydro,144.0,"MW, basis not stated",,,,,46.169,9.8691,gppd
+139700,SORGENIA PUGLIA CENTRALE DI MODUGNO,Gas,800.0,"MW, basis not stated",,2010.0,Sorgenia,,41.1025,16.756,gppd
+139701,SOVERZENE,Hydro,213.5,"MW, basis not stated",,,,,46.2083,12.3031,gppd
+139702,SPARANISE,Gas,760.0,"MW, basis not stated",,,EGL Italia,,41.1783,14.1129,gppd
+139703,Santa Barbara,Gas,390.0,"MW, basis not stated",,2006.0,,,43.565,11.4777,gppd
+139704,Sulcis power station,Coal,350.0,"MW, basis not stated",,1997.0,Enel SpA,,39.1961,8.4002,gppd
+139705,TAIO,Hydro,161.0,"MW, basis not stated",,,,,46.3346,11.0643,gppd
+139706,TALORO1,Hydro,240.0,"MW, basis not stated",,,,,40.1272,9.1402,gppd
+139707,TAVAZZANO,Gas,1440.0,"MW, basis not stated",,2005.0,E. On,,45.3325,9.4364,gppd
+139708,TERMINI IMERESE C.LE,Gas,740.0,"MW, basis not stated",,1999.0,ENEL,ENEL,37.9684,13.7512,gppd
+139709,TERNI,Gas,95.0,"MW, basis not stated",,,,,42.554,12.6176,gppd
+139710,TIMPAGRANDE,Hydro,395.0,"MW, basis not stated",,,,,39.1756,16.7808,gppd
+139711,TOR DI VALLE,Gas,223.0,"MW, basis not stated",,,GDF Suez,,41.8117,12.4228,gppd
+139712,TORBOLE,Hydro,110.0,"MW, basis not stated",,,,,45.8695,10.8756,gppd
+139713,TORREVALDALIGA South,Gas,1488.0,"MW, basis not stated",,,Tirreno,,42.1241,11.7624,gppd
+139714,TORRITE,Hydro,67.0,"MW, basis not stated",,,,,44.1264,10.3934,gppd
+139715,TORVISCOSA,Gas,785.0,"MW, basis not stated",,2006.0,Edison,,45.817,13.2891,gppd
+139716,TRAPANI C.LE,Gas,213.4,"MW, basis not stated",,,E On,,38.0158,12.5108,gppd
+139717,TRAVALE 3,"Other (biomass, waste, geothermal, ...)",20.0,"MW, basis not stated",,2003.0,,,43.1707,11.0383,gppd
+139718,TRAVALE 4,"Other (biomass, waste, geothermal, ...)",39.0,"MW, basis not stated",,2002.0,,,43.1708,11.039,gppd
+139719,TURBIGO,Oil,1569.0,"MW, basis not stated",,,Edipower,,45.5201,8.7422,gppd
+139720,Torrevaldaliga Nord power station,Coal,1980.0,"MW, basis not stated",,2026.0,Enel,,42.1269,11.7583,gppd
+139721,VADO Ligure,Gas,1353.0,"MW, basis not stated",,2007.0,Tirreno Power,Tirreno Power,44.2755,8.4305,gppd
+139722,VALLE SECOLO,"Other (biomass, waste, geothermal, ...)",114.0,"MW, basis not stated",,1981.0,,,42.2362,10.8674,gppd
+139723,VALPELLINE,Hydro,130.0,"MW, basis not stated",,,,,45.8249,7.3255,gppd
+139724,VENAUS,Hydro,230.0,"MW, basis not stated",,,,,45.1623,7.0085,gppd
+139725,VENINA,Hydro,327.1,"MW, basis not stated",,,,,46.1596,9.935,gppd
+139726,VERZUOLO,Gas,140.0,"MW, basis not stated",,,,,44.5947,7.4858,gppd
+139727,VILLA S.MARIA,Hydro,60.0,"MW, basis not stated",,,,,42.0154,14.3535,gppd
+139728,VOGHERA,Gas,400.0,"MW, basis not stated",,,Voghera Energia S.r.l,,45.0296,8.9723,gppd
+153373,,Storage (BESS),15.0,"MW, basis not stated",,,,Plenitude,39.19903,8.998491,osm
+153375,,Storage (BESS),44.5,"MW, basis not stated",,,,,42.361148,11.528211,osm
+153376,Pietrafitta BESS,Storage (BESS),100.0,"MW, basis not stated",,,,Enel Green Power,42.99738,12.196334,osm
+153377,Ginestra SANC,Storage (BESS),12.0,"MW, basis not stated",,,,Terna S.p.A.,41.285252,15.072558,osm
+153378,Flumeri SANC,Storage (BESS),12.0,"MW, basis not stated",,,,Terna S.p.A.,41.067938,15.123373,osm
+153379,Scampitella SANC,Storage (BESS),10.8,"MW, basis not stated",,,,Terna S.p.A.,41.082579,15.343016,osm
+153393,La Spezia BESS,Storage (BESS),21.0,"MW, basis not stated",,,,Enel Green Power,44.113116,9.877183,osm
+153394,La Spezia BESS 2,Storage (BESS),193.0,"MW, basis not stated",,,Enel Produzione S.p.A.,Enel Green Power,44.11324,9.875854,osm
+153395,La Casella BESS,Storage (BESS),70.0,"MW, basis not stated",,,,Enel Green Power,45.089206,9.485914,osm
+153396,Serre Tavazzano BESS,Storage (BESS),50.0,"MW, basis not stated",,,,Enel Green Power,45.33332,9.427282,osm
+174907,Ghiaro 3 floating PV project,Solar PV,5.8,MWdc,,2026.0,,Ciel & Terre,45.196577,8.062945,osm
+181141,Archivio di Stato di Caserta,Data center,,,,,,Ministero dei Beni e delle Attività Culturali,41.073833,14.351431,osm_dc
+181204,Data center Roma Capitale,Data center,,,,,,Roma Capitale,41.832689,12.469642,osm_dc
+181209,Bitviking,Data center,,,,,,,45.14667,10.798655,osm_dc
+181264,4ServiceSolutions,Data center,,,,,,,45.55331,10.785151,osm_dc
+179789,Avalon 2,Data center,,,,,,Irideos,45.480306,9.066904,osm_dc
+181460,ECMWF - Centro Meteo Europeo,Data center,,,,2021.0,,ECMWF,44.520098,11.360202,osm_dc
+181461,Supercalcolatore Leonardo - Rete EuroHPC,Data center,,,,2022.0,,Cineca,44.520438,11.359426,osm_dc
+181464,,Data center,,,,,,TIM,44.99329,9.005672,osm_dc
+181473,Leonardo (supercomputer),Data center,,,,,,CINECA,44.486329,11.259782,osm_dc
+181482,Studio BETA SRLS,Data center,,,,,,,43.196864,13.787985,osm_dc
+181495,Arpac,Data center,,,,,,Arpac,41.12198,14.771565,osm_dc
+181563,E. D. Accounting Siena,Data center,,,,,,,43.322746,11.328585,osm_dc
+181570,InfreschiLab,Data center,,,,,,Andrea,40.019937,15.388604,osm_dc
+181574,WinEuropa,Data center,,,,,,,43.554842,12.112473,osm_dc
+181575,Centro Elab. Dati Catocci Bianciardi,Data center,,,,,,Bari Bianciardi Vanni,43.320658,11.327628,osm_dc
+181580,Microsoft,Data center,,,,,,Microsoft,45.429128,9.386536,osm_dc
+181603,iZOOM.it,Data center,,,,,,,44.710505,10.6413,osm_dc
+181631,Studio Delta Srl,Data center,,,,,,,44.693725,10.64682,osm_dc
+181634,Tecnodati (S.R.L.),Data center,,,,,,,44.709324,10.637701,osm_dc
+181736,Noovle,Data center,,,,,,TIM,44.499763,11.406477,osm_dc
+180436,Equinix Genoa GN1,Data center,,,,,,Equinix,44.426868,8.950208,osm_dc
+181797,Wi-Fi Communication Aulla,Data center,,,,,,,44.20802,9.969069,osm_dc
+181853,Intacture,Data center,,,,,,TRENTINO DATAMINE S.r.l.,46.299497,11.086089,osm_dc
+181858,Factory Software | AVEVA Select Italia,Data center,,,,,,,45.626936,8.702827,osm_dc
+181914,Enex Technologies S.r.l.,Data center,,,,,,,45.709785,12.307148,osm_dc
+181947,Sava di Valerio Francesca & C. SAS,Data center,,,,,,,45.733179,11.520993,osm_dc
+177666,Data Center Aruba IT2,Data center,,,,,,Aruba s.p.a.,43.47683,11.850161,osm_dc
+182142,Centrale TIM Trento Nord,Data center,,,,,,TIM,46.08465,11.115081,osm_dc
+175738,Equinix Milan ML3,Data center,,,,,,Equinix,45.354057,9.147332,osm_dc
+180965,Quadrivium QGEN01,Data center,,,,,,Quadrivium Digital,44.401262,8.982696,osm_dc
+179790,Avalon 3,Data center,,,,2022.0,,Retelit,45.448137,9.12062,osm_dc
+178811,Bologna Technopole,Data center,,,,,Emilia-Romagna,,44.520342,11.359865,"osm_dc, wikidata_dc"
+177665,Data Center Aruba IT1,Data center,,,,,,Aruba s.p.a.,43.459607,11.838078,osm_dc
+183106,Green Data Center Università di Pisa - Edificio Server,Data center,,,,,,Università di Pisa,43.657912,10.353347,osm_dc
+183210,Set,Data center,,,,,,,45.642359,11.574939,osm_dc
+176797,STACK MILL1A,Data center,,,,,,STACK,45.331206,9.20606,osm_dc
+183387,Data4 Italia - Campus MIL01 - DC01,Data center,,,,,,Data4 Italia,45.471259,9.036169,osm_dc
+183388,Data4 Italia - Campus MIL01 - DC02,Data center,,,,,,Data4 Italia,45.471542,9.037061,osm_dc
+183389,Data4 Italia - Campus MIL01 - DC03,Data center,,,,,,Data4 Italia,45.470637,9.036584,osm_dc
+183962,,Data center,,,,,,,45.060934,7.639095,osm_dc
+184064,,Data center,,,,,,,45.422325,9.256814,osm_dc
+184075,Data Center,Data center,,,,,,Lepida,44.657846,10.933201,osm_dc
+184116,Noviglio Datacenter Mxp,Data center,,,,,,,45.33681,9.087616,osm_dc
+184294,STACK MILL1B,Data center,,,,,,STACK,45.33122,9.203811,osm_dc
+184486,,Data center,,,,,,,44.519034,11.36034,osm_dc
+184514,,Data center,,,,,,,45.081768,7.660151,osm_dc
+184515,,Data center,,,,,,,45.081793,7.660169,osm_dc
+184519,,Data center,,,,,,,45.081745,7.660133,osm_dc
+184520,,Data center,,,,,,,45.081705,7.660092,osm_dc
+184529,,Data center,,,,,,,45.331103,9.20123,osm_dc
+184555,STACK MILL2,Data center,,,,,,STACK,45.328627,9.202927,osm_dc
+184686,,Data center,,,,,,,45.429092,9.386172,osm_dc
+184687,,Data center,,,,,,,45.429305,9.387248,osm_dc
+184688,,Data center,,,,,,,45.429112,9.38733,osm_dc
+184689,,Data center,,,,,,,45.428919,9.38741,osm_dc
+184690,,Data center,,,,,,,45.428723,9.387494,osm_dc
+184872,,Data center,,,,,,Aruba s.p.a.,41.930684,12.631205,osm_dc
+180393,,Data center,,,,,,Aruba s.p.a.,41.931249,12.631712,osm_dc
+180290,Data Felix DF01,Data center,,,,,,,41.066514,14.32146,osm_dc
+185093,Data center Unipol Pilastro,Data center,,,,,,Unipol,44.509523,11.39081,osm_dc
+185114,,Data center,,,,,,,45.09925,8.860875,osm_dc
+185126,Data4 Italia - Campus MIL01 - DCL09,Data center,,,,,,Data4 Italia,45.472259,9.038988,osm_dc
+185127,Data4 Italia - Campus MIL01 - DCL07,Data center,,,,,,Data4 Italia,45.471915,9.040074,osm_dc
+185128,Data4 Italia - Campus MIL01 - DC06,Data center,,,,,,Data4 Italia,45.471565,9.039139,osm_dc
+185129,Data4 Italia - Campus MIL01 - DC10,Data center,,,,,,Data4 Italia,45.471854,9.037939,osm_dc
+185130,Data4 Italia - Campus MIL01 - DC05,Data center,,,,,,Data4 Italia,45.47127,9.038251,osm_dc
+185131,,Data center,,,,,,Data4 Italia,45.470974,9.037349,osm_dc
+185208,,Data center,,,,,,,45.353661,9.309919,osm_dc
+185240,Noovle DC Rivoli,Data center,,,,2023.0,,Noovle S.p.A,45.062553,7.551018,osm_dc
+185320,DC Noovle Cebrosa,Data center,,,,,,Noovle S.p.A.,45.146322,7.742318,osm_dc
+179047,Equinix ML5,Data center,,,,,,Equinix,45.475397,9.038445,osm_dc
+185489,Equinix ML7x,Data center,,,,,,Equinix,45.476837,9.037684,osm_dc
+186093,TIER IV,Data center,,,,,,TIM,41.764541,12.344454,osm_dc
+186114,Datacenter TIM-Google,Data center,,,,2022.0,,TIM - Google,44.97585,7.724765,osm_dc
+186127,Data centre OVH Cloud MIL1,Data center,,,,,,,45.190239,9.39406,osm_dc
+175755,Sparkle Sicily Hub,Data center,,,,,,Telecom Italia Sparkle,38.161167,13.31538,wikidata_dc

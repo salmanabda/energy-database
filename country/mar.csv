@@ -1,0 +1,58 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11948,Ait-Baha,Solar PV,3.0,"MW, basis not stated",,,,,30.2185,-9.1484,gppd
+11949,Aïn Beni Mathar ISCC,Solar PV,20.0,"MW, basis not stated",,,,,34.071,-2.105,gppd
+11950,Centrale Solaire Noor Ouarzazate 1,Solar PV,160.0,"MW, basis not stated",,2016.0,Moroccan Agency for Renewable Energies (MASEN),,31.0404,-6.8449,gppd
+11951,Centrale Solaire Noor Ouarzazate 2,Solar thermal (CSP),200.0,"MW, basis not stated",,2018.0,,,31.0092,-6.8622,gppd
+11952,Centrale Solaire Noor Ouarzazate 3,Solar thermal (CSP),150.0,"MW, basis not stated",,2017.0,,,31.0092,-6.8622,gppd
+24606,Parc solaire PV NOOR Boujdour,Solar PV,20.0,"MW, basis not stated",,2018.0,,Mazen,26.162044,-14.358598,osm
+24653,Centrale solaire de Noor Laâyoune,Solar PV,85.0,"MW, basis not stated",,,,Mazen,26.989409,-12.943346,osm
+47771,Centrale solaire de Noor Zagora,Solar PV,40.0,"MW, basis not stated",,2019.0,,ONEE,30.264755,-5.820007,osm
+47773,Noor Erfoud,Solar PV,40.0,"MW, basis not stated",,,,ONEE,31.512851,-4.275016,osm
+47774,Centrale solaire de Noor Missour,Solar PV,40.0,"MW, basis not stated",,2019.0,,ONEE,32.806276,-4.028197,osm
+52881,Noor IV,Solar PV,72.0,"MW, basis not stated",,,,Agence Marocaine de l'Energie Durable الوكالة المغربية للطاقة المستدامة,31.019209,-6.832158,osm
+140423,A. EL HANSALI,Hydro,92.0,"MW, basis not stated",,2003.0,Office National de l\'Electricite (ONE),,32.6935,-5.8883,gppd
+140424,AFOURER,Hydro,92.0,"MW, basis not stated",,1955.0,Office National de l\'Electricite (ONE),,32.2076,-6.5318,gppd
+140425,ALMASSIRA,Hydro,128.0,"MW, basis not stated",,1980.0,Office National de l\'Electricite (ONE),,32.4756,-7.6374,gppd
+140426,Ain Beni Mathar Centrale Thermosolaire (CCGT),Gas,472.0,"MW, basis not stated",,2009.0,Office National de l\'Electricite (ONE)  African Development Bank,,34.0705,-2.1049,gppd
+140427,Al Koudia Al Baida (Abdelkhalek Torres),Wind,53.9,"MW, basis not stated",,,Office National de l\'Electricite (ONE),,35.8184,-5.4538,gppd
+140428,Al Wahda Thermal Power station,Gas,800.0,"MW, basis not stated",,2010.0,Office National de l\'Electricite (ONE),,34.8,-5.6,gppd
+140429,Al wahda,Hydro,240.0,"MW, basis not stated",,1998.0,Office National de l\'Electricite (ONE),,34.5983,-5.199,gppd
+140430,Allal Al Fassi,Hydro,240.0,"MW, basis not stated",,1994.0,Office National de l\'Electricite (ONE),,33.9307,-4.6781,gppd
+140431,BINE EL OUIDANE,Hydro,135.0,"MW, basis not stated",,1955.0,Office National de l\'Electricite (ONE),,32.107,-6.464,gppd
+140432,Central Termique de Kenitra,Oil,300.0,"MW, basis not stated",,1979.0,Office National de l\'Electricite (ONE),,34.286,-6.5618,gppd
+140433,Centrale Diesel de Tantan,Oil,116.9,"MW, basis not stated",,2009.0,Office National de l'Electricite (ONE),,28.469,-11.339,gppd
+140434,Centrale Thermique de Jorf Lasfar (JLEC),Coal,2020.0,"MW, basis not stated",,1994.0,Unit 1 and 2: Office National de l’Electricité (ONE); Unit 3 and 4: Abu Dhabi National Energy (TAQA),,33.1041,-8.6378,gppd
+140435,Centrale Turbine a' Gaz de Tit-Me (Casablanca),Oil,198.0,"MW, basis not stated",,1994.0,Office National de l’Electricité (ONE),,33.541,-7.502,gppd
+140436,Centrale Turbine a` Gaz de Tetouan,Oil,139.0,"MW, basis not stated",,1975.0,Office National de l’Electricité (ONE),,35.5699,-5.4633,gppd
+140437,Centrale a cycle combine de Tahaddart,Gas,394.0,"MW, basis not stated",,2005.0,Energie Electrique de Tahaddart (EET),,35.589,-5.9868,gppd
+140438,Compagnie Eolienne de Detroit (CED),Wind,50.4,"MW, basis not stated",,2000.0,,,35.8184,-5.4538,gppd
+140439,DAOURAT,Hydro,17.0,"MW, basis not stated",,1950.0,Office National de l’Electricité (ONE),,32.9359,-8.0637,gppd
+140440,Dakhla IC Power Plant Western Sahara,Oil,23.4,"MW, basis not stated",,2002.0,,ONE,23.6816,-15.9594,gppd
+140441,EL KANSERA,Hydro,8.3,"MW, basis not stated",,1946.0,Office National de l’Electricité (ONE),,34.0417,-5.9077,gppd
+140442,Elborj,Hydro,22.0,"MW, basis not stated",,2010.0,Office National de l’Electricité (ONE),,33.1545,-8.115,gppd
+140443,HASSAN 1ER,Hydro,67.0,"MW, basis not stated",,1991.0,Office National de l’Electricité (ONE),,31.846,-7.0783,gppd
+140444,IDRISS 1er,Hydro,40.6,"MW, basis not stated",,1978.0,Office National de l’Electricité (ONE),,34.1616,-4.7492,gppd
+140445,IMFOUT,Hydro,32.0,"MW, basis not stated",,1947.0,Office National de l\'Electricite (ONE),,32.7256,-7.9266,gppd
+140446,Jerada power station,Coal,515.0,"MW, basis not stated",,2002.0,Office National de Electricite (ONE)  Sepco III,,34.3098,-2.1902,gppd
+140447,LALLA TAKERKOUST,Hydro,8.8,"MW, basis not stated",,1938.0,Office National de l\'Electricite (ONE),,31.355,-8.136,gppd
+140448,MANSOUR ED DAHBI,Hydro,10.0,"MW, basis not stated",,1973.0,Office National de l\'Electricite (ONE),,30.9125,-6.76,gppd
+140449,MOHAMED V,Hydro,23.0,"MW, basis not stated",,1967.0,Office National de l\'Electricite (ONE),,34.663,-2.9382,gppd
+140450,Midelt,Wind,150.0,"MW, basis not stated",,2017.0,,,32.6816,-4.7922,gppd
+140451,Mohammedia power station,Coal,300.0,"MW, basis not stated",,1986.0,Office National de Electricite et de Eau Potable,,33.682,-7.435,gppd
+140452,Oued El Makhazine,Hydro,36.0,"MW, basis not stated",,1979.0,Office National de l\'Electricite (ONE),,34.9416,-5.8398,gppd
+140453,Parc Eolien AMOUGDOUL,Wind,60.35,"MW, basis not stated",,2007.0,Office National de l\'Electricite (ONE),,31.4086,-9.7968,gppd
+140454,Parc Eolien Akhfenir,Wind,202.11,"MW, basis not stated",,2013.0,Nareva Holding,Nareva Holding,27.9538,-11.9975,gppd
+140455,Parc Eolien Foum El Oued,Wind,50.0,"MW, basis not stated",,2013.0,Nareva Holding,,27.0182,-13.3838,gppd
+140456,Parc Eolien Haouma,Wind,50.0,"MW, basis not stated",,2013.0,Nareva Holding,,35.8054,-5.493,gppd
+140457,Parc Eolien Khalladi,Wind,120.0,"MW, basis not stated",,2016.0,Saudi Arabian Group Acwa Power+ARIF Investment Fund,,35.7545,-5.571,gppd
+140458,Parc Eolien Lafarge Tetouan,Wind,32.0,"MW, basis not stated",,,,,35.6063,-5.4385,gppd
+140459,Parc Eolien Tarfaya,Wind,301.0,"MW, basis not stated",,2014.0,Nareva Holding/Engie,,35.611,-5.432,gppd
+140460,Parc Eolien de Tanger,Wind,140.0,"MW, basis not stated",,2009.0,,,35.6467,-5.6078,gppd
+140461,STEP UR1 *,Hydro,464.0,"MW, basis not stated",,2005.0,,,32.2065,-6.531,gppd
+140462,Sidi Said Maachou,Hydro,20.8,"MW, basis not stated",,,Office National de l\'Electricite (ONE),,33.1545,-8.115,gppd
+181210,Lab 7,Data center,,,,,,,33.537992,-5.107622,osm_dc
+181211,Lab 11,Data center,,,,,,,33.539277,-5.108301,osm_dc
+181212,Lab 8b,Data center,,,,,,,33.53838,-5.108255,osm_dc
+181213,LTS Lab,Data center,,,,,,,33.538961,-5.107329,osm_dc
+181615,Inwi Datacenter Technopolis,Data center,,,,,,,33.988212,-6.721967,osm_dc
+183972,Data Center,Data center,,,,,,OCP/UM6P,32.222587,-7.929991,osm_dc

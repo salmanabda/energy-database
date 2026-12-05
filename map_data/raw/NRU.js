@@ -1,0 +1,1 @@
+window.__pvRaw("NRU",{"23199":[["type","way"],["id",1039290319],["lat",-0.5432143],["lon",166.93231255],["area_m2",103136.7],["tag operator","Nauru Utilities"],["tag plant:method","photovoltaic"],["tag plant:output:electricity","6 MW"],["tag plant:source","solar"],["tag power","plant"],["tag start_date","2021"]]});

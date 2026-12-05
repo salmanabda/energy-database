@@ -1,0 +1,235 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Solar electricity cost by city · Gridscope Analytics</title>
+<meta name="description" content="Levelised cost of solar electricity in about 75 cities, from PVGIS yields and a cited installed cost, with editable assumptions.">
+<link rel="icon" href="data:image/svg+xml,<svg viewBox='0 0 40 40' width='30' height='30' aria-hidden='true'><rect width='40' height='40' rx='4' fill='%230e2240'/><path d='M14 6v28M26 6v28M6 14h28M6 26h28' stroke='%23ffffff' stroke-opacity='.28' stroke-width='1.4'/><rect x='26' y='14' width='8' height='12' fill='%232b8fd6'/><rect x='14' y='26' width='12' height='8' fill='%23ffffff' fill-opacity='.85'/></svg>">
+<style>@import url("https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap");
+.gs-top{background:#0e2240;color:#c9d6e6;font:12.5px/1 "Public Sans",system-ui,sans-serif;padding:8px 24px;display:flex;gap:18px;
+  justify-content:space-between;flex-wrap:wrap}
+.gs-top a{color:#fff;text-decoration:none}.gs-top a:hover{text-decoration:underline}
+.gs-head{background:#fff;color:#0e2240;display:flex;align-items:center;gap:22px;padding:0 24px;min-height:64px;flex-wrap:wrap;
+  font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;position:relative;z-index:1000;border-bottom:1px solid #d9e1ea}
+.gs-brand{display:flex;align-items:center;gap:11px;color:#0e2240;text-decoration:none;font:600 19px/1 "Source Serif 4",Georgia,serif}
+.gs-brand b{font:400 13px/1 "Public Sans",system-ui,sans-serif;color:#5b6b80;margin-left:2px}
+.gs-nav{display:flex;flex-wrap:wrap;gap:0;margin-left:auto;align-self:stretch}
+.gs-nav a{color:#0e2240;text-decoration:none;padding:0 11px;font-size:14px;font-weight:500;display:flex;align-items:center;
+  border-bottom:2px solid transparent;margin-bottom:-1px}
+.gs-nav a:hover{color:#1450a3}
+.gs-nav a.on{color:#1450a3;border-bottom-color:#1450a3}
+.gs-nav a:focus-visible,.gs-brand:focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+.gs-menu{display:none;margin-left:auto;background:none;border:1px solid #d9e1ea;color:#0e2240;border-radius:4px;
+  padding:4px 10px;font-size:18px;cursor:pointer}
+.gs-dd{position:relative;display:flex;align-items:stretch}
+.gs-dd>button{background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;color:#0e2240;font:500 14px "Public Sans",system-ui,sans-serif;
+  padding:0 11px;cursor:pointer;display:flex;align-items:center;gap:4px}
+.gs-dd>button:after{content:"";border:4px solid transparent;border-top-color:currentColor;margin-top:4px}
+.gs-dd.on>button{color:#1450a3;border-bottom-color:#1450a3}.gs-dd>button:hover{color:#1450a3}
+.gs-dd>button:focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+.gs-sub{display:none;position:absolute;top:100%;left:0;min-width:230px;background:#fff;border:1px solid #d9e1ea;border-radius:0 0 6px 6px;
+  box-shadow:0 8px 20px rgba(14,34,64,.12);padding:6px 0;z-index:1001}
+.gs-dd:hover .gs-sub,.gs-dd:focus-within .gs-sub{display:block}
+.gs-sub a{display:block;padding:8px 16px;border:0;margin:0;font-weight:400}.gs-sub a.on{color:#1450a3;font-weight:600;border:0}
+.gs-sub a small{display:block;color:#5b6b80;font-size:12px}
+@media(max-width:1020px){.gs-menu{display:block}.gs-nav{display:none;width:100%;padding-bottom:10px;flex-direction:column}
+  .gs-nav.open{display:flex}.gs-nav a{padding:9px 4px;border-bottom:0}
+  .gs-dd{flex-direction:column;align-items:stretch}.gs-dd>button{padding:9px 4px;border:0;justify-content:flex-start}
+  .gs-sub{display:block;position:static;box-shadow:none;border:0;padding:0 0 4px 14px;min-width:0}.gs-sub a{padding:7px 4px}}
+.gs-foot{background:#0e2240;color:#a9bbd0;font:13.5px/1.7 "Public Sans",system-ui,sans-serif;padding:40px 24px 30px;margin-top:64px}
+.gs-foot a{color:#e3ebf5;text-decoration:none}.gs-foot a:hover{text-decoration:underline}
+.gs-foot .in{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:24px 40px}
+.gs-foot h4{color:#fff;font:600 14px/1.3 "Public Sans",sans-serif;margin:0 0 8px}
+.gs-foot .nm{color:#fff;font:600 18px/1.3 "Source Serif 4",Georgia,serif;margin-bottom:6px}
+.gs-foot .legal{max-width:1200px;margin:28px auto 0;padding-top:16px;border-top:1px solid rgba(255,255,255,.12);font-size:12.5px}
+@media(max-width:760px){.gs-foot .in{grid-template-columns:1fr 1fr}.gs-top span+span{display:none}}
+
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 "Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color:#0e2240;background:#fff}
+main{max-width:1200px;margin:0 auto;padding:36px 24px}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;color:#0e2240}
+h1{font-size:38px;line-height:1.15;margin:4px 0 12px;letter-spacing:-.01em}
+h2{font-size:26px;line-height:1.25;margin:52px 0 12px;padding-top:22px;border-top:1px solid #d9e1ea}
+main>h2:first-child,main>h1+h2{border-top:0;padding-top:0}
+h3{font-size:17px;font-weight:600;margin:18px 0 6px;color:#0e2240}
+a{color:#1450a3}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+.lead{font-size:18.5px;line-height:1.55;color:#33465f;max-width:720px}
+.muted{color:#5b6b80}.small{font-size:13.5px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:0;border-top:2px solid #0e2240}
+.card{background:#fff;padding:20px 24px 22px 0;border-bottom:1px solid #d9e1ea}
+.card+.card{padding-left:24px;border-left:1px solid #d9e1ea}
+.card h3{margin-top:0;font-family:"Source Serif 4",Georgia,serif;font-size:20px}
+.card p{color:#33465f;margin:0}
+.btn{display:inline-block;padding:11px 20px;border-radius:3px;font-weight:600;text-decoration:none;border:1px solid #1450a3;
+  color:#1450a3;background:#fff;font-size:15px;cursor:pointer;line-height:1.2}
+.btn:hover{background:#eaf1fb}
+.btn.primary,.btn.amber{background:#1450a3;color:#fff;border-color:#1450a3}.btn.primary:hover,.btn.amber:hover{background:#0e3d80}
+.more{font-weight:600;text-decoration:none}.more:hover{text-decoration:underline}
+/* home */
+.hero{background:#fff;border-bottom:1px solid #d9e1ea}
+.hero .in{max-width:1200px;margin:0 auto;padding:56px 24px 52px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:56px;align-items:start}
+.hero h1{font-size:50px;line-height:1.08;max-width:560px;margin:0 0 18px}
+.hero p{color:#33465f;font-size:18.5px;max-width:540px;margin:0 0 26px}
+.hero .acts{display:flex;flex-wrap:wrap;gap:10px}
+.cover{margin-top:34px;display:grid;grid-template-columns:repeat(4,auto);justify-content:start;gap:4px 28px;font-size:13px;color:#5b6b80}
+.cover b{display:block;font:600 24px/1.2 "Source Serif 4",Georgia,serif;color:#0e2240;font-variant-numeric:lining-nums tabular-nums}
+.board{border-top:3px solid #1450a3;background:#fff}
+.board .bh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 0 10px;border-bottom:1px solid #0e2240}
+.board .bh h2{margin:0;padding:0;border:0;font-size:21px}
+.board .bh span{font-size:13px;color:#5b6b80}
+.board table{width:100%;border-collapse:collapse;font-size:14px}
+.board th{text-align:left;font-weight:500;font-size:12.5px;color:#5b6b80;padding:9px 8px 7px 0;border-bottom:1px solid #d9e1ea}
+.board th.n,.board td.n{text-align:right;font-variant-numeric:tabular-nums}
+.board td{padding:9px 8px 9px 0;border-bottom:1px solid #eef2f7;vertical-align:baseline}
+.board tr:hover td{background:#f3f6fa}
+.board td a{color:#0e2240;text-decoration:none;font-weight:600}.board td a:hover{color:#1450a3;text-decoration:underline}
+.board td .sg{display:block;font-size:12.5px;color:#5b6b80;font-weight:400}
+.board td.v{font:600 17px/1.2 "Source Serif 4",Georgia,serif}
+.board .gl{font-size:11.5px;color:#5b6b80;border:1px solid #d9e1ea;border-radius:2px;padding:0 5px;margin-left:6px;white-space:nowrap}
+.board .ft{font-size:12.5px;color:#5b6b80;padding-top:10px}
+.band{background:#f3f6fa;border-top:1px solid #d9e1ea;border-bottom:1px solid #d9e1ea}
+.band main{padding-top:8px;padding-bottom:44px}
+@media(max-width:960px){.hero .in{grid-template-columns:1fr;gap:36px}.hero h1{font-size:38px}.cover{grid-template-columns:repeat(2,auto)}}
+.tile{background:#fff;border:1px solid #d9e1ea;border-radius:3px;padding:14px 16px;text-decoration:none;color:#0e2240;display:block}
+.tile .t{font-size:13px;color:#5b6b80}.tile .v{font:600 26px/1.2 "Source Serif 4",Georgia,serif;color:#0e2240}.tile .d{font-size:13px;color:#5b6b80}
+.tile:hover{border-color:#1450a3}
+.news{display:grid;grid-template-columns:repeat(auto-fill,minmax(262px,1fr));gap:28px 24px}
+.nc{background:transparent;text-decoration:none;color:#0e2240;display:flex;flex-direction:column}
+.nc:hover .tt{color:#1450a3;text-decoration:underline}
+.nc .im{height:156px;background:#eaf1fb center/cover no-repeat;position:relative;border-radius:2px;overflow:hidden}
+.nc .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.nc .im img.art{z-index:0}.nc .im img:not(.art){z-index:1}
+.nc .src{font-style:italic}
+.nc .im .ph{position:absolute;inset:0;display:flex;align-items:flex-end;padding:12px;color:#fff;font:600 16px/1.2 "Source Serif 4",Georgia,serif}
+.nc .bd{padding:12px 0 0;display:flex;flex-direction:column;gap:6px;flex:1}
+.nc .tt{font:600 17px/1.32 "Source Serif 4",Georgia,serif}
+.nc .mt{font-size:12.5px;color:#5b6b80;margin-top:auto}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:0;color:#1450a3 !important;background:none !important;margin-right:10px}
+.tabs+h2{border-top:0;padding-top:0;margin-top:30px}
+.kinds{display:inline-flex;border:1px solid #1450a3;border-radius:3px;overflow:hidden;margin:6px 0 10px}
+.kinds button{border:0;background:#fff;color:#1450a3;font:600 15px/1 "Public Sans",sans-serif;padding:11px 20px;cursor:pointer}
+.kinds button+button{border-left:1px solid #1450a3}
+.kinds button.on{background:#1450a3;color:#fff}
+.kinds button span{font-weight:400;opacity:.75;margin-left:4px}
+.tabs{display:flex;flex-wrap:wrap;gap:0;margin:8px 0 22px;border-bottom:1px solid #d9e1ea}
+.tabs button{border:0;border-bottom:2px solid transparent;background:none;padding:9px 14px;cursor:pointer;font:inherit;font-size:14.5px;color:#33465f;margin-bottom:-1px}
+.tabs button:hover{color:#1450a3}
+.tabs button.on{color:#1450a3;border-bottom-color:#1450a3;font-weight:600}
+.list{background:#fff;border-top:2px solid #0e2240}
+.list a{display:flex;gap:12px;padding:12px 2px;border-bottom:1px solid #d9e1ea;text-decoration:none;color:#0e2240}
+.list a:hover{background:#f3f6fa}
+.list .src{color:#5b6b80;font-size:13px;white-space:nowrap;margin-left:auto}
+form.contact{display:grid;gap:14px;max-width:620px}
+form.contact input,form.contact textarea,form.contact select{font:inherit;padding:10px 12px;border:1px solid #b9c6d6;border-radius:3px;width:100%}
+form.contact label{font-size:14px;font-weight:600}
+.eq{font-family:ui-monospace,Consolas,monospace;font-size:13.5px;background:#f3f6fa;border-left:3px solid #1450a3;padding:12px 16px;overflow-x:auto;white-space:pre}
+.steps{counter-reset:s;display:grid;gap:0;border-top:2px solid #0e2240}
+.steps .card{position:relative;padding-left:58px !important;border-left:0 !important}
+.steps .card:before{counter-increment:s;content:counter(s);position:absolute;left:4px;top:18px;width:32px;height:32px;
+  border:1px solid #1450a3;color:#1450a3;display:flex;align-items:center;justify-content:center;font:600 16px "Source Serif 4",Georgia,serif}
+.pagehead{background:#f3f6fa;border-bottom:1px solid #d9e1ea}
+@media (prefers-reduced-motion:reduce){*{transition:none !important;animation:none !important}}
+</style><style>
+.ex{max-width:1180px;margin:0 auto;padding:18px 20px 40px}.ex h1{font:600 32px/1.15 "Source Serif 4",Georgia,serif;margin:.3em 0 .2em}
+.ex .lead{color:#33465f;max-width:760px}.exgrid{display:grid;grid-template-columns:260px 1fr;gap:22px;margin-top:18px}
+.exside label{display:block;font-size:12.5px;color:#5a6b80;margin:12px 0 4px}.exside select,.exside input[type=search]{width:100%;padding:7px;border:1px solid #c9d3df;border-radius:4px;font-size:14px}
+.cl{max-height:330px;overflow:auto;border:1px solid #d9e1ea;border-radius:4px;margin-top:6px}.cl label{display:flex;gap:8px;align-items:center;margin:0;padding:5px 8px;font-size:14px;color:#16243a;cursor:pointer}
+.cl label:hover{background:#f3f6fa}.cl i{width:10px;height:10px;border-radius:50%;display:inline-block;flex:none}
+.exchart{border:1px solid #d9e1ea;border-radius:4px;background:#fff;padding:14px;position:relative}
+.exchart h2{font:600 19px/1.3 "Source Serif 4",Georgia,serif;margin:0 0 2px;border:0;padding:0}.exchart .u{color:#5a6b80;font-size:13px;margin-bottom:6px}
+#exsvg{width:100%;height:auto;display:block}.extip{position:absolute;pointer-events:none;background:#1d2733;color:#fff;font-size:12.5px;padding:6px 9px;border-radius:6px;display:none;white-space:nowrap}
+.exleg{display:flex;flex-wrap:wrap;gap:14px;font-size:13.5px;margin-top:8px}.exleg i{display:inline-block;width:14px;height:3px;vertical-align:middle;margin-right:5px}
+.exnote{font-size:13.5px;color:#41546e;margin-top:20px;max-width:860px}.exbtn{margin-top:10px;padding:6px 12px;border:1px solid #1450a3;color:#1450a3;background:#fff;border-radius:6px;cursor:pointer;font-size:14px}
+.tabs{display:flex;gap:8px;margin-top:16px}.tabs button{padding:7px 14px;border:1px solid #c9d3df;background:#fff;border-radius:18px;cursor:pointer;font-size:14px}
+.tabs button.on{background:#1450a3;border-color:#1450a3;color:#fff}.exrow{display:flex;gap:10px;align-items:flex-start}.exrow svg{flex:1;min-width:0}
+.mixleg{width:150px;flex:none;font-size:13px;padding-top:6px}.mixleg div{display:flex;gap:7px;align-items:center;margin:0 0 7px}.mixleg i{width:12px;height:12px;border-radius:2px;flex:none}
+@media(max-width:820px){.exrow{flex-direction:column}.mixleg{width:auto;display:flex;flex-wrap:wrap;gap:4px 14px}}
+@media(max-width:820px){.exgrid{grid-template-columns:1fr}}
+
+.ex .tabs{flex-wrap:wrap}.lic{border:1px solid #d9e1ea;border-radius:4px;padding:12px 14px;background:#f7f9fc;margin-top:20px;font-size:13.5px;color:#33465f;max-width:860px}
+.kw{width:90px;padding:6px;border:1px solid #c9d3df;border-radius:4px;font-size:14px}.cgrp{font-size:12px;color:#5a6b80;margin:8px 0 2px;font-weight:600}
+.ctl{display:flex;flex-wrap:wrap;gap:10px 16px;margin:0 0 12px}.ctl label{display:flex;flex-direction:column;font-size:12.5px;color:#5a6b80;gap:3px}
+.ctl input,.ctl select{padding:6px;border:1px solid #c9d3df;border-radius:4px;font-size:14px;width:130px}
+.res{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0}.res th,.res td{border-bottom:1px solid #e3e9f0;padding:6px 8px;text-align:right}
+.res th:first-child,.res td:first-child{text-align:left}.res th{background:#f3f6fa;white-space:nowrap}.res tr.cl{cursor:pointer}.res tr.cl:hover{background:#f3f8ff}.res td.hl{font-weight:700;background:#eef4fb}
+.bar{display:grid;grid-template-columns:150px 1fr 90px;gap:8px;align-items:center;margin:4px 0;font-size:13.5px}.bar i{display:block;height:16px;border-radius:2px;background:#2166a8}
+.rcard{border:1px solid #d9e1ea;border-radius:6px;padding:12px 14px;margin:0 0 12px;background:#f7f9fc;font-size:14.5px;line-height:1.55;color:#16243a}.note{font-size:13px;color:#5a6b80;margin:6px 0}
+.bm{font-size:13px;margin:4px 0;color:#33465f}
+</style></head><body>
+<div class="gs-top"><span>Free and open energy data, sourced value by value</span><span><a href="news.html">News</a> &nbsp; <a href="contact.html">Contact</a></span></div><header class="gs-head"><a class="gs-brand" href="index.html"><svg class="gs-logo" viewBox="0 0 40 40" width="30" height="30" aria-hidden="true"><rect width="40" height="40" rx="4" fill="#0e2240"/><path d="M14 6v28M26 6v28M6 14h28M6 26h28" stroke="#ffffff" stroke-opacity=".28" stroke-width="1.4"/><rect x="26" y="14" width="8" height="12" fill="#2b8fd6"/><rect x="14" y="26" width="12" height="8" fill="#ffffff" fill-opacity=".85"/></svg><span>Gridscope<b>Analytics</b></span></a><button class="gs-menu" aria-label="Menu" aria-expanded="false" onclick="var n=this.nextElementSibling;n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button><nav class="gs-nav" aria-label="Main"><a href="index.html">Home</a><div class="gs-dd"><button type="button" aria-haspopup="true">Maps</button><div class="gs-sub"><a href="map.html">Power plants<small>Every plant on one map, with sources</small></a><a href="datacenters.html">Data centers<small>Data-centre sites worldwide</small></a><a href="tables.html">Tables and downloads<small>The same records as tables and CSV</small></a><a href="countries.html">Country profiles<small>Plants, data centers, grid and oil and gas by country</small></a></div></div><div class="gs-dd"><button type="button" aria-haspopup="true">Research</button><div class="gs-sub"><a href="research/index.html">Lab studies<small>Pre-registered, verified studies</small></a><a href="reports-library.html">Reports<small>Technology and grid reviews</small></a><a href="reports.html">Cost intelligence<small>Cost index and projections</small></a><a href="methodology.html">Methodology<small>How every value is checked</small></a></div></div><a href="news.html">News</a><a href="tools.html" class=on>Tools</a><div class="gs-dd"><button type="button" aria-haspopup="true">Company</button><div class="gs-sub"><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html">Contact</a></div></div></nav></header>
+<main class="ex"><h1>Solar electricity cost by city</h1>
+<p class="lead">What does a kilowatt-hour from solar panels cost over the life of the system in your city? The same installed cost is applied everywhere, so the differences come from the sunshine; change the cost and the finance assumptions to see what moves the result.</p>
+<div class="tabs" role="tablist"><button type="button" id="tcity" class="on">One city</button><button type="button" id="tcmp">Compare cities</button></div>
+<div class="exgrid"><aside class="exside"><label for="lcQ">Cities (64)</label><input id="lcQ" type="search" placeholder="Search"><div class="cl" id="lcl"></div></aside>
+<div class="exchart"><h2 id="lct"></h2>
+<div class="ctl"><label>Installed cost (US$ per kW)<input id="lcT" type="number" min="100" step="10" value="747"></label><label>O&amp;M per year (% of cost)<input id="lcO" type="number" min="0" step="0.1" value="1.0"></label>
+<label>Discount rate (%)<input id="lcR" type="number" min="0" step="0.5" value="7.0"></label><label>Lifetime (years)<input id="lcN" type="number" min="1" max="50" value="25"></label>
+<label>Output loss per year (%)<input id="lcD" type="number" min="0" step="0.1" value="0.5"></label></div>
+<div id="lcb"></div><button class="exbtn" id="lcdl" type="button">Download the city table (CSV)</button></div></div>
+<div class="lic"><b>Source and method.</b> Yields are calculated by PVGIS, the Photovoltaic Geographical Information System of the European Commission's Joint Research Centre (<a href="https://joint-research-centre.ec.europa.eu/pvgis_en">PVGIS</a>),
+for 1 kWp of crystalline-silicon panels with 14% system losses. The starting installed cost, 747 US$ per kW, is the 2025 figure for solar power plants reported by
+<a href="https://oenergetice.cz/en/renewable-energy/how-much-did-solar-power-plants-cost-in-2025">IRENA Renewable power generation costs in 2025 (via oenergetice.cz)</a>: <i>fell by a further 11% year on year to USD 747/kW</i>. It is a large-plant average; small rooftop systems usually cost more per kW, so change it to your own quote.
+<b>Assumptions, not sourced figures:</b> O&amp;M of 1.0% of the installed cost per year, a 7.0% real discount rate, a 25-year life and 0.5% loss of output per year, all editable.
+Equation (calculated by Gridscope): cost per kWh = (installed cost + sum over the years of discounted O&amp;M) / (sum over the years of discounted energy), with energy in year t = year-1 energy x (1 - loss)^(t-1).
+It leaves out taxes, subsidies, inflation, land, grid connection, inverter replacement, insurance, financing fees, curtailment and the value of the electricity, so it is a first comparison, not a quote or an investment case.
+Tracker rows use the fixed system's installed cost; the break-even premium column shows how much more a tracker could cost. Table behind this page: <a href="pv-lcoe-cities.csv">pv-lcoe-cities.csv</a>. Built 2026-12-05.</div>
+<script type="application/json" id="lc-data">{"cities":[{"id":"dz-alg","name":"Algiers","country":"Algeria","fixed":{"ey":1552.2},"trk":{"h":{"ey":1792.9},"i":{"ey":1947.6},"v":{"ey":1950.2},"t":{"ey":2003.7}}},{"id":"br-bsb","name":"Brasilia","country":"Brazil","fixed":{"ey":1575.2},"trk":{"h":{"ey":1934.6},"i":{"ey":1934.6},"v":{"ey":1971.0},"t":{"ey":2055.0}}},{"id":"br-sao","name":"Sao Paulo","country":"Brazil","fixed":{"ey":1364.4},"trk":{"h":{"ey":1567.2},"i":{"ey":1567.2},"v":{"ey":1625.2},"t":{"ey":1683.8}}},{"id":"ca-yyc","name":"Calgary","country":"Canada","fixed":{"ey":1508.9},"trk":{"h":{"ey":1728.2},"i":{"ey":2042.0},"v":{"ey":2051.4},"t":{"ey":2105.3}}},{"id":"ca-tor","name":"Toronto","country":"Canada","fixed":{"ey":1307.4},"trk":{"h":{"ey":1410.6},"i":{"ey":1581.6},"v":{"ey":1586.7},"t":{"ey":1625.4}}},{"id":"cl-anf","name":"Antofagasta","country":"Chile","fixed":{"ey":1991.1},"trk":{"h":{"ey":2609.8},"i":{"ey":2609.8},"v":{"ey":2684.0},"t":{"ey":2813.4}}},{"id":"cn-bj","name":"Beijing","country":"China","fixed":{"ey":1546.0},"trk":{"h":{"ey":1742.5},"i":{"ey":1982.6},"v":{"ey":1982.7},"t":{"ey":2046.8}}},{"id":"cn-cd","name":"Chengdu","country":"China","fixed":{"ey":1011.2},"trk":{"h":{"ey":1196.3},"i":{"ey":1256.0},"v":{"ey":1245.8},"t":{"ey":1292.5}}},{"id":"cn-gz","name":"Guangzhou","country":"China","fixed":{"ey":1212.6},"trk":{"h":{"ey":1470.3},"i":{"ey":1529.1},"v":{"ey":1513.7},"t":{"ey":1580.0}}},{"id":"cn-sh","name":"Shanghai","country":"China","fixed":{"ey":1288.5},"trk":{"h":{"ey":1527.4},"i":{"ey":1630.1},"v":{"ey":1620.4},"t":{"ey":1680.5}}},{"id":"cn-ur","name":"Urumqi","country":"China","fixed":{"ey":1739.5},"trk":{"h":{"ey":1988.6},"i":{"ey":2303.1},"v":{"ey":2305.4},"t":{"ey":2376.5}}},{"id":"eg-asw","name":"Aswan","country":"Egypt","fixed":{"ey":1949.5},"trk":{"h":{"ey":2490.1},"i":{"ey":2605.2},"v":{"ey":2582.6},"t":{"ey":2696.0}}},{"id":"eg-cai","name":"Cairo","country":"Egypt","fixed":{"ey":1819.7},"trk":{"h":{"ey":2260.0},"i":{"ey":2399.4},"v":{"ey":2383.9},"t":{"ey":2477.0}}},{"id":"et-add","name":"Addis Ababa","country":"Ethiopia","fixed":{"ey":1598.0},"trk":{"h":{"ey":1985.6},"i":{"ey":2012.8},"v":{"ey":1987.0},"t":{"ey":2073.2}}},{"id":"fr-mrs","name":"Marseille","country":"France","fixed":{"ey":1626.6},"trk":{"h":{"ey":1933.5},"i":{"ey":2171.8},"v":{"ey":2171.9},"t":{"ey":2239.1}}},{"id":"fr-par","name":"Paris","country":"France","fixed":{"ey":1148.7},"trk":{"h":{"ey":1332.7},"i":{"ey":1487.8},"v":{"ey":1488.7},"t":{"ey":1527.7}}},{"id":"de-ham","name":"Hamburg","country":"Germany","fixed":{"ey":989.5},"trk":{"h":{"ey":1148.7},"i":{"ey":1287.7},"v":{"ey":1290.1},"t":{"ey":1319.2}}},{"id":"de-muc","name":"Munich","country":"Germany","fixed":{"ey":1140.7},"trk":{"h":{"ey":1317.0},"i":{"ey":1470.2},"v":{"ey":1470.2},"t":{"ey":1508.9}}},{"id":"gr-ath","name":"Athens","country":"Greece","fixed":{"ey":1574.5},"trk":{"h":{"ey":1923.8},"i":{"ey":2083.2},"v":{"ey":2075.5},"t":{"ey":2142.9}}},{"id":"in-che","name":"Chennai","country":"India","fixed":{"ey":1494.4},"trk":{"h":{"ey":1922.1},"i":{"ey":1947.9},"v":{"ey":1919.3},"t":{"ey":2012.3}}},{"id":"in-del","name":"Delhi","country":"India","fixed":{"ey":1623.1},"trk":{"h":{"ey":1994.3},"i":{"ey":2140.8},"v":{"ey":2124.3},"t":{"ey":2213.2}}},{"id":"in-jod","name":"Jodhpur","country":"India","fixed":{"ey":1676.5},"trk":{"h":{"ey":2073.5},"i":{"ey":2206.2},"v":{"ey":2187.2},"t":{"ey":2281.8}}},{"id":"in-mum","name":"Mumbai","country":"India","fixed":{"ey":1525.1},"trk":{"h":{"ey":1903.4},"i":{"ey":1980.9},"v":{"ey":1957.8},"t":{"ey":2047.3}}},{"id":"il-bsh","name":"Beer Sheva","country":"Israel","fixed":{"ey":1772.3},"trk":{"h":{"ey":2159.5},"i":{"ey":2295.0},"v":{"ey":2283.2},"t":{"ey":2366.0}}},{"id":"il-eil","name":"Eilat","country":"Israel","fixed":{"ey":1844.8},"trk":{"h":{"ey":2270.2},"i":{"ey":2414.4},"v":{"ey":2403.0},"t":{"ey":2492.7}}},{"id":"il-hfa","name":"Haifa","country":"Israel","fixed":{"ey":1686.9},"trk":{"h":{"ey":2050.0},"i":{"ey":2181.5},"v":{"ey":2168.6},"t":{"ey":2247.0}}},{"id":"il-jer","name":"Jerusalem","country":"Israel","fixed":{"ey":1722.5},"trk":{"h":{"ey":2138.5},"i":{"ey":2268.2},"v":{"ey":2254.3},"t":{"ey":2336.3}}},{"id":"il-tlv","name":"Tel Aviv","country":"Israel","fixed":{"ey":1721.5},"trk":{"h":{"ey":2097.5},"i":{"ey":2233.7},"v":{"ey":2220.1},"t":{"ey":2302.3}}},{"id":"it-mil","name":"Milan","country":"Italy","fixed":{"ey":1358.8},"trk":{"h":{"ey":1556.6},"i":{"ey":1744.8},"v":{"ey":1747.8},"t":{"ey":1792.9}}},{"id":"it-pmo","name":"Palermo","country":"Italy","fixed":{"ey":1532.3},"trk":{"h":{"ey":1864.8},"i":{"ey":2017.9},"v":{"ey":2009.4},"t":{"ey":2075.9}}},{"id":"it-rom","name":"Rome","country":"Italy","fixed":{"ey":1493.2},"trk":{"h":{"ey":1794.6},"i":{"ey":1980.7},"v":{"ey":1976.9},"t":{"ey":2039.0}}},{"id":"jp-osa","name":"Osaka","country":"Japan","fixed":{"ey":1349.3},"trk":{"h":{"ey":1600.8},"i":{"ey":1748.4},"v":{"ey":1738.5},"t":{"ey":1804.4}}},{"id":"jp-sap","name":"Sapporo","country":"Japan","fixed":{"ey":1356.1},"trk":{"h":{"ey":1543.0},"i":{"ey":1745.6},"v":{"ey":1744.7},"t":{"ey":1798.0}}},{"id":"jp-tok","name":"Tokyo","country":"Japan","fixed":{"ey":1284.0},"trk":{"h":{"ey":1506.7},"i":{"ey":1656.6},"v":{"ey":1649.8},"t":{"ey":1712.1}}},{"id":"jo-amm","name":"Amman","country":"Jordan","fixed":{"ey":1783.9},"trk":{"h":{"ey":2225.8},"i":{"ey":2367.1},"v":{"ey":2351.4},"t":{"ey":2440.8}}},{"id":"mx-mex","name":"Mexico City","country":"Mexico","fixed":{"ey":1730.8},"trk":{"h":{"ey":2195.6},"i":{"ey":2266.4},"v":{"ey":2234.6},"t":{"ey":2343.4}}},{"id":"mx-mty","name":"Monterrey","country":"Mexico","fixed":{"ey":1645.9},"trk":{"h":{"ey":2105.4},"i":{"ey":2205.4},"v":{"ey":2180.6},"t":{"ey":2279.9}}},{"id":"ma-cas","name":"Casablanca","country":"Morocco","fixed":{"ey":1721.2},"trk":{"h":{"ey":2088.2},"i":{"ey":2245.8},"v":{"ey":2233.0},"t":{"ey":2317.0}}},{"id":"ma-oua","name":"Ouarzazate","country":"Morocco","fixed":{"ey":1879.1},"trk":{"h":{"ey":2341.4},"i":{"ey":2513.8},"v":{"ey":2494.6},"t":{"ey":2597.6}}},{"id":"nl-ams","name":"Amsterdam","country":"Netherlands","fixed":{"ey":1026.5},"trk":{"h":{"ey":1196.0},"i":{"ey":1337.9},"v":{"ey":1340.3},"t":{"ey":1372.4}}},{"id":"ng-abv","name":"Abuja","country":"Nigeria","fixed":{"ey":1535.4},"trk":{"h":{"ey":1851.5},"i":{"ey":1874.1},"v":{"ey":1864.2},"t":{"ey":1931.4}}},{"id":"ng-kan","name":"Kano","country":"Nigeria","fixed":{"ey":1748.3},"trk":{"h":{"ey":2185.7},"i":{"ey":2218.9},"v":{"ey":2203.9},"t":{"ey":2293.3}}},{"id":"ng-los","name":"Lagos","country":"Nigeria","fixed":{"ey":1410.5},"trk":{"h":{"ey":1716.4},"i":{"ey":1726.8},"v":{"ey":1712.3},"t":{"ey":1776.7}}},{"id":"pk-khi","name":"Karachi","country":"Pakistan","fixed":{"ey":1719.5},"trk":{"h":{"ey":2148.9},"i":{"ey":2272.8},"v":{"ey":2250.8},"t":{"ey":2353.1}}},{"id":"pk-lhe","name":"Lahore","country":"Pakistan","fixed":{"ey":1608.4},"trk":{"h":{"ey":1963.6},"i":{"ey":2125.2},"v":{"ey":2111.6},"t":{"ey":2195.7}}},{"id":"pl-waw","name":"Warsaw","country":"Poland","fixed":{"ey":1052.6},"trk":{"h":{"ey":1221.5},"i":{"ey":1367.4},"v":{"ey":1368.4},"t":{"ey":1399.1}}},{"id":"sa-jed","name":"Jeddah","country":"Saudi Arabia","fixed":{"ey":1813.4},"trk":{"h":{"ey":2244.2},"i":{"ey":2322.1},"v":{"ey":2305.6},"t":{"ey":2400.5}}},{"id":"sa-ruh","name":"Riyadh","country":"Saudi Arabia","fixed":{"ey":1777.1},"trk":{"h":{"ey":2114.9},"i":{"ey":2216.3},"v":{"ey":2208.4},"t":{"ey":2287.7}}},{"id":"za-jnb","name":"Johannesburg","country":"South Africa","fixed":{"ey":1736.9},"trk":{"h":{"ey":2103.7},"i":{"ey":2103.7},"v":{"ey":2220.1},"t":{"ey":2311.2}}},{"id":"kr-seo","name":"Seoul","country":"South Korea","fixed":{"ey":1407.2},"trk":{"h":{"ey":1522.6},"i":{"ey":1710.3},"v":{"ey":1720.4},"t":{"ey":1763.9}}},{"id":"es-bcn","name":"Barcelona","country":"Spain","fixed":{"ey":1570.9},"trk":{"h":{"ey":1845.5},"i":{"ey":2054.8},"v":{"ey":2053.6},"t":{"ey":2119.9}}},{"id":"es-mad","name":"Madrid","country":"Spain","fixed":{"ey":1620.4},"trk":{"h":{"ey":1966.0},"i":{"ey":2168.5},"v":{"ey":2163.0},"t":{"ey":2234.4}}},{"id":"es-svq","name":"Seville","country":"Spain","fixed":{"ey":1671.8},"trk":{"h":{"ey":2055.6},"i":{"ey":2242.9},"v":{"ey":2234.7},"t":{"ey":2313.4}}},{"id":"tr-ank","name":"Ankara","country":"Turkey","fixed":{"ey":1475.6},"trk":{"h":{"ey":1764.2},"i":{"ey":1917.3},"v":{"ey":1909.9},"t":{"ey":1968.2}}},{"id":"tr-ayt","name":"Antalya","country":"Turkey","fixed":{"ey":1648.5},"trk":{"h":{"ey":1996.1},"i":{"ey":2168.4},"v":{"ey":2161.0},"t":{"ey":2233.1}}},{"id":"tr-ist","name":"Istanbul","country":"Turkey","fixed":{"ey":1372.5},"trk":{"h":{"ey":1642.5},"i":{"ey":1780.2},"v":{"ey":1773.3},"t":{"ey":1826.3}}},{"id":"ae-dxb","name":"Dubai","country":"United Arab Emirates","fixed":{"ey":1722.1},"trk":{"h":{"ey":2037.0},"i":{"ey":2137.5},"v":{"ey":2130.6},"t":{"ey":2207.2}}},{"id":"gb-edi","name":"Edinburgh","country":"United Kingdom","fixed":{"ey":909.0},"trk":{"h":{"ey":1012.4},"i":{"ey":1156.3},"v":{"ey":1163.4},"t":{"ey":1191.5}}},{"id":"gb-lon","name":"London","country":"United Kingdom","fixed":{"ey":1022.9},"trk":{"h":{"ey":1166.5},"i":{"ey":1311.5},"v":{"ey":1315.8},"t":{"ey":1349.6}}},{"id":"us-chi","name":"Chicago","country":"United States","fixed":{"ey":1391.5},"trk":{"h":{"ey":1478.7},"i":{"ey":1654.6},"v":{"ey":1659.5},"t":{"ey":1700.0}}},{"id":"us-hou","name":"Houston","country":"United States","fixed":{"ey":1400.9},"trk":{"h":{"ey":1754.6},"i":{"ey":1855.3},"v":{"ey":1837.5},"t":{"ey":1914.8}}},{"id":"us-la","name":"Los Angeles","country":"United States","fixed":{"ey":1781.7},"trk":{"h":{"ey":2315.0},"i":{"ey":2494.2},"v":{"ey":2472.5},"t":{"ey":2575.9}}},{"id":"us-nyc","name":"New York","country":"United States","fixed":{"ey":1404.7},"trk":{"h":{"ey":1666.2},"i":{"ey":1861.6},"v":{"ey":1858.6},"t":{"ey":1921.1}}},{"id":"us-phx","name":"Phoenix","country":"United States","fixed":{"ey":1830.6},"trk":{"h":{"ey":2347.9},"i":{"ey":2537.7},"v":{"ey":2518.5},"t":{"ey":2619.4}}}],"bench":[{"text":"Global average cost of electricity from new solar plants, 2025:","source":"IRENA Renewable power generation costs in 2025 (abstract)","url":"https://tethys-engineering.pnnl.gov/publications/renewable-power-generation-costs-2025","quote":"remained unchanged compared to 2024, at USD 44 per megawatt hour"},{"text":"United States, new solar, 2026 (range):","source":"Lazard LCOE+ 2026 (via pv magazine)","url":"https://www.pv-magazine.com/2026/07/13/u-s-solar-lcoe-on-the-rise-lazard-says/","quote":"an LCOE range of approximately $40/MWh to $98/MWh"},{"text":"Large PV plants worldwide, Fraunhofer ISE, 2026:","source":"Fraunhofer ISE Photovoltaics Report (14 July 2026)","url":"https://ise.fraunhofer.de/en/publications/studies/photovoltaics-report.html","quote":"typical LCOE for large PV plants globally is around 4 ct€/kWh"}]}</script>
+<script>
+const D = JSON.parse(document.getElementById('lc-data').textContent);
+const $ = s => document.querySelector(s);
+const cBy = Object.fromEntries(D.cities.map(c => [c.id, c]));
+const st = {tab: 'city', c: cBy['il-jer'] ? 'il-jer' : D.cities[0].id};
+const label = c => c.name + ', ' + c.country;
+const SYS = {f: 'Fixed, best angles', h: 'Horizontal-axis tracker', i: 'Inclined-axis tracker', v: 'Vertical-axis tracker', t: 'Two-axis tracker'};
+function inp() { return {tic: +$('#lcT').value, om: +$('#lcO').value / 100, r: +$('#lcR').value / 100, n: Math.max(1, Math.round(+$('#lcN').value)), d: +$('#lcD').value / 100}; }
+// LCOE per kWh = (installed cost + sum of discounted O&M) / (sum of discounted energy); cost and O&M in US$ per kWp, energy in kWh per kWp
+function parts(e1, p) {
+  let cost = p.tic, en = 0;
+  for (let t = 1; t <= p.n; t++) { const f = Math.pow(1 + p.r, -t); cost += p.tic * p.om * f; en += e1 * Math.pow(1 - p.d, t - 1) * f; }
+  return {cost, en};
+}
+function lcoe(e1, p) { const a = parts(e1, p); return a.en > 0 ? a.cost / a.en : NaN; }
+// extra installed cost (share of the installed cost) at which a system with yield e1 costs the same per kWh as the fixed system
+function breakeven(e1, ef, p) { const f = parts(ef, p), t = parts(e1, p); return (f.cost / f.en * t.en - t.cost) / p.tic; }
+const mwh = v => (v * 1000).toFixed(0);
+function ey(c, k) { return k === 'f' ? c.fixed.ey : c.trk[k].ey; }
+function cityTab(c) {
+  const p = inp(); const ks = ['f', 'h', 'i', 'v', 't'];
+  const f = lcoe(c.fixed.ey, p);
+  const rows = ks.map(k => { const l = lcoe(ey(c, k), p); const gain = ey(c, k) / c.fixed.ey - 1;
+    return `<tr><td>${SYS[k]}</td><td>${Math.round(ey(c, k)).toLocaleString('en-US')}</td><td class="hl">${mwh(l)}</td><td>${(l * 100).toFixed(1)}</td><td>${k === 'f' ? '-' : '+' + (gain * 100).toFixed(1) + '%'}</td><td>${k === 'f' ? '-' : '+' + (breakeven(ey(c, k), c.fixed.ey, p) * 100).toFixed(1) + '%'}</td></tr>`; }).join('');
+  const rates = [3, 5, 7, 9, 12], costs = [0.6, 0.8, 1, 1.25, 1.5];
+  const sens = `<table class="res"><thead><tr><th>Installed cost, US$/kW</th>${rates.map(r => `<th>${r}% discount rate</th>`).join('')}</tr></thead><tbody>` +
+    costs.map(m => `<tr><td>${Math.round(p.tic * m).toLocaleString('en-US')}</td>${rates.map(r => `<td>${mwh(lcoe(c.fixed.ey, Object.assign({}, p, {tic: p.tic * m, r: r / 100})))}</td>`).join('')}</tr>`).join('') + '</tbody></table>';
+  const bm = D.bench.map(b => `<div class="bm"><b>${b.text}</b> <a href="${b.url}">${b.source}</a>: <i>${b.quote}</i></div>`).join('');
+  return `<div class="rcard"><b>${mwh(f)} US$ per MWh</b> (${(f * 100).toFixed(1)} US cents per kWh) for fixed panels in ${label(c)}: ${Math.round(c.fixed.ey).toLocaleString('en-US')} kWh per kWp in the first year (PVGIS), ${p.tic.toLocaleString('en-US')} US$ per kW installed, ${p.n} years, ${(p.r * 100).toFixed(1)}% discount rate.</div>
+<table class="res"><thead><tr><th>Mounting</th><th>kWh per kWp, year 1</th><th>US$ per MWh</th><th>US cents per kWh</th><th>Extra energy</th><th>Tracker may cost up to this much more and still break even</th></tr></thead><tbody>${rows}</tbody></table>
+<div class="note">Break-even premium: the extra installed cost, as a share of the fixed system's installed cost, at which the tracker's cost per MWh equals the fixed system's. It is a limit, not a price; trackers also add maintenance, which this page does not model.</div>
+<h3>Sensitivity, fixed panels, US$ per MWh</h3>${sens}<h3>For comparison</h3>${bm}`;
+}
+function cmpTab() {
+  const p = inp(), q = $('#lcQ').value.toLowerCase();
+  const rows = D.cities.filter(c => !q || label(c).toLowerCase().includes(q)).map(c => ({c, l: lcoe(c.fixed.ey, p)})).sort((a, b) => a.l - b.l);
+  const mx = Math.max(...rows.map(r => r.l), 1e-9);
+  return `<div class="u">Fixed panels at the best angles, same cost and assumptions everywhere. Cost differences here come only from sunshine; real costs, interest rates and prices differ by country.</div>` +
+    rows.map(r => `<div class="bar cl" data-id="${r.c.id}" style="cursor:pointer"><span>${label(r.c)}</span><span><i style="width:${(100 * r.l / mx).toFixed(1)}%"></i></span><span>${mwh(r.l)} US$/MWh</span></div>`).join('');
+}
+function list() {
+  const q = $('#lcQ').value.toLowerCase(); let last = '', o = '';
+  D.cities.filter(c => !q || label(c).toLowerCase().includes(q)).forEach(c => { if (c.country !== last) { o += `<div class="cgrp">${c.country}</div>`; last = c.country; }
+    o += `<label><input type="radio" name="lcc" value="${c.id}" ${c.id === st.c ? 'checked' : ''}>${c.name}</label>`; });
+  $('#lcl').innerHTML = o; document.querySelectorAll('#lcl input').forEach(b => b.onchange = () => { st.c = b.value; st.tab = 'city'; draw(); });
+}
+function draw() {
+  const c = cBy[st.c];
+  ['city', 'cmp'].forEach(k => $('#t' + k).classList.toggle('on', st.tab === k));
+  $('#lct').textContent = st.tab === 'city' ? 'Cost of solar electricity: ' + label(c) : 'Compare cities';
+  $('#lcb').innerHTML = st.tab === 'city' ? cityTab(c) : cmpTab();
+  document.querySelectorAll('.bar.cl').forEach(b => b.onclick = () => { st.c = b.dataset.id; st.tab = 'city'; list(); draw(); });
+}
+$('#tcity').onclick = () => { st.tab = 'city'; draw(); }; $('#tcmp').onclick = () => { st.tab = 'cmp'; draw(); };
+['#lcT', '#lcO', '#lcR', '#lcN', '#lcD'].forEach(i => $(i).oninput = draw);
+$('#lcQ').oninput = () => { list(); if (st.tab === 'cmp') draw(); };
+$('#lcdl').onclick = () => { const a = document.createElement('a'); a.href = 'pv-lcoe-cities.csv'; a.download = 'pv-lcoe-cities.csv'; a.click(); };
+list(); draw();
+</script>
+<footer class="gs-foot"><div class="in"><div><div class="nm">Gridscope Analytics</div>Power-plant data, cost intelligence and energy studies.<br>Every value keeps its source and quote.</div><div><h4>Data</h4><a href="map.html">Power plants map</a><br><a href="datacenters.html">Data centers map</a><br><a href="tables.html">Tables</a><br><a href="tools.html">Tools</a><br><a href="sources.html">Sources and licences</a></div><div><h4>Research</h4><a href="reports-library.html">Reports</a><br><a href="reports.html">Cost intelligence</a><br><a href="methodology.html">Methodology</a><br><a href="news.html">News</a></div><div><h4>Company</h4><a href="services.html">Services</a><br><a href="about.html">About</a><br><a href="contact.html">Contact</a><br><a href="https://github.com/salmanabda/energy-database/issues/new?template=plant-report.yml">Report a problem with the data</a></div></div><div class="legal">Free and open. Not investment advice. © 2026 Gridscope Analytics.</div></footer>
+</body></html>

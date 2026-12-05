@@ -1,0 +1,1 @@
+window.__pvRaw("BIH",{"183995":[["type","way"],["id",873269054],["tag addr:housenumber","8"],["tag addr:postcode","78000"],["tag addr:street","Dr Mladena Stojanovi\u0107a"],["tag building","yes"],["tag building:levels","6"],["tag name","m:tel"],["tag telecom","data_center"]]});

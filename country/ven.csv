@@ -1,0 +1,57 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+152168,Alberto Lovera,Gas,300.0,"MW, basis not stated",,,,,10.2211,-64.6102,gppd
+152169,Alfredo Salazar (Anaco),Gas,300.0,"MW, basis not stated",,,,,9.3699,-64.4965,gppd
+152170,Antonio Jose de Sucre (Macagua),Hydro,2930.0,"MW, basis not stated",,,,,8.3039,-62.6677,gppd
+152171,Bajo Grande,Gas,90.0,"MW, basis not stated",,,,,10.5032,-71.649,gppd
+152172,Barcazas Josefa Rufina y Margarita,Gas,340.0,"MW, basis not stated",,,,,10.5921,-67.0793,gppd
+152173,Casigua,Gas,83.0,"MW, basis not stated",,,,,8.7449,-72.5197,gppd
+152174,Castillito Gas Power Plant Venezuela,Gas,85.0,"MW, basis not stated",,2006.0,Operating: CA La Electricidad de Valencia (Eleval),CA La Electricidad de Valencia (Eleval),10.1884,-67.9529,gppd
+152175,El Sitio,Gas,360.0,"MW, basis not stated",,,,,10.2898,-66.6813,gppd
+152176,Enelbar,Gas,130.0,"MW, basis not stated",,,,,10.0739,-69.3228,gppd
+152177,Fabricio Ojeda (La Vueltosa) Hydroelectric Power Plant Venezuela,Hydro,514.0,"MW, basis not stated",,2011.0,La Electricidad de Caracas (EDC),,7.747,-71.4668,gppd
+152178,Fransisco de Miranda (Caruachi),Hydro,2196.0,"MW, basis not stated",,,,,8.16,-62.8,gppd
+152179,Guanta,Gas,174.0,"MW, basis not stated",,,,,10.2345,-64.5955,gppd
+152180,Guarenas,Gas,156.0,"MW, basis not stated",,2012.0,,,10.4889,-66.5572,gppd
+152181,Jose Antonio Paez (Planta Paez),Hydro,240.0,"MW, basis not stated",,,,,8.8246,-70.5145,gppd
+152182,Josefa Camejo,Gas,450.0,"MW, basis not stated",,,,,11.75,-70.1716,gppd
+152183,Josefa Joaquina Sanchez,Gas,1586.0,"MW, basis not stated",,,,,10.4885,-71.6354,gppd
+152184,Juan Antonio Rodriguez (Pena Larga),Hydro,80.0,"MW, basis not stated",,,,,8.6226,-70.2075,gppd
+152185,Juan Buatista Arismendi,Gas,115.0,"MW, basis not stated",,2013.0,,,10.8792,-64.0328,gppd
+152186,La raisa,Gas,310.0,"MW, basis not stated",,,,,10.2561,-66.7922,gppd
+152187,Leanardo Ruiz Pineda (San Agaton),Hydro,300.0,"MW, basis not stated",,,,,7.8535,-71.7146,gppd
+152188,Luisa Caraceres de Arismendi,Gas,367.0,"MW, basis not stated",,,,,10.9387,-63.8898,gppd
+152189,Manuel Piar (Tocoma) Hydroelectric Power Plant Venezuela,Hydro,2530.0,"MW, basis not stated",,2017.0,Government  CVG Electrification del Caroni CA (Edelca),,7.8997,-63.0322,gppd
+152190,Masparro,Hydro,25.0,"MW, basis not stated",,,,,8.8363,-70.0989,gppd
+152191,Pedro Camejo,Gas,300.0,"MW, basis not stated",,,,,10.1771,-67.9462,gppd
+152192,Planta Camejo,Gas,61.0,"MW, basis not stated",,,,,11.6956,-70.1996,gppd
+152193,Planta Centro,Gas,2000.0,"MW, basis not stated",,,,,10.4949,-68.1552,gppd
+152194,Planta Coro,Gas,101.0,"MW, basis not stated",,,,,11.4045,-69.6734,gppd
+152195,Planta Tachira,Gas,247.0,"MW, basis not stated",,,,,8.2203,-72.2439,gppd
+152196,Planta del Este,Gas,141.0,"MW, basis not stated",,,,,10.162,-68.0076,gppd
+152197,Punto Fijo,Gas,199.0,"MW, basis not stated",,,,,11.6956,-70.1996,gppd
+152198,Rafael Urdaneta,Gas,224.0,"MW, basis not stated",,,,,10.6317,-71.6406,gppd
+152199,Ramon Laguna,Gas,660.0,"MW, basis not stated",,,,,10.5977,-71.6135,gppd
+152200,Ricardo Zuloaga (Tacoa) Thermal Power Plant Venezuela,Gas,1720.0,"MW, basis not stated",,1981.0,Government  Operating: La Electricidad de Caracas (EDC),La Electricidad de Caracas (EDC),10.5877,-67.0806,gppd
+152201,San Fernando,Gas,90.0,"MW, basis not stated",,,,,7.8878,-67.4724,gppd
+152202,San Lorenzo,Gas,40.0,"MW, basis not stated",,,,,9.7856,-71.0659,gppd
+152203,Santa Barbara,Gas,20.0,"MW, basis not stated",,,,,8.9948,-71.9136,gppd
+152204,Simon Bolivar (Guri),Hydro,8851.0,"MW, basis not stated",,,,,7.7659,-62.9982,gppd
+152205,Termobarrancas II,Gas,161.0,"MW, basis not stated",,,,,8.607,-70.1049,gppd
+152206,Termocarabobo,Gas,380.0,"MW, basis not stated",,,,,10.4839,-68.1492,gppd
+152207,Termozulia,Gas,1300.0,"MW, basis not stated",,,,,10.4883,-71.6354,gppd
+152208,Termozulia II,Gas,450.0,"MW, basis not stated",,2008.0,Government  Operating : CORPOELEC - Empresa Electrica Socialista,CORPOELEC - Empresa Electrica Socialista,10.4883,-71.6354,gppd
+152209,Termozulia III,Gas,450.0,"MW, basis not stated",,2012.0,Government  Operating : CORPOELEC - Empresa Electrica Socialista,,10.4856,-71.6329,gppd
+152210,Turboven,Gas,40.0,"MW, basis not stated",,,,,10.1863,-67.4593,gppd
+181140,Central de Digitel,Data center,,,,,,Digitel,10.220046,-68.008869,osm_dc
+181233,Bramar,Data center,,,,,,Bramar C.A,10.080209,-69.333306,osm_dc
+181394,Centro de Computación,Data center,,,,,,university,10.066669,-69.362591,osm_dc
+181824,Datacenter de Movistar,Data center,,,,,,Movistar,8.297881,-62.727188,osm_dc
+182756,Central CANTV,Data center,,,,,,CANTV,10.1664,-64.678134,osm_dc
+183304,CANTV Alta Vista,Data center,,,,,,CANTV,8.293003,-62.730012,osm_dc
+184011,CANTV Puerto Ordaz,Data center,,,,,,,8.311081,-62.71631,osm_dc
+184029,CANTV Chirica,Data center,,,,,,CANTV,8.351711,-62.63551,osm_dc
+184045,CANTV Caura,Data center,,,,,,CANTV,8.271913,-62.755134,osm_dc
+184419,Central CANTV,Data center,,,,,,CANTV,10.508405,-66.910121,osm_dc
+185090,CANTV La Sabanita,Data center,,,,,,CANTV,8.101988,-63.556845,osm_dc
+185513,,Data center,,,,,,Digitel,10.435988,-66.838253,osm_dc
+185616,CANTV Vista Hermosa,Data center,,,,,,CANTV,8.107121,-63.53732,osm_dc

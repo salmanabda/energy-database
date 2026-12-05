@@ -1,0 +1,6 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+18901,,Solar PV,1.105,MWdc,,,,,-25.411843,-54.612241,osm
+141082,Acaray Dam,Hydro,210.0,"MW, basis not stated",,1981.0,,,-25.4591,-54.6289,gppd
+141083,Itaipu Binacional Dam (Paraguay part),Hydro,7000.0,"MW, basis not stated",,1984.0,Brazil and Paraguay Government,,-25.4081,-54.5889,gppd
+141084,Yacyretá Dam,Hydro,1550.0,"MW, basis not stated",,1994.0,Argentina and Paraguay Government,,-27.4827,-56.725,gppd
+181441,TvMax Dpto.Tecnico,Data center,,,,,,,-25.442851,-56.441936,osm_dc

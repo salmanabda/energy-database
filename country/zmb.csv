@@ -1,0 +1,36 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+17276,Kafue,Solar PV,47.5,"MW, basis not stated",,,,,-15.55,28.35,gppd
+21942,Itule,Solar PV,20.0,"MW, basis not stated",,,,,-17.416883,24.152219,osm
+21958,Kitumba Mine,Solar PV,50.0,"MW, basis not stated",,,,,-14.727553,26.802475,osm
+22313,Maamba,Solar PV,100.0,"MW, basis not stated",,,,,-17.391949,27.192071,osm
+22318,Cooma,Solar PV,100.0,"MW, basis not stated",,,,,-16.995441,27.014292,osm
+22319,Choma,Solar PV,35.0,"MW, basis not stated",,,,,-16.989051,27.020746,osm
+22321,CNBM/Sinoma Cement Solar Plant,Solar PV,32.0,"MW, basis not stated",,,,,-15.563983,28.493437,osm
+22322,Siavonga Solar Farm,Solar PV,100.0,"MW, basis not stated",,,,,-16.365889,28.712905,osm
+22324,Solufy Njolwe,Solar PV,48.0,"MW, basis not stated",,,,,-15.510147,28.531205,osm
+22325,Mumbwa,Solar PV,200.0,"MW, basis not stated",,,,,-15.072602,27.022608,osm
+22326,Chisamba,Solar PV,100.0,"MW, basis not stated",,,,,-14.613443,28.594751,osm
+22327,Lunsemfwa Solar Farm,Solar PV,20.0,"MW, basis not stated",,,,,-14.514281,29.113182,osm
+22328,Riverside Solar Farm,Solar PV,33.0,"MW, basis not stated",,2023.0,,Copperbelt Energy Corporation,-12.799742,28.23159,osm
+22329,Riverside Pilot Solar Farm,Solar PV,1.0,"MW, basis not stated",,,,Copperbelt Energy Corporation,-12.807709,28.23704,osm
+22330,Itimpi,Solar PV,196.0,"MW, basis not stated",,2023.0,,Copperbelt Energy Corporation,-12.69561,28.186712,osm
+22331,Lifesong Solar Plant,Solar PV,16.0,"MW, basis not stated",,2026.0,,Lifesong for Orphans Zambia,-12.979332,28.586945,osm
+22336,Mansa Solar Farm,Solar PV,50.0,"MW, basis not stated",,2026.0,,,-11.239822,28.930444,osm
+22361,Ngonye Solar Power Station,Solar PV,34.0,"MW, basis not stated",,2019.0,,Enel Green Power,-15.518076,28.425725,osm
+22362,Bangweulu Solar Power Station,Solar PV,54.0,"MW, basis not stated",,2019.0,,Neoen,-15.513629,28.431571,osm
+22591,Mailo,Solar PV,60.0,"MW, basis not stated",,2025.0,,,-13.053761,30.668598,osm
+22593,Chipata West,Solar PV,100.0,"MW, basis not stated",,,,,-13.667277,32.524773,osm
+152439,Bancroft Copperbelt,Oil,20.0,"MW, basis not stated",,,ZESCO,,-12.3786,27.8317,gppd
+152440,Itezhi- Tezhi,Hydro,120.0,"MW, basis not stated",,1978.0,ZESCO,,-15.7688,26.0203,gppd
+152441,Kafue Gorge,Hydro,990.0,"MW, basis not stated",,1971.0,ZESCO,,-15.8089,28.4199,gppd
+152442,Kariba,Hydro,930.0,"MW, basis not stated",,,ZESCO,,-16.5222,28.7619,gppd
+152443,Luano,Oil,40.0,"MW, basis not stated",,,ZESCO,,-11.5667,24.1333,gppd
+152444,Luanshya Nchanga,Oil,14.6,"MW, basis not stated",,,ZESCO,,-13.1333,28.4,gppd
+152445,Lusaka,Oil,15.0,"MW, basis not stated",,,ZESCO,,-15.433,28.333,gppd
+152446,Lusiwasi,Hydro,12.0,"MW, basis not stated",,,ZESCO,,-12.9884,30.8649,gppd
+152447,Maamba plant,Coal,300.0,"MW, basis not stated",,2016.0,Maamba Collieries,,-17.3529,27.1859,gppd
+152448,Mufulira Nchanga,Oil,10.0,"MW, basis not stated",,,ZESCO,,-12.55,28.2333,gppd
+152449,Nakambala Sugar,"Other (biomass, waste, geothermal, ...)",12.237,"MW, basis not stated",,,Zambia Sugar,,-15.8333,27.7667,gppd
+152450,Ndola,Oil,50.0,"MW, basis not stated",,,ZESCO,,-12.9667,28.6333,gppd
+152451,Nkana,Oil,20.0,"MW, basis not stated",,,ZESCO,,-12.8167,28.2,gppd
+152452,Victoria Falls,Hydro,108.0,"MW, basis not stated",,,ZESCO,,-17.9167,25.85,gppd

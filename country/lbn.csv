@@ -1,0 +1,10 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+140037,Baalback,Oil,35.0,"MW, basis not stated",,1996.0,,,34.0209,36.1919,gppd
+140038,Deir Ammar,Gas,470.0,"MW, basis not stated",,1998.0,,,34.465,35.8942,gppd
+140039,Hreishi,Oil,70.0,"MW, basis not stated",,1983.0,,,34.3795,35.7584,gppd
+140040,Jieh 1,Oil,347.5,"MW, basis not stated",,1971.0,,,33.6475,35.3996,gppd
+140041,Sour,Oil,35.0,"MW, basis not stated",,1996.0,,,33.2761,35.2289,gppd
+140042,Zahrani,Gas,470.0,"MW, basis not stated",,1998.0,,,33.4961,35.338,gppd
+140043,Zouk 1,Oil,642.8,"MW, basis not stated",,1984.0,,,33.969,35.604,gppd
+181490,God Of Mining,Data center,,,,,,,33.884864,35.571249,osm_dc
+183253,Microsoft Lebanon,Data center,,,,,,Microsoft,33.9008,35.502084,osm_dc

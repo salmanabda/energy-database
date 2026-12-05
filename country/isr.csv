@@ -1,0 +1,81 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11275,Ashalim PV,Solar PV,30.0,"MW, basis not stated",,,,,30.960942,34.66417,"gppd, osm"
+11276,Ashalim Sun,Solar thermal (CSP),121.0,"MW, basis not stated",,2018.0,Bright Source Energy,,30.9634,34.7275,gppd
+11277,Brur Hayil Photovoltaic Facility,Solar PV,8.8,"MW, basis not stated",,2013.0,Belectric GmbH,EDF Renewables,31.555904,34.654608,"gppd, osm"
+11278,Caesarea - Best Carton Solar Power Plant,Solar PV,1.515,MWdc,,2013.0,Energix Renewable Energies Ltd.,,32.4723,34.9453,gppd
+11279,Ein Evrona Solar Power Plant,Solar PV,6.0,"MW, basis not stated",,2014.0,Solaer,,29.624349,34.982078,"gppd, osm"
+11280,Ein HaShlosha,Solar PV,5.0,"MW, basis not stated",,,,,31.321554,34.568366,"gppd, osm"
+11281,Eliphaz,Solar PV,7.0,"MW, basis not stated",,,,,29.792114,35.031286,"gppd, osm"
+11282,Gvulot Photovoltaic Facility,Solar PV,10.0,"MW, basis not stated",,2014.0,Belectric GmbH,EDF Renewables,31.205883,34.461697,"gppd, osm"
+11283,Grofit Photovoltaic facility,Solar PV,6.3,"MW, basis not stated",,,,,29.934495,35.069424,"gppd, osm"
+11284,Halutsiyot Solar Power Plant,Solar PV,55.0,"MW, basis not stated",,2015.0,Israel Electric corporation,Enlight,31.232281,34.454843,"gppd, osm"
+11285,Hazerim,Solar PV,6.0,"MW, basis not stated",,,,,31.246853,34.710386,"gppd, osm"
+11286,Hazeva,Solar PV,4.5,"MW, basis not stated",,,Eren Group,,30.8069,35.2466,gppd
+11287,Kerem Shalom,Solar PV,6.4,"MW, basis not stated",,2014.0,,EDF Renewables,31.226429,34.288476,"gppd, osm"
+11288,Ketura Sun,Solar PV,4.95,MWdc,,2011.0,,Arava Power Company,29.964764,35.059719,"gppd, osm"
+11289,Ketura Solar Power Plant,Solar PV,40.0,MWdc,,2015.0,Israel Electric corporation,EDF Renewables;Arava Power,29.965227,35.074462,"gppd, osm"
+11290,Lahav,Solar PV,3.2,"MW, basis not stated",,2014.0,Belectric GmbH,,31.3764,34.8691,gppd
+11291,Maslul,Solar PV,8.9,"MW, basis not stated",,,,,31.318816,34.568739,"gppd, osm"
+11292,Solar Field,Solar PV,6.0,"MW, basis not stated",,,,,31.329086,34.91882,"gppd, osm"
+11293,Meitarim,Solar PV,5.0,"MW, basis not stated",,2015.0,Energix Renewable Energies Limited,,31.365915,35.004658,"gppd, osm"
+11294,Metzukei Timna,Solar PV,6.0,"MW, basis not stated",,,,,29.759976,34.981381,"gppd, osm"
+11295,Mishmar HaNegev,Solar PV,7.8,"MW, basis not stated",,,,EDF Renewables,31.370987,34.716039,"gppd, osm"
+11296,Mitzpe Ramon,Solar PV,7.0,"MW, basis not stated",,,,,30.627367,34.811883,"gppd, osm"
+11297,Mivtahim,Solar PV,10.0,"MW, basis not stated",,,,,31.224479,34.401175,"gppd, osm"
+11298,Nahal Oz Photovoltaic Facility,Solar PV,6.0,"MW, basis not stated",,,,EDF Renewables,31.468736,34.493528,"gppd, osm"
+11299,Neot Semadar Solar Power Plant,Solar PV,7.9,"MW, basis not stated",,2014.0,Belectric GmbH,,30.04895,35.046143,"gppd, osm"
+11300,Nevatim,Solar PV,18.0,"MW, basis not stated",,,,,31.223132,34.868399,"gppd, osm"
+11301,Nevatim 3,Solar PV,18.0,"MW, basis not stated",,,,,31.225125,34.863871,"gppd, osm"
+11302,Ramat Hovav Solar Power Plant,Solar PV,37.5,MWdc,,2014.0,Energix Renewable Energies Ltd.,,31.14558,34.755298,"gppd, osm"
+11303,Samar,Solar PV,10.9,"MW, basis not stated",,,,,29.83,35.015,gppd
+11304,Sde Boker,Solar PV,5.0,"MW, basis not stated",,,,,30.873293,34.806156,"gppd, osm"
+11305,Shoval Photovoltaic facility,Solar PV,6.3,"MW, basis not stated",,,,,31.408507,34.735556,"gppd, osm"
+11306,Talme Bilu Photovoltaic Facility,Solar PV,10.0,"MW, basis not stated",,2013.0,Belectric GmbH,,31.427031,34.639729,"gppd, osm"
+11307,Talmey Eliyahu Photovoltaic Facility,Solar PV,10.0,"MW, basis not stated",,2013.0,Belectric GmbH,EDF Renewables,31.21506,34.453875,"gppd, osm"
+11308,Talmei Yosef Photovoltaic Plant,Solar PV,9.0,"MW, basis not stated",,2013.0,Belectric GmbH,Ellomay,31.192562,34.368088,"gppd, osm"
+11309,Tsukim,Solar PV,10.9,"MW, basis not stated",,,,,30.485,35.18,gppd
+11310,Yotvata,Solar PV,6.7,"MW, basis not stated",,,,,29.925425,35.073542,"gppd, osm"
+11311,Zmorot Photovoltaic Facility,Solar PV,50.0,"MW, basis not stated",,2016.0,EDF,EDF Renewables,31.713291,34.677355,"gppd, osm"
+88974,,Solar PV,40.0,"MW, basis not stated",,,,,30.966583,34.667908,osm
+88981,Schneur-Tse'elim Photovoltaic Power Plant,Solar PV,120.0,"MW, basis not stated",,,,Shikun & Binui Solel Boneh; Belectric; Kibbuts Tse'elim,31.192957,34.498936,osm
+88993,Peduyim Photovoltaic Facility,Solar PV,14.0,"MW, basis not stated",,,,EDF Renewables,31.310596,34.599836,osm
+89002,Kfar Maymon Photovoltaic Facility,Solar PV,7.0,"MW, basis not stated",,,,EDF Renewables,31.43868,34.52647,osm
+89064,Mefalsim Photovoltaic facility,Solar PV,10.8,"MW, basis not stated",,,,,31.492566,34.564142,osm
+89067,Yachini Photovoltaic facility,Solar PV,67.0,"MW, basis not stated",,,,,31.482037,34.610791,osm
+89071,Tlamim Photovoltaic Facility,Solar PV,8.8,"MW, basis not stated",,,,,31.569914,34.669809,osm
+89094,Avigdor Photovoltaic Facility,Solar PV,5.7,"MW, basis not stated",,2021.0,,EDF Renewables,31.701802,34.739866,osm
+89127,Habonim Reservoir Floating Solar PV Park,Solar PV,20.0,MWdc,,,,,32.640411,34.941538,osm
+89135,,Solar PV,7.0,"MW, basis not stated",,,,Kibbutz Beit Ha'Emek;Doral Group,32.966617,35.144091,osm
+89246,,Solar PV,16.0,"MW, basis not stated",,,,,32.515903,35.516152,osm
+89280,Kidmat Tsvi Photovoltaic Facility,Solar PV,7.0,"MW, basis not stated",,,,enlight,33.02052,35.698975,osm
+90516,,Solar PV,42.0,"MW, basis not stated",,,,,31.263262,35.139314,osm
+90518,Gevim Photovoltaic facility,Solar PV,20.0,"MW, basis not stated",,,,,31.499926,34.60233,osm
+90523,מתקן פוטו-וולטאי שדה משה,Solar PV,7.5,"MW, basis not stated",,,,,31.61739,34.801053,osm
+139534,Alon Tavor,Gas,363.0,"MW, basis not stated",,2019.0,MRC,,32.6339,35.3676,gppd
+139535,Ashgod Energy,Gas,55.0,"MW, basis not stated",,2015.0,Edeltech,,31.1472,34.7876,gppd
+139536,Atarot,Gas,70.0,"MW, basis not stated",,1997.0,Israel Electric corporation,,31.782,35.2196,gppd
+139537,Dead Sea Works,Gas,250.0,"MW, basis not stated",,2015.0,Dead Sea Works,,31.0303,35.3644,gppd
+139538,Dorad,Gas,840.0,"MW, basis not stated",,2014.0,Dorad Energy Ltd.,,31.6358,34.5309,gppd
+139539,Eliat,Gas,35.0,"MW, basis not stated",,1996.0,Israel Electric corporation,,29.5611,34.9517,gppd
+139540,Eshkol,Gas,1692.0,"MW, basis not stated",,2025.0,Israel Electric Corporation,,31.8388,34.6551,gppd
+139541,Gezer,Gas,372.0,"MW, basis not stated",,2007.0,Israel Electric corporation,,31.9153,34.9188,gppd
+139542,Hagit,Gas,660.0,"MW, basis not stated",,2022.0,Israel Electric corporation,,32.6172,35.0431,gppd
+139543,Haifa,Gas,282.0,"MW, basis not stated",,1961.0,Israel Electric corporation,,32.8118,35.0232,gppd
+139544,Haifa (CCGT),Gas,725.0,"MW, basis not stated",,2011.0,The Israel Electric,,32.6172,35.0431,gppd
+139545,Mount Gilboa,Wind,21.0,"MW, basis not stated",,2017.0,Israel Electric corporation,,32.4664,35.4256,gppd
+139546,Nesher Ramla,Gas,220.0,"MW, basis not stated",,2015.0,Nesher Israel Cement Enterprises,,31.9138,34.8912,gppd
+139547,Orot Rabin,Coal,2590.0,"MW, basis not stated",,1982.0,The Israel Electric,IEC,32.47,34.888,gppd
+139548,Ramat Hovav,Gas,711.0,"MW, basis not stated",,1999.0,The Israel Electric,The Israel Electric,31.1536,34.8146,gppd
+139549,Ramat Negev Energy,Gas,120.0,"MW, basis not stated",,2015.0,Edeltech,,31.1498,34.7895,gppd
+139550,Reading,Gas,428.0,"MW, basis not stated",,1970.0,The Israel Electric,,32.1049,34.7785,gppd
+139551,Rutenberg,Coal,2250.0,"MW, basis not stated",,1990.0,The Israel Electric,Israel Electric Corporation,31.6299,34.5216,gppd
+139552,Sirin Afcon,Wind,21.0,"MW, basis not stated",,2017.0,Israel Electric corporation,,32.6467,35.5232,gppd
+139553,Sorek,Gas,140.0,"MW, basis not stated",,2016.0,IDE Technologies,,31.9367,34.7118,gppd
+139554,Tzafit,Gas,650.0,"MW, basis not stated",,2006.0,Dalia Energies Ltd.,,31.7123,34.8423,gppd
+139555,Tzafit (Dalia),Gas,835.0,"MW, basis not stated",,2015.0,Dalia Power Energies,Alstom (now GE Power),31.7148,34.8422,gppd
+176619,,Data center,,,,,,,32.092984,34.858558,osm_dc
+182760,RAD data communication,Data center,,,,,,,31.804712,35.212415,osm_dc
+179804,סרברפארם,Data center,,,,,,,32.221323,34.87343,osm_dc
+184491,,Data center,,,,,,,32.310325,34.960658,osm_dc
+184858,,Data center,,,,,,,31.771793,34.992403,osm_dc
+185144,,Data center,,,,,,,32.020589,34.960258,osm_dc

@@ -1,0 +1,110 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+18504,Clandeboye solar farm,Solar PV,24.0,"MW, basis not stated",,,,Lodestone Energy,-44.190571,171.408579,osm
+18505,Willowby solar farm,Solar PV,7.2,"MW, basis not stated",,2025.0,,RCR Green,-43.943317,171.721429,osm
+18507,Lauriston Solar Farm,Solar PV,47.0,"MW, basis not stated",,2025.0,,Genesis,-43.730514,171.789584,osm
+18509,Waimakariri 1 solar farm,Solar PV,5.0,"MW, basis not stated",,2026.0,,Lightyears Solar,-43.371085,172.505662,osm
+18511,Wairau Valley solar farm,Solar PV,1.85,"MW, basis not stated",,2021.0,,Kea Energy,-41.608865,173.430551,osm
+18513,Rānui Solar Farm,Solar PV,12.6,"MW, basis not stated",,,,Rānui Solar,-41.527405,173.995238,osm
+18514,Seaview Solar Farm,Solar PV,4.07,"MW, basis not stated",,2024.0,,Energy Marlborough,-41.648966,174.129897,osm
+18515,Kapuni Solar Power Plant,Solar PV,2.1,"MW, basis not stated",,2021.0,,Sunergise,-39.482269,174.171905,osm
+18516,Te Matakupenga solar farm,Solar PV,10.0,"MW, basis not stated",,2025.0,,New Plymouth Airport,-39.015061,174.171911,osm
+18517,Waingawa Solar Farm,Solar PV,4.7,"MW, basis not stated",,,,Lightyears Solar,-40.949626,175.572831,osm
+18518,Dannevirke SF,Solar PV,19.0,"MW, basis not stated",,2026.0,,Dannevirke SF Limited Partnership,-40.192786,176.036865,osm
+18519,Oakridge Solar,Solar PV,3.4,"MW, basis not stated",,,,Kiwi Solar,-37.460356,175.094801,osm
+18520,Taiohi solar farm,Solar PV,22.4,"MW, basis not stated",,2025.0,,NewPower Energy,-37.44063,175.132508,osm
+18521,Rangitaiki solar farm,Solar PV,23.7,"MW, basis not stated",,2024.0,,Lodestone Energy,-37.997253,176.80917,osm
+18522,Omeheu solar farm,Solar PV,27.0,"MW, basis not stated",,,,Far North Solar Farm,-37.980167,176.854861,osm
+18523,Te Herenga o Te Rā solar farm,Solar PV,30.4,"MW, basis not stated",,2025.0,,Lodestone Energy,-38.027832,177.182234,osm
+18524,Gisborne Airport Solar Farm,Solar PV,5.2,"MW, basis not stated",,,,Eastland Generation,-38.657742,177.981456,osm
+18538,Te Puna Mauri ō Omaru,Solar PV,16.7,"MW, basis not stated",,,,Northpower,-36.118508,174.027679,osm
+18539,Naumai Solar Farm,Solar PV,4.37,"MW, basis not stated",,,,Infratec,-36.094217,173.976691,osm
+18540,Kohirā solar farm,Solar PV,23.7,"MW, basis not stated",,2023.0,,Lodestone Energy,-35.082146,173.218971,osm
+18541,Pukenui solar farm,Solar PV,20.8,"MW, basis not stated",,2025.0,,Far North Solar Farm,-34.818309,173.110907,osm
+18542,Twin Rivers solar farm,Solar PV,24.0,"MW, basis not stated",,,,Rānui Generation,-35.138376,173.351803,osm
+18543,Waiuku Solar Farm,Solar PV,2.4,"MW, basis not stated",,,,,-37.220336,174.764946,osm
+18545,Ardmore Solar Farm,Solar PV,9.75,"MW, basis not stated",,2025.0,,,-37.036116,175.001607,osm
+18546,Rosedale Solar Array,Solar PV,1.039,MWdc,,,,Watercare,-36.745906,174.716294,osm
+18548,Pāmu Rā ki Whitianga solar farm,Solar PV,23.75,"MW, basis not stated",,,,Lodestone Energy,-36.85069,175.664189,osm
+18549,Kōwhai Park solar farm,Solar PV,150.0,"MW, basis not stated",,2026.0,,Lightsource BP;Contact Energy,-43.493084,172.513465,osm
+18550,Tauhei solar farm,Solar PV,147.0,"MW, basis not stated",,,,Harmony Energy;First Renewables,-37.588362,175.712142,osm
+140575,Arapuni,Hydro,192.0,"MW, basis not stated",,1929.0,Mercury Energy,,-38.0714,175.6433,gppd
+140576,Aratiatia,Hydro,78.0,"MW, basis not stated",,1964.0,Mercury Energy,,-38.6158,176.1425,gppd
+140577,Atiamuri,Hydro,74.0,"MW, basis not stated",,,Mercury Energy,,-38.3918,176.0222,gppd
+140578,Aviemore,Hydro,220.0,"MW, basis not stated",,,Meridian Energy,,-44.656,170.3551,gppd
+140579,Benmore,Hydro,540.0,"MW, basis not stated",,,Meridian Energy,,-44.564,170.1972,gppd
+140580,Clyde,Hydro,432.0,"MW, basis not stated",,1992.0,Contact Energy,,-45.1793,169.307,gppd
+140581,Cobb,Hydro,32.0,"MW, basis not stated",,1914.0,Trustpower,,-41.0861,172.7325,gppd
+140582,Coleridge,Hydro,39.0,"MW, basis not stated",,,Trustpower,,-43.364,171.5269,gppd
+140583,Hai Nui,Wind,7.0,"MW, basis not stated",,,Genesis Energy,,-41.3617,175.4851,gppd
+140584,Highbank,Hydro,29.0,"MW, basis not stated",,1984.0,Trustpower,,-43.6333,171.65,gppd
+140585,Huntly (CC),Gas,403.0,"MW, basis not stated",,2007.0,Genesis Energy,,-37.5444,175.15,gppd
+140586,Huntly (steam),Coal,500.0,"MW, basis not stated",,,Genesis Energy,,-37.5444,175.15,gppd
+140587,Huntly (unit 6),Gas,60.0,"MW, basis not stated",,2004.0,Genesis Energy,,-37.5444,175.15,gppd
+140588,Karapiro,Hydro,96.0,"MW, basis not stated",,1947.0,Mercury Energy,,-37.9243,175.5393,gppd
+140589,Kawerau,"Other (biomass, waste, geothermal, ...)",100.0,"MW, basis not stated",,2008.0,Mercury Energy,,-38.0631,176.7272,gppd
+140590,Mahinerangi,Wind,36.0,"MW, basis not stated",,2007.0,Trustpower,,-45.7854,169.9205,gppd
+140591,Manapouri,Hydro,800.0,"MW, basis not stated",,,Meridian Energy,,-45.5214,167.2778,gppd
+140592,Maraetai,Hydro,352.0,"MW, basis not stated",,,Mercury Energy,,-38.3521,175.7465,gppd
+140593,Matahina,Hydro,60.0,"MW, basis not stated",,1967.0,Trustpower,,-38.1141,176.8162,gppd
+140594,Mill Creek,Wind,59.8,"MW, basis not stated",,2014.0,Meridian Energy,,-41.2097,174.7294,gppd
+140595,Nga Awa Purua,"Other (biomass, waste, geothermal, ...)",138.0,"MW, basis not stated",,2010.0,Mercury Energy,,-38.6143,176.1825,gppd
+140596,Ohaaki,"Other (biomass, waste, geothermal, ...)",122.0,"MW, basis not stated",,1984.0,Contact Energy,,-38.5279,176.2937,gppd
+140597,Ohakuri,Hydro,106.0,"MW, basis not stated",,1961.0,Mercury Energy,,-38.408,176.0886,gppd
+140598,Ohau A,Hydro,688.0,"MW, basis not stated",,,Meridian Energy,,-44.3416,170.1813,gppd
+140599,Paerau and Patearoa,Hydro,12.0,"MW, basis not stated",,2011.0,Trustpower,,-45.4167,169.95,gppd
+140600,Patea,Hydro,32.0,"MW, basis not stated",,1984.0,Trustpower,,-39.7583,174.4833,gppd
+140601,Piripaua,Hydro,42.0,"MW, basis not stated",,1943.0,Genesis Energy,,-39.0333,177.3667,gppd
+140602,Rotokawa,"Other (biomass, waste, geothermal, ...)",34.0,"MW, basis not stated",,2000.0,Mercury Energy,,-38.6125,176.1932,gppd
+140603,Te Apiti,Wind,90.75,"MW, basis not stated",,2004.0,Meridian Energy,,-40.2991,175.8235,gppd
+140604,Te Huka Binary,"Other (biomass, waste, geothermal, ...)",28.0,"MW, basis not stated",,2010.0,Contact Energy,,-38.6664,176.117,gppd
+140605,Te Rapa,Gas,44.0,"MW, basis not stated",,,Contact Energy,,-37.75,175.2167,gppd
+140606,Te Uku,Wind,64.4,"MW, basis not stated",,2010.0,Meridian Energy,,-37.8806,174.9763,gppd
+140607,Tekapo,Hydro,179.0,"MW, basis not stated",,,Genesis Energy,,-44.0138,170.4604,gppd
+140608,Tuai,Hydro,60.0,"MW, basis not stated",,1929.0,Genesis Energy,,-38.8068,177.1508,gppd
+140609,Waipapa,Hydro,54.0,"MW, basis not stated",,1961.0,Mercury Energy,,-38.292,175.6835,gppd
+140610,Waipori,Hydro,83.0,"MW, basis not stated",,,Trustpower,,-45.8816,169.9774,gppd
+140611,Wairakei,"Other (biomass, waste, geothermal, ...)",132.0,"MW, basis not stated",,,Contact Energy,,-38.6266,176.1055,gppd
+140612,Waitaki,Hydro,90.0,"MW, basis not stated",,,Meridian Energy,,-44.6747,170.3989,gppd
+140613,West Wind,Wind,142.6,"MW, basis not stated",,2009.0,Meridian Energy,,-41.2335,174.6971,gppd
+140614,Whakamaru,Hydro,98.0,"MW, basis not stated",,1956.0,Mercury Energy,,-38.3918,175.8082,gppd
+140615,Whirinaki,Oil,155.0,"MW, basis not stated",,2011.0,Contact Energy,,-39.3829,176.8875,gppd
+140616,White Hill,Wind,58.0,"MW, basis not stated",,2007.0,Meridian Energy,,-45.7353,168.2384,gppd
+140617,mokai,"Other (biomass, waste, geothermal, ...)",112.0,"MW, basis not stated",,2000.0,Mercury Energy,,-38.5312,175.9268,gppd
+152469,Rotohiko BESS,Storage (BESS),35.0,"MW, basis not stated",,2023.0,,NewPower Energy,-37.576713,175.144947,osm
+152470,Huntly Power Station,Storage (BESS),1304.0,"MW, basis not stated",,2026.0,Genesis Energy,Genesis Energy,-37.544224,175.14881,osm
+152474,Ruakākā BESS,Storage (BESS),100.0,"MW, basis not stated",,2025.0,,Meridian Energy,-35.848523,174.47667,osm
+152475,Whangamatā BESS,Storage (BESS),2.0,"MW, basis not stated",,,,,-37.227128,175.8549,osm
+179468,Mayoral Drive Exchange,Data center,,,,1967.0,,Spark New Zealand,-36.854183,174.76402,"osm_dc, wikidata_dc"
+182550,,Data center,,,,,,,-36.432744,174.668136,osm_dc
+177905,IBM Data Centre,Data center,,,,,,,-36.942786,174.870283,osm_dc
+176098,Airedale Exchange,Data center,,,,,,Spark New Zealand,-36.855183,174.764658,osm_dc
+182714,Spark Data Centre,Data center,,,,,,Spark New Zealand,-36.854792,174.76444,osm_dc
+176446,Datavault Auckland,Data center,,,,,,Datavault,-36.864208,174.76465,osm_dc
+182779,Iron Mountain,Data center,,,,,,,-36.930079,174.835494,osm_dc
+176465,,Data center,,,,,,,-36.746072,174.702024,osm_dc
+182826,Spark Data Centre,Data center,,,,,,Spark New Zealand,-36.854558,174.76436,osm_dc
+182827,Spark Data Centre,Data center,,,,,,Spark New Zealand,-36.854387,174.764245,osm_dc
+177110,Data Centre 220,Data center,,,,1962.0,,,-36.849333,174.76557,osm_dc
+182829,ICONZ House,Data center,,,,,,ICONZ,-36.85565,174.765451,osm_dc
+178705,Plan B Data Centre,Data center,,,,,,,-36.751967,174.705376,osm_dc
+176004,,Data center,,,,,,,-36.750004,174.696389,osm_dc
+182880,,Data center,,,,,,,-36.749978,174.696733,osm_dc
+182881,Spark Data Centre,Data center,,,,,,,-36.74975,174.700571,osm_dc
+176394,Datacom Data Centre,Data center,,,,,,,-36.740744,174.728914,osm_dc
+176443,,Data center,,,,,,,-36.792487,174.748189,osm_dc
+182907,Manukau Datacenter,Data center,,,,,,Vodafone,-36.987206,174.87076,osm_dc
+182913,Data Centre,Data center,,,,,,,-36.94807,174.902289,osm_dc
+182931,,Data center,,,,,,Chorus,-36.77659,174.558766,osm_dc
+183038,Spark Data Centre,Data center,,,,,,Spark New Zealand,-43.49248,172.545596,osm_dc
+183039,HP Secure,Data center,,,,,,,-43.500798,172.541459,osm_dc
+183095,Spark Data Centre,Data center,,,,,,Spark,-37.031471,174.924655,osm_dc
+184227,Microsoft Data Centre,Data center,,,,,CDC,Microsoft,-36.614636,174.664284,osm_dc
+184440,Amazon Web Services Data Centre,Data center,,,,,,Amazon Web Services,-36.812172,174.598896,osm_dc
+184441,Lake Parime Data Centre,Data center,,,planned,,,Lake Parime,-45.184984,169.309043,osm_dc
+184442,Proposed Data Centre,Data center,,,planned,,,Datagrid,-46.335106,168.387438,osm_dc
+184495,Microsoft Data Centre,Data center,,,,,,Microsoft,-36.814045,174.602212,osm_dc
+184496,DCI Data Centre,Data center,,,,,,DCI,-36.81343,174.59986,osm_dc
+184561,GCSB Data Centre,Data center,,,,,,Government Communications Security Bureau,-36.790155,174.62037,osm_dc
+185108,CDC Data Centre HV1A,Data center,,,,,CDC,CDC,-36.8035,174.636125,osm_dc
+176482,DCI Data Centre AKL-02,Data center,,,,,,,-36.749119,174.695362,osm_dc
+185475,Spark Data Centre,Data center,,,,,,,-36.749613,174.700391,osm_dc

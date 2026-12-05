@@ -1,0 +1,1 @@
+window.__pvRaw("UZB",{"181534":[["type","node"],["id",11401173746],["tag name","Digital Realty"],["tag name:uz","\"Oper\" ma`lumotlar markazi"],["tag operator","Digital Realty"],["tag operator:wikidata","Q5275969"],["tag telecom","data_center"]]});

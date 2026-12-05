@@ -1,0 +1,242 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+127956,Helen Aurinkopuisto Kalanti Oy alue 2,Solar PV,59.0,"MW, basis not stated",,,,,60.816626,21.597507,osm
+127957,Helen Aurinkopuisto Kalanti Oy alue 5,Solar PV,20.0,"MW, basis not stated",,,,,60.833522,21.578644,osm
+127958,Helen Aurinkopuisto Kalanti Oy alue 1,Solar PV,41.0,"MW, basis not stated",,,,,60.821426,21.5858,osm
+127959,Helen Aurinkopuisto Kalanti Oy alue 3,Solar PV,28.0,"MW, basis not stated",,,,,60.8127,21.605064,osm
+127960,Helen Aurinkopuisto Kalanti Oy alue 6,Solar PV,40.0,"MW, basis not stated",,,,,60.834203,21.589747,osm
+127961,Helen Aurinkopuisto Kalanti Oy alue 6,Solar PV,11.0,"MW, basis not stated",,,,,60.844761,21.582232,osm
+127962,Helen Aurinkopuisto Kalanti Oy alue 6,Solar PV,40.0,"MW, basis not stated",,,,,60.840602,21.586258,osm
+127963,Helen Aurinkopuisto Kalanti Oy alue 6,Solar PV,8.0,"MW, basis not stated",,,,,60.837516,21.595618,osm
+127973,Bayer Artukaisten Aurinkopuisto,Solar PV,3.4,"MW, basis not stated",,2026.0,,Turku Energia,60.451818,22.192001,osm
+127985,Kirkniemen aurinkopuisto,Solar PV,6.8,"MW, basis not stated",,2024.0,,Helen,60.18165,23.974353,osm
+127996,,Solar PV,1.5,"MW, basis not stated",,,,Helen,60.529723,24.845169,osm
+128003,LEMENE aurinkovoimala,Solar PV,2.0,"MW, basis not stated",,2019.0,,Lempäälän Energia Oy,61.362505,23.787919,osm
+128004,LEMENE aurinkovoimala,Solar PV,2.0,"MW, basis not stated",,2019.0,,Lempäälän Energia Oy,61.372056,23.816711,osm
+128010,Hirvensalmen Pöyrynwattila,Solar PV,5.0,"MW, basis not stated",,,,Solarigo Systems Oy,61.668913,26.768473,osm
+128015,Hietakangas,Solar PV,5.0,"MW, basis not stated",,,,Kannuksen Hietakangas Oy,63.920555,24.087636,osm
+128016,Juurakko Hybridipuisto - aurinkopuisto,Solar PV,13.0,MWdc,,2023.0,,,64.330735,24.090378,osm
+128017,Callio,Solar PV,13.0,"MW, basis not stated",,,,Solarigo Systems,63.66277,26.019817,osm
+128018,OSS Ruotsinoja,Solar PV,8.8,"MW, basis not stated",,2024.0,,,64.819346,25.453734,osm
+128020,Simon Aurinkopuisto,Solar PV,70.0,"MW, basis not stated",,2025.0,,Simon Aurinkopuisto Ky,65.705034,25.139104,osm
+128024,Juvan aurinkovoimapuisto,Solar PV,5.2,"MW, basis not stated",,2024.0,,Solarigo Systems / Lumme,61.907257,27.808808,osm
+128045,Heinineva Solar Power Plant,Solar PV,86.0,"MW, basis not stated",,2026.0,,EPV Aurinkovoima,62.988088,23.196556,osm
+128046,,Solar PV,2.8,"MW, basis not stated",,,,,61.008586,25.669137,osm
+136100,Ahvenkoski,Hydro,24.0,"MW, basis not stated",,,Oy Mankala Ab,,60.5,26.5,gppd
+136101,Aittokoski,Hydro,44.8,"MW, basis not stated",,,Fortum Power & Heat   Generation,,63.7833,25.9667,gppd
+136102,Alakoski,Hydro,4.6,"MW, basis not stated",,,Alakoski Oy,,62.55,29.25,gppd
+136103,Askala,Hydro,1.3,"MW, basis not stated",,,Koskienergia Koskivoima Oy,,60.4567,22.6869,gppd
+136104,Atro,Hydro,6.5,"MW, basis not stated",,,Savon Voima Oyj,,62.8924,27.677,gppd
+136105,Finlayson ve,Hydro,4.19,"MW, basis not stated",,,Tampereen Sähkölaitos,,61.4991,23.7871,gppd
+136106,Forssa kt,Oil,332.6,"MW, basis not stated",,,Fingrid Oyj,,60.7905,23.5866,gppd
+136107,Haapakoski,Hydro,32.5,"MW, basis not stated",,,PVO Vesivoima Oy,,65.3333,25.2833,gppd
+136108,Haapaniemi,"Other (biomass, waste, geothermal, ...)",118.1,"MW, basis not stated",,,Kuopion Energia Oy,,62.8924,27.677,gppd
+136109,Haapavesi,"Other (biomass, waste, geothermal, ...)",154.0,"MW, basis not stated",,,Kanteleen Voima Oy,,64.1333,25.3667,gppd
+136110,Haapavesi,Gas,2.7,"MW, basis not stated",,,Vapo Oy,,64.1333,25.3667,gppd
+136111,Hamari,Hydro,2.5,"MW, basis not stated",,,Korpelan Voima kuntayhtymä,,65.7,25.1667,gppd
+136112,Hanasaari B,Coal,212.0,"MW, basis not stated",,,Helsingin Energia,,60.1841,24.9711,gppd
+136113,Hanhikoski,Hydro,1.5,"MW, basis not stated",,,Vattenfall Sähköntuotanto oy,,63.3667,23.4833,gppd
+136114,Harjavalta,Oil,6.3,"MW, basis not stated",,,Suomen Teollisuuden Energiapalvelut - STEP Oy,,61.3167,22.1333,gppd
+136115,Harjavalta,Hydro,72.0,"MW, basis not stated",,,Länsi-Suomen Voima Oy,,61.3167,22.1333,gppd
+136116,Heinola,"Other (biomass, waste, geothermal, ...)",3.5,"MW, basis not stated",,,Lahti Energia Oy,,61.2167,26.0333,gppd
+136117,Heinola vp,"Other (biomass, waste, geothermal, ...)",19.0,"MW, basis not stated",,,Stora Enso Oyj Heinolan Flutingtehdas,,61.2167,26.0333,gppd
+136118,Hietamankoski,Hydro,6.7,"MW, basis not stated",,,Vattenfall Sähköntuotanto oy,,65.7667,24.4,gppd
+136119,Hilmonkoski,Hydro,6.8,"MW, basis not stated",,,Vattenfall Sähköntuotanto oy,,63.0167,25.4167,gppd
+136120,Hinkua,Hydro,6.3,"MW, basis not stated",,,Vattenfall Sähköntuotanto oy,,63.75,25.3333,gppd
+136121,Hirvikoski,Hydro,8.5,"MW, basis not stated",,,Vattenfall Sähköntuotanto oy,,63.6167,29.1167,gppd
+136122,Huikku Hailuoto,Wind,2.0,"MW, basis not stated",,,Huikku Tuulivoima Oy,,65.009,24.7139,gppd
+136123,Huittinen  Pahkionvuori tv,Wind,3.6,"MW, basis not stated",,,Lännen Lintu Oy,,61.1833,22.7,gppd
+136124,Huutokoski kt,Oil,180.0,"MW, basis not stated",,,Fingrid Oyj,,62.9,29.4,gppd
+136125,Ii  Kuivaniemi tv,Wind,7.0,"MW, basis not stated",,,Vapo Oy,,62.2333,25.7333,gppd
+136126,Ikaalinen,Gas,6.0,"MW, basis not stated",,,Leppäkosken Sähkö Oy,,61.7695,23.0658,gppd
+136127,Imatra,Hydro,192.0,"MW, basis not stated",,,Fortum Power & Heat OY,,61.1669,28.7745,gppd
+136128,Inkeroinen ve,Hydro,17.0,"MW, basis not stated",,,Kemijoki Oy,,60.7,26.85,gppd
+136129,Isohaara,Hydro,106.0,"MW, basis not stated",,,PVO Vesivoima Oy,,67.5167,24.7833,gppd
+136130,Jalasjoki/Niiles,Hydro,1.0,"MW, basis not stated",,,Koskienergia Koskivoima Oy,,61.3403,21.5375,gppd
+136131,Joensuu,Gas,68.0,"MW, basis not stated",,,Fortum Power and Heat Oy,,64.6667,27.1333,gppd
+136132,Joensuu,"Other (biomass, waste, geothermal, ...)",2.8,"MW, basis not stated",,,UPM-Kymmene Oyj,,64.6667,27.1333,gppd
+136133,Joutseno,"Other (biomass, waste, geothermal, ...)",85.0,"MW, basis not stated",,,Metsä Fibre Oy,,61.118,28.5076,gppd
+136134,Juankoski,Hydro,5.5,"MW, basis not stated",,,Savon Voima Oyj,,62.8924,27.677,gppd
+136135,Jumisko,Hydro,26.0,"MW, basis not stated",,,PVO Vesivoima Oy,,66.3333,28.15,gppd
+136136,Juntola,Hydro,1.8,"MW, basis not stated",,,Koskienergia Koskivoima Oy,,62.95,25.2,gppd
+136137,Juotas,Hydro,3.7,"MW, basis not stated",,,Keski-Lapin voima Oy,,63.5,22.5333,gppd
+136138,Juva,Hydro,1.4,"MW, basis not stated",,,Koskienergia Koskivoima Oy,,61.9,27.85,gppd
+136139,Kaaranneskoski,Hydro,2.8,"MW, basis not stated",,,Tornionlaakson Voima Oy-,,66.3833,23.7,gppd
+136140,Kaarni,Hydro,1.2,"MW, basis not stated",,,Rovakairan Tuotanto Oy,,61.0,28.5167,gppd
+136141,Kaihua,Hydro,5.4,"MW, basis not stated",,,Rovakairan Tuotanto Oy,,66.35,26.85,gppd
+136142,Kaipola,"Other (biomass, waste, geothermal, ...)",25.0,"MW, basis not stated",,,UPM-Kymmene Oyj,,61.8162,25.2353,gppd
+136143,Kaitfors,Hydro,7.6,"MW, basis not stated",,,Oy Perhonjoki Ab,,63.5,22.5167,gppd
+136144,Kaltimo,Hydro,32.0,"MW, basis not stated",,,UPM-Kymmene Oyj,,62.8,30.15,gppd
+136145,Karjalankoski,Hydro,4.5,"MW, basis not stated",,,Savon Voima Oyj,,62.8924,27.677,gppd
+136146,Katerma,Hydro,11.5,"MW, basis not stated",,,UPM-Kymmene Oyj,,64.15,28.95,gppd
+136147,Kattilakoski,Hydro,2.1,"MW, basis not stated",,,Oy HERRFORS Ab,,63.4667,23.3,gppd
+136148,Kauttua,"Other (biomass, waste, geothermal, ...)",19.0,"MW, basis not stated",,,Adven Oy,,61.1,22.1667,gppd
+136149,Kavo,"Other (biomass, waste, geothermal, ...)",85.0,"MW, basis not stated",,,Kainuun Voima Oy,,64.2273,27.7285,gppd
+136150,Kellosaari,Oil,118.0,"MW, basis not stated",,,Helsingin Energia,,60.1695,24.9354,gppd
+136151,Keltti,Hydro,19.1,"MW, basis not stated",,,UPM-Kymmene Oyj,,60.8833,26.6,gppd
+136152,Kelukoski,Hydro,9.8,"MW, basis not stated",,,Kemijoki Oy,,67.4167,26.6,gppd
+136153,Kemi,"Other (biomass, waste, geothermal, ...)",75.0,"MW, basis not stated",,,Metsä Fibre Oy,,65.7364,24.5637,gppd
+136154,Kemi Ajos,Wind,3.0,"MW, basis not stated",,,Haminan Energia Oy,,65.7364,24.5637,gppd
+136155,Kerava,Gas,3.7,"MW, basis not stated",,,Keravan Energia Oy,,60.4034,25.105,gppd
+136156,Kerava,"Other (biomass, waste, geothermal, ...)",19.04,"MW, basis not stated",,,Keravan Lämpövoima Oy,,60.4034,25.105,gppd
+136157,Kierikki,Hydro,38.0,"MW, basis not stated",,,PVO Vesivoima Oy,,65.3333,25.2833,gppd
+136158,Killinkoski,Hydro,4.5,"MW, basis not stated",,,Killin Voima Oy,,62.4,23.8667,gppd
+136159,Kiltua,Hydro,5.6,"MW, basis not stated",,,Savon Voima Oyj,,62.8924,27.677,gppd
+136160,Kirkniemi,Gas,128.0,"MW, basis not stated",,,Sappi Finland Oy,,60.1843,23.946,gppd
+136161,Kissakoski,Hydro,1.6,"MW, basis not stated",,,SUUR-SAVON SÄHKÖ Oy,,61.6,26.7333,gppd
+136162,Kokkola,"Other (biomass, waste, geothermal, ...)",30.0,"MW, basis not stated",,,Kokkolan Energia Oy,,63.8333,23.0333,gppd
+136163,Kokkola,"Other (biomass, waste, geothermal, ...)",19.5,"MW, basis not stated",,,Kokkolan Voima Oy,,63.8333,23.0333,gppd
+136164,Kokkola tv 1 ja 2,Wind,2.0,"MW, basis not stated",,,Innopower Oy,,63.8333,23.0333,gppd
+136165,Kokkosniva,Hydro,25.0,"MW, basis not stated",,,Kemijoki Oy,,67.1108,27.5106,gppd
+136166,Kolsi,Hydro,45.0,"MW, basis not stated",,,Kolsin Vesivoimantuotanto Oy,,61.2565,22.3564,gppd
+136167,Koneharju kt,Gas,4.6,"MW, basis not stated",,,Lahti Energia Oy,,60.9827,25.6615,gppd
+136168,Korkeakoski,Hydro,8.5,"MW, basis not stated",,,Kolsin Vesivoimantuotanto Oy,,61.7971,24.3723,gppd
+136169,Koskensaari,Oil,1.2,"MW, basis not stated",,,Helsingin Rauta Oy,,61.7667,28.7667,gppd
+136170,Kotka,"Other (biomass, waste, geothermal, ...)",72.0,"MW, basis not stated",,,Kotka Mills Oy,,60.4667,26.9167,gppd
+136171,Kuhankoski,Hydro,3.2,"MW, basis not stated",,,Koskienergia Oy,,60.9,26.6333,gppd
+136172,Kuokkastenkoski,Hydro,2.0,"MW, basis not stated",,,Pohjois-Karjalan Sähkö Oy,,63.5333,28.9667,gppd
+136173,Kuopio  Savon Sellu,"Other (biomass, waste, geothermal, ...)",20.5,"MW, basis not stated",,,Savon Sellu OY,,62.8799,27.6768,gppd
+136174,Kurittukoski,Hydro,15.0,"MW, basis not stated",,,Kemijoki Oy,,67.4167,26.6,gppd
+136175,Kurkiaska,Hydro,27.0,"MW, basis not stated",,,Kemijoki Oy,,67.4167,26.6,gppd
+136176,Kuusamo,"Other (biomass, waste, geothermal, ...)",6.0,"MW, basis not stated",,,Adven Oy,,65.9667,29.1833,gppd
+136177,Kuusankoski bv,"Other (biomass, waste, geothermal, ...)",76.0,"MW, basis not stated",,,Kymin Voima Oy,,60.9,26.6333,gppd
+136178,Kuusankoski ve,Hydro,30.0,"MW, basis not stated",,,UPM-Kymmene Oyj,,60.9,26.6333,gppd
+136179,Lappeenranta  Kaukaan tehdas,"Other (biomass, waste, geothermal, ...)",119.0,"MW, basis not stated",,,Kaukaan Voima Oy,,61.0587,28.1887,gppd
+136180,Lappeenranta TG9,"Other (biomass, waste, geothermal, ...)",67.3,"MW, basis not stated",,,UPM-Kymmene Oyj,,61.0587,28.1887,gppd
+136181,Lappeenranta kombi,Gas,26.3,"MW, basis not stated",,,UPM-Kymmene Oyj,,61.0587,28.1887,gppd
+136182,Leppikoski,Hydro,21.0,"MW, basis not stated",,,Fortum Power & Heat   Generation,,64.2,24.5,gppd
+136183,Leuhunkoski,Hydro,3.2,"MW, basis not stated",,,Vattenfall Sähköntuotanto oy,,64.2,29.5833,gppd
+136184,Lieksankoski,Hydro,16.0,"MW, basis not stated",,,Kemijoki Oy,,63.3667,30.7,gppd
+136185,Lielahti,Gas,142.0,"MW, basis not stated",,,Tampereen Sähkölaitos,,61.4991,23.7871,gppd
+136186,Loviisa Y1,Nuclear,992.0,"MW, basis not stated",,,Fortum Power & Heat   Power,,60.3708,26.3468,gppd
+136187,Loviisa kt,"Other (biomass, waste, geothermal, ...)",40.0,"MW, basis not stated",,,Fingrid Oyj,,60.3722,26.3472,gppd
+136188,Lumijoki,Wind,1.6,"MW, basis not stated",,,Lumituuli Oy,,64.8374,25.1861,gppd
+136189,Maalismaa,Hydro,38.5,"MW, basis not stated",,,PVO Vesivoima Oy,,65.3333,25.2833,gppd
+136190,Maavesi,Hydro,1.9,"MW, basis not stated",,,Savon Voima Oyj,,62.26,27.5436,gppd
+136191,Mankala,Hydro,30.0,"MW, basis not stated",,,Oy Mankala Ab,,60.8949,26.3387,gppd
+136192,Martinlaakso,Gas,171.7,"MW, basis not stated",,,Vantaan Energia Oy,,60.2833,24.8364,gppd
+136193,Matarakoski,Hydro,11.0,"MW, basis not stated",,,Kemijoki Oy,,67.4167,26.6,gppd
+136194,Melo,Hydro,70.0,"MW, basis not stated",,,PVO Vesivoima Oy,,61.1454,23.5502,gppd
+136195,Meri-Pori,Coal,565.0,"MW, basis not stated",,,Fortum Power & Heat   Generation,,61.6317,21.4068,gppd
+136196,Merikoski,Hydro,42.0,"MW, basis not stated",,,Oulun Energia,,65.0261,25.4706,gppd
+136197,Mertaniemi 1 ja 2,"Other (biomass, waste, geothermal, ...)",102.0,"MW, basis not stated",,,Lappeenrannan Lämpövoima Oy,,61.0587,28.1887,gppd
+136198,Myllykoski,Hydro,1.3,"MW, basis not stated",,,Koskienergia Koskivoima Oy,,65.9667,29.1833,gppd
+136199,Myllykoski ve,Hydro,25.0,"MW, basis not stated",,,Myllykoski Paper Oy,,63.0,22.8,gppd
+136200,Myllykoski vp,Gas,32.8,"MW, basis not stated",,,UPM,,65.9667,29.1833,gppd
+136201,Naantali  G1  2 ja 3,Gas,290.0,"MW, basis not stated",,,Turun Seudun Energiantuotanto Oy,,60.459,22.0545,gppd
+136202,Naantali kt,"Other (biomass, waste, geothermal, ...)",40.0,"MW, basis not stated",,,Fingrid Oyj,,60.459,22.0545,gppd
+136203,Naistenlahti 2,Gas,191.2,"MW, basis not stated",,,Tampereen Sähkölaitos,,61.4991,23.7871,gppd
+136204,Nokia kombi,Gas,72.0,"MW, basis not stated",,,Leppäkosken Sähkö Oy,,61.4667,23.5,gppd
+136205,Nuojua,Hydro,81.0,"MW, basis not stated",,,Fortum Power & Heat   Generation,,64.5667,26.6667,gppd
+136206,Oksava,Hydro,3.0,"MW, basis not stated",,,Vattenfall Sähköntuotanto oy,,63.75,25.3333,gppd
+136207,Olkiluoto 1,Nuclear,1760.0,"MW, basis not stated",,,Teollisuuden Voima Oyj,,61.2371,21.4433,gppd
+136208,Olkiluoto kt,"Other (biomass, waste, geothermal, ...)",100.5,"MW, basis not stated",,,Fingrid Oyj,,61.2371,21.4433,gppd
+136209,Olkiluoto tv,Wind,1.0,"MW, basis not stated",,,Teollisuuden Voima Oyj,,61.2369,21.4408,gppd
+136210,Ossauskoski,Hydro,124.0,"MW, basis not stated",,,Kemijoki Oy,,66.0833,24.8,gppd
+136211,Oulu,"Other (biomass, waste, geothermal, ...)",105.0,"MW, basis not stated",,,Stora Enso Oyj  Oulun tehdas,,65.0124,25.4682,gppd
+136212,Oulu T210 ja T213,"Other (biomass, waste, geothermal, ...)",28.0,"MW, basis not stated",,,Laanilan Voima Oy,,65.0124,25.4682,gppd
+136213,Oulunsalo Riutunkari tv,Wind,10.3,"MW, basis not stated",,,Innopower Oy,,64.9346,25.4112,gppd
+136214,Padinki,Hydro,1.0,"MW, basis not stated",,,Korpelan Voima kuntayhtymä,,64.7,24.5833,gppd
+136215,Pahkakoski,Hydro,42.1,"MW, basis not stated",,,PVO Vesivoima Oy,,65.35,26.0833,gppd
+136216,Palokki,Hydro,6.8,"MW, basis not stated",,,Pohjois-Karjalan Sähkö Oy,,62.4333,28.6,gppd
+136217,Pamilo,Hydro,85.0,"MW, basis not stated",,,Pamilo Oy,,62.8,30.15,gppd
+136218,Pankakoski,Hydro,15.0,"MW, basis not stated",,,Kemijoki Oy,,63.3167,30.15,gppd
+136219,Patalankoski,Hydro,2.4,"MW, basis not stated",,,UPM-Kymmene Oyj,,62.8167,30.4167,gppd
+136220,Peltokoski,Hydro,2.3,"MW, basis not stated",,,Koskienergia Koskivoima Oy,,63.85,23.3667,gppd
+136221,Permantokoski,Hydro,14.0,"MW, basis not stated",,,Kemijoki Oy,,66.5,25.7167,gppd
+136222,Pietarsaari (Wisapower Oy),"Other (biomass, waste, geothermal, ...)",116.0,"MW, basis not stated",,,UPM-Kymmene Oyj Wisaforest,,63.7019,22.7097,gppd
+136223,Pirttikoski,Hydro,131.0,"MW, basis not stated",,,Kemijoki Oy,,66.5,25.7167,gppd
+136224,Pori,"Other (biomass, waste, geothermal, ...)",81.4,"MW, basis not stated",,,Porin Prosessivoima Oy,,61.4833,21.7833,gppd
+136225,Portimokoski,Hydro,11.0,"MW, basis not stated",,,Tornionlaakson Voima Oy-,,61.9,23.05,gppd
+136226,Porttipahta,Hydro,35.0,"MW, basis not stated",,,Kemijoki Oy,,67.4167,26.6,gppd
+136227,Porvoo,Oil,76.0,"MW, basis not stated",,,Neste Oil Oy,,60.3067,25.5506,gppd
+136228,Porvoo Tolkkinen,Oil,40.0,"MW, basis not stated",,,Fingrid Oyj,,60.3923,25.6651,gppd
+136229,Porvoo kt 2,Gas,120.6,"MW, basis not stated",,,Neste Oil Oy,,60.3067,25.5506,gppd
+136230,Puntarikoski,Hydro,6.9,"MW, basis not stated",,,Pohjois-Karjalan Sähkö Oy,,62.6667,29.6667,gppd
+136231,Pursiala 2,"Other (biomass, waste, geothermal, ...)",59.7,"MW, basis not stated",,,Etelä-Savon Energia Oy,,61.6886,27.2723,gppd
+136232,Raasakka,Hydro,60.0,"MW, basis not stated",,,PVO Vesivoima Oy,,65.4667,27.5167,gppd
+136233,Rauhalahti,"Other (biomass, waste, geothermal, ...)",80.0,"MW, basis not stated",,,Jyväskylän Energiantuotanto Oy,,62.2333,25.7333,gppd
+136234,Rauma,"Other (biomass, waste, geothermal, ...)",71.5,"MW, basis not stated",,,Rauman Biovoima Oy,,61.1272,21.5113,gppd
+136235,Rauma,"Other (biomass, waste, geothermal, ...)",75.0,"MW, basis not stated",,,Metsä Fibre Oy,,61.1272,21.5113,gppd
+136236,Ristiina,"Other (biomass, waste, geothermal, ...)",8.5,"MW, basis not stated",,,Järvi-Suomen Voima Oy,,63.1,28.1833,gppd
+136237,Ruskeakoski,Hydro,3.3,"MW, basis not stated",,,Pohjois-Karjalan Sähkö Oy,,62.4167,30.45,gppd
+136238,Saario,Hydro,1.6,"MW, basis not stated",,,Pohjois-Karjalan Sähkö Oy,,62.25,30.5,gppd
+136239,Sallila,Hydro,1.2,"MW, basis not stated",,,Sallila Energia Oy,,62.3667,29.4333,gppd
+136240,Salmisaari B,Coal,163.0,"MW, basis not stated",,,Helsingin Energia,,60.1656,24.9048,gppd
+136241,Salo,"Other (biomass, waste, geothermal, ...)",13.5,"MW, basis not stated",,,Voimavasu Oy,,60.3833,23.1333,gppd
+136242,Seitakorva,Hydro,130.0,"MW, basis not stated",,,Kemijoki Oy,,66.6667,27.4167,gppd
+136243,Seitenoikea,Hydro,37.9,"MW, basis not stated",,,Fortum Power & Heat   Generation,,64.6167,28.4833,gppd
+136244,Siikakoski,Hydro,1.8,"MW, basis not stated",,,KSS Energia Oy,,62.5667,26.4,gppd
+136245,Simpele,"Other (biomass, waste, geothermal, ...)",34.5,"MW, basis not stated",,,Metsä Board Oyj,,61.4333,29.3667,gppd
+136246,Soilu,Hydro,1.8,"MW, basis not stated",,,Koskienergia Koskivoima Oy,,62.5667,26.4,gppd
+136247,Soininkoski,Hydro,1.42,"MW, basis not stated",,,Killin Voima Oy,,65.6167,25.3167,gppd
+136248,Sopenkorpi,Oil,14.5,"MW, basis not stated",,,Lahti Energia Oy,,60.9827,25.6615,gppd
+136249,Sotkamo,"Other (biomass, waste, geothermal, ...)",1.3,"MW, basis not stated",,,Vapo Oy,,64.1333,28.4167,gppd
+136250,Summa tv,Wind,12.0,"MW, basis not stated",,,Haminan Energia,,60.5697,27.1979,gppd
+136251,Sunila,"Other (biomass, waste, geothermal, ...)",35.7,"MW, basis not stated",,,Stora Enso Oyj,,61.0,28.3,gppd
+136252,Suomenoja power station,Coal,170.0,"MW, basis not stated",,1981.0,Fortum Oyj,,60.1483,24.7183,gppd
+136253,Tahkoluoto Offshore tv,Wind,2.3,"MW, basis not stated",,,Suomen Hyötytuuli Oy,,61.4833,21.7833,gppd
+136254,Tahkoluoto tv,Wind,3.0,"MW, basis not stated",,,Tuuliwatti Oy,,61.4833,21.7833,gppd
+136255,Tainionkoski,Hydro,61.5,"MW, basis not stated",,,Fortum Power & Heat   Generation,,61.2104,28.7834,gppd
+136256,Taivalkoski,Hydro,133.0,"MW, basis not stated",,,Kemijoki Oy,,62.4833,22.9,gppd
+136257,Tako T2 ja T5,Gas,16.5,"MW, basis not stated",,,Metsä Board Oyj,,61.4991,23.7871,gppd
+136258,Tammerkoski,Hydro,8.6,"MW, basis not stated",,,Tampereen Sähkölaitos,,61.4991,23.7871,gppd
+136259,Tampella ve,Hydro,3.01,"MW, basis not stated",,,Tampereen Sähkölaitos,,61.5037,23.7659,gppd
+136260,Tervasaari ve,Hydro,3.0,"MW, basis not stated",,,UPM-Kymmene Oyj,,61.2642,24.0312,gppd
+136261,Tolkkinen  Biolaitos,"Other (biomass, waste, geothermal, ...)",11.3,"MW, basis not stated",,,Porvoon Energia Oy,,60.3923,25.6651,gppd
+136262,Tolkkinen 1,"Other (biomass, waste, geothermal, ...)",7.8,"MW, basis not stated",,,Porvoon Energia Oy,,60.3923,25.6651,gppd
+136263,Toppila 1 ja 2,"Other (biomass, waste, geothermal, ...)",195.0,"MW, basis not stated",,,Oulun Energia,,65.0124,25.4682,gppd
+136264,Tornio,"Other (biomass, waste, geothermal, ...)",39.3,"MW, basis not stated",,,Tornion Voima Oy,,65.8481,24.1466,gppd
+136265,Tornio tv,Wind,28.8,"MW, basis not stated",,,Rajakiiri Oy,,65.8481,24.1466,gppd
+136266,Uimaharju 2 + 1 vp/lv,"Other (biomass, waste, geothermal, ...)",105.0,"MW, basis not stated",,,Enocell Oy,,62.9167,30.25,gppd
+136267,Uljua,Hydro,3.7,"MW, basis not stated",,,Vattenfall Sähköntuotanto oy,,64.3333,25.85,gppd
+136268,Utanen,Hydro,57.8,"MW, basis not stated",,,Fortum Power & Heat   Generation,,64.7333,26.5,gppd
+136269,Uusikaupunki,Oil,14.2,"MW, basis not stated",,,Yara Suomi Oy,,60.8004,21.4084,gppd
+136270,Vaaja,Hydro,3.6,"MW, basis not stated",,,SUUR-SAVON SÄHKÖ Oy,,63.096,21.6158,gppd
+136271,Vajukoski,Hydro,21.0,"MW, basis not stated",,,Kemijoki Oy,,67.4167,26.6,gppd
+136272,Valajaskoski,Hydro,101.0,"MW, basis not stated",,,Kemijoki Oy,,66.5,25.7167,gppd
+136273,Vanaja kt 1,Oil,50.0,"MW, basis not stated",,,Fingrid Oyj,,60.996,24.4643,gppd
+136274,Vaskiluoto 2,Coal,230.0,"MW, basis not stated",,,Vaskiluodon Voima Oy,,63.0914,21.5539,gppd
+136275,Vaskiluoto kt,Oil,26.0,"MW, basis not stated",,,Fingrid Oyj,,63.0453,21.7863,gppd
+136276,Veitsiluoto,"Other (biomass, waste, geothermal, ...)",90.0,"MW, basis not stated",,,Stora Enso Oyj,,65.7364,24.5637,gppd
+136277,Venetpalo,Hydro,1.8,"MW, basis not stated",,,Vattenfall Sähköntuotanto oy,,63.9,25.7833,gppd
+136278,Verla 1 ja 2,Hydro,3.0,"MW, basis not stated",,,KSS Energia Oy,,61.0667,26.6333,gppd
+136279,Vihtakoski,Hydro,1.5,"MW, basis not stated",,,Pohjois-Karjalan Sähkö Oy,,62.3833,30.4667,gppd
+136280,Voikkaa ve 1,Hydro,32.9,"MW, basis not stated",,,UPM-Kymmene Oyj,,60.9333,26.6167,gppd
+136281,Vuolenkoski ve,Hydro,9.5,"MW, basis not stated",,,Myllykoski Paper Oy,,61.0833,26.1333,gppd
+136282,Vuosaari A,Gas,163.0,"MW, basis not stated",,,Helsingin Energia,,60.2199,25.1692,gppd
+136283,Vuosaari B,Gas,485.0,"MW, basis not stated",,,Helsingin Energia,,60.2199,25.1692,gppd
+136284,Ylivieska,"Other (biomass, waste, geothermal, ...)",6.2,"MW, basis not stated",,,Oy Perhonjoki AB,,64.0833,24.55,gppd
+153844,Kauhava BESS,Storage (BESS),50.0,"MW, basis not stated",,2026.0,,Nala Renewables,63.112125,22.947084,osm
+153845,,Storage (BESS),1.25,"MW, basis not stated",,2025.0,,Elenia,61.178442,24.624404,osm
+171039,KWH Mirka solkraftverk,Solar PV,2.5,"MW, basis not stated",,,,KWH Mirka,63.386086,22.62835,osm
+178113,The Deck,Data center,,,,,,Ficolo,61.497896,23.77571,osm_dc
+181414,Easylinehost Finland Oy,Data center,,,,,,,62.894175,27.659297,osm_dc
+181420,Tietokettu,Data center,,,,,,Tietokettu,61.315316,23.757195,osm_dc
+180872,CSC – IT Center for Science,Data center,,,,,,CSC,64.231635,27.696506,osm_dc
+181471,LUMI (supercomputer),Data center,,,,,,EuroHPC/CSC,64.23197,27.695611,osm_dc
+176960,Elisa,Data center,,,,,,,61.493969,23.756213,osm_dc
+176057,Equinix Helsinki HE3,Data center,,,,,,Equinix,60.18496,24.968412,osm_dc
+176058,Equinix Helsinki HE4,Data center,,,,,,Equinix,60.283906,24.838143,osm_dc
+176059,Equinix Data Center HE5,Data center,,,,,,Equinix,60.221372,24.985589,osm_dc
+178114,Verne Global HELSINKI,Data center,,,,,,Verne Global,60.303433,25.101156,osm_dc
+176706,Equinix Data Center HE6,Data center,,,,,,Equinix,60.203124,24.778531,osm_dc
+182425,,Data center,,,,,,,60.436554,22.257402,osm_dc
+177181,Hetzner data center - HEL1,Data center,,,,,,Hetzner Finland Oy,60.342247,25.031223,osm_dc
+183447,,Data center,,,,,,,60.342654,25.030112,osm_dc
+183448,,Data center,,,,,,,60.342933,25.029805,osm_dc
+183449,,Data center,,,,,,,60.343213,25.029482,osm_dc
+178414,Telia HDC,Data center,,,,,,Telia Finland Oyj,60.215915,24.877717,osm_dc
+183952,Global DC OY,Data center,,,,,,Yandex,60.628928,25.263959,osm_dc
+184417,,Data center,,,,,,,60.342372,25.030395,osm_dc
+178115,Ficolo The Rock,Data center,,,,,,Ficolo,61.500129,21.89145,osm_dc
+184780,,Data center,,,,,,,60.342094,25.030712,osm_dc
+184797,Global DC OY,Data center,,,,,,,60.628897,25.262464,osm_dc
+178144,Equinix Data Center,Data center,,,,,,Equinix,60.20379,24.775658,osm_dc
+185605,,Data center,,,,,,,60.34181,25.031032,osm_dc
+185606,,Data center,,,,,,,60.341485,25.031378,osm_dc
+185631,,Data center,,,,,,,60.176624,24.000807,osm_dc
+185813,,Data center,,,,,,,62.804243,22.87034,osm_dc
+185873,,Data center,,,,,,,61.71487,27.327689,osm_dc
+185874,,Data center,,,,,,,61.714505,27.329968,osm_dc
+185890,Pure DC SJK01,Data center,,,,,,Pure Data Centres Group,62.721228,22.885404,osm_dc
+186143,Alussuo,Data center,,,,,,Tuike Finland Oy,64.107749,27.161862,osm_dc

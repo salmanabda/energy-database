@@ -1,0 +1,435 @@
+{
+ "study_id": "s03",
+ "stem": "study_s03",
+ "title": "Are data centres built where the sun is? Solar resource at data-centre sites against the world's land",
+ "version": "s03_v3",
+ "generated": "2026-12-05",
+ "plan_hash": "e1436464bb215d6bcafef6a26678c909f55517c92e27f2629355bfc119c728ec",
+ "outcome": "inconclusive",
+ "outcome_label": "Inconclusive",
+ "question": "Is the share of data centres located where PV yields at least 1,400 kWh per kWp a year smaller than the share of land grid points with such yields?",
+ "hypothesis": "Data centres are concentrated in lower-yield places: the share of data centres at sites with yield of 1,400 kWh/kWp or more is smaller than the land share.",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://www.iea.org/reports/energy-and-ai/executive-summary",
+   "text": "International Energy Agency (2025). Energy and AI. IEA, Paris",
+   "key": "iea_dc_2024"
+  },
+  {
+   "n": 2,
+   "url": "https://doi.org/10.1126/science.aba3758",
+   "text": "Masanet, E., Shehabi, A., Lei, N., Smith, S., & Koomey, J. (2020). Recalibrating global data center energy-use estimates. Science, 367(6481), 984-986",
+   "key": "masanet2020"
+  },
+  {
+   "n": 3,
+   "url": "https://www.energy.gov/articles/doe-releases-new-report-evaluating-increase-electricity-demand-data-centers",
+   "text": "US Department of Energy, on the Lawrence Berkeley National Laboratory 2024 report",
+   "key": "lbnl_us_share"
+  },
+  {
+   "n": 4,
+   "url": "https://doi.org/10.1016/j.solener.2012.03.006",
+   "text": "Huld, T., Müller, R., & Gambardella, A. (2012). A new solar radiation database for estimating PV performance in Europe and Africa. Solar Energy, 86(6), 1803-1815",
+   "key": "huld2012"
+  },
+  {
+   "n": 5,
+   "url": "https://www.openstreetmap.org/copyright",
+   "text": "OpenStreetMap contributors. Features tagged as data centres. Licence: ODbL 1.0, accessed 2026-12-05",
+   "key": "osm_dc"
+  },
+  {
+   "n": 6,
+   "url": "https://www.wikidata.org/wiki/Q671224",
+   "text": "Wikidata. Items that are a data center (Q671224) or a subclass, with coordinates. Licence: CC0, accessed 2026-12-05",
+   "key": "wikidata_dc"
+  },
+  {
+   "n": 7,
+   "url": "https://epoch.ai/data/data-centers-documentation",
+   "text": "Epoch AI. AI data centers (Frontier Data Centers hub). Licence: CC BY 4.0, accessed 2026-12-05",
+   "key": "epoch_dc"
+  },
+  {
+   "n": 8,
+   "url": "https://salmanabda.github.io/energy-database/datacenters.html",
+   "text": "Gridscope Analytics. Data-centre agents: operator and news pages read by AI, each value checked against a quote on its page. Licence: each value belongs to its source page, accessed 2026-12-05",
+   "key": "gs_dc_agent"
+  },
+  {
+   "n": 9,
+   "url": "https://re.jrc.ec.europa.eu/pvg_tools/en/",
+   "text": "European Commission, Joint Research Centre. PVGIS 5.3 web API (PVcalc and hourly series), fixed-angle crystalline-silicon PV with default system loss. Licence: free use with citation of the PVGIS references, accessed 2026-12-05",
+   "key": "pvgis"
+  },
+  {
+   "n": 10,
+   "url": "https://doi.org/10.1162/rest.90.3.414",
+   "text": "Cameron, A. C., Gelbach, J. B., & Miller, D. L. (2008). Bootstrap-based improvements for inference with clustered errors. Review of Economics and Statistics, 90(3), 414-427",
+   "key": "cameron2008"
+  }
+ ],
+ "nums": {
+  "n_dc": 5176,
+  "n_used": 5006,
+  "n_unmatched": 170,
+  "n_grid": 1378,
+  "threshold": 1400.0,
+  "land_share": 63.7155297532656,
+  "dc_share": 49.740311626048744,
+  "diff": -13.97521812721686,
+  "diff_lo": -45.60226966643849,
+  "diff_hi": 5.624295042199041,
+  "diff_t1200": -13.456566198935727,
+  "diff_t1600": -23.992341265952557,
+  "diff_drop_top": -36.09396177443662,
+  "n_weighted": 248,
+  "diff_weighted": 25.70840471980176,
+  "n_countries": 113,
+  "median_yield_dc": 1394.2,
+  "median_yield_land": 1503.45,
+  "top_country_n": 1983,
+  "top_share": 39.61246504194966,
+  "share_sites_45": 37.07550938873352,
+  "share_sites_30": 12.485017978425889,
+  "share_land_30": 42.59796806966618,
+  "bands_lower": 3,
+  "bands_total": 5,
+  "share_land_45": 32.365747460087086,
+  "share_sites_3060": 86.53615661206553,
+  "p75_yield_dc": 1481.2,
+  "p25_yield_dc": 1150.9,
+  "p75_yield_land": 1705.7,
+  "p25_yield_land": 1284.45,
+  "std_diff": -13.994959619461355,
+  "std_lo": -31.616997063158276,
+  "std_hi": -3.294944254000556,
+  "eq_diff": -11.903908000432658,
+  "eq_lo": -19.018890490666607,
+  "eq_hi": -5.062369594765754,
+  "exp_share_lat": 63.73527124551009,
+  "lat_effect": 0.019741492244492065,
+  "within_effect": -13.994959619461348,
+  "match_med": 106.67269050756755,
+  "match_p90": 181.89475594075475,
+  "match_max": 299.9508873285768,
+  "near_n": 3766,
+  "near_diff": -13.18446230770001,
+  "top_diff": 19.743875188741455,
+  "osm_share": 98.6016779864163,
+  "rest_n": 3023,
+  "rest_share": 27.621567978828978,
+  "rest_diff": -36.09396177443662,
+  "n_c5": 60,
+  "n_c5_below": 38,
+  "w_top_share": 97.58064516129032,
+  "w_share": 94.35483870967742,
+  "nw_share": 47.41488020176545,
+  "w_median_mw": 48.0,
+  "n_other_countries": 112,
+  "rest_lo": -47.606352958317416,
+  "rest_hi": -19.72372234884095,
+  "near_lo": -49.374750736174526,
+  "near_hi": 9.18338250733542
+ },
+ "cover": [
+  [
+   "Outcome",
+   "Inconclusive. The interval includes zero."
+  ],
+  [
+   "Edition",
+   "05 December 2026"
+  ],
+  [
+   "Data snapshot",
+   "2026-12-05 14:27:07 UTC"
+  ],
+  [
+   "Plan registered",
+   "2026-12-03 22:02:03 UTC, hash e1436464bb215d6b"
+  ],
+  [
+   "Number gate",
+   "passed: each of the 186 figures in the text was filled in from the registered results or from a cited source; none was typed by hand"
+  ],
+  [
+   "Plan critique",
+   "recorded before the analysis; written 2026-12-05 14:26:53 UTC, before the results"
+  ],
+  [
+   "Editorial review",
+   "passed, score 100 of 100"
+  ],
+  [
+   "Verification",
+   "7 of 7 checks passed"
+  ],
+  [
+   "Publisher",
+   "Gridscope Analytics research lab"
+  ]
+ ],
+ "amendments": [],
+ "findings": [
+  {
+   "id": "wide_ci",
+   "severity": "major",
+   "text": "The 95% interval is 51.2 percentage points wide."
+  },
+  {
+   "id": "sign_flip",
+   "severity": "major",
+   "text": "1 of the robustness variants has the opposite sign to the primary estimate."
+  },
+  {
+   "id": "grid_coarse",
+   "severity": "major",
+   "text": "The PVGIS grid has three-degree spacing, so site yield is approximated by the nearest land grid point."
+  },
+  {
+   "id": "list_coverage",
+   "severity": "major",
+   "text": "The data-centre list is a union of open sources and is uneven by country, so the sites are not a census."
+  }
+ ],
+ "agenda_check": [
+  {
+   "id": "a1",
+   "question": "Which data-centre and grid-point data are compared, and how complete are they?",
+   "section": "data",
+   "ok": true,
+   "detail": "354 words"
+  },
+  {
+   "id": "a2",
+   "question": "Is the share of data centres at sites with high PV yield smaller than the share of land grid points with such yield?",
+   "section": "results",
+   "ok": true,
+   "detail": "238 words"
+  },
+  {
+   "id": "a3",
+   "question": "Does the result hold when latitude and the other factors are separated?",
+   "section": "explore",
+   "ok": true,
+   "detail": "416 words"
+  },
+  {
+   "id": "a4",
+   "question": "What does the result mean for the siting of new data centres?",
+   "section": "discussion",
+   "ok": true,
+   "detail": "412 words"
+  },
+  {
+   "id": "a5",
+   "question": "What do the data not show, and what would settle each limitation?",
+   "section": "limits",
+   "ok": true,
+   "detail": "556 words"
+  }
+ ],
+ "critique": {
+  "ok": true,
+  "detail": "written 2026-12-05 14:26:53 UTC, before the results"
+ },
+ "cite": "Gridscope Analytics (2026). Are data centres built where the sun is? Solar resource at data-centre sites against the world's land. Research report s03, edition 2026-12-05; study code s03_v3; pre-registered plan hash e1436464bb21.",
+ "sections": [
+  {
+   "key": "summary",
+   "num": "1",
+   "head": "Executive summary",
+   "text": [
+    "Of 5,006 data-centre sites in 113 countries, 49.7% lie where a fixed-angle photovoltaic system yields at least 1,400 kilowatt-hours per kilowatt-peak a year, against 63.7% of the world's land grid points. The difference is -14 percentage points, with a ninety-five percent country-cluster bootstrap interval of -45.6 to 5.6. The data do not settle the question: the interval for the difference includes zero.",
+    [
+     "The median data-centre site yields 1,394 kilowatt-hours per kilowatt-peak, the median land point 1,503.",
+     "The registered interval is wide. One country holds 39.6% of the sites; without it the difference is -36.1 percentage points (interval -47.6 to -19.7).",
+     "Weighted by stated power, for the 248 sites that state it, the sign reverses to 25.7 points, but 97.6% of those sites are in the largest country, so the reversal is a country effect.",
+     "Two re-estimates that were not registered, one against land at the same latitude (-14 points, interval -31.6 to -3.3) and one with every country weighted equally (-11.9 points, interval -19 to -5.1), both exclude zero. They are exploratory and do not change the registered outcome, which is inconclusive."
+    ]
+   ]
+  },
+  {
+   "key": "intro",
+   "num": "2",
+   "head": "Introduction and context",
+   "text": [
+    "Data centres are large and growing electricity consumers. The International Energy Agency estimates that they used 415 terawatt-hours in 2024 and projects around 945 terawatt-hours by 2030 [1]. The use is concentrated: the United States accounted for 45% of world data-centre electricity use, China for 25% and Europe for 15% [1]. An earlier bottom-up estimate for 2020 put the sector at around 1% of world electricity use and stressed that growth depends on efficiency as much as on demand [2].",
+    "Data centres were about 1.5% of world electricity use in 2024 [1], but in the United States the Department of Energy reported that they consumed about 4.4% of national electricity in 2023 [3]. Local shares can therefore be several times the world share, and the question of where the load sits, and what can supply it, is a local one.",
+    "Electricity for a data centre can come from solar plants on site or nearby, from the grid, or through contracts with distant generators. Whether data centres sit where solar power is cheap to produce bears on that choice: a site with a strong resource can source local solar at lower cost, while a site with a weak one relies more on the grid, on other technologies or on contracts for distant generation. This study measures where the world's known data centres are, relative to the solar resource, using an open list of sites and the European Commission's PVGIS model [4].",
+    "The study is a descriptive test, not a model of site choice. It asks whether the sites differ from land in general, not why. That limits what can be concluded, and the Discussion says where."
+   ]
+  },
+  {
+   "key": "question",
+   "num": "3",
+   "head": "Research question and pre-registered hypothesis",
+   "text": [
+    "The question, hypothesis, threshold, matching rule and robustness checks were registered before the analysis (Appendix with the registered plan).",
+    "Hypothesis: the share of data centres at sites where a fixed-angle system yields 1,400 kilowatt-hours per kilowatt-peak a year or more is smaller than the share of the world's land grid points with such yields.",
+    "Supported if the whole bootstrap interval for the difference lies below zero, refuted if it lies above zero, and inconclusive if it includes zero. The rule is deliberately strict: an interval that excludes zero on one side only is not enough, so a wide interval makes the study inconclusive rather than favouring either side."
+   ]
+  },
+  {
+   "key": "data",
+   "num": "4",
+   "head": "Data",
+   "text": [
+    "Data-centre sites",
+    "The sites are every data-centre record with coordinates in Gridscope's database, drawn from OpenStreetMap [5], Wikidata [6], Epoch AI's data-centre hub [7] and Gridscope's data-centre agents, which read operator and news pages and keep a value only if a quote on the page supports it [8]. Records of the same facility from several sources are merged into one site. PeeringDB facility records are excluded because their terms do not allow republication. Of 5,176 sites, 5,006 lie within the matching distance of a land grid point and are used; 170 do not.",
+    "Table 1 shows how much of the list rests on one source: 98.6% of the used sites carry an OpenStreetMap record. OpenStreetMap is edited by volunteers, so the list reflects what they have mapped, and mapping effort differs between countries. That is why the study reports results by country and with each country weighted equally, and why it does not call the list a census.",
+    "The country with the most sites, USA, holds 39.6% of the used sites; the other 112 countries share the rest. For comparison, the United States accounted for 45% of world data-centre electricity use in 2024 [1]. A site count and an electricity share are different measures, so the comparison shows only that the largest country does not dominate the list out of proportion to its consumption.",
+    "Figure 1 shows the sites. They cluster in a few regions, which is the cause of the wide interval reported below.",
+    "Solar resource",
+    "The resource is the yearly energy that a crystalline-silicon system at the best fixed angle produces per kilowatt-peak, with the model's default system losses, computed by PVGIS [9] on a regular grid over land. The grid has 1,378 land points. Each site takes the yield of its nearest grid point.",
+    "The distance from a site to that point is 107 kilometres at the median, 182 at the ninetieth percentile and 300 at most, since sites farther than the registered limit are dropped. Yield varies smoothly over such distances in most places, but not near coasts and mountains, so the match is an approximation that the Limitations section returns to."
+   ]
+  },
+  {
+   "key": "method",
+   "num": "5",
+   "head": "Methods",
+   "text": [
+    "Registered estimator",
+    "The primary statistic is the difference D in percentage points. Its uncertainty comes from a bootstrap that resamples whole countries, because sites in one country share policy, grids and the listing practices of the sources [10]. The land share is fixed, since it describes the grid rather than a sample. Pre-registered variants change the threshold, drop the country with the most sites, and weight sites by stated power instead of counting them.",
+    "The bootstrap draws 113 countries with replacement in each of the replicates and recomputes the share from the sites of the drawn countries. The seed is fixed in the plan, so the interval can be reproduced exactly from the frozen snapshot.",
+    "Exploratory estimators (not registered)",
+    "The registered statistic mixes two things: where on the globe sites are, and how they compare with land at the same place. The plan did not separate them. After seeing the registered result, the study added two estimators that change the comparison group or the weighting, and ran the registered statistic on two subsets. All are labelled exploratory.",
+    "D_lat compares the sites with land of the same absolute latitude, in five bands of fifteen degrees, so it removes any effect of the sites' latitudes. D_eq gives every country the same weight whatever its number of sites, so it removes the dominance of the largest list. The two subsets are the sites outside the country with the most sites, and the sites within a hundred and fifty kilometres of their grid point. All four use the same bootstrap and seed as the registered statistic.",
+    "Because these estimators were chosen after the registered result was known, and four are reported, their intervals are not adjusted for the choice and should be read as hypothesis-generating. The Discussion proposes a registered follow-up.",
+    "Decision rule",
+    "The registered outcome is read only from the registered statistic. The exploratory estimators cannot change it."
+   ]
+  },
+  {
+   "key": "results",
+   "num": "6",
+   "head": "Results",
+   "text": [
+    "The share of sites with a yield at or above the threshold is 49.7%, against 63.7% of land points, a difference of -14 percentage points (interval -45.6 to 5.6). The middle half of site yields runs from 1,151 to 1,481 kilowatt-hours per kilowatt-peak; the middle half of land points from 1,284 to 1,706.",
+    "Figure 2 shows that the site distribution has its mass in the middle of the range, while the land distribution has a longer upper tail.",
+    "Table 2 gives the registered variants. Lowering the threshold to twelve hundred changes the difference little (-13.5 points), and raising it to sixteen hundred widens it to -24. Dropping the country with the most sites widens it to -36.1; weighting by stated power gives 25.7. The registered robustness checks therefore agree in sign except the power-weighted one, whose sign is explained in the exploratory section.",
+    "Table 3 shows that in 3 of 5 bands with sites and land the share of sites above the threshold is below the land share. The sites are concentrated in the bands between thirty and sixty degrees, where the data-centre list is densest.",
+    "Table 4 shows how different the countries are: some have almost every site above the threshold and others none. Of the 60 countries with at least five sites, 38 have a share above the threshold below the land share. The site count is dominated by a few countries, so the pooled share depends mostly on them."
+   ]
+  },
+  {
+   "key": "explore",
+   "num": "7",
+   "head": "Exploratory analyses (not pre-registered)",
+   "text": [
+    "The registered estimate is -14 percentage points, with an interval that includes zero, so there is no registered verdict. The exploratory analysis asks whether the gap is a property of where the sites are in latitude, of the largest country, or of the matching. It does not change the registered outcome.",
+    "Table 5 separates the two sources of the gap. The share expected from the latitudes of the sites alone is 63.7%, against 63.7% for land, so the latitude composition of the list contributes almost nothing to the gap. The remainder, -14 points, is the difference within bands, which Figure 3 plots band by band. The gap therefore lies within latitude bands: sites are in less sunny places than land at the same latitudes.",
+    "Figure 4 and Table 6 compare the estimates. Every exploratory estimate is negative, and those that hold the weighting of countries or the latitude fixed have intervals that exclude zero, while the registered interval does not.",
+    "The largest country and the power-weighted reversal",
+    "In the country with the most sites the share above the threshold is 19.7 points above the land share, and the other 3,023 sites have a gap of -36.1 points (interval -47.6 to -19.7). The list is two populations, and the pooled statistic averages them.",
+    "The power-weighted variant reverses the sign because 97.6% of the 248 sites that state their power are in the largest country. Among them 94.4% are above the threshold, against 47.4% among sites that do not state power. The median stated power is 48 megawatts. The reversal reflects which sites state a power and where they are, not an effect of size within countries.",
+    "Matching distance",
+    "Restricting the registered statistic to the 3,766 sites within a hundred and fifty kilometres of their grid point gives -13.2 points (interval -49.4 to 9.2). The estimate barely moves from -14, which is what a harmless coarse grid would show; the interval stays wide because the subset keeps the same country structure.",
+    "What the exploratory results do and do not show",
+    "They show that the registered interval is wide because the list is dominated by one country, and that the estimate is not near zero: outside that country the interval is entirely below zero. They do not show that data centres avoid sun: the comparison is with the unweighted land grid, which includes deserts and mountains where nobody builds, and the estimators were chosen after the registered result was known. A registered follow-up would fix the estimators and the comparison group in advance."
+   ]
+  },
+  {
+   "key": "discussion",
+   "num": "8",
+   "head": "Discussion",
+   "text": [
+    "The registered test is inconclusive: the interval for the difference runs from -45.6 to 5.6 points and includes zero, so the rule that the whole interval must lie below zero is not met. The point estimate is -14, and the upper end of the interval is 5.6. A bootstrap that resamples countries is wide when one country holds 39.6% of the sites [10].",
+    "The latitudes of the sites do not explain the gap. The sites lie further from the equator than land does, with 12.5% within thirty degrees of it against 42.6% of land points, but the equatorial band has a lower land share above the threshold than the bands that follow it (Table 3), and 86.5% of the sites lie between thirty and sixty degrees. The effects of latitude cancel, and the gap arises within bands: in 3 of 5 bands, the share of sites above the threshold is lower than the share of land.",
+    "What could make sites sunnier or less sunny than land at the same latitude is not tested here. Sites follow cities, fibre routes, grid capacity, cooling water, tax and land cost, and these may correlate with cloudiness, for example near coasts and in river valleys. These are hypotheses, and testing them would need site-level covariates, not a share comparison.",
+    "The country with the most sites pulls the result towards zero: without it the gap widens to -36.1 points. That country has a share above the threshold that is 19.7 points relative to land, and it contributes 39.6% of the sites, so it weighs heavily in the pooled share.",
+    "The power-weighted variant reverses the sign, and the exploratory section shows why: nearly all sites that state a power are in the largest country. The variant therefore says little about size.",
+    "For energy planning, most of the listed fleet outside the largest country, 27.6% of whose sites reach the threshold, cannot rely on a strong local solar resource [9] and will source renewable energy through grids and contracts. That matters because data-centre demand is projected to grow to around 945 terawatt-hours [1]. The study cannot say where new capacity will be built, because the list has no commissioning dates.",
+    "A registered follow-up should fix three things in advance: the comparison group (land of the same latitude band, or land within a stated distance of a transmission line), the weighting (every country equal), and the use of power, with commissioning year so that new capacity can be separated from old."
+   ]
+  },
+  {
+   "key": "limits",
+   "num": "9",
+   "head": "Limitations",
+   "text": [
+    "Each limitation below was raised by the lab's skeptic. The verifier checks that none is left out and the editor checks that each has a response: what the study did about it, and what would settle it.",
+    "(major finding wide_ci) The 95% interval is 51.2 percentage points wide. Response: The interval, not only the estimate, is reported, and the registered rule makes a wide interval an inconclusive outcome. Most of the width comes from the country structure: one country holds 39.6% of the sites and differs from the rest. The exploratory section gives -19 to -5.1 with every country weighted equally and -47.6 to -19.7 outside the largest country; a registered follow-up on those estimators would test them directly.",
+    "(major finding sign_flip) 1 of the robustness variants has the opposite sign to the primary estimate. Response: The variant that changes sign is the one weighted by stated power. 97.6% of the sites that state a power are in the largest country, where the share above the threshold is high, so the variant measures that country and not size. The registered conclusion rests on the count-weighted statistic, as registered.",
+    "(major finding grid_coarse) The PVGIS grid has three-degree spacing, so site yield is approximated by the nearest land grid point. Response: The distance from each site to its grid point is reported in the Data section: the median is 107 kilometres and nine in ten sites are within 182 kilometres. Restricting the analysis to the 3,766 sites within a hundred and fifty kilometres gives a difference of -13.2 points, close to the registered -14, so the coarse grid does not drive the result. A one-degree grid, or PVGIS queried at each site, would remove the approximation.",
+    "(major finding list_coverage) The data-centre list is a union of open sources and is uneven by country, so the sites are not a census. Response: The study does not treat the list as a census. It reports the list by source and country, repeats the test without the country with the most sites, and, in the exploratory section, weights every country equally, which gives -11.9 points (interval -19 to -5.1). What the list cannot show is coverage by operator, size and age; a list with commissioning dates and capacity would settle it.",
+    "The clustering is uneven. The bootstrap has 113 clusters, but the largest holds 39.6% of the sites, so the effective number of independent clusters is smaller and the interval wider than the count suggests.",
+    "Yield is a proxy for the value of solar at a site. It ignores land availability, grid prices and the hour-by-hour match between solar output and a data centre's flat load, which needs storage or other supply at night.",
+    "The threshold is a choice. The registered variants move it by two hundred kilowatt-hours per kilowatt-peak either way, and the difference keeps its sign.",
+    "The comparison group, the world's land grid, is not the set of places where a data centre could be built. It includes deserts, mountains and polar land. A comparison with places that have grid connections and population would be more relevant, and it is not available in the data used.",
+    "The exploratory estimates were not registered. They are reported because they change what the registered result means, and they are labelled so that no reader takes them for tests of the registered hypothesis."
+   ]
+  },
+  {
+   "key": "conclusion",
+   "num": "10",
+   "head": "Conclusions and outlook",
+   "text": [
+    "The data do not settle the question: the interval for the difference includes zero.",
+    "The exploratory analysis suggests the gap is real within latitude bands and across countries, and is clearest outside the country with the most sites. That is a hypothesis for a registered follow-up, not a result of this study.",
+    "Next steps: a finer resource grid around the sites, a split by commissioning year and size, a comparison group of populated, grid-connected land, and the grid carbon intensity at each site, which together would show whether new data-centre capacity is moving towards clean, sunny grids."
+   ]
+  },
+  {
+   "key": "app_plan",
+   "num": "Appendix A",
+   "head": "Registered plan (fixed before the analysis)",
+   "text": [
+    "The plan below was written, hashed and stored before the data were analysed. The analysis code refuses to run if the stored plan and the plan in the code differ, unless an amendment with a reason is recorded; amendments are shown at the top of the report."
+   ]
+  },
+  {
+   "key": "app_agenda",
+   "num": "Appendix B",
+   "head": "Agenda: the questions this report answers",
+   "text": [
+    "The questions below were recorded, with a time stamp and a fingerprint, when the study was first registered. The editor checks that every question has a section that answers it and that the section holds the evidence the question needs: a cited source, a number, or a table or figure. The check shows that a question was given a place and evidence; whether the answer is right is for the reader and the skeptic to judge."
+   ]
+  },
+  {
+   "key": "app_critique",
+   "num": "Appendix C",
+   "head": "Critique of the plan before the run",
+   "text": [
+    "Before any data were analysed, the lab's critic checked the registered plan against fixed design standards; a failed blocking check stops the analysis. Where a language-model key was available, three readers, each told to concentrate on design, statistics or data, also listed objections and a chair merged their lists. These notes are advisory: the plan was already fixed, so they could not change it, and they are reproduced unedited."
+   ]
+  },
+  {
+   "key": "app_data",
+   "num": "Appendix D",
+   "head": "Data provenance",
+   "text": [
+    "Every input was copied into a dated snapshot before the analysis ran, and each file was fingerprinted with a cryptographic hash. The verifier recomputes the hashes and refuses a snapshot that changed. The table lists each file, the rows it holds where counted, the start of its fingerprint and the source it came from; the full references, with licences and access dates, are at the end."
+   ]
+  },
+  {
+   "key": "app_review",
+   "num": "Appendix E",
+   "head": "Skeptic review",
+   "text": [
+    "The skeptic applies fixed checks with thresholds set in the plan. A critical finding stops the study from being called supported; a major finding must be disclosed in the report, and the verifier checks that it is; minor findings are listed.",
+    "A language model was also asked to list further ways the conclusion could be wrong. Its notes are advisory, did not change the outcome, and are reproduced unedited."
+   ]
+  },
+  {
+   "key": "app_verify",
+   "num": "Appendix F",
+   "head": "Verification and reproducibility",
+   "text": [
+    "Before a report is published, an independent verifier re-runs the analysis on the frozen snapshot and checks the conditions below. A report that fails any check is kept in the lab but is not published on the website."
+   ]
+  },
+  {
+   "key": "app_editor",
+   "num": "Appendix G",
+   "head": "Editorial review",
+   "text": [
+    "Before a report may be posted, the lab's editor checks it against fixed publication standards: structure, length, sources for every table and figure, citations in every evidence section, sentence length and overclaiming words. Blocking checks must all pass; the others are noted for the next edition."
+   ]
+  }
+ ]
+}

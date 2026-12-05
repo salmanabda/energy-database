@@ -1,0 +1,1 @@
+window.__pvRaw("MUS",{"183714":[["type","way"],["id",746248943],["tag building","yes"],["tag name","Emtel Data Center Arsenal"],["tag name:mfe","Emtel Datacenter"],["tag operator","Emtel"],["tag telecom","data_center"]]});

@@ -1,0 +1,87 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+14001,AES ILUMINA,Solar PV,23.7,MWdc,operating,2012.0,"AES ILUMINA, LLC","AES ILUMINA, LLC",17.94795,-66.159191,"eia860, gppd, osm"
+15279,"Humacao Solar Project, LLC",Solar PV,25.5,MWdc,operating; 1 unit(s) under construction (expected 2027),2016.0,"Fonroche Energy America, Inc.","Fonroche Energy America, Inc.",18.135777,-65.814811,"eia860, gppd, osm"
+16042,Oriana Energy Hybrid,Solar PV + battery storage,57.7,MWdc,operating,2016.0,Oriana Energy LLC,Oriana Energy LLC,18.474572,-67.048643,"eia860, gppd, osm"
+16462,Horizon Energy (PR) Hybrid,Solar PV + battery storage,15.5,MWdc,operating,2015.0,Horizon Energy LLC,Horizon Energy LLC,17.978776,-66.220546,"eia860, gppd, osm"
+16471,San Fermin Solar Farm Hybrid,Solar PV + battery storage,27.0,MWdc,operating,2015.0,San Fermin Solar Farm LLC,San Fermin Solar Farm LLC,18.412188,-65.903818,"eia860, gppd, osm"
+24267,Salinas Solar Park,Solar PV,16.0,"MW, basis not stated",,2015.0,,Sonnedix,18.011944,-66.276703,osm
+24278,Pfizer Guayama,Solar PV + battery storage,6.1,MWdc,operating,2016.0,Haleon Consumer Healthcare,Haleon Consumer Healthcare,17.954431,-66.149754,"eia860, osm"
+24289,Arecibo Filtration Plant,Solar PV,1.3,MWdc,operating,2014.0,"PV Properties, Inc.","PV Properties, Inc.",18.426638,-66.632217,"eia860, osm"
+24292,Oriana 2 Solar Farm,Solar PV,58.0,"MW, basis not stated",,2016.0,,"Oriana Energy (subsidiary of Sonnedix Group), and Yarotek",18.495546,-67.050751,osm
+24293,Janssen Ortho LLC,Solar PV,2.6,MWdc,operating,2015.0,Janssen Ortho LLC,Janssen Ortho LLC,18.24689,-65.954082,"eia860, osm"
+24299,Fort Buchanan Distributed Generation,Solar PV,5.9,MWdc,operating,2014.0,Directorate Of Public Works USAG Fort Buchanan,Directorate Of Public Works USAG Fort Buchanan,18.411741,-66.112301,"eia860, osm"
+24301,La Cometa Solar Farm (Phase 1),Solar PV,46.73,"MW, basis not stated",,2016.0,,Renden Solar aka Fonroche Solaire,18.133299,-65.820195,osm
+24395,USCG Puerto Rico PV,Solar PV,2.8,MWdc,operating (1 out of service),2011.0,United States Coast Guard Puerto Rico,United States Coast Guard Puerto Rico,18.497535,-67.130923,"eia860, osm"
+24397,Pfizer Guayama Solar,Solar PV,2.7,"MW, basis not stated",,,,"PV Properties, Inc.",17.964878,-66.143569,osm
+24398,Martino,Solar PV,4.1,MWdc,operating,2011.0,"PV Properties, Inc.","PV Properties, Inc.",18.056611,-66.579043,"eia860, osm"
+24399,Coto Laurel Solar Farm,Solar PV,14.3,MWdc,operating,2020.0,"PV Properties, Inc.","PV Properties, Inc.",18.06248,-66.548021,"eia860, osm"
+24400,Pfizer Vega Baja,Solar PV,3.9,MWdc,operating,2016.0,"PV Properties, Inc.","PV Properties, Inc.",18.450276,-66.35062,"eia860, osm"
+24401,"GASNA 18P, LLC",Solar PV,5.6,MWdc,operating,2014.0,X-Elio North America Inc,X-Elio North America Inc,18.453177,-66.092561,"eia860, osm"
+24402,Canovanas Filtration Plant,Solar PV,1.2,MWdc,operating,2013.0,"PV Properties, Inc.","PV Properties, Inc.",18.377051,-65.879757,"eia860, osm"
+24403,El Yunque Filtration Plant,Solar PV,2.6,MWdc,operating,2013.0,"PV Properties, Inc.","PV Properties, Inc.",18.377678,-65.817595,"eia860, osm"
+145557,AES Puerto Rico,Coal,510.0,MWac,operating,2001.0,AES Puerto Rico LP,AES Puerto Rico LP,17.947115,-66.1499,"eia860, gppd"
+145625,Aguirre Plant,Oil,1534.0,MWac,operating,1972.0,Puerto Rico Electric Pwr Authority,Puerto Rico Electric Pwr Authority,17.9492,-66.234,"eia860, gppd"
+146437,Cambalache Plant,Oil,247.5,MWac,operating,1997.0,Puerto Rico Electric Pwr Authority,Puerto Rico Electric Pwr Authority,18.471,-66.6969,"eia860, gppd"
+146473,Caonillas,Hydro,22.0,MWac,operating,1949.0,Puerto Rico Electric Pwr Authority,Puerto Rico Electric Pwr Authority,18.277,-66.656,"eia860, gppd"
+147142,Dos Bocas,Hydro,15.0,MWac,operating,1942.0,Puerto Rico Electric Pwr Authority,Puerto Rico Electric Pwr Authority,18.337,-66.667,"eia860, gppd"
+147256,EcoElectrica,Gas,580.0,MWac,operating,2000.0,EcoElectrica LP,EcoElectrica LP,17.981025,-66.75542,"eia860, gppd"
+149924,Palo Seco Plant,Oil,728.0,MWac,operating,1960.0,Puerto Rico Electric Pwr Authority,Puerto Rico Electric Pwr Authority,18.4559,-66.1484,"eia860, gppd"
+150253,Punta Lima Wind Farm,Wind,26.0,MWac,operating; 1 unit(s) retired (2017),2024.0,"Punta Lima Wind Farm, LLC","Punta Lima Wind Farm, LLC",18.189872,-65.6952,"eia860, gppd"
+150539,Rio Blanco,Hydro,5.0,MWac,operating,1929.0,Puerto Rico Electric Pwr Authority,Puerto Rico Electric Pwr Authority,18.268,-65.794,"eia860, gppd"
+150632,Central San Juan Plant,Oil,840.0,MWac,operating,1965.0,Puerto Rico Electric Pwr Authority,Puerto Rico Electric Pwr Authority,18.4271,-66.1045,"eia860, gppd"
+150652,Pattern Santa Isabel LLC,Wind,101.2,MWac,operating,2012.0,Pattern Operators LP,Pattern Operators LP,17.971696,-66.39315,"eia860, gppd"
+151355,Toro Negro,Hydro,8.5,MWac,"operating (1 standby, 3 operating)",1937.0,Puerto Rico Electric Pwr Authority,Puerto Rico Electric Pwr Authority,18.1317,-66.488,"eia860, gppd"
+151605,Vieques,Oil,6.6,MWac,operating,2004.0,Puerto Rico Electric Pwr Authority,Puerto Rico Electric Pwr Authority,18.152679,-65.43176,"eia860, gppd"
+152059,Yauco,Hydro,34.0,MWac,operating,1956.0,Puerto Rico Electric Pwr Authority,Puerto Rico Electric Pwr Authority,18.1105,-66.871,"eia860, gppd"
+170760,Pfizer Guayama,Oil,2.1,MWac,operating,2023.0,Haleon Consumer Healthcare,Haleon Consumer Healthcare,17.963472,-66.14796,eia860
+170766,Fajardo MSWL,"Other (biomass, waste, geothermal, ...)",2.4,MWac,operating,2016.0,"Landfill Gas Technologies of Fajardo, LLC","Landfill Gas Technologies of Fajardo, LLC",18.293924,-65.68132,eia860
+170767,San Fermin Solar Farm Hybrid,Oil,4.0,MWac,operating,2015.0,San Fermin Solar Farm LLC,San Fermin Solar Farm LLC,18.4115,-65.9045,eia860
+170772,Toa Baja MSWL,"Other (biomass, waste, geothermal, ...)",2.4,MWac,operating,2020.0,"Landfill Gas Technologies of Fajardo, LLC","Landfill Gas Technologies of Fajardo, LLC",18.422147,-66.20186,eia860
+170776,Medtronic Solar,Solar PV,5.0,MWdc,operating,2019.0,"REA Investments, LLC","REA Investments, LLC",18.236289,-65.91161,eia860
+170778,Costa Sur Plant,Oil,212.0,MWac,operating; 2 unit(s) retired (2009),1962.0,Puerto Rico Electric Pwr Authority,Puerto Rico Electric Pwr Authority,18.003,-66.7597,eia860
+170779,Costa Sur Plant,Gas,820.0,MWac,operating,1972.0,Puerto Rico Electric Pwr Authority,Puerto Rico Electric Pwr Authority,18.003,-66.7597,eia860
+170783,Mayaguez Plant,Oil,220.0,MWac,operating,2009.0,Puerto Rico Electric Pwr Authority,Puerto Rico Electric Pwr Authority,18.2186,-67.1592,eia860
+170784,Jobos,Oil,42.0,MWac,operating,1973.0,Puerto Rico Electric Pwr Authority,Puerto Rico Electric Pwr Authority,17.9602,-66.1398,eia860
+170786,Culebra,Oil,2.1,MWac,operating,1972.0,Puerto Rico Electric Pwr Authority,Puerto Rico Electric Pwr Authority,18.316713,-65.27956,eia860
+170787,Daguao,Oil,42.0,MWac,operating,1972.0,Puerto Rico Electric Pwr Authority,Puerto Rico Electric Pwr Authority,18.2364,-65.6656,eia860
+170789,Garzas,Hydro,12.2,MWac,operating,1941.0,Puerto Rico Electric Pwr Authority,Puerto Rico Electric Pwr Authority,18.0733,-66.73,eia860
+170790,Patillas,Hydro,1.4,MWac,operating,1985.0,Puerto Rico Electric Pwr Authority,Puerto Rico Electric Pwr Authority,18.017,-66.019,eia860
+170792,Vega Baja,Oil,42.0,MWac,operating,1971.0,Puerto Rico Electric Pwr Authority,Puerto Rico Electric Pwr Authority,18.446,-66.391,eia860
+170794,Yabucoa,Oil,42.0,MWac,operating,1971.0,Puerto Rico Electric Pwr Authority,Puerto Rico Electric Pwr Authority,18.047,-65.864,eia860
+170800,"Holsum de Puerto Rico, Inc.",Oil,4.0,MWac,operating (4 standby); 3 unit(s) retired (2021),2021.0,"Holsum de Puerto Rico, Inc.","Holsum de Puerto Rico, Inc.",18.409197,-66.23506,eia860
+170801,Janssen Ortho LLC,Oil,16.5,MWac,operating (11 standby),1997.0,Janssen Ortho LLC,Janssen Ortho LLC,18.244494,-65.9483,eia860
+170803,HIMA San Pablo - Caguas,Oil,9.0,MWac,"operating (3 standby, 2 out of service (returning))",2007.0,HIMA San Pablo Caguas,HIMA San Pablo Caguas,18.21805,-66.03833,eia860
+170804,Cervecera de Puerto Rico,Oil,5.5,MWac,"operating (4 standby, 2 operating)",2005.0,Cervecera de Puerto Rico,Cervecera de Puerto Rico,18.207153,-67.14164,eia860
+170805,HIMA San Pablo Bayamon,Oil,4.5,MWac,operating (3 standby),1996.0,HIMA San Pablo Bayamon,HIMA San Pablo Bayamon,18.39838,-66.14712,eia860
+170806,HIMA San Pablo Fajardo,Oil,3.0,MWac,operating (3 standby),1998.0,HIMA San Pablo Fajardo,HIMA San Pablo Fajardo,18.33643,-65.6547,eia860
+170807,HIMA San Pablo Cupey,Oil,1.2,MWac,"operating (1 out of service, 1 standby)",2011.0,San Lucas Metro Inc.,San Lucas Metro Inc.,18.372652,-66.04649,eia860
+170808,HIMA San Pablo Humacao,Oil,1.6,MWac,operating (2 standby),2018.0,HIMA San Pablo Humacao,HIMA San Pablo Humacao,18.150795,-65.82669,eia860
+170809,Eaton Corp - Arecibo - Puerto Rico Hybri,Oil,8.2,MWac,operating (6 standby),1998.0,"MSS Energy Holdings, LLC (d.b.a. Calibrant Energy)","MSS Energy Holdings, LLC (d.b.a. Calibrant Energy)",18.470243,-66.72205,eia860
+170810,Eaton Corp - Arecibo - Puerto Rico Hybri,Solar PV + battery storage,7.0,MWdc,operating,2024.0,"MSS Energy Holdings, LLC (d.b.a. Calibrant Energy)","MSS Energy Holdings, LLC (d.b.a. Calibrant Energy)",18.470243,-66.72205,eia860
+170811,Neolpharma CHP LLC,Gas,3.3,MWac,"operating (1 out of service (returning), 2 operating)",2023.0,"E-NEOL, INC","E-NEOL, INC",18.24256,-66.01924,eia860
+170812,Hospital Auxilio Mutuo,Oil,6.0,MWac,operating (3 standby),1999.0,Hospital Auxilio Mutuo,Hospital Auxilio Mutuo,18.408851,-66.05078,eia860
+170813,iPR Pharmaceuticals Inc.,Gas,3.2,MWac,operating,2018.0,iPR Pharmaceuticals Inc,iPR Pharmaceuticals Inc,18.38537,-65.88247,eia860
+170814,AbbVie LTD,Oil,14.7,MWac,"operating (6 standby, 1 operating)",1991.0,AbbVie LTD,AbbVie LTD,18.432669,-66.56677,eia860
+170815,AbbVie LTD,Gas,18.4,MWac,operating,2019.0,AbbVie LTD,AbbVie LTD,18.432669,-66.56677,eia860
+170816,CoGen Stryker Puerto Rico,Gas,2.0,MWac,operating,2026.0,Stryker Puerto Rico LLC,Stryker Puerto Rico LLC,17.978324,-66.06431,eia860
+170817,Bayamon Medical Center,Oil,2.8,MWac,operating (4 standby),2007.0,Bayamon Medical Center,Bayamon Medical Center,18.39701,-66.16315,eia860
+170818,Puerto Rico Women's & Children's Hosp,Oil,2.0,MWac,operating (2 standby),2007.0,"Dorado Health, Inc","Dorado Health, Inc",18.39681,-66.16362,eia860
+170819,Caribbean Medical Center,Oil,2.1,MWac,operating (5 standby),2001.0,Hospital Caribbean Medical Center,Hospital Caribbean Medical Center,18.332112,-65.65012,eia860
+170820,Bacardi Catano Plant,Oil,4.6,MWac,"operating (7 standby, 1 operating); 4 unit(s) retired (2025)",1990.0,Bacardi Corporation,Bacardi Corporation,18.454087,-66.14353,eia860
+170821,Mayaguez Medical Center,Oil,4.4,MWac,operating (3 standby),2010.0,Mayaguez Medical Center,Mayaguez Medical Center,18.179255,-67.15315,eia860
+170822,Hewlett Packard Puerto Rico,Gas,4.0,MWac,operating,2022.0,Hewlett Packard Puerto Rico B.V.,Hewlett Packard Puerto Rico B.V.,18.485901,-67.10901,eia860
+170823,Hewlett Packard Puerto Rico,Storage (BESS),2.0,MWac,operating,2022.0,Hewlett Packard Puerto Rico B.V.,Hewlett Packard Puerto Rico B.V.,18.485901,-67.10901,eia860
+170824,Manati Medical Center,Oil,3.8,MWac,operating (2 standby),2010.0,Manati Medical Center,Manati Medical Center,18.2604,-66.2855,eia860
+170825,Lilly del Caribe PR01,Oil,18.2,MWac,operating (10 standby),1991.0,Lilly del Caribe,Lilly del Caribe,18.3736,-65.9631,eia860
+170826,Lilly del Caribe PR01,Solar PV,4.0,MWdc,operating,2023.0,Lilly del Caribe,Lilly del Caribe,18.3736,-65.9631,eia860
+170827,Lilly del Caribe PR01,Gas,9.4,MWac,operating,2021.0,Lilly del Caribe,Lilly del Caribe,18.3736,-65.9631,eia860
+170828,Baxter Healthcare Aibonito CHP Plant,Gas,4.2,MWac,operating,2023.0,Baxter Healthcare Corporation of Puerto Rico,Baxter Healthcare Corporation of Puerto Rico,18.13778,-66.25972,eia860
+170829,Baxter Healthcare Aibonito CHP Plant,Storage (BESS),2.0,MWac,operating,2023.0,Baxter Healthcare Corporation of Puerto Rico,Baxter Healthcare Corporation of Puerto Rico,18.13778,-66.25972,eia860
+170830,Baxter Jayuya,Gas,2.8,MWac,operating,2023.0,Baxter Healthcare of Puerto Rico/Jayuya,Baxter Healthcare of Puerto Rico/Jayuya,18.21607,-66.5998,eia860
+170831,Baxter Jayuya,Storage (BESS),2.0,MWac,operating,2023.0,Baxter Healthcare of Puerto Rico/Jayuya,Baxter Healthcare of Puerto Rico/Jayuya,18.21607,-66.5998,eia860
+170832,AMO Puerto Rico Manufacturing Inc.,Gas,2.6,MWac,operating,2026.0,Enernet CHP One LLC,Enernet CHP One LLC,18.291344,-67.13514,eia860
+170833,PF Consumer Healthcare BV PR Operations,Oil,2.1,MWac,operating,2023.0,PF Consumer Healthcare BV PR Operations LLC,PF Consumer Healthcare BV PR Operations LLC,17.963503,-66.15096,eia860
+170835,PR Bayamon Ave Zaya Verde,Solar PV + battery storage,2.0,MWac,under construction (expected 2027),,"SRI Solar 4, LLC","SRI Solar 4, LLC",18.399464,-66.18029,eia860
+170836,Convergent Coamo Energy Storage 1 LLC,Solar PV + battery storage,100.0,MWac,planned (expected 2027),,Convergent Energy and Power LP,Convergent Energy and Power LP,18.053141,-66.37983,eia860
+181450,Microsoft,Data center,,,,,,Microsoft,18.417436,-66.10899,osm_dc
+182964,,Data center,,,,,,Claro,18.446827,-66.051687,osm_dc

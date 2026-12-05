@@ -1,0 +1,31 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+6730,Cobija,Solar PV,5.0,"MW, basis not stated",,,,,-11.025,-68.815,gppd
+6731,Uyuni Colcha K,Solar PV,50.0,"MW, basis not stated",,,,,-20.75,-67.65,gppd
+6732,Yunchara,Solar PV,5.6,"MW, basis not stated",,,,,-21.83,-65.23,gppd
+18789,Planta Solar Fotovoltaica Oruro,Solar PV,100.0,"MW, basis not stated",,2019.0,,Empresa Nacional de Electricidad,-17.770531,-67.432736,osm
+18803,Planta Solar Fotovoltáica Cobija,Solar PV,5.0,"MW, basis not stated",,2015.0,,ENDE Guaracachi,-11.082572,-68.769499,osm
+18805,Planta Solar Fotovoltáica Uyuni,Solar PV,60.0,"MW, basis not stated",,2018.0,,ENDE Guaracachi,-20.576785,-66.769337,osm
+129170,Aranjuez Power Plant Bolivia,Gas,36.7,"MW, basis not stated",,,,,-19.0394,-65.2697,gppd
+129171,Botijlaca Hydroelectric Power Plant Bolivia,Hydro,10.6,"MW, basis not stated",,,,,-16.1925,-68.1405,gppd
+129172,Bulo Bulo OCGT Power Plant Bolivia,Gas,90.0,"MW, basis not stated",,,,,-17.2424,-64.5409,gppd
+129173,Cahua Hydroelectric Power Plant Bolivia,Hydro,30.0,"MW, basis not stated",,,,,-16.0456,-67.9939,gppd
+129174,Carrasco OCGT Power Plant Bolivia,Gas,152.6,"MW, basis not stated",,,,,-17.2125,-64.5275,gppd
+129175,Chojlla Hydroelectric Power Plant Bolivia,Hydro,38.4,"MW, basis not stated",,,,,-16.4124,-67.7725,gppd
+129176,Chururaqui Hydroelectric Power Plant Bolivia,Hydro,34.0,"MW, basis not stated",,,,,-16.105,-68.067,gppd
+129177,Corani Hydroelectric Power Plant Bolivia,Hydro,54.0,"MW, basis not stated",,,,,-17.2122,-65.8758,gppd
+129178,Cutichucho Hydroelectric Power Plant Bolivia,Hydro,24.0,"MW, basis not stated",,,,,-16.1425,-68.1158,gppd
+129179,El Alto (El Kenko) Power Plant Bolivia,Gas,80.42,"MW, basis not stated",,,,,-16.5653,-68.1811,gppd
+129180,Entre Rios Power Plant Bolivia,Gas,120.0,"MW, basis not stated",,,,,-21.52,-64.1714,gppd
+129181,Guaracachi CCGT Power Plant Bolivia,Gas,350.0,"MW, basis not stated",,,,,-17.7875,-63.1521,gppd
+129182,Harca Hydroelectric Power Plant Bolivia,Hydro,30.0,"MW, basis not stated",,,,,-16.0784,-68.0336,gppd
+129183,Huaji Hydroelectric Power Plant Bolivia,Hydro,34.0,"MW, basis not stated",,,,,-16.0416,-67.9566,gppd
+129184,Karachipampa Power Plant Bolivia,Gas,14.4,"MW, basis not stated",,,,,-19.551,-65.722,gppd
+129185,Sainani Hydroelectric Power Plant Bolivia,Hydro,11.0,"MW, basis not stated",,,,,-16.124,-68.09,gppd
+129186,Santa Cruz Power Plant Bolivia,Gas,42.3,"MW, basis not stated",,,,,-17.7549,-63.1398,gppd
+129187,Santa Isabel Hydroelectric Power Plant Bolivia,Hydro,93.4,"MW, basis not stated",,,,,-17.1916,-65.8232,gppd
+129188,Santa Rosa Hydroelectric Power Plant Bolivia,Hydro,18.0,"MW, basis not stated",,,,,-16.1318,-68.1095,gppd
+129189,Tiquimani Hydroelectric Power Plant Bolivia,Hydro,9.6,"MW, basis not stated",,,,,-16.2072,-68.1235,gppd
+129190,Valle Hermoso Power Plant Bolivia,Gas,167.0,"MW, basis not stated",,,,,-17.4302,-66.1169,gppd
+129191,Yanacachi Norte Hydroelectric Power Plant Bolivia,Hydro,51.1,"MW, basis not stated",,,,,-16.3887,-67.7373,gppd
+129192,Zongo Hydroelectric Power Plant Bolivia,Hydro,11.0,"MW, basis not stated",,,,,-16.2719,-68.1227,gppd
+181847,Data Center ENTEL,Data center,,,,2019.0,,Empresa Nacional de Telecomunicaciones,-17.555742,-66.25132,osm_dc

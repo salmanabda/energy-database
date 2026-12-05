@@ -1,0 +1,15 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+77691,SFVE TEP KAL,Solar PV,1.226,"MW, basis not stated",,,,TEP-Solar d.o.o.,45.667525,14.151149,osm
+77701,Sončna elektrarna Prapretno,Solar PV,3.0,"MW, basis not stated",,2022.0,,Holdingu Slovenske elektrarne (HSE),46.134541,15.067984,osm
+77705,Sončna elektrarna Blate,Solar PV,1.5,"MW, basis not stated",,2022.0,,Rudis,46.146709,15.10349,osm
+77727,Sončna elektrarna Zlatoličje – segment 5,Solar PV,2.5,"MW, basis not stated",,2022.0,,DEM d.o.o.,46.447716,15.800919,osm
+142452,Brestanica (TEB),Gas,297.0,"MW, basis not stated",,,,,45.9975,15.4796,gppd
+142453,Energetika Ljubljana,Coal,112.0,"MW, basis not stated",,,,,46.058,14.5451,gppd
+142454,HE Formin,Hydro,116.0,"MW, basis not stated",,,,,46.4026,16.0339,gppd
+142455,HE Zlatoličje,Hydro,126.0,"MW, basis not stated",,,,,46.448,15.787,gppd
+142456,Krsko (NEK),Nuclear,696.0,"MW, basis not stated",,,,,45.9389,15.516,gppd
+142457,Sostanj (TEŠ),Coal,1099.0,"MW, basis not stated",,,,,46.3723,15.0534,gppd
+142458,TET,Coal,110.0,"MW, basis not stated",,,,,46.1258,15.0611,gppd
+142459,ČHE Avče,Hydro,180.0,"MW, basis not stated",,,,,46.1027,13.6708,gppd
+181771,Arctur,Data center,,,,,,,45.956777,13.663706,osm_dc
+185266,Gradbišče ARNES,Data center,,,,,,ARNES,46.565488,15.606832,osm_dc

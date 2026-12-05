@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cost report · Gridscope Analytics</title>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap");
+.gs-top{background:#0e2240;color:#c9d6e6;font:12.5px/1 "Public Sans",system-ui,sans-serif;padding:8px 24px;display:flex;gap:18px;
+  justify-content:space-between;flex-wrap:wrap}
+.gs-top a{color:#fff;text-decoration:none}.gs-top a:hover{text-decoration:underline}
+.gs-head{background:#fff;color:#0e2240;display:flex;align-items:center;gap:22px;padding:0 24px;min-height:64px;flex-wrap:wrap;
+  font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;position:relative;z-index:1000;border-bottom:1px solid #d9e1ea}
+.gs-brand{display:flex;align-items:center;gap:11px;color:#0e2240;text-decoration:none;font:600 19px/1 "Source Serif 4",Georgia,serif}
+.gs-brand b{font:400 13px/1 "Public Sans",system-ui,sans-serif;color:#5b6b80;margin-left:2px}
+.gs-nav{display:flex;flex-wrap:wrap;gap:0;margin-left:auto;align-self:stretch}
+.gs-nav a{color:#0e2240;text-decoration:none;padding:0 11px;font-size:14px;font-weight:500;display:flex;align-items:center;
+  border-bottom:2px solid transparent;margin-bottom:-1px}
+.gs-nav a:hover{color:#1450a3}
+.gs-nav a.on{color:#1450a3;border-bottom-color:#1450a3}
+.gs-nav a:focus-visible,.gs-brand:focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+.gs-menu{display:none;margin-left:auto;background:none;border:1px solid #d9e1ea;color:#0e2240;border-radius:4px;
+  padding:4px 10px;font-size:18px;cursor:pointer}
+.gs-dd{position:relative;display:flex;align-items:stretch}
+.gs-dd>button{background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;color:#0e2240;font:500 14px "Public Sans",system-ui,sans-serif;
+  padding:0 11px;cursor:pointer;display:flex;align-items:center;gap:4px}
+.gs-dd>button:after{content:"";border:4px solid transparent;border-top-color:currentColor;margin-top:4px}
+.gs-dd.on>button{color:#1450a3;border-bottom-color:#1450a3}.gs-dd>button:hover{color:#1450a3}
+.gs-dd>button:focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+.gs-sub{display:none;position:absolute;top:100%;left:0;min-width:230px;background:#fff;border:1px solid #d9e1ea;border-radius:0 0 6px 6px;
+  box-shadow:0 8px 20px rgba(14,34,64,.12);padding:6px 0;z-index:1001}
+.gs-dd:hover .gs-sub,.gs-dd:focus-within .gs-sub{display:block}
+.gs-sub a{display:block;padding:8px 16px;border:0;margin:0;font-weight:400}.gs-sub a.on{color:#1450a3;font-weight:600;border:0}
+.gs-sub a small{display:block;color:#5b6b80;font-size:12px}
+@media(max-width:1020px){.gs-menu{display:block}.gs-nav{display:none;width:100%;padding-bottom:10px;flex-direction:column}
+  .gs-nav.open{display:flex}.gs-nav a{padding:9px 4px;border-bottom:0}
+  .gs-dd{flex-direction:column;align-items:stretch}.gs-dd>button{padding:9px 4px;border:0;justify-content:flex-start}
+  .gs-sub{display:block;position:static;box-shadow:none;border:0;padding:0 0 4px 14px;min-width:0}.gs-sub a{padding:7px 4px}}
+.gs-foot{background:#0e2240;color:#a9bbd0;font:13.5px/1.7 "Public Sans",system-ui,sans-serif;padding:40px 24px 30px;margin-top:64px}
+.gs-foot a{color:#e3ebf5;text-decoration:none}.gs-foot a:hover{text-decoration:underline}
+.gs-foot .in{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:24px 40px}
+.gs-foot h4{color:#fff;font:600 14px/1.3 "Public Sans",sans-serif;margin:0 0 8px}
+.gs-foot .nm{color:#fff;font:600 18px/1.3 "Source Serif 4",Georgia,serif;margin-bottom:6px}
+.gs-foot .legal{max-width:1200px;margin:28px auto 0;padding-top:16px;border-top:1px solid rgba(255,255,255,.12);font-size:12.5px}
+@media(max-width:760px){.gs-foot .in{grid-template-columns:1fr 1fr}.gs-top span+span{display:none}}
+
+:root{--ink:#0e2240;--muted:#5b6b80;--line:#d9e1ea;--bg:#f3f6fa;--accent:#1450a3}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.55 "Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}
+.actions{background:#fff;border-bottom:1px solid var(--line);padding:8px 20px;position:sticky;top:0;z-index:5;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.actions a{color:var(--accent);text-decoration:none;font-weight:500}
+.actions .dl{margin-left:auto;display:flex;gap:8px}
+.btn{display:inline-block;padding:6px 12px;border-radius:6px;border:1px solid var(--accent);color:var(--accent);background:#fff;font-weight:600;text-decoration:none;font-size:14px;cursor:pointer}
+.btn.primary{background:var(--accent);color:#fff}
+main{max-width:1200px;margin:0 auto;padding:20px}
+h1{font:600 32px/1.15 "Source Serif 4",Georgia,serif;margin:10px 0 6px} h2{font:600 20px/1.25 "Source Serif 4",Georgia,serif;margin:0 0 12px;color:var(--ink)}
+.sub{color:var(--muted);margin:0 0 18px}
+.card{background:#fff;border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:3px;padding:18px;margin:0 0 18px}
+.controls{display:flex;flex-wrap:wrap;gap:18px;align-items:flex-end}
+.controls label{font-size:12px;color:var(--muted);display:block;margin-bottom:3px;}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);border-radius:16px;padding:3px 10px;cursor:pointer;font-size:13px;user-select:none;background:#fff}
+.chip.on{color:#fff;border-color:transparent}
+.toggle{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.toggle button{border:0;background:#fff;padding:5px 11px;cursor:pointer;font-size:13px}
+.toggle button.on{background:var(--accent);color:#fff}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.kpi{border:1px solid var(--line);border-radius:8px;padding:10px 12px;background:#fff}
+.kpi .t{font-size:12.5px;color:var(--muted)} .kpi .v{font:600 24px/1.2 "Source Serif 4",Georgia,serif} .kpi .d{font-size:12.5px;color:var(--muted)}
+.chart{position:relative;width:100%} .chart svg{width:100%;height:auto;display:block}
+.tip{position:absolute;pointer-events:none;background:#1d2733;color:#fff;font-size:12.5px;padding:6px 9px;border-radius:6px;z-index:3;display:none;max-width:420px}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--muted);margin-top:6px}
+.legend i{display:inline-block;width:14px;height:3px;vertical-align:middle;margin-right:5px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:#f0f3f6;font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{max-height:460px;overflow:auto;border:1px solid var(--line);border-radius:8px}
+input[type=number]{width:90px;padding:3px 5px;border:1px solid #c9d2dc;border-radius:4px;font:inherit;font-size:13px;color:#0000c8}
+.muted{color:var(--muted)} .small{font-size:12.5px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px} @media(max-width:860px){.grid2{grid-template-columns:1fr}}
+.badge{font-size:11.5px;padding:1px 7px;border-radius:9px;background:#eef2f6;color:var(--muted)}
+.badge.israel{background:#e3f4e8;color:#1e7a3c}.badge.global{background:#fff3d6;color:#8a6100}
+.note{background:#fff8e1;border:1px solid #f2d27a;border-radius:8px;padding:10px 12px;font-size:14px}
+a.src{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="gs-top"><span>Free and open energy data, sourced value by value</span><span><a href="../news.html">News</a> &nbsp; <a href="../contact.html">Contact</a></span></div><header class="gs-head"><a class="gs-brand" href="../index.html"><svg class="gs-logo" viewBox="0 0 40 40" width="30" height="30" aria-hidden="true"><rect width="40" height="40" rx="4" fill="#0e2240"/><path d="M14 6v28M26 6v28M6 14h28M6 26h28" stroke="#ffffff" stroke-opacity=".28" stroke-width="1.4"/><rect x="26" y="14" width="8" height="12" fill="#2b8fd6"/><rect x="14" y="26" width="12" height="8" fill="#ffffff" fill-opacity=".85"/></svg><span>Gridscope<b>Analytics</b></span></a><button class="gs-menu" aria-label="Menu" aria-expanded="false" onclick="var n=this.nextElementSibling;n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button><nav class="gs-nav" aria-label="Main"><a href="../index.html">Home</a><div class="gs-dd"><button type="button" aria-haspopup="true">Maps</button><div class="gs-sub"><a href="../map.html">Power plants<small>Every plant on one map, with sources</small></a><a href="../datacenters.html">Data centers<small>Data-centre sites worldwide</small></a><a href="../tables.html">Tables and downloads<small>The same records as tables and CSV</small></a><a href="../countries.html">Country profiles<small>Plants, data centers, grid and oil and gas by country</small></a></div></div><div class="gs-dd on"><button type="button" aria-haspopup="true">Research</button><div class="gs-sub"><a href="../research/index.html">Lab studies<small>Pre-registered, verified studies</small></a><a href="../reports-library.html">Reports<small>Technology and grid reviews</small></a><a href="../reports.html" class=on>Cost intelligence<small>Cost index and projections</small></a><a href="../methodology.html">Methodology<small>How every value is checked</small></a></div></div><a href="../news.html">News</a><a href="../tools.html">Tools</a><div class="gs-dd"><button type="button" aria-haspopup="true">Company</button><div class="gs-sub"><a href="../services.html">Services</a><a href="../about.html">About</a><a href="../contact.html">Contact</a></div></div></nav></header>
+<div class="actions"><a href="../reports.html">← Cost intelligence</a>
+<span class="dl"><a class="btn primary" id="dlx" href="#">Download Excel</a><a class="btn" id="dlw" href="#">Download report (Word)</a></span></div>
+<main>
+<h1 id="title"></h1>
+<p class="sub" id="subtitle"></p>
+<div class="note" id="globalnote" style="display:none;margin-bottom:18px"></div>
+<div class="card"><div class="controls">
+  <div><label>Segments</label><div class="seg" id="segs"></div></div>
+  <div><label>Scenario</label><div class="toggle" id="scen"></div></div>
+  <div><label>History</label><div class="toggle" id="histt"><button data-v="1" class="on">Show</button><button data-v="0">Hide</button></div></div>
+</div></div>
+<div class="card"><h2>Summary</h2><div class="kpis" id="kpis"></div></div>
+<div class="card"><h2>CAPEX projection</h2>
+  <p class="small muted">Line: selected scenario. Band: Advanced to Conservative. Hover for values.</p>
+  <div class="chart" id="c_capex"></div><div class="legend" id="lg_capex"></div>
+  <p class="small muted">History: ● Israel cost index of past quarters (same method; bar = range); ◆ global or U.S.
+    averages from IRENA and EIA, converted to real 2026 US$ with U.S. CPI. Different measures, shown for context.</p></div>
+<div class="card"><h2>Historical prices</h2><div class="tablewrap" style="max-height:340px"><table id="t_hist"></table></div></div>
+<div class="grid2">
+  <div class="card"><h2>Fixed O&amp;M</h2><div class="chart" id="c_opex"></div><div class="legend" id="lg_opex"></div><p class="small muted" id="opexnote"></p></div>
+  <div class="card"><h2>Base year and assumptions <button class="btn" id="reset" style="float:right;padding:2px 9px">Reset</button></h2>
+    <p class="small muted">Blue values can be changed; charts and tables update at once.</p>
+    <table id="t_base"></table></div>
+</div>
+<div class="card"><h2>Projection table</h2><div class="tablewrap"><table id="t_proj"></table></div></div>
+<div class="card"><h2>Method</h2><p id="method"></p>
+  <p class="small muted">CAPEX(t) = Σ components: base × multiplier × path(t)/path(2026). Real 2026 US$, excluding VAT.</p></div>
+<div class="card"><h2>Israeli observations</h2><div class="tablewrap"><table id="t_obs"></table></div></div>
+<div class="card"><h2>References</h2><ol id="refs" class="small"></ol></div>
+<p class="small muted" id="foot"></p>
+</main>
+<script>
+const D = {"version": "israel_tech_reports_v1", "tech": "Hydro", "label": "Pumped storage hydro", "unit": "US$/kW", "period": "2026Q4", "generated": "2026-12-05", "years": [2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036], "scen": ["Conservative", "Moderate", "Advanced"], "method": "NREL ATB 2024: no change in the Conservative and Moderate scenarios; 0.6% per year reduction in the Advanced scenario. Fixed O&M not yet sourced.", "segments": [{"seg": "pumped", "label": "Pumped storage", "basis": "Global reference", "global": 4593.3, "published": 3765, "dollar_year": 2021, "desc": "Mid-point of ATB 2024 closed-loop class medians ($3,029-4,501/kW, 2021$)", "components": [{"name": "CAPEX", "base": 4593.3, "mult": 1.0, "pct": null, "idx": {"Conservative": [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0], "Moderate": [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0], "Advanced": [1.0, 0.994, 0.988036, 0.982107784, 0.976215137296, 0.970357846472224, 0.9645356993933907, 0.9587484851970303, 0.9529959942858481, 0.947278018320133, 0.9415943502102122]}}], "fom_fixed": 0.0, "extra_opex": null, "has_opex": false}], "obs": [], "refs": [{"text": "NREL (2024). ATB 2024, pumped storage hydropower: closed-loop sites about $3,029-4,501/kW (2021$, class medians); Conservative and Moderate no change; Advanced 0.6%/yr reduction through 2035.", "url": "https://atb.nrel.gov/electricity/2024/pumped_storage_hydropower"}], "files": {"xlsx": "israel_Hydro_cost_report.xlsx", "docx": "israel_Hydro_cost_report.docx"}, "history": {"israel": {}, "global": [], "global_by_seg": {"pumped": []}}};
+const HEX = ["#1f4e79","#2e86c1","#e08e0b","#27ae60"];
+const Y = D.years;
+let SEG = JSON.parse(JSON.stringify(D.segments));
+const S = {scen: 1, hist: true, segs: new Set(SEG.filter(s=>s.basis).map(s=>s.seg))};
+const fmt=(v,d=0)=>v==null||isNaN(v)?"–":v.toLocaleString("en-US",{maximumFractionDigits:d,minimumFractionDigits:d});
+const col = s => HEX[SEG.findIndex(x=>x.seg===s.seg)%4];
+function capex(s,k){const sc=D.scen[k]; return Y.map((t,i)=>s.components.reduce((a,c)=>a+c.base*c.mult*c.idx[sc][i],0));}
+function opex(s,k){const sc=D.scen[k]; return Y.map((t,i)=>s.fom_fixed + s.components.reduce((a,c)=>a+(c.pct?c.pct*c.base*c.mult*c.idx[sc][i]:0),0)
+  + (s.extra_opex? s.extra_opex[sc][i]:0));}
+function niceTicks(a,b,n){const st0=(b-a)/n,m=Math.pow(10,Math.floor(Math.log10(st0))),r=st0/m,st=(r<1.5?1:r<3?2:r<7?5:10)*m,o=[];for(let v=Math.ceil(a/st)*st;v<=b+1e-9;v+=st)o.push(v);return o;}
+const HGREY=["#6c757d","#adb5bd","#495057"];
+function lineChart(id, series, band, ylab, legendId, W=1100, H=380, dec=0, hist=[]){
+  const all=[];series.forEach(s=>all.push(...s.v));band.forEach(b=>all.push(...b.lo,...b.hi));hist.forEach(h=>h.pts.forEach(p=>{all.push(p[1]); if(p[3]!=null)all.push(p[3]);}));
+  const x0=Math.min(Y[0],...hist.flatMap(h=>h.pts.map(p=>Math.floor(p[0])))), x1=Y[Y.length-1];
+  const y1=Math.max(...all,1)*1.08, y0=0, m={l:64,r:20,t:14,b:36}, iw=W-m.l-m.r, ih=H-m.t-m.b;
+  const xs=t=>m.l+iw*(t-x0)/(x1-x0), ys=v=>m.t+ih*(1-(v-y0)/(y1-y0));
+  let g=`<svg viewBox="0 0 ${W} ${H}" font-size="12" font-family="system-ui,sans-serif">`;
+  if(x0<Y[0]) g+=`<rect x="${xs(x0)}" y="${m.t}" width="${xs(Y[0])-xs(x0)}" height="${ih}" fill="#f3f5f8"/><text x="${xs(Y[0])-6}" y="${m.t+14}" text-anchor="end" fill="#8a96a3" font-size="11">history</text><text x="${xs(Y[0])+6}" y="${m.t+14}" fill="#8a96a3" font-size="11">projection</text>`;
+  niceTicks(y0,y1,6).forEach(v=>g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${ys(v)}" y2="${ys(v)}" stroke="#e7ecf1"/><text x="${m.l-8}" y="${ys(v)+4}" text-anchor="end" fill="#5d6b7a">${fmt(v)}</text>`);
+  const step=(W<700||x1-x0>15)?2:1; for(let t=x0;t<=x1;t+=step) g+=`<text x="${xs(t)}" y="${H-m.b+18}" text-anchor="middle" fill="#5d6b7a">${t}</text>`;
+  g+=`<text transform="translate(14,${m.t+ih/2}) rotate(-90)" text-anchor="middle" fill="#5d6b7a">${ylab}</text>`;
+  band.forEach(b=>g+=`<path d="M${Y.map((t,i)=>xs(t)+","+ys(b.hi[i])).join(" L")} L${Y.map((t,i)=>xs(t)+","+ys(b.lo[i])).reverse().join(" L")}Z" fill="${b.col}" opacity=".1"/>`);
+  hist.forEach(h=>{ if(h.israel && h.pts.length>1) g+=`<path d="M${h.pts.map(p=>xs(p[0])+","+ys(p[1])).join(" L")}" fill="none" stroke="${h.col}" stroke-width="1.6"/>`;
+    h.pts.forEach(p=>{ if(p[3]!=null) g+=`<line x1="${xs(p[0])}" x2="${xs(p[0])}" y1="${ys(p[2])}" y2="${ys(p[3])}" stroke="${h.col}" opacity=".35" stroke-width="3"/>`;
+      g+= h.israel?`<circle cx="${xs(p[0])}" cy="${ys(p[1])}" r="3.5" fill="${h.col}"/>`:`<rect x="${xs(p[0])-4}" y="${ys(p[1])-4}" width="8" height="8" fill="#fff" stroke="${h.col}" stroke-width="1.8" transform="rotate(45 ${xs(p[0])} ${ys(p[1])})"/>`;});});
+  series.forEach(s=>g+=`<path d="M${Y.map((t,i)=>xs(t)+","+ys(s.v[i])).join(" L")}" fill="none" stroke="${s.col}" stroke-width="2.6"/>`);
+  g+=`<line id="cross" y1="${m.t}" y2="${m.t+ih}" stroke="#9aa7b4" stroke-dasharray="3 3" style="display:none"/></svg><div class="tip"></div>`;
+  const el=document.getElementById(id); el.innerHTML=g;
+  const svg=el.querySelector("svg"), tip=el.querySelector(".tip"), cross=svg.querySelector("#cross");
+  svg.addEventListener("mousemove",e=>{const r=svg.getBoundingClientRect(),sx=(e.clientX-r.left)*W/r.width;
+    const xv=x0+(sx-m.l)/iw*(x1-x0); if(xv<x0-0.5||xv>x1+0.5)return; const t=Math.round(xv);
+    cross.setAttribute("x1",xs(Math.min(Math.max(xv,x0),x1)));cross.setAttribute("x2",xs(Math.min(Math.max(xv,x0),x1)));cross.style.display="block";
+    let lines=[], hdr=t; if(t>=Y[0]){const i=t-Y[0]; lines=series.map(s=>`<span style="color:${s.col}">■</span> ${s.name}: <b>${fmt(s.v[i],dec)}</b>`);}
+    hist.forEach(h=>{let best=null; h.pts.forEach(p=>{const d=Math.abs(p[0]-xv); if(d<=0.6&&(!best||d<Math.abs(best[0]-xv)))best=p;});
+      if(best && t<Y[0]) hdr=Math.round(best[0]);
+      if(best) lines.push(`<span style="color:${h.col}">${h.israel?"●":"◆"}</span> ${h.name}${best[4]?" "+best[4]:""}: <b>${fmt(best[1],dec)}</b>${best[5]?` <span style="opacity:.7">(${best[5]})</span>`:""}`);});
+    tip.innerHTML=`<b>${hdr}</b><br>`+(lines.join("<br>")||"<span style='opacity:.7'>no data this year</span>");
+    tip.style.display="block"; const box=el.getBoundingClientRect(); let x=e.clientX-box.left+14; if(x+tip.offsetWidth>box.width)x-=tip.offsetWidth+28; tip.style.left=x+"px"; tip.style.top=(e.clientY-box.top+10)+"px";});
+  svg.addEventListener("mouseleave",()=>{tip.style.display="none";cross.style.display="none";});
+  document.getElementById(legendId).innerHTML=series.map(s=>`<span><i style="background:${s.col}"></i>${s.name}</span>`).join("")+(band.length?`<span><i style="background:#9aa7b4;height:10px;opacity:.4"></i>Advanced–Conservative</span>`:"")
+    + hist.map(h=>`<span><b style="color:${h.col}">${h.israel?"●":"◆"}</b> ${h.name}</span>`).join("");
+}
+function histSeries(){
+  if(!S.hist) return [];
+  const H=D.history||{}, out=[], seen=new Set(); let gi=0;
+  (H.global||[]).forEach(g=>{seen.add(g.name); out.push({name:g.name,col:HGREY[gi++%3],israel:false,pts:g.points.map(p=>[p[0],p[3],null,null,"",p[1].toLocaleString()+" "+(g.dollar==="nominal"?"nominal $":g.dollar+" $")])});});
+  on().forEach(s=>{const rows=(H.israel||{})[s.seg]; if(rows&&rows.length) out.push({name:"Israel index, "+s.label,col:col(s),israel:true,pts:rows.map(p=>[p[0],p[1],p[2],p[3],p[4],"n="+p[5]])});
+    ((H.global_by_seg||{})[s.seg]||[]).forEach(g=>{if(seen.has(g.name))return; seen.add(g.name);
+      out.push({name:g.name,col:HGREY[gi++%3],israel:false,pts:g.points.map(p=>[p[0],p[3],null,null,"",p[1].toLocaleString()+" "+(g.dollar==="nominal"?"nominal $":g.dollar+" $")])});});});
+  return out;
+}
+function renderHist(){
+  const H=D.history||{}; let h=`<tr><th>Series</th><th>Year / quarter</th><th class="n">As published</th><th>Dollars</th><th class="n">${D.unit} (2026)</th><th>Source</th></tr>`, n=0, seen=new Set();
+  const grow=g=>g.points.forEach(p=>{n++; h+=`<tr><td>${g.name}</td><td>${p[0]}</td><td class="n">${fmt(p[1])}</td><td>${g.dollar==="nominal"?"nominal":g.dollar+" US$"}</td><td class="n"><b>${fmt(p[3])}</b></td><td class="small"><a class="src" href="${g.ref_url||"#"}" target="_blank">${g.ref}</a></td></tr>`;});
+  (H.global||[]).forEach(g=>{seen.add(g.name); grow(g);});
+  SEG.forEach(s=>{((H.israel||{})[s.seg]||[]).forEach(p=>{n++; h+=`<tr><td>Israel index, ${s.label}</td><td>${p[4]}</td><td class="n">${fmt(p[1])}</td><td>2026 US$</td><td class="n"><b>${fmt(p[1])}</b></td><td class="small">This database (n=${p[5]})</td></tr>`;});
+    ((H.global_by_seg||{})[s.seg]||[]).forEach(g=>{if(seen.has(g.name))return; seen.add(g.name); g.points.forEach(p=>{n++; h+=`<tr><td>${g.name}</td><td>${p[0]}</td><td class="n">${fmt(p[1])}</td><td>${g.dollar==="nominal"?"nominal":g.dollar+" US$"}</td><td class="n"><b>${fmt(p[3])}</b></td><td class="small"><a class="src" href="${g.ref_url||"#"}" target="_blank">${g.ref}</a></td></tr>`;});});});
+  document.getElementById("t_hist").innerHTML = n ? h : `<tr><td class="muted">No historical series for this technology yet.</td></tr>`;
+}
+const on = () => SEG.filter(s=>s.basis && S.segs.has(s.seg));
+function render(){
+  document.getElementById("kpis").innerHTML=on().map(s=>{const c=capex(s,S.scen);return `<div class="kpi" style="border-top:3px solid ${col(s)}"><div class="t">${s.label}</div>
+   <div class="v">${fmt(c[0])} <span class="small muted">→ ${fmt(c[c.length-1])}</span></div><div class="d">${D.unit} · ${Y[0]} → ${Y[Y.length-1]} (${fmt((c[c.length-1]/c[0]-1)*100)}%) ·
+   <span class="badge ${s.basis==="Israel"?"israel":"global"}">${s.basis==="Israel"?"Israel":"Global reference"}</span></div></div>`;}).join("")||'<p class="muted">Not enough data yet.</p>';
+  lineChart("c_capex", on().map(s=>({name:s.label,v:capex(s,S.scen),col:col(s)})), on().map(s=>({lo:capex(s,2),hi:capex(s,0),col:col(s)})), "CAPEX, "+D.unit, "lg_capex", 1100, 380, 0, histSeries());
+  const ops=on().filter(s=>s.has_opex);
+  if(ops.length){lineChart("c_opex", ops.map(s=>({name:s.label,v:opex(s,S.scen),col:col(s)})), ops.map(s=>({lo:opex(s,2),hi:opex(s,0),col:col(s)})), D.unit+" per year","lg_opex",560,320,1);
+    document.getElementById("opexnote").textContent="";}
+  else {document.getElementById("c_opex").innerHTML=""; document.getElementById("lg_opex").innerHTML=""; document.getElementById("opexnote").textContent="Fixed O&M is not yet sourced for this technology.";}
+  const show=[2026,2028,2030,2032,2034,2036];
+  let h=`<tr><th>Segment</th><th>Scenario</th>${show.map(t=>`<th class="n">${t}</th>`).join("")}<th class="n">Change</th></tr>`;
+  on().forEach(s=>[0,1,2].forEach(k=>{const c=capex(s,k);h+=`<tr${k===S.scen?' style="background:#fff8e1"':""}><td>${k===0?s.label:""}</td><td>${D.scen[k]}</td>${show.map(t=>`<td class="n">${fmt(c[Y.indexOf(t)])}</td>`).join("")}<td class="n">${fmt((c[c.length-1]/c[0]-1)*100)}%</td></tr>`;}));
+  document.getElementById("t_proj").innerHTML=h;
+}
+function renderBase(){
+  let h=`<tr><th>Segment</th><th>Component</th><th class="n">Base 2026</th><th class="n">Multiplier</th><th>Basis</th></tr>`;
+  SEG.forEach((s,i)=>{ if(!s.basis){h+=`<tr><td>${s.label}</td><td colspan="4" class="muted">not enough data yet</td></tr>`;return;}
+    s.components.forEach((c,j)=>{h+=`<tr><td>${j===0?s.label:""}</td><td>${c.name}</td><td class="n"><input type="number" data-s="${i}" data-c="${j}" data-k="base" value="${c.base.toFixed(1)}"></td>
+      <td class="n">${s.components.length>1&&c.mult!==1?`<input type="number" step="0.1" data-s="${i}" data-c="${j}" data-k="mult" value="${c.mult.toFixed(2)}">`:"1"}</td><td>${j===0?`<span class="badge ${s.basis==="Israel"?"israel":"global"}">${s.basis}</span>`:""}</td></tr>`;});
+    if(s.basis!=="Israel"&&s.published) h+=`<tr><td></td><td colspan="4" class="small muted">${s.desc}: ${fmt(s.published)} (${s.dollar_year}$) → ${fmt(s.global)} in 2026 US$</td></tr>`;});
+  document.getElementById("t_base").innerHTML=h;
+  document.querySelectorAll("#t_base input").forEach(inp=>inp.onchange=()=>{SEG[+inp.dataset.s].components[+inp.dataset.c][inp.dataset.k]=+inp.value; render();});
+}
+document.getElementById("title").textContent=`${D.label} in Israel: cost index and outlook ${Y[0]}–${Y[Y.length-1]}`;
+document.title=D.label+" · Gridscope Analytics";
+document.getElementById("subtitle").textContent=`Base year ${D.period}; real 2026 US$, excluding VAT; ${D.unit}. Updated ${D.generated}.`;
+if(SEG.some(s=>s.basis==="Global reference")){const n=document.getElementById("globalnote"); n.style.display="block";
+  n.innerHTML="<b>Global reference, not Israel.</b> There are not yet enough Israeli cost observations for "+SEG.filter(s=>s.basis==="Global reference").map(s=>s.label).join(", ")+"; the base year uses the published reference converted to 2026 US$. The report switches to the Israeli index automatically once our cost agent finds Israeli observations.";}
+document.getElementById("method").textContent=D.method;
+document.getElementById("dlx").href=D.files.xlsx; document.getElementById("dlw").href=D.files.docx;
+document.getElementById("segs").innerHTML=SEG.filter(s=>s.basis).map(s=>`<span class="chip" data-s="${s.seg}">${s.label}</span>`).join("");
+const chips=()=>document.querySelectorAll("#segs .chip").forEach(c=>{const s=SEG.find(x=>x.seg===c.dataset.s),o=S.segs.has(c.dataset.s);c.classList.toggle("on",o);c.style.background=o?col(s):"#fff";});
+document.querySelectorAll("#segs .chip").forEach(c=>c.onclick=()=>{S.segs.has(c.dataset.s)?S.segs.delete(c.dataset.s):S.segs.add(c.dataset.s); if(!S.segs.size)S.segs.add(c.dataset.s); chips(); render();}); chips();
+const sc=document.getElementById("scen"); sc.innerHTML=D.scen.map((n,i)=>`<button data-v="${i}">${n}</button>`).join("");
+const upd=()=>sc.querySelectorAll("button").forEach(b=>b.classList.toggle("on",+b.dataset.v===S.scen));
+sc.querySelectorAll("button").forEach(b=>b.onclick=()=>{S.scen=+b.dataset.v;upd();render();}); upd();
+document.getElementById("reset").onclick=()=>{SEG=JSON.parse(JSON.stringify(D.segments)); renderBase(); render();};
+document.getElementById("t_obs").innerHTML=D.obs.length?`<tr><th>Segment</th><th>Company</th><th>Project</th><th>Month</th><th class="n">MW</th><th>Cost</th><th class="n">${D.unit}</th><th>Source</th></tr>`+
+  D.obs.map(o=>`<tr><td>${o.seg}</td><td>${o.company||"–"}</td><td>${o.project||""}</td><td>${o.month}</td><td class="n">${o.cap||""}</td><td>${o.printed}</td><td class="n"><b>${fmt(o.usd)}</b></td><td class="small"><a class="src" href="${o.url}" target="_blank" title="${(o.quote||"").replace(/"/g,"&quot;")}">${o.source||"link"}</a></td></tr>`).join("")
+  :`<tr><td class="muted">No Israeli observations yet. The cost agent reads company filings and news every quarter for this technology.</td></tr>`;
+document.getElementById("refs").innerHTML=D.refs.map(r=>`<li>${r.text}${r.url?` <a class="src" href="${r.url}" target="_blank">link</a>`:""}</li>`).join("");
+document.getElementById("foot").textContent=`${D.version} · generated ${D.generated} from the project database.`;
+document.querySelectorAll("#histt button").forEach(b=>b.onclick=()=>{S.hist=b.dataset.v==="1";
+  document.querySelectorAll("#histt button").forEach(x=>x.classList.toggle("on",x===b)); render();});
+renderHist(); renderBase(); render();
+</script>
+</body>
+</html>

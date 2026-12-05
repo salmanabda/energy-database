@@ -1,0 +1,137 @@
+{
+ "tech": "PV",
+ "label": "Solar PV",
+ "unit": "US$/kWac",
+ "period": "2026Q4",
+ "base_year": 2026,
+ "end": 2036,
+ "xlsx": "israel_PV_cost_report.xlsx",
+ "docx": "israel_PV_cost_report.docx",
+ "segments": [
+  {
+   "segment": "residential_lv",
+   "label": "Residential rooftop, low voltage",
+   "index": 1853,
+   "lo": 1455,
+   "hi": 2286,
+   "dc": 1470,
+   "ilr": 1.26,
+   "n": 2,
+   "confidence": "low",
+   "proj": {
+    "Conservative": {
+     "2030": 1759,
+     "2036": 1670
+    },
+    "Moderate": {
+     "2030": 1646,
+     "2036": 1443
+    },
+    "Advanced": {
+     "2030": 1507,
+     "2036": 1216
+    }
+   }
+  },
+  {
+   "segment": "commercial_rooftop",
+   "label": "Commercial / industrial rooftop (MV)",
+   "index": 1041,
+   "lo": 907,
+   "hi": 1451,
+   "dc": 832,
+   "ilr": 1.25,
+   "n": 5,
+   "confidence": "good",
+   "proj": {
+    "Conservative": {
+     "2030": 984,
+     "2036": 932
+    },
+    "Moderate": {
+     "2030": 920,
+     "2036": 803
+    },
+    "Advanced": {
+     "2030": 840,
+     "2036": 674
+    }
+   }
+  },
+  {
+   "segment": "mv_ground",
+   "label": "Medium voltage utility, up to 16 MW",
+   "index": 1161,
+   "lo": 480,
+   "hi": 1643,
+   "dc": 928,
+   "ilr": 1.25,
+   "n": 11,
+   "confidence": "medium",
+   "proj": {
+    "Conservative": {
+     "2030": 1099,
+     "2036": 1040
+    },
+    "Moderate": {
+     "2030": 1026,
+     "2036": 897
+    },
+    "Advanced": {
+     "2030": 938,
+     "2036": 753
+    }
+   }
+  },
+  {
+   "segment": "mv_agro",
+   "label": "Medium voltage, agrivoltaic",
+   "index": 1869,
+   "lo": 1869,
+   "hi": 2063,
+   "dc": 1496,
+   "ilr": 1.25,
+   "n": 2,
+   "confidence": "low",
+   "proj": {
+    "Conservative": {
+     "2030": 1775,
+     "2036": 1684
+    },
+    "Moderate": {
+     "2030": 1659,
+     "2036": 1453
+    },
+    "Advanced": {
+     "2030": 1519,
+     "2036": 1225
+    }
+   }
+  },
+  {
+   "segment": "hv_utility",
+   "label": "High voltage utility, over 16 MW",
+   "index": 1081,
+   "lo": 550,
+   "hi": 1876,
+   "dc": 832,
+   "ilr": 1.3,
+   "n": 9,
+   "confidence": "medium",
+   "proj": {
+    "Conservative": {
+     "2030": 1022,
+     "2036": 967
+    },
+    "Moderate": {
+     "2030": 955,
+     "2036": 833
+    },
+    "Advanced": {
+     "2030": 873,
+     "2036": 699
+    }
+   }
+  }
+ ]
+}

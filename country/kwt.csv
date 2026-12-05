@@ -1,0 +1,12 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11891,Umm Gudair,Solar PV,10.0,"MW, basis not stated",,,,,28.89,47.71,gppd
+26723,Sidrah 500 solar farm,Solar PV,10.0,"MW, basis not stated",,,,,28.825007,47.760532,osm
+26724,Shagaya Photovoltaic,Solar PV,10.0,"MW, basis not stated",,,,,29.205473,47.052349,osm
+139996,Az Zour North,Gas,1100.0,"MW, basis not stated",,,,,28.7135,48.3806,gppd
+139997,Az Zour South CCGT,Gas,5805.0,"MW, basis not stated",,,,,28.7072,48.3742,gppd
+139998,Doha East,Gas,1158.0,"MW, basis not stated",,,,,29.3682,47.7963,gppd
+139999,Doha West,Gas,2543.0,"MW, basis not stated",,2008.0,,,29.3678,47.7865,gppd
+140000,Sabiya,Gas,5366.5,"MW, basis not stated",,,,,29.567,48.171,gppd
+140001,Shuiba North,Gas,875.0,"MW, basis not stated",,,,,29.0359,48.1536,gppd
+140002,Shuiba SPSS,Gas,720.0,"MW, basis not stated",,,,,29.0359,48.1536,gppd
+140003,Shuwaikh,Gas,252.0,"MW, basis not stated",,2007.0,,,29.0769,48.0839,gppd

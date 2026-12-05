@@ -1,0 +1,164 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Jordan: power, data centres and energy infrastructure · Gridscope Analytics</title>
+<meta name="description" content="Power plants, data centres, electricity mix and oil and gas infrastructure of Jordan, from open sources.">
+<link rel="icon" href="data:image/svg+xml,<svg viewBox='0 0 40 40' width='30' height='30' aria-hidden='true'><rect width='40' height='40' rx='4' fill='%230e2240'/><path d='M14 6v28M26 6v28M6 14h28M6 26h28' stroke='%23ffffff' stroke-opacity='.28' stroke-width='1.4'/><rect x='26' y='14' width='8' height='12' fill='%232b8fd6'/><rect x='14' y='26' width='12' height='8' fill='%23ffffff' fill-opacity='.85'/></svg>">
+<style>@import url("https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap");
+.gs-top{background:#0e2240;color:#c9d6e6;font:12.5px/1 "Public Sans",system-ui,sans-serif;padding:8px 24px;display:flex;gap:18px;
+  justify-content:space-between;flex-wrap:wrap}
+.gs-top a{color:#fff;text-decoration:none}.gs-top a:hover{text-decoration:underline}
+.gs-head{background:#fff;color:#0e2240;display:flex;align-items:center;gap:22px;padding:0 24px;min-height:64px;flex-wrap:wrap;
+  font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;position:relative;z-index:1000;border-bottom:1px solid #d9e1ea}
+.gs-brand{display:flex;align-items:center;gap:11px;color:#0e2240;text-decoration:none;font:600 19px/1 "Source Serif 4",Georgia,serif}
+.gs-brand b{font:400 13px/1 "Public Sans",system-ui,sans-serif;color:#5b6b80;margin-left:2px}
+.gs-nav{display:flex;flex-wrap:wrap;gap:0;margin-left:auto;align-self:stretch}
+.gs-nav a{color:#0e2240;text-decoration:none;padding:0 11px;font-size:14px;font-weight:500;display:flex;align-items:center;
+  border-bottom:2px solid transparent;margin-bottom:-1px}
+.gs-nav a:hover{color:#1450a3}
+.gs-nav a.on{color:#1450a3;border-bottom-color:#1450a3}
+.gs-nav a:focus-visible,.gs-brand:focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+.gs-menu{display:none;margin-left:auto;background:none;border:1px solid #d9e1ea;color:#0e2240;border-radius:4px;
+  padding:4px 10px;font-size:18px;cursor:pointer}
+.gs-dd{position:relative;display:flex;align-items:stretch}
+.gs-dd>button{background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;color:#0e2240;font:500 14px "Public Sans",system-ui,sans-serif;
+  padding:0 11px;cursor:pointer;display:flex;align-items:center;gap:4px}
+.gs-dd>button:after{content:"";border:4px solid transparent;border-top-color:currentColor;margin-top:4px}
+.gs-dd.on>button{color:#1450a3;border-bottom-color:#1450a3}.gs-dd>button:hover{color:#1450a3}
+.gs-dd>button:focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+.gs-sub{display:none;position:absolute;top:100%;left:0;min-width:230px;background:#fff;border:1px solid #d9e1ea;border-radius:0 0 6px 6px;
+  box-shadow:0 8px 20px rgba(14,34,64,.12);padding:6px 0;z-index:1001}
+.gs-dd:hover .gs-sub,.gs-dd:focus-within .gs-sub{display:block}
+.gs-sub a{display:block;padding:8px 16px;border:0;margin:0;font-weight:400}.gs-sub a.on{color:#1450a3;font-weight:600;border:0}
+.gs-sub a small{display:block;color:#5b6b80;font-size:12px}
+@media(max-width:1020px){.gs-menu{display:block}.gs-nav{display:none;width:100%;padding-bottom:10px;flex-direction:column}
+  .gs-nav.open{display:flex}.gs-nav a{padding:9px 4px;border-bottom:0}
+  .gs-dd{flex-direction:column;align-items:stretch}.gs-dd>button{padding:9px 4px;border:0;justify-content:flex-start}
+  .gs-sub{display:block;position:static;box-shadow:none;border:0;padding:0 0 4px 14px;min-width:0}.gs-sub a{padding:7px 4px}}
+.gs-foot{background:#0e2240;color:#a9bbd0;font:13.5px/1.7 "Public Sans",system-ui,sans-serif;padding:40px 24px 30px;margin-top:64px}
+.gs-foot a{color:#e3ebf5;text-decoration:none}.gs-foot a:hover{text-decoration:underline}
+.gs-foot .in{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:24px 40px}
+.gs-foot h4{color:#fff;font:600 14px/1.3 "Public Sans",sans-serif;margin:0 0 8px}
+.gs-foot .nm{color:#fff;font:600 18px/1.3 "Source Serif 4",Georgia,serif;margin-bottom:6px}
+.gs-foot .legal{max-width:1200px;margin:28px auto 0;padding-top:16px;border-top:1px solid rgba(255,255,255,.12);font-size:12.5px}
+@media(max-width:760px){.gs-foot .in{grid-template-columns:1fr 1fr}.gs-top span+span{display:none}}
+
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 "Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color:#0e2240;background:#fff}
+main{max-width:1200px;margin:0 auto;padding:36px 24px}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;color:#0e2240}
+h1{font-size:38px;line-height:1.15;margin:4px 0 12px;letter-spacing:-.01em}
+h2{font-size:26px;line-height:1.25;margin:52px 0 12px;padding-top:22px;border-top:1px solid #d9e1ea}
+main>h2:first-child,main>h1+h2{border-top:0;padding-top:0}
+h3{font-size:17px;font-weight:600;margin:18px 0 6px;color:#0e2240}
+a{color:#1450a3}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+.lead{font-size:18.5px;line-height:1.55;color:#33465f;max-width:720px}
+.muted{color:#5b6b80}.small{font-size:13.5px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:0;border-top:2px solid #0e2240}
+.card{background:#fff;padding:20px 24px 22px 0;border-bottom:1px solid #d9e1ea}
+.card+.card{padding-left:24px;border-left:1px solid #d9e1ea}
+.card h3{margin-top:0;font-family:"Source Serif 4",Georgia,serif;font-size:20px}
+.card p{color:#33465f;margin:0}
+.btn{display:inline-block;padding:11px 20px;border-radius:3px;font-weight:600;text-decoration:none;border:1px solid #1450a3;
+  color:#1450a3;background:#fff;font-size:15px;cursor:pointer;line-height:1.2}
+.btn:hover{background:#eaf1fb}
+.btn.primary,.btn.amber{background:#1450a3;color:#fff;border-color:#1450a3}.btn.primary:hover,.btn.amber:hover{background:#0e3d80}
+.more{font-weight:600;text-decoration:none}.more:hover{text-decoration:underline}
+/* home */
+.hero{background:#fff;border-bottom:1px solid #d9e1ea}
+.hero .in{max-width:1200px;margin:0 auto;padding:56px 24px 52px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:56px;align-items:start}
+.hero h1{font-size:50px;line-height:1.08;max-width:560px;margin:0 0 18px}
+.hero p{color:#33465f;font-size:18.5px;max-width:540px;margin:0 0 26px}
+.hero .acts{display:flex;flex-wrap:wrap;gap:10px}
+.cover{margin-top:34px;display:grid;grid-template-columns:repeat(4,auto);justify-content:start;gap:4px 28px;font-size:13px;color:#5b6b80}
+.cover b{display:block;font:600 24px/1.2 "Source Serif 4",Georgia,serif;color:#0e2240;font-variant-numeric:lining-nums tabular-nums}
+.board{border-top:3px solid #1450a3;background:#fff}
+.board .bh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 0 10px;border-bottom:1px solid #0e2240}
+.board .bh h2{margin:0;padding:0;border:0;font-size:21px}
+.board .bh span{font-size:13px;color:#5b6b80}
+.board table{width:100%;border-collapse:collapse;font-size:14px}
+.board th{text-align:left;font-weight:500;font-size:12.5px;color:#5b6b80;padding:9px 8px 7px 0;border-bottom:1px solid #d9e1ea}
+.board th.n,.board td.n{text-align:right;font-variant-numeric:tabular-nums}
+.board td{padding:9px 8px 9px 0;border-bottom:1px solid #eef2f7;vertical-align:baseline}
+.board tr:hover td{background:#f3f6fa}
+.board td a{color:#0e2240;text-decoration:none;font-weight:600}.board td a:hover{color:#1450a3;text-decoration:underline}
+.board td .sg{display:block;font-size:12.5px;color:#5b6b80;font-weight:400}
+.board td.v{font:600 17px/1.2 "Source Serif 4",Georgia,serif}
+.board .gl{font-size:11.5px;color:#5b6b80;border:1px solid #d9e1ea;border-radius:2px;padding:0 5px;margin-left:6px;white-space:nowrap}
+.board .ft{font-size:12.5px;color:#5b6b80;padding-top:10px}
+.band{background:#f3f6fa;border-top:1px solid #d9e1ea;border-bottom:1px solid #d9e1ea}
+.band main{padding-top:8px;padding-bottom:44px}
+@media(max-width:960px){.hero .in{grid-template-columns:1fr;gap:36px}.hero h1{font-size:38px}.cover{grid-template-columns:repeat(2,auto)}}
+.tile{background:#fff;border:1px solid #d9e1ea;border-radius:3px;padding:14px 16px;text-decoration:none;color:#0e2240;display:block}
+.tile .t{font-size:13px;color:#5b6b80}.tile .v{font:600 26px/1.2 "Source Serif 4",Georgia,serif;color:#0e2240}.tile .d{font-size:13px;color:#5b6b80}
+.tile:hover{border-color:#1450a3}
+.news{display:grid;grid-template-columns:repeat(auto-fill,minmax(262px,1fr));gap:28px 24px}
+.nc{background:transparent;text-decoration:none;color:#0e2240;display:flex;flex-direction:column}
+.nc:hover .tt{color:#1450a3;text-decoration:underline}
+.nc .im{height:156px;background:#eaf1fb center/cover no-repeat;position:relative;border-radius:2px;overflow:hidden}
+.nc .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.nc .im img.art{z-index:0}.nc .im img:not(.art){z-index:1}
+.nc .src{font-style:italic}
+.nc .im .ph{position:absolute;inset:0;display:flex;align-items:flex-end;padding:12px;color:#fff;font:600 16px/1.2 "Source Serif 4",Georgia,serif}
+.nc .bd{padding:12px 0 0;display:flex;flex-direction:column;gap:6px;flex:1}
+.nc .tt{font:600 17px/1.32 "Source Serif 4",Georgia,serif}
+.nc .mt{font-size:12.5px;color:#5b6b80;margin-top:auto}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:0;color:#1450a3 !important;background:none !important;margin-right:10px}
+.tabs+h2{border-top:0;padding-top:0;margin-top:30px}
+.kinds{display:inline-flex;border:1px solid #1450a3;border-radius:3px;overflow:hidden;margin:6px 0 10px}
+.kinds button{border:0;background:#fff;color:#1450a3;font:600 15px/1 "Public Sans",sans-serif;padding:11px 20px;cursor:pointer}
+.kinds button+button{border-left:1px solid #1450a3}
+.kinds button.on{background:#1450a3;color:#fff}
+.kinds button span{font-weight:400;opacity:.75;margin-left:4px}
+.tabs{display:flex;flex-wrap:wrap;gap:0;margin:8px 0 22px;border-bottom:1px solid #d9e1ea}
+.tabs button{border:0;border-bottom:2px solid transparent;background:none;padding:9px 14px;cursor:pointer;font:inherit;font-size:14.5px;color:#33465f;margin-bottom:-1px}
+.tabs button:hover{color:#1450a3}
+.tabs button.on{color:#1450a3;border-bottom-color:#1450a3;font-weight:600}
+.list{background:#fff;border-top:2px solid #0e2240}
+.list a{display:flex;gap:12px;padding:12px 2px;border-bottom:1px solid #d9e1ea;text-decoration:none;color:#0e2240}
+.list a:hover{background:#f3f6fa}
+.list .src{color:#5b6b80;font-size:13px;white-space:nowrap;margin-left:auto}
+form.contact{display:grid;gap:14px;max-width:620px}
+form.contact input,form.contact textarea,form.contact select{font:inherit;padding:10px 12px;border:1px solid #b9c6d6;border-radius:3px;width:100%}
+form.contact label{font-size:14px;font-weight:600}
+.eq{font-family:ui-monospace,Consolas,monospace;font-size:13.5px;background:#f3f6fa;border-left:3px solid #1450a3;padding:12px 16px;overflow-x:auto;white-space:pre}
+.steps{counter-reset:s;display:grid;gap:0;border-top:2px solid #0e2240}
+.steps .card{position:relative;padding-left:58px !important;border-left:0 !important}
+.steps .card:before{counter-increment:s;content:counter(s);position:absolute;left:4px;top:18px;width:32px;height:32px;
+  border:1px solid #1450a3;color:#1450a3;display:flex;align-items:center;justify-content:center;font:600 16px "Source Serif 4",Georgia,serif}
+.pagehead{background:#f3f6fa;border-bottom:1px solid #d9e1ea}
+@media (prefers-reduced-motion:reduce){*{transition:none !important;animation:none !important}}
+</style></head><body>
+<div class="gs-top"><span>Free and open energy data, sourced value by value</span><span><a href="../news.html">News</a> &nbsp; <a href="../contact.html">Contact</a></span></div><header class="gs-head"><a class="gs-brand" href="../index.html"><svg class="gs-logo" viewBox="0 0 40 40" width="30" height="30" aria-hidden="true"><rect width="40" height="40" rx="4" fill="#0e2240"/><path d="M14 6v28M26 6v28M6 14h28M6 26h28" stroke="#ffffff" stroke-opacity=".28" stroke-width="1.4"/><rect x="26" y="14" width="8" height="12" fill="#2b8fd6"/><rect x="14" y="26" width="12" height="8" fill="#ffffff" fill-opacity=".85"/></svg><span>Gridscope<b>Analytics</b></span></a><button class="gs-menu" aria-label="Menu" aria-expanded="false" onclick="var n=this.nextElementSibling;n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button><nav class="gs-nav" aria-label="Main"><a href="../index.html">Home</a><div class="gs-dd on"><button type="button" aria-haspopup="true">Maps</button><div class="gs-sub"><a href="../map.html">Power plants<small>Every plant on one map, with sources</small></a><a href="../datacenters.html">Data centers<small>Data-centre sites worldwide</small></a><a href="../tables.html">Tables and downloads<small>The same records as tables and CSV</small></a><a href="../countries.html" class=on>Country profiles<small>Plants, data centers, grid and oil and gas by country</small></a></div></div><div class="gs-dd"><button type="button" aria-haspopup="true">Research</button><div class="gs-sub"><a href="../research/index.html">Lab studies<small>Pre-registered, verified studies</small></a><a href="../reports-library.html">Reports<small>Technology and grid reviews</small></a><a href="../reports.html">Cost intelligence<small>Cost index and projections</small></a><a href="../methodology.html">Methodology<small>How every value is checked</small></a></div></div><a href="../news.html">News</a><a href="../tools.html">Tools</a><div class="gs-dd"><button type="button" aria-haspopup="true">Company</button><div class="gs-sub"><a href="../services.html">Services</a><a href="../about.html">About</a><a href="../contact.html">Contact</a></div></div></nav></header>
+<style>
+.cp{max-width:1100px;margin:0 auto;padding:26px 24px 44px;color:#0e2240}
+.cp h1{margin:0 0 6px}.cp h2{font:600 22px/1.25 "Source Serif 4",Georgia,serif;margin:34px 0 8px;padding:0;border:0}
+.cp .crumb{font-size:14px;color:#5a6b80;margin:0 0 8px}.cp .crumb a{color:#1450a3}
+.cp .lead{max-width:820px;color:#33465f;font-size:16.5px;line-height:1.55;margin:0 0 18px}
+.cp-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:0 0 6px}
+.cp-kpi{border:1px solid #d9e1ea;border-radius:4px;padding:12px 14px;background:#fff}
+.cp-kpi b{display:block;font:600 25px/1.15 "Source Serif 4",Georgia,serif;font-variant-numeric:tabular-nums}
+.cp-kpi span{font-size:13.5px;color:#5a6b80}.cp-kpi small{display:block;font-size:12px;color:#7a8799;margin-top:2px}
+.cp table{border-collapse:collapse;width:100%;font-size:14px}
+.cp th,.cp td{border-bottom:1px solid #d9e1ea;padding:7px 10px 7px 0;text-align:left;vertical-align:top}
+.cp td.n,.cp th.n{text-align:right;font-variant-numeric:tabular-nums;padding-right:12px}
+.cp .src{font-size:13px;color:#5a6b80;margin:6px 0 0;line-height:1.5}
+.cp .mix{display:flex;height:26px;border-radius:3px;overflow:hidden;margin:8px 0 6px;background:#eef2f7}
+.cp .mix i{display:block;height:100%}
+.cp .leg{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13.5px}.cp .leg i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.cp .two{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px}
+.cp .card{border:1px solid #d9e1ea;border-radius:4px;padding:14px 16px;background:#f7f9fc;font-size:14.5px;line-height:1.5}
+.cp .card p{margin:0 0 7px}.cp .card p:last-child{margin:0}
+.cp ul.links{padding-left:20px;line-height:1.7}
+.cp .scroll{overflow-x:auto}
+.cp input[type=search]{padding:8px 10px;border:1px solid #b9c6d6;border-radius:3px;font:inherit;font-size:14.5px;min-width:260px;margin:0 0 12px}
+.cp a{color:#1450a3}.cp :focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+@media(max-width:860px){.cp .two{grid-template-columns:1fr}}
+</style><main class="cp"><p class="crumb"><a href="../countries.html">Countries</a> / Jordan</p><h1>Jordan</h1>
+<p class="lead">Power plants, data centres, electricity and oil and gas infrastructure of Jordan, from open sources. Every figure comes from the database or from the dataset named beside it. Coverage differs between countries, so read the completeness note before comparing.</p>
+<div class="cp-kpis"><div class="cp-kpi"><b>40</b><span>sites in the database</span><small>81 smaller plants also known</small></div><div class="cp-kpi"><b>5,226 MW</b><span>power-plant capacity listed</span><small>all types and statuses, as the sources state it</small></div><div class="cp-kpi"><b>1,090 MW</b><span>solar PV capacity listed</span></div><div class="cp-kpi"><b>23.5%</b><span>of electricity from solar, 2024</span><small>Ember</small></div><div class="cp-kpi"><b>490</b><span>gCO2 per kWh, 2024</span><small>Ember</small></div></div>
+<h2>Power plants by type</h2><div class="two"><div><div class="scroll"><table><thead><tr><th>Type</th><th class="n">Sites</th><th class="n">Capacity listed (MW)</th><th class="n">Of which stated as operating (MW)</th></tr></thead><tbody><tr><th scope="row">Gas</th><td class="n">7</td><td class="n">3,754</td><td class="n">–</td></tr><tr><th scope="row">Solar PV</th><td class="n">32</td><td class="n">1,090</td><td class="n">–</td></tr><tr><th scope="row">Oil</th><td class="n">1</td><td class="n">382</td><td class="n">–</td></tr></tbody></table></div></div><div><div class="card"><p><strong>How complete is the record?</strong> Capacity is stated for 40 of 40 sites and status for 0. Site status: Not stated: 40.</p><p>Records come from 2 sources; a site known to several sources is counted once.</p></div></div></div>
+<h2>Largest solar plants</h2><div class="scroll"><table><thead><tr><th>Plant</th><th class="n">MW</th><th>Basis</th><th>Status</th></tr></thead><tbody><tr><td><a href="https://www.openstreetmap.org/way/900996162" rel="noopener">Baynouna Solar Power Plant</a></td><td class="n">200.0</td><td>MW, basis not stated</td><td>not stated</td></tr><tr><td><a href="https://www.openstreetmap.org/way/375713976" rel="noopener">Shams Ma&#x27;an Solar Power Plant</a></td><td class="n">160.0</td><td>MW, basis not stated</td><td>not stated</td></tr><tr><td><a href="https://www.openstreetmap.org/way/851307963" rel="noopener">Quweira Solar Power Plant</a></td><td class="n">103.0</td><td>MW, basis not stated</td><td>not stated</td></tr><tr><td><a href="https://www.wiki-solar.org" rel="noopener">MaSP} Shams</a></td><td class="n">52.5</td><td>MW, basis not stated</td><td>not stated</td></tr><tr><td><a href="https://www.openstreetmap.org/way/896489361" rel="noopener">AM Solar</a></td><td class="n">52.0</td><td>MW, basis not stated</td><td>not stated</td></tr><tr><td><a href="https://www.openstreetmap.org/way/900996147" rel="noopener">Al Ambaratouria</a></td><td class="n">51.0</td><td>MW, basis not stated</td><td>not stated</td></tr><tr><td><a href="https://www.openstreetmap.org/way/981276789" rel="noopener">Safawi Solar Plant</a></td><td class="n">51.0</td><td>MW, basis not stated</td><td>not stated</td></tr><tr><td><a href="https://www.openstreetmap.org/way/900996148" rel="noopener">Mafraq I</a></td><td class="n">50.0</td><td>MW, basis not stated</td><td>not stated</td></tr></tbody></table></div><p class="src">Capacity as the first source that states it gives it: DC, AC or without a stated basis. The full list is in <a href="../tables.html">the tables</a>.</p><h2>Electricity: generation mix in 2024</h2><div class="mix" role="img" aria-label="Generation mix"><i style="width:56.86%;background:#9aa0a6" title="Gas 56.9%"></i><i style="width:12.79%;background:#b8aca6" title="Other fossil 12.8%"></i><i style="width:0.08%;background:#22b8cf" title="Hydro 0.1%"></i><i style="width:6.78%;background:#1971c2" title="Wind 6.8%"></i><i style="width:23.49%;background:#f2b600" title="Solar 23.5%"></i></div><div class="leg"><span><i style="background:#9aa0a6"></i>Gas 56.9%</span><span><i style="background:#b8aca6"></i>Other fossil 12.8%</span><span><i style="background:#22b8cf"></i>Hydro 0.1%</span><span><i style="background:#1971c2"></i>Wind 6.8%</span><span><i style="background:#f2b600"></i>Solar 23.5%</span></div><p>Demand 25.9 TWh, 2,238 kWh per person, 490 gCO2 per kWh.</p><svg viewBox="0 0 240 56" width="240" height="56" role="img" aria-label="Solar share of generation, 2000 to 2024"><polyline points="4.0,52.0 13.7,52.0 23.3,52.0 33.0,52.0 42.7,52.0 52.3,52.0 62.0,52.0 71.7,52.0 81.3,52.0 91.0,52.0 100.7,52.0 110.3,52.0 120.0,52.0 129.7,52.0 139.3,52.0 149.0,51.4 158.7,47.9 168.3,43.8 178.0,38.3 187.7,29.8 197.3,20.4 207.0,16.0 216.7,13.8 226.3,9.8 236.0,4.0" fill="none" stroke="#f2b600" stroke-width="2.2" stroke-linejoin="round"/></svg><div class="src">Solar share of generation, 2000 to 2024: 0.0% to 23.5%</div><p class="src">Source: Ember, Yearly Electricity Data (CC BY 4.0). Compare countries in <a href="../electricity.html#mix/JOR">the electricity explorer</a>.</p><h2>Oil and gas infrastructure</h2><div class="two"><div><div class="scroll"><table><thead><tr><th>Mapped</th><th class="n">Records</th></tr></thead><tbody><tr><th scope="row">Flaring detections</th><td class="n">6</td></tr><tr><th scope="row">LNG facilities</th><td class="n">1</td></tr><tr><th scope="row">Crude oil refineries</th><td class="n">1</td></tr></tbody></table></div></div><div><div class="card"><p><strong>8</strong> mapped features.</p><p>Counts are mapped features, not a census; coverage differs between countries.</p></div></div></div><p class="src">Source: Oil and Gas Infrastructure Mapping database, Environmental Defense Fund and MethaneSAT, LLC (CC BY 4.0), summarised by Gridscope. <a href="../ogim.html#c=JORDAN">Open this country in the atlas</a>.</p><h2>More on Jordan</h2><ul class="links"><li><a href="../tables.html">Plants and data centres as tables and CSV</a></li><li><a href="../map.html">The power-plant map</a></li><li><a href="../reports-library.html">Technology and grid reviews</a></li></ul>
+<h2>Data and licences</h2><p class="src">Plant records: World Resources Institute: Global Power Plant Database (all fuels) (CC BY 4.0); OpenStreetMap contributors: OpenStreetMap solar and battery plants (ODbL 1.0). Page built 2026-12-05 17:23 UTC. All sources and licences are on <a href="../sources.html">the sources page</a>.
+<a href="jor.csv" download>Download the plants of Jordan (CSV)</a>.</p></main>
+<footer class="gs-foot"><div class="in"><div><div class="nm">Gridscope Analytics</div>Power-plant data, cost intelligence and energy studies.<br>Every value keeps its source and quote.</div><div><h4>Data</h4><a href="../map.html">Power plants map</a><br><a href="../datacenters.html">Data centers map</a><br><a href="../tables.html">Tables</a><br><a href="../tools.html">Tools</a><br><a href="../sources.html">Sources and licences</a></div><div><h4>Research</h4><a href="../reports-library.html">Reports</a><br><a href="../reports.html">Cost intelligence</a><br><a href="../methodology.html">Methodology</a><br><a href="../news.html">News</a></div><div><h4>Company</h4><a href="../services.html">Services</a><br><a href="../about.html">About</a><br><a href="../contact.html">Contact</a><br><a href="https://github.com/salmanabda/energy-database/issues/new?template=plant-report.yml">Report a problem with the data</a></div></div><div class="legal">Free and open. Not investment advice. © 2026 Gridscope Analytics.</div></footer>
+</body></html>

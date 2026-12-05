@@ -1,0 +1,27 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+85353,Suka päikeseelektrijaam,Solar PV,2.236,"MW, basis not stated",,2022.0,,Viljandi Energiabaas OÜ,58.118167,25.371808,osm
+85512,Kirikmäe solar park,Solar PV,77.53,"MW, basis not stated",,,,Evecon,58.699153,23.789394,osm
+85739,Sepa-Päikese,Solar PV,1.0,"MW, basis not stated",,2019.0,,Viljandi Energiabaas OÜ,58.343668,25.527279,osm
+85740,Sepa tee 5,Solar PV,1.0,"MW, basis not stated",,2019.0,,Viljandi Energiabaas OÜ,58.346414,25.526019,osm
+85742,Hapniku päikesepaneel,Solar PV,2.0,"MW, basis not stated",,2019.0,,Viljandi Energiabaas OÜ,58.349941,25.549951,osm
+85743,Tüma päikesepaneel,Solar PV,3.0,"MW, basis not stated",,2021.0,,Viljandi Energiabaas OÜ,58.369734,25.559524,osm
+85755,Energia tee 1,Solar PV,2.0,"MW, basis not stated",,2019.0,,Viljandi Energiabaas OÜ,58.346826,25.646591,osm
+85765,Pähkli,Solar PV,3.0,"MW, basis not stated",,,,Viljandi Energiabaas OÜ,58.406326,25.975832,osm
+136058,Aseriaru,Wind,24.0,"MW, basis not stated",,2011.0,Nelja Energia OU,,59.4521,26.8259,gppd
+136059,Aulepa,Wind,48.0,"MW, basis not stated",,2009.0,Eesti Energia,,59.087,23.6144,gppd
+136060,Balti Eleketrijaam,Oil,472.0,"MW, basis not stated",,,,,59.3533,28.1185,gppd
+136061,Eesti Elektrijaam,Oil,1369.0,"MW, basis not stated",,,,,59.2748,27.9046,gppd
+136062,IRU Elektrijaam,Gas,173.0,"MW, basis not stated",,,,,59.4514,24.9246,gppd
+136063,Kiisa AREJ 2,Gas,250.0,"MW, basis not stated",,,,,59.2439,24.7064,gppd
+136064,Mali,Wind,12.0,"MW, basis not stated",,2014.0,,,58.446,23.7385,gppd
+136065,Narva Ashfield Wind park,Wind,39.1,"MW, basis not stated",,2012.0,Eesti Energia,,59.3432,28.0582,gppd
+136066,Pakri,Wind,18.4,"MW, basis not stated",,2005.0,Nelja Energia OU,,59.3806,24.0568,gppd
+136067,Paldiski,Wind,45.0,"MW, basis not stated",,2012.0,Eesti Energia,,59.3717,24.0808,gppd
+136068,Tamba,Wind,6.0,"MW, basis not stated",,2014.0,Tuuleenergia OÜ,,58.4924,23.6855,gppd
+136069,Tooma-Esviere Wind Park,Wind,36.0,"MW, basis not stated",,,Skinest Energia  Nejla Energia,,58.6286,23.5307,gppd
+136070,Vanakula,Wind,9.0,"MW, basis not stated",,2009.0,Nelja Energia OU,,59.1211,23.5657,gppd
+136071,Virtsu I,Wind,2.6,"MW, basis not stated",,2002.0,Nejla Energia OU,,58.5637,23.5086,gppd
+136072,Virtsu II,Wind,6.9,"MW, basis not stated",,2016.0,Nejla Energia OU,,58.5913,23.5298,gppd
+136073,Virtsu III,Wind,6.9,"MW, basis not stated",,2010.0,Nejla Energia OU,,58.5659,23.5333,gppd
+136074,Viru Nigula,Wind,24.0,"MW, basis not stated",,2007.0,Nelja Energia OU,,59.4427,26.7654,gppd
+179557,Greenergy data center,Data center,,,,,,Greenergy Data Centers,59.386271,24.562627,osm_dc

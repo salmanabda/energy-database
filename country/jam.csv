@@ -1,0 +1,12 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11535,Content Solar,Solar PV,20.0,"MW, basis not stated",,,,,17.943686,-77.308968,"gppd, osm"
+23949,Eight Rivers Energy,Solar PV,37.0,"MW, basis not stated",,,,Eight Rivers Energy Company,18.22787,-78.104631,osm
+139729,Bogue,Gas,120.0,"MW, basis not stated",,,Jamaica Public Service Company,,18.4524,-77.9183,gppd
+139730,Hunts Bay,Oil,122.5,"MW, basis not stated",,1992.0,Jamaica Public Service Company,,17.975,-76.8176,gppd
+139731,Lower White River,Hydro,4.8,"MW, basis not stated",,1952.0,Jamaica Public Service Company,,18.4122,-77.0696,gppd
+139732,Maggotty Hydro,Hydro,6.4,"MW, basis not stated",,1959.0,Jamaica Public Service Company,,18.1598,-77.7609,gppd
+139733,Manchester,Wind,38.7,"MW, basis not stated",,,Wigton Wind Farm Ltd.,,17.9193,-77.5343,gppd
+139734,Old Harbour,Oil,347.5,"MW, basis not stated",,,Jamaica Public Service Company,,17.9006,-77.1071,gppd
+139735,Rockfort,Oil,64.0,"MW, basis not stated",,1997.0,Jamaica Private Power Company,,17.9701,-76.7519,gppd
+139736,Upper White River,Hydro,3.6,"MW, basis not stated",,1945.0,Jamaica Public Service Company,,18.3751,-77.0514,gppd
+139737,West Kingston,Oil,65.0,"MW, basis not stated",,2013.0,Jamaica Energy Partners,,17.9731,-76.8057,gppd

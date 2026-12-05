@@ -1,0 +1,13 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+90111,,Solar PV,1.0,"MW, basis not stated",,,,,40.066357,44.415775,osm
+90150,Masrik 1,Solar PV,62.0,"MW, basis not stated",,,,,40.226628,45.72689,osm
+128476,Armenian-2,Nuclear,375.0,"MW, basis not stated",,1980.0,Armenian Nuclear Power Company,,40.1805,44.1498,gppd
+128477,Hrazadan,Gas,1110.0,"MW, basis not stated",,,Hrazdan Energy Company,,40.564,44.7479,gppd
+128478,New Yerevan,Gas,271.7,"MW, basis not stated",,2010.0,Yerevan  TPP,,40.1152,44.4973,gppd
+128479,Sevan-Hrazdan Cascade,Hydro,561.0,"MW, basis not stated",,,RusHydro,,40.5078,44.7606,gppd
+128480,Shamb,Hydro,171.0,"MW, basis not stated",,1978.0,Ministry of Energy an Natural Resources,,39.4743,46.1306,gppd
+128481,Spandaryan,Hydro,76.0,"MW, basis not stated",,1989.0,Ministry of Energy an Natural Resources,,39.6494,45.85,gppd
+128482,Tatev,Hydro,158.0,"MW, basis not stated",,1970.0,Ministry of Energy an Natural Resources,,39.3956,46.2578,gppd
+128483,Yerevan,Gas,550.0,"MW, basis not stated",,,Yerevan TPP,,40.1138,44.5038,gppd
+181255,REG.AM,Data center,,,,,,GlobalAr LLC,40.175649,44.517156,osm_dc
+185438,Ovio,Data center,,,,,,GNC-Alfa,40.269632,44.614797,osm_dc

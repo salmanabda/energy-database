@@ -1,0 +1,837 @@
+{
+ "study_id": "s05",
+ "stem": "study_s05",
+ "title": "The Israeli electricity market: structure, generation, prices and outlook",
+ "version": "s05_v1",
+ "generated": "2026-12-05",
+ "plan_hash": "edef4ff095ebee7784d3e7d9eacde9075094ac128a2346f496e1b90f635e42a4",
+ "outcome": "review",
+ "outcome_label": "Evidence review",
+ "question": "How is the Israeli electricity market organised, how have its generation mix, ownership and prices changed, how are wholesale prices formed and how do they behave through the day and the year, and what do official plans imply for the market to the end of the decade and beyond?",
+ "hypothesis": "None: this is an evidence review. Descriptive questions: (a) the generation mix by source and its change since the first year with fuel detail; (b) the level, daily shape, seasonal pattern and constraint premium of the day-ahead system marginal price in the year of complete data and the current year; (c) whether the price level moved in the two conflict windows when two of the three gas fields were shut; (d) the pace of renewable connection required by the official targets compared with the pace achieved.",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/General_2024_25_Report.pdf",
+   "text": "Israel Electricity Authority, Report on the State of the Electricity Sector (September 2025)",
+   "key": "prod_2024"
+  },
+  {
+   "n": 2,
+   "url": "https://github.com/owid/energy-data",
+   "text": "Our World in Data, based on Ember and the Energy Institute Statistical Review of World Energy. Energy dataset (owid-energy-data.csv), rows for Israel: electricity generation by source, demand and carbon intensity. Licence: CC BY 4.0 (cite Our World in Data, Ember and the Energy Institute), accessed 2026-12-05",
+   "key": "owid_energy"
+  },
+  {
+   "n": 3,
+   "url": "https://mr.gov.il/ilgstorefront/he/p/attachment/005056BF19AF1EDA95B2308A01DB6121/",
+   "text": "Israel Government Procurement Administration, tender document (electricity market modelling)",
+   "key": "iec_share_post13"
+  },
+  {
+   "n": 4,
+   "url": "https://www.noga-iso.co.il/trade/",
+   "text": "Noga - Israel Independent System Operator. System marginal price, day-ahead, including constraints, half-hourly, 1 January 2025 to 3 December 2026 (file Smp_01_01_2025-04_12_2026_he-IL.xlsx). Licence: published by Noga for public information; no licence stated, accessed 2026-12-05",
+   "key": "noga_smp"
+  },
+  {
+   "n": 5,
+   "url": "https://www.jpost.com/business-and-innovation/energy-and-infrastructure/article-910874",
+   "text": "Jerusalem Post",
+   "key": "switch_500k"
+  },
+  {
+   "n": 6,
+   "url": "https://www.gtai.de/de/trade/israel/branchen/marktorganisation-und-rahmenbedingungen-1798110",
+   "text": "Germany Trade & Invest (2025). Branche kompakt Israel: Energiewirtschaft, Marktorganisation und Rahmenbedingungen",
+   "key": "gtai_il2025"
+  },
+  {
+   "n": 7,
+   "url": "https://www.spglobal.com/commodity-insights/en/news-research/latest-news/lng/062025-israel-starts-export-of-surplus-gas-to-both-egypt-jordan-ministry",
+   "text": "S&P Global Commodity Insights",
+   "key": "gas_export_bcm"
+  },
+  {
+   "n": 8,
+   "url": "https://salmanabda.github.io/energy-database/research/index.html",
+   "text": "Gridscope Analytics research lab. Table of sourced figures for this study (each row with its page, publication year and a verbatim quote of fifteen words or fewer containing the number). Licence: each figure belongs to its source page, accessed 2026-12-05",
+   "key": "gs_review_facts"
+  },
+  {
+   "n": 9,
+   "url": "https://salmanabda.github.io/energy-database/map.html",
+   "text": "Gridscope Analytics. Plant database, Israeli power plants of the published map (locations, technology and stated capacity, each with its source). Licence: each record belongs to its sources; see the map, accessed 2026-12-05",
+   "key": "gs_plants_il"
+  },
+  {
+   "n": 10,
+   "url": "https://barlaw.co.il/practice_areas/infrastructure/energy/client_updates/reform-electricity-sector-israel-electric-corporation/",
+   "text": "Barnea Jaffa Lande law office",
+   "key": "iec_inc"
+  },
+  {
+   "n": 11,
+   "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2020/70a/EN/302-iec-Taktzir-EN.pdf",
+   "text": "State Comptroller of Israel, Annual Report 70A (2020)",
+   "key": "franchise_years"
+  },
+  {
+   "n": 12,
+   "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2024/2024.11-75A-PartB/EN/2024.11-75A-PartB-202-Electricity-2030-Taktzir-EN.pdf",
+   "text": "State Comptroller of Israel, Development of the Electricity Sector Towards 2030 (November 2024)",
+   "key": "law_year"
+  },
+  {
+   "n": 13,
+   "url": "https://www.spglobal.com/commodity-insights/en/news-research/latest-news/electric-power/061325-israel-orders-temporary-suspension-of-gas-production-at-karish-fpso-energean",
+   "text": "S&P Global Commodity Insights",
+   "key": "tamar_start"
+  },
+  {
+   "n": 14,
+   "url": "https://en.globes.co.il/en/article-iec-reform-plan-agreed-1001215832",
+   "text": "Globes",
+   "key": "reform_mw"
+  },
+  {
+   "n": 15,
+   "url": "https://www.timesofisrael.com/knesset-votes-in-historic-reform-of-electricity-sector/",
+   "text": "Times of Israel",
+   "key": "reform_cost"
+  },
+  {
+   "n": 16,
+   "url": "https://en.globes.co.il/en/article-israel-electric-to-lay-off-2800-as-reform-agreed-1001217230",
+   "text": "Globes",
+   "key": "reform_layoffs"
+  },
+  {
+   "n": 17,
+   "url": "https://en.globes.co.il/en/article-1001393952",
+   "text": "Globes",
+   "key": "at_price"
+  },
+  {
+   "n": 18,
+   "url": "https://dalia-power.co.il/en/electricity-production/",
+   "text": "Dalia Power Energies",
+   "key": "eshkol_mw"
+  },
+  {
+   "n": 19,
+   "url": "https://en.globes.co.il/en/article-1001484790",
+   "text": "Globes",
+   "key": "open_day"
+  },
+  {
+   "n": 20,
+   "url": "https://www.mees.com/2025/12/5/power-water/israels-coal-to-gas-powergen-conversions-gather-pace/535a3740-d1e2-11f0-8bdb-036370a937d3",
+   "text": "MEES",
+   "key": "hadera_unit_mw"
+  },
+  {
+   "n": 21,
+   "url": "https://www.noga-iso.co.il/media/pwifjwrc/mcp_noga_finalpresentation.pdf",
+   "text": "Noga - Israel Independent System Operator (2022). Market clearing price: final presentation of the consultants' project (two-settlement model; constrained and unconstrained prices)",
+   "key": "noga_mcp_pres"
+  },
+  {
+   "n": 22,
+   "url": "https://en.globes.co.il/en/article-1001522809",
+   "text": "Globes (2025). Discounted electricity to expand, but base tariff will rise (tenders for supplier purchases from Noga)",
+   "key": "ea_supply_tenders"
+  },
+  {
+   "n": 23,
+   "url": "https://trade.gov/country-commercial-guides/israel-energy",
+   "text": "US International Trade Administration, Israel Country Commercial Guide",
+   "key": "iec_share_2023"
+  },
+  {
+   "n": 24,
+   "url": "https://en.globes.co.il/en/article-300000-israelis-have-switched-electricity-suppliers-1001500041",
+   "text": "Globes",
+   "key": "switch_300k"
+  },
+  {
+   "n": 25,
+   "url": "https://www.pv-magazine.com/2026/05/29/israel-targets-26-gw-of-renewables-by-2035/",
+   "text": "pv magazine",
+   "key": "re_gw_2025"
+  },
+  {
+   "n": 26,
+   "url": "https://www.argusmedia.com/es/news-and-insights/latest-market-news/2699171-israel-takes-gas-fields-off-line-after-iran-attack",
+   "text": "Argus Media",
+   "key": "gas_power_bcm"
+  },
+  {
+   "n": 27,
+   "url": "https://www.mees.com/2025/7/25/power-water/israel-considers-coal-u-turn-following-iran-conflict/90548c40-6946-11f0-8b3d-43f88dbd7c7f",
+   "text": "MEES",
+   "key": "war25_days"
+  },
+  {
+   "n": 28,
+   "url": "https://en.globes.co.il/en/article-1001539403",
+   "text": "Globes",
+   "key": "lev_off26"
+  },
+  {
+   "n": 29,
+   "url": "https://www.jpost.com/business-and-innovation/article-892574",
+   "text": "Jerusalem Post",
+   "key": "karish_off26"
+  },
+  {
+   "n": 30,
+   "url": "https://en.globes.co.il/en/article-1001431911",
+   "text": "Globes",
+   "key": "coal_premium"
+  },
+  {
+   "n": 31,
+   "url": "https://www.noga-iso.co.il/media/psxjtngk/noga-market-clearing-price-analysis_public_290824.pdf",
+   "text": "Compass Lexecon and N-SIDE for Noga (2024). Noga market clearing price analysis: improvements of the MCP approach (public version, August 2024)",
+   "key": "noga_mcp2024"
+  },
+  {
+   "n": 32,
+   "url": "https://www.boi.org.il/en/economic-roles/financial-markets/exchange-rates/",
+   "text": "Bank of Israel. Representative exchange rate, US dollar in shekels. Licence: published for information; no legal status, accessed 2026-12-05",
+   "key": "boi_fx"
+  },
+  {
+   "n": 33,
+   "url": "https://en.globes.co.il/en/article-1001500041",
+   "text": "Globes",
+   "key": "hh_tariff"
+  },
+  {
+   "n": 34,
+   "url": "https://www.timesofisrael.com/wave-of-price-rises-and-tax-hikes-takes-effect-fueling-costs-for-israelis-in-2026/",
+   "text": "Times of Israel",
+   "key": "vat"
+  },
+  {
+   "n": 35,
+   "url": "https://www.ynetnews.com/article/zsawm1s79",
+   "text": "Ynetnews",
+   "key": "tariff_2026"
+  },
+  {
+   "n": 36,
+   "url": "https://en.globes.co.il/en/article-1001491113",
+   "text": "Globes",
+   "key": "customers"
+  },
+  {
+   "n": 37,
+   "url": "https://www.inss.org.il/wp-content/uploads/2025/12/Special-Publication-281225-sp.pdf",
+   "text": "INSS",
+   "key": "grid_cost"
+  },
+  {
+   "n": 38,
+   "url": "https://www.enerdata.net/publications/daily-energy-news/israel-awards-15-gw-energy-storage-across-11-projects-latest-tender.html",
+   "text": "Enerdata",
+   "key": "tender_gw"
+  },
+  {
+   "n": 39,
+   "url": "https://www.jpost.com/business-and-innovation/tech-and-start-ups/article-903172",
+   "text": "Jerusalem Post",
+   "key": "dc_req"
+  },
+  {
+   "n": 40,
+   "url": "https://en.globes.co.il/en/article-1001550108",
+   "text": "Globes",
+   "key": "dc_approved"
+  },
+  {
+   "n": 41,
+   "url": "https://www.calcalistech.com/ctechnews/article/e0elh1nl2",
+   "text": "Calcalist",
+   "key": "avg_load"
+  },
+  {
+   "n": 42,
+   "url": "https://iea-pvps.org/about-iea-pvps/members/israel/",
+   "text": "IEA PVPS",
+   "key": "target_2030"
+  },
+  {
+   "n": 43,
+   "url": "https://www.inss.org.il/publication/electricity-system/",
+   "text": "INSS",
+   "key": "peak_lo_2035"
+  },
+  {
+   "n": 44,
+   "url": "https://www.gov.il/BlobFolder/reports/energy-2050/he/executive-summary-2050.pdf",
+   "text": "Israel Ministry of Energy and Infrastructure, Energy 2050 executive summary",
+   "key": "dem_2050"
+  },
+  {
+   "n": 45,
+   "url": "https://pv-magazine.com/2024/08/15/israel-presents-2050-net-zero-roadmap-envisaging-up-to-77-solar-share",
+   "text": "pv magazine",
+   "key": "pv_2050"
+  },
+  {
+   "n": 46,
+   "url": "https://www.energytrend.com/print/48235",
+   "text": "EnergyTrend",
+   "key": "nuc_pv"
+  }
+ ],
+ "nums": {
+  "y_fuel0": 2000,
+  "y_last": 2025,
+  "y_gen0": 1985,
+  "y_mid": 2010,
+  "gas_twh_0": 0.01,
+  "gas_sh_0": 0.02344116268166901,
+  "gas_twh_mid": 21.95,
+  "gas_sh_mid": 37.48932536293766,
+  "gas_twh_last": 65.4,
+  "gas_sh_last": 79.65895249695495,
+  "coal_twh_0": 29.22,
+  "coal_sh_0": 68.49507735583686,
+  "coal_twh_mid": 34.24,
+  "coal_sh_mid": 58.47993168232281,
+  "coal_twh_last": 2.8,
+  "coal_sh_last": 3.4104750304506704,
+  "oil_twh_0": 13.4,
+  "oil_sh_0": 31.411157993436476,
+  "oil_twh_mid": 2.19,
+  "oil_sh_mid": 3.740392826643894,
+  "oil_twh_last": 0.0,
+  "oil_sh_last": 0.0,
+  "solar_twh_0": 0.0,
+  "solar_sh_0": 0.0,
+  "solar_twh_mid": 0.07,
+  "solar_sh_mid": 0.11955593509820668,
+  "solar_twh_last": 13.28,
+  "solar_sh_last": 16.175395858708892,
+  "wind_twh_0": 0.0,
+  "wind_sh_0": 0.0,
+  "wind_twh_mid": 0.01,
+  "wind_sh_mid": 0.017079419299743808,
+  "wind_twh_last": 0.46,
+  "wind_sh_last": 0.5602923264311815,
+  "other_twh_0": 0.03,
+  "other_sh_0": 0.07032348804500704,
+  "other_twh_mid": 0.09,
+  "other_sh_mid": 0.1537147736976943,
+  "other_twh_last": 0.16,
+  "other_sh_last": 0.194884287454324,
+  "gen_0": 42.66,
+  "gen_last": 82.1,
+  "gen_first": 15.431,
+  "gen_growth_x": 5.320458816667746,
+  "cagr_fuel": 2.653294569692699,
+  "y_ten": 2015,
+  "cagr_ten": 2.4850514578203864,
+  "y_gas_over_coal": 2015,
+  "y_coal_max": 2012,
+  "coal_twh_max": 38.72,
+  "coal_drop_pct": 92.76859504132231,
+  "prev_year": 2024,
+  "coal_twh_prev": 11.5,
+  "solar_twh_ten": 1.12,
+  "solar_x_ten": 11.857142857142856,
+  "re_sh_last": 16.9305724725944,
+  "fossil_sh_last": 83.06942752740562,
+  "ci_0": 794.42,
+  "ci_last": 492.69,
+  "ci_drop": 37.98116865134311,
+  "dem_last": 75.7,
+  "pc_last": 8626.503,
+  "pc_0": 6980.632,
+  "py_full": 2025,
+  "py_cur": 2026,
+  "p_first": 2025,
+  "p_last_day": 3,
+  "p_last_month_name": 12,
+  "p_mean_a": 162.08561415525114,
+  "p_med_a": 160.6,
+  "p_p05_a": 79.9,
+  "p_p95_a": 238.22999999999928,
+  "p_min_a": 39.18,
+  "p_max_a": 1551.39,
+  "p_unc_a": 130.53376712328767,
+  "prem_a": 31.551847031963472,
+  "prem_sh_a": 19.46616126076558,
+  "low100_a": 20.74200913242009,
+  "high300_a": 1.7465753424657535,
+  "sol_a": 122.48975342465754,
+  "eve_a": 210.87943561643837,
+  "trough_a": 0.5808520544765213,
+  "trough_pct_a": 58.085205447652136,
+  "eve_prem_a": 72.16087853923929,
+  "dsd_a": 29.849046827964095,
+  "dspread_a": 210.34501369863014,
+  "days_a": 365,
+  "wk_a": 165.5450510774142,
+  "we_a": 153.39889178356714,
+  "we_gap_a": -7.337071821112384,
+  "winter_a": 158.69283796296295,
+  "winter_sol_a": 117.1464,
+  "winter_eve_a": 240.61646666666667,
+  "winter_tr_a": 48.68594474138234,
+  "spring_a": 147.49158133212507,
+  "spring_sol_a": 105.19943478260869,
+  "spring_eve_a": 189.20747826086958,
+  "spring_tr_a": 55.600040627128436,
+  "summer_a": 176.88026127049181,
+  "summer_sol_a": 139.99352459016393,
+  "summer_eve_a": 213.26123770491805,
+  "summer_tr_a": 65.64414897744707,
+  "autumn_a": 159.50452218430036,
+  "autumn_sol_a": 121.44304918032788,
+  "autumn_eve_a": 194.92709836065575,
+  "autumn_tr_a": 62.30177856320055,
+  "p_mean_b": 134.11114614243323,
+  "p_med_b": 129.95,
+  "p_p05_b": 72.155,
+  "p_p95_b": 193.3,
+  "p_min_b": 0.18,
+  "p_max_b": 320.34,
+  "p_unc_b": 107.19900098911968,
+  "prem_b": 26.912145153313553,
+  "prem_sh_b": 20.067045825356985,
+  "low100_b": 26.904055390702275,
+  "high300_b": 0.024727992087042534,
+  "sol_b": 97.65527596439169,
+  "eve_b": 165.16892581602374,
+  "trough_b": 0.59124484513005,
+  "trough_pct_b": 59.12448451300501,
+  "eve_prem_b": 69.13466700585613,
+  "dsd_b": 23.175647314881918,
+  "dspread_b": 123.23421364985164,
+  "days_b": 337,
+  "wk_b": 135.53178997407088,
+  "we_b": 130.54257273122016,
+  "we_gap_b": -3.681215487381384,
+  "winter_b": 142.7828998655914,
+  "winter_sol_b": 105.93014516129033,
+  "winter_eve_b": 184.41532258064515,
+  "winter_tr_b": 57.441075762545104,
+  "spring_b": 123.4238763026733,
+  "spring_sol_b": 83.63375,
+  "spring_eve_b": 156.81342391304347,
+  "spring_tr_b": 53.33328481264255,
+  "summer_b": 139.27086065573772,
+  "summer_sol_b": 108.4889344262295,
+  "summer_eve_b": 165.33604918032788,
+  "summer_tr_b": 65.61722925162155,
+  "autumn_b": 131.09107167235496,
+  "autumn_sol_b": 88.72465573770492,
+  "autumn_eve_b": 157.8745081967213,
+  "autumn_tr_b": 56.1994819500236,
+  "p_mean_a_same": 164.05644040553906,
+  "p_chg_ab": -18.253044006734886,
+  "p_unc_a_same": 131.52950111275965,
+  "p_unc_chg_ab": -18.498131535359153,
+  "spike_month": 2,
+  "spike_day": 11,
+  "spike_hour": 20,
+  "fx": 3.38,
+  "p_mean_a_usd": 47.954323714571345,
+  "w_war25": 143.7736111111111,
+  "w_pre25": 146.05471527777777,
+  "w_post25": 166.20472222222222,
+  "w_war26": 126.98022164276402,
+  "w_pre26": 123.28831944444444,
+  "w_post26": 122.52109027777777,
+  "w_chg_pre25": -1.5618148050395297,
+  "w_chg_post25": 15.601688611532394,
+  "w_chg_pre26": 2.994527149819093,
+  "w_chg_post26": -3.5116739499252203,
+  "w_plc25": -3.300182492742454,
+  "w_nwin25": 661,
+  "w_big25": 86.68683812405446,
+  "w_plc26": -16.426840561690447,
+  "w_nwin26": 641,
+  "w_big26": 82.37129485179408,
+  "heat_max": 320.0,
+  "heat_max_hour": 18,
+  "heat_max_year": 2025,
+  "heat_max_month": 2,
+  "heat_min": 63.0,
+  "heat_min_hour": 10,
+  "heat_min_year": 2026,
+  "heat_min_month": 11,
+  "n_facts": 109,
+  "n_press": 62,
+  "peak_growth": 13.0718954248366,
+  "peak_2030_vs_2025": 12.1387283236994,
+  "gas_total_bcm": 27.2,
+  "gas_power_share_prod": 49.26470588235294,
+  "gas_export_share_prod": 48.529411764705884,
+  "tamar_cover": 75.3731343283582,
+  "sales_total": 16.740000000000002,
+  "sold_mw_known": 3323.0,
+  "switch_sh_hh": 10.714285714285714,
+  "switch_sh_cust": 16.136903225806453,
+  "recruit_drop": 55.6338028169014,
+  "re_gap_2030": 8.0,
+  "re_pace_need": 1.6,
+  "re_pace_ratio": 1.6,
+  "stor_x": 15.0,
+  "dem_2050_x": 2.679658952496955,
+  "dc_vs_peak": 109.82658959537572,
+  "peak_vs_cap": 70.32520325203252,
+  "wholesale_share_tariff": 29.875199110152504,
+  "ipp_from_75": 25.0,
+  "iec_share_2024": 40.0,
+  "n_plants": 74,
+  "plants_mw": 14295.365
+ },
+ "cover": [
+  [
+   "Outcome",
+   "Evidence review. Sourced evidence with descriptive analyses of generation and wholesale prices; no hypothesis was tested."
+  ],
+  [
+   "Edition",
+   "05 December 2026"
+  ],
+  [
+   "Data snapshot",
+   "2026-12-05 14:28:44 UTC"
+  ],
+  [
+   "Plan registered",
+   "2026-12-04 17:06:15 UTC, hash edef4ff095ebee77"
+  ],
+  [
+   "Number gate",
+   "passed: each of the 429 figures in the text was filled in from the registered results or from a cited source; none was typed by hand"
+  ],
+  [
+   "Plan critique",
+   "recorded before the analysis; written 2026-12-05 14:28:13 UTC, before the results"
+  ],
+  [
+   "Editorial review",
+   "passed, score 100 of 100"
+  ],
+  [
+   "Verification",
+   "7 of 7 checks passed"
+  ],
+  [
+   "Publisher",
+   "Gridscope Analytics research lab"
+  ]
+ ],
+ "amendments": [],
+ "findings": [
+  {
+   "id": "cost_based_price",
+   "severity": "major",
+   "text": "The system marginal price is calculated by the system operator from the costs and constraints of the dispatched units under the market rules, not discovered in an open auction. Its movements therefore reflect fuel costs, exchange rates, regulated cost recognition and the dispatch, and say little about scarcity rents; the conflict-window comparison is descriptive and does not isolate the effect of the gas outages."
+  },
+  {
+   "id": "secondary_sources",
+   "severity": "major",
+   "text": "Several figures come from the business press or from secondary summaries of official documents (marked in the facts table). Where the primary document was reachable it is cited instead; a few quotes were read from search excerpts of long documents, and two capacity values were read from a chart of the regulator's report."
+  },
+  {
+   "id": "generation_source",
+   "severity": "minor",
+   "text": "Yearly generation by source comes from a compiled dataset (Ember and the Energy Institute via Our World in Data), whose latest year may be provisional and can differ from the regulator's figures."
+  },
+  {
+   "id": "plant_coverage",
+   "severity": "minor",
+   "text": "The map shows the Israeli plants in the Gridscope database that meet the publication rules; small rooftop systems are not shown, so the map understates distributed solar."
+  }
+ ],
+ "agenda_check": [
+  {
+   "id": "a1",
+   "question": "How is the Israeli electricity market organised, and who does what?",
+   "section": "structure",
+   "ok": true,
+   "detail": "312 words"
+  },
+  {
+   "id": "a2",
+   "question": "How has the generation mix changed over time?",
+   "section": "generation",
+   "ok": true,
+   "detail": "335 words"
+  },
+  {
+   "id": "a3",
+   "question": "How is the wholesale price formed, and how has it behaved?",
+   "section": "results",
+   "ok": true,
+   "detail": "860 words"
+  },
+  {
+   "id": "a4",
+   "question": "How are retail tariffs set, and how open is supply to competition?",
+   "section": "retail",
+   "ok": true,
+   "detail": "311 words"
+  },
+  {
+   "id": "a5",
+   "question": "What is the outlook to the end of the decade and beyond?",
+   "section": "future",
+   "ok": true,
+   "detail": "315 words"
+  },
+  {
+   "id": "a6",
+   "question": "What follows for each audience?",
+   "section": "implications",
+   "ok": true,
+   "detail": "178 words"
+  },
+  {
+   "id": "a7",
+   "question": "What are the limits of the evidence?",
+   "section": "limits",
+   "ok": true,
+   "detail": "399 words"
+  }
+ ],
+ "critique": {
+  "ok": true,
+  "detail": "written 2026-12-05 14:28:13 UTC, before the results"
+ },
+ "cite": "Gridscope Analytics (2026). The Israeli electricity market: structure, generation, prices and outlook. Research report s05, edition 2026-12-05; study code s05_v1; pre-registered plan hash edef4ff095eb.",
+ "sections": [
+  {
+   "key": "summary",
+   "num": "1",
+   "head": "Executive summary",
+   "text": [
+    "Israel runs an isolated power system of about the size of a mid-sized European country, built on domestic offshore gas. In little more than a decade it has moved from a vertically integrated state monopoly to a market in which private producers make most of the electricity, an independent operator dispatches the system and households can choose their supplier. Coal is close to the end of routine use and solar is the fastest-growing source. The binding constraints for the rest of the decade are physical rather than commercial: transmission, storage, firm capacity for record peaks and dependence on three gas fields.",
+    [
+     "Size and growth: the sector produced 80.4 terawatt-hours in 2024 with 24.6 gigawatts of capacity [1]. Generation grew 2.5% a year over the ten years to 2025, and peak demand rose from 15.3 to a record 17.3 gigawatts between 2024 and 2025 [1].",
+     "Generation mix: natural gas supplied 79.7% of generation in 2025, coal 3.4% (down from 68.5% in 2000) and solar 16.2% [2]. Carbon intensity fell 38% over the same period.",
+     "Ownership: independent power producers made about 60% of the electricity in 2024, against about 25% when the first large private plants entered; the regulator expects the state company's share to fall below 23% by 2030 [1, 3].",
+     "Wholesale price: the day-ahead system marginal price averaged 162 shekels per megawatt-hour in 2025. Midday prices averaged 58.1% of evening prices, the mark of a solar-heavy day; constraints added 31.6 shekels per megawatt-hour on average [4].",
+     "Supply competition: since the supply reform, more than 500,244 customers have left the state company for private suppliers, with discounts of 7% to 20% [5].",
+     "Outlook: meeting the renewable goal requires about 1.6 gigawatts of new renewable capacity a year to 2030, about 1.6 times the pace connected in 2024; storage is expected to grow about 15-fold by 2030 [1]."
+    ]
+   ]
+  },
+  {
+   "key": "intro",
+   "num": "2",
+   "head": "Introduction and scope",
+   "text": [
+    "This report examines the Israeli electricity market as a whole: who produces, transmits, operates, supplies and regulates; how the generation mix and ownership have changed; how wholesale prices are formed and how they behave through the day and the year; and what official plans imply for the coming decade. It is written for developers and investors weighing projects in Israel, for system planners and for policymakers who need a single, sourced account of the sector.",
+    "Three features make the Israeli system distinctive. It is an electrical island, with no synchronous interconnection to neighbouring grids, so all reserves, inertia and balancing must be found at home [6]. Its fuel base is domestic offshore gas from three fields, which turned a country that once imported almost all its fuel into a gas exporter [7]. And its market has been reformed in stages, from a single vertically integrated company to a structure in which generation, system operation and supply are increasingly separate and competitive, while the networks remain with the state company [1].",
+    "The report is an evidence review in the lab's format. It pre-registers its questions, freezes its data, computes every number in the text from that data or takes it from a table of sourced figures with verbatim quotes, and passes the result through an independent skeptic, a verifier and an editor before publication."
+   ]
+  },
+  {
+   "key": "method",
+   "num": "3",
+   "head": "Data and method",
+   "text": [
+    "Four bodies of data are used. Yearly electricity generation by source, demand and carbon intensity for Israel come from the energy dataset of Our World in Data, which compiles Ember and the Energy Institute [2]; fuel detail starts in 2000 and the latest year is 2025. Wholesale prices are Noga's day-ahead system marginal price, with and without constraints, for every half-hour from 2025 to the date of the export [4]. Structural, historical and planning facts come from a table of sourced figures: the regulator's annual report on the sector, the State Comptroller, the Ministry of Energy, the system operator and the business press [8]. Plant locations come from the Gridscope database [9].",
+    "Prices are described with means, medians, percentiles, daily profiles by season, a month-by-hour grid, duration curves and the difference between the constrained and unconstrained prices. Two conflict windows, in which the Leviathan and Karish gas fields were shut by government order, are compared with the thirty days before and the weeks after. These comparisons are descriptive: many things change at once in a war, and the price is calculated from costs rather than discovered in an auction.",
+    "Every number in the text below is either computed from the frozen data or taken from the facts table, where each figure carries its page and a verbatim quote of fifteen words or fewer. Where a source is the business press, the facts table says so; where a figure is a bound ('over', 'less than'), the text treats it as one."
+   ]
+  },
+  {
+   "key": "history",
+   "num": "4",
+   "head": "From concession to market: a short history",
+   "text": [
+    "The Israel Electric Corporation was incorporated in 1923 [10] and for most of the following century was the electricity sector: it built and ran the power stations, the transmission and distribution networks, the system control centre and the retail relationship with every customer. It operated under a concession granted by the British Mandate for 70 years [11], which the Electricity Sector Law of 1996 replaced with a licensing regime and an independent regulator [12].",
+    "Competition arrived through generation. Until the start of 2013, the state company produced about 98% of the energy consumed; the first large private gas-fired plants then cut its share to about 75% [3]. Domestic gas made those plants possible: Tamar began production in 2013, Leviathan in 2019 and Karish in 2022 [13].",
+    "The decisive structural step was the reform of 2018. The state company agreed to sell five gas-fired sites with a combined capacity of about 4,000 megawatts, half its production capacity [14], in a 10-year programme costed at 7.1 billion shekels [15] that also cut about 2,800 jobs [16]. System operation was moved to a new state company, Noga, which began operating independently in 2021 [1]. The regulator reports that power plants at 4 sites were sold by 2024, and that the proceeds reduced tariffs by a cumulative 9.8 billion shekels [1]. Figure 1 places these steps on a timeline.",
+    "Together the four reported sales in Table 1 raised about 16.7 billion shekels. The sale prices were well above the book values expected at the time, which the regulator turned into tariff reductions; the larger structural effect was to create private owners of mid-merit and base-load gas capacity, the segment the state company had always held.",
+    "The final step so far opened the supply segment. From 25 July 2024 every household, including those with basic meters, could leave the state company for a private supplier [19]. Coal, meanwhile, moved from the backbone of the system to a reserve: the four oldest units at Hadera, 360 megawatts each, are to be kept in hot reserve until the end of 2028 [20]."
+   ]
+  },
+  {
+   "key": "structure",
+   "num": "5",
+   "head": "Market structure today: who does what",
+   "text": [
+    "The sector now has four layers. Producers generate electricity: the state company with its remaining gas and coal stations, a group of independent power producers that own large combined-cycle plants, and thousands of solar and storage owners, from rooftops to utility-scale fields. Noga, the independent system operator, plans the system, dispatches all large units, calculates the market price and settles the energy flows [1]. The state company still owns and operates the transmission and distribution networks. Suppliers sell to consumers: the state company as default supplier and a growing group of private suppliers. Figure 2 shows how energy, money and rules flow between them, and Table 2 lists their roles.",
+    "Commercially the market is still closer to a single-buyer model than to an exchange. Most production is dispatched centrally and paid at regulated or contracted terms, and most of the energy that private suppliers sell is bought from the system at an administered price rather than directly from producers [6, 22]. Direct sales from producers to suppliers are growing but remain a minority of the energy traded.",
+    "In generation the balance has shifted decisively. Independent producers made about 60% of the electricity in 2024 [1], up from about 25% in 2013; an earlier government guide put the state company's share at 56% in 2023 [23]. In gas-fired capacity, private holders owned 8,553 megawatts (66%) and the state company 4,406 megawatts (34%) of the 12,959 megawatts installed in mid-2025 [1]. The state company keeps all of the coal capacity, 4.8 gigawatts in 2024 [1]. Figure 3 shows the split of gas-fired capacity.",
+    "Figure 4 places the 74 Israeli plants of the Gridscope database that meet the publication rules, with a stated capacity of 14,295 megawatts in total [9]. Large thermal stations line the coast, where cooling water and gas landfalls are; solar fields cluster in the Negev and the Arava in the south. Table 3 lists the largest."
+   ]
+  },
+  {
+   "key": "generation",
+   "num": "6",
+   "head": "Generation by type: past and present",
+   "text": [
+    "Total generation rose from 15.4 terawatt-hours in 1985 to 82.1 in 2025, a factor of 5.3 [2]. Growth has slowed but not stopped: 2.7% a year since 2000 and 2.5% a year over the last ten years. The regulator recorded demand growth of 4.4% in 2024 alone [1], driven by population, air conditioning and, increasingly, electrification. Figure 5 shows generation by source.",
+    "The fuel story has two phases. Until the middle of the last decade coal was the base of the system: it supplied 68.5% of generation in 2000 and peaked at 38.7 terawatt-hours in 2012. Gas from Tamar and then Leviathan displaced it; gas first exceeded coal in 2015 and reached 79.7% of generation in 2025. Coal generation fell 92.8% from its peak, to 2.8 terawatt-hours in 2025 from 11.5 the year before [2]. Oil, once a peaking and back-up fuel, is now negligible except in emergencies. Figure 6 shows the shares of gas, coal and solar.",
+    "Solar is the second transformation. It produced 1.1 terawatt-hours in 2015 and 13.3 in 2025, 11.9 times as much, reaching 16.2% of generation [2]. Wind and other renewables remain small, so the renewable share, 16.9%, is almost entirely solar. The government reports that about 8 gigawatts of renewables were installed by the end of 2025, supplying over 16% of consumption [25]; the regulator's figure for 2024 was 14.6% [1]. Table 4 gives the figures for selected years.",
+    "Carbon intensity fell from 794 to 493 grams of carbon dioxide per kilowatt-hour between 2000 and 2025, a fall of 38% [2]. Electricity use per person rose from 6,981 to 8,627 kilowatt-hours over the same period. Figure 7 shows the carbon intensity.",
+    "Capacity tells the same story with a lag. The sector had 24.6 gigawatts in 2024 [1], of which gas-fired plants were 12,959 megawatts and coal 4.8 gigawatts; storage was below 600 megawatts [1]. The record peak of 17.3 gigawatts in 2025 used about 70.3% of installed capacity, a thin margin once solar's absence at the evening peak and plant outages are counted."
+   ]
+  },
+  {
+   "key": "fuel",
+   "num": "7",
+   "head": "Fuel supply: an island system on three gas fields",
+   "text": [
+    "Natural gas is now the single point of dependence. Leviathan produced 11.3, Tamar 10.1 and Karish 5.8 billion cubic metres in 2024 [13], a total of 27.2. Power generation used 13.4 billion cubic metres [26], about 49.3% of production, and exports to Egypt and Jordan took 13.2 [7], about 48.5%. Figure 8 shows production by field and the main uses.",
+    "Two wars have tested this dependence. In the 12-day conflict that began on 13 June 2025, the government shut Leviathan and Karish as a precaution and the domestic market relied on Tamar [27]. In the conflict that began on 28 February 2026, Leviathan stayed shut for 32 days [28] and Karish for 40 [29]. Tamar's annual output equals about 75.4% of the gas the power sector uses, so the gap was covered by burning more coal and diesel, as the business press reported [28]. This experience is why the state company plans to keep the old coal units in reserve until 2028 [20].",
+    "The economics of the switch remain favourable to gas: at prices of the time, each kilowatt-hour from coal cost 0.25 shekels more than one from gas [30]. The trade-off is security. A system with no interconnection and a small number of offshore platforms needs fuel stocks, dual-fuel capability, storage and renewables as hedges, and the planning documents increasingly say so."
+   ]
+  },
+  {
+   "key": "results",
+   "num": "8",
+   "head": "How the wholesale price is formed and how it behaves",
+   "text": [
+    "Price formation",
+    "Noga calculates a market clearing price for each half-hour, formerly called the system marginal price, from the dispatch of the system. Two versions are published: a constrained price, the marginal cost of an extra megawatt with all network and operating constraints, and an unconstrained price, calculated as if the network imposed no limits [21]. The unconstrained price is the one used for settlements of generators and suppliers, within a two-settlement design adapted from markets in the United States [21]. The operator commissioned a review of these rules because supplier competition and new technologies have made the price more important for settlements [31]. Because the price follows declared and recognised costs rather than free bids, it moves with fuel prices, the exchange rate and the dispatch, not with scarcity alone.",
+    "Level and distribution",
+    "In 2025, the first full year of the file, the day-ahead constrained price averaged 162 shekels per megawatt-hour (median 161); the central ninety per cent of half-hours lay between 79.9 and 238 [4]. At the exchange rate recorded with the price file, the mean is about 48 dollars per megawatt-hour [32]. The unconstrained price averaged 131, so constraints added 31.6 shekels, or 19.5% of the constrained price. Table 5 gives the summary statistics, and Figure 9 shows how the price is distributed over the year.",
+    "The daily shape: a solar trough and an evening peak",
+    "The defining feature of the Israeli price is its daily shape. In 2025 the mean price of the midday half-hours, ten in the morning to half past two, was 122 shekels; the mean of the evening half-hours, five to half past nine, was 211. Midday prices were therefore 58.1% of evening prices, and the evening carried a premium of 72.2% over midday [4]. Solar output depresses the marginal cost at midday; the evening ramp, when solar fades and air conditioning and household demand stay high, needs the most expensive units. Figure 10 shows the daily profile by season.",
+    "Mean prices by season in 2025 were 159 shekels in winter, 147 in spring, 177 in summer and 160 in autumn. The daily swing differs more than the level: midday prices were 48.7% of evening prices in winter, 55.6% in spring, 65.6% in summer and 62.3% in autumn. Winter evenings, with heating and lighting demand after an early sunset, carried the highest evening prices of the year, 241 shekels on average; in summer, air conditioning keeps the whole day expensive and the midday trough shallower. The month-by-hour grid in Figure 11 shows the pattern for every month of the file. Its most expensive cell is February 2025 in the hour starting 18, at 320 shekels; its cheapest is Nov 2026 in the hour starting 10, at 63. The single most expensive half-hour of 2025, 1,551 shekels, fell on 11 February [4]. Figure 12 shows the midday price as a share of the evening price, by month.",
+    "Weekends in Israel fall on Friday and Saturday. Weekend prices averaged 153 shekels against 166 on working days, a difference of -7.3%; lower commercial and industrial demand leaves solar a larger share of the midday load. The day-to-day standard deviation of the daily mean was 29.8 shekels, and the average gap between the highest and lowest half-hour of a day was 210 shekels, the spread that storage can capture. Figure 13 shows the mean price by day of the week.",
+    "Constraints",
+    "The constraint premium is not spread evenly. Figure 14 shows the mean difference between the constrained and unconstrained prices by hour. It reflects network limits that force more expensive units on in some areas and hours, and is therefore a direct indicator of where transmission reinforcement and well-placed storage have value.",
+    "The current year and the conflict windows",
+    "From the start of 2026 to the last day of the file the mean price was 134 shekels, against 164 for the same calendar span of 2025, a change of -18.3%; the unconstrained price changed -18.5% [4]. Midday prices were 59.1% of evening prices, and half-hours below one hundred shekels made up 26.9% of the year so far against 20.7% in 2025. Lower gas and coal costs in shekels, a stronger currency and more solar are the likely contributors; the data here cannot separate them. Figure 15 shows the monthly means, and Figure 16 the daily profile of the two years.",
+    "The two conflict windows show how a cost-based price behaves in a supply shock. During the conflict of 2025 the mean price was 144 shekels, -1.6% relative to the thirty days before; in the following weeks it was 166. During the Leviathan outage of 2026 the mean was 127, 3% relative to the thirty days before. Neither window shows a scarcity spike. Substituting coal and diesel for gas raised the cost of generation, but those costs are largely recognised through the regulated framework rather than in the marginal price, and wartime demand fell in some sectors. Table 6 gives the means. The same calendar windows in the other data year changed by -3.3% and -16.4%, and a change as large as the one in the first conflict window occurred in 86.7% of all comparable windows in the data, and as large as in the second in 82.4%."
+   ]
+  },
+  {
+   "key": "retail",
+   "num": "9",
+   "head": "Retail tariffs and supply competition",
+   "text": [
+    "Retail prices remain regulated. The Electricity Authority sets the tariff of the state company, the default supplier, and private suppliers compete by offering discounts on it. The household tariff was about 0.64 shekels per kilowatt-hour including value added tax of 18% [33, 34]; it rose 3.5% in January 2025 [1] and 1.5% in January 2026, about 5.9 shekels a month for a representative household [35]. On the lab's rough comparison, the mean wholesale price of 2025 equals about 29.9% of the household tariff before tax; the rest pays for networks, system services, levies and supply.",
+    "Supply competition began with large consumers and was opened to every household in 2024 [19]. By June 2025 more than 270,000 consumers had switched [1]; private suppliers served about 35% of consumption in 2024, mostly business customers [1]. The count passed 300,000 households in 2025 [24] and more than 500,244 customers by 2026 [5], about 16.1% of the 3.1 million electricity customers [36]. Figure 17 shows the milestones.",
+    "Growth has slowed as the economics have tightened. Suppliers recruited 85,200 customers between February and May 2025 but 37,800 between June and September, 55.6% fewer [22]. The reason is structural: most of the energy suppliers resell is bought from the system at an average price, and only a minority comes from producers willing to sell below it, mainly solar fields and new private plants [22]. The regulator's answer has been tenders that let suppliers buy energy from the system on better terms, and rules that allow conventional plants to sell directly to suppliers.",
+    "For households the offer is simple: a fixed discount of 7% to 20% [5], with the larger discounts tied to smart meters and to specific hours. Time-of-use offers matter because the wholesale price falls at midday and peaks in the evening; a supplier that can shift its customers' demand into the solar hours buys cheaper energy."
+   ]
+  },
+  {
+   "key": "networks",
+   "num": "10",
+   "head": "Networks, storage and system operation",
+   "text": [
+    "The network is now the binding constraint on new generation. The state company and Noga are executing a transmission and substation programme of about 22 billion shekels, of which about 12 billion is for connecting renewables [37]. Connection queues for solar in the south and for large loads in the centre are long, and the constraint premium in the wholesale price is the market's measure of congestion.",
+    "Storage is the second pillar. The sector had less than 600 megawatts of storage in 2024; the regulator expects more than 9,000 megawatts by 2030 [1], about 15 times as much. The first central storage tender awarded 1.5 gigawatts against bids of 4 gigawatts [38]. Storage earns from the daily spread documented above and provides the fast reserves that an island system with falling inertia needs.",
+    "Data centres are a new pressure. Requests to connect server farms totalling about 19,000 megawatts reached Noga in about two months of 2026 [39], more than the record national peak, while about 1,500 megawatts had been approved [40]. Average consumption is about 9,000 megawatts [41], so even a fraction of these requests would change the load profile of the system."
+   ]
+  },
+  {
+   "key": "future",
+   "num": "11",
+   "head": "The outlook to the end of the decade and beyond",
+   "text": [
+    "The official goal is 30% of generation from renewables by 2030 [42]; the regulator estimates that about 16 gigawatts of renewable capacity are required [1], and the ministry has set a goal of 26 gigawatts by 2035 [25]. With about 8 gigawatts in place at the end of 2025, about 8 gigawatts must be added in five years, 1.6 gigawatts a year. The sector connected about 1 gigawatt in 2024 [1], so the required pace is about 1.6 times the recent one. Figure 18 compares the installed capacity with the goals.",
+    "Firm capacity is the other gap. Noga forecasts peak demand of 19.4 gigawatts by 2030 [12], 12.1% above the record of 2025, and its simulations showed 6.5 hours of unmet demand in 2027 and 9.9 in 2028 if new plants are delayed [12]. Planned conventional capacity is 18.9 gigawatts in 2030 [1], built largely by private producers, which is why the regulator expects the state company's share of production to fall below 23% [1]. Others expect peak demand to rise by 30% to 40% by 2035 [43]. Figure 19 shows the recorded peaks and the forecast.",
+    "In the long run the ministry's energy roadmap expects electricity demand to reach about 220 terawatt-hours by 2050 [44], about 2.7 times today's generation, as transport and industry electrify. In its solar scenario 64% of energy demand is met by photovoltaics, with 108 gigawatts of solar and 70 gigawatts of four-hour storage, at a levelised cost of 91.5 dollars per megawatt-hour [45]; a scenario with nuclear plants needs 80 gigawatts of solar and 50 of storage at 96.5 dollars [46]. Figure 20 compares the two scenarios.",
+    "The State Comptroller has criticised the planning horizon as short by international standards and warned of a capacity shortfall of 1,180 megawatts in 2027 [12]. The direction is clear; the risk lies in timing, in networks and in the procurement of turbines, batteries and land."
+   ]
+  },
+  {
+   "key": "implications",
+   "num": "12",
+   "head": "Implications by audience",
+   "text": [
+    [
+     "Developers and investors: value in Israeli projects is moving from midday energy to evening energy, flexibility and network location. Solar without storage sells into the cheapest hours of the day; storage and solar-plus-storage capture the daily spread of about 210 shekels per megawatt-hour and benefit from the constraint premium where the network is congested.",
+     "Conventional producers: firm gas capacity remains necessary for the evening peak and for security; new combined-cycle plants will be private, and their value depends on capacity payments and regulated arrangements more than on the energy price [1].",
+     "Suppliers: margins depend on access to energy below the system average; time-of-use products aligned with the solar trough are the main lever [22].",
+     "System operator and regulator: the published price is cost-based and its unconstrained version settles the market; as storage and supplier competition grow, price formation, the treatment of constraints and the long-term procurement of flexibility become the central design questions [31].",
+     "Policymakers: the largest risks are execution risks: transmission, storage deployment, firm capacity for record peaks and dependence on three offshore gas platforms [12, 28]."
+    ]
+   ]
+  },
+  {
+   "key": "limits",
+   "num": "13",
+   "head": "Limitations",
+   "text": [
+    "Each limitation below was raised by the lab's skeptic. The verifier checks that none is left out and the editor checks that each has a response: what the study did about it, and what would settle it.",
+    "(major finding cost_based_price) The system marginal price is calculated by the system operator from the costs and constraints of the dispatched units under the market rules, not discovered in an open auction. Its movements therefore reflect fuel costs, exchange rates, regulated cost recognition and the dispatch, and say little about scarcity rents; the conflict-window comparison is descriptive and does not isolate the effect of the gas outages. Response: The study treats the price as an administered, cost-based price and reads the conflict windows as descriptive. Two checks put them in context. The same calendar windows in the other data year, for which the plan registers no conflict, changed by -3.3% and -16.4%, against -1.6% and 3% in the conflict windows. A change of the size seen in the first window occurs in 86.7% of the 661 comparable windows in the data, and of the size seen in the second in 82.4% of 641. Neither check controls for demand, fuel prices or the exchange rate, so the effect of the gas outages is not isolated.",
+    "(major finding secondary_sources) Several figures come from the business press or from secondary summaries of official documents (marked in the facts table). Where the primary document was reachable it is cited instead; a few quotes were read from search excerpts of long documents, and two capacity values were read from a chart of the regulator's report. Response: 62 of the 109 sourced figures come from the business press, news or vendor pages; the others come from the regulator, the State Comptroller, ministries, research institutes and international bodies. Every figure carries its own source in the facts table, the primary document is cited where it was reachable, and the chart-read capacity values are marked as such. Reading the primary documents for the press-sourced figures would remove the caveat.",
+    "The price file covers the day-ahead price only; real-time prices were empty in the export used. Figures from different sources refer to different years, and some, such as the switching counts, come from the press; the facts table records the year and the source of each. The conflict comparisons do not control for season, demand, fuel prices or the exchange rate."
+   ]
+  },
+  {
+   "key": "conclusion",
+   "num": "14",
+   "head": "Conclusions and outlook",
+   "text": [
+    "Israel's electricity market has been rebuilt in a decade. Generation is now mostly private and mostly gas-fired; coal is moving into reserve; solar has become a large and growing source; an independent operator runs the system; and households can choose their supplier. The wholesale price, calculated from costs, shows the signature of a solar-heavy island: cheap middays, expensive evenings and congestion premiums that point to where the network is short.",
+    "The next phase is about physical delivery rather than market design. Renewable connections must roughly 1.6-fold their recent pace, storage must grow by an order of magnitude, firm capacity must keep up with record peaks and data-centre demand, and the fuel system must cope with the loss of a gas platform. For the lab, three studies follow: an hourly model of evening adequacy with storage and solar; the value of storage by network area from the constraint premium; and a plant-level fleet table of Israel's conventional and solar capacity by owner and age."
+   ]
+  },
+  {
+   "key": "app_plan",
+   "num": "Appendix A",
+   "head": "Registered plan (fixed before the analysis)",
+   "text": [
+    "The plan below was written, hashed and stored before the data were analysed. The analysis code refuses to run if the stored plan and the plan in the code differ, unless an amendment with a reason is recorded; amendments are shown at the top of the report."
+   ]
+  },
+  {
+   "key": "app_agenda",
+   "num": "Appendix B",
+   "head": "Agenda: the questions this report answers",
+   "text": [
+    "The questions below were recorded, with a time stamp and a fingerprint, when the study was first registered. The editor checks that every question has a section that answers it and that the section holds the evidence the question needs: a cited source, a number, or a table or figure. The check shows that a question was given a place and evidence; whether the answer is right is for the reader and the skeptic to judge."
+   ]
+  },
+  {
+   "key": "app_critique",
+   "num": "Appendix C",
+   "head": "Critique of the plan before the run",
+   "text": [
+    "Before any data were analysed, the lab's critic checked the registered plan against fixed design standards; a failed blocking check stops the analysis. Where a language-model key was available, three readers, each told to concentrate on design, statistics or data, also listed objections and a chair merged their lists. These notes are advisory: the plan was already fixed, so they could not change it, and they are reproduced unedited."
+   ]
+  },
+  {
+   "key": "app_data",
+   "num": "Appendix D",
+   "head": "Data provenance",
+   "text": [
+    "Every input was copied into a dated snapshot before the analysis ran, and each file was fingerprinted with a cryptographic hash. The verifier recomputes the hashes and refuses a snapshot that changed. The table lists each file, the rows it holds where counted, the start of its fingerprint and the source it came from; the full references, with licences and access dates, are at the end."
+   ]
+  },
+  {
+   "key": "app_review",
+   "num": "Appendix E",
+   "head": "Skeptic review",
+   "text": [
+    "The skeptic applies fixed checks with thresholds set in the plan. A critical finding stops the study from being called supported; a major finding must be disclosed in the report, and the verifier checks that it is; minor findings are listed.",
+    "A language model was also asked to list further ways the conclusion could be wrong. Its notes are advisory, did not change the outcome, and are reproduced unedited."
+   ]
+  },
+  {
+   "key": "app_verify",
+   "num": "Appendix F",
+   "head": "Verification and reproducibility",
+   "text": [
+    "Before a report is published, an independent verifier re-runs the analysis on the frozen snapshot and checks the conditions below. A report that fails any check is kept in the lab but is not published on the website."
+   ]
+  },
+  {
+   "key": "app_editor",
+   "num": "Appendix G",
+   "head": "Editorial review",
+   "text": [
+    "Before a report may be posted, the lab's editor checks it against fixed publication standards: structure, length, sources for every table and figure, citations in every evidence section, sentence length and overclaiming words. Blocking checks must all pass; the others are noted for the next edition."
+   ]
+  }
+ ]
+}

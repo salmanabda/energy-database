@@ -1,0 +1,76 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+8774,BbSP} Acciona I,Solar PV,50.0,"MW, basis not stated",,,,,24.433,32.699,gppd
+8775,BbSP} Acciona II,Solar PV,50.0,"MW, basis not stated",,,,,24.418,32.699,gppd
+8776,BbSP} Alcazar,Solar PV,50.0,"MW, basis not stated",,,,,24.448,32.705,gppd
+8777,BbSP} Alfanar,Solar PV,50.0,"MW, basis not stated",,,,,24.418,32.729,gppd
+8778,BbSP} DT I,Solar PV,20.0,"MW, basis not stated",,,,,24.448,32.691,gppd
+8779,BbSP} FAS,Solar PV,50.0,"MW, basis not stated",,,,,24.433,32.723,gppd
+8780,BbSP} Infinity 1,Solar PV,50.0,"MW, basis not stated",,,,,24.448,32.717,gppd
+8781,BbSP} Infinity 2,Solar PV,50.0,"MW, basis not stated",,,,,24.418,32.735,gppd
+8782,BbSP} SP I,Solar PV,50.0,"MW, basis not stated",,,,,24.448,32.735,gppd
+8783,BbSP} SP II,Solar PV,150.0,"MW, basis not stated",,,,,24.448,32.729,gppd
+8784,BbSP} Vogt/Hareon,Solar PV,50.0,"MW, basis not stated",,,,,24.417,32.723,gppd
+8785,BbSP} Vogt/Lekela,Solar PV,50.0,"MW, basis not stated",,,,,24.433,32.729,gppd
+8786,BbSP} Voltalia,Solar PV,25.0,"MW, basis not stated",,,,,24.43,32.741,gppd
+8787,Kuraymat ISCC,Solar PV,20.0,"MW, basis not stated",,,,,29.278,31.249,gppd
+8788,Marsa Alam Solar Power Station,Solar PV,6.0,"MW, basis not stated",,2016.0,,,25.062648,34.87282,"gppd, osm"
+8789,Shalateen Solar Power Station,Solar PV,5.0,"MW, basis not stated",,2016.0,,,23.127233,35.612411,"gppd, osm"
+8790,Sharm el Sheikh,Solar PV,5.0,"MW, basis not stated",,,,,27.9335,34.2986,gppd
+8791,Siwa Solar PV Plant,Solar PV,10.0,"MW, basis not stated",,2015.0,,Al Behira Electrical Distribution Company,29.178396,25.5154,"gppd, osm"
+8792,Toshka,Solar PV,20.0,"MW, basis not stated",,,,,23.54,30.21,gppd
+26605,Toshka solar farm,Solar PV,20.0,"MW, basis not stated",,2017.0,,Complete Energy Solutions,22.654215,31.347954,osm
+26609,Halayeb Solar Power Station,Solar PV,1.0,"MW, basis not stated",,2016.0,,,22.174679,36.667833,osm
+26610,Abu Ramad Solar Power Station,Solar PV,2.0,"MW, basis not stated",,2016.0,,,22.40443,36.408787,osm
+26616,Benban Solar Park,Solar PV,1800.0,MWdc,,2019.0,Infinity Power and Hassan Allam Utilities Energy,,24.425403,32.719777,osm
+26617,AMEA Kom Ombo Solar Power Plant,Solar PV,560.0,MWdc,,2022.0,AMEA Power,AMEA Power,24.583124,32.68247,osm
+26619,Kom Ombo Solar Power Station,Solar PV,26.0,"MW, basis not stated",,2020.0,,,24.614564,32.810532,osm
+26620,ACWA Kom Ombo Solar Power Station,Solar PV,200.0,"MW, basis not stated",,,,,24.614229,32.794843,osm
+26622,Obelisk Solar Power Plant,Solar PV,1100.0,MWdc,,2026.0,Scatec,Scatec,25.892816,32.288819,osm
+26629,Zafarana Solar Power Station,Solar PV,43.0,"MW, basis not stated",,2022.0,,,29.17729,32.543842,osm
+26635,Sukari Gold Mine Solar Plant,Solar PV,36.0,"MW, basis not stated",,,,,24.976126,34.712902,osm
+26818,"Nabq ""Global"" solar farm phase 1",Solar PV,10.0,"MW, basis not stated",,,,,27.934791,34.295639,osm
+26819,"Nabq ""Global"" solar farm phase 2",Solar PV,10.0,"MW, basis not stated",,,,,27.932268,34.295427,osm
+136002,Abu Kir,Gas,2236.0,"MW, basis not stated",,,,,31.2694,30.1409,gppd
+136003,Abu Sultan,Gas,600.0,"MW, basis not stated",,,,,30.4025,32.3086,gppd
+136004,Arish,Gas,66.0,"MW, basis not stated",,1995.0,,,31.1162,33.6824,gppd
+136005,Assiut,Oil,90.0,"MW, basis not stated",,,,,27.1757,31.2013,gppd
+136006,Aswan Dam II,Hydro,550.0,"MW, basis not stated",,1985.0,,,23.9721,32.8828,gppd
+136007,Ataka,Gas,900.0,"MW, basis not stated",,,,,29.9364,32.472,gppd
+136008,Banha,Gas,500.0,"MW, basis not stated",,2014.0,,,30.4974,31.2234,gppd
+136009,Cairo North,Gas,1250.0,"MW, basis not stated",,2004.0,,CEPC,30.108,31.266,gppd
+136010,Cairo South,Gas,715.0,"MW, basis not stated",,,,,29.8669,31.2914,gppd
+136011,Cairo West,Gas,1360.0,"MW, basis not stated",,,,,30.1387,31.1672,gppd
+136012,Damanhour,Gas,458.0,"MW, basis not stated",,,,,31.0817,30.4293,gppd
+136013,Damietta,Gas,1200.0,"MW, basis not stated",,,,,31.3815,31.7236,gppd
+136014,Damietta West,Gas,500.0,"MW, basis not stated",,2012.0,,,31.4423,31.6064,gppd
+136015,El-Atf,Gas,750.0,"MW, basis not stated",,,,,31.1851,30.5291,gppd
+136016,El-Seiuf,Gas,200.0,"MW, basis not stated",,,,,31.2158,29.9953,gppd
+136017,El-Tebeen,Gas,700.0,"MW, basis not stated",,2010.0,,,29.776,31.2983,gppd
+136018,Esna,Hydro,86.0,"MW, basis not stated",,1993.0,,,25.3177,32.5544,gppd
+136019,High Dam,Hydro,2100.0,"MW, basis not stated",,1967.0,,,23.9721,32.8828,gppd
+136020,Hurghada,Oil,143.0,"MW, basis not stated",,,,,27.122,33.82,gppd
+136021,Kafr El-Dawar,Gas,440.0,"MW, basis not stated",,,,,31.1293,30.1932,gppd
+136022,Karmouz,Oil,23.0,"MW, basis not stated",,1980.0,,,31.176,29.914,gppd
+136023,Kuriemat 2,Gas,2754.0,"MW, basis not stated",,,,,29.2693,31.224,gppd
+136024,Kuriemat Solar/Thermal,Gas,120.0,"MW, basis not stated",,2011.0,,,29.2793,31.2486,gppd
+136025,Mahmoudia,Gas,317.0,"MW, basis not stated",,,,,31.1759,30.5289,gppd
+136026,Matrouh,Gas,60.0,"MW, basis not stated",,1990.0,,,31.3525,27.2453,gppd
+136027,Naga Hamadi,Hydro,64.0,"MW, basis not stated",,2008.0,,,26.1522,32.1453,gppd
+136028,New Gas Damietta,Gas,500.0,"MW, basis not stated",,2011.0,,,31.3822,31.7196,gppd
+136029,New Gas Shabab,Gas,1000.0,"MW, basis not stated",,2011.0,,,30.4653,31.9234,gppd
+136030,North Giza,Gas,2250.0,"MW, basis not stated",,2014.0,,,30.2483,30.9471,gppd
+136031,Nubaria,Gas,2250.0,"MW, basis not stated",,,,,30.6993,30.6671,gppd
+136032,October 6th,Gas,600.0,"MW, basis not stated",,2012.0,,,30.054,31.0456,gppd
+136033,Oyoun Mousa,Gas,640.0,"MW, basis not stated",,2001.0,,,29.9115,32.5948,gppd
+136034,Port Said,Gas,48.0,"MW, basis not stated",,1997.0,,,31.2563,32.3171,gppd
+136035,PortSaid East,Gas,683.0,"MW, basis not stated",,2003.0,,,31.0995,32.5202,gppd
+136036,Shabab,Gas,100.0,"MW, basis not stated",,1982.0,,,30.4659,31.9269,gppd
+136037,Sharm El-Sheikh,Oil,144.0,"MW, basis not stated",,,,,27.8773,34.3048,gppd
+136038,Shoubra El-Kheima,Gas,1295.0,"MW, basis not stated",,,,,30.1239,31.2376,gppd
+136039,Sidi Krir,Gas,2092.0,"MW, basis not stated",,,,,31.043,29.6652,gppd
+136040,Suez Gulf,Gas,683.0,"MW, basis not stated",,2002.0,,,29.6188,32.3532,gppd
+136041,Talkha,Gas,1460.0,"MW, basis not stated",,,,,31.0622,31.3921,gppd
+136042,Wadi Hof,Gas,100.0,"MW, basis not stated",,1985.0,,,29.8757,31.3194,gppd
+136043,Walidia,Oil,600.0,"MW, basis not stated",,,,,27.2111,31.1614,gppd
+136044,Zafarana,Wind,547.0,"MW, basis not stated",,,,,29.2392,32.5983,gppd
+181716,NutroCloud,Data center,,,,,,7tteam,30.841898,30.867859,osm_dc

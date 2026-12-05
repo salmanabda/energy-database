@@ -1,0 +1,86 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+12545,台電彰濱太陽光電廠,Solar PV,100.0,"MW, basis not stated",,2019.0,,台灣電力公司,24.100851,120.389686,"gppd, osm"
+12546,Kouhu,Solar PV,5.0,"MW, basis not stated",,,,,23.58,120.2,gppd
+12547,Sen Jing,Solar PV,9.3,"MW, basis not stated",,,,,24.217117,120.616901,"gppd, osm"
+36517,鳳山水庫太陽光電場,Solar PV,2.0,"MW, basis not stated",,,,,22.536472,120.385814,osm
+36626,,Solar PV,2.0,"MW, basis not stated",,,,,22.820648,120.231698,osm
+36730,七股太陽光電場,Solar PV,1.8,"MW, basis not stated",,2018.0,,台灣電力公司,23.096769,120.137554,osm
+36731,森崴七股光電場,Solar PV,77.0,"MW, basis not stated",,,,森崴能源股份有限公司,23.159881,120.09535,osm
+36738,奇美綠能園區,Solar PV,15.272,"MW, basis not stated",,2020.0,,奇美綠能,23.127389,120.331127,osm
+36755,曄恆嘉義鹽地太陽光電廠,Solar PV,19.999,"MW, basis not stated",,2019.0,,寶島陽光;曄恆能源,23.313291,120.168963,osm
+36756,Budai Xinwen Floating solar farm (嘉義布袋新塭滯洪池水面型太陽能光電),Solar PV,35.5,"MW, basis not stated",,,,,23.318023,120.167166,osm
+36760,韋能能源嘉義義竹電廠,Solar PV,70.2,"MW, basis not stated",,2019.0,,韋能能源,23.330433,120.184814,osm
+36762,,Solar PV,18.5,"MW, basis not stated",,,,,23.371568,120.2366,osm
+36800,雲林新興發電廠,Solar PV,271.0,"MW, basis not stated",,2022.0,,碩力光能股份有限公司,23.727908,120.16069,osm
+36803,內埔子水庫太陽光電場,Solar PV,1.972,MWdc,,,,,23.533012,120.494482,osm
+36817,Changbin Lunwei East No. 4 (彰濱崙尾東四號),Solar PV,192.3,"MW, basis not stated",,,,華暄綠能,24.108575,120.424367,osm
+36818,,Solar PV,119.7,MWdc,,,,,24.095029,120.411485,osm
+36819,,Solar PV,29.3,MWdc,,,,,24.095933,120.426101,osm
+36820,Changbin Lunwei East No. 1 & 2 (彰濱崙尾東一號暨二號海上型太陽能電廠),Solar PV,181.0,"MW, basis not stated",,2021.0,,辰亞能源公司,24.11826,120.426252,osm
+36943,,Solar PV,1.999,"MW, basis not stated",,,,,24.893018,120.993848,osm
+36947,,Solar PV,1.999,"MW, basis not stated",,,,,24.895368,121.029698,osm
+36948,桃園後庄掩埋場,Solar PV,2.997,"MW, basis not stated",,2017.0,,大同智能,24.946165,121.00961,osm
+37024,興達太陽能發電廠,Solar PV,1.627,"MW, basis not stated",,,,,22.85248,120.201919,osm
+37025,五甲尾滯洪池光電廠,Solar PV,4.999,"MW, basis not stated",,,,,22.82684,120.295375,osm
+37026,成勁關廟電廠,Solar PV,3.483,"MW, basis not stated",,,,成勁電力公司,22.89426,120.353112,osm
+37027,天篷第一期太陽能電廠,Solar PV,79.98,"MW, basis not stated",,,,天篷能源股份有限公司,23.113819,120.134117,osm
+37028,天禽第一期太陽能電廠,Solar PV,19.567,"MW, basis not stated",,,,天禽能源股份有限公司,23.139012,120.131845,osm
+37029,台南鹽田光電場,Solar PV,150.0,"MW, basis not stated",,2020.0,,台灣電力公司,23.179515,120.108888,osm
+37030,天衝太陽能電廠,Solar PV,116.51,"MW, basis not stated",,2021.0,,天衝能源股份有限公司,23.143315,120.129191,osm
+37031,烏山頭水庫水面型太陽光電,Solar PV,13.705,"MW, basis not stated",,2022.0,,,23.191341,120.378278,osm
+37032,新塭滯洪池太陽光電發電廠,Solar PV,35.513,"MW, basis not stated",,2020.0,,永鑫能源,23.318023,120.167166,osm
+37034,速力綠能芳苑發電廠,Solar PV,8.2,"MW, basis not stated",,2021.0,,台灣速力綠能股份有限公司,23.923758,120.32591,osm
+37037,,Solar PV,1.999,"MW, basis not stated",,2018.0,,,24.890711,120.980332,osm
+37038,,Solar PV,1.999,"MW, basis not stated",,2018.0,,,24.890455,121.015464,osm
+37039,,Solar PV,1.978,"MW, basis not stated",,2018.0,,,24.90336,121.009845,osm
+37040,,Solar PV,1.987,"MW, basis not stated",,2019.0,,,24.91685,121.030061,osm
+37041,,Solar PV,1.982,"MW, basis not stated",,2017.0,,,24.937482,121.008651,osm
+37042,,Solar PV,1.86,"MW, basis not stated",,2019.0,,,24.932355,121.036733,osm
+143643,Changbin,Wind,96.0,"MW, basis not stated",,2007.0,,,23.3167,121.4566,gppd
+143644,Changhua power station,Coal,271.0,"MW, basis not stated",,1995.0,Formosa Chemicals & Fibers,,24.0929,120.5608,gppd
+143645,Chiahui,Gas,670.0,"MW, basis not stated",,2004.0,,,23.5072,120.4352,gppd
+143646,Chinshan,Nuclear,1272.0,"MW, basis not stated",,,,,25.2861,121.5874,gppd
+143647,Chuying,Hydro,2.0,"MW, basis not stated",,1941.0,,,22.8554,120.535,gppd
+143648,Daguan Erchang,Hydro,1000.0,"MW, basis not stated",,1985.0,,,23.8542,120.8701,gppd
+143649,Dah-Tarn,Gas,4380.0,"MW, basis not stated",,,,,25.027,121.048,gppd
+143650,Datan,Wind,14.0,"MW, basis not stated",,2005.0,,,23.3979,121.3603,gppd
+143651,Datan wind,Wind,15.1,"MW, basis not stated",,,,,23.3979,121.3603,gppd
+143652,Ho-Ping power station,Coal,1296.0,"MW, basis not stated",,2002.0,Ho-Ping Power Co,,24.3078,121.7635,gppd
+143653,Houli,Hydro,1.0,"MW, basis not stated",,2010.0,,,24.3108,120.7214,gppd
+143654,Hsiehho,Oil,2000.0,"MW, basis not stated",,,,,25.1572,121.7398,gppd
+143655,Hsinkang SK power station,Coal,361.0,"MW, basis not stated",,1995.0,Formosa Chemicals & Fibers,,23.5186,120.3749,gppd
+143656,Hsinta (coal),Coal,2200.0,"MW, basis not stated",,,,,22.8558,120.1972,gppd
+143657,Hsinta (gas),Gas,2410.0,"MW, basis not stated",,,,,22.8519,120.1991,gppd
+143658,Jenwu Plant,Coal,362.0,"MW, basis not stated",,1989.0,Formosa Plastics Corp,,22.7016,120.335,gppd
+143659,Kuosheng,Nuclear,2040.0,"MW, basis not stated",,,,,25.2025,121.6629,gppd
+143660,Linkou,Gas,300.0,"MW, basis not stated",,1998.0,,,25.1195,121.299,gppd
+143661,Linkou Wind,Wind,6.0,"MW, basis not stated",,2011.0,,,23.1363,120.4883,gppd
+143662,Maanshan,Nuclear,1902.0,"MW, basis not stated",,,,,21.9589,120.7501,gppd
+143663,Mailao,Coal,4200.0,"MW, basis not stated",,,,,23.8033,120.1902,gppd
+143664,Miaoli,Wind,50.0,"MW, basis not stated",,2006.0,,,24.614,120.7874,gppd
+143665,Ming-Hu,Hydro,1000.0,"MW, basis not stated",,,,,23.8544,120.8705,gppd
+143666,Ming-Tan,Hydro,1602.0,"MW, basis not stated",,,,,23.8364,120.8678,gppd
+143667,Nanpu (NG),Gas,800.0,"MW, basis not stated",,,,,22.601,120.2995,gppd
+143668,Penghu,Wind,10.0,"MW, basis not stated",,,,,24.4408,120.8124,gppd
+143669,Shimen Wind,Wind,3.96,"MW, basis not stated",,2004.0,,,24.7572,121.1911,gppd
+143670,Shuili,Hydro,13.0,"MW, basis not stated",,1992.0,,,23.8117,120.8539,gppd
+143671,Shuilian,Hydro,9.5,"MW, basis not stated",,1985.0,,,23.8693,121.5097,gppd
+143672,Star Buck,Gas,490.0,"MW, basis not stated",,2009.0,,,24.0783,120.4116,gppd
+143673,Tachiachi,Hydro,180.0,"MW, basis not stated",,,,,24.2033,121.0071,gppd
+143674,Taichung,Gas,288.0,"MW, basis not stated",,,,,24.2131,120.485,gppd
+143675,Taizhong Taichung,Coal,5500.0,"MW, basis not stated",,,,,24.2131,120.485,gppd
+143676,Talin,Gas,550.0,"MW, basis not stated",,1995.0,,,22.5353,120.3368,gppd
+143677,Tunghsiao,Gas,1785.0,"MW, basis not stated",,1983.0,,,24.4905,120.6694,gppd
+143678,Yuanshan,Hydro,18.0,"MW, basis not stated",,1941.0,,,24.8858,120.9964,gppd
+175015,Changbin Lunwei East No. 3,Solar PV,67.3,"MW, basis not stated",,,,,24.100217,120.418787,osm
+181384,中華電信IDC台中黎明機房,Data center,,,,,,中華電信數據通信分公司,24.157894,120.634731,osm_dc
+183070,中華電信,Data center,,,,,,,22.668435,121.468979,osm_dc
+183107,中華電信 新北三多測量台,Data center,,,,,,,25.007331,121.412249,osm_dc
+183130,,Data center,,,,,,,25.029157,121.425958,osm_dc
+177335,ACER eDC,Data center,,,,,,,24.849783,121.181677,osm_dc
+183281,中華電信台南營運處第二客戶網路中心,Data center,,,,,,中華電信,22.96948,120.183335,osm_dc
+183514,,Data center,,,,,,,24.139971,120.426122,osm_dc
+183515,,Data center,,,,,,,24.13936,120.424312,osm_dc
+183516,,Data center,,,,,,,24.1385,120.42563,osm_dc
+183866,,Data center,,,,,,,25.028459,121.42022,osm_dc
+183867,,Data center,,,,,,,25.02864,121.420282,osm_dc

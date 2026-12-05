@@ -1,0 +1,233 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+77484,,Solar PV,1.6,"MW, basis not stated",,2020.0,,E.ON,55.86281,12.973122,osm
+77486,Forsby solpark,Solar PV,3.0,"MW, basis not stated",,,,Kraftringen,56.107158,13.150324,osm
+83155,Sparbanken Skånes Solcellspark,Solar PV,5.8,"MW, basis not stated",,2019.0,,,55.619232,13.675208,osm
+83219,Solpunkten,Solar PV,4.0,"MW, basis not stated",,2020.0,,C4 Energi,56.021867,14.178437,osm
+83223,,Solar PV,19.0,"MW, basis not stated",,,,,56.050914,14.668432,osm
+83224,,Solar PV,9.5,"MW, basis not stated",,2023.0,Svea Solar,Svea Solar,56.160688,14.63155,osm
+83227,Karlskrona Solpark,Solar PV,2.4,"MW, basis not stated",,,,Affärsverken,56.198398,15.637703,osm
+85110,Solsidan,Solar PV,2.7,"MW, basis not stated",,2016.0,,Varberg Energi;Coop Varberg,57.033132,12.382628,osm
+85112,Varberg Norra,Solar PV,4.8,"MW, basis not stated",,2021.0,,Solgrid,57.159162,12.290622,osm
+85114,Frillesås solpark,Solar PV,1.2,"MW, basis not stated",,2021.0,,Frillesås solpark AB,57.328857,12.203737,osm
+85119,Susegårdens Solpark,Solar PV,1.5,"MW, basis not stated",,2021.0,,E.ON,56.802026,12.802525,osm
+85130,NÄLs solpark,Solar PV,1.632,"MW, basis not stated",,2020.0,,,58.320239,12.268689,osm
+85132,MegaSol,Solar PV,1.0,"MW, basis not stated",,2015.0,,Arvika Kraft,59.678619,12.591588,osm
+85133,Henja solpark,Solar PV,15.5,"MW, basis not stated",,2024.0,,Sunna Group,57.277987,13.554901,osm
+85142,,Solar PV,100.0,"MW, basis not stated",,2025.0,,Alight,57.526168,15.822826,osm
+85143,,Solar PV,7.5,"MW, basis not stated",,2023.0,,Åbro Bryggeri,57.664232,15.832364,osm
+85152,Solcellsparken i Linköping,Solar PV,12.0,"MW, basis not stated",,2020.0,Infranode,Alight,58.437648,15.629583,osm
+85154,ETC Solpark,Solar PV,4.0,"MW, basis not stated",,2009.0,,ETC Sol,59.009209,16.206544,osm
+85158,Solparken,Solar PV,1.0,"MW, basis not stated",,2014.0,,Kraftpojkarna,59.62534,16.760333,osm
+85173,Vasakronan solcellspark,Solar PV,4.4,"MW, basis not stated",,2021.0,,Vattenfall,59.854763,17.703896,osm
+88370,Martin & Servera solpark,Solar PV,18.0,"MW, basis not stated",,2022.0,,Alight,55.48668,13.443743,osm
+88372,Nolato solar park,Solar PV,7.2,"MW, basis not stated",,2022.0,,Alight,55.941715,14.202409,osm
+88373,Nättraby Solpark,Solar PV,13.34,"MW, basis not stated",,2024.0,,Alight,56.232813,15.532657,osm
+88447,Nya Solevi,Solar PV,5.5,"MW, basis not stated",,2018.0,,Göteborg Energi AB,57.785688,11.871477,osm
+88448,Solinavium,Solar PV,5.5,"MW, basis not stated",,2021.0,,Göteborg Energi AB,57.736461,12.06564,osm
+88465,Strängnäs Solpark,Solar PV,14.0,"MW, basis not stated",,2020.0,,,59.370834,16.938775,osm
+127942,,Solar PV,4.3,"MW, basis not stated",,,,OKQ8/SunStreet Energy,60.523584,15.333734,osm
+127946,Östersund Solpark,Solar PV,3.0,"MW, basis not stated",,2019.0,,Östersund Solpark ekonomisk förening (Jämtkraft),63.203817,14.668674,osm
+143291,Ajaure,Hydro,86.0,"MW, basis not stated",,1967.0,100% Vattenfall,,65.5065,15.621,gppd
+143292,Akkats,Hydro,150.0,"MW, basis not stated",,1973.0,100% Vattenfall,,66.6314,19.8199,gppd
+143293,Alfta (Malvik),Hydro,32.0,"MW, basis not stated",,1945.0,Fortum,,61.3468,16.075,gppd
+143294,Alvkarleby,Hydro,116.0,"MW, basis not stated",,1991.0,100% Vattenfall,,60.5637,17.442,gppd
+143295,Angaback,Hydro,7.0,"MW, basis not stated",,1952.0,100% Statkraft,,56.4833,13.5,gppd
+143296,Anjan,Hydro,25.0,"MW, basis not stated",,1978.0,Fortum,,63.6833,12.6333,gppd
+143297,Aros,"Other (biomass, waste, geothermal, ...)",94.0,"MW, basis not stated",,,,,59.5883,16.5136,gppd
+143298,Asele,Hydro,27.0,"MW, basis not stated",,,100% Vattenfall,,64.102,17.2891,gppd
+143299,Avesta Lillfors,Hydro,22.0,"MW, basis not stated",,1981.0,Fortum,,60.15,16.1667,gppd
+143300,Avesta Storfors,Hydro,15.0,"MW, basis not stated",,,Fortum,,60.1454,16.1679,gppd
+143301,Avestaforsen,Hydro,24.0,"MW, basis not stated",,2007.0,Fortum,,60.1454,16.1679,gppd
+143302,Bassalt,Hydro,8.0,"MW, basis not stated",,1910.0,100 %,,56.75,13.2833,gppd
+143303,Bastusel,Hydro,107.0,"MW, basis not stated",,1972.0,100% Vattenfall,,65.4023,18.6727,gppd
+143304,Batfors,Hydro,42.0,"MW, basis not stated",,,6.6% Statkraft,,65.1167,21.1,gppd
+143305,Bergeforsen,Hydro,166.0,"MW, basis not stated",,1955.0,100% Vattenfall,,62.5204,17.3875,gppd
+143306,Bergvattnet,Hydro,21.0,"MW, basis not stated",,1968.0,100% Statkraft,,64.55,15.2333,gppd
+143307,Bergvik,Hydro,16.2,"MW, basis not stated",,1961.0,Fortum,,61.2667,16.85,gppd
+143308,Bjorkhojden,Wind,288.0,"MW, basis not stated",,,100% Statkraft,,63.423,16.1473,gppd
+143309,Bjorna,Hydro,17.0,"MW, basis not stated",,1986.0,90.1% Statkraft,,63.5667,18.55,gppd
+143310,Bjurfors Nedre,Hydro,78.0,"MW, basis not stated",,1959.0,100% Statkraft,,60.065,15.9237,gppd
+143311,Bjurfors Ovre,Hydro,42.0,"MW, basis not stated",,1961.0,100% Statkraft,,60.065,15.9237,gppd
+143312,Blyberg,Hydro,15.0,"MW, basis not stated",,1967.0,Fortum,,61.15,14.1833,gppd
+143313,Boden,Hydro,80.0,"MW, basis not stated",,1972.0,100% Vattenfall,,65.8078,21.6716,gppd
+143314,Brynge,Hydro,5.0,"MW, basis not stated",,1994.0,100% Statkraft,,63.2909,18.7153,gppd
+143315,Bullerforsen,Hydro,47.0,"MW, basis not stated",,,Fortum,,60.4858,15.4371,gppd
+143316,Dejefors,Hydro,20.0,"MW, basis not stated",,1906.0,Fortum,,59.6167,13.4667,gppd
+143317,Domnarvet,Hydro,22.0,"MW, basis not stated",,1994.0,Fortum,,60.4858,15.4371,gppd
+143318,Dromme,Hydro,2.0,"MW, basis not stated",,1993.0,100% Statkraft,,63.25,18.25,gppd
+143319,Dönje,Hydro,72.0,"MW, basis not stated",,1953.0,Fortum,,61.3956,16.4041,gppd
+143320,Eldforsen,Hydro,9.0,"MW, basis not stated",,1935.0,Fortum,,60.5089,14.2246,gppd
+143321,Fors,Hydro,3.0,"MW, basis not stated",,1992.0,100% Statkraft,,58.753,17.0079,gppd
+143322,Forshaga,Hydro,6.6,"MW, basis not stated",,1916.0,Fortum,,59.5254,13.4813,gppd
+143323,Forshult,Hydro,24.0,"MW, basis not stated",,1911.0,Fortum,,60.9667,12.4667,gppd
+143324,Forshuvud,Hydro,44.0,"MW, basis not stated",,,Fortum,,60.4858,15.4371,gppd
+143325,Forsmark,Nuclear,3160.0,"MW, basis not stated",,1985.0,Vattenfall AB,Vattenfall AB,60.4028,18.1744,gppd
+143326,Forsmo,Hydro,158.0,"MW, basis not stated",,1948.0,100% Vattenfall,,63.2713,17.1987,gppd
+143327,Froslida,Hydro,2.4,"MW, basis not stated",,1983.0,100% Statkraft,,57.4536,12.0056,gppd
+143328,Frykfors,Hydro,4.7,"MW, basis not stated",,1907.0,Fortum,,59.5072,13.3139,gppd
+143329,Furudal,Hydro,3.7,"MW, basis not stated",,,Fortum,,61.1667,15.1333,gppd
+143330,Gaddede,Hydro,22.0,"MW, basis not stated",,1974.0,100% Statkraft,,64.5,14.15,gppd
+143331,Gallejuar,Hydro,220.0,"MW, basis not stated",,1964.0,100% Vattenfall,,65.1141,19.4644,gppd
+143332,Gammelänge,Hydro,78.0,"MW, basis not stated",,1944.0,Fortum,,63.1419,16.1611,gppd
+143333,Gardikfors,Hydro,60.0,"MW, basis not stated",,1963.0,100% Vattenfall,,65.4763,15.8566,gppd
+143334,Gejman,Hydro,66.0,"MW, basis not stated",,1970.0,100% Vattenfall,,65.572,15.1816,gppd
+143335,Gidbole,Hydro,12.0,"MW, basis not stated",,1985.0,90.1% Statkraft,,63.4,19.05,gppd
+143336,Gidea,Hydro,17.0,"MW, basis not stated",,1986.0,90.1% Statkraft,,63.55,18.6167,gppd
+143337,Gideabacka,Hydro,14.0,"MW, basis not stated",,1995.0,90.1% Statkraft,,63.3333,19.1,gppd
+143338,Glava,Hydro,16.0,"MW, basis not stated",,1958.0,Fortum,,59.55,12.55,gppd
+143339,Grundfors,Hydro,108.0,"MW, basis not stated",,1958.0,100% Vattenfall,,64.9654,17.5797,gppd
+143340,Halvfari,Hydro,24.0,"MW, basis not stated",,1978.0,Fortum,,60.1667,15.0667,gppd
+143341,Hammarforsen,Hydro,80.0,"MW, basis not stated",,1928.0,100 %,,60.0167,18.5333,gppd
+143342,Harrsele,Hydro,223.0,"MW, basis not stated",,1957.0,51% Statkraft,,64.0155,19.5619,gppd
+143343,Harspranget,Hydro,871.0,"MW, basis not stated",,1919.0,100% Vattenfall,,66.8857,19.8186,gppd
+143344,Hermansboda,Hydro,12.0,"MW, basis not stated",,1962.0,Fortum,,62.55,15.8333,gppd
+143345,Hogabjar-Karsas,Wind,38.4,"MW, basis not stated",,,50% Vattenfall,,56.9162,12.8229,gppd
+143346,Hoge Vag,Wind,38.0,"MW, basis not stated",,2015.0,50% Vattenfall,,55.8846,13.9647,gppd
+143347,Hojum,Hydro,184.0,"MW, basis not stated",,1941.0,100% Vattenfall,,58.2804,12.2787,gppd
+143348,Holleforsen,Hydro,151.0,"MW, basis not stated",,,100% Vattenfall,,62.9509,16.6681,gppd
+143349,Horrmundsvalla,Hydro,6.5,"MW, basis not stated",,1960.0,Fortum,,61.2833,13.15,gppd
+143350,Hoting,Hydro,14.0,"MW, basis not stated",,1978.0,100 %,,64.1167,16.1667,gppd
+143351,Hummelforsen,Hydro,10.7,"MW, basis not stated",,1955.0,Fortum,,59.4589,18.5942,gppd
+143352,Hylte,Hydro,26.0,"MW, basis not stated",,1989.0,100% Statkraft,,57.4536,12.0056,gppd
+143353,Hässelby,"Other (biomass, waste, geothermal, ...)",75.0,"MW, basis not stated",,1959.0,Fortum,,59.3623,17.8241,gppd
+143354,Höljes,Hydro,127.8,"MW, basis not stated",,1962.0,Fortum,,60.9511,12.5432,gppd
+143355,Idbaksverket,"Other (biomass, waste, geothermal, ...)",35.0,"MW, basis not stated",,1997.0,100% Vattenfall,,58.743,17.0006,gppd
+143356,Jarkvissle,Hydro,96.0,"MW, basis not stated",,1959.0,100% Vattenfall,,62.3913,17.3063,gppd
+143357,Jordbro,"Other (biomass, waste, geothermal, ...)",20.0,"MW, basis not stated",,1968.0,100% Vattenfall,,59.1497,18.1167,gppd
+143358,Juktan,Hydro,26.0,"MW, basis not stated",,1978.0,100% Vattenfall,,65.0959,17.1173,gppd
+143359,Juktan Vind,Wind,27.0,"MW, basis not stated",,2014.0,50% Vattenfall,,65.0959,17.1173,gppd
+143360,Juveln,Hydro,14.0,"MW, basis not stated",,1978.0,Fortum,,63.7167,13.15,gppd
+143361,Karlshamn,Hydro,1020.0,"MW, basis not stated",,,,,56.1522,14.8325,gppd
+143362,Karsefors,Hydro,34.2,"MW, basis not stated",,1930.0,100% Statkraft,,56.5121,13.0437,gppd
+143363,Kilforsem,Hydro,296.0,"MW, basis not stated",,1953.0,100% Vattenfall,,63.5423,16.7629,gppd
+143364,Krakerud,Hydro,22.0,"MW, basis not stated",,1921.0,Fortum,,59.5833,13.6833,gppd
+143365,Krokströmmen,Hydro,103.0,"MW, basis not stated",,1952.0,Fortum,,62.0411,14.9004,gppd
+143366,Kroppstadfors,Hydro,3.5,"MW, basis not stated",,1959.0,Fortum,,59.6553,12.5852,gppd
+143367,Krångede,Hydro,250.2,"MW, basis not stated",,1936.0,Fortum,,63.1462,16.0706,gppd
+143368,Kvarnaholm,Hydro,5.6,"MW, basis not stated",,1958.0,100% Statkraft,,60.45,14.55,gppd
+143369,Kvarnsveden 1,Hydro,28.0,"MW, basis not stated",,1975.0,Fortum,,60.5315,17.4156,gppd
+143370,Kvarnsveden 2,Hydro,30.0,"MW, basis not stated",,1996.0,Fortum,,60.5638,17.4422,gppd
+143371,Kvistforsen,Hydro,140.0,"MW, basis not stated",,1962.0,100% Statkraft,,64.7507,20.9528,gppd
+143372,Kymmen,Hydro,55.0,"MW, basis not stated",,1987.0,Fortum,,59.95,12.75,gppd
+143373,Laforsen,Hydro,57.0,"MW, basis not stated",,1953.0,Fortum,,61.95,15.5167,gppd
+143374,Laholm,Hydro,11.3,"MW, basis not stated",,1932.0,100 %,,56.5121,13.0437,gppd
+143375,Landafors,Hydro,11.2,"MW, basis not stated",,1976.0,Fortum,,61.25,16.6333,gppd
+143376,Lanforsen,Hydro,44.0,"MW, basis not stated",,,Fortum,,60.55,17.7667,gppd
+143377,Langbjorn,Hydro,98.0,"MW, basis not stated",,1959.0,100% Vattenfall,,63.6366,16.7762,gppd
+143378,Langed,Hydro,5.5,"MW, basis not stated",,,100% Vattenfall,,58.9167,12.3,gppd
+143379,Lango,Hydro,1.0,"MW, basis not stated",,1956.0,100% Statkraft,,58.4331,16.9667,gppd
+143380,Lasele,Hydro,165.0,"MW, basis not stated",,,100% Vattenfall,,63.5548,16.8289,gppd
+143381,Laxede,Hydro,222.0,"MW, basis not stated",,,100% Vattenfall,,66.2242,20.86,gppd
+143382,Lenninge,Hydro,2.7,"MW, basis not stated",,1982.0,Fortum,,61.3167,16.4333,gppd
+143383,Leringsforsen,Hydro,9.0,"MW, basis not stated",,1944.0,100% Vattenfall,,62.5667,16.4167,gppd
+143384,Letsi,Hydro,486.0,"MW, basis not stated",,1967.0,100% Vattenfall,,66.5024,20.3797,gppd
+143385,Ligga,Hydro,332.0,"MW, basis not stated",,1957.0,100% Vattenfall,,66.8094,19.8968,gppd
+143386,Lilla Edet,Hydro,46.0,"MW, basis not stated",,1926.0,100% Vattenfall,,58.1356,12.1199,gppd
+143387,Lillgrund,Wind,110.0,"MW, basis not stated",,2007.0,100% Vattenfall,,55.5167,12.7833,gppd
+143388,Lindbyn,Hydro,11.0,"MW, basis not stated",,1953.0,Fortum,,60.5167,14.9667,gppd
+143389,Lottefors,Hydro,13.6,"MW, basis not stated",,1958.0,Fortum,,61.4167,16.4,gppd
+143390,Malgomaj,Hydro,10.0,"MW, basis not stated",,1982.0,100 %,,64.8,16.0167,gppd
+143391,Matfors,Hydro,21.0,"MW, basis not stated",,1982.0,100% Statkraft,,62.35,17.0333,gppd
+143392,Messaure,Hydro,463.0,"MW, basis not stated",,1963.0,100% Vattenfall,,66.6855,20.3359,gppd
+143393,Midskog,Hydro,155.0,"MW, basis not stated",,1944.0,100% Vattenfall,,63.2395,15.2372,gppd
+143394,Moforsen,Hydro,135.0,"MW, basis not stated",,,,,63.3683,16.9876,gppd
+143395,Morttjarnberget Winf Farm,Wind,85.0,"MW, basis not stated",,,60% Statkraft,,62.7212,15.9471,gppd
+143396,Motala,"Other (biomass, waste, geothermal, ...)",3.7,"MW, basis not stated",,1998.0,100% Vattenfall,,58.5371,15.0365,gppd
+143397,Munkfors,Hydro,33.0,"MW, basis not stated",,1931.0,Fortum,,59.8386,13.5436,gppd
+143398,Namforsen,Hydro,115.0,"MW, basis not stated",,1946.0,100% Vattenfall,,63.4402,16.8804,gppd
+143399,Nas,Hydro,24.0,"MW, basis not stated",,1978.0,100% Vattenfall,,60.45,14.4833,gppd
+143400,Nasudden,Wind,10.2,"MW, basis not stated",,1983.0,100% Vattenfall,,57.1,18.25,gppd
+143401,Naverede,Hydro,70.0,"MW, basis not stated",,1955.0,100% Vattenfall,,63.2207,15.3219,gppd
+143402,Nederede,Hydro,16.0,"MW, basis not stated",,,100 %,,62.4333,16.4833,gppd
+143403,Noppikoski,Hydro,10.0,"MW, basis not stated",,1967.0,Fortum,,61.5,14.8333,gppd
+143404,Noreborg,Hydro,3.0,"MW, basis not stated",,1958.0,Fortum,,59.7667,12.3167,gppd
+143405,Nya Öresundsverket,Gas,440.0,"MW, basis not stated",,,,,55.6261,13.0404,gppd
+143406,Nyebro,Hydro,1.4,"MW, basis not stated",,1983.0,100% Statkraft,,56.9333,13.0667,gppd
+143407,Olidan,Hydro,104.0,"MW, basis not stated",,1910.0,100% Vattenfall,,58.275,12.2727,gppd
+143408,Oskarshamn,Nuclear,2603.0,"MW, basis not stated",,,,,57.413,16.6683,gppd
+143409,Parki,Hydro,19.0,"MW, basis not stated",,,100% Vattenfall,,66.7667,17.5333,gppd
+143410,Parteboda,Hydro,35.0,"MW, basis not stated",,1960.0,Fortum,,62.5167,15.7833,gppd
+143411,Pengfors,Hydro,69.0,"MW, basis not stated",,1954.0,100% Vattenfall,,63.9304,19.6661,gppd
+143412,Porjus,Hydro,430.0,"MW, basis not stated",,1975.0,100% Vattenfall,,66.959,19.8023,gppd
+143413,Porsi,Hydro,282.0,"MW, basis not stated",,1967.0,100% Vattenfall,,66.4288,20.6518,gppd
+143414,Ringhals,Nuclear,3932.0,"MW, basis not stated",,1981.0,Vattenfall,Vattenfall,57.2574,12.1087,gppd
+143415,Ritsem,Hydro,304.0,"MW, basis not stated",,1977.0,100% Vattenfall,,67.732,17.49,gppd
+143416,Rottnen,Hydro,17.0,"MW, basis not stated",,1998.0,Fortum,,57.0167,14.9,gppd
+143417,Rusfors,Hydro,45.0,"MW, basis not stated",,1962.0,100% Vattenfall,,64.7129,18.2534,gppd
+143418,Rya,Gas,261.0,"MW, basis not stated",,,,,57.6924,11.8905,gppd
+143419,Seitevare,Hydro,214.0,"MW, basis not stated",,,100% Vattenfall,,66.9764,18.5748,gppd
+143420,Selsfors,Hydro,61.0,"MW, basis not stated",,1944.0,10.6 %,,64.2167,20.3167,gppd
+143421,Sillre,Hydro,11.0,"MW, basis not stated",,1987.0,100% Vattenfall,,62.3913,17.3063,gppd
+143422,Skallbole,Hydro,46.0,"MW, basis not stated",,,100% Statkraft,,62.3667,16.9667,gppd
+143423,Skedvi,Hydro,38.0,"MW, basis not stated",,1949.0,Fortum,,60.4,15.8,gppd
+143424,Skoga,Hydro,13.6,"MW, basis not stated",,1943.0,Fortum,,60.0667,13.4667,gppd
+143425,Skogaby,Hydro,12.5,"MW, basis not stated",,1922.0,100% Statkraft,,56.5333,13.1833,gppd
+143426,Soderfors,Hydro,20.0,"MW, basis not stated",,1979.0,100% Vattenfall,,60.3833,17.2333,gppd
+143427,Spjutmo,Hydro,35.0,"MW, basis not stated",,1969.0,Fortum,,61.0831,14.3167,gppd
+143428,Stadsforsen,Hydro,142.0,"MW, basis not stated",,1939.0,100% Vattenfall,,62.9764,16.6584,gppd
+143429,Stalon,Hydro,130.0,"MW, basis not stated",,1961.0,100% Vattenfall,,64.947,16.8273,gppd
+143430,Stenkullafors,Hydro,57.0,"MW, basis not stated",,,100% Vattenfall,,64.2861,17.2427,gppd
+143431,Stensele,Hydro,54.0,"MW, basis not stated",,1960.0,100% Vattenfall,,65.0521,17.2328,gppd
+143432,Stenungsund,Oil,840.0,"MW, basis not stated",,,,,58.0863,11.8435,gppd
+143433,Stor-Rotliden,Wind,78.0,"MW, basis not stated",,2011.0,100% Vattenfall,,64.2307,18.3117,gppd
+143434,Storfinnforsen,Hydro,112.0,"MW, basis not stated",,,,,63.5985,16.1218,gppd
+143435,Stornorrfors,Hydro,599.0,"MW, basis not stated",,1958.0,75% Vattenfall,,63.8803,20.0184,gppd
+143436,Stugun,Hydro,47.0,"MW, basis not stated",,1956.0,100% Vattenfall,,63.1625,15.6245,gppd
+143437,Svarthålsforsen,Hydro,80.0,"MW, basis not stated",,1954.0,Fortum,,63.0287,16.5716,gppd
+143438,Sveg,Hydro,36.0,"MW, basis not stated",,1975.0,Fortum,,62.0272,14.284,gppd
+143439,Tasjo,Hydro,14.0,"MW, basis not stated",,1978.0,100% Statkraft,,64.2167,15.9,gppd
+143440,Timsfors,Hydro,2.8,"MW, basis not stated",,1926.0,100% Statkraft,,56.4833,13.5833,gppd
+143441,Torpshammar,Hydro,119.0,"MW, basis not stated",,1943.0,100% Vattenfall,,62.4165,16.4952,gppd
+143442,Trängslet,Hydro,300.0,"MW, basis not stated",,,Fortum,,61.3811,13.7312,gppd
+143443,Tuggen,Hydro,118.0,"MW, basis not stated",,1962.0,100% Vattenfall,,64.4735,18.8815,gppd
+143444,Uljabuouda,Wind,12.0,"MW, basis not stated",,,,,65.9652,17.63,gppd
+143445,Umluspen,Hydro,100.0,"MW, basis not stated",,1957.0,100% Vattenfall,,65.0959,17.1173,gppd
+143446,Untra,Hydro,43.0,"MW, basis not stated",,1918.0,Fortum,,60.4167,17.3,gppd
+143447,Uppsala,"Other (biomass, waste, geothermal, ...)",130.0,"MW, basis not stated",,,,,59.8514,17.6783,gppd
+143448,Utgrunden,Wind,10.5,"MW, basis not stated",,2006.0,100% Vattenfall,,56.35,16.2667,gppd
+143449,Vaesteras power station,Coal,80.0,"MW, basis not stated",,1963.0,Mälarenergi,,59.5885,16.5135,gppd
+143450,Vargfors,Hydro,134.0,"MW, basis not stated",,1961.0,100% Vattenfall,,65.0193,19.6856,gppd
+143451,Vargon,Hydro,35.0,"MW, basis not stated",,1937.0,100% Vattenfall,,58.3557,12.3729,gppd
+143452,Vartan,"Other (biomass, waste, geothermal, ...)",130.0,"MW, basis not stated",,,,,59.352,18.101,gppd
+143453,Vietas,Hydro,325.0,"MW, basis not stated",,,100% Vattenfall,,67.4931,18.3549,gppd
+143454,Viforsen,Hydro,10.0,"MW, basis not stated",,1982.0,100% Statkraft,,62.3,17.1667,gppd
+143455,Vittjarv,Hydro,33.0,"MW, basis not stated",,,100% Vattenfall,,65.8453,21.5545,gppd
+143456,Volgsjofors,Hydro,20.0,"MW, basis not stated",,1980.0,100% Statkraft,,64.55,16.75,gppd
+143457,Värme,Gas,639.0,"MW, basis not stated",,1980.0,Fortum,,59.3532,18.0985,gppd
+143458,​Värtaverket,"Other (biomass, waste, geothermal, ...)",389.0,"MW, basis not stated",,2013.0,Fortum,,59.3532,18.0985,gppd
+153925,,Storage (BESS),16.0,"MW, basis not stated",,,,,56.03996,14.150012,osm
+181168,"Datacenter Lund, Alfa Laval",Data center,,,,,,,55.723032,13.156178,osm_dc
+181373,Bunkerberget,Data center,,,,,,Bahnhof,57.731013,12.016801,osm_dc
+175642,Bahnhof Pionen,Data center,,,,,,,59.31235,18.085473,osm_dc
+177011,31173 Service DC Malmö,Data center,,,,,,31173 Services AB,55.598386,13.037807,osm_dc
+178704,Glesys,Data center,,,,,,Glesys AB,56.91489,12.493854,osm_dc
+176129,Glesys,Data center,,,,,,Glesys AB,59.289556,18.016814,osm_dc
+181875,ICE Datacenter,Data center,,,,,,RISE,65.6121,22.132341,osm_dc
+181912,BlckIT SE-TBG-DC01,Data center,,,,,,BlckIT,55.374577,13.167821,osm_dc
+179766,Lund Mobilvägen,Data center,,,,,,31173 Services AB,55.716464,13.227404,osm_dc
+182085,,Data center,,,,,,IP-Only,58.397922,15.554728,osm_dc
+176140,Meta’s Luleå Data Centre,Data center,,,,,,Meta,65.616542,22.116298,osm_dc
+182889,Kolo SE3 Piteå,Data center,,,,,,Kolo,65.336457,21.422784,osm_dc
+183336,Meta’s Luleå Data Centre,Data center,,,,,,Meta,65.620446,22.113008,osm_dc
+183405,,Data center,,,,,,,57.337923,14.100012,osm_dc
+175594,Equinix Stockholm SK2,Data center,,,,,,Equinix,59.263483,18.105419,osm_dc
+183674,AWS eu-north-1 Availability Zone V,Data center,,,,,,Amazon Web Services,59.649508,16.580665,osm_dc
+180139,EcoDataCenter,Data center,,,,,,,60.610556,15.60969,osm_dc
+177718,,Data center,,,,,,Bahnhof,59.409862,17.952972,osm_dc
+184030,AWS eu-north-1 Availability Zone K,Data center,,,,,,Amazon Web Services,58.996416,16.235174,osm_dc
+184115,AWS eu-north-1 Availability Zone E,Data center,,,,,,Amazon Web Services,59.35838,16.6918,osm_dc
+184207,Microsoft,Data center,,,,,,Microsoft,60.635486,16.740775,osm_dc
+184316,,Data center,,,,,,,60.611324,15.609726,osm_dc
+184340,Meta’s Luleå Data Centre,Data center,,,,,,Meta,65.623023,22.112603,osm_dc
+184563,Microsoft,Data center,,,,,,Microsoft,60.628644,17.134423,osm_dc
+184564,Microsoft,Data center,,,,,,Microsoft,60.628324,17.136778,osm_dc
+184575,,Data center,,,,,,,60.609884,15.609839,osm_dc
+184718,Microsoft,Data center,,,,,,Microsoft,60.600883,17.009077,osm_dc
+185080,Microsoft,Data center,,,,,,Microsoft,60.601884,17.010595,osm_dc
+185154,Microsoft,Data center,,,,,,Microsoft,60.634837,16.737888,osm_dc
+185214,Microsoft,Data center,,,,,,Microsoft,60.635104,16.734196,osm_dc
+185292,,Data center,,,,,,,60.611969,15.609748,osm_dc
+185470,Microsoft,Data center,,,,,,Microsoft,60.601327,17.017233,osm_dc
+186048,Glesys,Data center,,,,,,Glesys,56.914715,12.493826,osm_dc
+175272,Digital Realty Stockholm STO1-STO5,Data center,,,,,,Digital Realty,59.422157,17.916602,osm_dc
+186135,EcoDataCenter,Data center,0.0,MW IT load (data center),,,Mistral AI,,60.521773,15.420523,"epoch_dc, osm_dc"

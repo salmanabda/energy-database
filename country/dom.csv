@@ -1,0 +1,23 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+8769,Canoa,Solar PV,25.0,"MW, basis not stated",,,,,18.363,-71.157,gppd
+8770,Parque Fotovoltaico Montecristi Solar,Solar PV,58.0,"MW, basis not stated",,,,,19.707268,-71.378536,"gppd, osm"
+8771,Parque de Generación Solar Monte Plata,Solar PV,30.0,"MW, basis not stated",,2011.0,,"Electronic J.R.C, S.R.L.",18.819178,-69.790063,"gppd, osm"
+24040,,Solar PV,1.5,"MW, basis not stated",,,,,18.354018,-70.830574,osm
+24048,Parque Fotovoltaico Bayasol,Solar PV,58.0,"MW, basis not stated",,,,,18.325527,-70.441257,osm
+24049,Parque Fotovoltaico Santanasol,Solar PV,65.0,"MW, basis not stated",,,,,18.280438,-70.233879,osm
+24050,Girasol,Solar PV,120.0,"MW, basis not stated",,,,EGE Haina,18.334605,-70.195118,osm
+24057,Parque Solar Fotovoltaico Martí,Solar PV,43.0,"MW, basis not stated",,2025.0,,,18.629231,-69.921805,osm
+24073,Quisqueya Solar,Solar PV,1.5,"MW, basis not stated",,2015.0,,EgeHaina,18.490644,-69.349259,osm
+135970,AES Andres,Gas,319.0,"MW, basis not stated",,,AES Andres,,18.4074,-69.6343,gppd
+135971,Barahona power station,Coal,45.0,"MW, basis not stated",,2001.0,EGE-Haina,,18.2213,-71.0867,gppd
+135972,Haina TG,Oil,184.9,"MW, basis not stated",,,EGE-Haina,,18.424,-70.0209,gppd
+135973,Itabo power station,Coal,260.0,"MW, basis not stated",,1986.0,EGE-Itabo,,18.4058,-70.0271,gppd
+135974,Jiguey 1,Hydro,49.49,"MW, basis not stated",,,EGEHID,,18.5464,-70.3772,gppd
+135975,Los Cocos 2,Wind,52.0,"MW, basis not stated",,,EGE-Haina,,17.8726,-71.2892,gppd
+135976,Metaldom,Oil,42.0,"MW, basis not stated",,,EGE-Haina,,18.4361,-69.947,gppd
+135977,Monte Rio,Oil,100.1,"MW, basis not stated",,,PVDC,,18.3507,-70.8332,gppd
+135978,Palomino 1,Hydro,81.6,"MW, basis not stated",,,EGEHID,,18.9228,-71.01,gppd
+135979,Quisqueya 2,Oil,430.0,"MW, basis not stated",,,EGE-Haina,,18.4931,-69.3509,gppd
+135980,Sultana del Este,Oil,85.0,"MW, basis not stated",,,EGE-Haina,,18.4515,-69.3172,gppd
+135981,Tavera 1,Hydro,96.0,"MW, basis not stated",,,EGEHID,,19.3104,-70.7437,gppd
+181781,Microsoft,Data center,,,,,,Microsoft,18.472581,-69.941186,osm_dc

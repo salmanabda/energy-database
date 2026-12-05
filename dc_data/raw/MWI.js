@@ -1,0 +1,1 @@
+window.__pvRaw("MWI",{"181872":[["type","node"],["id",14091985299],["tag name","Liwonde Telecentre"],["tag telecom","data_center"]],"183127":[["type","way"],["id",455411492],["tag building","yes"],["tag name","Computer Labs"],["tag telecom","data_center"]]});

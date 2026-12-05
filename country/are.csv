@@ -1,0 +1,58 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+12787,MBRSP} II,Solar PV,220.0,"MW, basis not stated",,,,,24.759,55.383,gppd
+12788,MBRSP} IIIA,Solar PV,200.0,"MW, basis not stated",,,,,24.747,55.385,gppd
+12789,MBRSP} IIIB,Solar PV,300.0,"MW, basis not stated",,,,,24.765,55.37,gppd
+12790,Masdar City 10MW Solar Photovoltaic Farm,Solar PV,10.0,"MW, basis not stated",,2013.0,Masdar,,24.434142,54.608211,"gppd, osm"
+12791,Shams,Solar PV,100.0,"MW, basis not stated",,2013.0,Masdar (60%)  Abengoa Solar (20%)  Total SA (20%),,23.5711,53.7143,gppd
+12792,Phase 1,Solar PV,13.0,"MW, basis not stated",,2013.0,DEWA,Dubai Electricity & Water Authority (DEWA),24.765522,55.373283,"gppd, osm"
+26710,Sir Bani Yas Island Solar Farm,Solar PV,14.0,"MW, basis not stated",,2023.0,,Masdar,24.336784,52.562151,osm
+26756,Al-Dhafra Solar Power Plant,Solar PV,2000.0,MWdc,,2023.0,,Dhafra PV2 Energy Company,24.140874,54.516931,osm
+26782,Noor Abu Dhabi,Solar PV,1117.0,MWdc,,2019.0,Sweihan PV Power Company,Sweihan PV Power Company,24.544846,55.444577,osm
+26783,Phase 5 - Field A,Solar PV,300.0,"MW, basis not stated",,,,,24.708499,55.405715,osm
+26784,Phase 5 - Field B,Solar PV,300.0,"MW, basis not stated",,,,,24.708494,55.414793,osm
+26785,Phase 5 - Field C,Solar PV,300.0,"MW, basis not stated",,,,,24.708493,55.423849,osm
+26786,Phase 6,Solar PV,1800.0,"MW, basis not stated",,,,Masdar,24.708742,55.44506,osm
+26798,Camelicious Solar Power Plant,Solar PV,4.0,"MW, basis not stated",,,,,25.033103,55.418823,osm
+26821,Mohammed bin Rashid Al Maktoum Solar Park,Solar PV,1600.0,"MW, basis not stated",,2013.0,,,24.731756,55.441043,osm
+143938,APC UAN,Gas,2430.0,"MW, basis not stated",,2003.0,Arabian power Company  ADWEA  IPR  TEPCO  and Mitsui,,24.4375,54.491,gppd
+143939,Ajman,Gas,116.0,"MW, basis not stated",,1980.0,FEWA,,25.402,55.45,gppd
+143940,Al Mirfa Power Company,Gas,551.0,"MW, basis not stated",,1998.0,ADWEA,,24.121,53.447,gppd
+143941,"Aweer ""H"" - Ph l",Gas,607.0,"MW, basis not stated",,1998.0,DEWA,,25.1493,55.4268,gppd
+143942,"Aweer ""H"" - Ph lll",Gas,818.0,"MW, basis not stated",,2008.0,DEWA,,25.1498,55.4247,gppd
+143943,ESWPC (Fuj F1),Gas,861.0,"MW, basis not stated",,2004.0,Emirates SembCorp Water & Power Company  ADWEA & SembCorp Gulf Holding Co Ltd,,25.3142,56.3728,gppd
+143944,FAPCO (Fuj F2),Gas,2114.0,"MW, basis not stated",,2011.0,Fujairah Asia Power Company  ADWEA &Fujairah F2 CV,,25.3142,56.3728,gppd
+143945,Hamriyah Power Station (HPS),Gas,504.0,"MW, basis not stated",,2006.0,SEWA,,25.4598,55.48,gppd
+143946,"Jebel Ali ""D""",Gas,1027.0,"MW, basis not stated",,1979.0,DEWA,,25.0659,55.1235,gppd
+143947,"Jebel Ali ""E""",Gas,616.0,"MW, basis not stated",,1989.0,DEWA,,25.0595,55.1178,gppd
+143948,"Jebel Ali ""G""",Gas,818.0,"MW, basis not stated",,1993.0,DEWA,,25.0557,55.1149,gppd
+143949,"Jebel Ali ""K""",Gas,918.0,"MW, basis not stated",,2002.0,DEWA,,25.0591,55.1181,gppd
+143950,"Jebel Ali ""L"" - Ph I",Gas,969.0,"MW, basis not stated",,2005.0,DEWA,,25.0461,55.1053,gppd
+143951,"Jebel Ali ""L"" - Ph ll",Gas,1393.0,"MW, basis not stated",,2007.0,DEWA,,25.0508,55.1112,gppd
+143952,"Jebel Ali ""M""",Gas,2060.0,"MW, basis not stated",,2010.0,DEWA,,25.0592,55.1181,gppd
+143953,Khorfakkan Station (KHPS),Gas,144.0,"MW, basis not stated",,1987.0,SEWA,,25.3671,56.3401,gppd
+143954,Layyah Power Station (LPS),Gas,911.0,"MW, basis not stated",,1977.0,SEWA,,25.3527,55.3705,gppd
+143955,New Mirfah (MIPCO),Gas,1728.0,"MW, basis not stated",,2016.0,ADWEA,,24.104,53.4264,gppd
+143956,Shuweihat S1,Gas,4889.0,"MW, basis not stated",,2005.0,Shuweihat CMS International Power Company,,24.165,52.568,gppd
+143957,TAPCO,Gas,2200.0,"MW, basis not stated",,2005.0,ADWEA  TAQA  & CMS Generation Taweelah Limited,,24.768,54.6873,gppd
+143958,Taweelah A1,Gas,1672.5,"MW, basis not stated",,2003.0,Gulf Total Tractebel Power Company  ADWEA,,24.7609,54.6803,gppd
+143959,Taweelah A2,Gas,760.0,"MW, basis not stated",,2001.0,Emirates CMS Power Company,,24.7624,54.6835,gppd
+143960,Wasit Power Station (WPS),Gas,1182.0,"MW, basis not stated",,1998.0,SEWA,,25.3732,55.4611,gppd
+143961,zawra,Gas,200.0,"MW, basis not stated",,1980.0,FEWA,,25.446,55.4777,gppd
+152610,,Storage (BESS),40.0,"MW, basis not stated",,,,Abu Dhabi Water and Electricity Authority,24.318486,54.512563,osm
+176008,datamena DXA Datacenter,Data center,,,,,,datamena,25.028096,55.185234,osm_dc
+181578,AL NASR TYPING CENTER,Data center,,,,,,,25.578005,55.560572,osm_dc
+181814,Stargate AI DataCenter,Data center,,,,,,,24.150968,54.445456,osm_dc
+182954,,Data center,,,,,,,25.028102,55.185134,osm_dc
+176006,Equinix Dubai DX1,Data center,,,,,,Equinix,25.025968,55.186783,osm_dc
+179169,Equinix Abu Dhabi AD1,Data center,,,,,,Equinix,24.418929,54.622309,osm_dc
+184079,,Data center,,,,,,,25.028072,55.119992,osm_dc
+184466,Amazon Web Services,Data center,,,,,,Amazon Web Services,24.893128,55.109861,osm_dc
+185519,Gulf Data Hub ICAD 1,Data center,,,,,,Gulf Data Hub,24.264637,54.458874,osm_dc
+185520,Gulf Data Hub ICAD 2,Data center,,,,,,Gulf Data Hub,24.264017,54.459709,osm_dc
+185521,Amazon Web Services,Data center,,,,,,Amazon Web Services,24.268726,54.463361,osm_dc
+185522,Amazon Web Services,Data center,,,,,,Amazon Web Services,24.708789,54.741831,osm_dc
+185551,Stargate UAE Abu Dhabi,Data center,,,,,,,24.147638,54.462199,"osm_dc, wikidata_dc"
+180494,Khazna Data Centers,Data center,,,,,,Khazna Data Centers,25.026383,55.120466,osm_dc
+180495,Khazna Data Centers,Data center,,,,,,Khazna Data Centers,25.026707,55.124123,osm_dc
+180327,,Data center,,,,,,,25.02658,55.185365,osm_dc
+186391,MinersHub,Data center,,,,2016.0,,,24.985275,55.175053,wikidata_dc

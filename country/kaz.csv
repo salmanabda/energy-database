@@ -1,0 +1,49 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11885,Burnoy Solar,Solar PV,50.0,"MW, basis not stated",,2015.0,,,42.722154,70.811048,"gppd, osm"
+11886,Gulshat,Solar PV,40.0,"MW, basis not stated",,,,,46.67,74.335,gppd
+11887,Saran Solar Plant,Solar PV,100.0,"MW, basis not stated",,2019.0,,SES Saran LLP,49.809312,72.871948,"gppd, osm"
+11888,СЭС Бурное,Solar PV,50.0,"MW, basis not stated",,,,,42.714279,70.821661,"gppd, osm"
+11889,Zhalgyz Tobe Solar Plant,Solar PV,30.0,"MW, basis not stated",,,,,49.225585,81.187849,"gppd, osm"
+95496,Задарья-1,Solar PV,14.0,"MW, basis not stated",,,,,42.407472,68.759927,osm
+95821,Nomad Solar Plant,Solar PV,30.0,"MW, basis not stated",,,,,45.097278,64.691011,osm
+95827,СЭС «Кентау»,Solar PV,50.0,"MW, basis not stated",,,,,43.47211,68.528093,osm
+95829,Shu Solar Plant,Solar PV,100.0,"MW, basis not stated",,,,,43.589022,73.705709,osm
+95831,СЭС Акадыр,Solar PV,50.0,MWdc,,,,Goldbeck Solar,48.287071,72.909238,osm
+95835,Kapshagay Solar Plant,Solar PV,100.0,"MW, basis not stated",,,,,43.967744,77.114134,osm
+95838,Гүлшат күн электр станциясы,Solar PV,40.0,"MW, basis not stated",,2019.0,,,46.637738,74.323205,osm
+95839,Balkhash Solar PV Park,Solar PV,100.0,"MW, basis not stated",,,,,46.940689,75.004963,osm
+95840,Nura Solar Farm,Solar PV,100.0,"MW, basis not stated",,,,,50.793839,71.452912,osm
+139944,Aksu power station,Coal,2450.0,"MW, basis not stated",,1972.0,Eurasian Energy Corp,,52.12,76.875,gppd
+139945,Almaty CHP-1,Coal,145.0,"MW, basis not stated",,,Samruk Energy,,43.2809,76.931,gppd
+139946,Almaty TPP-2,Coal,510.0,"MW, basis not stated",,,,,43.2935,76.7992,gppd
+139947,Almaty-3 power station,Coal,290.0,"MW, basis not stated",,1982.0,Samruk-Energo JSC,,43.421,77.0073,gppd
+139948,Astana-2 power station,Coal,360.0,"MW, basis not stated",,1989.0,Astana Energia,,51.1892,71.5099,gppd
+139949,Atyrau,Gas,300.0,"MW, basis not stated",,1963.0,Atryau Heat and Power Station JSC,,47.0818,51.9422,gppd
+139950,Ekibastuz-1 power station,Coal,4000.0,"MW, basis not stated",,1982.0,Samruk-Energo JSC,,51.888,75.377,gppd
+139951,Ekibastuz-2 power station,Coal,1000.0,"MW, basis not stated",,1992.0,JSC Ekibastuzskaya GRES,,52.023,75.475,gppd
+139952,JSC Bukhtarminskaya,Hydro,675.0,"MW, basis not stated",,,,,49.6588,83.347,gppd
+139953,Kapchagan,Hydro,364.0,"MW, basis not stated",,,,,43.9226,77.0978,gppd
+139954,Karaganda GRES-2,Coal,608.0,"MW, basis not stated",,1996.0,IPC,,52.023,75.475,gppd
+139955,Karaganda TETS 1,Coal,475.0,"MW, basis not stated",,2002.0,IPC,,49.9161,73.2365,gppd
+139956,Karaganda TPS-2 power station,Coal,400.0,"MW, basis not stated",,1976.0,JSC Mittal Steel Temiratu,,50.0467,73.0532,gppd
+139957,Karaganda TPS-3 power station,Coal,590.0,"MW, basis not stated",,1988.0,TOO Karaganda Energy Center,,49.9167,73.2372,gppd
+139958,Kazakhmys Balkhash power station,Coal,90.0,"MW, basis not stated",,1976.0,Kazakhmys plc,,46.829,74.9493,gppd
+139959,Kumkol,Gas,100.0,"MW, basis not stated",,2004.0,PetroKazakhstan,,46.4259,68.7007,gppd
+139960,MAEK-Kazatoprom TPP-2,Coal,1255.0,"MW, basis not stated",,,,,52.367,76.9338,gppd
+139961,OJSC Zhambyl GRES,Coal,1230.0,"MW, basis not stated",,,JSC Samruk Energy,,42.9,71.3667,gppd
+139962,Pavlodar TPP-1,Coal,855.0,"MW, basis not stated",,1959.0,Aluminum of Kazakhstan,,52.367,76.9338,gppd
+139963,Pavlodar-2 power station,Coal,100.0,"MW, basis not stated",,1963.0,JSC Central-Asian Elec Power,,52.3221,76.9664,gppd
+139964,Pavlodar-3 power station,Coal,440.0,"MW, basis not stated",,1975.0,JSC Central-Asian Elec Power,,52.3666,76.9345,gppd
+139965,Petropavlovsk-2 power station,Coal,401.0,"MW, basis not stated",,1965.0,JSC Central-Asian Elec Power,,54.8979,69.1874,gppd
+139966,Ridder,Coal,59.0,"MW, basis not stated",,1956.0,,,50.3547,83.4884,gppd
+139967,Shulbinskaya HPP,Hydro,702.0,"MW, basis not stated",,1987.0,AES,,50.399,81.069,gppd
+139968,Sogrinsk,Coal,75.0,"MW, basis not stated",,1961.0,AES Sogrinsk CHP,,50.0292,82.7699,gppd
+139969,Ust-Kamenogorsk HPP,Hydro,331.0,"MW, basis not stated",,1952.0,AES,,49.9012,82.7183,gppd
+139970,Ust-Kamenogorsk TETS power station,Coal,308.0,"MW, basis not stated",,1978.0,AES Kazakhstan,,49.9823,82.6142,gppd
+139971,Zhezkazgan power station,Coal,227.0,"MW, basis not stated",,1975.0,Kazakhmys plc,,47.7853,67.7444,gppd
+181486,Data Center Uralsk,Data center,,,,,,,51.283834,51.47622,osm_dc
+181760,Freedom Data Centers,Data center,,,,,,,47.115225,51.981773,osm_dc
+185163,,Data center,,,,,,,51.619027,75.465091,osm_dc
+185360,Atyrau Data Center,Data center,,,,,,,47.115045,51.981889,osm_dc
+185814,Транстелеком,Data center,,,,,,,49.821357,73.156038,osm_dc
+185817,QazCloud,Data center,,,,,,,50.999745,71.37786,osm_dc

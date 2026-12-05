@@ -1,0 +1,372 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+12047,Energia Dolina Zielawy,Solar PV,1.4,"MW, basis not stated",,2014.0,R.Power,,51.846846,23.16361,"gppd, osm"
+12048,FF Cieszanów,Solar PV,2.0,"MW, basis not stated",,2015.0,Horyzonty,,50.240822,23.126567,"gppd, osm"
+12049,Farma fotowoltaiczna Czernikowo,Solar PV,3.77,"MW, basis not stated",,2015.0,Energa Wytwarzanie,Energa Wytwarzanie S.A.,52.936445,18.959123,"gppd, osm"
+12050,FF Delta (Przejazdowo/Gdańsk),Solar PV,2.0,"MW, basis not stated",,2014.0,Energa Wytwarzanie,,54.3363,18.7532,gppd
+12051,FF Gubin,Solar PV,2.0,"MW, basis not stated",,2014.0,PEG,,51.920144,14.729377,"gppd, osm"
+12052,Podlasie Solar Park - Kolno,Solar PV,2.0,"MW, basis not stated",,2015.0,R.Power,R.Power,53.390683,21.914821,"gppd, osm"
+12053,"Farma fotowoltaiczna ""Ostrzeszów II""",Solar PV,2.0,"MW, basis not stated",,2015.0,Biogazownia Ostrzeszów,Biogazownia Ostrzeszów Sp. z o.o.,51.414396,17.935922,"gppd, osm"
+12054,Energia Wierzchosławice Sp. z o.o.,Solar PV,1.0,"MW, basis not stated",,2011.0,Energia Wierzchosławice,,50.042044,20.852577,"gppd, osm"
+12055,FF Zagroby-Zakrzewo,Solar PV,1.0,"MW, basis not stated",,2018.0,R.Power,,53.0044,22.1448,gppd
+79271,,Solar PV,8.0,"MW, basis not stated",,,,Zasław,49.859571,19.328208,osm
+79272,,Solar PV,2.0,"MW, basis not stated",,,,Państwowe Gospodarstwo Wodne Wody Polskie,49.835451,19.527814,osm
+80164,,Solar PV,1.5,"MW, basis not stated",,,,,49.889169,21.21968,osm
+80242,Farma fotowoltaiczna Łazy,Solar PV,1.63,"MW, basis not stated",,,,,49.585782,21.901762,osm
+80869,Farma fotowoltaiczna El-Wind,Solar PV,1.0,"MW, basis not stated",,,,,50.953398,16.526468,osm
+80880,Farma fotowoltaiczna Pawłowice Małe,Solar PV,1.0,"MW, basis not stated",,,,,51.187715,16.080899,osm
+80893,Farma Fotowoltaiczna Legnica-Piekary,Solar PV,1.0,"MW, basis not stated",,2019.0,,,51.190851,16.220489,osm
+80906,Farma fotowoltaiczna Proszówek,Solar PV,55.0,"MW, basis not stated",,2025.0,,TAURON Nowa Energia,51.575685,16.224633,osm
+81096,Farma fotowoltaiczna Witnica,Solar PV,64.6,"MW, basis not stated",,2021.0,,Alternus Energy Group,52.658285,14.88267,osm
+81106,Farma fotowoltaiczna Stanowice,Solar PV,1.0,"MW, basis not stated",,,,„ENERI” Sp. z o.o.,52.717397,15.049634,osm
+81112,Farma Fotowoltaiczna Lubanowo,Solar PV,11.86,"MW, basis not stated",,2023.0,,,53.139226,14.624093,osm
+81164,PV Sulechów,Solar PV,8.0,"MW, basis not stated",,2019.0,,,52.063842,15.626982,osm
+81177,,Solar PV,2.0,"MW, basis not stated",,,,,52.353564,15.849456,osm
+81383,,Solar PV,10.0,"MW, basis not stated",,,,,53.103204,15.243577,osm
+81511,Gminna Instalacja Fotowoltaiczna,Solar PV,5.0,"MW, basis not stated",,,,Gmina Kamieniec Ząbkowicki,50.528242,16.843035,osm
+81525,Farma fotowoltaiczna PV Ziębice,Solar PV,32.5,"MW, basis not stated",,2023.0,,IB Voght,50.624075,17.03591,osm
+81537,,Solar PV,50.0,"MW, basis not stated",,,,,50.639938,17.383342,osm
+81644,Farma fotowoltaiczna Bierutów,Solar PV,2.06,"MW, basis not stated",,,,EnergiaLine Sp. z o.o.,51.13278,17.522445,osm
+81678,,Solar PV,1.0,"MW, basis not stated",,,,,50.849187,18.399848,osm
+81740,Farma słoneczna Oświęcim,Solar PV,1.0,"MW, basis not stated",,,,Synthos,50.040425,19.28468,osm
+81745,,Solar PV,1.0,"MW, basis not stated",,,,ArcelorMittal,50.324507,18.918426,osm
+81750,Farma fotowoltaiczna Mysłowice - Dziećkowice (etap I),Solar PV,37.0,"MW, basis not stated",,2023.0,,Tauron,50.185058,19.20739,osm
+81751,Farma fotowoltaiczna Jaworzno,Solar PV,5.0,"MW, basis not stated",,2020.0,,Tauron,50.194085,19.279292,osm
+81752,Farma fotowoltaiczna Jaworzno,Solar PV,5.0,"MW, basis not stated",,2020.0,,Tauron,50.194688,19.276439,osm
+81756,Wielowieś 2,Solar PV,1.0,"MW, basis not stated",,,,,50.492951,18.603539,osm
+81757,Wielowieś 1,Solar PV,1.0,"MW, basis not stated",,,,,50.492876,18.601746,osm
+81769,,Solar PV,2.0,"MW, basis not stated",,,,RSDF 2 sp z o.o.,50.683008,18.729824,osm
+81777,,Solar PV,1.1,"MW, basis not stated",,,,Land Investment,50.454888,18.999123,osm
+81799,EF Luszowice 1,Solar PV,8.0,"MW, basis not stated",,,,Pad Res,50.17163,19.420897,osm
+81868,,Solar PV,1.0,"MW, basis not stated",,,,RSDF 2 sp z o.o.,50.775387,19.002965,osm
+81893,"PV ""WIELUŃ 2""",Solar PV,7.0,"MW, basis not stated",,,,RRSP 99 SP. Z O.O.,51.233228,18.573045,osm
+81946,Farma fotowoltaiczna ReneSoli Dobryszyce,Solar PV,1.0,"MW, basis not stated",,2018.0,,ReneSoli,51.132004,19.412362,osm
+81948,,Solar PV,1.0,"MW, basis not stated",,,,,51.134231,19.419996,osm
+81975,,Solar PV,2.0,"MW, basis not stated",,,,RSDF 2 sp z o.o.,50.927401,20.027129,osm
+81977,,Solar PV,3.0,"MW, basis not stated",,,,RSDF 2 sp z o.o.,50.927212,20.03075,osm
+82144,farma PV Racławki,Solar PV,20.0,"MW, basis not stated",,,,,52.30503,17.480756,osm
+82192,Farma fotowoltaiczna Kalisz II,Solar PV,1.0,"MW, basis not stated",,2024.0,,Energy Solar 74 Sp. z o.o.,51.784624,18.075077,osm
+82193,Farma fotowoltaiczna Kalisz I,Solar PV,1.0,"MW, basis not stated",,2024.0,,Energy Solar 74 Sp. z o.o.,51.784317,18.076262,osm
+82196,Farma fotowoltaiczna,Solar PV,1.0,"MW, basis not stated",,,,Elektrownia PV18 Sp. z.o.o,51.807747,18.074473,osm
+82250,Farma Fotowoltaiczna Helenowo,Solar PV,74.0,"MW, basis not stated",,2023.0,,Better Energy,52.368629,18.225931,osm
+82303,Farma fotowoltaiczna Łopienno 2,Solar PV,6.6,"MW, basis not stated",,2024.0,,,52.715738,17.438945,osm
+82391,Farma Fotowoltaiczna Janikowo,Solar PV,18.3,"MW, basis not stated",,,,Eurowind Energy,52.705343,18.055543,osm
+82485,Farma fotowoltaiczna Wichertów,Solar PV,1.0,"MW, basis not stated",,,,,51.982941,18.637598,osm
+82493,PV Gryf,Solar PV,20.0,"MW, basis not stated",,2021.0,,Energa OZE S.A.,52.014611,18.652542,osm
+82534,Elektrownia Fotowoltaiczna EPV Wrząca/Promień,Solar PV,10.0,"MW, basis not stated",,,,,52.215696,18.593603,osm
+82535,EF PV Chojny Pilot/Czołowo,Solar PV,12.0,"MW, basis not stated",,,,,52.214625,18.595529,osm
+82941,,Solar PV,30.0,"MW, basis not stated",,2025.0,,,53.366427,14.938032,osm
+83047,,Solar PV,1.6,"MW, basis not stated",,,,,53.921996,15.216738,osm
+83048,,Solar PV,1.6,"MW, basis not stated",,,,,53.923839,15.253233,osm
+83057,farma PV European Energy,Solar PV,16.0,"MW, basis not stated",,,,European Energy Polska Sp. z o.o.,53.705875,15.592883,osm
+83070,,Solar PV,1.7,"MW, basis not stated",,,,,54.09533,15.540279,osm
+83078,Farma Fotowoltaiczna Kalisz Pomorski,Solar PV,60.0,"MW, basis not stated",,2023.0,,Qair Polska,53.301963,16.055276,osm
+83125,"Farma fotowoltaiczna ""Polanów Solar Park""",Solar PV,29.9,"MW, basis not stated",,,,Better Energy,54.04647,16.700807,osm
+83135,Farma Fotowoltaiczna,Solar PV,1.0,"MW, basis not stated",,2015.0,,Gminna Energia Ustronie Morskie Sp. z o.o.,54.190917,15.769182,osm
+83136,,Solar PV,1.0,"MW, basis not stated",,,,,54.202532,15.98771,osm
+83152,Postomino Solar Park,Solar PV,29.961,"MW, basis not stated",,,,Better Energy,54.486135,16.726558,osm
+83299,,Solar PV,1.0,"MW, basis not stated",,,,,53.556608,18.358291,osm
+83300,,Solar PV,1.0,"MW, basis not stated",,2022.0,,,53.563594,18.365384,osm
+83339,Farma fotowoltaiczna Strzelino,Solar PV,45.0,"MW, basis not stated",,2024.0,,Polenergia S.A.,54.494237,16.95905,osm
+83340,Farma PV Dębnica Kaszubska,Solar PV,54.2,"MW, basis not stated",,2024.0,,European Energy Polska Sp. z o.o.,54.38675,17.129452,osm
+83350,Farma PV Niemczewo-Goszczyno,Solar PV,2.0,"MW, basis not stated",,2024.0,,PV NIEMCZEWO,54.330937,17.297737,osm
+83359,Farma fotowoltaiczna Zagórzyca,Solar PV,60.0,"MW, basis not stated",,2023.0,,Equinor,54.468855,17.22924,osm
+83380,Elektrownia fotowoltaiczna,Solar PV,1.0,"MW, basis not stated",,2020.0,,T&T Proenergy,54.52242,17.671623,osm
+83386,Park fotowoltaiczny w Mojuszu,Solar PV,1.0,"MW, basis not stated",,2020.0,,Green Genius,54.340352,17.962237,osm
+83403,Farma fotowoltaiczna Wilkowo 1,Solar PV,1.0,"MW, basis not stated",,2021.0,,,54.586942,17.771774,osm
+83460,,Solar PV,3.0,"MW, basis not stated",,,,,54.087664,18.727338,osm
+83469,Farma fotowoltaiczna Sztum 2,Solar PV,1.0,"MW, basis not stated",,2021.0,,,53.899478,19.048489,osm
+83516,Farma fotowoltaiczna Lewałd Wielki,Solar PV,32.0,"MW, basis not stated",,2025.0,,ONDE,53.445511,19.984993,osm
+83522,Farma fotowoltaiczna Bajdy 2,Solar PV,6.0,"MW, basis not stated",,2025.0,,,53.882256,19.55479,osm
+83530,Farma fotowoltaiczna Pasłęk 2,Solar PV,1.0,"MW, basis not stated",,2021.0,,,54.107998,19.724723,osm
+83552,Farma fotowoltaiczna Frombork 4,Solar PV,1.0,"MW, basis not stated",,2021.0,,,54.318,19.647233,osm
+83553,Farma fotowoltaiczna Frombork 3,Solar PV,1.0,"MW, basis not stated",,2021.0,,,54.317327,19.646311,osm
+83554,Frombork II,Solar PV,1.0,"MW, basis not stated",,,,,54.329633,19.732643,osm
+83560,Frombork I,Solar PV,1.0,"MW, basis not stated",,,,,54.342582,19.723914,osm
+83593,Rzezawa 60,Solar PV,60.0,"MW, basis not stated",,,,Alseva,50.010797,20.490732,osm
+83758,,Solar PV,1.99,"MW, basis not stated",,2022.0,,Siarkopol,50.517746,21.625137,osm
+83803,,Solar PV,3.0,"MW, basis not stated",,2025.0,,Solaris OZE Sp. z o.o.,51.110754,20.893695,osm
+83804,Farma fotowoltaiczna Wtórpol,Solar PV,1.1,"MW, basis not stated",,2023.0,,Wtórpol sp. z o.o.,51.119272,20.895604,osm
+83962,,Solar PV,2.0,"MW, basis not stated",,,,,50.415087,22.150294,osm
+83976,,Solar PV,2.0,"MW, basis not stated",,,,,50.441279,22.374465,osm
+84039,,Solar PV,1.0,"MW, basis not stated",,,,Ambra,50.573294,22.79188,osm
+84248,Farma fotowoltaiczna,Solar PV,1.8,"MW, basis not stated",,,,,52.241892,20.308216,osm
+84273,Farma Fotowoltaiczna Akzo Nobel,Solar PV,1.9,"MW, basis not stated",,,,,51.969277,21.53038,osm
+84275,,Solar PV,4.0,"MW, basis not stated",,2024.0,,,51.915474,21.625531,osm
+84276,,Solar PV,3.0,"MW, basis not stated",,2023.0,,,51.917115,21.631104,osm
+84330,Farma fotowoltaiczna Chorzele 2,Solar PV,1.0,"MW, basis not stated",,2021.0,,,53.221821,20.946449,osm
+84332,Farma fotowoltaiczna Chorzele 3,Solar PV,1.0,"MW, basis not stated",,2021.0,,,53.236168,20.916789,osm
+84364,Farma fotowoltaiczna Czerwin 2,Solar PV,1.0,"MW, basis not stated",,2021.0,,,52.926503,21.655162,osm
+84365,Farma fotowoltaiczna Czerwin 1,Solar PV,1.0,"MW, basis not stated",,2021.0,,,52.926201,21.656488,osm
+84366,Farma fotowoltaiczna Czerwin 3,Solar PV,1.0,"MW, basis not stated",,2021.0,,,52.909626,21.7951,osm
+84400,Elektrownia fotowoltaiczna Pola Energii Foto Sp. z o.o.,Solar PV,1.0,"MW, basis not stated",,2022.0,,Pola Energii Foto Sp. z o.o.,51.807965,22.644984,osm
+84401,Elektrownia fotowoltaiczna,Solar PV,1.0,"MW, basis not stated",,2022.0,,,51.80928,22.645514,osm
+84402,Elektrownia fotowoltaiczna,Solar PV,1.0,"MW, basis not stated",,2022.0,,,51.810521,22.646161,osm
+84408,Elektrownia fotowoltaiczna PGE Energia Odnawialna S.A.,Solar PV,1.0,"MW, basis not stated",,2022.0,,PGE Energia Odnawialna S.A.,51.830988,22.646276,osm
+84420,Onyx Energy,Solar PV,1.425,"MW, basis not stated",,,,Onyx Energy,51.620856,22.884606,osm
+84482,,Solar PV,1.0,"MW, basis not stated",,2022.0,,Promyk Szepietowo Spółka z o.o.,52.846293,22.502929,osm
+84533,Elektrownia fotowoltaiczna,Solar PV,1.0,"MW, basis not stated",,,,,52.747886,23.148473,osm
+84595,Farma fotowoltaiczna BC i SIS Włodawa,Solar PV,1.0,"MW, basis not stated",,,,,51.552603,23.505575,osm
+84604,Farma PV Efekt,Solar PV,1.0,"MW, basis not stated",,,,,51.554975,23.530898,osm
+84631,Farma Fotowoltaiczna Lewkowo Stare A i B,Solar PV,1.6,"MW, basis not stated",,,,,52.885021,23.699248,osm
+84642,Farma fotowoltaiczna Nidzica 5,Solar PV,1.0,"MW, basis not stated",,2021.0,,,53.383491,20.395812,osm
+84643,Farma fotowoltaiczna Nidzica 6,Solar PV,1.0,"MW, basis not stated",,2021.0,,,53.383968,20.394416,osm
+84644,Farma fotowoltaiczna Nidzica 3,Solar PV,1.0,"MW, basis not stated",,2021.0,,,53.382534,20.398661,osm
+84645,Farma fotowoltaiczna Nidzica 4,Solar PV,1.0,"MW, basis not stated",,2021.0,,,53.383003,20.397265,osm
+84648,Farma fotowoltaiczna Nidzica 1,Solar PV,1.0,"MW, basis not stated",,2021.0,,,53.371742,20.459359,osm
+84658,Farma fotowoltaiczna Mierki 9,Solar PV,1.0,"MW, basis not stated",,2021.0,,,53.577845,20.312931,osm
+84659,Farma fotowoltaiczna Mierki 7,Solar PV,1.0,"MW, basis not stated",,2021.0,,,53.578926,20.315008,osm
+84660,Farma fotowoltaiczna Mierki 8,Solar PV,1.0,"MW, basis not stated",,2021.0,,,53.577452,20.315847,osm
+84683,Farma fotowoltaiczna Orneta 1,Solar PV,1.0,"MW, basis not stated",,2021.0,,,54.111744,20.167015,osm
+84744,,Solar PV,1.0,"MW, basis not stated",,,,PVE 26 Sp. z o.o.,53.387653,21.944088,osm
+84749,PV Kolno V,Solar PV,5.0,"MW, basis not stated",,,,Sawitri Sp. z o.o.,53.414961,21.904064,osm
+84756,,Solar PV,1.0,"MW, basis not stated",,,,Windside Sp. z o.o.,53.427659,21.930631,osm
+84788,Farma Fotowoltaiczna Krzywińskie,Solar PV,20.0,"MW, basis not stated",,2024.0,,Solarika Sp. z o.o.,53.723733,22.22576,osm
+84790,,Solar PV,9.0,"MW, basis not stated",,,,CYRANKA sp. z o. o.,54.020434,21.84746,osm
+84791,,Solar PV,9.0,"MW, basis not stated",,,,CYRANKA sp. z o. o.,54.021301,21.839592,osm
+88297,Farma fotowoltaiczna PV Szprotawa I i II,Solar PV,67.0,"MW, basis not stated",,2026.0,,,51.580644,15.643413,osm
+88298,Farma fotowoltaiczna PV Miłkowice,Solar PV,113.0,"MW, basis not stated",,2023.0,,Q-Energy Group,51.261048,16.19108,osm
+88334,PV Arctic Paper II Wschód – Zachód,Solar PV,16.0,"MW, basis not stated",,,,,52.598505,14.617274,osm
+88335,Farma fotowoltaiczna PV Chotków,Solar PV,40.0,"MW, basis not stated",,2024.0,,,51.71028,15.457317,osm
+88337,Farma fotowoltaiczna PV Kotla,Solar PV,130.0,"MW, basis not stated",,2025.0,,Grupa ORLEN,51.76187,16.073206,osm
+88340,Farma Fotowoltaiczna PV Rutki,Solar PV,100.0,"MW, basis not stated",,2025.0,,OX2,50.672399,17.54402,osm
+88342,Farma fotowoltaiczna PV Zimnodół,Solar PV,36.0,"MW, basis not stated",,2024.0,,Qair Polska,50.236778,19.627839,osm
+88347,Farma Wiatrowa Sieradz,Solar PV,24.0,"MW, basis not stated",,2025.0,,Tauron,51.59936,18.562154,osm
+88349,Farma Fotowoltaiczna Kleczew,Solar PV,193.0,"MW, basis not stated",,2024.0,,,52.370763,18.21083,osm
+88355,Farma Wiatrowa Warta,Solar PV,28.6,"MW, basis not stated",,2022.0,,,51.681947,18.583496,osm
+88356,Farma Fotowoltaiczna PV Przykona,Solar PV,200.0,"MW, basis not stated",,2023.0,,EDPR,51.998018,18.621359,osm
+88357,Farma PV Brudzew,Solar PV,70.0,"MW, basis not stated",,2021.0,,ZE PAK,52.07898,18.653438,osm
+88359,Farma Wiatrowa Radziejów,Solar PV,42.0,"MW, basis not stated",,2015.0,,,52.643253,18.509473,osm
+88365,"Farma Fotowoltaiczna ZPW ""Miedwie""",Solar PV,1.45,"MW, basis not stated",,,,Zakład Wodociągów i Kanalizacji Spółka z o.o. w Szczecinie,53.303114,14.839634,osm
+88368,Farma Fotowoltaiczna Golczewo,Solar PV,80.0,"MW, basis not stated",,2024.0,,Qair,53.812254,14.921147,osm
+88374,Farma fotowoltaiczna Chełmno,Solar PV,22.0,"MW, basis not stated",,2024.0,,Better Energy Poland,53.364042,18.444815,osm
+88375,Farma fotowoltaiczna PV Marszewo,Solar PV,90.0,"MW, basis not stated",,,,Tauron Ekoenergia,54.424395,16.81185,osm
+88376,Farma fotowoltaiczna PV Pulsol,Solar PV,67.2,"MW, basis not stated",,2026.0,,Pulsol Sp. z o.o.,54.495707,16.980173,osm
+88377,Elektrownia fotowoltaiczna Zwartowo,Solar PV,204.0,"MW, basis not stated",,2022.0,,GOLDBECK SOLAR,54.689037,17.795661,osm
+88378,Farma Fotowoltaiczna Gdańsk Połęże,Solar PV,7.0,"MW, basis not stated",,2023.0,,,54.336372,18.697455,osm
+88379,Farma Fotowoltaiczna Stępień,Solar PV,58.0,"MW, basis not stated",,2022.0,,Equinor,54.339205,19.751131,osm
+88381,,Solar PV,2.0,"MW, basis not stated",,,,,50.219179,22.128039,osm
+88383,Farma fotowoltaiczna Jeziórko (etap I i II),Solar PV,100.0,"MW, basis not stated",,2023.0,,PGE Energia Odnawialna,50.541497,21.823066,osm
+88389,Farma fotowoltaiczna PV Zamość,Solar PV,135.0,"MW, basis not stated",,2023.0,,IB Voght,50.694647,23.132714,osm
+88391,Farma fotowoltaiczna PV Bielice,Solar PV,81.0,"MW, basis not stated",,2023.0,,BZK Solar,52.18348,20.283083,osm
+88392,Farma fotowoltaiczna PV Augustynka,Solar PV,25.0,"MW, basis not stated",,2024.0,,PGE EO,52.461459,23.148251,osm
+88394,PV Srebrzyszcze,Solar PV,60.0,"MW, basis not stated",,,,PGE Energia Odnawialna,51.151694,23.562489,osm
+88397,Farma fotowoltaiczna PV Wietrzychowo,Solar PV,74.0,"MW, basis not stated",,2023.0,,Better Energy,53.407034,20.41291,osm
+88400,PV Wielbark,Solar PV,62.0,"MW, basis not stated",,,,Orlen,53.39648,20.987144,osm
+141186,Bełchatów,Coal,5472.0,"MW, basis not stated",,,Polska Grupa Energetyczna SA,,51.2679,19.3265,gppd
+141187,Bielkowo,Hydro,7.0,"MW, basis not stated",,1923.0,Energa Wytwarzanie,,54.2695,18.51,gppd
+141188,Blachownia,Gas,158.0,"MW, basis not stated",,,TAURON Wytwarzanie S.A.,,50.3562,18.2907,gppd
+141189,Brąswałd,Hydro,2.0,"MW, basis not stated",,2003.0,Energa Wytwarzanie,,53.84,20.4041,gppd
+141190,CEZ Skawina,Coal,330.0,"MW, basis not stated",,,CEZ Polska,,49.9767,19.8047,gppd
+141191,Dobrzeń,Hydro,2.0,"MW, basis not stated",,2008.0,PGE,,50.7558,17.8332,gppd
+141192,Dolna Odra,Coal,1362.0,"MW, basis not stated",,,Polska Grupa Energetyczna SA,,53.2067,14.4651,gppd
+141193,Dychów,Hydro,88.0,"MW, basis not stated",,1936.0,PGE,,51.9886,15.0541,gppd
+141194,Dębe,Hydro,21.0,"MW, basis not stated",,1963.0,PGE,,52.4882,20.9237,gppd
+141195,EC Andrychów,Coal,12.0,"MW, basis not stated",,1950.0,EC Andrychów SA,,49.8524,19.3369,gppd
+141196,EC Azoty Tarnów,Coal,97.0,"MW, basis not stated",,,Grupa Azoty,,50.0277,20.9082,gppd
+141197,EC Białystok,Coal,198.0,"MW, basis not stated",,1991.0,ENEA Wytwarzanie S.A.,,53.1486,23.1689,gppd
+141198,EC Bielsko-Biała 1,Gas,77.0,"MW, basis not stated",,1973.0,PKE S.A.,,49.8123,19.0538,gppd
+141199,EC Bielsko-Północ 2,Oil,55.0,"MW, basis not stated",,1997.0,PKE S.A.,,49.8733,19.0309,gppd
+141200,EC Bydgoszcz I,Coal,14.0,"MW, basis not stated",,1929.0,Polska Grupa Energetyczna SA,,53.1355,17.9836,gppd
+141201,EC Bydgoszcz II,Coal,227.0,"MW, basis not stated",,,Polska Grupa Energetyczna SA,,53.0995,18.0879,gppd
+141202,EC Będzin,Coal,82.0,"MW, basis not stated",,,Mitteldeutsche Energie AG,,50.3019,19.1384,gppd
+141203,EC Chorzów Elcho,Coal,226.0,"MW, basis not stated",,,CEZ Polska,,50.3079,18.9695,gppd
+141204,EC Czechnica,Coal,110.0,"MW, basis not stated",,1981.0,ZEW Kogeneracja,,51.0381,17.1498,gppd
+141205,EC Dębieńsko-Megawat,Gas,16.0,"MW, basis not stated",,,SWF Energia,,50.1576,18.6505,gppd
+141206,EC Elbląg,Coal,42.0,"MW, basis not stated",,1928.0,Energa Kogeneracja,,54.1805,19.3855,gppd
+141207,EC Fortum,Coal,68.0,"MW, basis not stated",,2010.0,Fortum,,50.8273,19.1247,gppd
+141208,EC GIGA,Coal,6.0,"MW, basis not stated",,1950.0,Veolia Wschód,,51.2258,22.7079,gppd
+141209,EC Gdańsk,Coal,217.0,"MW, basis not stated",,1970.0,Polska Grupa Energetyczna SA,,54.3784,18.6404,gppd
+141210,EC Gorlice,Coal,7.0,"MW, basis not stated",,,SWF Energia,,49.6769,21.1821,gppd
+141211,EC Gorzów,Gas,243.0,"MW, basis not stated",,,Polska Grupa Energetyczna SA,,52.7504,15.2712,gppd
+141212,EC Grudziądz,Coal,18.0,"MW, basis not stated",,,OPEC,,53.4792,18.7719,gppd
+141213,EC International Paper Kwidzyn,Coal,112.0,"MW, basis not stated",,,International Paper,,53.7002,18.921,gppd
+141214,EC Janikosoda,Coal,56.0,"MW, basis not stated",,,CIECH Soda Polska,,52.7664,18.1098,gppd
+141215,EC Kalisz-Piwonice,Coal,8.0,"MW, basis not stated",,1932.0,Energa Kogeneracja,,51.7297,18.1062,gppd
+141216,EC Katowice,Coal,135.0,"MW, basis not stated",,,TAURON Wytwarzanie S.A.,,50.2855,19.0532,gppd
+141217,EC Kielce,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",,2008.0,Polska Grupa Energetyczna SA,,50.8959,20.6118,gppd
+141218,EC Knurów,Coal,8.0,"MW, basis not stated",,,Megawat,,50.2153,18.6785,gppd
+141219,EC Kraków 1,Coal,446.0,"MW, basis not stated",,1986.0,Polska Grupa Energetyczna SA,,50.0535,20.0061,gppd
+141220,EC Lublin Wrotków,Gas,231.0,"MW, basis not stated",,2002.0,Polska Grupa Energetyczna SA,,51.2161,22.5583,gppd
+141221,EC Marcel,Coal,37.0,"MW, basis not stated",,1908.0,EC Marcel S.A.,,50.0433,18.4842,gppd
+141222,EC Miechowice,Coal,125.0,"MW, basis not stated",,1954.0,Zespół Elektrociepłowni Bytom,,50.3488,18.8419,gppd
+141223,EC Mielec,Coal,33.0,"MW, basis not stated",,1962.0,SFW Energia Sp. z o.o.,,50.3046,21.4644,gppd
+141224,EC Mondi Świecie,Coal,123.0,"MW, basis not stated",,,Mondi Świecie S.A.,,53.3938,18.3751,gppd
+141225,EC Moszczenica,Coal,38.0,"MW, basis not stated",,1966.0,PGNiG Termika,,49.9415,18.5702,gppd
+141226,EC Nowa,Coal,150.0,"MW, basis not stated",,2001.0,ArcelorMittal,,50.3478,19.2771,gppd
+141227,EC Nowa Sarzyna,Gas,116.0,"MW, basis not stated",,2000.0,POLENERGIA,,50.3172,22.3237,gppd
+141228,EC Opolszczyzna - ECO,Coal,10.0,"MW, basis not stated",,,Energetyka Cieplna Opolszczyzny,,50.6872,17.9201,gppd
+141229,EC Oświęcim,Coal,79.0,"MW, basis not stated",,,Synthos Dwory 7,,50.0395,19.2735,gppd
+141230,EC PKN Orlen,Oil,600.0,"MW, basis not stated",,2018.0,PKN Orlen,,52.5843,19.6879,gppd
+141231,EC Pniówek,Gas,14.0,"MW, basis not stated",,,PGNiG Termika,,49.9672,18.6943,gppd
+141232,EC Pruszków,Coal,9.0,"MW, basis not stated",,1957.0,PGNiG TERMIKA,,52.1707,20.8006,gppd
+141233,EC Rzeszów,Gas,129.0,"MW, basis not stated",,,Polska Grupa Energetyczna SA,,50.0646,22.0294,gppd
+141234,EC Siedlce,Gas,51.0,"MW, basis not stated",,2002.0,PEC Siedlce,,52.1572,22.3061,gppd
+141235,EC Siekierki,Coal,620.0,"MW, basis not stated",,1961.0,PGNiG TERMIKA,,52.1901,21.0873,gppd
+141236,EC Soda Mątwy,Coal,36.0,"MW, basis not stated",,,CIECH Soda Polska,,52.7671,18.2409,gppd
+141237,EC Starachowice,Coal,36.0,"MW, basis not stated",,,ZEC Starachowice,,51.0299,21.0799,gppd
+141238,EC Suszec,Gas,11.0,"MW, basis not stated",,,PGNiG Termika,,50.0468,18.7609,gppd
+141239,EC Szombierki,Coal,9.0,"MW, basis not stated",,1920.0,Zespół Elektrociepłowni Bytom,,50.3454,18.8864,gppd
+141240,EC Toruń,Gas,106.0,"MW, basis not stated",,,Polska Grupa Energetyczna SA,,53.0475,18.6932,gppd
+141241,EC Tychy,Coal,105.0,"MW, basis not stated",,,TAURON Wytwarzanie S.A.,,50.1059,19.0164,gppd
+141242,EC WSK Rzeszów,Coal,12.0,"MW, basis not stated",,,WSK Rzeszów,,50.0146,21.9813,gppd
+141243,EC Wrocław,Coal,263.0,"MW, basis not stated",,,Polska Grupa Energetyczna SA,,51.1234,17.0241,gppd
+141244,EC Władysławowo,Gas,11.0,"MW, basis not stated",,2002.0,Energobaltic,,54.7921,18.4228,gppd
+141245,EC Włocławek,Gas,453.0,"MW, basis not stated",,2017.0,PKN Orlen,,52.7074,18.9589,gppd
+141246,EC Zabrze,Coal,106.0,"MW, basis not stated",,,Fortum,,50.2956,18.8099,gppd
+141247,EC Zakłady Chemiczne Police,Coal,100.0,"MW, basis not stated",,,Grupa Azoty,,53.5743,14.5334,gppd
+141248,EC Zduńska Wola,Coal,12.0,"MW, basis not stated",,1992.0,SFW Energia Sp. z o.o.,,51.5999,18.9675,gppd
+141249,EC Zgierz,Coal,39.0,"MW, basis not stated",,1948.0,Polska Grupa Energetyczna SA,,51.8413,19.3939,gppd
+141250,EC Zielona Góra,Gas,188.0,"MW, basis not stated",,1974.0,Polska Grupa Energetyczna SA,,51.9514,15.4879,gppd
+141251,EC Zofiówka,Coal,64.0,"MW, basis not stated",,1973.0,PGNiG Termika,,49.9642,18.6266,gppd
+141252,EC Łódź-3,Coal,205.0,"MW, basis not stated",,,Veolia Energia Łódź,,51.7985,19.4216,gppd
+141253,EC Łódź-4,Coal,198.0,"MW, basis not stated",,,Veolia Energia Łódź,,51.7462,19.5403,gppd
+141254,EC Żerań,Coal,386.0,"MW, basis not stated",,,PGNiG Termika SA,,52.2945,20.9942,gppd
+141255,EW Karnice I,Wind,30.0,"MW, basis not stated",,2009.0,PGE,,54.0446,15.0802,gppd
+141256,EW Karwice,Wind,40.0,"MW, basis not stated",,2015.0,PGE,,54.3081,16.5663,gppd
+141257,EW Kisielice,Wind,41.0,"MW, basis not stated",,2006.0,PGE,,53.6005,19.269,gppd
+141258,EW Kisielice II,Wind,12.0,"MW, basis not stated",,2016.0,PGE,,53.6268,18.9334,gppd
+141259,EW Lake Ostrowo,Wind,34.0,"MW, basis not stated",,2007.0,PGE,,53.8333,14.6673,gppd
+141260,EW Lotnisko,Wind,95.0,"MW, basis not stated",,2015.0,PGE,,54.6701,17.7386,gppd
+141261,EW Malbork-Koniecwald,Wind,18.0,"MW, basis not stated",,2007.0,PGE,,53.9716,19.0379,gppd
+141262,EW Pelplin,Wind,49.0,"MW, basis not stated",,2012.0,PGE,,53.9085,18.7299,gppd
+141263,EW Resko I,Wind,14.0,"MW, basis not stated",,2013.0,PGE,,53.7471,15.4277,gppd
+141264,EW Resko II,Wind,76.0,"MW, basis not stated",,2015.0,PGE,,53.7087,15.7489,gppd
+141265,EW Wojciechowo,Wind,28.0,"MW, basis not stated",,2014.0,PGE,,54.6804,17.7598,gppd
+141266,EW Żuromin,Wind,61.0,"MW, basis not stated",,2012.0,PGE,,53.0474,19.9015,gppd
+141267,FW Bystra,Wind,24.0,"MW, basis not stated",,2010.0,Energa Wytwarzanie,,54.297,18.7436,gppd
+141268,FW Czarnożyły,Wind,18.0,"MW, basis not stated",,2012.0,Farma wiatrowa Czarnożyły Sp. Z o.o.,,51.2859,18.5969,gppd
+141269,FW Darłowo (Cisowo),Wind,18.0,"MW, basis not stated",,2001.0,,,54.4504,16.4224,gppd
+141270,FW Dąbrowice,Wind,36.0,"MW, basis not stated",,2015.0,ENGIE,,52.3094,19.0603,gppd
+141271,FW Galicja,Wind,12.0,"MW, basis not stated",,2009.0,PGE,,49.8502,22.7843,gppd
+141272,FW Gawłowice,Wind,48.3,"MW, basis not stated",,2014.0,Polenergia,Grupa PEP - Farma Wiatrowa 1 Sp. z o.o. – spółka celowa projektu należąca w 100% do Polenergii,53.3484,18.8815,gppd
+141273,FW Golice,Wind,38.0,"MW, basis not stated",,2011.0,ACCIONA Energy,,52.4295,14.6829,gppd
+141274,FW Inowrocław,Wind,32.0,"MW, basis not stated",,2008.0,Vortex Energy,,52.7692,18.2206,gppd
+141275,FW Iłża,Wind,54.0,"MW, basis not stated",,2014.0,EDP Renewables Polska,,51.168,21.199,gppd
+141276,FW Jarogniew-Mołtowo,Wind,20.0,"MW, basis not stated",,2010.0,ENGIE,,54.0614,15.6981,gppd
+141277,FW Jóźwin,Wind,25.0,"MW, basis not stated",,2015.0,Vortex Energy,,52.3548,18.2203,gppd
+141278,FW Karcino,Wind,51.0,"MW, basis not stated",,2009.0,Energa Wytwarzanie,,54.1108,15.4125,gppd
+141279,FW Karścino,Wind,90.0,"MW, basis not stated",,2009.0,Energa Wytwarzanie,,54.0361,15.804,gppd
+141280,FW Korsze,Wind,70.0,"MW, basis not stated",,2011.0,RWE Polska,,54.1514,21.18,gppd
+141281,FW Krobia,Wind,33.0,"MW, basis not stated",,2012.0,ACCIONA Energy,,51.7158,16.9196,gppd
+141282,FW Kręcin,Wind,6.0,"MW, basis not stated",,2010.0,Polenergia,,53.0924,15.4962,gppd
+141283,FW Lipniki,Wind,30.0,"MW, basis not stated",,2011.0,Tauron Ekoenergia,,50.5355,17.1067,gppd
+141284,FW Lubartów,Wind,48.0,"MW, basis not stated",,2016.0,IKEA,,51.5016,22.3023,gppd
+141285,FW Modlikowice,Wind,24.0,"MW, basis not stated",,2012.0,Polenergia,,51.2166,15.8825,gppd
+141286,FW Mogilno I-VI,Wind,34.0,"MW, basis not stated",,2011.0,Vortex Energy,,52.8157,18.1439,gppd
+141287,FW Mycielin,Wind,46.0,"MW, basis not stated",,2016.0,Polenergia,Polenergia Farma Wiatrowa Mycielin Sp. z o.o.,51.6216,15.6822,gppd
+141288,FW Myślino,Wind,20.0,"MW, basis not stated",,2014.0,Energa Wytwarzanie,,54.0409,15.6972,gppd
+141289,FW Parsówek,Wind,26.0,"MW, basis not stated",,,Energa Wytwarzanie,,53.2275,14.6866,gppd
+141290,FW Poniec II,Wind,30.0,"MW, basis not stated",,2012.0,ACCIONA Energy,,51.843,16.7103,gppd
+141291,FW Puck (Gnieżdżewo),Wind,22.0,"MW, basis not stated",,2007.0,Polenergia,,54.7464,18.3546,gppd
+141292,FW Pągów,Wind,51.0,"MW, basis not stated",,2012.0,ENGIE,,51.14,17.6246,gppd
+141293,FW Radziejów,Wind,42.0,"MW, basis not stated",,2015.0,Vortex Energy,,52.6349,18.4769,gppd
+141294,FW Rajgród,Wind,25.3,"MW, basis not stated",,2014.0,Polenergia,Grupa PEP - Farma Wiatrowa 6 Sp. z o.o. – spółka celowa projektu należąca w 100% do Polenergii,53.7006,22.573,gppd
+141295,FW Sanniki,Wind,30.0,"MW, basis not stated",,,,,52.3188,19.8852,gppd
+141296,FW Skurpie,Wind,43.7,"MW, basis not stated",,2015.0,Polenergia,Grupa PEP - Farma Wiatrowa 4 Sp. z o.o. - spółka celowa projektu należąca w 100% do Polenergii,53.2787,20.1046,gppd
+141297,FW Suwałki,Wind,41.0,"MW, basis not stated",,2009.0,RWE Polska,,54.1549,22.8746,gppd
+141298,FW Taciewo,Wind,30.0,"MW, basis not stated",,2012.0,RWE Polska,,54.1503,22.7749,gppd
+141299,FW Taczalin,Wind,45.0,"MW, basis not stated",,2013.0,WSB Neue Energien,,51.157,16.2812,gppd
+141300,FW Tychowo-Noskowo,Wind,50.0,"MW, basis not stated",,2009.0,RWE Polska,,54.3781,16.7961,gppd
+141301,FW Tymień,Wind,50.0,"MW, basis not stated",,2006.0,Invenergy,,54.1975,15.8315,gppd
+141302,FW Wartkowo,Wind,30.0,"MW, basis not stated",,2012.0,ENGIE,,54.01,15.6851,gppd
+141303,FW Widzino,Wind,42.0,"MW, basis not stated",,2012.0,Windpol,,54.4155,16.9655,gppd
+141304,FW Zagórze,Wind,30.0,"MW, basis not stated",,2003.0,Tauron Ekoenergia,,53.8014,14.6282,gppd
+141305,FW Zajączkowo,Wind,48.0,"MW, basis not stated",,2008.0,Windpol,,54.4134,16.9627,gppd
+141306,FW Łukaszów,Wind,34.0,"MW, basis not stated",,2012.0,Polenergia,,51.1809,15.9079,gppd
+141307,FW Śniatowo,Wind,32.0,"MW, basis not stated",,2008.0,Vortex Energy,,53.8789,14.8585,gppd
+141308,Farma Wiatrowa Margonin,Wind,120.0,"MW, basis not stated",,2010.0,,,52.9643,17.1572,gppd
+141309,Gałążnia Mała,Hydro,4.0,"MW, basis not stated",,1914.0,Energa Wytwarzanie,,54.285,17.3132,gppd
+141310,Gdynia,Coal,105.0,"MW, basis not stated",,1974.0,Polska Grupa Energetyczna SA,,54.5535,18.4803,gppd
+141311,Gorzkowice,Wind,12.0,"MW, basis not stated",,,ELEOS,,51.2195,19.6404,gppd
+141312,Gorzupia II,Hydro,2.0,"MW, basis not stated",,1998.0,PGE,,51.736,15.2584,gppd
+141313,Grajówka,Hydro,3.0,"MW, basis not stated",,1922.0,PGE,,51.6725,15.2919,gppd
+141314,Gubin,Hydro,1.0,"MW, basis not stated",,1905.0,PGE,,51.9518,14.7215,gppd
+141315,Januszkowice,Hydro,2.0,"MW, basis not stated",,2003.0,PGE,,50.3905,18.1133,gppd
+141316,Jaworzno II,Coal,189.0,"MW, basis not stated",,,TAURON Wytwarzanie S.A.,,50.2132,19.2273,gppd
+141317,Jaworzno III,Coal,1345.0,"MW, basis not stated",,,TAURON Wytwarzanie S.A.,,50.2064,19.2046,gppd
+141318,Konin,Coal,233.0,"MW, basis not stated",,,Zespół Elektrowni 'Pątnów - Adamów - Konin' SA,,52.2837,18.2695,gppd
+141319,Kozienice,Coal,1075.0,"MW, basis not stated",,2017.0,Elektrownia Wytwarzanie S.A.,,51.5829,21.5478,gppd
+141320,Kozienice,Coal,2673.0,"MW, basis not stated",,,Enea Wytwarzanie,,51.6658,21.4647,gppd
+141321,Kozienice II,Coal,1075.0,"MW, basis not stated",,2017.0,Enea Wytwarzanie,,51.6668,21.4614,gppd
+141322,Krapkowice,Hydro,2.0,"MW, basis not stated",,2007.0,PGE,,50.4712,17.9809,gppd
+141323,Krępna,Hydro,2.0,"MW, basis not stated",,2004.0,PGE,,50.4483,17.9577,gppd
+141324,Lubawa,Wind,10.0,"MW, basis not stated",,,,,53.5273,19.7813,gppd
+141325,Miksztal,Wind,10.0,"MW, basis not stated",,,,,52.2972,19.2568,gppd
+141326,Myczkowice,Hydro,8.0,"MW, basis not stated",,1961.0,PGE,,49.432,22.4014,gppd
+141327,Nidzica/Tatary,Wind,10.0,"MW, basis not stated",,,ELEOS,,53.3211,20.4741,gppd
+141328,Niedzica,Hydro,93.0,"MW, basis not stated",,1997.0,state,,49.4183,20.3232,gppd
+141329,Opole,Coal,1492.0,"MW, basis not stated",,,Polska Grupa Energetyczna SA,,50.7514,17.8845,gppd
+141330,Ostrołęka A,Coal,75.0,"MW, basis not stated",,,ENERGA,,53.1019,21.6053,gppd
+141331,Ostrołęka B,Coal,681.0,"MW, basis not stated",,1972.0,ENERGA,,53.1039,21.6118,gppd
+141332,Oława,Hydro,4.0,"MW, basis not stated",,,PGE,,50.9374,17.3401,gppd
+141333,PW Kamieńsk,Wind,31.0,"MW, basis not stated",,2007.0,PGE,,51.216,19.427,gppd
+141334,Pierzchły,Hydro,3.0,"MW, basis not stated",,1914.0,Energa Wytwarzanie,,54.3007,19.849,gppd
+141335,Pomorzany,Coal,134.0,"MW, basis not stated",,1961.0,Polska Grupa Energetyczna SA,,53.3907,14.5253,gppd
+141336,Porąbka,Hydro,13.0,"MW, basis not stated",,1953.0,PGE,,49.8069,19.2023,gppd
+141337,Porąbka-Żar,Hydro,540.0,"MW, basis not stated",,1979.0,Polska Grupa Energetyczna SA,,49.7809,19.2115,gppd
+141338,Poznań Karolin EC-II,Coal,276.0,"MW, basis not stated",,1985.0,Veolia Energia Poznań SA,,52.4361,16.9873,gppd
+141339,Połaniec,Coal,1623.0,"MW, basis not stated",,,Enea Połaniec S.A.,,50.4365,21.3377,gppd
+141340,Połaniec Zielony Blok,"Other (biomass, waste, geothermal, ...)",205.0,"MW, basis not stated",,2012.0,Enea Połaniec S.A.,,50.4374,21.3404,gppd
+141341,Puławy,Coal,112.0,"MW, basis not stated",,,Grupa Azoty Puławy,,51.4574,21.9744,gppd
+141342,Pątnów I,Coal,1244.0,"MW, basis not stated",,1967.0,Zespół Elektrowni 'Pątnów - Adamów - Konin' SA,,52.3013,18.2344,gppd
+141343,Pątnów II,Coal,464.0,"MW, basis not stated",,2008.0,Zespół Elektrowni 'Pątnów - Adamów - Konin' SA,,52.3014,18.2369,gppd
+141344,Raduszec Stary,Hydro,3.0,"MW, basis not stated",,1935.0,PGE,,52.0293,15.0719,gppd
+141345,Rakowice,Hydro,2.0,"MW, basis not stated",,2005.0,PGE,,51.1294,15.5766,gppd
+141346,Rybnik,Coal,1775.0,"MW, basis not stated",,,Polska Grupa Energetyczna SA,,50.1331,18.5232,gppd
+141347,Siersza,Coal,546.0,"MW, basis not stated",,,TAURON Wytwarzanie S.A.,,50.2083,19.4617,gppd
+141348,Smardzewice,Hydro,4.0,"MW, basis not stated",,1973.0,PGE,,51.4739,20.0061,gppd
+141349,Solina,Hydro,198.0,"MW, basis not stated",,1968.0,PGE,,49.3959,22.4541,gppd
+141350,Sromowice Wyżne,Hydro,2.0,"MW, basis not stated",,1997.0,state,,49.4068,20.3336,gppd
+141351,Stalowa Wola,Coal,350.0,"MW, basis not stated",,,TAURON Wytwarzanie S.A.,,50.5538,22.0787,gppd
+141352,Straszyn,Hydro,4.0,"MW, basis not stated",,1932.0,Energa Wytwarzanie,,54.2742,18.5633,gppd
+141353,Strzegomino,Hydro,3.0,"MW, basis not stated",,1924.0,Energa Wytwarzanie,,54.3202,17.2311,gppd
+141354,Szczecin,Coal,88.0,"MW, basis not stated",,,Polska Grupa Energetyczna SA,,53.4116,14.5858,gppd
+141355,Tresna,Hydro,21.0,"MW, basis not stated",,1966.0,PGE,,49.7479,19.2063,gppd
+141356,Turów,Coal,1498.0,"MW, basis not stated",,,Polska Grupa Energetyczna SA,,50.9482,14.9128,gppd
+141357,Włocławek,Hydro,160.0,"MW, basis not stated",,1969.0,Energa wytwarzanie,,52.6555,19.1338,gppd
+141358,ZPC Żory,Coal,8.0,"MW, basis not stated",,,SWF Energia,,50.0411,18.6298,gppd
+141359,Zielisko,Hydro,2.0,"MW, basis not stated",,1933.0,PGE,,51.6218,14.764,gppd
+141360,Łagisza,Coal,700.0,"MW, basis not stated",,,TAURON Wytwarzanie S.A.,,50.3499,19.1412,gppd
+141361,Łapino,Hydro,7.0,"MW, basis not stated",,1925.0,Energa Wytwarzanie,,54.2847,18.4482,gppd
+141362,Łaziska,Coal,1155.0,"MW, basis not stated",,,TAURON Wytwarzanie S.A.,,50.1331,18.8465,gppd
+141363,Żagań II,Hydro,2.0,"MW, basis not stated",,1963.0,PGE,,51.6154,15.3168,gppd
+141364,Żarnowiec,Hydro,716.0,"MW, basis not stated",,1983.0,PGE,,54.7224,18.0825,gppd
+141365,Żydowo,Hydro,157.0,"MW, basis not stated",,1971.0,Energa wytwarzanie,,54.0251,16.7069,gppd
+153644,Magazyn Energii Stary Grodków,Storage (BESS),50.0,"MW, basis not stated",,2026.0,,EDF Renewables Polska,50.666647,17.387454,osm
+153649,Magazyn energii - Bystra,Storage (BESS),6.0,"MW, basis not stated",,,,,54.302362,18.734304,osm
+153650,Magazyn Energii Turośń Kościelna,Storage (BESS),200.0,"MW, basis not stated",,2026.0,A&R Investments,Greenvolt Power,53.032105,23.044106,osm
+153651,Magazyn Energii BESS EŁK,Storage (BESS),200.0,"MW, basis not stated",,2026.0,,,53.766155,22.295635,osm
+173366,Farma fotowoltaiczna PV Lipno,Solar PV,53.0,"MW, basis not stated",,2024.0,,Equinor,51.883804,16.577538,osm
+173915,Farma fotowoltaiczna Grabno Południe,Solar PV,50.0,"MW, basis not stated",,2026.0,,Afcon Renewable Energy,52.417184,14.940142,osm
+173916,Farma fotowoltaiczna Grabno Północ,Solar PV,50.0,"MW, basis not stated",,2026.0,,Afcon Renewable Energy,52.426266,14.9502,osm
+175070,"PV ""WIELUŃ""",Solar PV,7.0,"MW, basis not stated",,,,RRSP 99 SP. Z O.O.,51.233305,18.576693,osm
+175109,,Solar PV,1.0,"MW, basis not stated",,,,PWiK Gliwice,50.314685,18.635643,osm
+181102,PLAY Centrum Danych DC1,Data center,,,,,,3S Data Center S.A.,50.245476,19.063166,osm_dc
+181416,DISKUS Polska,Data center,,,,,,,49.982544,20.04799,osm_dc
+181469,Miejska Sieć Komputerowa CzestMAN,Data center,,,,,,,50.821987,19.111095,osm_dc
+182312,,Data center,,,,,,Polkomtel,52.119348,21.015707,osm_dc
+182491,T‑Mobile Polska centrum danych,Data center,,,,,,,50.039402,20.024467,osm_dc
+182582,,Data center,,,,,,,50.158551,19.477748,osm_dc
+182656,OVHcloud Ożarów (WAW-1),Data center,,,,,,OVHcloud,52.208016,20.808246,osm_dc
+182867,Centrum Technologii ICM UW,Data center,,,,,,,52.320733,21.016679,osm_dc
+182906,,Data center,,,,,,,52.407237,16.953788,osm_dc
+178971,Polcom Data Center Skawina,Data center,,,,,,Polcom,49.987974,19.837863,osm_dc
+182995,itQ Data Center,Data center,,,,,,,51.072325,17.029402,osm_dc
+178970,Polcom Data Center Alwernia,Data center,,,,2015.0,,Polcom,50.096921,19.556126,osm_dc
+179729,,Data center,,,,,,,52.111289,20.600233,osm_dc
+183211,PLAY Centrum Danych DC2,Data center,,,,,,3S Data Center S.A.,50.245681,19.064042,osm_dc
+183519,DC 11.11,Data center,,,,,,NASK S.A.,52.265781,21.036944,osm_dc
+178145,Equinix WA3,Data center,,,,,,Equinix,52.190369,20.92237,osm_dc
+184102,T-Mobile Warszawa-Szlachecka,Data center,,,,,,,52.315291,21.021864,osm_dc
+184122,Data4 Pologne WAW2,Data center,,,,,,Data4,52.211659,20.849482,osm_dc
+179728,Netia MIND Data Center,Data center,,,,,,Netia,52.210972,20.848826,osm_dc
+184154,Warsaw Data Hub,Data center,,,,,,Orange Polska S.A.,52.074403,20.87722,osm_dc
+184235,,Data center,,,,,,,52.315516,21.021825,osm_dc
+178777,Korbank,Data center,,,,,,,51.106471,16.983578,osm_dc
+184259,Modułowe Data Center,Data center,,,,,,Exatel S.A.,52.112128,21.025257,osm_dc
+180223,Data4 Pologne WAW1,Data center,,,,,,Data4,52.211075,20.850803,osm_dc
+176734,Atman Data Center Warsaw-1,Data center,,,,,,Atman sp. z o.o.,52.236415,21.116586,osm_dc
+178588,DC Mevspace 1,Data center,,,,,,,52.613403,21.427919,osm_dc
+180784,,Data center,,,,,,ATMAN,52.203603,20.807025,osm_dc
+185338,Centrum Przetwarzania Danych T‑Mobile Polska,Data center,,,,,,T‑Mobile Polska,52.078741,21.006019,osm_dc
+185643,Vantage Warsaw WAW1,Data center,,,,,,Vantage Data Centers,52.293044,20.921594,osm_dc

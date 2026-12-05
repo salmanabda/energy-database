@@ -1,0 +1,12 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+22596,Golomoti Solar Power Station,Solar PV,28.0,"MW, basis not stated",,2022.0,,,-14.442147,34.601026,osm
+22602,Salima Solar Power Station,Solar PV,60.0,"MW, basis not stated",,2021.0,,JCM Power,-13.711251,34.329508,osm
+22603,Nkhotakota Solar Plant,Solar PV,21.0,"MW, basis not stated",,2022.0,,,-12.967885,34.255371,osm
+22904,Dwangwa Solar Farm,Solar PV,55.0,"MW, basis not stated",,,,,-12.539192,34.126667,osm
+140090,Chichiri (Blantyre),Gas,15.5,"MW, basis not stated",,,,,-15.7833,35.0,gppd
+140091,Kapichira,Hydro,128.0,"MW, basis not stated",,,,,-15.8957,34.7538,gppd
+140092,Nchalo Mill,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",,,,,-15.7833,35.0,gppd
+140093,Nkula,Hydro,124.0,"MW, basis not stated",,,,,-15.558,34.787,gppd
+140094,Tedzani Falls,Hydro,91.6,"MW, basis not stated",,,,,-15.55,34.7833,gppd
+181872,Liwonde Telecentre,Data center,,,,,,,-15.072082,35.23215,osm_dc
+183127,Computer Labs,Data center,,,,,,,-15.776057,35.026918,osm_dc

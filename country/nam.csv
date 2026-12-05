@@ -1,0 +1,41 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11954,Arandis,Solar PV,50.0,"MW, basis not stated",,,,,-22.43,14.964,gppd
+11955,Aussenkehr,Solar PV,6.8,"MW, basis not stated",,,,,-28.421266,17.464748,"gppd, osm"
+11956,Namibia Breweries,Solar PV,1.1,"MW, basis not stated",,,,,-22.5243,17.0787,gppd
+11957,Ohorongo Cement,Solar PV,5.0,"MW, basis not stated",,,,,-19.519119,17.455718,"gppd, osm"
+11958,Omburu,Solar PV,4.5,"MW, basis not stated",,,,,-21.4148,15.973,gppd
+11959,Osona,Solar PV,5.0,"MW, basis not stated",,,,,-22.102363,16.791253,"gppd, osm"
+11960,Otjikoto,Solar PV,7.0,"MW, basis not stated",,,,,-23.195,19.56,gppd
+11961,Otjiwarongo Pv,Solar PV,5.0,"MW, basis not stated",,,,,-20.4465,16.6255,gppd
+21435,Rosh Pinah Solar Farm,Solar PV,5.0,"MW, basis not stated",,,,,-27.982415,16.731667,osm
+21436,Sores |Gaib PV plant,Solar PV,100.0,"MW, basis not stated",,2026.0,,,-27.672724,16.672925,osm
+21446,Rosh Pinah Solar Park,Solar PV,5.7,"MW, basis not stated",,,,,-27.966199,16.788202,osm
+21455,Momentous - Keetmanshoop,Solar PV,6.0,"MW, basis not stated",,2017.0,,,-26.430045,18.288857,osm
+21456,GreeNam - Keetmanshoop,Solar PV,10.0,"MW, basis not stated",,2018.0,,,-26.416315,18.284677,osm
+21460,Hardap Solar,Solar PV,47.0,"MW, basis not stated",,2018.0,,,-24.664469,18.033517,osm
+21461,Mariental Solar,Solar PV,10.0,"MW, basis not stated",,2018.0,,,-24.652435,18.027263,osm
+21813,Hydrogen Dune,Solar PV,5.5,"MW, basis not stated",,,,Clean Energy Solutions,-22.955146,14.607777,osm
+21814,Husab,Solar PV,12.0,"MW, basis not stated",,,,,-22.590628,15.012807,osm
+21815,Arandis,Solar PV,3.8,"MW, basis not stated",,,,,-22.430097,14.96438,osm
+21816,Rossing,Solar PV,18.0,"MW, basis not stated",,,,,-22.430696,15.011413,osm
+21817,Sorexa Solar Power Plant,Solar PV,9.8,"MW, basis not stated",,,,Sorexa Sun Energy / InnoSun,-22.161149,14.805963,osm
+21818,Trekopje Solar Farm,Solar PV,5.0,"MW, basis not stated",,,,SertumEnergy/TSEN,-22.156125,14.806583,osm
+21819,Moses Mague //Garoëb Khan Solar PV Plant,Solar PV,25.0,"MW, basis not stated",,2025.0,,,-22.099633,15.26711,osm
+21821,Karibib,Solar PV,5.0,"MW, basis not stated",,,,,-21.94872,15.83912,osm
+21822,Omburu,Solar PV,20.0,"MW, basis not stated",,,,,-21.490566,16.019783,osm
+21823,Omaruru Solar Power Plant,Solar PV,4.5,"MW, basis not stated",,2015.0,,,-21.486936,16.030497,osm
+21875,Ejuva I and II,Solar PV,10.0,"MW, basis not stated",,,,,-22.435682,18.970136,osm
+21879,Ojiwarongo Solar Park,Solar PV,13.0,"MW, basis not stated",,,,HopSol Power Generation,-20.445419,16.625378,osm
+21880,Gerus Solar Plant,Solar PV,19.3,"MW, basis not stated",,,,SolarCentury Africa,-20.301049,16.450198,osm
+21882,Outapi Solar PV,Solar PV,5.0,"MW, basis not stated",,2018.0,,Camelthorn Business Venture (Pty) Ltd,-17.517323,15.00367,osm
+21884,Okatope - NCF,Solar PV,5.0,"MW, basis not stated",,2020.0,,,-18.110236,16.293777,osm
+21885,Okatope - Tandii,Solar PV,5.0,"MW, basis not stated",,2020.0,,,-18.107433,16.296228,osm
+21886,Okatope - Unisun - Solar Farm,Solar PV,5.0,"MW, basis not stated",,2022.0,,,-18.093504,16.281492,osm
+21887,Maxwell Solar Plant,Solar PV,13.0,"MW, basis not stated",,2024.0,,SPS,-19.923324,16.953632,osm
+21888,Otjikoto Mine,Solar PV,7.0,"MW, basis not stated",,,,,-19.993882,17.118733,osm
+21896,Otjozondjupa,Solar PV,5.0,"MW, basis not stated",,,,,-19.556286,18.11651,osm
+140500,Anixas,Oil,24.3,"MW, basis not stated",,,,,-22.9575,14.5053,gppd
+140501,Langer-Heinrich,Oil,10.0,"MW, basis not stated",,,,,-22.8138,15.3248,gppd
+140502,Paratus (Walvis),Oil,25.6,"MW, basis not stated",,,,,-22.9575,14.5053,gppd
+140503,Ruacana,Hydro,240.0,"MW, basis not stated",,,,,-17.3861,14.2137,gppd
+140504,Van Eck,Coal,120.0,"MW, basis not stated",,,,,-22.514,17.0789,gppd

@@ -1,0 +1,1 @@
+window.__pvRaw("SAU",{"185045":[["type","way"],["id",1323864443],["tag landuse","construction"],["tag name","Neom Hyper Scale Data Center"],["tag name:en","Neom Hyper Scale Data Center"],["tag telecom","data_center"]],"185786":[["type","way"],["id",1544103564],["tag building","yes"],["tag operator","Ezditek"],["tag ref","RUH01"],["tag telecom","data_center"]]});

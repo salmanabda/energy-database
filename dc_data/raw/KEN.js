@@ -1,0 +1,1 @@
+window.__pvRaw("KEN",{"181555":[["type","node"],["id",11698788839],["tag name","Server Room"],["tag ref","SR"],["tag telecom","data_center"]],"181556":[["type","node"],["id",11710505073],["tag telecom","data_center"]]});

@@ -1,0 +1,375 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11915,Agua Prieta II,Solar PV,12.0,"MW, basis not stated",,,,,31.263,-109.59,gppd
+11916,Aura Solar,Solar PV,42.0,"MW, basis not stated",,,,Gauss Energia,24.061582,-110.325789,"gppd, osm"
+11917,Aura III,Solar PV,30.0,"MW, basis not stated",,,,Grupotec Tecnologia Solar Sl,24.04546,-110.33472,"gppd, osm"
+11918,Autoabastecimiento Renovable,Solar PV,3.8,"MW, basis not stated",,,,,21.9083,-102.2709,gppd
+11919,Bizani,Solar PV,100.0,"MW, basis not stated",,,,,28.546,-111.44,gppd
+11920,Camargo solar farm,Solar PV,36.0,"MW, basis not stated",,,,Balam Fund,27.651735,-105.075516,"gppd, osm"
+11921,Cerro Prieto,Solar PV,1.0,"MW, basis not stated",,,,,32.4169,-115.2341,gppd
+11922,Delicias,Solar PV,30.0,"MW, basis not stated",,,,,28.0,-105.54,gppd
+11923,Don Jose Solar Plant,Solar PV,250.0,"MW, basis not stated",,,,Enel Green Power (EGP),21.332346,-100.594092,"gppd, osm"
+11924,Hermosillo Iberdrola,Solar PV,100.0,"MW, basis not stated",,,,,28.96,-111.5,gppd
+11925,Jalisco 1,Solar PV,8.0,"MW, basis not stated",,,,,20.3109,-103.5903,gppd
+11926,Jalisco 2,Solar PV,8.0,"MW, basis not stated",,,,,20.3092,-103.5886,gppd
+11927,Laguna Solar Farm,Solar PV,112.0,"MW, basis not stated",,,,174 Power Global,25.424752,-103.289259,"gppd, osm"
+11928,Las Viborillas,Solar PV,100.0,"MW, basis not stated",,,,,20.145,-103.495,gppd
+11929,Los Santos,Solar PV,13.6,"MW, basis not stated",,,,,26.66,-99.95,gppd
+11930,Munisol Solar Park,Solar PV,22.0,"MW, basis not stated",,,,,28.963423,-111.243112,"gppd, osm"
+11931,Noacan Solar Farm,Solar PV,22.0,"MW, basis not stated",,,,,25.39023,-103.317883,"gppd, osm"
+11932,Aguascalientes Potencia PV Solar Park,Solar PV,68.0,"MW, basis not stated",,,,BlackRock Infrastructure,21.744183,-102.20076,"gppd, osm"
+11933,Potosí Iberdrola,Solar PV,170.0,"MW, basis not stated",,,,,21.915,-101.325,gppd
+11934,Puerto Libertad,Solar PV,400.0,MWdc,,2019.0,Acciona,,29.945,-112.665,gppd
+11935,Central Fotovoltaica Santa Rosalía,Solar PV,1.0,"MW, basis not stated",,,,CFE,27.407071,-112.527495,"gppd, osm"
+11936,Planta Fotovoltaica Solem,Solar PV,290.0,"MW, basis not stated",,,,Cubico Sustainable Investments,21.878619,-102.086326,"gppd, osm"
+11937,Solem I,Solar PV,150.0,"MW, basis not stated",,,,,21.895,-102.082,gppd
+11938,Solem II,Solar PV,140.0,"MW, basis not stated",,,,,21.895,-102.082,gppd
+11939,TAI-I,Solar PV,16.8,"MW, basis not stated",,,,,24.155,-104.457,gppd
+11940,Complejo solar Las Ánimas,Solar PV,66.6,"MW, basis not stated",,,,Eosol Energy,24.155519,-104.455179,"gppd, osm"
+11941,Villanueva I,Solar PV,427.0,MWdc,,2018.0,Enel Green Power México,,25.586,-103.056,gppd
+11942,Villanueva III,Solar PV,250.0,"MW, basis not stated",,,,,25.577,-103.034,gppd
+11943,Villanueva IV,Solar PV,74.0,"MW, basis not stated",,,,,25.616,-103.035,gppd
+23305,Parque Solar La Orejana,Solar PV,125.0,"MW, basis not stated",,,,Zuma,29.170928,-111.738274,osm
+23307,Parque Solar Mi Ranchito Sur,Solar PV,25.0,"MW, basis not stated",,,,,28.998783,-111.164756,osm
+23308,Hermosillo PV Solar Park,Solar PV,100.0,"MW, basis not stated",,,,Iberdrola,29.063119,-110.768913,osm
+23309,Planta Solar Yoreme,Solar PV,1.0,"MW, basis not stated",,,,,27.237307,-109.656261,osm
+23310,Parque Solar Navojoa,Solar PV,250.0,"MW, basis not stated",,,,X-Elio,27.035237,-109.339629,osm
+23311,Bluemex Power 1,Solar PV,120.0,"MW, basis not stated",,,,EDF Renewables Mexico,27.997932,-110.699162,osm
+23312,AT Solar V,Solar PV,180.0,"MW, basis not stated",,,,,29.971889,-112.656134,osm
+23313,Tuto Energy Dos,Solar PV,137.5,"MW, basis not stated",,,,,29.970859,-112.642283,osm
+23323,Parque Fotovoltaico El Trompezón,Solar PV,126.0,"MW, basis not stated",,,,ENGIE Mexico,21.72141,-102.174044,osm
+23325,Parque Fotovoltaico Aguascalientes Sur I,Solar PV,37.0,"MW, basis not stated",,,,,21.767211,-102.208544,osm
+23326,Las Viborillas Solar Farm,Solar PV,130.0,"MW, basis not stated",,,,Solar Park Viborillas S De Rl,21.830992,-101.720519,osm
+23327,Las Viborillas Solar Farm,Solar PV,130.0,"MW, basis not stated",,,,Solar Park Viborillas S De Rl,21.814795,-101.673758,osm
+23328,Campo Fotovoltaico Cañada Honda,Solar PV,20.0,"MW, basis not stated",,,,,22.015232,-102.200264,osm
+23329,Planta Fotovoltaica Horus Solar,Solar PV,95.0,"MW, basis not stated",,,,,22.096859,-102.322305,osm
+23330,Parque Fotovoltaico San Luis Potosi,Solar PV,170.0,"MW, basis not stated",,,,Iberdrola México,21.885173,-101.229418,osm
+23331,Planta fotovoltaica Potosí Solar,Solar PV,300.0,"MW, basis not stated",,2019.0,,FRV,23.062348,-102.071434,osm
+23332,Salsipuedes PV solar farm,Solar PV,30.0,"MW, basis not stated",,,,Gransolar,22.619602,-100.860009,osm
+23343,Parque Solar Guajiro,Solar PV,129.5,"MW, basis not stated",,,,Atlas Renewable Energy,20.178616,-99.724545,osm
+23344,Tampico Proteus Solar Plant,Solar PV,60.0,"MW, basis not stated",,,,Prana Power,21.138182,-100.466155,osm
+23348,Planta Fotovoltaica Sol de Zacatecas,Solar PV,70.0,"MW, basis not stated",,,,,23.207409,-102.377924,osm
+23349,Parque Fotovoltaico Tuli y Helios,Solar PV,300.0,"MW, basis not stated",,,,,23.908232,-101.769432,osm
+23351,Parque solar Andalucía II,Solar PV,83.0,"MW, basis not stated",,,,,25.558301,-103.171092,osm
+23353,Avant Energías Renovables Solar Farm,Solar PV,36.0,"MW, basis not stated",,,,Balam Fund,27.644868,-105.148007,osm
+23356,Delicias Solar PV Plant,Solar PV,35.0,"MW, basis not stated",,,,SDC Energreen-Aljaval,28.175452,-105.414041,osm
+23357,Trece Solar,Solar PV,30.0,"MW, basis not stated",,,,,28.63314,-104.45521,osm
+23360,Planta solar Pollux,Solar PV,29.9,"MW, basis not stated",,,,,24.997338,-100.46615,osm
+23424,Parque Solar La Pimienta,Solar PV,300.0,"MW, basis not stated",,,,,18.046489,-91.717494,osm
+23430,Sol de Insurgentes,Solar PV,23.0,"MW, basis not stated",,,,,25.198768,-111.751495,osm
+23431,El Mayo Solar,Solar PV,99.0,"MW, basis not stated",,,,,26.887727,-109.358444,osm
+23432,Akin Solar,Solar PV,100.0,"MW, basis not stated",,,,,29.923342,-112.637913,osm
+23433,Potrero Solar,Solar PV,270.0,"MW, basis not stated",,,,,21.23556,-102.041792,osm
+23434,Parque Solar los Cuervos,Solar PV,200.0,"MW, basis not stated",,,,,21.761335,-102.183497,osm
+23435,Planta Fotovoltaica Pachamama,Solar PV,300.0,"MW, basis not stated",,,,,21.831386,-102.101534,osm
+23437,Planta Fotovoltaica Tepezalá II,Solar PV,100.0,"MW, basis not stated",,,,Grupo Ortiz,22.211568,-102.220026,osm
+23438,Parque Solar Xoxocotla,Solar PV,70.0,"MW, basis not stated",,,,,18.746423,-99.05706,osm
+23440,Nueva Xcala PV Solar Park,Solar PV,200.0,"MW, basis not stated",,,,Engie,19.616897,-98.573319,osm
+23441,Parque solar Magdalena II,Solar PV,220.0,"MW, basis not stated",,2019.0,,,19.554457,-98.337451,osm
+23442,Cuyoaco Solar Farm,Solar PV,200.0,"MW, basis not stated",,,,Iberdrola México,19.58329,-97.574729,osm
+23443,planta solar fotovoltaica San Miguel de Allende,Solar PV,30.0,"MW, basis not stated",,,,,20.893505,-100.575278,osm
+23444,Mexsolar,Solar PV,60.0,"MW, basis not stated",,,,,21.058035,-100.547668,osm
+23446,Planta fotovoltaica Versalles de las Cuatas,Solar PV,84.0,"MW, basis not stated",,,,Eosol Energy,24.009165,-104.582169,osm
+23447,Plantas fotovoltaicas Las Animas II,Solar PV,62.5,"MW, basis not stated",,,,Eosol Energy,24.189287,-104.507689,osm
+23449,Complejo solar La Trinidad,Solar PV,108.0,"MW, basis not stated",,,,,24.228282,-104.472129,osm
+23451,Villanueva Solar Park,Solar PV,700.0,MWdc,,2018.0,Enel Green Power,Enel Green Power Mexico,25.589076,-103.044718,osm
+23452,Planta Fotovoltaica La Lucha,Solar PV,131.0,"MW, basis not stated",,,,,26.55653,-104.128896,osm
+23802,Central Fotovoltaica Nachi Cocom,Solar PV,7.0,"MW, basis not stated",,,,Comisión Federal de Electricidad,20.98257,-89.592865,osm
+23803,Energía Solar San Ignacio,Solar PV,20.0,"MW, basis not stated",,,,,21.221738,-89.646308,osm
+23804,Photoemeris,Solar PV,30.0,"MW, basis not stated",,2025.0,,"PHOTOEMERIS SUSTENTABLE, S.A. DE C.V.",19.91253,-88.83302,osm
+38061,Rumorosa Solar,Solar PV,44.6,"MW, basis not stated",,,,Ienova,32.57388,-115.907651,osm
+38070,Cerro Prieto,Solar PV,3.0,"MW, basis not stated",,,,Comisión Federal de Electricidad,32.4161,-115.234932,osm
+38799,Don Diego Solar Farm,Solar PV,125.0,"MW, basis not stated",,,,"Infraestructura Energética Nova, S.A.B. de C.V. (IEnova)",30.156532,-111.088166,osm
+38858,Santa Maria,Solar PV,148.0,"MW, basis not stated",,,,Zuma,30.195328,-107.628521,osm
+39286,Parque Fotovoltáico Villa Ahumada,Solar PV,150.0,"MW, basis not stated",,,,BNB Renewables,30.165781,-106.461984,osm
+39287,Fotovoltaico Las Ahumadas,Solar PV,120.0,"MW, basis not stated",,,,,30.190551,-106.482057,osm
+39288,Parque Fotovoltáico Los Santos,Solar PV,13.6,"MW, basis not stated",,,,,30.187441,-106.447687,osm
+39289,Kaixo Solar,Solar PV,60.0,"MW, basis not stated",,2018.0,,El Rollo Solar & Juarez Renovables,31.615611,-106.83557,osm
+39290,Border Solar,Solar PV,150.0,"MW, basis not stated",,,,,31.53613,-106.532832,osm
+40913,Pima Solar Project,Solar PV,110.0,"MW, basis not stated",,,,Ienova - Infrae Ener Nova,30.790299,-112.738668,osm
+41007,Parque Solar Conejos Medanos,Solar PV,80.0,"MW, basis not stated",,,,,31.541234,-106.502113,osm
+140162,Adolfo López Mateos (Tuxpan),Oil,2100.0,"MW, basis not stated",,,CFE,,21.0151,-97.3334,gppd
+140163,Aguamilpa Solidaridad,Hydro,960.0,"MW, basis not stated",,,CFE,,21.8395,-104.8038,gppd
+140164,Alameda,Hydro,7.0,"MW, basis not stated",,,,,18.8452,-99.4619,gppd
+140165,Alfredo Elías Ayub (La Yesca),Hydro,750.0,"MW, basis not stated",,,CFE,,21.1979,-104.1047,gppd
+140166,Altamira,Oil,500.0,"MW, basis not stated",,,CFE,,22.4351,-98.0081,gppd
+140167,Altamira II,Gas,495.0,"MW, basis not stated",,,CFE/PIE,,22.4978,-97.9017,gppd
+140168,Altamira III y IV,Gas,1036.0,"MW, basis not stated",,,CFE/PIE,,22.4939,-97.9014,gppd
+140169,Altamira V,Gas,1121.0,"MW, basis not stated",,,CFE/PIE,,22.4997,-97.9053,gppd
+140170,Altos Hornos de México,Gas,180.3,"MW, basis not stated",,,Altos Hornos De México  S. A. De C. V.,,28.4658,-100.7001,gppd
+140171,Aszuremex,"Other (biomass, waste, geothermal, ...)",2.5,"MW, basis not stated",,,,,17.4559,-91.42,gppd
+140172,Atlatec,"Other (biomass, waste, geothermal, ...)",1.1,"MW, basis not stated",,,,,20.5959,-100.4716,gppd
+140173,Atlatec  Planta El Ahogado,"Other (biomass, waste, geothermal, ...)",2.9,"MW, basis not stated",,,,,20.5055,-103.2596,gppd
+140174,Azucarera Independencia,"Other (biomass, waste, geothermal, ...)",9.6,"MW, basis not stated",,,,,20.0592,-97.0476,gppd
+140175,Azucarera La Concepción,"Other (biomass, waste, geothermal, ...)",4.2,"MW, basis not stated",,,,,19.6062,-96.8993,gppd
+140176,Azucarera La Fé,"Other (biomass, waste, geothermal, ...)",13.1,"MW, basis not stated",,,,,16.2767,-92.4541,gppd
+140177,Azucarera Los Mochis,"Other (biomass, waste, geothermal, ...)",14.0,"MW, basis not stated",,,,,25.7854,-109.0018,gppd
+140178,Azucarera del Rio Guayalejo,"Other (biomass, waste, geothermal, ...)",7.5,"MW, basis not stated",,,,,22.939,-99.017,gppd
+140179,Bacurato,Hydro,92.0,"MW, basis not stated",,,,,25.8537,-107.9021,gppd
+140180,Baja California Sur I,Oil,162.7,"MW, basis not stated",,,CFE,,32.6024,-115.6276,gppd
+140181,Bajío (El Sáuz),Gas,495.0,"MW, basis not stated",,,CFE/PIE,,20.4584,-100.1208,gppd
+140182,Belisario Domínguez (Angostura),Hydro,900.0,"MW, basis not stated",,,CFE,,16.4018,-92.7784,gppd
+140183,Benito Juárez (Samalayuca),Oil,316.0,"MW, basis not stated",,,CFE,,31.3314,-106.486,gppd
+140184,Bii Nee Stipa I,Wind,26.4,"MW, basis not stated",,,,,16.4842,-94.9945,gppd
+140185,Bio Pappel  Atenquique,"Other (biomass, waste, geothermal, ...)",15.5,"MW, basis not stated",,,,,19.5268,-103.4368,gppd
+140186,Bioenergía de Nuevo León,"Other (biomass, waste, geothermal, ...)",17.0,"MW, basis not stated",,,,,25.852,-100.2956,gppd
+140187,Bombana,Hydro,5.2,"MW, basis not stated",,,,,16.9575,-93.0258,gppd
+140188,Boquilla,Hydro,25.0,"MW, basis not stated",,,,,27.5445,-105.4141,gppd
+140189,Botello,Hydro,18.0,"MW, basis not stated",,,,,19.9266,-101.6704,gppd
+140190,Bsm Energía de Veracruz,"Other (biomass, waste, geothermal, ...)",12.8,"MW, basis not stated",,,,,18.6063,-96.6858,gppd
+140191,Camilo Arriaga (El Salto),Hydro,18.0,"MW, basis not stated",,,,,22.5881,-99.381,gppd
+140192,Cancún,Oil,102.0,"MW, basis not stated",,,CFE,,21.069,-86.8467,gppd
+140193,Carbón II,Coal,1400.0,"MW, basis not stated",,,CFE,,28.4682,-100.7003,gppd
+140194,Carlos Ramírez Ulloa (El Caracol),Hydro,600.0,"MW, basis not stated",,,CFE,,17.9505,-99.9943,gppd
+140195,Carlos Rodríguez Rivero (Guaymas II),Oil,484.0,"MW, basis not stated",,,CFE,,27.937,-110.8628,gppd
+140196,Central Motzorongo,"Other (biomass, waste, geothermal, ...)",20.0,"MW, basis not stated",,,,,18.6421,-96.7292,gppd
+140197,Cerro Prieto,"Other (biomass, waste, geothermal, ...)",570.0,"MW, basis not stated",,,CFE,,32.3916,-115.2252,gppd
+140198,Cerro Prieto I,"Other (biomass, waste, geothermal, ...)",30.0,"MW, basis not stated",,,,,32.3985,-115.2379,gppd
+140199,Cervecería Cuauhtémoc-Moctezuma,Hydro,10.0,"MW, basis not stated",,,,,18.8715,-97.1256,gppd
+140200,Chihuahua II (El Encino),Gas,619.4,"MW, basis not stated",,,CFE,,28.4461,-105.92,gppd
+140201,Chilapan,Hydro,26.0,"MW, basis not stated",,,,,18.4195,-95.1538,gppd
+140202,Colimilla,Hydro,51.2,"MW, basis not stated",,,,,20.7847,-103.3247,gppd
+140203,Colina,Hydro,3.0,"MW, basis not stated",,,,,27.5763,-105.382,gppd
+140204,Colotlipa,Hydro,8.0,"MW, basis not stated",,,,,17.4101,-99.2437,gppd
+140205,Compañía Electrica Carolina,Hydro,2.5,"MW, basis not stated",,,,,20.2048,-100.8865,gppd
+140206,Compañía Industrial Azucarera,"Other (biomass, waste, geothermal, ...)",5.5,"MW, basis not stated",,,,,18.1612,-95.1866,gppd
+140207,Compañía Industrial Veracruzana,Hydro,4.0,"MW, basis not stated",,,,,18.803,-97.179,gppd
+140208,Compañía de Energía Mexicana,Hydro,36.0,"MW, basis not stated",,,,,19.958,-97.4453,gppd
+140209,Compañía de Nitrógeno de Cantarell,Gas,362.6,"MW, basis not stated",,,Compañía De Nitrógeno De Cantarell  S. A. De C. V.,,18.61,-92.2647,gppd
+140210,Cuenca del Papaloapan,"Other (biomass, waste, geothermal, ...)",24.2,"MW, basis not stated",,,,,18.3734,-95.7425,gppd
+140211,Cupatitzio,Hydro,80.0,"MW, basis not stated",,,,,19.2688,-102.0799,gppd
+140212,Cóbano,Hydro,60.0,"MW, basis not stated",,,,,19.166,-102.0116,gppd
+140213,Destilería del Golfo,"Other (biomass, waste, geothermal, ...)",8.0,"MW, basis not stated",,,,,18.9114,-96.7786,gppd
+140214,Dos Bocas,Gas,452.0,"MW, basis not stated",,,CFE,,19.0856,-96.1464,gppd
+140215,Ecosys III,"Other (biomass, waste, geothermal, ...)",1.7,"MW, basis not stated",,,,,21.0762,-101.7327,gppd
+140216,El Dorado,"Other (biomass, waste, geothermal, ...)",9.6,"MW, basis not stated",,,,,24.3196,-107.3684,gppd
+140217,El Fuerte,Hydro,59.4,"MW, basis not stated",,,,,26.5073,-108.5756,gppd
+140218,El Sáuz,Gas,591.0,"MW, basis not stated",,,CFE,,20.4575,-100.1206,gppd
+140219,Electroquímica,Hydro,1.4,"MW, basis not stated",,,,,22.1,-99.1524,gppd
+140220,Eléctrica del Valle de México,Wind,67.5,"MW, basis not stated",,,,,16.5372,-94.9916,gppd
+140221,Emilio Portes Gil (Río Bravo) (CC),Gas,211.1,"MW, basis not stated",,,CFE,,25.9821,-98.0627,gppd
+140222,Emilio Portes Gil (Río Bravo) (Vapor),Gas,300.0,"MW, basis not stated",,,CFE,,25.9821,-98.0627,gppd
+140223,Encanto,Hydro,10.0,"MW, basis not stated",,,,,19.9779,-97.1767,gppd
+140224,Energia de BC,Gas,337.1,"MW, basis not stated",,,Energia De Bc  S. De R.l. De C. V.,,32.6009,-115.6275,gppd
+140225,Energía Azteca VIII,Gas,131.1,"MW, basis not stated",,,Energía Azteca VIII  S. De R. L. De C. V.,,21.2452,-100.6111,gppd
+140226,Energía Azteca X,Gas,298.6,"MW, basis not stated",,,Energía Azteca X  S. De R. L. De C. V.,,32.5982,-115.6297,gppd
+140227,Energía Eléctrica de Juárez,"Other (biomass, waste, geothermal, ...)",6.4,"MW, basis not stated",,,,,31.5554,-106.486,gppd
+140228,Energía Verde de Aguascalientes,"Other (biomass, waste, geothermal, ...)",3.2,"MW, basis not stated",,,,,21.9661,-102.2129,gppd
+140229,Enertek,Gas,128.0,"MW, basis not stated",,,Enertek  S. A. De C. V.,,22.3739,-97.8913,gppd
+140230,Eoliatec del Istmo,Wind,164.0,"MW, basis not stated",,,Eoliatec Del Istmo  S. A. P. I. De C. V.,,16.4406,-94.9912,gppd
+140231,Eurus,Wind,250.5,"MW, basis not stated",,,Eurus  S. A. P. I. De C. V.,,16.4853,-94.9484,gppd
+140232,Eólica Santa Catarina,Wind,22.0,"MW, basis not stated",,,,,25.6907,-100.6221,gppd
+140233,Eólica Zopiloapan (Bii Nee Stipa III),Wind,70.0,"MW, basis not stated",,,,,16.4448,-95.0588,gppd
+140234,Eólica de Arriaga,Wind,28.8,"MW, basis not stated",,,,,16.185,-93.9396,gppd
+140235,Eólicos Mexicanos de Oaxaca I,Wind,90.0,"MW, basis not stated",,,,,16.546,-94.8285,gppd
+140236,Falcón,Hydro,31.5,"MW, basis not stated",,,,,26.5584,-99.1694,gppd
+140237,Felipe Carrillo Puerto (Valladolid),Gas,220.0,"MW, basis not stated",,,CFE,,20.6971,-88.2659,gppd
+140238,Fernando Hiriart Balderrama (Zimapán),Hydro,292.0,"MW, basis not stated",,,CFE,,20.8468,-99.4584,gppd
+140239,Fomento Azucarero del Golfo,"Other (biomass, waste, geothermal, ...)",8.0,"MW, basis not stated",,,,,22.0179,-98.1801,gppd
+140240,Francisco Pérez Ríos (Tula),Oil,1605.6,"MW, basis not stated",,,CFE,,20.0545,-99.2764,gppd
+140241,Francisco Villa,Oil,300.0,"MW, basis not stated",,,CFE,,28.1662,-105.4435,gppd
+140242,Fuerza Eólica del Istmo,Wind,80.0,"MW, basis not stated",,,,,16.5863,-95.0016,gppd
+140243,Fuerza y Energía de Hermosillo,Gas,250.0,"MW, basis not stated",,,CFE/PIE,,29.0806,-111.025,gppd
+140244,Gobierno del Estado,Hydro,4.1,"MW, basis not stated",,,,,19.0914,-102.0827,gppd
+140245,Gral. Agustín Olachea A. (Puerto San Carlos),Oil,104.1,"MW, basis not stated",,,CFE,,24.8147,-112.0916,gppd
+140246,Guadalupe Victoria (Lerdo),Oil,320.0,"MW, basis not stated",,,CFE,,25.4943,-103.5704,gppd
+140247,Gómez Palacio,Gas,239.8,"MW, basis not stated",,,CFE,,25.5934,-103.4772,gppd
+140248,Hermosillo,Gas,227.0,"MW, basis not stated",,,CFE,,29.0331,-110.8351,gppd
+140249,Hidroelectrica Cajon de Peña,Hydro,1.2,"MW, basis not stated",,,,,20.0171,-105.2216,gppd
+140250,Hidroelectricas Virita,Hydro,2.6,"MW, basis not stated",,,,,18.8327,-97.1004,gppd
+140251,Hidroelectricidad del Pacifico,Hydro,9.2,"MW, basis not stated",,,,,19.2541,-103.3701,gppd
+140252,Hidrorizaba,Hydro,1.6,"MW, basis not stated",,,,,18.8455,-97.0684,gppd
+140253,Hidrorizaba II,Hydro,4.4,"MW, basis not stated",,,,,18.8421,-97.071,gppd
+140254,Huinalá (CC),Gas,377.7,"MW, basis not stated",,,CFE,,25.718,-100.0962,gppd
+140255,Huinalá (Turbogás),Gas,150.0,"MW, basis not stated",,,CFE,,25.7195,-100.1016,gppd
+140256,Huinalá II,Gas,471.2,"MW, basis not stated",,,CFE,,25.7221,-100.1034,gppd
+140257,Huixtla Energía,"Other (biomass, waste, geothermal, ...)",12.0,"MW, basis not stated",,,,,15.089,-92.4963,gppd
+140258,Humaya,Hydro,90.0,"MW, basis not stated",,,,,25.0971,-107.3913,gppd
+140259,Iberdrola Energía Monterrey,Gas,659.2,"MW, basis not stated",,,Iberdrola Energía Monterrey  S. A. De C. V.,,25.7403,-100.068,gppd
+140260,Infiernillo,Hydro,1200.0,"MW, basis not stated",,,CFE,,18.2711,-101.8939,gppd
+140261,Ingenio Adolfo López Mateos,"Other (biomass, waste, geothermal, ...)",13.5,"MW, basis not stated",,,,,18.0502,-96.1527,gppd
+140262,Ingenio Alianza Popular,"Other (biomass, waste, geothermal, ...)",6.4,"MW, basis not stated",,,,,21.9209,-99.3924,gppd
+140263,Ingenio Benito Juárez,"Other (biomass, waste, geothermal, ...)",14.0,"MW, basis not stated",,,,,18.0053,-93.5875,gppd
+140264,Ingenio Casasano,"Other (biomass, waste, geothermal, ...)",3.4,"MW, basis not stated",,,,,18.8499,-98.9633,gppd
+140265,Ingenio El Carmen,"Other (biomass, waste, geothermal, ...)",6.8,"MW, basis not stated",,,,,18.8727,-97.024,gppd
+140266,Ingenio El Higo,"Other (biomass, waste, geothermal, ...)",21.8,"MW, basis not stated",,,,,21.7739,-98.4543,gppd
+140267,Ingenio El Mante,"Other (biomass, waste, geothermal, ...)",5.8,"MW, basis not stated",,,,,22.7266,-98.98,gppd
+140268,Ingenio El Modelo,"Other (biomass, waste, geothermal, ...)",9.0,"MW, basis not stated",,,,,19.3772,-96.3704,gppd
+140269,Ingenio El Molino,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",,,,,21.5013,-104.8875,gppd
+140270,Ingenio El Potrero,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",,,,,18.8976,-96.7922,gppd
+140271,Ingenio El Refugio,"Other (biomass, waste, geothermal, ...)",4.0,"MW, basis not stated",,,,,18.5866,-96.6583,gppd
+140272,Ingenio Emiliano Zapata,"Other (biomass, waste, geothermal, ...)",8.6,"MW, basis not stated",,,,,18.6541,-99.1873,gppd
+140273,Ingenio La Gloria,"Other (biomass, waste, geothermal, ...)",21.5,"MW, basis not stated",,,,,19.4281,-96.4006,gppd
+140274,Ingenio La Margarita,"Other (biomass, waste, geothermal, ...)",7.3,"MW, basis not stated",,,,,18.5113,-96.5426,gppd
+140275,Ingenio La Providencia,"Other (biomass, waste, geothermal, ...)",7.0,"MW, basis not stated",,,,,18.7506,-96.7715,gppd
+140276,Ingenio Lázaro Cárdenas,"Other (biomass, waste, geothermal, ...)",5.5,"MW, basis not stated",,,,,19.3298,-101.9139,gppd
+140277,Ingenio Mahuixtlan,"Other (biomass, waste, geothermal, ...)",3.3,"MW, basis not stated",,,,,19.4549,-96.9586,gppd
+140278,Ingenio Melchor Ocampo,"Other (biomass, waste, geothermal, ...)",6.1,"MW, basis not stated",,,,,19.7854,-104.2372,gppd
+140279,Ingenio Nuevo San Francisco,"Other (biomass, waste, geothermal, ...)",6.5,"MW, basis not stated",,,,,18.6372,-95.5189,gppd
+140280,Ingenio Plan De Ayala,"Other (biomass, waste, geothermal, ...)",16.0,"MW, basis not stated",,,,,21.9861,-98.9587,gppd
+140281,Ingenio Plan De San Luis,"Other (biomass, waste, geothermal, ...)",9.0,"MW, basis not stated",,,,,21.9946,-99.0111,gppd
+140282,Ingenio Quesería,"Other (biomass, waste, geothermal, ...)",5.5,"MW, basis not stated",,,,,19.3883,-103.5731,gppd
+140283,Ingenio San Francisco Ameca,"Other (biomass, waste, geothermal, ...)",4.5,"MW, basis not stated",,,,,20.5442,-104.0531,gppd
+140284,Ingenio San José de Abajo,"Other (biomass, waste, geothermal, ...)",8.0,"MW, basis not stated",,,,,18.7742,-96.7785,gppd
+140285,Ingenio San Miguel del Naranjo,"Other (biomass, waste, geothermal, ...)",49.3,"MW, basis not stated",,,,,22.5322,-99.3354,gppd
+140286,Ingenio San Miguelito,"Other (biomass, waste, geothermal, ...)",5.2,"MW, basis not stated",,,,,18.864,-96.9168,gppd
+140287,Ingenio San Nicolás,"Other (biomass, waste, geothermal, ...)",14.0,"MW, basis not stated",,,,,17.9461,-94.2827,gppd
+140288,Ingenio San Pedro,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",,,,,18.6096,-95.5285,gppd
+140289,Ingenio San Rafael de Pucte,"Other (biomass, waste, geothermal, ...)",9.0,"MW, basis not stated",,,,,18.2782,-88.683,gppd
+140290,Ingenio Santa Clara,"Other (biomass, waste, geothermal, ...)",9.1,"MW, basis not stated",,,,,19.6398,-102.492,gppd
+140291,Ingenio Tala,"Other (biomass, waste, geothermal, ...)",12.0,"MW, basis not stated",,,,,20.6693,-103.7183,gppd
+140292,Ingenio Tres Valles,"Other (biomass, waste, geothermal, ...)",12.0,"MW, basis not stated",,,,,18.2648,-96.1624,gppd
+140293,Ingenio de Atencingo,"Other (biomass, waste, geothermal, ...)",15.0,"MW, basis not stated",,,,,18.5113,-98.6078,gppd
+140294,Instituto de Investigaciones Eléctricas,Wind,5.0,"MW, basis not stated",,,,,16.5456,-94.9634,gppd
+140295,Ixtaczoquitlán,Hydro,1.6,"MW, basis not stated",,,,,18.9054,-97.0132,gppd
+140296,José Aceves Pozos (Mazatlán II),Oil,616.0,"MW, basis not stated",,,CFE,,23.1901,-106.3558,gppd
+140297,José Cecilio del Valle,Hydro,21.0,"MW, basis not stated",,,,,14.9613,-92.2545,gppd
+140298,José López Portillo (Río Escondido),Coal,1200.0,"MW, basis not stated",,,CFE,,28.4844,-100.6897,gppd
+140299,Juan de Dios Bátiz Paredes (Topolobampo),Oil,320.0,"MW, basis not stated",,,CFE,,25.6079,-109.0515,gppd
+140300,Jumatán,Hydro,2.2,"MW, basis not stated",,,,,21.6526,-105.0253,gppd
+140301,Kimberly-Clark de México,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",,,,,18.863,-97.0677,gppd
+140302,La Amistad,Hydro,66.0,"MW, basis not stated",,,,,29.4485,-101.0602,gppd
+140303,La Laguna II,Gas,498.0,"MW, basis not stated",,,CFE/PIE,,25.6017,-103.4672,gppd
+140304,La Mata,Wind,102.0,"MW, basis not stated",,,CFE/PIE,,16.539,-94.9993,gppd
+140305,La Venta,Wind,84.2,"MW, basis not stated",,,,,16.5803,-94.8237,gppd
+140306,La Venta III,Wind,102.9,"MW, basis not stated",,,CFE/PIE,,16.5777,-94.8231,gppd
+140307,La Villita,Hydro,320.0,"MW, basis not stated",,,CFE,,18.0457,-102.1825,gppd
+140308,Laguna Verde,Nuclear,1510.0,"MW, basis not stated",,,CFE,,19.7208,-96.4064,gppd
+140309,Las Tres Vírgenes,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",,,,,27.5061,-112.5591,gppd
+140310,Leonardo Rodríguez Alcaine (El Cajón),Hydro,750.0,"MW, basis not stated",,,CFE,,21.4279,-104.4507,gppd
+140311,Lerma (Campeche),Oil,112.5,"MW, basis not stated",,,CFE,,19.7956,-90.6128,gppd
+140312,Lerma (Tepuxtepec),Hydro,74.0,"MW, basis not stated",,,,,19.9825,-100.2524,gppd
+140313,Los Azufres,"Other (biomass, waste, geothermal, ...)",225.0,"MW, basis not stated",,,CFE,,19.791,-100.6669,gppd
+140314,Los Humeros,"Other (biomass, waste, geothermal, ...)",68.6,"MW, basis not stated",,,,,19.6465,-97.4375,gppd
+140315,Luis Donaldo Colosio (Huites),Hydro,422.0,"MW, basis not stated",,,CFE,,26.8444,-108.3687,gppd
+140316,Luis M. Rojas (Intermedia),Hydro,5.3,"MW, basis not stated",,,,,20.6979,-103.27,gppd
+140317,Malpaso,Hydro,1080.0,"MW, basis not stated",,,CFE,,17.1806,-93.5973,gppd
+140318,Manuel M. Diéguez (Santa Rosa),Hydro,70.0,"MW, basis not stated",,,,,20.9088,-103.7059,gppd
+140319,Manuel Moreno Torres (Chicoasén),Hydro,2400.0,"MW, basis not stated",,,CFE,,16.9428,-93.1012,gppd
+140320,Manuel Álvarez Moreno (Manzanillo),Oil,1300.0,"MW, basis not stated",,,CFE,,19.0278,-104.3192,gppd
+140321,Manuel Álvarez Moreno (Manzanillo) Paquete I,Gas,727.0,"MW, basis not stated",,,CFE,,19.0278,-104.3192,gppd
+140322,Manuel Álvarez Moreno (Manzanillo) Paquete II,Gas,727.0,"MW, basis not stated",,,CFE,,19.0278,-104.3192,gppd
+140323,Mazatepec,Hydro,220.0,"MW, basis not stated",,,CFE,,20.0144,-97.4062,gppd
+140324,Mexicali,Gas,489.0,"MW, basis not stated",,,CFE/PIE,,32.5981,-115.6297,gppd
+140325,Mexicana de Hidroelectricidad Mexhidro,Hydro,30.0,"MW, basis not stated",,,,,18.7015,-100.6699,gppd
+140326,Minas,Hydro,15.0,"MW, basis not stated",,,,,19.6898,-97.1452,gppd
+140327,Mocúzari,Hydro,9.6,"MW, basis not stated",,,,,27.2251,-109.1068,gppd
+140328,Monterrey III (Dulces Nombres),Gas,449.0,"MW, basis not stated",,,CFE/PIE,,25.7192,-100.1017,gppd
+140329,Municipio de Mexicali,Wind,10.0,"MW, basis not stated",,,,,32.4978,-116.0898,gppd
+140330,Mérida II,Oil,168.0,"MW, basis not stated",,,CFE,,20.927,-89.6878,gppd
+140331,Mérida III,Gas,484.0,"MW, basis not stated",,,CFE/PIE,,20.9336,-89.6992,gppd
+140332,Naco Nogales,Gas,258.0,"MW, basis not stated",,,CFE/PIE,,31.2222,-109.6081,gppd
+140333,Necaxa,Hydro,109.0,"MW, basis not stated",,,CFE,,20.2171,-97.9872,gppd
+140334,Nonoalco,Gas,106.0,"MW, basis not stated",,,CFE,,19.4503,-99.15,gppd
+140335,Norte Durango (La Trinidad),Gas,450.0,"MW, basis not stated",,,CFE/PIE,,24.2297,-104.4796,gppd
+140336,Norte II,Gas,433.0,"MW, basis not stated",,,CFE/PIE,,28.4333,-105.9153,gppd
+140337,Oaxaca I,Wind,102.0,"MW, basis not stated",,,CFE/PIE,,16.5643,-94.7212,gppd
+140338,Oaxaca II,Wind,102.0,"MW, basis not stated",,,CFE/PIE,,16.5872,-94.7945,gppd
+140339,Oaxaca III,Wind,102.0,"MW, basis not stated",,,CFE/PIE,,16.5813,-94.7479,gppd
+140340,Oaxaca IV,Wind,102.0,"MW, basis not stated",,,CFE/PIE,,16.6123,-94.8105,gppd
+140341,Oviáchic,Hydro,19.2,"MW, basis not stated",,,,,27.825,-109.8947,gppd
+140342,Papelera Veracruzana,Hydro,1.3,"MW, basis not stated",,,,,18.8343,-97.103,gppd
+140343,Patla,Hydro,37.0,"MW, basis not stated",,,,,20.2389,-97.8924,gppd
+140344,Pemex-Gas y Petroquímica Básica  Complejo Procesador de Gas Cactus,Gas,120.7,"MW, basis not stated",,,Pemex,,17.8992,-93.1928,gppd
+140345,Pemex-Gas y Petroquímica Básica  Complejo Procesador de Gas Nuevo Pemex,Gas,367.4,"MW, basis not stated",,,Pemex,,17.858,-93.123,gppd
+140346,Pemex-Petroquímica  Complejo Petroquímico Cangrejera,Gas,163.5,"MW, basis not stated",,,Pemex,,18.0929,-94.3591,gppd
+140347,Pemex-Petroquímica  Complejo Petroquímico Morelos,Gas,172.0,"MW, basis not stated",,,Pemex,,18.1405,-94.3665,gppd
+140348,Pemex-Refinación  Ing. Antonio M. Amor,Gas,142.8,"MW, basis not stated",,,Pemex,,20.5814,-101.1799,gppd
+140349,Pemex-Refinación  Refinería Francisco I. Madero,Gas,129.0,"MW, basis not stated",,,Pemex,,22.2667,-97.8,gppd
+140350,Pemex-Refinación  Refinería Ing. Antonio Dovalí Jaime,Gas,115.2,"MW, basis not stated",,,Pemex,,16.211,-95.1721,gppd
+140351,Pemex-Refinación  Refinería Miguel Hidalgo,Gas,133.7,"MW, basis not stated",,,Pemex,,20.0489,-99.2802,gppd
+140352,Piasa Coogeneracion,"Other (biomass, waste, geothermal, ...)",40.0,"MW, basis not stated",,,,,18.2583,-96.1546,gppd
+140353,Planta Dulces Nombres,"Other (biomass, waste, geothermal, ...)",9.2,"MW, basis not stated",,,,,25.739,-100.0675,gppd
+140354,Planta Norte (Gob. de Nuevo León),"Other (biomass, waste, geothermal, ...)",1.6,"MW, basis not stated",,,,,25.7994,-100.2905,gppd
+140355,Platanal,Hydro,12.6,"MW, basis not stated",,,,,19.9237,-102.2536,gppd
+140356,Plutarco Elías Calles (El Novillo),Hydro,135.0,"MW, basis not stated",,,CFE,,28.978,-109.642,gppd
+140357,Plutarco Elías Calles (Petacalco),Coal,2778.4,"MW, basis not stated",,,CFE,,17.9837,-102.1154,gppd
+140358,Portezuelos I y II,Hydro,4.1,"MW, basis not stated",,,,,18.9241,-98.3427,gppd
+140359,Poza Rica,Oil,117.0,"MW, basis not stated",,,CFE,,20.5264,-97.4903,gppd
+140360,Presidente Juárez (Rosarito) (CC),Gas,773.0,"MW, basis not stated",,,CFE,,32.3698,-117.0685,gppd
+140361,Presidente Juárez (Rosarito) (Vapor),Oil,320.0,"MW, basis not stated",,,CFE,,32.3698,-117.0685,gppd
+140362,Primero Empresa Minera,Hydro,14.0,"MW, basis not stated",,,,,24.4633,-105.975,gppd
+140363,Procesamiento Energetico Mexicano,Hydro,11.3,"MW, basis not stated",,,,,18.8446,-97.0612,gppd
+140364,Proveedora de Electricidad de Occidente,Hydro,19.0,"MW, basis not stated",,,,,19.291,-102.7738,gppd
+140365,Prozucar,"Other (biomass, waste, geothermal, ...)",7.0,"MW, basis not stated",,,,,24.7657,-107.7018,gppd
+140366,Puente Grande,Hydro,9.0,"MW, basis not stated",,,,,20.5769,-103.1462,gppd
+140367,Puerto Libertad,Oil,632.0,"MW, basis not stated",,,CFE,,29.9068,-112.693,gppd
+140368,Punta Prieta II,Oil,112.5,"MW, basis not stated",,,CFE,,24.2233,-110.3093,gppd
+140369,Raúl J. Marsal (Comedero),Hydro,100.0,"MW, basis not stated",,,CFE,,24.5707,-106.8084,gppd
+140370,Río Bravo II (Anáhuac),Gas,495.0,"MW, basis not stated",,,CFE/PIE,,25.7969,-97.7828,gppd
+140371,Río Bravo III,Gas,495.0,"MW, basis not stated",,,CFE/PIE,,25.7969,-97.7828,gppd
+140372,Río Bravo IV,Gas,500.0,"MW, basis not stated",,,CFE/PIE,,25.9821,-98.0627,gppd
+140373,Salamanca,Oil,550.0,"MW, basis not stated",,,CFE,,20.5694,-101.1712,gppd
+140374,Saltillo,Gas,247.5,"MW, basis not stated",,,CFE/PIE,,25.5939,-100.9164,gppd
+140375,Salvador Alvarado (Sanalona),Hydro,14.0,"MW, basis not stated",,,,,24.8163,-107.1513,gppd
+140376,Samalayuca II,Gas,521.8,"MW, basis not stated",,,CFE,,31.3276,-106.4841,gppd
+140377,San Lorenzo Potencia,Gas,382.1,"MW, basis not stated",,,CFE,,19.1194,-98.2412,gppd
+140378,San Pedro Porúas,Hydro,2.6,"MW, basis not stated",,,,,19.4026,-101.3199,gppd
+140379,Santa Rosalía,"Other (biomass, waste, geothermal, ...)",25.2,"MW, basis not stated",,,,,18.0899,-93.3562,gppd
+140380,Schpoiná,Hydro,2.2,"MW, basis not stated",,,,,16.3145,-92.4261,gppd
+140381,Stipa Nayaa (Bii Nee Stipa II),Wind,74.0,"MW, basis not stated",,,,,16.496,-95.0,gppd
+140382,Tala Electric,"Other (biomass, waste, geothermal, ...)",25.0,"MW, basis not stated",,,,,20.667,-103.7224,gppd
+140383,Tamazula,"Other (biomass, waste, geothermal, ...)",10.5,"MW, basis not stated",,,,,19.6844,-103.2444,gppd
+140384,Tamazulapan,Hydro,2.5,"MW, basis not stated",,,,,17.6868,-97.6178,gppd
+140385,Tamazunchale,Gas,1135.0,"MW, basis not stated",,,CFE/PIE,,21.3113,-98.7565,gppd
+140386,Temascal,Hydro,354.0,"MW, basis not stated",,,CFE,,18.2324,-96.4115,gppd
+140387,Tepexic,Hydro,39.0,"MW, basis not stated",,,,,20.21,-97.9477,gppd
+140388,Termoelectrica de Mexicali,Gas,679.7,"MW, basis not stated",,,Termoelectrica De Mexicali  S. De R.l. De C. V.,,32.6013,-115.6615,gppd
+140389,Termoeléctrica Peñoles,Oil,290.0,"MW, basis not stated",,,Termoeléctrica Peñoles  S. De R. L. De C. V.,,22.0694,-98.8469,gppd
+140390,Termoeléctrica del Golfo,Oil,290.0,"MW, basis not stated",,,Termoeléctrica Del Golfo  S. De R. L. De C. V.,,22.0694,-98.8469,gppd
+140391,Texolo,Hydro,1.6,"MW, basis not stated",,,,,19.4023,-96.9936,gppd
+140392,Tijuana,Gas,345.0,"MW, basis not stated",,,CFE,,32.3685,-117.0694,gppd
+140393,Tirio,Hydro,1.1,"MW, basis not stated",,,,,19.6297,-101.2589,gppd
+140394,Tractebel Energía de Monterrey,Gas,284.0,"MW, basis not stated",,,Tractebel Energía De Monterrey  S. De R. L. De C. V.,,25.7674,-100.5482,gppd
+140395,Transalta Campeche,Gas,252.4,"MW, basis not stated",,,CFE/PIE,,17.9397,-91.7331,gppd
+140396,Transalta Chihuahua III,Gas,259.0,"MW, basis not stated",,,CFE/PIE,,31.3308,-106.4865,gppd
+140397,Tula,Gas,489.0,"MW, basis not stated",,,CFE,,20.0596,-99.2774,gppd
+140398,Tuxpan II,Gas,495.0,"MW, basis not stated",,,CFE/PIE,,20.839,-97.2534,gppd
+140399,Tuxpan III y IV,Gas,983.0,"MW, basis not stated",,,CFE/PIE,,20.8386,-97.2536,gppd
+140400,Tuxpan V,Gas,495.0,"MW, basis not stated",,,CFE/PIE,,20.8453,-97.2442,gppd
+140401,Tuxpango,Hydro,36.0,"MW, basis not stated",,,,,18.8371,-97.0339,gppd
+140402,Valentín Gómez Farías (Agua Prieta),Hydro,240.0,"MW, basis not stated",,,CFE,,20.7008,-103.245,gppd
+140403,Valladolid III,Gas,525.0,"MW, basis not stated",,,CFE/PIE,,20.6931,-88.2675,gppd
+140404,Valle de México (CC),Gas,549.3,"MW, basis not stated",,,CFE,,19.6183,-98.9764,gppd
+140405,Valle de México (Vapor),Gas,450.0,"MW, basis not stated",,,CFE,,19.6183,-98.9764,gppd
+140406,Villa de Reyes,Oil,700.0,"MW, basis not stated",,,CFE,,21.8322,-100.9344,gppd
+140407,Yuumil'iik,Wind,1.5,"MW, basis not stated",,,,,20.9761,-86.8621,gppd
+140408,Zumpimito,Hydro,8.4,"MW, basis not stated",,,,,19.3607,-102.0697,gppd
+140409,Ángel Albino Corzo (Peñitas),Hydro,420.0,"MW, basis not stated",,,CFE,,17.4463,-93.4628,gppd
+171258,Agua Prieta-II ISCC Power Plant,Solar PV,465.0,"MW, basis not stated",,2011.0,,,31.264731,-109.589143,osm
+181532,CST Zona Cero Mx,Data center,,,,,,Javier MArtinez Roemro,19.425827,-97.801934,osm_dc
+179340,Centro de datos Triara Querétaro,Data center,,,,,,Triara,20.611517,-100.39422,osm_dc
+183670,Centro de datos KIO MEX5,Data center,,,,,,KIO,19.628663,-99.14782,osm_dc
+178514,Centro de datos Alestra,Data center,,,,,,Axtel,20.557358,-100.277969,osm_dc
+176233,Centro de datos KIO QRO1 y QRO2,Data center,,,,,,KIO,20.56636,-100.256724,osm_dc
+183763,Centro de datos KIO MEX6,Data center,,,,,,KIO,19.201963,-99.555476,osm_dc
+177418,Oficina KIO Interlomas y centro de datos KIO MEX4,Data center,,,,,,KIO,19.400135,-99.274212,osm_dc
+179348,Centro de datos Triara,Data center,,,,,,Triara,25.784208,-100.179576,osm_dc
+184350,Telmex,Data center,,,,,,,20.21814,-87.451826,osm_dc
+184435,,Data center,,,,,,,26.077867,-98.362012,osm_dc
+184540,Centro Control de Energía,Data center,,,,,,,19.428919,-99.144692,osm_dc
+184606,Telmex,Data center,,,,,,,19.490595,-99.054739,osm_dc
+185111,Grupo IDDEA,Data center,,,,,,,20.637433,-103.37073,osm_dc
+185322,Datacenter QR03,Data center,,,,,,ODATA,20.534623,-100.236323,osm_dc
+185323,Datacenter QR01,Data center,,,,,,ODATA,20.587697,-100.199249,osm_dc
+185344,Datacenter QR04,Data center,,,,,,ODATA,20.906844,-100.621095,osm_dc
+185362,,Data center,,,,,,,20.592339,-100.162742,osm_dc
+185363,Centro de datos Ascenty Querétaro 1,Data center,,,,,,Ascenty,20.591856,-100.154576,osm_dc
+179301,Amazon AWS Querétaro,Data center,,,,,,Amazon,20.586017,-100.199123,osm_dc
+185365,,Data center,,,planned,,,,20.491597,-100.668316,osm_dc
+185366,Centro de datos KIO MEX1,Data center,,,,,,,19.363618,-99.276835,osm_dc
+177362,Centro de datos KIO MEX2,Data center,,,,,,KIO,19.363313,-99.280244,osm_dc
+185368,CloudHQ campus Querétaro,Data center,,,planned,,,CloudHQ,20.622712,-100.146834,osm_dc
+185369,Datacenter QR02,Data center,,,,,,ODATA,20.542063,-100.577176,osm_dc
+178515,Centro de datos Equinix MO1,Data center,,,,,,Equinix,25.766694,-100.193329,osm_dc
+180668,Centro de datos Equinix MO2,Data center,,,,,,Equinix,25.724135,-100.132711,osm_dc
+177417,Centro de datos KIO MEX3,Data center,,,,,,KIO,19.372646,-99.260369,osm_dc
+177605,Centro de datos KIO MTY1,Data center,,,,,,KIO,25.649224,-100.358558,osm_dc
+178738,Centro de datos KIO HER1,Data center,,,,,,KIO,29.085522,-110.96072,osm_dc
+178737,Centro de datos KIO MER1,Data center,,,,,,KIO,20.929368,-89.681479,osm_dc
+180349,Centro de datos ECR8 León,Data center,,,,,,MTP,21.126488,-101.678145,osm_dc
+180241,Centro de datos Scala SMEXTP01,Data center,,,,,,Scala,19.732818,-99.209118,osm_dc
+185625,,Data center,,,,,,,20.591992,-100.15742,osm_dc
+180851,Centro de datos Bleeding Edge QRO1,Data center,,,,,,Bleeding Edge,20.535043,-100.251002,osm_dc
+185627,Centro de datos NextStream MEXIX01,Data center,,,,,,Nextstream,19.578809,-99.749454,osm_dc
+180347,Centro de datos MTP Tijuana,Data center,,,,,,MTP,32.493334,-117.037913,osm_dc
+185832,Centro de datos Terranova,Data center,,,,,,,20.90991,-100.618473,osm_dc

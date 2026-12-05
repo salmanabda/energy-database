@@ -1,0 +1,1 @@
+window.__pvRaw("SVN",{"181771":[["type","node"],["id",13395304893],["tag name","Arctur"],["tag telecom","data_center"]],"185266":[["type","way"],["id",1426151922],["tag building","yes"],["tag name","Gradbi\u0161\u010de ARNES"],["tag operator","ARNES"],["tag telecom","data_center"]]});

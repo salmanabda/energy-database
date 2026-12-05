@@ -1,0 +1,1 @@
+window.__pvRaw("TTO",{"183016":[["type","way"],["id",389904565],["tag addr:city","Mucurapo"],["tag addr:street","Mucurapo Road"],["tag building","yes"],["tag name","Microsoft"],["tag operator","Microsoft"],["tag operator:wikidata","Q2283"],["tag source","KG Ground Survey 2015"],["tag telecom","data_center"]]});

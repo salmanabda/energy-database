@@ -1,0 +1,498 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+8330,Albrechtičky Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,OAS Estate,,49.7088,18.1182,gppd
+8331,Arnoltice Solar Power Plant,Solar PV,1.5,"MW, basis not stated",,,Solaris elektro,,50.8349,14.2653,gppd
+8332,Bařice Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,REN Power CZ as,,49.2488,17.4311,gppd
+8333,Benátky nad Jizerou Solar Power Plant,Solar PV,4.5,"MW, basis not stated",,,Sudero,,50.271,14.852,gppd
+8334,Bernartice Solar Power Plant,Solar PV,1.1,"MW, basis not stated",,,Sunni Energo Alfa,,49.3719,14.3771,gppd
+8335,FVE;FVE Bežerovice,Solar PV,3.0,"MW, basis not stated",,,ČEZ as,ČEZ,49.289472,14.483514,"gppd, osm"
+8336,Blatná Solar Power Plant,Solar PV,2.7,"MW, basis not stated",,,Solar 2,,49.4202,13.8531,gppd
+8337,Blížkovice - AG-Sun Solar Power Plant,Solar PV,3.3,"MW, basis not stated",,,AG-Sun,,48.9941,15.8293,gppd
+8338,Blížkovice - DH Energy Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,DH Energy as,"AGRODRUŽSTVO BLÍŽKOVICE, družstvo",48.994139,15.831835,"gppd, osm"
+8340,Bohuňovice Solar Power Plant,Solar PV,3.0,"MW, basis not stated",,,,,49.9044,16.2569,gppd
+8341,Bojanovice Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Sun Yas spol,,48.962,15.9981,gppd
+8342,Bojkovice 2 Solar Power Plant,Solar PV,4.1,"MW, basis not stated",,,Solar 2,,49.0365,17.7929,gppd
+8343,Boletice Solar Power Plant,Solar PV,1.5,"MW, basis not stated",,,FVE Boletice spol.,,50.7381,14.1889,gppd
+8344,FVE,Solar PV,2.0,"MW, basis not stated",,,Sky Solar Bolešiny,,49.404929,13.368595,"gppd, osm"
+8345,Borek Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Solarpark Gama,,49.0301,14.5048,gppd
+8346,Boskovice Solar Power Plant,Solar PV,1.5,"MW, basis not stated",,,CTT,,49.4981,16.6384,gppd
+8347,Boudy Solar Power Plant,Solar PV,2.2,"MW, basis not stated",,,Budská solární,,49.443348,14.029052,"gppd, osm"
+8348,Bošovice Solar Power Plant,Solar PV,1.2,"MW, basis not stated",,,FVE 18,,49.0498,16.8438,gppd
+8349,FVE,Solar PV,3.3,"MW, basis not stated",,,Iboliden as,,48.845209,16.292431,"gppd, osm"
+8350,Bražec Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,FV Elektrárna Bražec,,50.3968,16.1614,gppd
+8351,FVE Brno-Tuřany,Solar PV,21.2,"MW, basis not stated",,,Brno Solar Park as,JUFA s.r.o.,49.14732,16.691681,"gppd, osm"
+8352,Brněnec Solar Power Plant,Solar PV,1.3,"MW, basis not stated",,,RR-Energo,,49.6202,16.5464,gppd
+8353,Brod 2 Solar Power Plant,Solar PV,1.9,"MW, basis not stated",,,Wat - Energi,,49.8264,12.7407,gppd
+8354,Brozany nad Ohří Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Amarela & Maraska,,50.4488,14.1163,gppd
+8355,Bruzovice Solar Power Plant,Solar PV,1.9,"MW, basis not stated",,,Febrex as,,49.71,18.3852,gppd
+8356,Buchlovice Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Maysville,,49.078,17.3579,gppd
+8357,Bušanovice Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,Korowatt as,,49.120238,13.933696,"gppd, osm"
+8358,FVE Buštěhrad,Solar PV,2.4,"MW, basis not stated",,,ČEZ as,,50.151255,14.167529,"gppd, osm"
+8359,FVE,Solar PV,2.3,"MW, basis not stated",,,Despopolo,,49.543651,17.180903,"gppd, osm"
+8360,Bystřice nad Perštejnem Solar Power Plant,Solar PV,2.4,"MW, basis not stated",,,Elvolt,,49.5143,16.2377,gppd
+8361,FVE,Solar PV,1.3,"MW, basis not stated",,,SJUKO,,49.395415,17.663282,"gppd, osm"
+8362,FVE,Solar PV,4.5,"MW, basis not stated",,,Goodwill Power Station 1,,49.303367,17.417136,"gppd, osm"
+8363,Bílina Solar Power Plant,Solar PV,3.2,"MW, basis not stated",,,Energosun as,,50.5535,13.7572,gppd
+8364,FVE,Solar PV,1.0,"MW, basis not stated",,,PV Park as,,49.348116,13.159516,"gppd, osm"
+8365,Bělá nad Radbuzou Solar Power Plant,Solar PV,5.1,"MW, basis not stated",,,NC Services as Bio Solar sro,,49.594981,12.722208,"gppd, osm"
+8366,Břasy Solar Power Plant,Solar PV,2.2,"MW, basis not stated",,,FVE Břasy as,,49.835332,13.59028,"gppd, osm"
+8367,Břest,Solar PV,5.1,"MW, basis not stated",,,,,49.354,17.426,gppd
+8368,Břest Solar Power Plant,Solar PV,1.6,"MW, basis not stated",,,Břest Solar Plant,,49.3538,17.4258,gppd
+8369,Březová Solar Power Plant,Solar PV,5.0,"MW, basis not stated",,,Kokusai CzechSol Three (3),,49.2563,17.7905,gppd
+8370,Bžany Solar Power Plant,Solar PV,1.9,"MW, basis not stated",,,Kont Energy as,,50.5945,13.8885,gppd
+8371,Cerhovice Solar Power Plant,Solar PV,1.6,"MW, basis not stated",,,Transiwatt,,49.8482,13.8418,gppd
+8372,Chabařovice-Vyklice 1 Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,RAY-ON,,50.6644,13.9193,gppd
+8373,Chabařovice-Vyklice 2 Solar Power Plant,Solar PV,4.2,"MW, basis not stated",,,RAY-ON,,50.6644,13.9159,gppd
+8374,Chabařovice-Vyklice 3 Solar Power Plant,Solar PV,2.8,"MW, basis not stated",,,RAY-ON,,50.6732,13.9138,gppd
+8375,Chabařovice-Vyklice 7 Solar Power Plant,Solar PV,2.3,"MW, basis not stated",,,RAY-ON,,50.6689,13.9142,gppd
+8376,Chlebičov Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,JSC Power,,49.956604,17.975772,"gppd, osm"
+8377,Chlum Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Photon Energy Operations CZ,,49.935263,13.662658,"gppd, osm"
+8378,Chlum u Třeboně Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,FVE Chlum 2,,48.9514,14.9249,gppd
+8379,Chlumčany Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,LMP Solar,"LMP SOLAR, s. r. o.",50.347441,13.830162,"gppd, osm"
+8380,Chomutov Solar Power Plant,Solar PV,13.0,"MW, basis not stated",,,ŽV – SUN,,50.457,13.4416,gppd
+8381,Chornice Solar Power Plant,Solar PV,1.2,"MW, basis not stated",,,Alt Chornice,,49.6574,16.7539,gppd
+8382,Choustníkovo Hradiště 1 Solar Power Plant,Solar PV,3.0,"MW, basis not stated",,,Beas Energy,,50.424,15.8841,gppd
+8383,Choustníkovo Hradiště 2 Solar Power Plant,Solar PV,3.0,"MW, basis not stated",,,Beas Energy,,50.4211,15.8907,gppd
+8384,Chropyně Solar Power Plant,Solar PV,1.1,"MW, basis not stated",,,Energy 21 as,,49.3571,17.3795,gppd
+8385,FVE Chrudichromy II,Solar PV,10.0,"MW, basis not stated",,,Stand-by Europe,,49.507815,16.633947,"gppd, osm"
+8386,Chrudim Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,ISE,,49.959822,15.779745,"gppd, osm"
+8387,Chrášťany Solar Power Plant,Solar PV,3.5,"MW, basis not stated",,,Amesbury - R1 Chrastany,,50.0412,14.2654,gppd
+8388,Chvalatice Solar Power Plant,Solar PV,3.5,"MW, basis not stated",,,BGI Solar,,48.949813,15.752488,"gppd, osm"
+8389,FVE,Solar PV,1.8,"MW, basis not stated",,,FVE 6,,49.398035,17.705255,"gppd, osm"
+8390,Chýnov Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,ČEZ as,,49.417403,14.811841,"gppd, osm"
+8391,Dačice Solar Power Plant,Solar PV,4.8,"MW, basis not stated",,,Black & Bush Projekt 2,,49.0819,15.4592,gppd
+8392,Dobev Solar Power Plant,Solar PV,2.5,"MW, basis not stated",,,BZK Plus,,49.2974,14.0592,gppd
+8393,Dobruška Solar Power Plant,Solar PV,1.8,"MW, basis not stated",,,FVE Dobruška,,50.2845,16.1252,gppd
+8394,Dobré Pole Solar Power Plant,Solar PV,1.7,"MW, basis not stated",,,Idronesan as,,48.834919,16.535271,"gppd, osm"
+8395,Solární park DYJE,Solar PV,1.9,"MW, basis not stated",,,Sun Yas spol,,48.85385,16.103917,"gppd, osm"
+8396,Dolní Bousov Solar Power Plant,Solar PV,3.2,"MW, basis not stated",,,UNO NS spol.,,50.4402,15.1454,gppd
+8397,Dolní Dvořiště Solar Power Plant,Solar PV,1.6,"MW, basis not stated",,,Photon Energy Operations CZ,,48.6662,14.448,gppd
+8398,Dolní Pěna Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Kertak Energy,,49.1225,15.023,gppd
+8399,FVE Domašín,Solar PV,1.5,"MW, basis not stated",,,EVE Rohenice,,49.714082,14.838271,"gppd, osm"
+8400,Domaželice Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Tatanka,,49.428,17.5515,gppd
+8401,Doubek Solar Power Plant,Solar PV,1.1,"MW, basis not stated",,,Solar Power Energy Epsilon vos,,50.0232,14.7495,gppd
+8402,Drnholec Solar Power Plant,Solar PV,2.3,"MW, basis not stated",,,FVE Drnholec,,48.865903,16.466826,"gppd, osm"
+8403,Drásov - Jihomoravský Solar Power Plant,Solar PV,1.3,"MW, basis not stated",,,Am Solar spol,,49.324576,16.490021,"gppd, osm"
+8404,Drásov - Středočeský Solar Power Plant,Solar PV,3.9,"MW, basis not stated",,,Cofely Ren,,49.7144,14.0958,gppd
+8405,FVE,Solar PV,1.6,"MW, basis not stated",,,Tower of Power Alfa,,49.482942,17.135164,"gppd, osm"
+8406,Dubany Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Ad Solar,,50.3979,14.009,gppd
+8407,Dubá Solar Power Plant,Solar PV,1.2,"MW, basis not stated",,,Desol,,50.536072,14.540111,"gppd, osm"
+8408,Dubí - SPR Solar Power Plant,Solar PV,4.9,"MW, basis not stated",,,SPR as,,50.6664,13.7924,gppd
+8409,Dubí - Sluneční park Dubí Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Sluneční park Dubí,,50.6643,13.8096,gppd
+8410,Dvory Solar Power Plant,Solar PV,1.6,"MW, basis not stated",,,Dvory,,50.2098,15.0035,gppd
+8411,Dynín Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,Elektrárna Dynín,,49.1356,14.6412,gppd
+8412,FVE Dívčice,Solar PV,2.8,"MW, basis not stated",,2008.0,Energy 21 as,SOLAR 1 s.r.o.,49.103714,14.316492,"gppd, osm"
+8413,Dřínov Solar Power Plant,Solar PV,2.5,"MW, basis not stated",,,Solar 3,,49.2887,17.2316,gppd
+8414,Frymburk Solar Power Plant,Solar PV,4.2,"MW, basis not stated",,,Solarpark Frymburk,,48.6829,14.1905,gppd
+8415,Frýdek-Místek - Beskydská Solar Power Plant,Solar PV,2.3,"MW, basis not stated",,,Beskydská Fotovoltaika,,49.6803,18.3909,gppd
+8416,Frýdek-Místek - ClearEnergy Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,ClearEnergy,,49.683,18.3825,gppd
+8417,Havřice Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,Havřice Solar Plant,,49.026,17.6151,gppd
+8418,Hleďsebská Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Coriumtex Blata,,50.3548,14.5096,gppd
+8419,Hodonice Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Solar Energia Czech,,48.8395,16.1745,gppd
+8420,Hodonín Solar Power Plant,Solar PV,2.1,"MW, basis not stated",,,ČAS Solární,,48.871537,17.115512,"gppd, osm"
+8421,Holýšov Solar Power Plant,Solar PV,4.2,"MW, basis not stated",,,Antaris Solar GmbH & Co KG,,49.5868,13.0879,gppd
+8422,Honětice Solar Power Plant,Solar PV,3.3,"MW, basis not stated",,,Elgen Solar,,49.2083,17.2475,gppd
+8423,Horky Solar Power Plant,Solar PV,1.5,"MW, basis not stated",,,Sluneta FVE,,49.8749,15.4423,gppd
+8424,FVE,Solar PV,2.0,"MW, basis not stated",,,Solar Liglass,,50.711861,14.484642,"gppd, osm"
+8425,Horní Moštěnice Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Manisa as,,49.404052,17.460954,"gppd, osm"
+8426,Horní Poustevna Solar Power Plant,Solar PV,1.6,"MW, basis not stated",,,Hefra Solarpark Development,,50.995,14.2953,gppd
+8427,Horní Pěna Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,Kertak Energy,,49.0995,15.0397,gppd
+8428,Hory Solar Power Plant,Solar PV,3.8,"MW, basis not stated",,,FVE Hory,,50.209216,12.792674,"gppd, osm"
+8429,Hostouň Solar Power Plant,Solar PV,2.6,"MW, basis not stated",,,Solarpower GmbH,,49.556572,12.771804,"gppd, osm"
+8430,FVE Hostovice,Solar PV,4.8,"MW, basis not stated",,2010.0,Plain Energy CZ,Fotovoltaická elektrárna Hostovice s.r.o.,50.011441,15.885336,"gppd, osm"
+8431,Hostín Solar Power Plant,Solar PV,1.6,"MW, basis not stated",,,EN09,,50.3369,14.5974,gppd
+8432,Hrabětice Solar Power Plant,Solar PV,1.8,"MW, basis not stated",,,FVE Hrabětice,,48.7952,16.4237,gppd
+8433,Hradec Králové - Třebeš Solar Power Plant,Solar PV,2.2,"MW, basis not stated",,,Yellow Energy,,50.1794,15.8212,gppd
+8434,FVE Hradčany I,Solar PV,3.7,"MW, basis not stated",,,Enax as,,49.326045,16.46287,"gppd, osm"
+8435,Hrušovany,Solar PV,8.0,"MW, basis not stated",,,,,49.05,16.568,gppd
+8436,Hrušovany - Solar3 Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,Solar 3,,48.8108,16.4222,gppd
+8437,Hrušovany - ČEZ Solar Power Plant,Solar PV,3.7,"MW, basis not stated",,,ČEZ as,,48.816976,16.401542,"gppd, osm"
+8438,Hrádek Solar Power Plant,Solar PV,1.1,"MW, basis not stated",,,Energy 21 as,,48.789335,16.247943,"gppd, osm"
+8439,Hudcov Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,MC Solar,,50.6314,13.7806,gppd
+8440,FVE Hulín,Solar PV,1.7,"MW, basis not stated",,2010.0,Rovina Power,Rovina Power s.r.o.,49.31305,17.452089,"gppd, osm"
+8441,Hustopeče Solar Power Plant,Solar PV,1.1,"MW, basis not stated",,,Powersun,,48.951259,16.754765,"gppd, osm"
+8442,Hustopeče nad Bečvou Solar Power Plant,Solar PV,1.3,"MW, basis not stated",,,Sunpema Energy,,49.5259,17.8835,gppd
+8443,Jaroměřice nad Rokytnou Solar Power Plant,Solar PV,2.6,"MW, basis not stated",,,Solar Global as,,49.0926,15.8724,gppd
+8444,FVE Jarošov n. Nežárkou,Solar PV,2.1,"MW, basis not stated",,,Solar Jarošov,Solar Jarošov s.r.o.,49.191695,15.069782,"gppd, osm"
+8445,Jarošov nad Nežárkou - Solferino Solar Power Plant,Solar PV,1.7,"MW, basis not stated",,,Solferino,,49.1785,15.0754,gppd
+8446,Jeníkov Solar Power Plant,Solar PV,5.0,"MW, basis not stated",,,Fine Decorating as,,50.6251,13.746,gppd
+8447,Jesenec Solar Power Plant,Solar PV,1.4,"MW, basis not stated",,,Solar Global as,,49.6043,16.8675,gppd
+8448,Jevišovka Solar Power Plant,Solar PV,2.4,"MW, basis not stated",,,FVE Jevišovka,,48.834134,16.457142,"gppd, osm"
+8449,FVE Jince,Solar PV,1.2,"MW, basis not stated",,,Energy Investment,,49.794135,13.975211,"gppd, osm"
+8450,Jiráskovo Předměstí Solar Power Plant,Solar PV,3.1,"MW, basis not stated",,,Paulin-Energo,,49.124,15.0131,gppd
+8451,Jílovice Solar Power Plant,Solar PV,1.3,"MW, basis not stated",,,Stand-by Europe,,48.8882,14.7316,gppd
+8452,Kalabousek Solar Power Plant,Solar PV,4.0,"MW, basis not stated",,,Paryba,,49.91552,15.378227,"gppd, osm"
+8453,FVE,Solar PV,1.3,"MW, basis not stated",,,Desire Invest,,49.291355,15.072259,"gppd, osm"
+8454,Kameničná Solar Power Plant,Solar PV,5.1,"MW, basis not stated",,,SAG Solarstrom AG,,50.1124,16.426,gppd
+8455,Kamenný Újezd Solar Power Plant,Solar PV,1.4,"MW, basis not stated",,,Slunce Komařice,,49.7265,13.6299,gppd
+8456,Kaplice Solar Power Plant,Solar PV,2.4,"MW, basis not stated",,,FVE Kaplice,,48.731362,14.477992,"gppd, osm"
+8457,Kaznějov Solar Power Plant,Solar PV,4.0,"MW, basis not stated",,,OMGD,,49.8851,13.3731,gppd
+8458,Kačice Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,Phono Solar Technology Co Ltd,,50.1587,13.9951,gppd
+8459,Kerhartice Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,WIS Energo Kerhartice,,50.769312,14.409197,"gppd, osm"
+8460,Klenovka Solar Power Plant,Solar PV,8.4,"MW, basis not stated",,,FVE Klenovka,,50.020851,15.591904,"gppd, osm"
+8461,fotovoltaická elektrárna Klikov,Solar PV,1.3,"MW, basis not stated",,,Solarpark Delta as,,48.909842,14.904905,"gppd, osm"
+8462,Kojetín Solar Power Plant,Solar PV,4.0,"MW, basis not stated",,,Energy 21 as,,49.3435,17.3082,gppd
+8463,Kolin Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Bully Real Estate as,,50.071694,15.245848,"gppd, osm"
+8464,Komařice Solar Power Plant,Solar PV,2.3,"MW, basis not stated",,,Slunce Komařice,,48.8783,14.5421,gppd
+8465,Komorovice Solar Power Plant,Solar PV,2.3,"MW, basis not stated",,,Photon Energy Operations CZ,,49.5127,15.3408,gppd
+8466,Komárov - Al Trax Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Al Trax,,49.9174,17.9485,gppd
+8467,Komárov - Suntrax Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Suntrax,,49.9173,17.9515,gppd
+8468,FVE Ovčiny,Solar PV,1.0,"MW, basis not stated",,,Forbes Praha,,49.691401,14.878465,"gppd, osm"
+8469,FVE Kopidlno,Solar PV,2.8,"MW, basis not stated",,2010.0,Kopidlno FVE,,50.335936,15.249654,"gppd, osm"
+8470,Koprník 1 Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,FVE Kněžmost,,50.472,15.0096,gppd
+8471,Koprník 2 Solar Power Plant,Solar PV,1.9,"MW, basis not stated",,,Artefa,,50.4715,15.0134,gppd
+8472,FVE Kosořín 2,Solar PV,1.9,"MW, basis not stated",,,Stand-by Europe,,49.981367,16.229502,"gppd, osm"
+8473,FVE Kosořín,Solar PV,2.0,"MW, basis not stated",,,Environmental Invest,,49.980272,16.239303,"gppd, osm"
+8474,Kosořín 2 Solar Power Plant,Solar PV,1.9,"MW, basis not stated",,,Teneres,,49.9813,16.2406,gppd
+8475,Kozojídky Solar Power Plant,Solar PV,1.2,"MW, basis not stated",,,1 Solar Energie as,,48.9188,17.3894,gppd
+8476,Kožlany Solar Power Plant,Solar PV,4.0,"MW, basis not stated",,,WISO Plzeň CZ,,49.994419,13.524469,"gppd, osm"
+8477,Kralice na Hané Solar Power Plant,Solar PV,3.0,"MW, basis not stated",,,Solaris Tech,,49.455342,17.210109,"gppd, osm"
+8478,Kralovice Solar Power Plant,Solar PV,1.6,"MW, basis not stated",,,Gocar Solar System,,49.987143,13.493215,"gppd, osm"
+8479,Kramolín Solar Power Plant,Solar PV,3.3,"MW, basis not stated",,,Jihočeská Eko-Energetika,,48.9054,14.7426,gppd
+8480,Krhanice Solar Power Plant,Solar PV,1.3,"MW, basis not stated",,,Solar Power Energy Eta vos,,49.8549,14.5662,gppd
+8481,Krmelín Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,Stand-by Europe,,49.7366,18.2319,gppd
+8482,Krupá 2 Solar Power Plant,Solar PV,1.1,"MW, basis not stated",,,ČST Energetická,,50.1697,13.7329,gppd
+8483,Krychnov Solar Power Plant,Solar PV,1.1,"MW, basis not stated",,,BM Consulting as,,50.004,15.0548,gppd
+8484,FVE Krčín,Solar PV,1.8,"MW, basis not stated",,,IBV Solar,,50.356186,16.131187,"gppd, osm"
+8485,Kunkovice Solar Power Plant,Solar PV,1.5,"MW, basis not stated",,,Terawatt,,49.1779,17.163,gppd
+8486,Kunovice Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,Kovokon Popovice,,49.050507,17.473356,"gppd, osm"
+8487,Kunštát Solar Power Plant,Solar PV,1.7,"MW, basis not stated",,,CTT,,49.4935,16.5201,gppd
+8488,FVE,Solar PV,1.3,"MW, basis not stated",,,Abalanzar,,49.129883,15.180818,"gppd, osm"
+8489,Kutná Hora Solar Power Plant,Solar PV,5.6,"MW, basis not stated",,,EC Heat as,,49.9375,15.2806,gppd
+8490,Kuřim Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Oknostyl Group,,49.2992,16.5156,gppd
+8491,Kyjov - Top Centrum Solar Power Plant,Solar PV,3.9,"MW, basis not stated",,,Top Centyrum Car,,49.004906,17.106842,"gppd, osm"
+8492,FVE,Solar PV,1.4,"MW, basis not stated",,,Solar Kámen,,49.49456,13.209915,"gppd, osm"
+8493,Křenovice Solar Power Plant,Solar PV,1.5,"MW, basis not stated",,,ENVA,,49.1495,16.8359,gppd
+8494,Křepice Solar Power Plant,Solar PV,1.1,"MW, basis not stated",,,Ekologické zdroje,,48.99,16.1028,gppd
+8495,Křižanov Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Stylstav,,49.399,16.1174,gppd
+8496,Ladná Solar Power Plant,Solar PV,4.0,"MW, basis not stated",,,Greeninvest Energy,,48.80379,16.885534,"gppd, osm"
+8497,Lahošť Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,FVE Lahošť,,50.6209,13.7634,gppd
+8498,Lanžhot Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,Stand-by Europe,,48.7281,16.9424,gppd
+8499,Ledenice Solar Power Plant,Solar PV,1.4,"MW, basis not stated",,,Save Energy,,48.9233,14.6321,gppd
+8500,Ledeč nad Sázavou Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,Stand-by Europe,,49.6829,15.275,gppd
+8501,Letkov Solar Power Plant,Solar PV,10.0,"MW, basis not stated",,,Letkov Solar Plant,,49.7294,13.4807,gppd
+8502,FVE Lhotka,Solar PV,1.0,"MW, basis not stated",,,FVE Lhotka,Vespebus s.r.o.,49.500713,17.413832,"gppd, osm"
+8503,Liblice Solar Power Plant,Solar PV,1.1,"MW, basis not stated",,,FV Energy as,,50.0771,14.8775,gppd
+8504,Libníč Solar Power Plant,Solar PV,3.0,"MW, basis not stated",,,Solar Projekt Libníč,,49.0223,14.5441,gppd
+8505,Libochovice - AX Trade Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,AX Trade,,50.4013,14.0244,gppd
+8506,Libochovice - FEL3 Solar Power Plant,Solar PV,1.5,"MW, basis not stated",,,FEL3,,50.4007,14.0267,gppd
+8507,Libouchec Solar Power Plant,Solar PV,1.2,"MW, basis not stated",,,Lasta Sun,,50.7618,14.0523,gppd
+8508,Lipnička Solar Power Plant,Solar PV,3.7,"MW, basis not stated",,,JSW Solar (Zwei) ks,,49.6551,15.3976,gppd
+8509,Lipovka Solar Power Plant,Solar PV,1.1,"MW, basis not stated",,,Solarpark Lipovka,,50.18349,16.262907,"gppd, osm"
+8510,Litostrov Solar Power Plant,Solar PV,1.9,"MW, basis not stated",,,FMJ as,,49.2225,16.3397,gppd
+8511,Louny Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,M2 Solar,,50.349689,13.818432,"gppd, osm"
+8512,Lukavice Solar Power Plant,Solar PV,1.6,"MW, basis not stated",,,Lukavice Solar Power Plant,,50.0589,16.4938,gppd
+8513,Lužany Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Profit Energy Beta,,50.3345,15.7903,gppd
+8514,Lužice - Nobility Solar Projects Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Nobility Solar Projects as,,48.8476,17.0947,gppd
+8515,Lužická Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,FVE ČK,,50.798534,14.450109,"gppd, osm"
+8516,Lžín Solar Power Plant,Solar PV,2.3,"MW, basis not stated",,,Global Facility,,49.221653,14.808429,"gppd, osm"
+8517,Malešovice Solar Power Plant,Solar PV,3.6,"MW, basis not stated",,,Malešovice Solar Plant,,49.0313,16.4888,gppd
+8518,Markvartice - Photon Energy Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Photon Energy Operations CZ,,50.7749,14.7738,gppd
+8519,Mastířovice 1 North Solar Power Plant,Solar PV,4.9,"MW, basis not stated",,,Bello spol.,,50.4921,14.3112,gppd
+8520,Mastířovice 1 South Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,Bello spol.,,50.4838,14.306,gppd
+8521,Medlov Solar Power Plant,Solar PV,2.3,"MW, basis not stated",,,Gilose,,49.015577,16.53773,"gppd, osm"
+8522,Micmanice Solar Power Plant,Solar PV,1.1,"MW, basis not stated",,,Energy 21 as,,48.7906,16.1879,gppd
+8523,Milovice Solar Power Plant,Solar PV,1.6,"MW, basis not stated",,,Solar 2,,48.8565,16.7006,gppd
+8524,Mimoň - Solar Liglass Solar Power Plant,Solar PV,5.0,"MW, basis not stated",,,Solar Liglass,,50.639057,14.727751,"gppd, osm"
+8525,Mimoň - ČEZ Solar Power Plant,Solar PV,17.5,"MW, basis not stated",,,ČEZ as,,50.637738,14.733548,"gppd, osm"
+8526,Mirošov Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Rosso Investment as,,49.683526,13.669828,"gppd, osm"
+8527,Mladá Boleslav Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Ing. Bohuslav Ottomanský,,50.4352,14.9132,gppd
+8528,Mlýnec Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Photogrupe,,49.701508,12.707214,"gppd, osm"
+8529,Mohelno Solar Power Plant,Solar PV,1.5,"MW, basis not stated",,,Pontus Energy,,49.1215,16.201,gppd
+8530,Moravský Písek Solar Power Plant,Solar PV,1.9,"MW, basis not stated",,,SE-LIN,,48.988186,17.32116,"gppd, osm"
+8531,Moravský Žižkov Solar Power Plant,Solar PV,1.2,"MW, basis not stated",,,První Moravskožižkovská,,48.819846,16.923272,"gppd, osm"
+8532,Fotovoltaická elektrárna Morašice,Solar PV,1.0,"MW, basis not stated",,,FVE Klenovka,"ČEZ Solární, s.r.o.",49.93237,15.712221,"gppd, osm"
+8533,Most Solar Power Plant,Solar PV,2.1,"MW, basis not stated",,,Ring Energy,,50.4824,13.6783,gppd
+8534,Moutnice Solar Power Plant,Solar PV,2.1,"MW, basis not stated",,,Goodwill Housing,,49.0645,16.7352,gppd
+8535,Mozolov Solar Power Plant,Solar PV,1.6,"MW, basis not stated",,,FVE Mozolov,,49.6106,15.4647,gppd
+8536,Mračnice Solar Power Plant,Solar PV,3.4,"MW, basis not stated",,,MMB Solar Partners vos,,49.4996,12.8909,gppd
+8537,Mrlínek Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,FVE 28,,49.426122,17.675157,"gppd, osm"
+8538,Mrázov Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Kowiso,,49.9576,12.8396,gppd
+8539,FVE,Solar PV,2.0,"MW, basis not stated",,,CNE Projekt FVE Beta,,49.412348,13.583405,"gppd, osm"
+8540,FVE - APROS,Solar PV,2.8,"MW, basis not stated",,,Amos Energo,,50.301324,15.562103,"gppd, osm"
+8541,Měnín Solar Power Plant,Solar PV,3.2,"MW, basis not stated",,,Solar Systems Měnín,,49.0743,16.6856,gppd
+8542,Napajedla Solar Power Plant,Solar PV,4.9,"MW, basis not stated",,,Kokusai CzechSol One (1),"Bergama70, a.s.",49.189415,17.522099,"gppd, osm"
+8543,Nasavrky Solar Power Plant,Solar PV,3.0,"MW, basis not stated",,,Easywatt,,49.8531,15.826,gppd
+8544,Nedakonice Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,FVE 25,,49.0355,17.3837,gppd
+8545,Netolice Solar Power Plant,Solar PV,2.4,"MW, basis not stated",,,Energy 21 as,,49.056,14.1892,gppd
+8546,Neznášov Solar Power Plant,Solar PV,1.2,"MW, basis not stated",,,Greton,,50.3361,15.8404,gppd
+8547,FVE,Solar PV,1.5,"MW, basis not stated",,,Solar park Nihošovice as,,49.192853,13.860688,"gppd, osm"
+8548,Nivnice Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,RP Solar as,,48.9953,17.6481,gppd
+8549,Novosedlice Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Karelita as,,50.6579,13.8116,gppd
+8550,Nová Včelnice Solar Power Plant,Solar PV,2.4,"MW, basis not stated",,,Agile Solar,,49.2282,15.0642,gppd
+8551,Nové Dvory Solar Power Plant,Solar PV,3.3,"MW, basis not stated",,,NASAP,,49.4317,14.4881,gppd
+8552,Nučice Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,Fox Solar,,50.0176,14.2201,gppd
+8553,Náměšť nad Oslavou Solar Power Plant,Solar PV,3.0,"MW, basis not stated",,,Green Shine,,49.2154,16.167,gppd
+8554,Němčice nad Hanou Solar Power Plant,Solar PV,3.6,"MW, basis not stated",,,Kokusai CzechSol Two (2),,49.3381,17.2151,gppd
+8555,Ochoz Solar Power Plant,Solar PV,3.5,"MW, basis not stated",,,FVK Global as,,49.5975,16.9064,gppd
+8556,Omice Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Hutira FVE Omice,,49.1592,16.4512,gppd
+8557,Onyx Solar Power Plant,Solar PV,3.0,"MW, basis not stated",,,Photon Energy Operations CZ,,49.9261,13.9909,gppd
+8558,Opava Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Fotovoltaické projekty,,49.951698,17.91594,"gppd, osm"
+8559,Oseček Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Energohit,,50.1039,15.1449,gppd
+8560,Osečná Solar Power Plant,Solar PV,3.0,"MW, basis not stated",,,FVE Osečná,,50.7236,14.9176,gppd
+8561,Oslavany Solar Power Plant,Solar PV,8.0,"MW, basis not stated",,,Energo Helis as,,49.1201,16.3503,gppd
+8562,Ostrov u Stříbra Solar Power Plant,Solar PV,2.5,"MW, basis not stated",,,Sky Solar Ostrov,,49.6982,13.0326,gppd
+8563,Otice Solar Power Plant,Solar PV,2.5,"MW, basis not stated",,,Kurka - Ekozdroje,,49.912801,17.873517,"gppd, osm"
+8564,Otín Solar Power Plant,Solar PV,3.4,"MW, basis not stated",,,Kertak Energy,,49.145451,15.039295,"gppd, osm"
+8565,Pacov Solar Power Plant,Solar PV,1.9,"MW, basis not stated",,,Desire Invest,,49.4618,14.9943,gppd
+8566,FVE,Solar PV,1.3,"MW, basis not stated",,,GPS Energy,,50.058243,13.74794,"gppd, osm"
+8567,FVE Peruc,Solar PV,1.63,"MW, basis not stated",,2010.0,FVE Peruc,,50.343249,13.971853,"gppd, osm"
+8568,Petkovy Solar Power Plant,Solar PV,3.0,"MW, basis not stated",,,Forza Sole,,50.4182,14.9132,gppd
+8569,Petrovice Solar Power Plant,Solar PV,3.3,"MW, basis not stated",,,FVE Petrovice as,,48.9371,14.685,gppd
+8570,fotovoltaická elektrárna Planá,Solar PV,1.0,"MW, basis not stated",,2008.0,Sunbeam,Sunbeam s.r.o.,49.869733,12.728284,"gppd, osm"
+8571,Plenkovice Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Plesolar,,48.9218,15.9943,gppd
+8572,Plzeň Křimice B Solar Power Plant,Solar PV,1.2,"MW, basis not stated",,,Amesbury - Solar Investors 1,,49.7495,13.3249,gppd
+8573,Plzeň Univerzitní Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Arcus Media,,49.7262,13.3256,gppd
+8574,Plánička Solar Power Plant,Solar PV,1.3,"MW, basis not stated",,,Solar Plánička,,48.723442,14.130165,"gppd, osm"
+8575,Podolí Solar Power Plant,Solar PV,1.4,"MW, basis not stated",,,Podolí Energy,,49.4637,14.7275,gppd
+8576,Pohledy Solar Power Plant,Solar PV,5.8,"MW, basis not stated",,,Alt Pohledy,,49.691017,16.546092,"gppd, osm"
+8577,Polešovice Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,Emel Energy as,,49.0211,17.3501,gppd
+8578,Polom Solar Power Plant,Solar PV,1.5,"MW, basis not stated",,,FVE Polom,,49.5748,17.8608,gppd
+8579,Fotovoltaická elektrárna,Solar PV,4.0,"MW, basis not stated",,,MBF Czech,,49.701305,12.99301,"gppd, osm"
+8580,FVE,Solar PV,3.2,"MW, basis not stated",,,Solar 7,,49.31957,17.494166,"gppd, osm"
+8581,FVE,Solar PV,2.4,"MW, basis not stated",,,Dulwich Trade as,,49.461399,17.150275,"gppd, osm"
+8582,FVE,Solar PV,2.2,"MW, basis not stated",,,Meridian Solární Park II,,49.445006,17.113747,"gppd, osm"
+8583,Protivín Solar Power Plant,Solar PV,3.2,"MW, basis not stated",,,Energy 21 as,,49.2157,14.1975,gppd
+8584,Pržno Solar Power Plant,Solar PV,3.0,"MW, basis not stated",,,Mevra Energy,,49.6181,18.3604,gppd
+8585,Pucov Solar Power Plant,Solar PV,1.7,"MW, basis not stated",,,Almando,,49.2497,16.1823,gppd
+8586,Páleč Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,FV elektrárna Páleč,,50.3104,14.0551,gppd
+8587,Pánov Solar Power Plant,Solar PV,2.1,"MW, basis not stated",,,ČEZ as,,48.8825,17.1425,gppd
+8588,Předbořice Solar Power Plant,Solar PV,1.5,"MW, basis not stated",,,SunField,,49.609,14.8302,gppd
+8589,Přeštice Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Solar Přeštice,,49.569955,13.322109,"gppd, osm"
+8590,FVE Příbram,Solar PV,1.5,"MW, basis not stated",,,Lucis PB,,49.706094,13.997559,"gppd, osm"
+8591,FVE,Solar PV,1.6,"MW, basis not stated",,,Erinome as,,49.635635,17.15364,"gppd, osm"
+8592,Přímětice Solar Power Plant,Solar PV,3.4,"MW, basis not stated",,,Goodwill Power Plant,,48.8849,16.0266,gppd
+8593,FVE,Solar PV,2.3,"MW, basis not stated",,,Photon Energy Operations CZ,,49.516828,17.484516,"gppd, osm"
+8594,FVE Raková u Konice,Solar PV,6.5,"MW, basis not stated",,,Rekman,Rekman,49.599136,16.944669,"gppd, osm"
+8595,Ralsko 1 Solar Power Plant,Solar PV,14.2,"MW, basis not stated",,,ČEZ as,,50.5998,14.8878,gppd
+8596,Ralsko 2 Solar Power Plant,Solar PV,12.8,"MW, basis not stated",,,ČEZ as,,50.5787,14.7917,gppd
+8597,Ralsko 3 Solar Power Plant,Solar PV,6.6,"MW, basis not stated",,,ČEZ as,,50.5747,14.8465,gppd
+8598,Ralsko 4 Solar Power Plant,Solar PV,4.5,"MW, basis not stated",,,ČEZ as,,50.608,14.8848,gppd
+8599,Rataje Solar Power Plant,Solar PV,2.2,"MW, basis not stated",,,Happy Sun,,49.3521,14.44,gppd
+8600,Ratíškovice Solar Power Plant,Solar PV,2.2,"MW, basis not stated",,,Sanergie as,,48.912261,17.176706,"gppd, osm"
+8601,Rodvínov Solar Power Plant,Solar PV,1.4,"MW, basis not stated",,,Solar Liglass,,49.1613,15.0528,gppd
+8602,Rokytnice nad Rokytnou Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Pontus energy,,49.1804,15.7718,gppd
+8603,PV Rosice,Solar PV,2.693,"MW, basis not stated",,2010.0,FVE Rosice,IBC Solar,49.198306,16.402791,"gppd, osm"
+8604,Roudnice,Solar PV,7.0,"MW, basis not stated",,,,,50.317,14.32,gppd
+8605,Roudné Solar Power Plant,Solar PV,2.7,"MW, basis not stated",,,Solar Project,,48.9343,14.4751,gppd
+8606,Rozstání Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,Alt Energie,,49.742518,16.723544,"gppd, osm"
+8607,Rozvadov 1 Solar Power Plant,Solar PV,2.3,"MW, basis not stated",,,Energy 21 as,,49.6725,12.5873,gppd
+8608,Rozvadov 2 Solar Power Plant,Solar PV,1.7,"MW, basis not stated",,,Energy 21 as,,49.6765,12.5921,gppd
+8609,Roštín 1 Solar Power Plant,Solar PV,1.2,"MW, basis not stated",,,Roštín,,49.1911,17.2809,gppd
+8610,Roštín 2 Solar Power Plant,Solar PV,1.4,"MW, basis not stated",,,FVE 12,,49.1929,17.2846,gppd
+8611,Rožná Solar Power Plant,Solar PV,4.3,"MW, basis not stated",,,Chiloe as,,49.4921,16.2241,gppd
+8612,Rudoltice - Steal Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Steal,,49.898,16.581506,"gppd, osm"
+8613,FVE Rudoltice v Čechách,Solar PV,1.4,"MW, basis not stated",,,Will as,,49.892187,16.569243,"gppd, osm"
+8614,Rybnice Solar Power Plant,Solar PV,1.2,"MW, basis not stated",,,BCP Solární,,49.912,13.3699,gppd
+8615,Rybníky Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Harmonie Beta,,49.75262,14.200612,"gppd, osm"
+8616,Rybníček Solar Power Plant,Solar PV,4.6,"MW, basis not stated",,,Solarpark Rybníček,,49.2785,17.0743,gppd
+8617,FVE,Solar PV,1.1,"MW, basis not stated",,,Osona Solar,,49.937978,17.27721,"gppd, osm"
+8618,Sakvice,Solar PV,4.8,"MW, basis not stated",,,,,48.8822,16.7287,gppd
+8619,Sazovice Solar Power Plant,Solar PV,1.2,"MW, basis not stated",,,GS55 Sazovice,,49.2371,17.565,gppd
+8620,Sedlec Solar Power Plant,Solar PV,1.5,"MW, basis not stated",,,FVE Sedlec,,50.4839,13.7154,gppd
+8621,Semanín Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,FVE Semanín Czech Republic,,49.8598,16.4587,gppd
+8622,Senkov Solar Power Plant,Solar PV,1.1,"MW, basis not stated",,,PT Energetická spol.,,50.2971,13.7805,gppd
+8623,FVE CZECH SMIŘICE I,Solar PV,6.1,"MW, basis not stated",,,Phono Solar Technology Co Ltd,,50.296868,15.845579,"gppd, osm"
+8624,FVE,Solar PV,2.0,"MW, basis not stated",,,,,50.743063,14.523531,"gppd, osm"
+8625,Slavičín A Solar Power Plant,Solar PV,2.2,"MW, basis not stated",,,INTEC Green Energy,,49.0984,17.9034,gppd
+8626,Slavičín B Solar Power Plant,Solar PV,2.1,"MW, basis not stated",,,Buzzing Pink Lines,,49.0999,17.9113,gppd
+8627,Slavkov Solar Power Plant,Solar PV,1.1,"MW, basis not stated",,,Photon Energy Operations CZ,,49.146569,16.872919,"gppd, osm"
+8628,Smržice Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,PV Smržice,,49.503003,17.108086,"gppd, osm"
+8629,Sokolnice - BH Green Solar Power Plant,Solar PV,4.3,"MW, basis not stated",,,BH Green,,49.1127,16.6925,gppd
+8630,FVE Papeno 2,Solar PV,7.5,"MW, basis not stated",,,Papeno 2,PAPENO 2 s.r.o.,49.111112,16.688551,"gppd, osm"
+8631,Solnice Solar Power Plant,Solar PV,2.7,"MW, basis not stated",,,FVE Solnice,,50.191199,16.254638,"gppd, osm"
+8632,Starojická Lhota Solar Power Plant,Solar PV,1.1,"MW, basis not stated",,,REN Power CZ as,,49.5653,17.9129,gppd
+8633,Stará Obora Solar Power Plant,Solar PV,2.8,"MW, basis not stated",,,PV Hluboká,,49.0919,14.4176,gppd
+8634,Staré Nechanice Solar Power Plant,Solar PV,3.0,"MW, basis not stated",,,Bydžov,,50.2372,15.6218,gppd
+8635,Stošíkovice na Louce Solar Power Plant,Solar PV,1.7,"MW, basis not stated",,,Solar Global as,,48.899201,16.195007,"gppd, osm"
+8636,Strašice Solar Power Plant,Solar PV,3.3,"MW, basis not stated",,,Sluneční Park as,,49.7285,13.7612,gppd
+8637,Struhařov Solar Power Plant,Solar PV,1.7,"MW, basis not stated",,,JSW Solar vos,,49.7617,14.753,gppd
+8638,Stráž nad Nežárkou Solar Power Plant,Solar PV,2.6,"MW, basis not stated",,,Solar 8,,49.0645,14.9143,gppd
+8639,Stráž pod Ralskem Solar Power Plant,Solar PV,5.0,"MW, basis not stated",,,Solar Liglass,,50.688946,14.804126,"gppd, osm"
+8640,Strážovice Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,Strážovická Sluneční as,,49.004977,17.043924,"gppd, osm"
+8641,Stálky Solar Power Plant,Solar PV,4.0,"MW, basis not stated",,,Solar Global as,,48.879,15.6968,gppd
+8642,Stěžírky Solar Power Plant,Solar PV,1.4,"MW, basis not stated",,,SV Stěžírky,,50.2372,15.7324,gppd
+8643,Stříbro - Antaris Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Antaris Solar GmbH & Co KG,,49.7476,13.0027,gppd
+8644,Stříbro - SAG Solarstrom Solar Power Plant,Solar PV,13.6,"MW, basis not stated",,,Solar Stribro,,49.7491,12.9765,gppd
+8645,Suchohrdly Solar Power Plant,Solar PV,2.1,"MW, basis not stated",,,Cellesta - N,,48.856429,16.104841,"gppd, osm"
+8646,Sudoměřice Solar Power Plant,Solar PV,3.5,"MW, basis not stated",,,Energeo,,48.869796,17.236522,"gppd, osm"
+8647,FVE Sudslava,Solar PV,2.9,"MW, basis not stated",,,Fotovoltaika,,50.034798,16.292842,"gppd, osm"
+8648,Sulkov Solar Power Plant,Solar PV,20.0,"MW, basis not stated",,,Sulkov Solar Power Project,,49.705172,13.294649,"gppd, osm"
+8649,Svatoslav Solar Power Plant,Solar PV,1.2,"MW, basis not stated",,,Photon Energy Operations CZ,,49.3211,15.8714,gppd
+8650,Svitavy Solar Power Plant,Solar PV,4.0,"MW, basis not stated",,,FVE Svitavy,,49.768993,16.488319,"gppd, osm"
+8651,Světec Solar Power Plant,Solar PV,4.9,"MW, basis not stated",,,PM Solar as,,50.5784,13.8175,gppd
+8652,Světlík Solar Power Plant,Solar PV,2.1,"MW, basis not stated",,,FVE Světlík,,48.725196,14.203242,"gppd, osm"
+8653,Sychrov Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,2010.0,Photon Energy Operations CZ,Photon SPV 7 s.r.o.,50.550381,14.984662,"gppd, osm"
+8654,Syrovice - Ořechovská Solar Power Plant,Solar PV,3.1,"MW, basis not stated",,,Ořechovská Solar Plant,,49.0838,16.535,gppd
+8655,Syrovice - Rajhradská Solar Power Plant,Solar PV,3.1,"MW, basis not stated",,,Rajhradská Solar Plant,,49.0807,16.5747,gppd
+8656,Tachov 1 Solar Power Plant,Solar PV,2.2,"MW, basis not stated",,,Three P section,,49.806549,12.656373,"gppd, osm"
+8657,Tachov 3 Solar Power Plant,Solar PV,3.7,"MW, basis not stated",,,Sameco,,49.791558,12.668794,"gppd, osm"
+8658,Tasov Solar Power Plant,Solar PV,3.1,"MW, basis not stated",,,Solar 7,,48.9097,17.4345,gppd
+8659,Telč Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Safina as,,49.189,15.4729,gppd
+8660,FVE Tichá,Solar PV,1.0,"MW, basis not stated",,,Panorama FVE,,49.555436,18.232689,"gppd, osm"
+8661,Tišnov Solar Power Plant,Solar PV,2.2,"MW, basis not stated",,,Embra Servis as,,49.334644,16.444611,"gppd, osm"
+8662,FVE,Solar PV,2.0,"MW, basis not stated",,,PV Točník,,49.420771,13.303743,"gppd, osm"
+8663,Trebovice Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Plain Energy CZ,,49.860157,16.512793,"gppd, osm"
+8664,Trhový Štěpánov Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,MWE,,49.710654,15.005075,"gppd, osm"
+8665,Troskotovice Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,GBC Renesys,,48.9291,16.4587,gppd
+8666,Trávní Dvůr Solar Power Plant,Solar PV,1.8,"MW, basis not stated",,,Novák Energy as,,48.7949,16.4261,gppd
+8667,FVE Tuchlovice,Solar PV,7.7,"MW, basis not stated",,,FVE Tuchlovice,FVE Tuchlovice s.r.o.,50.127411,13.992535,"gppd, osm"
+8668,Tvrdonice Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Jižní Morava Energo,,48.7778,16.9427,gppd
+8669,Těšovice Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Eli Energy as,,49.0416,14.0212,gppd
+8670,Třemešná Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Buzzing Red Lines,,50.2187,17.5594,gppd
+8671,FVE,Solar PV,10.2,"MW, basis not stated",,,Solar Liglass,,49.006422,17.657429,"gppd, osm"
+8672,Uherský Ostroh 1 Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,MCG Invest as,,48.971707,17.403392,"gppd, osm"
+8673,Uherský Ostroh 2 Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,Solar Morava as,,48.973469,17.400141,"gppd, osm"
+8674,Uhlířské Janovice Solar Power Plant,Solar PV,2.5,"MW, basis not stated",,,Vavřinec UJ as,,49.8909,15.0644,gppd
+8675,FVE - Unhošť Fialka,Solar PV,1.6,"MW, basis not stated",,,Solar - efekt,Sun Team,50.101044,14.136897,"gppd, osm"
+8676,Valašské Příkazy Solar Power Plant,Solar PV,1.2,"MW, basis not stated",,,Solar Energy Systems,,49.164577,18.065168,"gppd, osm"
+8677,FVE Varnsdorf I,Solar PV,1.5,"MW, basis not stated",,,Business Vision,"PM ALFA, s.r.o.",50.891434,14.628308,"gppd, osm"
+8678,FVE Varnsdorf,Solar PV,3.9,"MW, basis not stated",,,TM-Solar,TM-SOLAR s.r.o.,50.912659,14.607059,"gppd, osm"
+8679,Veleliby Solar Power Plant,Solar PV,1.5,"MW, basis not stated",,,Energiepark Alpha,,50.2115,15.03,gppd
+8680,FVE,Solar PV,3.3,"MW, basis not stated",,,Meridian Solární Park I,,48.828301,14.455165,"gppd, osm"
+8681,FVE Veliš,Solar PV,1.58,"MW, basis not stated",,2010.0,FVE Veliš,,50.40415,15.324988,"gppd, osm"
+8682,FVE,Solar PV,3.2,"MW, basis not stated",,,Ekoelektro,,48.893662,17.508094,"gppd, osm"
+8683,Velké Meziříčí - Kerberos Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,Kerberos Power,,49.3615,15.9929,gppd
+8684,Velké Němčice Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Carbounion PV as,,48.9891,16.6819,gppd
+8685,Velké Těšany Solar Power Plant,Solar PV,6.3,"MW, basis not stated",,,REN Power CZ as,,49.2539,17.3991,gppd
+8686,Velký Karlov Solar Power Plant,Solar PV,2.8,"MW, basis not stated",,,Frosinia Energo as,,48.8045,16.3202,gppd
+8687,FVE,Solar PV,1.4,"MW, basis not stated",,,MJM - Agro,,49.56419,17.34138,"gppd, osm"
+8688,FVE Velký Třebešov,Solar PV,2.7,"MW, basis not stated",,,Stamp Energy,,50.397333,15.999676,"gppd, osm"
+8689,FVE Velký Újezd,Solar PV,1.37,"MW, basis not stated",,,Rolas FVE,,49.57087,17.475785,"gppd, osm"
+8690,Fotovoltaická elektrárna Vepřek,Solar PV,35.1,"MW, basis not stated",,2010.0,Phono Solar Technology Co Ltd,FVE CZECH NOVUM s.r.o.,50.317283,14.321444,"gppd, osm"
+8691,Verne Solar Power Plant,Solar PV,4.3,"MW, basis not stated",,,FVE Verne,,50.4016,13.2112,gppd
+8692,Veselí nad Moravou Solar Power Plant,Solar PV,14.0,"MW, basis not stated",,,,,48.94,17.3847,gppd
+8693,Vickovice Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Drinky,,49.7933,15.2707,gppd
+8694,FVE - Vimperk,Solar PV,2.586,"MW, basis not stated",,2008.0,REN Power CZ as,REN Power CZ a.s.,49.052375,13.740891,"gppd, osm"
+8695,Vladislav Solar Power Plant,Solar PV,1.2,"MW, basis not stated",,,Solar Global as,,49.2132,15.9836,gppd
+8696,Vlkoš Solar Power Plant,Solar PV,6.7,"MW, basis not stated",,,Top Centyrum,,49.0003,17.146,gppd
+8697,FVE,Solar PV,1.4,"MW, basis not stated",,,SPVN,,49.612354,13.493203,"gppd, osm"
+8698,Vnorovy Solar Power Plant,Solar PV,3.0,"MW, basis not stated",,,Sunlight JM,,48.920826,17.33225,"gppd, osm"
+8699,Vodokrty Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,V Solar as,,49.591,13.3847,gppd
+8700,Voděrady Solar Power Plant,Solar PV,4.0,"MW, basis not stated",,,Preference Energy,,49.944975,16.289537,"gppd, osm"
+8701,Vojkovice Solar Power Plant,Solar PV,4.1,"MW, basis not stated",,,Solar Liglass,,50.2844,14.3696,gppd
+8702,Vranovská Ves - Green Nature Solar Power Plant,Solar PV,4.4,"MW, basis not stated",,,BGI Solar,,48.9448,15.9125,gppd
+8703,Vranovská Ves - ČEZ Solar Power Plant,Solar PV,16.0,"MW, basis not stated",,,ČEZ as,,48.9411,15.9154,gppd
+8704,Vraný Solar Power Plant,Solar PV,1.4,"MW, basis not stated",,,První česká solární,,50.329,14.026,gppd
+8705,Vrapice Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Středočeská energetika,,50.16,14.1747,gppd
+8706,Vrbice,Solar PV,5.0,"MW, basis not stated",,,,,48.9805,16.9225,gppd
+8707,Vrcovice Solar Power Plant,Solar PV,1.7,"MW, basis not stated",,,FVE Vrcovice,,49.3512,14.1598,gppd
+8708,Vstiš - Gastop Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Gastop Energie as,,49.6452,13.2549,gppd
+8709,Vstiš - Integral Solar Power Plant,Solar PV,1.2,"MW, basis not stated",,,FVE Integral,,49.6465,13.2536,gppd
+8710,Vysokov Solar Power Plant,Solar PV,1.9,"MW, basis not stated",,,Photon Power,,50.3983,16.099,gppd
+8711,Vysoká Liběň Solar Power Plant,Solar PV,2.2,"MW, basis not stated",,,FVE plus - Vysoká Liběň,,50.3332,14.6422,gppd
+8712,Vícov Solar Power Plant,Solar PV,1.7,"MW, basis not stated",,,Solar Global as,,49.5975,16.9064,gppd
+8713,FVE Výšovice,Solar PV,1.2,"MW, basis not stated",,,Arazona Plus,,49.423081,17.132686,"gppd, osm"
+8714,FVE Výšovice,Solar PV,3.4,"MW, basis not stated",,,Solar Global as,,49.419701,17.138094,"gppd, osm"
+8715,Všetice Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Solar Liglass,,49.7959,14.52,gppd
+8716,Zaječí Solar Power Plant,Solar PV,1.9,"MW, basis not stated",,,Stand-by Europe,,48.8822,16.7287,gppd
+8717,Zakřany Solar Power Plant,Solar PV,5.4,"MW, basis not stated",,,Papeno,,49.1676,16.3386,gppd
+8718,Zašová Solar Power Plant,Solar PV,9.3,"MW, basis not stated",,,REN Power CZ as,,49.5653,17.9129,gppd
+8719,Zbrašín Solar Power Plant,Solar PV,4.4,"MW, basis not stated",,,PT Energetická spol.,,50.2991,13.7777,gppd
+8720,Zbýšov Solar Power Plant,Solar PV,1.3,"MW, basis not stated",,,Kepak Group as,,49.1641,16.3564,gppd
+8721,Zlonín Solar Power Plant,Solar PV,2.2,"MW, basis not stated",,,Solazo,,50.211078,14.504916,"gppd, osm"
+8722,Zvíkov Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,Photon SPV 8 as,,48.9853,14.5991,gppd
+8723,Újezdeček Solar Power Plant,Solar PV,1.6,"MW, basis not stated",,,Viamont as,,50.6507,13.7838,gppd
+8724,Únanov Solar Power Plant,Solar PV,1.5,"MW, basis not stated",,,SE - Solar as,,48.8956,16.0674,gppd
+8725,FVE Výšovice,Solar PV,2.3,"MW, basis not stated",,,Buzzing Yellow Lines,,49.420606,17.139018,"gppd, osm"
+8726,Čejetice Solar Power Plant,Solar PV,2.5,"MW, basis not stated",,,L - Contact Čej,,49.2495,14.0101,gppd
+8727,Čekanice 1 Solar Power Plant,Solar PV,4.5,"MW, basis not stated",,,ČEZ as,,49.433,14.6789,gppd
+8728,Čekanice 2 Solar Power Plant,Solar PV,1.6,"MW, basis not stated",,,PV Čekanice,,49.4305,14.6835,gppd
+8729,Čeladná Solar Power Plant,Solar PV,1.4,"MW, basis not stated",,,FVE Čeladná,,49.5599,18.3439,gppd
+8730,Čenkov Solar Power Plant,Solar PV,3.3,"MW, basis not stated",,,Stand-by Europe,,49.3487,14.591,gppd
+8731,Černilov Solar Power Plant,Solar PV,1.9,"MW, basis not stated",,,Solar Černilov,,50.2641,15.945,gppd
+8732,Černošín Solar Power Plant,Solar PV,2.9,"MW, basis not stated",,,Garnet VRX,,49.8153,12.8763,gppd
+8733,Červené Pečky Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Stachema Kolin spol.,,49.9906,15.2088,gppd
+8734,Česká Lípa - Lípa Solar Power Plant,Solar PV,1.3,"MW, basis not stated",,,FVE Lípa,,50.6707,14.5327,gppd
+8735,Česká Lípa - Solar Celi Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Solar Celi,,50.674451,14.523322,"gppd, osm"
+8736,FVE Česká Skalice,Solar PV,2.8,"MW, basis not stated",,,Stamp Energy,,50.387276,16.029423,"gppd, osm"
+8737,České Velenice,Solar PV,1.2,"MW, basis not stated",,,REN Power CZ Solar I,REN Power CZ,48.778385,14.970253,"gppd, osm"
+8738,FVE Sky Solar Velenice,Solar PV,1.3,"MW, basis not stated",,,Ruhl FVE,Viktor Property,48.77823,14.973194,"gppd, osm"
+8739,České Velenice - Sky Solar Solar Power Plant,Solar PV,4.5,"MW, basis not stated",,,Viktor Property,,48.7827,14.9689,gppd
+8740,České Velenice - Solar 1 Solar Power Plant,Solar PV,1.2,"MW, basis not stated",,,Solar 1,,48.7793,14.968,gppd
+8741,Český Dub Solar Power Plant,Solar PV,3.0,"MW, basis not stated",,,Solar CD,,50.6696,14.999,gppd
+8742,Částkov Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,BA Helios spol.,,49.759824,12.674033,"gppd, osm"
+8743,FVE - Řehoty,Solar PV,1.0,"MW, basis not stated",,,Amos Energo,,50.256391,15.551343,"gppd, osm"
+8744,Šatov Solar Power Plant,Solar PV,2.5,"MW, basis not stated",,,Allungato,,48.7871,16.0243,gppd
+8745,Fotovoltaická elektrárna Ševětín,Solar PV,29.9,"MW, basis not stated",,,ČEZ as,ČEZ Obnovitelné zdroje,49.117632,14.587813,"gppd, osm"
+8746,Štítary Solar Power Plant,Solar PV,2.9,"MW, basis not stated",,,BGI Solar,,48.9325,15.8089,gppd
+8747,Žabčice Solar Power Plant,Solar PV,5.6,"MW, basis not stated",,,ČEZ as,,49.002762,16.599806,"gppd, osm"
+8748,Žamberk Solar Power Plant,Solar PV,1.1,"MW, basis not stated",,,FVS Žamberk,,50.0906,16.4822,gppd
+8749,Žatec Solar Power Plant,Solar PV,1.3,"MW, basis not stated",,,GBC Renesys,,50.35,13.5438,gppd
+8750,Žatčany Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,EPL Solar,,49.0958,16.7265,gppd
+8751,fotovoltaická elektrárna Žebrák 1,Solar PV,1.2,"MW, basis not stated",,2009.0,MZ Solar,MZ Solar s. r. o.,49.868968,13.899911,"gppd, osm"
+8752,FVE,Solar PV,1.0,"MW, basis not stated",,,SLE Želeč,,49.316015,14.651557,"gppd, osm"
+8753,Želeč - Olomouc Solar Power Plant,Solar PV,1.7,"MW, basis not stated",,,Silver Celebrity,,49.3425,17.1026,gppd
+8754,Žeraviny Solar Power Plant,Solar PV,1.7,"MW, basis not stated",,,Solar Centrum,,48.9042,17.3871,gppd
+8755,Žákovice Solar Power Plant,Solar PV,1.1,"MW, basis not stated",,,PV Energy,,49.456621,17.655836,"gppd, osm"
+8756,Žíšov Solar Power Plant,Solar PV,2.8,"MW, basis not stated",,,Vavřinec Energy as,,49.9092,15.0648,gppd
+78539,FVE_ENERGY TEAM_MALENICE,Solar PV,1.606,"MW, basis not stated",,2010.0,,,49.137963,13.86943,osm
+78542,FVE Číčenice Strpí I.,Solar PV,2.1,"MW, basis not stated",,2009.0,,Sluneční elektrárna Číčenice s.r.o.,49.13827,14.241615,osm
+80400,A1,Solar PV,1.005,"MW, basis not stated",,,,FVE KLARA1 SUN,50.455754,13.439252,osm
+80401,FVE Saša - Sun,Solar PV,6.0,"MW, basis not stated",,,,Saša - Sun,50.458877,13.446414,osm
+80406,FTV - RING energy s.r.o.,Solar PV,2.112,"MW, basis not stated",,,,RING energy s.r.o.,50.532259,13.598607,osm
+80419,FVE Jedlová Hora,Solar PV,6.9,"MW, basis not stated",,2025.0,,"FVE Dělouš, s.r.o.",50.704844,13.976563,osm
+80446,Fotovoltaická elektrárna Ralsko,Solar PV,55.8,"MW, basis not stated",,2010.0,,,50.642456,14.728804,osm
+87879,FVE Nové Sedlo,Solar PV,22.0,"MW, basis not stated",,,,"PRE FVE Nové Sedlo, s.r.o.",50.219501,12.729748,osm
+88117,FVE Chrudichromy I,Solar PV,5.0,"MW, basis not stated",,,,,49.508552,16.637162,osm
+88171,FVE Určice IV.,Solar PV,3.53,"MW, basis not stated",,,,Energy21,49.438793,17.095553,osm
+88174,fotovoltaická elektrána ČOV Otrokovice,Solar PV,1.177,"MW, basis not stated",,2010.0,,"Toma, a.s.",49.201877,17.514407,osm
+88270,FVE Ralsko Ra 1,Solar PV,38.3,"MW, basis not stated",,,,,50.592713,14.841618,osm
+135884,Brno power station,Coal,72.0,"MW, basis not stated",,1984.0,Teplarny Brno As,,49.2159,16.6064,gppd
+135885,Chvaletice power station,Coal,820.0,"MW, basis not stated",,1978.0,Severní Energetická,,50.0275,15.4505,gppd
+135886,Dalešice,Hydro,480.0,"MW, basis not stated",,,CEZ Group,,49.1245,16.1242,gppd
+135887,Detmarovice power station,Coal,800.0,"MW, basis not stated",,1976.0,CEZ,,49.9072,18.4646,gppd
+135888,Dlouhé Stráně I,Hydro,650.0,"MW, basis not stated",,1996.0,CEZ Group,,50.0854,17.1794,gppd
+135889,Dukonavy,Nuclear,2040.0,"MW, basis not stated",,,CEZ Group,,49.0852,16.1479,gppd
+135890,Hodonin power station,Coal,105.0,"MW, basis not stated",,1957.0,CEZ Group,,48.8474,17.1197,gppd
+135891,Kladno,Coal,404.0,"MW, basis not stated",,2000.0,Alpiq,,50.1532,14.129,gppd
+135892,Kladno (TG6),Gas,67.0,"MW, basis not stated",,1999.0,Alpiq Group,,50.1535,14.127,gppd
+135893,Komorany power station,Coal,210.0,"MW, basis not stated",,1956.0,United Energy,,50.522,13.5718,gppd
+135894,Ledvice power station,Coal,640.0,"MW, basis not stated",,1969.0,CEZ Group,,50.5763,13.7803,gppd
+135895,Lipno II,Hydro,1.5,"MW, basis not stated",,1957.0,CEZ Group,,48.6333,14.2375,gppd
+135896,Lipno I,Hydro,120.0,"MW, basis not stated",,1959.0,CEZ Group,,48.6259,14.304,gppd
+135897,Malesice power station,Coal,165.0,"MW, basis not stated",,1969.0,Prazska Teplarenska AS,,50.085,14.5253,gppd
+135898,Melnik power station,Coal,960.0,"MW, basis not stated",,1973.0,CEZ Group,,50.4131,14.4158,gppd
+135899,Opatovice power station,Coal,360.0,"MW, basis not stated",,1959.0,Elektrarny Opatovice AS,,50.1265,15.7933,gppd
+135900,Orlík,Hydro,364.0,"MW, basis not stated",,1962.0,CEZ Group,,49.6066,14.1816,gppd
+135901,Plzenska Tepalrenska,Coal,137.0,"MW, basis not stated",,,Plzenska Teplarenska,,49.7542,13.3988,gppd
+135902,Plzenska energetika ELU III,Coal,65.0,"MW, basis not stated",,1972.0,Plzenska Energetika As,,49.7395,13.3455,gppd
+135903,Pocerady power station,Coal,1000.0,"MW, basis not stated",,1973.0,CEZ Group,,50.4278,13.6777,gppd
+135904,Porici power station,Coal,165.0,"MW, basis not stated",,1957.0,CEZ Group,,50.5727,15.9634,gppd
+135905,Počerady,Gas,840.0,"MW, basis not stated",,2014.0,CEZ Group,,50.4267,13.6747,gppd
+135906,Prunerov,Coal,750.0,"MW, basis not stated",,2016.0,CEZ Group,,50.4178,13.2592,gppd
+135907,Sko-Energo power station,Coal,70.0,"MW, basis not stated",,1999.0,Sko-Energo Sro,,50.4125,14.9044,gppd
+135908,Slapy,Hydro,144.0,"MW, basis not stated",,1955.0,CEZ Group,,49.8237,17.4342,gppd
+135909,Steti Mondi power station,Coal,144.0,"MW, basis not stated",,,Mondi Steti AS,,50.4616,14.38,gppd
+135910,Temelín,Nuclear,1080.0,"MW, basis not stated",,2002.0,CEZ Group,,49.1796,14.3795,gppd
+135911,Tisova power station,Coal,296.0,"MW, basis not stated",,1960.0,CEZ Group,,50.1496,12.6108,gppd
+135912,Trebovice power station,Coal,177.0,"MW, basis not stated",,1994.0,Veolia Ceska Republika AS,,49.8319,18.2113,gppd
+135913,Trmice,Coal,89.0,"MW, basis not stated",,,CEZ Group,,50.645,13.9865,gppd
+135914,Tusimice power station,Coal,800.0,"MW, basis not stated",,1974.0,CEZ Group,,50.381,13.3399,gppd
+135915,Vřesová,Gas,370.0,"MW, basis not stated",,1995.0,Sokolovska Uhlena,,50.2576,12.6932,gppd
+135916,Zlin power station,Coal,64.0,"MW, basis not stated",,2001.0,Alpiq Group,,49.2257,17.654,gppd
+135917,Štěchovice I,Hydro,22.5,"MW, basis not stated",,1944.0,CEZ Group,,49.8465,14.4219,gppd
+135918,Štěchovice II,Hydro,45.0,"MW, basis not stated",,,CEZ Group,,49.8465,14.4219,gppd
+153625,,Storage (BESS),10.0,"MW, basis not stated",,2026.0,,MG Power,49.277641,16.233206,osm
+175481,VSHosting s.r.o,Data center,,,,,,,50.060139,14.53026,osm_dc
+181447,forpsi DC CZ1,Data center,,,,,,forpsi,48.916612,14.132013,osm_dc
+175778,MasterDC Praha,Data center,,,,,,,50.069634,14.463893,osm_dc
+176529,DC6.cz,Data center,,,,,,,50.101609,14.343732,osm_dc
+181540,DC Monaco,Data center,,,,,,O2 Czech Republic a.s.,49.078311,17.484169,osm_dc
+181545,Datové centrum Zeleneč,Data center,,,,,,,50.137991,14.656689,osm_dc
+179058,T-Mobile,Data center,,,,,,,50.077958,14.474814,osm_dc
+175410,TTC DC1,Data center,,,,,,,50.081998,14.533345,osm_dc
+177365,Coolhousing Data Center,Data center,,,,,,Coolhousing s.r.o.,50.077857,14.47371,osm_dc
+175278,DC Tower,Data center,,,,,,"České Radiokomunikace, a.s.",50.080966,14.451739,osm_dc
+177479,SafeDX s.r.o.,Data center,,,,,,,50.098901,14.495334,osm_dc
+182022,TTC TELEPORT - DC1,Data center,,,,,,,50.081996,14.533641,osm_dc
+182122,DC Stodůlky,Data center,,,,,,O2 Czech Republic a.s.,50.049557,14.330784,osm_dc
+176563,TTC TELEPORT - DC2,Data center,,,,,,,50.080469,14.521443,osm_dc
+180354,DC Vega,Data center,,,,,,,50.125656,14.485813,osm_dc
+182213,WEDOS DC 1 Masarykova,Data center,,,,,,,49.052423,14.434692,osm_dc
+182401,DC Chodov,Data center,,,,2007.0,,O2 Czech Republic a.s.,50.02522,14.503452,osm_dc
+175277,CE Colo,Data center,,,,2005.0,,CE Colo Czech s.r.o.,50.06015,14.48295,osm_dc
+175779,DC Brno - FASTER CZ,Data center,,,,2013.0,,O2 Czech Republic a.s.,49.216294,16.659541,osm_dc
+183054,Datové centrum Kokura,Data center,,,,2015.0,,,50.117263,14.592898,osm_dc
+183480,Datové centrum DC7,Data center,,,,2018.0,,T-Mobile,50.064777,14.528217,osm_dc
+183809,WEDOS DC2 Podskalí,Data center,,,,,,Wedos,49.053361,14.443378,osm_dc
+184726,Datové centrum Nagoja,Data center,,,,2023.0,,Seznam.cz,50.268185,14.853876,osm_dc

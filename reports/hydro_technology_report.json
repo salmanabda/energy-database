@@ -1,0 +1,95 @@
+{
+ "tech": "hydro",
+ "title": "Hydropower and pumped storage: capacity and pipeline",
+ "name": "Hydro and pumped storage",
+ "color": "#22b8cf",
+ "scope": "Conventional hydropower and pumped storage. Pumped storage is the largest form of grid storage today; the report follows its capacity and the construction pipeline.",
+ "generated": "2026-12-05",
+ "headlines": [
+  "Installed hydropower, including pumped storage, reached 1,469 GW in 2025.",
+  "Pumped storage stands at 201 GW, with 243 GW under construction.",
+  "Israel's pumped storage capacity is 644 MW."
+ ],
+ "facts": [
+  {
+   "key": "additions_gw",
+   "label": "Hydropower commissioned",
+   "value": 28.0,
+   "unit": "GW",
+   "year": 2025,
+   "source": "IHA World Hydropower Outlook 2026",
+   "url": "https://www.hydropower.org/news/year-of-the-water-battery-global-pumped-storage-capacity-surpasses-200-gw",
+   "quote": "A total of 28 GW of hydropower capacity was commissioned in 2025",
+   "note": "",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "cumulative_gw",
+   "label": "Installed hydropower incl. pumped storage",
+   "value": 1469.0,
+   "unit": "GW",
+   "year": 2025,
+   "source": "IHA World Hydropower Outlook 2026 via POWER",
+   "url": "https://www.powermag.com/pumped-storage-additions-lead-global-hydropower-growth/",
+   "quote": "global installed hydropower capacity reached 1,469 GW in 2025",
+   "note": "",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "israel_psh_mw",
+   "label": "Israel pumped storage capacity",
+   "value": 644.0,
+   "unit": "MW",
+   "year": 2025,
+   "source": "IHA via Energy Global",
+   "url": "https://www.energyglobal.com/other-renewables/24062026/india-targets-100-gw-pumped-storage-boom-in-major-clean-energy-push/amp/",
+   "quote": "increasing the country’s total pumped storage capacity to 644 MW",
+   "note": "After the 344 MW Kokhav Hayarden plant",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "psh_additions_gw",
+   "label": "Pumped storage commissioned",
+   "value": 11.7,
+   "unit": "GW",
+   "year": 2025,
+   "source": "IHA World Hydropower Outlook 2026",
+   "url": "https://www.hydropower.org/publications/2026-world-hydropower-outlook",
+   "quote": "including a record 11.7 GW of pumped storage",
+   "note": "",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "psh_construction_gw",
+   "label": "Pumped storage under construction",
+   "value": 243.0,
+   "unit": "GW",
+   "year": 2025,
+   "source": "IHA World Hydropower Outlook 2026",
+   "url": "https://www.hydropower.org/publications/2026-world-hydropower-outlook",
+   "quote": "A further 243 GW of pumped storage is already under construction",
+   "note": "",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "psh_cumulative_gw",
+   "label": "Pumped storage capacity",
+   "value": 201.0,
+   "unit": "GW",
+   "year": 2025,
+   "source": "IHA via Water Power Magazine",
+   "url": "https://www.waterpowermagazine.com/?p=31998",
+   "quote": "Pumped storage capacity now stands at 201GW globally",
+   "note": "",
+   "basis": "seed",
+   "added": ""
+  }
+ ],
+ "series": {},
+ "agent_added": []
+}

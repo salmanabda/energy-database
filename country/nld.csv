@@ -1,0 +1,663 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11964,Zonnepark Ameland,Solar PV,6.0,"MW, basis not stated",,,,BV Zonnepark Ameland,53.450342,5.674375,"gppd, osm"
+11965,Zonnepark Andijk,Solar PV,15.0,"MW, basis not stated",,,,Chint Solar Astronergy,52.737272,5.228483,"gppd, osm"
+11966,Zonnepark Budel,Solar PV,43.8,MWdc,,,,,51.239447,5.613076,"gppd, osm"
+11967,SunPort Delfzijl,Solar PV,30.0,"MW, basis not stated",,,,WIRSOL,53.299451,6.959787,"gppd, osm"
+11968,Groene Hoek,Solar PV,15.0,"MW, basis not stated",,,,,52.3,4.716,gppd
+11969,Zonnepark Louisegroeve,Solar PV,3.4,MWdc,,,,,50.989033,5.800251,"gppd, osm"
+11970,Zonnepark Shell Moerdijk,Solar PV,27.0,MWdc,,,,,51.686887,4.547551,"gppd, osm"
+11971,Zonnepark Rilland,Solar PV,11.75,"MW, basis not stated",,,,Unisun Energy,51.415344,4.240393,"gppd, osm"
+11972,Zonnepark Roodehaan I,Solar PV,11.4,"MW, basis not stated",,2019.0,,,53.198417,6.639186,"gppd, osm"
+11973,Vlissingen – Scaldia,Solar PV,54.5,"MW, basis not stated",,,,Solarfields,51.465118,3.712134,"gppd, osm"
+11974,Sint Eustatius,Solar PV,4.1,"MW, basis not stated",,,,,17.505,-62.98,gppd
+11975,Zonnepark Veendam,Solar PV,16.0,MWdc,,,,,53.088889,6.875751,"gppd, osm"
+11976,Zonnepark Zierikzee,Solar PV,14.1,"MW, basis not stated",,2018.0,,Encavis AG,51.639081,3.916383,"gppd, osm"
+24405,,Solar PV,1.89,MWdc,,2016.0,,Statia Utility Company N.V.,17.497124,-62.973258,osm
+72928,Zonneweide Technopark,Solar PV,2.3,"MW, basis not stated",,,,Lightsource bp,51.357791,3.556501,osm
+72930,Zonnepark Deltahoek,Solar PV,1.7,MWdc,,,,,51.389598,3.57447,osm
+72932,,Solar PV,2.0,"MW, basis not stated",,,,Evides,51.294658,3.749249,osm
+72933,Zonnepark Mosselbanken Terneuzen,Solar PV,60.0,MWdc,,,,,51.344382,3.737198,osm
+72934,Zonnepark Koudekerke,Solar PV,3.6,"MW, basis not stated",,2020.0,,Zonnepark Koudekerke B.V.,51.493437,3.550518,osm
+72936,Zonnepark Middelburg,Solar PV,14.0,"MW, basis not stated",,2018.0,,GroenLeven,51.47816,3.621408,osm
+72937,Zonnepark Zeeland Refinery,Solar PV,11.0,"MW, basis not stated",,,,,51.451033,3.732262,osm
+72938,Zonnepark Sas van Gent,Solar PV,19.0,"MW, basis not stated",,,,Vattenfall,51.24488,3.803354,osm
+72939,Zonnepark Bontepolder,Solar PV,17.2,MWdc,,,,,51.287202,3.821572,osm
+72942,Zonnepark Vlaamseweg,Solar PV,2.5,"MW, basis not stated",,,,Dutch Green Energy,51.497973,3.778224,osm
+72943,Zonnepark Goes,Solar PV,3.5,"MW, basis not stated",,,,,51.488283,3.859554,osm
+72950,Zonnepark Tholen,Solar PV,17.0,MWdc,,2020.0,,Eneco,51.515901,4.18626,osm
+72961,Zonnepark Kreekrakpolder,Solar PV,22.0,MWdc,,,,,51.424003,4.239696,osm
+72962,Zonnepark Van der Duijnspolder,Solar PV,22.0,MWdc,,,,ZonXP,51.412417,4.267487,osm
+72964,Zonnepark Zuidgeest,Solar PV,6.3,MWdc,,,,,51.462833,4.318603,osm
+72967,Zonnepark Dassenberg,Solar PV,9.3,MWdc,,,,,51.557346,4.296427,osm
+72971,Zonnepark Roosendaalsche Vliet,Solar PV,7.16,MWdc,,,,,51.562488,4.453343,osm
+72978,ZonneWIJde,Solar PV,1.78,MWdc,,,,Breda DuurSaam,51.598539,4.746386,osm
+72981,Zonnepark Bavelse Berg,Solar PV,37.0,MWdc,,,,,51.584974,4.840073,osm
+72982,Zonnepark Dorst,Solar PV,12.7,"MW, basis not stated",,,,,51.586551,4.844634,osm
+72983,,Solar PV,3.4,"MW, basis not stated",,2018.0,,"Tesla, Inc.",51.606185,4.993578,osm
+73053,Zonnepark Belvédère,Solar PV,12.0,"MW, basis not stated",,,,,50.871543,5.676579,osm
+73082,Zonneweide Hoeve de Ruif,Solar PV,5.0,MWdc,,,,,51.127687,5.869869,osm
+73092,Zonnepark Dreefstraat,Solar PV,1.25,MWdc,,,,,51.387588,5.436368,osm
+73093,Zonnepark Goirle,Solar PV,14.5,MWdc,,,,Vattenfall,51.489599,5.05737,osm
+73095,Energiefabriek Kempenbaan,Solar PV,1.5,MWdc,,,,,51.541497,5.109949,osm
+73102,Zonneweide Haghorst,Solar PV,30.0,MWdc,,,,,51.510317,5.221432,osm
+73107,Zonnepark Welschap,Solar PV,3.0,MWdc,,,,,51.447407,5.395707,osm
+73109,Zonneveld Best,Solar PV,5.759,MWdc,,,,,51.492964,5.426022,osm
+73110,Zonnepark Driehoekweg,Solar PV,2.0,MWdc,,,,,51.526242,5.367137,osm
+73113,Zonneweide Bocholterweg,Solar PV,3.5,MWdc,,,,,51.207428,5.656786,osm
+73116,Zonnepark Altweerterheide,Solar PV,1.4,MWdc,,,,,51.220949,5.687098,osm
+73118,Zonnepark 't Boonder,Solar PV,2.8,"MW, basis not stated",,,,,51.195027,5.730761,osm
+73119,Zonnepark Leveroysedijk,Solar PV,5.5,MWdc,,,,,51.246492,5.762291,osm
+73122,Zonnepark Heikantstraat,Solar PV,2.8,"MW, basis not stated",,,,Zonneparken Someren,51.376442,5.69103,osm
+73123,Zonnepark Het Kruis,Solar PV,13.4,MWdc,,,,,51.295558,5.819481,osm
+73124,Zonnepark Heusden,Solar PV,2.025,MWdc,,,,,51.383037,5.771333,osm
+73127,Zonnepark Nijnselseweg,Solar PV,7.2,"MW, basis not stated",,,,zonnepanelendelen,51.556225,5.474656,osm
+73128,Zonnepark Rooijseweg,Solar PV,8.9,"MW, basis not stated",,,,,51.555935,5.538948,osm
+73129,Zonnepark Pater Eustachiuslaan,Solar PV,7.2,MWdc,,,,,51.52656,5.65524,osm
+73130,Zonneweide Snelle Loop,Solar PV,25.0,"MW, basis not stated",,,,Lightsource BP,51.566673,5.650006,osm
+73131,Zonnepark Lungendonk,Solar PV,4.5,MWdc,,,,Zonneparken Someren,51.446457,5.673351,osm
+73133,Zonnepark Lungendonk,Solar PV,12.0,"MW, basis not stated",,,,TPSolar,51.452079,5.670496,osm
+73134,Zonnepark De Vlaas,Solar PV,4.9,"MW, basis not stated",,,,,51.448574,5.791314,osm
+73136,Zonnepark Nieuweweg,Solar PV,6.0,MWdc,,,,,51.597793,5.840624,osm
+73137,Zonnepark Bocholtz,Solar PV,1.656,"MW, basis not stated",,,,Enovos,50.820572,6.018131,osm
+73138,Zonnepark Kerkrade,Solar PV,14.8,"MW, basis not stated",,2021.0,,RWE,50.845184,6.014849,osm
+73140,Zonnepark Kerkrade,Solar PV,14.8,"MW, basis not stated",,2021.0,,RWE,50.847503,6.013764,osm
+73142,Zonnepark Vandemoortele,Solar PV,2.3,MWdc,,,,,50.957549,5.977996,osm
+73143,Zonnepark Schinveld,Solar PV,1.6,MWdc,,,,,50.973077,5.972444,osm
+73153,Zonnepark Montfort,Solar PV,16.0,"MW, basis not stated",,,,,51.14206,5.94017,osm
+73155,Zonnepark Solvay,Solar PV,7.7,"MW, basis not stated",,,,,51.167413,5.956982,osm
+73181,Zonnepark Nunhem,Solar PV,2.55,MWdc,,,,,51.238978,5.962918,osm
+73184,Zonnepark Drakenrijk,Solar PV,7.0,MWdc,,,,,51.269529,6.08172,osm
+73186,Zonnepark Beekweg,Solar PV,2.0,"MW, basis not stated",,,,,51.272435,6.091357,osm
+73194,Zonnepark Vinkenpeelweg,Solar PV,28.0,"MW, basis not stated",,,,,51.422189,6.100082,osm
+73214,Zonnepark Melissant,Solar PV,10.0,MWdc,,,,,51.773147,4.036251,osm
+73215,Energiepark Haringvliet Zuid,Solar PV,38.0,"MW, basis not stated",,,,Vattenfall,51.754703,4.199474,osm
+73220,Zonnepark Tinte,Solar PV,10.9,MWdc,,,,,51.900418,4.139835,osm
+73227,Aan de Dintel,Solar PV,15.0,MWdc,,,,,51.637544,4.401232,osm
+73228,Zonnepark Ooltgensplaat,Solar PV,40.0,"MW, basis not stated",,,,,51.693233,4.343011,osm
+73230,Zonnepark SNB,Solar PV,2.4,MWdc,,,,,51.689067,4.576312,osm
+73232,Cosun Solar Park Puttershoek,Solar PV,20.6,MWdc,,2020.0,,KiesZon,51.809715,4.55139,osm
+73238,Zonnepark Rhoon,Solar PV,4.5,MWdc,,,,,51.865082,4.447718,osm
+73242,Zonnepark De Punt,Solar PV,2.9,MWdc,,,,,51.865563,4.532075,osm
+73243,Floating Solar Project Kralingen,Solar PV,1.628,MWdc,,,,Evides,51.90598,4.532179,osm
+73246,Zonnepark Schiebroek,Solar PV,2.25,MWdc,,,,,51.966752,4.460571,osm
+73255,Zonnepark Transberg,Solar PV,7.5,"MW, basis not stated",,2018.0,,Drechtsteden Energie,51.745086,4.635152,osm
+73256,Zonnepark Wieldrechtse Zeedijk,Solar PV,7.2,MWdc,,,,,51.767399,4.649902,osm
+73257,Zonnepark Amstelwijck,Solar PV,4.6,"MW, basis not stated",,2020.0,,"gemeente Dordrecht, afval -en energiebedrijf HVC en de Energie Coöperatie Dordrecht (ECD)",51.770484,4.651887,osm
+73259,Drijvend Zonnepark Amer,Solar PV,6.1,MWdc,,,,GroenLeven,51.709222,4.838188,osm
+73262,Zonnepark Tichelrijt 3,Solar PV,12.0,MWdc,,,,,51.612604,4.944547,osm
+73266,Zonnepark Nieuwendijk,Solar PV,1.3,MWdc,,,,,51.764388,4.9264,osm
+73267,Zonnepark Crayestein,Solar PV,3.5,MWdc,,,,ECD,51.818651,4.739391,osm
+73269,Zonnepark Zuidplas,Solar PV,13.0,MWdc,,,,,52.009111,4.624856,osm
+73274,Zonnepark 't Oor,Solar PV,1.3,"MW, basis not stated",,,,Energie van Hollandsche bodem,52.082476,4.350271,osm
+73276,,Solar PV,1.2,"MW, basis not stated",,,,Prologic,52.034738,4.529078,osm
+73280,Zonnepark Leeuwenhorster Hoek,Solar PV,2.0,MWdc,,,,,52.245608,4.473743,osm
+73281,,Solar PV,1.4,"MW, basis not stated",,,,Pure Energie,52.091759,4.623922,osm
+73282,Zonnevijver Boskoop,Solar PV,3.4,MWdc,,,,,52.096513,4.668455,osm
+73287,PWN Hoofddorp Floating Solar Project,Solar PV,2.7,MWdc,,,,,52.327751,4.661218,osm
+73296,Zonnepark Diemen,Solar PV,1.36,MWdc,,,,,52.339424,5.023496,osm
+73304,Zonnepark Boekelermeer,Solar PV,2.38,MWdc,,,,,52.597814,4.754354,osm
+73307,Solar Campus Purmerend,Solar PV,5.6,"MW, basis not stated",,,,Ecorus,52.523711,5.004926,osm
+73315,Zonnepark Warmenhuizen,Solar PV,3.0,MWdc,,,,,52.714891,4.771443,osm
+73316,Zonnepark De Dijken,Solar PV,16.0,"MW, basis not stated",,,,,52.726857,4.775061,osm
+73319,Zonnepark Burgervlotbrug,Solar PV,5.0,MWdc,,,,,52.766999,4.692689,osm
+73322,Zonnepark Kolksluis Solar,Solar PV,3.34,MWdc,,,,,52.846594,4.751985,osm
+73323,Zonnepark De Vaandel,Solar PV,9.36,MWdc,,,,Ecorus,52.688819,4.844401,osm
+73330,Zonnepark Heldair II,Solar PV,25.6,MWdc,,,,,52.916615,4.779321,osm
+73331,Zonnepark Kooypunt,Solar PV,12.5,MWdc,,,,Vattenfall,52.907371,4.783361,osm
+73332,Zonnepark Heldair I,Solar PV,8.5,MWdc,,,,Klimaatfonds Nederland,52.916797,4.790053,osm
+73333,Zonnepark Jutterszon,Solar PV,3.1,MWdc,,,,,52.930765,4.749886,osm
+73334,Zonnepark De Dogger,Solar PV,7.45,MWdc,,,,,52.934766,4.749784,osm
+73343,Zonnepark Vlieland,Solar PV,1.0,MWdc,,,,,53.25431,4.943467,osm
+73344,Zonnepark op Vloeivelden,Solar PV,10.0,MWdc,,,,ECLoZ,51.621334,5.059464,osm
+73346,Zonnepark LangstraatZon Waalwijk,Solar PV,5.86,MWdc,,,,,51.708814,5.076397,osm
+73347,Zonnepark Landpark Assisië,Solar PV,1.7,MWdc,,,,,51.618267,5.188678,osm
+73350,Zonnepark Hooibroeken,Solar PV,33.0,MWdc,,2025.0,,Energiek Heusden;Sunvest,51.721414,5.125031,osm
+73353,Zonneveld Starberry,Solar PV,2.6,MWdc,,,,Starberry,51.803939,5.177793,osm
+73354,Zonnepark Graafsebaan,Solar PV,10.5,MWdc,,,,,51.708608,5.416185,osm
+73357,Zonnepark Zaltbommel,Solar PV,2.5,MWdc,,,,,51.799094,5.280961,osm
+73358,Zonnepark Ketelsteeg,Solar PV,1.7,MWdc,,,,Energie van Hollandsche bodem,51.816175,5.276691,osm
+73364,Zonnepark 't Goy,Solar PV,14.4,MWdc,,2020.0,,,51.999834,5.21443,osm
+73365,Zonnepark Schalkwijk,Solar PV,17.5,MWdc,,,,,51.991771,5.216497,osm
+73368,Zonnepark Avri,Solar PV,9.3,MWdc,,2018.0,,Avri Solar B.V.,51.866977,5.327073,osm
+73371,Zonnepark Wijkerbroek Oost,Solar PV,11.09,MWdc,,,,,51.966537,5.311821,osm
+73372,Zonnepark Cothen,Solar PV,13.9,"MW, basis not stated",,,,,51.991476,5.305578,osm
+73381,Zonnepark Hoogveld Zuid,Solar PV,12.0,MWdc,,2018.0,,TPSolar,51.649926,5.670376,osm
+73382,Zonnepark Wilbertoord,Solar PV,11.0,MWdc,,,,,51.641078,5.758027,osm
+73383,Solargaard Vianen,Solar PV,12.5,MWdc,,,,,51.710333,5.862201,osm
+73384,Zonnepark West,Solar PV,3.85,MWdc,,,,,51.872662,5.500119,osm
+73385,Zonnepark Spoorstraat,Solar PV,12.8,MWdc,,,,Solar Park Echteld B.V.,51.909682,5.482189,osm
+73386,Zonnepark Oost,Solar PV,3.85,MWdc,,,,,51.872264,5.51596,osm
+73388,Zonneweide Larendeel,Solar PV,37.0,"MW, basis not stated",,,,,51.870567,5.626781,osm
+73390,Drijvend Zonnepark Lingepolder,Solar PV,6.5,MWdc,,,,,51.923424,5.476679,osm
+73396,Zonnepark Kampbroek,Solar PV,14.0,MWdc,,,,,51.840715,5.688834,osm
+73397,Zonnepark Ficarystraat,Solar PV,12.5,MWdc,,,,TPSolar,51.846591,5.713305,osm
+73398,Zonnepark Schoenaker,Solar PV,12.0,MWdc,,,,TPSolar,51.842054,5.736015,osm
+73399,Zonnepark Het Broek,Solar PV,15.2,"MW, basis not stated",,,,,51.839153,5.758275,osm
+73400,Zonnepark Lage Woerd,Solar PV,6.0,MWdc,,,,,51.858771,5.737797,osm
+73401,Zonnepark A73 Beuningen,Solar PV,12.0,MWdc,,,,ZonXP,51.848711,5.750619,osm
+73402,Zonnepark De Uivermeertjes,Solar PV,29.8,MWdc,,,,GroenLeven,51.876842,5.669533,osm
+73403,Zonnepark Hemmen,Solar PV,45.0,MWdc,,,,,51.92019,5.683491,osm
+73404,Zonnepark Zandwinning Geertjesgolf,Solar PV,4.2,MWdc,,,,,51.881785,5.680117,osm
+73410,Solarpark Galecop,Solar PV,2.1,"MW, basis not stated",,,,,52.060513,5.079137,osm
+73413,Vlowijker Zonneweide,Solar PV,24.7,MWdc,,,,,52.03505,5.223872,osm
+73414,Zonnepark Werkhoven,Solar PV,24.7,MWdc,,,,,52.031773,5.228835,osm
+73421,Zonnepark Maatweg,Solar PV,10.0,"MW, basis not stated",,,,,52.172238,5.365808,osm
+73422,Zonnepark Hoevelakensebeek,Solar PV,13.8,MWdc,,,,,52.166127,5.440594,osm
+73425,Zonnepark Zuyderzon,Solar PV,34.0,MWdc,,,,,52.420193,5.242896,osm
+73427,Zonnepark A27 Almere,Solar PV,27.0,MWdc,,,,,52.326337,5.350389,osm
+73428,Zonnepark De Hoge Vaart,Solar PV,22.2,MWdc,,,,,52.333424,5.424232,osm
+73432,Zonnepark Groene Kadeweg,Solar PV,4.0,MWdc,,,,,52.415753,5.252722,osm
+73434,Zonnecentrale Meikade,Solar PV,2.0,MWdc,,,,,52.046981,5.609129,osm
+73435,Zonnepark Schampsteeg,Solar PV,2.5,MWdc,,,,,52.059969,5.611851,osm
+73440,Zonnepark Branderwal,Solar PV,27.0,"MW, basis not stated",,,,Energeion,52.148278,5.648834,osm
+73445,Zonnepark Schaapsdijk,Solar PV,7.5,MWdc,,,,,52.308769,5.568796,osm
+73447,Zonnepark Bloesemlaan,Solar PV,8.5,MWdc,,,,TPSolar,52.353392,5.479911,osm
+73448,Zonnepark Het Zonnewoud Zeewolde,Solar PV,10.0,MWdc,,,,,52.343633,5.503013,osm
+73453,Zonnepark Dorhout Mees,Solar PV,134.5,"MW, basis not stated",,,,,52.414128,5.682848,osm
+73454,Solar carport Biddinghuizen,Solar PV,35.0,"MW, basis not stated",,,,,52.435576,5.770664,osm
+73457,Zonnepark Gennep,Solar PV,14.0,"MW, basis not stated",,,,Kronos Solar Projects GmbH,51.66836,6.008888,osm
+73463,Zonnepark Lingewal,Solar PV,13.0,MWdc,,2020.0,,Kronos Solar Projects GmbH,51.913795,5.900536,osm
+73464,Zonnepark Bergerden,Solar PV,1.845,MWdc,,,,Lingewaard Energie,51.926214,5.902541,osm
+73466,Zonnepark Koningspleij,Solar PV,13.3,MWdc,,,,,51.962318,5.943445,osm
+73479,Zonnepark De Zonnewilg,Solar PV,16.3,MWdc,,,,,51.863326,6.328972,osm
+73481,Netterden zonnepark,Solar PV,1.2,MWdc,,,,,51.877374,6.338131,osm
+73482,Solarpark Azewijn,Solar PV,1.8,"MW, basis not stated",,2012.0,,Pfixx Solar,51.890224,6.325698,osm
+73485,Zonnepark Rafelder,Solar PV,10.2,MWdc,,,,,51.906755,6.321874,osm
+73486,Zonnepark De Rietstap,Solar PV,2.18,MWdc,,,,,51.860269,6.473819,osm
+73494,Zonnepark Lievelde,Solar PV,11.0,MWdc,,,,,52.001957,6.575485,osm
+73495,Zonnepark Woudhuizermark,Solar PV,12.0,MWdc,,,,,52.203892,6.023206,osm
+73497,Zonnepark Broekstraat,Solar PV,21.0,MWdc,,,,,52.188621,6.0584,osm
+73499,Zonnepark Elzenbos,Solar PV,2.5,MWdc,,,,,52.100159,6.165726,osm
+73501,Zonneakker Revelhorst,Solar PV,8.0,MWdc,,,,,52.12128,6.230389,osm
+73504,Zonnepark Fort de Pol,Solar PV,5.0,MWdc,,,,,52.163354,6.19487,osm
+73505,Zonnepark Afleidingskanaal,Solar PV,11.0,MWdc,,,,,52.148772,6.262279,osm
+73506,Zonnepark Wenumseveld,Solar PV,16.0,"MW, basis not stated",,,,,52.25012,5.976311,osm
+73507,Zonnepark Emst,Solar PV,1.7,"MW, basis not stated",,,,,52.319141,5.955614,osm
+73508,Zonnepark Apeldoorn,Solar PV,3.8,"MW, basis not stated",,,,,52.241895,6.008802,osm
+73517,Zonneweide Overkamp,Solar PV,2.6,MWdc,,,,,52.329472,6.115816,osm
+73518,Zonnepark de Bathmense Landen,Solar PV,18.0,"MW, basis not stated",,,,,52.253029,6.271842,osm
+73520,Zonnepark Heeten,Solar PV,2.2,MWdc,,,,,52.334869,6.288174,osm
+73521,Zonnepark Noordmanshoek,Solar PV,7.8,MWdc,,,,,52.396225,6.140711,osm
+73523,Zonnepark Torenallee,Solar PV,2.9,MWdc,,,,,52.386652,6.25691,osm
+73527,Zonnepark Berkelweide,Solar PV,9.7,MWdc,,,,TPSolar,52.164899,6.391142,osm
+73528,Zonnepark Rengersweg,Solar PV,7.0,MWdc,,,,,52.171318,6.396925,osm
+73529,Zonnepark Armhoede,Solar PV,8.9,MWdc,,,,TPSolar,52.172237,6.451034,osm
+73530,Zonnepark Lochem,Solar PV,17.0,MWdc,,,,,52.163932,6.456118,osm
+73531,Zonnepark Batendijk,Solar PV,9.3,MWdc,,,,,52.104304,6.539929,osm
+73532,Zonnepark Dievelman,Solar PV,15.0,MWdc,,,,,52.101435,6.543306,osm
+73533,Zonnepark Hekweg,Solar PV,1.5,MWdc,,,,,52.122171,6.540524,osm
+73534,Zonnepark Geesteren,Solar PV,12.9,MWdc,,,,,52.128417,6.545197,osm
+73536,Zonnepark Eimersweg,Solar PV,16.0,MWdc,,,,,52.06881,6.61948,osm
+73537,Zonnepark Boksveenweg,Solar PV,11.0,MWdc,,,,,52.059292,6.668258,osm
+73538,Zonnepark Munsterjansdijk,Solar PV,12.9,MWdc,,,,,52.12799,6.650614,osm
+73540,Zonnepark De Stegenhoek,Solar PV,8.0,MWdc,,,,,52.181833,6.660443,osm
+73541,Zonnepark N18 Eeltinkveld,Solar PV,7.3,MWdc,,,,,52.146944,6.68429,osm
+73545,Drijvend zonnepark Rekoplas,Solar PV,13.5,MWdc,,,,,52.424041,6.339919,osm
+73550,Zonnepark Markelo,Solar PV,6.5,MWdc,,,,,52.254869,6.531427,osm
+73551,Zonnepark Spechthorst/De Whee,Solar PV,9.0,"MW, basis not stated",,,,,52.248324,6.585058,osm
+73552,Zonnepark Entersestraat,Solar PV,2.0,"MW, basis not stated",,,,,52.249816,6.590629,osm
+73553,Zonnepark Enterveen,Solar PV,5.0,MWdc,,,,,52.27866,6.561247,osm
+73556,Zonnepark 't Rikkerink,Solar PV,12.5,MWdc,,,,,52.264066,6.638811,osm
+73559,Zonnepark de Groene Weuste,Solar PV,5.5,MWdc,,,,,52.377515,6.599733,osm
+73561,Zonnepark Daarle,Solar PV,4.59,MWdc,,,,,52.445801,6.533493,osm
+73567,Zonnepark Aadijk,Solar PV,40.0,MWdc,,,,,52.379344,6.641095,osm
+73569,Zonnepark Oosterweilanden,Solar PV,12.0,MWdc,,,,Zonnepark Oosterweilanden BV,52.410271,6.640485,osm
+73573,Zonnepark Kromme Leek,Solar PV,6.7,MWdc,,,,,52.699991,5.140976,osm
+73574,zonneweide Tripkouw,Solar PV,5.9,MWdc,,,,,52.722471,5.07927,osm
+73577,Zonnepark,Solar PV,1.0,MWdc,,,,Haakman Flowerbulbs,52.726398,5.146179,osm
+73582,Zonnepark Middenmeer,Solar PV,3.24,MWdc,,,,,52.771057,5.078874,osm
+73588,Zonnepark Meerkoetenweg Lelystad,Solar PV,57.0,MWdc,,,,,52.451495,5.48477,osm
+73589,,Solar PV,2.3,MWdc,,,,,52.47646,5.531179,osm
+73590,Zonnepark Runderweg,Solar PV,6.9,MWdc,,,,,52.52398,5.558651,osm
+73591,Zonnepark Edelhertweg,Solar PV,43.3,MWdc,,,,,52.537263,5.541788,osm
+73592,Zonnepark Flevokust,Solar PV,29.5,MWdc,,,,,52.559993,5.523329,osm
+73598,Zonnepark Lemsterhoek,Solar PV,30.0,MWdc,,,,,52.849434,5.663859,osm
+73599,Zonnepark Emmeloord,Solar PV,12.5,"MW, basis not stated",,,,Groen Leven,52.721868,5.785225,osm
+73617,Stroomtuin IJlst,Solar PV,2.6,"MW, basis not stated",,,,Stroomtuin BV,53.016283,5.625133,osm
+73619,Zonnepark De Ekers,Solar PV,14.3,MWdc,,,,,52.964919,5.836941,osm
+73620,Zonnepark Oudehaske I,Solar PV,7.0,MWdc,,,,,52.97039,5.872208,osm
+73621,Zonnepark Oppenhuizen,Solar PV,4.1,MWdc,,,,,53.01268,5.688544,osm
+73622,Zonnepark Royal Lankhorst Euronete,Solar PV,2.6,MWdc,,,,,53.02387,5.664375,osm
+73623,Zonnepark Vegelinsoord,Solar PV,5.0,MWdc,,,,,52.981471,5.869907,osm
+73625,Zonnepark Leppagreide,Solar PV,2.4,MWdc,,,,,53.059925,5.837661,osm
+73626,Zonnepark De Kie,Solar PV,10.15,"MW, basis not stated",,,,Solarfields,53.175758,5.51573,osm
+73629,Zonnepark Drachtsterweg,Solar PV,12.0,"MW, basis not stated",,2020.0,,Energeia,53.166254,5.822885,osm
+73633,Zonnepark de Zwette,Solar PV,17.0,"MW, basis not stated",,,,GroenLeven,53.204845,5.75629,osm
+73634,Zonnepark Westeinde,Solar PV,3.0,"MW, basis not stated",,2020.0,,Stichting Westeinde Energieneutraal,53.209224,5.757204,osm
+73637,Zonnepark Blitsaerd,Solar PV,4.8,"MW, basis not stated",,2020.0,,GroenLeven,53.219084,5.850227,osm
+73642,Zonnepark Sekdoornse plas,Solar PV,14.517,MWdc,,,,Blauwvinger Energie,52.484094,6.140896,osm
+73643,Zonnepark Bomhofsplas,Solar PV,27.3,MWdc,,,,Blauwvinger Energie,52.54504,6.15076,osm
+73647,Zonnepark Marknesse,Solar PV,23.3,MWdc,,,,CCE,52.674733,5.910993,osm
+73648,Zonnepark Boterberg,Solar PV,1.1,MWdc,,,,,52.822467,5.965668,osm
+73662,Zonnepark Hoogengraven,Solar PV,3.1,MWdc,,,,,52.54389,6.483122,osm
+73668,Zonnepark NPG Solar Dedemsvaart,Solar PV,2.58,MWdc,,,,,52.599835,6.496598,osm
+73670,Zonnepark Flierbelten,Solar PV,5.5,MWdc,,,,,52.456785,6.537879,osm
+73672,Zonnepark Kloosterhaar,Solar PV,16.0,MWdc,,,,,52.516047,6.69862,osm
+73673,Zonnepark Bovenveld,Solar PV,6.6,"MW, basis not stated",,,,,52.555967,6.527795,osm
+73675,Zonnepark Hardenberg,Solar PV,7.5,"MW, basis not stated",,,,Kronos Solar,52.560875,6.645559,osm
+73676,Zonnepark 't Zunneveld,Solar PV,15.1,MWdc,,,,LC Energy,52.579513,6.658421,osm
+73677,Zonnepark De Hulteweg,Solar PV,24.0,MWdc,,,,,52.636853,6.713271,osm
+73681,Zonnepark Fluitenberg,Solar PV,26.0,"MW, basis not stated",,,,,52.743554,6.459999,osm
+73682,Zonnepark Pesse,Solar PV,7.4,MWdc,,,,,52.75755,6.46628,osm
+73691,Zonnepark Pesse Zwarte Water,Solar PV,25.0,MWdc,,,,,52.779918,6.490238,osm
+73692,Zonnepark Beilen,Solar PV,15.76,MWdc,,,,,52.857614,6.483503,osm
+73694,Zonnepark Noordscheschut,Solar PV,3.0,"MW, basis not stated",,,,Solarfields,52.717186,6.543123,osm
+73695,Zonnepark Hollandscheveld,Solar PV,50.0,MWdc,,,,,52.711217,6.592056,osm
+73697,Zonnepark Kloosterman,Solar PV,2.0,"MW, basis not stated",,,,,52.748355,6.584856,osm
+73698,Zonnepark Coevorden,Solar PV,6.5,MWdc,,,,,52.657266,6.683025,osm
+73699,Zonnepark Wolvega ll,Solar PV,3.776,"MW, basis not stated",,,,Zonnepark Wolvega B.V.,52.88259,5.977967,osm
+73700,Zonnepark Oudehaske II,Solar PV,21.3,MWdc,,,,,52.968485,5.879058,osm
+73701,Zonnepark Heerenveen Zuid,Solar PV,14.0,MWdc,,,,,52.927446,5.946666,osm
+73702,Zonnewal A32 Heerenveen,Solar PV,1.5,MWdc,,,,,52.938373,5.956046,osm
+73703,Zonnepark Wolvega,Solar PV,5.0,MWdc,,,,,52.87953,5.984007,osm
+73704,Zonnepark Wolvega l,Solar PV,5.0,MWdc,,,,,52.883141,5.97985,osm
+73706,Zonnepark Omweg Energy Park,Solar PV,7.285,MWdc,,,,,52.974962,5.908041,osm
+73708,Energiepark Klaverblad Noordoost,Solar PV,30.5,MWdc,,,,,52.98223,5.938825,osm
+73710,Drijvend Zonnepark Nij Beets,Solar PV,13.6,MWdc,,,,,53.065819,6.034026,osm
+73711,Zonnepark Noordwolde,Solar PV,3.914,"MW, basis not stated",,,,Zonnepark Noordwolde B.V.,52.8927,6.150984,osm
+73712,Zonnepark Duistereweg,Solar PV,13.4,MWdc,,,,,52.989606,6.27159,osm
+73713,Zonnepark Donkerbroek,Solar PV,2.2,"MW, basis not stated",,,,GroenLeven,53.014972,6.245348,osm
+73715,Zonnepark WEN,Solar PV,1.0,MWdc,,,,Wijnjewoude Energie Neutraal,53.047978,6.197407,osm
+73717,Zonnepark de Griene Greide,Solar PV,7.0,"MW, basis not stated",,2017.0,,Enerzjy Koöperaasje Garyp,53.171495,5.993262,osm
+73721,Zonnepark Ureterp,Solar PV,4.3,"MW, basis not stated",,,,,53.099127,6.182736,osm
+73722,Zonnepark Lippe Gabriëlsplas,Solar PV,14.0,MWdc,,,,GroenLeven,53.115157,6.172974,osm
+73723,Zonnepark Marum,Solar PV,9.0,"MW, basis not stated",,,,,53.13768,6.279468,osm
+73724,Zonnepark Sinnegreide,Solar PV,11.7,"MW, basis not stated",,2018.0,,,53.259584,6.153001,osm
+73725,Zonnepark Jumaheerd,Solar PV,6.8,MWdc,,,,,53.282834,6.163817,osm
+73726,Zonnepark Appelscha,Solar PV,12.5,"MW, basis not stated",,,,,52.938554,6.356322,osm
+73727,Zonnepark Leemdijk,Solar PV,6.9,"MW, basis not stated",,,,,52.932373,6.417644,osm
+73729,Zonnepark Haulerwijk,Solar PV,8.2,"MW, basis not stated",,,,GroenLeven,53.06801,6.325726,osm
+73730,Zonnepark Oosterwolde,Solar PV,2.1,MWdc,,,,GroenLeven,53.034213,6.357842,osm
+73731,Zonnepark Zuidvelde,Solar PV,50.0,MWdc,,,,TPSolar,53.036374,6.487215,osm
+73732,Zonnepark TT Assen,Solar PV,5.64,"MW, basis not stated",,2016.0,,,52.965706,6.526087,osm
+73736,Zonnepark De Lichtkiem,Solar PV,4.0,"MW, basis not stated",,,,,53.007916,6.523345,osm
+73739,Zonnepark Oostindie,Solar PV,2.3,"MW, basis not stated",,,,Ecorus,53.13866,6.363843,osm
+73741,Zonnepark Leeksterveld fase 3,Solar PV,33.0,MWdc,,,,,53.182967,6.361503,osm
+73742,Zonnepark Halo,Solar PV,1.0,MWdc,,,,,53.089505,6.428799,osm
+73744,Zonnepark Leeksterveld fase 2,Solar PV,9.6,"MW, basis not stated",,,,Ecorus,53.186833,6.36401,osm
+73745,Zonnepark Vierverlaten,Solar PV,2.0,"MW, basis not stated",,,,Grunneger Power,53.215125,6.483719,osm
+73749,Zonnepark Tynaarlo,Solar PV,15.0,MWdc,,,,GroenLeven,53.088301,6.6331,osm
+73750,Zonneweide Glimmen,Solar PV,1.6,MWdc,,,,Energie Cooperatie Zonneweide Glimmen UA,53.131391,6.630573,osm
+73754,Zonnepark Woldjerspoor,Solar PV,14.0,"MW, basis not stated",,,,GroenLeven,53.194213,6.619272,osm
+73755,Polycultuur Zonnepark de Mikkelhorst,Solar PV,1.6,MWdc,,,,,53.181474,6.623562,osm
+73771,Zonnekwekerij Driezum,Solar PV,2.6,MWdc,,,,,53.297089,6.057712,osm
+74212,Zonnepark Winterswijk Masterveldweg,Solar PV,74.0,MWdc,,,,,52.012166,6.776301,osm
+74224,Zonnepark Boeldershoek-West,Solar PV,17.5,MWdc,,,,,52.234574,6.776684,osm
+74232,Zonnecarport IKEA Hengelo,Solar PV,1.8,MWdc,,,,,52.287864,6.767681,osm
+74304,Zonnepark Coevorderkanaal,Solar PV,13.0,MWdc,,,,,52.638503,6.722176,osm
+74307,Zonnepark Wachtum,Solar PV,5.1,MWdc,,,,,52.722048,6.729549,osm
+74308,Zonnepark Haarstdiek,Solar PV,11.0,"MW, basis not stated",,,,,52.764079,6.796126,osm
+74309,Zonnepark Emmen,Solar PV,12.0,"MW, basis not stated",,,,Shell,52.752915,6.943664,osm
+74310,Zonnepark De Lange Runde,Solar PV,14.2,"MW, basis not stated",,2017.0,,Statkraft,52.743666,7.032394,osm
+74312,Energiepark Pottendijk,Solar PV,50.0,MWdc,,,,,52.821469,6.977345,osm
+74316,Zonnepark Daalkampen,Solar PV,17.0,MWdc,,,,,52.915376,6.776892,osm
+74318,Zonnepark Buinerveen,Solar PV,45.0,"MW, basis not stated",,,,,52.940299,6.862628,osm
+74319,Zonnepark Exloërmond,Solar PV,19.9,MWdc,,,,,52.925115,6.913604,osm
+74320,Zonnepark Drouwenerzon,Solar PV,6.68,MWdc,,,,,52.967074,6.891429,osm
+74323,Zonnepark Gasselternijeveen,Solar PV,3.2,MWdc,,,,,52.991167,6.868386,osm
+74324,Zonnepark Noorderdiep,Solar PV,1.6,MWdc,,,,,53.016726,6.908978,osm
+74328,Zonnepark Veenweg I,Solar PV,26.7,MWdc,,,,,52.899792,7.128336,osm
+74329,Zonnepark Vlagtwedde,Solar PV,109.9,MWdc,,2020.0,,Powerfield,52.978744,7.077924,osm
+74330,Zonnepark Ter Apelkanaal,Solar PV,15.0,MWdc,,,,,52.921993,7.060708,osm
+74331,Zonnepark Sellingen,Solar PV,41.4,MWdc,,2021.0,,BayWa r.e.,52.94428,7.093564,osm
+74332,Zonnepark Buinerhorn,Solar PV,7.86,MWdc,,,,,52.974664,6.933903,osm
+74333,Zonnepark Stadskanaal,Solar PV,100.0,"MW, basis not stated",,,,,53.010697,6.94181,osm
+74334,Zonnepark Mercurius,Solar PV,4.4,"MW, basis not stated",,,,,52.973866,6.963777,osm
+74336,Zonnepark Bedrijventerrein Stadskanaal,Solar PV,13.9,"MW, basis not stated",,,,,52.982826,6.986731,osm
+74337,Zonnepark Vleddermond,Solar PV,20.1,MWdc,,,,,52.980714,6.989431,osm
+74338,Zonnepark Ommelanderwijk,Solar PV,7.2,MWdc,,,,,53.070432,6.931946,osm
+74339,Zonnepark Doorsneeweg,Solar PV,1.5,MWdc,,,,,53.070961,6.936142,osm
+74342,Zonnepark Molenwaard,Solar PV,34.0,"MW, basis not stated",,,,Solarfields / Engie,53.159419,6.731958,osm
+74348,Zonnepark Zuidbroek,Solar PV,54.0,MWdc,,,,,53.170386,6.843664,osm
+74349,Zonnepark Duurkenakker,Solar PV,64.0,"MW, basis not stated",,,,,53.142685,6.892423,osm
+74353,Zonnepark Aa Stroom,Solar PV,2.2,MWdc,,,,,53.102819,7.024178,osm
+74355,Zonnepark Kloosterlaan,Solar PV,11.7,MWdc,,,,,53.282796,6.974095,osm
+74359,Zonnepark Bellingwolde,Solar PV,74.0,MWdc,,,,,53.100342,7.196233,osm
+76689,Zonnepark Eemscentrale,Solar PV,3.75,"MW, basis not stated",,2020.0,,Engie,53.429244,6.875534,osm
+76690,Zonnepark Geefsweer,Solar PV,7.8,"MW, basis not stated",,,,,53.300128,6.926349,osm
+87543,Zonnepark EPZ,Solar PV,15.5,"MW, basis not stated",,2020.0,,EPZ,51.437207,3.715975,osm
+87544,Zonnepark Scaldia Verbrugge,Solar PV,17.0,"MW, basis not stated",,,,Scaldia Verbrugge,51.455131,3.725043,osm
+87545,Zonnepark Sas van Gent-Zuid,Solar PV,30.0,"MW, basis not stated",,,,Shell,51.220501,3.793158,osm
+87546,Zonnepark Koegorspolder Tractaatweg,Solar PV,40.0,MWdc,,,,,51.276109,3.870551,osm
+87547,Zonnepark Koegorspolder Sluiskil,Solar PV,31.1,MWdc,,,,,51.27293,3.866076,osm
+87548,Zonnepark Kamperweg,Solar PV,24.0,MWdc,,2022.0,,,51.467271,4.022417,osm
+87553,Zonnepark Kabeljauwbeek,Solar PV,51.8,MWdc,,,,Eneco,51.377923,4.289864,osm
+87554,Zonnepark Bathpolder,Solar PV,11.0,MWdc,,,,,51.43026,4.20959,osm
+87555,Zonnepark rwzi Bath,Solar PV,9.486,"MW, basis not stated",,2019.0,,,51.399422,4.251151,osm
+87556,Zonnepark Markiezaat,Solar PV,40.0,MWdc,,,,Shell,51.421103,4.27123,osm
+87557,Zonnepark Agger,Solar PV,15.0,MWdc,,,,LC-energy,51.420601,4.293926,osm
+87558,Zonnepark De Zonneweihoek,Solar PV,6.2,MWdc,,,,,51.522089,4.425213,osm
+87559,Zonnepark Evertkreekweg,Solar PV,34.5,"MW, basis not stated",,,,,51.564596,4.444064,osm
+87560,Zonnepark Oudenbosch,Solar PV,7.7,MWdc,,,,,51.580075,4.522703,osm
+87561,Zonnepark A58,Solar PV,3.0,"MW, basis not stated",,,,Vrijopnaam,51.559794,4.641165,osm
+87581,Zonnepark Kriekampen,Solar PV,28.0,"MW, basis not stated",,,,TPSolar,51.49544,5.346303,osm
+87582,Zonnepark Vooraard,Solar PV,1.6,MWdc,,,,,51.432096,5.378942,osm
+87583,Agri PV Zonnepark Van Hoof,Solar PV,8.7,MWdc,,,,,51.581357,5.425969,osm
+87584,Zonnewei De Raak,Solar PV,20.0,MWdc,,,,,51.319097,5.622853,osm
+87585,Zonnepark Kerkendijk,Solar PV,13.0,"MW, basis not stated",,,,Zonneparken Someren,51.344786,5.698939,osm
+87586,Zonnepark Diepenhoek,Solar PV,6.0,"MW, basis not stated",,,,,51.335521,5.719463,osm
+87588,Zonnepark Hazenwinkel,Solar PV,19.5,"MW, basis not stated",,,,,51.454902,5.588872,osm
+87589,Zonnepark Vossenberg,Solar PV,8.6,"MW, basis not stated",,,,TPSolar,51.555467,5.547436,osm
+87590,Zonnepark RWZI Aarle-Rixtel,Solar PV,4.1,"MW, basis not stated",,,,,51.507624,5.661733,osm
+87591,Zonneweide De Blauwe Poort,Solar PV,9.5,"MW, basis not stated",,,,,51.552967,5.631617,osm
+87592,Zonnepark Van Gog,Solar PV,1.0,"MW, basis not stated",,2026.0,,,51.601301,5.73354,osm
+87593,Zonnepark Abdissenbosch,Solar PV,12.0,MWdc,,,,,50.930976,6.028979,osm
+87595,Zonnepark Groensebos,Solar PV,13.2,MWdc,,,,,51.112789,5.92451,osm
+87596,Zonnepark Maria Hoop,Solar PV,24.5,MWdc,,,,,51.109902,5.98566,osm
+87603,Zonnepark De Baendj,Solar PV,5.0,MWdc,,,,,51.273683,6.093618,osm
+87604,Zonnepark Tegelen,Solar PV,4.5,MWdc,,,,,51.343288,6.154019,osm
+87606,Zonnepark Boxmeer,Solar PV,55.0,MWdc,,2024.0,,Powerfield,51.596813,5.969905,osm
+87609,Zonnepark Oudenhoorn,Solar PV,25.0,MWdc,,,,,51.8284,4.17677,osm
+87614,Drijvend zonnepark Berenplaat,Solar PV,4.88,MWdc,,,,,51.834687,4.41255,osm
+87615,Zonnepark Rotterdam The Hague Airport,Solar PV,14.0,MWdc,,,,,51.959049,4.441071,osm
+87620,Zonnepark Alphen aan den Rijn - N11,Solar PV,7.2,"MW, basis not stated",,,,,52.126638,4.618019,osm
+87621,Zonnepark Groene Hoek,Solar PV,33.0,"MW, basis not stated",,,,SolarEnergyWorks/SADC,52.300836,4.716955,osm
+87624,Zonnepark WinterZon,Solar PV,15.0,MWdc,,,,,52.543434,4.713521,osm
+87626,Zonnepark Zwanendal,Solar PV,5.8,MWdc,,,,,52.784041,4.685208,osm
+87627,Zonnepark Groetpolder,Solar PV,20.3,MWdc,,,,,52.776954,4.928335,osm
+87628,Zonnepark Wijkerbroek West,Solar PV,9.28,MWdc,,,,,51.969741,5.300596,osm
+87629,Zonnepark Wijkerbroek,Solar PV,18.0,MWdc,,,,,51.969545,5.303749,osm
+87631,Zonnepark De Mun,Solar PV,8.0,MWdc,,,,,51.742511,5.558599,osm
+87633,Zonnepark Zevent,Solar PV,37.0,"MW, basis not stated",,,,,51.864839,5.567827,osm
+87634,Zonnepark Medel,Solar PV,13.6,MWdc,,,,,51.917019,5.483935,osm
+87635,Zonnepark Overbetuwe,Solar PV,86.0,MWdc,,,,,51.90287,5.81395,osm
+87636,Agri-PV Zonnepark A73,Solar PV,12.0,MWdc,,,,,51.833628,5.77006,osm
+87638,Zonnepark de Grift,Solar PV,5.04,"MW, basis not stated",,,,,51.891028,5.85175,osm
+87641,Zonnepark Braambergen,Solar PV,14.0,MWdc,,,,,52.335068,5.282487,osm
+87642,Zonnepark Harderwold,Solar PV,35.0,MWdc,,,,,52.376408,5.602666,osm
+87644,Zonnepark Flevo Nice,Solar PV,44.0,MWdc,,,,,52.423893,5.691273,osm
+87645,Zonnepark A73-Sambeeksedijk,Solar PV,30.0,MWdc,,,,,51.631166,5.922955,osm
+87646,Zonnepark Wehl,Solar PV,13.0,MWdc,,,,,51.973648,6.223164,osm
+87647,Zonnepark Keppelseweg,Solar PV,8.0,MWdc,,,,,51.982787,6.262136,osm
+87648,Zonnepark Haverbos,Solar PV,19.0,MWdc,,,,,51.924925,6.392294,osm
+87650,Zonnepark Eerbeek,Solar PV,6.1,MWdc,,,,,52.097762,6.076332,osm
+87651,Zonnepark Oude Zutphenseweg,Solar PV,29.0,MWdc,,,,,52.11752,6.078621,osm
+87652,Zonnepark Brinkenweg,Solar PV,2.5,MWdc,,,,,52.192417,6.029931,osm
+87653,Zonnepark IJsseldijk A1,Solar PV,4.0,MWdc,,,,,52.192535,6.043106,osm
+87654,Zonnepark Oude Zutphenseweg,Solar PV,13.0,MWdc,,,,Kronos Solar Projects GmbH,52.195045,6.079054,osm
+87655,Zonnepark de Baakermat,Solar PV,2.3,MWdc,,,,,52.073892,6.221496,osm
+87656,Zonnepark Voorst,Solar PV,45.0,MWdc,,,,,52.223635,6.135172,osm
+87657,Zonneweide Beemte-Broekland,Solar PV,29.8,MWdc,,,,,52.273888,6.019965,osm
+87663,Zonnepark Waterlanden,Solar PV,10.4,MWdc,,,,,52.243842,6.605472,osm
+87664,Zonnepark Elhorst-Vloedbelt,Solar PV,14.0,MWdc,,,,,52.326968,6.703825,osm
+87665,Zonnepark Aaboer,Solar PV,50.0,MWdc,,,,,52.385662,6.658927,osm
+87667,Zonnepark Lacustris,Solar PV,2.6,MWdc,,,,,52.774076,5.057649,osm
+87668,Zonnepark Wisentweg,Solar PV,38.0,MWdc,,,,,52.522902,5.582016,osm
+87669,Zonnepark IJsselmeerdijk,Solar PV,9.5,MWdc,,,,,52.566592,5.52053,osm
+87670,Zonnepark Noordoostpolder,Solar PV,96.0,MWdc,,,,AMPYR Solar Europe,52.796874,5.631992,osm
+87682,Zonnepark Hattemerbroek,Solar PV,16.0,MWdc,,,,,52.487637,6.013495,osm
+87685,Zonnepark Kampen,Solar PV,21.0,MWdc,,,,,52.584071,5.975636,osm
+87686,Zonnepark Weekhorst,Solar PV,18.8,MWdc,,,,,52.459607,6.122706,osm
+87688,Zonnepark Hessenpoort,Solar PV,7.4,MWdc,,,,,52.532934,6.182287,osm
+87689,Zonnepark Kanaaldijk-Zuid Heino,Solar PV,14.0,MWdc,,,,,52.460547,6.259472,osm
+87691,Sunspace,Solar PV,46.0,MWdc,,2024.0,,HVC,52.681145,5.93357,osm
+87694,Zonnepark De Ronde Blesse,Solar PV,30.0,MWdc,,,,,52.833982,6.064122,osm
+87695,Zonnepark Wanneperveen,Solar PV,28.0,"MW, basis not stated",,,,,52.693428,6.150078,osm
+87696,Zonnepark Heemserpoort,Solar PV,15.3,MWdc,,,,,52.579106,6.582476,osm
+87698,Zonnepark Oosterveld,Solar PV,30.0,"MW, basis not stated",,,,,52.697013,6.455434,osm
+87699,Zonnepark Gijsselterweg Fluitenberg,Solar PV,25.0,MWdc,,,,,52.747747,6.435077,osm
+87700,Zonnepark Pesse,Solar PV,32.6,MWdc,,,,,52.781152,6.480486,osm
+87701,Zonnepark Attero Wijster,Solar PV,31.0,MWdc,,,,,52.790008,6.518558,osm
+87705,Zonnepark Centrale Burgum,Solar PV,5.0,"MW, basis not stated",,,,,53.211607,6.032623,osm
+87706,Zonnepark Venekoten,Solar PV,63.0,"MW, basis not stated",,,,GroenLeven,52.97049,6.307347,osm
+87707,Zonnepark Hijken Beilen,Solar PV,13.0,"MW, basis not stated",,,,,52.886755,6.521133,osm
+87708,Energietuin Assen-Zuid,Solar PV,21.3,MWdc,,,,,52.962846,6.558178,osm
+87709,Zonnepark Groningen Airport Eelde,Solar PV,22.0,"MW, basis not stated",,,,,53.125746,6.582756,osm
+87710,W.A. Scholten Zonnepark,Solar PV,13.8,MWdc,,,,,53.168466,6.710661,osm
+87711,Zonnepark Roodehaan III,Solar PV,30.0,MWdc,,,,,53.195541,6.649611,osm
+87712,Zonnepark Roodehaan II,Solar PV,9.6,MWdc,,,,,53.196748,6.645838,osm
+87713,Zonnepark Fledderbosch,Solar PV,100.0,MWdc,,,,,53.255573,6.684051,osm
+87714,Zonnepark Dokkum,Solar PV,14.0,MWdc,,,,,53.331769,5.985649,osm
+87762,Zonnepark N18 Noord,Solar PV,14.7,MWdc,,,,,52.179225,6.723149,osm
+87764,Zonnepark Tienbunderweg,Solar PV,3.0,MWdc,,,,,52.226692,6.793677,osm
+87765,Zonnepark Schukkinkweg,Solar PV,18.0,MWdc,,,,,52.198861,6.943431,osm
+87767,Zonnepark Losser,Solar PV,27.0,"MW, basis not stated",,2021.0,,Kronos Solar,52.244653,7.059103,osm
+87773,Zonnepark De Watering,Solar PV,12.0,MWdc,,,,,52.667141,6.718131,osm
+87775,Zonnepark De Dreef,Solar PV,14.0,MWdc,,,,,52.866108,6.905718,osm
+87776,Zonnepark Oranjepoort,Solar PV,30.0,"MW, basis not stated",,,,Vereniging Parkmanagement Bedrijventerreinen Emmen BV,52.741554,6.956523,osm
+87777,Zonnepark Pitrus,Solar PV,12.7,"MW, basis not stated",,,,,52.737136,7.030201,osm
+87778,Zonnepark E-circuit Emmen,Solar PV,5.0,MWdc,,,,,52.819692,6.973467,osm
+87779,Zonnepark Westdorp,Solar PV,7.0,MWdc,,2022.0,,,52.892222,6.758621,osm
+87780,Zonnepark Exloosche Landen,Solar PV,50.0,MWdc,,,,,52.884812,6.887331,osm
+87781,Zonnepark Hooghweg Energy Buinen,Solar PV,4.0,"MW, basis not stated",,,,,52.934967,6.851095,osm
+87782,Zonnepark Vloeivelden Hollandia,Solar PV,116.0,"MW, basis not stated",,,,,52.935275,6.908824,osm
+87783,Zonnepark Alteveer,Solar PV,7.5,MWdc,,,,,53.057183,6.999089,osm
+87784,Zonnepark Midden-Groningen,Solar PV,103.0,"MW, basis not stated",,,,Chint Solar/ Astronergy,53.175762,6.775778,osm
+87786,Zonnepark Zuidwending,Solar PV,2.4,MWdc,,,,,53.083957,6.934594,osm
+87787,Zonnepark Pekela,Solar PV,63.0,MWdc,,,,,53.112201,6.988056,osm
+87788,Zonnepark Energiestreek Winschoten,Solar PV,6.5,MWdc,,,,,53.137569,7.054334,osm
+87790,Zonnepark Groot-Bronswijk,Solar PV,5.6,MWdc,,,,,53.257056,6.944501,osm
+87987,Vopak Solar Park Eemshaven,Solar PV,25.0,MWdc,,,,,53.448224,6.800534,osm
+87988,Zonnepark Eemshaven,Solar PV,5.7,"MW, basis not stated",,2019.0,,Vattenfall,53.449483,6.856724,osm
+87989,Zonnepark Valgenweg,Solar PV,17.0,MWdc,,,,"Groningen Seaports, Wirsol, Eneco, Bronnen VanOns",53.302623,7.004543,osm
+140517,Beabuorren,Wind,10.4,"MW, basis not stated",,2007.0,,,53.0417,5.5014,gppd
+140518,Borssele Nuclear Power Station,Nuclear,485.0,"MW, basis not stated",,1973.0,EPZ,,51.4312,3.7174,gppd
+140519,Burgervlotbrug,Wind,7.65,"MW, basis not stated",,2009.0,,,52.7533,4.6819,gppd
+140520,Centrale Merwedekanaal,Gas,227.0,"MW, basis not stated",,,TenneT,,52.1017,5.0794,gppd
+140521,Culemborg,Wind,6.0,"MW, basis not stated",,2006.0,,,51.955,5.2278,gppd
+140522,De Bjirmen,Wind,6.0,"MW, basis not stated",,1995.0,,,53.2342,5.5114,gppd
+140523,Delesto,Gas,530.0,"MW, basis not stated",,,TenneT,,53.3185,6.9544,gppd
+140524,Delfzijl Zuid,Wind,78.2,"MW, basis not stated",,2008.0,,,53.33,6.9181,gppd
+140525,Diemen 33,Gas,684.0,"MW, basis not stated",,1995.0,Vattenfall,,52.3389,5.0213,gppd
+140526,ELSTA,Gas,456.0,"MW, basis not stated",,,TenneT,,51.3331,3.7787,gppd
+140527,EPZ,Wind,24.05,"MW, basis not stated",,2004.0,,,51.4388,3.7035,gppd
+140528,Ecopark Waalwijk,Wind,7.5,"MW, basis not stated",,2005.0,,,51.6825,5.0708,gppd
+140529,Eems,Gas,2465.0,"MW, basis not stated",,1996.0,Electrabel,,53.4441,6.856,gppd
+140530,Eemshaven,Coal,1600.0,"MW, basis not stated",,2015.0,Essent,,53.4355,6.8793,gppd
+140531,Egmond aan Zee,Wind,108.0,"MW, basis not stated",,2006.0,,,52.6061,4.4188,gppd
+140532,Etten-Leur,Wind,6.5,"MW, basis not stated",,2000.0,,,51.5866,4.776,gppd
+140533,FLEVO,Gas,999.0,"MW, basis not stated",,2010.0,GDF Suez,,52.5772,5.53,gppd
+140534,Flushing outer,Wind,1.58,"MW, basis not stated",,1997.0,,,51.4425,3.5736,gppd
+140535,GELDERLAND,Coal,590.0,"MW, basis not stated",,,GDF Suez,,51.8561,5.8294,gppd
+140536,Gemini,Wind,600.0,"MW, basis not stated",,2016.0,,,54.036,5.963,gppd
+140537,HARCULO,Gas,349.0,"MW, basis not stated",,,GDF Suez,,52.468,6.1088,gppd
+140538,Halsteren,Wind,6.8,"MW, basis not stated",,2004.0,,,51.5283,4.2678,gppd
+140539,Haringvliet,Wind,3.6,"MW, basis not stated",,1997.0,,,51.8412,4.0606,gppd
+140540,Hemweg,Wind,5.28,"MW, basis not stated",,2001.0,,,52.4053,4.8466,gppd
+140541,Hemweg power station,Coal,685.0,"MW, basis not stated",,1995.0,NUON,,52.4049,4.8465,gppd
+140542,Herkingen,Wind,8.25,"MW, basis not stated",,2005.0,,,51.71,4.0875,gppd
+140543,Hiddum-Houw,Wind,5.23,"MW, basis not stated",,1995.0,,,53.083,5.3909,gppd
+140544,Ijmond,Gas,114.0,"MW, basis not stated",,1997.0,Vattenfall,,52.4758,4.6048,gppd
+140545,Irene Vorrink,Wind,16.8,"MW, basis not stated",,1997.0,,,52.5083,5.475,gppd
+140546,Jacobahaven,Wind,9.0,"MW, basis not stated",,2006.0,,,51.5975,3.6848,gppd
+140547,Kats II,Wind,9.0,"MW, basis not stated",,2007.0,,,51.5675,3.8847,gppd
+140548,Kneeshoek,Wind,4.8,"MW, basis not stated",,1998.0,,,52.8608,4.8361,gppd
+140549,Koegorspolder,Wind,44.0,"MW, basis not stated",,2007.0,,,51.3358,3.8278,gppd
+140550,Leeuwarden,Wind,1.8,"MW, basis not stated",,2014.0,,,53.2014,5.8086,gppd
+140551,Lopik,Wind,6.0,"MW, basis not stated",,2007.0,,,51.9725,4.9486,gppd
+140552,Luchterduinen,Wind,129.0,"MW, basis not stated",,2015.0,,,52.405,4.1619,gppd
+140553,Maasvlakte (MV1 and MV2),Coal,1040.0,"MW, basis not stated",,1988.0,E.ON,,51.9626,4.0217,gppd
+140554,Maasvlakte 3,Coal,1100.0,"MW, basis not stated",,2016.0,E.ON,,51.9587,4.0272,gppd
+140555,Magnum,Gas,1311.0,"MW, basis not stated",,2013.0,Vattenfall,,53.4502,6.8548,gppd
+140556,Marrum,Wind,5.25,"MW, basis not stated",,2008.0,,,53.3228,5.802,gppd
+140557,Maxima,Gas,880.0,"MW, basis not stated",,2010.0,Electrabel,,52.5772,5.53,gppd
+140558,Neeltje Jans,Wind,12.0,"MW, basis not stated",,2012.0,,,51.632,3.699,gppd
+140559,Nerefco,Wind,22.5,"MW, basis not stated",,2002.0,,,51.9539,4.0954,gppd
+140560,Northeast Binnendijks,Wind,217.5,"MW, basis not stated",,2014.0,,,52.588,4.223,gppd
+140561,Outside the Northeast,Wind,144.0,"MW, basis not stated",,2016.0,,,38.0211,-87.5172,gppd
+140562,Pallandt,Wind,14.0,"MW, basis not stated",,2006.0,,,51.7044,4.2343,gppd
+140563,Princess Amalia,Wind,120.0,"MW, basis not stated",,2008.0,,,52.588,4.223,gppd
+140564,Rachel Carson (Eemmeerdijk),Wind,18.0,"MW, basis not stated",,1998.0,,,52.33,5.5417,gppd
+140565,Rijnmond II,Gas,427.0,"MW, basis not stated",,,TenneT,,51.8902,4.3552,gppd
+140566,Rozenburg Peninsula,Wind,15.0,"MW, basis not stated",,2007.0,,,51.9042,4.2486,gppd
+140567,Sloe,Gas,870.0,"MW, basis not stated",,2010.0,EDF/DELTA,,51.4482,3.6928,gppd
+140568,Test Site Lelystad,Wind,8.3,"MW, basis not stated",,2012.0,,,52.5083,5.475,gppd
+140569,Ulketocht,Wind,6.0,"MW, basis not stated",,2003.0,,,52.8383,4.8917,gppd
+140570,Velsen,Wind,9.0,"MW, basis not stated",,2011.0,,,52.46,4.65,gppd
+140571,Westereems,Wind,213.3,"MW, basis not stated",,2009.0,,,53.4375,6.8613,gppd
+140572,Weststad Oosterhout,Wind,15.0,"MW, basis not stated",,2008.0,,,51.645,4.8597,gppd
+140573,Willem Anna Polder,Wind,9.0,"MW, basis not stated",,2003.0,,,51.6392,4.1292,gppd
+140574,flushing,Wind,2.3,"MW, basis not stated",,2015.0,,,51.4425,3.5736,gppd
+153468,Scheldebatterij,Storage (BESS),1.0,"MW, basis not stated",,,,Emmett Green,51.404975,3.504678,osm
+153469,Pollux,Storage (BESS),30.0,"MW, basis not stated",,2023.0,,Return,51.449336,3.694312,osm
+153470,Energy Storage Array,Storage (BESS),10.0,"MW, basis not stated",,,,AES,51.449659,3.69353,osm
+153471,Castor,Storage (BESS),30.0,"MW, basis not stated",,2023.0,,Return,51.44949,3.693958,osm
+153472,Batterijopslag Bontepolder,Storage (BESS),5.0,"MW, basis not stated",,2022.0,Novar,Repowered,51.286235,3.82446,osm
+153473,Star,Storage (BESS),9.3,"MW, basis not stated",,2021.0,,Return,51.279229,3.862168,osm
+153477,S4 Zeeland,Storage (BESS),10.0,"MW, basis not stated",,,,S4 Energy,51.431496,4.204442,osm
+153478,E-hub REC Tholen,Storage (BESS),2.0,"MW, basis not stated",,,,REC Tholen B.V.,51.541121,4.232507,osm
+153483,Batterijopslag Zonneveld Best,Storage (BESS),3.4,"MW, basis not stated",,,Gerald van Kessel,ELIX,51.492284,5.424986,osm
+153485,Batterijopslag Vossenberg,Storage (BESS),1.0,"MW, basis not stated",,2025.0,,TPStorage,51.555658,5.547632,osm
+153494,Batterijopslag Hartelkanaal,Storage (BESS),20.0,"MW, basis not stated",,,,Greenchoice,51.914439,4.188201,osm
+153495,Batterijopslag Piet de Wit II,Storage (BESS),10.0,"MW, basis not stated",,,Deltawind;Promill B.V.,Deltawind;Promill B.V.,51.667554,4.343362,osm
+153496,Batterijopslag Hellegatsplein,Storage (BESS),10.0,"MW, basis not stated",,,,Greenchoice,51.70257,4.396283,osm
+153497,Batterijopslag Energiepark Haringvliet Zuid,Storage (BESS),12.0,"MW, basis not stated",,,,Vattenfall,51.750746,4.209441,osm
+153498,Batterijopslag Tichelrijt,Storage (BESS),10.0,"MW, basis not stated",,,,Odura,51.613027,4.940086,osm
+153499,AmstelBatterEi,Storage (BESS),2.0,"MW, basis not stated",,,AmstelbatterEi B.V.,De Windvogel,52.288106,4.941678,osm
+153501,Giraffe,Storage (BESS),10.0,"MW, basis not stated",,2025.0,,GIGA Storage,52.407811,4.829794,osm
+153502,S4 Heerhugowaard,Storage (BESS),10.0,"MW, basis not stated",,,,S4 Energy,52.642663,4.789434,osm
+153503,Batterijopslag Bio Energie Centrale Cuijk,Storage (BESS),10.0,"MW, basis not stated",,,,Bio Energie Centrale Cuijk,51.754431,5.852586,osm
+153504,Mega Cube,Storage (BESS),7.0,"MW, basis not stated",,2023.0,,Eneco,52.101778,5.069998,osm
+153505,Zuidlob bij windmolenpark Alexia (BMW),Storage (BESS),1.5,"MW, basis not stated",,,,Vattenfall,52.310152,5.441918,osm
+153506,Batterijopslag Beemte-Broekland,Storage (BESS),15.0,"MW, basis not stated",,,Encavis,Encavis,52.27534,6.018457,osm
+153507,S4 Almelo,Storage (BESS),8.0,"MW, basis not stated",,,,S4 Energy,52.368226,6.646872,osm
+153508,Rhino,Storage (BESS),12.0,"MW, basis not stated",,2020.0,,GIGA Storage,52.51736,5.544689,osm
+153509,Buffalo,Storage (BESS),25.0,"MW, basis not stated",,2022.0,,GIGA Storage,52.517343,5.545678,osm
+153510,Batterijopslag Bomhofsplas,Storage (BESS),11.0,"MW, basis not stated",,,Green Energy Storage,Green Energy Storage,52.54415,6.157331,osm
+153511,BESS Wanneperveen,Storage (BESS),21.0,"MW, basis not stated",,2024.0,,PowerField,52.69106,6.151191,osm
+153530,Batterij 1,Storage (BESS),1.0,"MW, basis not stated",,,,Pure Energie,52.236207,6.851335,osm
+153537,Batterijopslag Sellingen,Storage (BESS),15.0,"MW, basis not stated",,,,GroenLeven,52.94659,7.087648,osm
+153599,S4 GroNext,Storage (BESS),7.75,"MW, basis not stated",,,,S4 Energy,53.447566,6.796789,osm
+153600,Batterijopslag Eemshaven,Storage (BESS),35.0,"MW, basis not stated",,2025.0,,RWE,53.441335,6.857862,osm
+153677,Batterijpark Zeewolde,Storage (BESS),32.6,"MW, basis not stated",,,,Batterij Park Zeewolde B.V.,52.375628,5.412746,osm
+153894,AQ Hollands Kroon,Storage (BESS),14.0,"MW, basis not stated",,2024.0,,AQ Storage,52.766193,5.054221,osm
+153906,DHG TwoZero,Storage (BESS),1.725,"MW, basis not stated",,,,DHG,51.56516,4.4863,osm
+153907,EOS Volans,Storage (BESS),20.0,"MW, basis not stated",,2026.0,EOS Volans BV,E-Connection,51.630294,3.712315,osm
+153908,Generation Green,Storage (BESS),1.29,"MW, basis not stated",,,,Sustenso,52.596525,4.750486,osm
+153909,Bommelerbuffer,Storage (BESS),11.0,"MW, basis not stated",,,,Windunie,51.7925,5.26354,osm
+153910,Deil BESS,Storage (BESS),15.0,"MW, basis not stated",,,,Eurus Energy Europe B.V.,51.857064,5.241606,osm
+153911,Systeembatterij BESS Branderwal,Storage (BESS),20.0,"MW, basis not stated",,2026.0,,Energyhub Branderwal,52.150181,5.649534,osm
+153912,Batterijopslag Maxima-centrale,Storage (BESS),35.0,"MW, basis not stated",,,,ENGIE,52.577055,5.530558,osm
+153913,FlevoBESS,Storage (BESS),31.6,"MW, basis not stated",,2026.0,FlevoBESS B.V.,FlevoBESS B.V.,52.500422,5.765964,osm
+153914,Batterij Groen,Storage (BESS),31.6,"MW, basis not stated",,2026.0,Pure Energie Batterij Groen B.V.,Pure Energie,52.499546,5.765633,osm
+153982,Zonnepark Jutterszon,Solar PV,3.1,MWdc,,,,,52.930765,4.749886,osm
+172554,Antares,Storage (BESS),100.0,"MW, basis not stated",,,,Return,52.021693,4.632423,osm
+173248,Amethyst,Storage (BESS),45.0,"MW, basis not stated",,,,Dispatch Grid Services,51.820084,4.707002,osm
+174924,Drijvend Zonnepark Willemspolder (Phase 1),Solar PV,5.0,MWdc,,,,,51.89915,5.528045,osm
+174925,Floating solar park Ellertshaar,Solar PV,1.5,MWdc,,2025.0,,,52.897528,6.744127,osm
+174995,Drijvend Zonnepark Hasselt,Solar PV,4.0,MWdc,,,,,52.565448,6.081259,osm
+181042,Cellnex,Data center,,,,,,,52.168085,5.896548,osm_dc
+175173,Equinix AM7,Data center,,,,,,Equinix,52.303059,4.937939,osm_dc
+180325,WorldStream,Data center,,,,,,,52.001217,4.210811,osm_dc
+175374,LeaseWeb AMS-01,Data center,,,,,,LeaseWeb,52.391724,4.664735,osm_dc
+177859,Eurofiber data center Arnhem 1,Data center,,,,,,Eurofiber Cloud Infra,51.987004,5.934036,osm_dc
+177021,Interconnect Eindhoven,Data center,,,,,,,51.441656,5.387453,osm_dc
+178591,Eurofiber Data Center Amsterdam,Data center,,,,2020.0,,Eurofiber,52.290378,4.687072,osm_dc
+175424,Databarn Amsterdam,Data center,,,,,,Databarn Amsterdam B.V.,52.396422,4.851146,osm_dc
+175850,NorthC Datacenters Amsterdam,Data center,,,,,,NorthC,52.393411,4.849431,osm_dc
+175175,Digital Realty AMS3,Data center,,,,,,Digital Realty,52.284149,4.770914,osm_dc
+181067,Digital Realty AMS5,Data center,,,,,,Digital Realty,52.280066,4.754278,osm_dc
+181068,EdgeConneX AMS01,Data center,,,,,,EdgeConneX,52.284056,4.766111,osm_dc
+177167,nLighten HQ,Data center,,,,,,nLighten,52.279399,4.75608,osm_dc
+181070,EdgeConneX AMS03,Data center,,,,,,EdgeConneX,52.283679,4.76686,osm_dc
+180970,Digital Realty AMS6,Data center,,,,,,Digital Realty,52.285322,4.765982,osm_dc
+181072,EdgeConneX AMS04,Data center,,,,,,EdgeConneX,52.281587,4.767777,osm_dc
+180968,Digital Realty AMS11,Data center,,,,,,Digital Realty,52.284487,4.765117,osm_dc
+181074,EdgeConneX AMS02,Data center,,,,,,EdgeConneX,52.282793,4.767631,osm_dc
+176750,EdgeConneX AMS05,Data center,,,,,,EdgeConneX,52.284321,4.767234,osm_dc
+175208,Equinix Enschede,Data center,,,,,,Equinix,52.236986,6.849556,osm_dc
+175409,BIT-2 Datacenter,Data center,,,,,,,52.027474,5.624272,osm_dc
+175204,BIT-1 Datacenter,Data center,,,,,,,52.030709,5.624974,osm_dc
+175295,NorthC Datacenter Aalsmeer,Data center,,,,,,NorthC,52.259796,4.773358,osm_dc
+181080,Datacenter Groningen,Data center,,,,,,,53.166849,6.864589,osm_dc
+175174,Global Switch Amsterdam,Data center,,,,,,Global Switch,52.34401,4.828865,osm_dc
+175397,Colt Amsterdam Van der Madeweg,Data center,,,,,,,52.328144,4.925951,osm_dc
+175510,Solcon Droten,Data center,,,,,,,52.539205,5.702279,osm_dc
+175717,Kolo NL1 Dronten,Data center,,,,,,Kolo,52.543723,5.705073,osm_dc
+175459,Digital Realty,Data center,,,,,,Digital Realty,52.333732,4.918864,osm_dc
+175172,Digital Realty AMS17,Data center,,,,,,Digital Realty,52.357114,4.95079,osm_dc
+175200,Digital Realty AMS9,Data center,,,,,,Digital Realty,52.356106,4.952727,osm_dc
+177254,KPN Amsterdam,Data center,,,,,,KPN,52.300291,4.954959,osm_dc
+175311,NorthC Amsterdam 2,Data center,,,,,,NorthC,52.296314,4.948701,osm_dc
+181090,Verizon 2,Data center,,,,,,,52.30498,4.93549,osm_dc
+177442,Datacenter.com AMS1,Data center,,,,,,,52.309522,4.936012,osm_dc
+175923,Equinix AM11,Data center,,,,,,Equinix,52.304026,4.939308,osm_dc
+181093,Equinix AM2,Data center,,,,,,Equinix,52.300629,4.941981,osm_dc
+181095,KPN Telefoon Centrale,Data center,,,,,,KPN,52.631967,4.742799,osm_dc
+181099,Systemec Venlo DC19,Data center,,,,,,Systemec,51.378397,6.158863,osm_dc
+181100,Systemec Venlo DC25,Data center,,,,,,Systemec,51.378217,6.159161,osm_dc
+181103,Datacenter Gemert,Data center,,,,,,,51.526337,5.704129,osm_dc
+178156,DataCenter Fryslân,Data center,,,,,,,53.204777,5.764996,osm_dc
+177495,NorthC Datacenter Eindhoven,Data center,,,,,,,51.407849,5.458767,osm_dc
+175999,NorthC Datacenter Delft,Data center,,,,,,NorthC,51.987652,4.378242,osm_dc
+177472,Digital Realty AMS15,Data center,,,,,,Digital Realty,52.290146,4.677448,osm_dc
+177857,Eurofiber Data center Brabant,Data center,,,,,,Eurofiber,51.695661,5.03855,osm_dc
+181125,Digital Realty AMS8,Data center,,,,,,Digital Realty,52.276536,4.743398,osm_dc
+177427,Equinix AM4,Data center,,,,,,Equinix,52.354273,4.961089,osm_dc
+175984,Equinix AM3,Data center,,,,,,Equinix,52.354611,4.960388,osm_dc
+181188,Digital Realty AMS16,Data center,,,,,,Digital Realty,52.290766,4.678621,osm_dc
+178324,CyrusOne Amsterdam I,Data center,,,,,,CyrusOne,52.383037,4.703403,osm_dc
+181380,Digital Realty AMS10,Data center,,,,,,Digital Realty,52.275359,4.741197,osm_dc
+176651,databyte,Data center,,,,,,,51.930386,4.41383,osm_dc
+177020,Interconnect Den Bosch,Data center,,,,,,Interconnect,51.691671,5.353135,osm_dc
+181465,Digital Realty AMS7,Data center,,,,,,Digital Realty,52.281445,4.765313,osm_dc
+175375,Equinix AM1,Data center,,,,,,Equinix,52.299775,4.942595,osm_dc
+175294,NorthC Datacenter Oude Meer,Data center,,,,,,NorthC,52.292874,4.787339,osm_dc
+180098,NorthC Datacenter Eindhoven 2,Data center,,,,,,,51.475948,5.406353,osm_dc
+175934,Equinix Amsterdam AM5,Data center,,,,,,Equinix,52.293471,4.944744,osm_dc
+176857,Equinix AM6,Data center,,,,,,Equinix,52.337204,4.933173,osm_dc
+175337,Digital Realty AMS18,Data center,,,,,,Digital Realty,52.33686,4.93166,osm_dc
+177682,Maincubes AMS01,Data center,,,,,,,52.282317,4.77312,osm_dc
+175712,Smart DC,Data center,,,,,,,51.92331,4.431618,osm_dc
+181747,LeaseWeb AMS-02,Data center,,,,,,LeaseWeb,52.282125,4.77286,osm_dc
+176267,Kolo NL2 Meppel,Data center,,,,,,Kolo,52.717803,6.200157,osm_dc
+175143,NIKHEF Amsterdam,Data center,,,,,,NIKHEF,52.356257,4.950684,osm_dc
+179035,NorthC Rotterdam Zestienhoven 1&2,Data center,,,,,,NorthC,51.952999,4.447824,osm_dc
+179036,NorthC Nieuwegein,Data center,,,,,,NorthC,52.018355,5.104784,osm_dc
+178015,Greenhouse Datacenters DC1,Data center,,,,,,Greenhouse Datacenters,52.001145,4.21071,osm_dc
+181885,Kolo NL4 Amsterdam,Data center,,,,,,Kolo,52.28192,4.77323,osm_dc
+176574,Smartdc Heerlen,Data center,,,,,,Smartdc,50.891775,5.971892,osm_dc
+182307,Microsoft Datacenter,Data center,,,,,Microsoft,Microsoft,52.777463,5.030272,"osm_dc, wikidata_dc"
+178462,Kolo NL3 Apeldoorn,Data center,,,,2009.0,,Kolo,52.247196,6.001085,osm_dc
+177381,NorthC Almere,Data center,,,,,,NorthC,52.364473,5.268449,"osm_dc, wikidata_dc"
+182776,AMS05,Data center,,,,2015.0,,Microsoft,52.765961,5.038043,osm_dc
+175931,Eurofiber data center Rotterdam 1,Data center,,,,2010.0,,Eurofiber,51.845916,4.679115,osm_dc
+182794,,Data center,,,,1981.0,,Verizon,52.304614,4.935248,osm_dc
+179829,Bunker Kloetinge,Data center,,,,1952.0,,Data Beheer Groep,51.502149,3.9071,"osm_dc, wikidata_dc"
+182814,,Data center,,,,1952.0,,,51.191151,5.989383,osm_dc
+183075,AMS06,Data center,,,,2016.0,,Microsoft,52.763623,5.037588,osm_dc
+183076,AMS06,Data center,,,,2016.0,,Microsoft,52.76452,5.037581,osm_dc
+183112,,Data center,,,,2017.0,,,53.425232,6.863571,osm_dc
+183113,,Data center,,,,2017.0,,,53.424791,6.86212,osm_dc
+183114,,Data center,,,,2017.0,,Google,53.42584,6.865746,osm_dc
+175483,QTS Eemshaven Netherlands Data Center,Data center,,,,,,Quality Technology Services,53.437501,6.858112,osm_dc
+183398,AMS07,Data center,,,,2018.0,,Microsoft,52.761448,5.036897,osm_dc
+183399,AMS07,Data center,,,,2018.0,,Microsoft,52.761443,5.035419,osm_dc
+179828,Bytesnet d'ROOT,Data center,,,,2019.0,,Bytesnet,53.24467,6.527315,osm_dc
+175412,QTS Datacenter,Data center,,,,,,Quality Technology Services,53.245835,6.527726,osm_dc
+175478,Eurofiber data center NL South-West 2,Data center,,,,,,Eurofiber,51.587468,4.304982,osm_dc
+175376,Equinix Zwolle ZW1,Data center,,,,,,Equinix,52.488508,6.142645,osm_dc
+178485,Iron Mountain AMS1,Data center,,,,,,Iron Mountain,52.391698,4.664329,osm_dc
+183679,AMS08,Data center,,,,2020.0,,Microsoft,52.761449,5.038343,osm_dc
+183680,AMS09,Data center,,,,2020.0,,Microsoft,52.761447,5.039793,osm_dc
+183830,Overheidsdatacenter Rijswijk,Data center,,,,,,SSC-ICT,52.038275,4.335394,osm_dc
+183846,Microsoft Datacenter West Europe,Data center,,,,,,Microsoft,52.764015,5.037683,osm_dc
+184008,,Data center,,,,2017.0,,,53.424402,6.867454,osm_dc
+184009,,Data center,,,,2017.0,,,53.423999,6.865019,osm_dc
+184010,,Data center,,,,2017.0,,,53.422988,6.862936,osm_dc
+175813,,Data center,,,,1967.0,,,52.336566,4.886933,osm_dc
+180740,Interxion AMS1 - AMS4,Data center,,,,,,Interxion,52.399753,4.842357,osm_dc
+175573,Gyro Center,Data center,,,,,,Gyro Center,52.400641,4.843175,osm_dc
+184131,Google Datacenter Eemshaven,Data center,,,,,,Google,53.423523,6.861916,osm_dc
+184132,AMS11,Data center,,,,2021.0,,Microsoft,52.767459,5.038182,osm_dc
+184133,AMS12,Data center,,,,2021.0,,Microsoft,52.765997,5.035611,osm_dc
+180096,NorthC Data center Groningen,Data center,,,,,,,53.207295,6.473899,osm_dc
+184508,,Data center,,,,,,,52.083225,5.021276,osm_dc
+184549,Google Datacenter Middenmeer,Data center,,,,,,Google,52.79189,5.029851,osm_dc
+177496,NorthC Datacenter Rotterdam Waalhaven,Data center,,,,,NorthC;KPN,NorthC,51.875186,4.449318,osm_dc
+184773,Switch Datacenters AMS4,Data center,,,,2023.0,,Switch Datacenters,52.331509,4.973598,osm_dc
+185001,DELTA Fiber,Data center,,,,,,,51.493086,3.88438,osm_dc
+185002,DELTA Fiber,Data center,,,,,,,51.492035,3.88623,osm_dc
+175188,Equinix Amsterdam AM8,Data center,,,,,,Equinix,52.396818,4.838925,osm_dc
+178904,Cogent Halfweg,Data center,,,,,,Cogent,52.38466,4.716935,osm_dc
+180265,KPN Haarlem,Data center,,,,,,,52.387872,4.669251,osm_dc
+185084,,Data center,,,,1978.0,,,52.300304,4.955335,osm_dc
+185212,Plus Ultra Groningen,Data center,,,,2023.0,,,53.245196,6.529193,osm_dc
+185218,Nieuwbouw datacenter QTS,Data center,,,,,,Quality Technology Services,53.439256,6.853542,osm_dc
+185291,Microsoft Datacenter,Data center,,,,,,Microsoft,52.78304,5.025355,osm_dc
+178216,NTT Amsterdam 1 Data Center,Data center,,,,,,NTT Data,52.284505,4.743901,osm_dc
+185411,EdgeConneX AMS06,Data center,,,,,,EdgeConneX,52.283023,4.742072,osm_dc
+177378,Switch Datacenters AMS2,Data center,,,,1999.0,,Switch,52.082469,4.892569,osm_dc
+177858,Eurofiber data center Utrecht 1,Data center,,,,1982.0,,Eurofiber,52.123237,5.143985,osm_dc
+186319,Computer Uitwijk Centrum,Data center,,,,1982.0,,,52.505194,5.472417,wikidata_dc
+186321,Data center Westpoort,Data center,,,,2026.0,,,52.394772,4.83429,wikidata_dc

@@ -1,0 +1,14 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+95509,СЭС Таш-Көмүр 30MW,Solar PV,30.0,"MW, basis not stated",,,,Solar Energy (KG) & Sunny (CN),41.39919,72.224864,osm
+95618,СЭС «Жантай» (Этернал Энергия),Solar PV,100.0,"MW, basis not stated",,2025.0,,ОсОО «Этернал Энергия»,42.727876,75.852306,osm
+95619,СЭС ROX Фаза I,Solar PV,175.0,"MW, basis not stated",,2026.0,,ОсОО «РЭЦА» (ROX Group),42.519536,76.379271,osm
+95620,СЭС «Бишкек Солар» Фаза I,Solar PV,100.0,"MW, basis not stated",,,,ОсОО «Бишкек Солар» (Unigreen Energy),42.532495,76.468651,osm
+140004,Al-Bashy Hydroelectric Power Plant Kyrgyzstan,Hydro,40.0,"MW, basis not stated",,,,,41.163,75.803,gppd
+140005,Bishkek CHP Power Plant Kyrgyzstan,Coal,674.0,"MW, basis not stated",,,,,42.873,74.6541,gppd
+140006,Kurpsay Hydroelectric Power Plant Kyrgyzstan,Hydro,800.0,"MW, basis not stated",,,,,41.4986,72.3641,gppd
+140007,Osh CHP Power Plant Kyrgyzstan,Oil,50.0,"MW, basis not stated",,,,,40.5718,72.804,gppd
+140008,Shamaldy-Say Hydroelectric Power Plant Kyrgyzstan,Hydro,240.0,"MW, basis not stated",,,,,41.3121,72.1917,gppd
+140009,Tash-Kumyr Hydroelectric Power Project Kyrgyzstan,Hydro,450.0,"MW, basis not stated",,,,,41.4033,72.2322,gppd
+140010,Toktogul Hydroelectric Power Plant Kyrgyzstan,Hydro,1200.0,"MW, basis not stated",,,,,41.6568,72.6359,gppd
+140011,Uch-Kurgan Hydroelectric Power Plant Kyrgyzstan,Hydro,180.0,"MW, basis not stated",,,,,41.1877,72.1604,gppd
+171351,Ming-Bulaq Solar Farm,Solar PV,20.0,"MW, basis not stated",,,,"ОсОО ""Т-Энерджи""",41.451572,75.846326,osm

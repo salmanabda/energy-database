@@ -1,0 +1,1016 @@
+{
+ "version": "israel_grid_review_v1",
+ "title": "Solar and storage on Israel's isolated grid: what the system needs and how it is being bought",
+ "short": "Israel grid review",
+ "generated": "2026-12-05",
+ "facts": {
+  "il_cap_gw": {
+   "value": 24.6,
+   "unit": "GW",
+   "year": 2024,
+   "source": "Israel Electricity Authority",
+   "url": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/General_2024_25_Report.pdf",
+   "quote": "In 2024, the sector's capacity was 24.6 GW.",
+   "note": "Report on the State of the Electricity Sector, September 2025; page 11"
+  },
+  "il_gas_share": {
+   "value": 72.0,
+   "unit": "% of production",
+   "year": 2024,
+   "source": "Israel Electricity Authority",
+   "url": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/General_2024_25_Report.pdf",
+   "quote": "whereas 72% of production was based on natural gas.",
+   "note": "Page 10"
+  },
+  "il_coal_share": {
+   "value": 14.0,
+   "unit": "% of production",
+   "year": 2024,
+   "source": "Israel Electricity Authority",
+   "url": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/General_2024_25_Report.pdf",
+   "quote": "its share will have dropped in 2024 to 14%",
+   "note": "Coal; page 24"
+  },
+  "il_peak": {
+   "value": 15.3,
+   "unit": "GW",
+   "year": 2024,
+   "source": "Israel Electricity Authority",
+   "url": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/General_2024_25_Report.pdf",
+   "quote": "Peak demand during the year was in July and reached 15.3 MWh.",
+   "note": "The report prints the unit as MWh in the text; its chart implies GW, and it is read as GW here. Page 31"
+  },
+  "il_gas_cap": {
+   "value": 12959.0,
+   "unit": "MW",
+   "year": 2025,
+   "source": "Israel Electricity Authority",
+   "url": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/General_2024_25_Report.pdf",
+   "quote": "existing natural gas-powered capacity as of June 30, 2025 (12,959 MW)",
+   "note": "Page 19"
+  },
+  "il_conv_2030": {
+   "value": 18.9,
+   "unit": "GW",
+   "year": 2030,
+   "source": "Israel Electricity Authority",
+   "url": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/General_2024_25_Report.pdf",
+   "quote": "will reach 18.9 GW in 2030.",
+   "note": "Planned conventional capacity; page 20"
+  },
+  "il_stor_2024": {
+   "value": 600.0,
+   "unit": "MW",
+   "year": 2024,
+   "source": "Israel Electricity Authority",
+   "url": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/General_2024_25_Report.pdf",
+   "quote": "In 2024, the sector had less than 600 MW of storage capacity.",
+   "note": "Upper bound ('less than'); page 15"
+  },
+  "il_stor_2030": {
+   "value": 9000.0,
+   "unit": "MW",
+   "year": 2030,
+   "source": "Israel Electricity Authority",
+   "url": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/General_2024_25_Report.pdf",
+   "quote": "the sector will have over 9,000 MW of storage capacity.",
+   "note": "Lower bound ('over'); a forecast of what will be built, not a target; page 15"
+  },
+  "il_re_conn_2024": {
+   "value": 1.0,
+   "unit": "GW",
+   "year": 2024,
+   "source": "Israel Electricity Authority",
+   "url": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/General_2024_25_Report.pdf",
+   "quote": "Approximately 1 GW of renewable energy capacity was connected during 2024.",
+   "note": "Page 36"
+  },
+  "il_re_gw_2025": {
+   "value": 8.0,
+   "unit": "GW",
+   "year": 2025,
+   "source": "pv magazine",
+   "url": "https://www.pv-magazine.com/2026/05/29/israel-targets-26-gw-of-renewables-by-2035/",
+   "quote": "approximately 8 GW of renewables had been installed in Israel",
+   "note": "Figures from the Ministry of Energy, end of 2025"
+  },
+  "il_re_share_2025": {
+   "value": 16.0,
+   "unit": "% of consumption",
+   "year": 2025,
+   "source": "pv magazine",
+   "url": "https://www.pv-magazine.com/2026/05/29/israel-targets-26-gw-of-renewables-by-2035/",
+   "quote": "generating over 16% of the country's electricity consumption",
+   "note": "Lower bound ('over'); share of consumption, not generation"
+  },
+  "il_target_2035": {
+   "value": 26.0,
+   "unit": "GW",
+   "year": 2035,
+   "source": "pv magazine",
+   "url": "https://www.pv-magazine.com/2026/05/29/israel-targets-26-gw-of-renewables-by-2035/",
+   "quote": "Israel targets 26 GW of renewables by 2035",
+   "note": "Headline of the article, 29 May 2026"
+  },
+  "il_target_2030": {
+   "value": 30.0,
+   "unit": "% of generation",
+   "year": 2030,
+   "source": "IEA PVPS",
+   "url": "https://iea-pvps.org/about-iea-pvps/members/israel/",
+   "quote": "target of achieving 30% renewable electricity generation by 2030",
+   "note": "2025 country update"
+  },
+  "dual_use": {
+   "value": 60.0,
+   "unit": "% of installed PV",
+   "year": 2025,
+   "source": "pv magazine",
+   "url": "https://www.pv-magazine.com/region/israel/",
+   "quote": "more than 60% of Israel's installed PV capacity has dual-use",
+   "note": "Estimate quoted from an industry expert; lower bound"
+  },
+  "sc_re_2023": {
+   "value": 12.5,
+   "unit": "% of generation",
+   "year": 2023,
+   "source": "State Comptroller of Israel",
+   "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2024/2024.11-75A-PartB/EN/2024.11-75A-PartB-202-Electricity-2030-Taktzir-EN.pdf",
+   "quote": "Only 12.5%",
+   "note": "Renewable share of generation at the end of 2023, against the 30% target; page 49 of the audit"
+  },
+  "sc_short_27": {
+   "value": 1180.0,
+   "unit": "MW",
+   "year": 2027,
+   "source": "State Comptroller of Israel",
+   "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2024/2024.11-75A-PartB/EN/2024.11-75A-PartB-202-Electricity-2030-Taktzir-EN.pdf",
+   "quote": "the installed capacity shortfall is expected to total 1,180 MW",
+   "note": "Shortfall if plants are delayed; page 51"
+  },
+  "sc_unmet_27": {
+   "value": 6.5,
+   "unit": "hours",
+   "year": 2027,
+   "source": "State Comptroller of Israel",
+   "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2024/2024.11-75A-PartB/EN/2024.11-75A-PartB-202-Electricity-2030-Taktzir-EN.pdf",
+   "quote": "6.5 hours of unmet demand in 2027 and 9.9 hours in 2028",
+   "note": "Delay scenario; page 50"
+  },
+  "sc_unmet_28": {
+   "value": 9.9,
+   "unit": "hours",
+   "year": 2028,
+   "source": "State Comptroller of Israel",
+   "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2024/2024.11-75A-PartB/EN/2024.11-75A-PartB-202-Electricity-2030-Taktzir-EN.pdf",
+   "quote": "6.5 hours of unmet demand in 2027 and 9.9 hours in 2028",
+   "note": "Delay scenario; page 50"
+  },
+  "sc_stor_noga": {
+   "value": 1800.0,
+   "unit": "MW",
+   "year": 2030,
+   "source": "State Comptroller of Israel",
+   "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2024/2024.11-75A-PartB/EN/2024.11-75A-PartB-202-Electricity-2030-Taktzir-EN.pdf",
+   "quote": "storage facilities with a capacity of 1,800 MW should be established by 2030",
+   "note": "Noga's recommendation; page 52"
+  },
+  "sc_stor_target": {
+   "value": 2300.0,
+   "unit": "MW",
+   "year": 2030,
+   "source": "State Comptroller of Israel",
+   "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2024/2024.11-75A-PartB/EN/2024.11-75A-PartB-202-Electricity-2030-Taktzir-EN.pdf",
+   "quote": "The storage target for 2030 is 2,300 MW",
+   "note": "Government target as cited in the audit; page 49"
+  },
+  "sc_pv_stor": {
+   "value": 5.0,
+   "unit": "MW",
+   "year": 2023,
+   "source": "State Comptroller of Israel",
+   "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2024/2024.11-75A-PartB/EN/2024.11-75A-PartB-202-Electricity-2030-Taktzir-EN.pdf",
+   "quote": "only 5 MW of such systems had been established",
+   "note": "Solar-with-storage systems, end of the audit period; page 52"
+  },
+  "sc_gas_year": {
+   "value": 2026.0,
+   "unit": "year",
+   "year": 2026,
+   "source": "State Comptroller of Israel",
+   "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2024/2024.11-75A-PartB/EN/2024.11-75A-PartB-202-Electricity-2030-Taktzir-EN.pdf",
+   "quote": "a risk of natural gas shortages for electricity generation beginning in 2026",
+   "note": "Risk identified by Noga; page 51"
+  },
+  "sc_gas_damage": {
+   "value": 186.0,
+   "unit": "NIS million",
+   "year": 2030,
+   "source": "State Comptroller of Israel",
+   "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2024/2024.11-75A-PartB/EN/2024.11-75A-PartB-202-Electricity-2030-Taktzir-EN.pdf",
+   "quote": "at least NIS 186 million in 2030",
+   "note": "Estimated damage from gas shortage; page 52"
+  },
+  "inss_need": {
+   "value": 17000.0,
+   "unit": "MW",
+   "year": 2030,
+   "source": "INSS",
+   "url": "https://www.inss.org.il/wp-content/uploads/2025/12/Special-Publication-281225-sp.pdf",
+   "quote": "must build renewable energy facilities with a cumulative capacity of 17,000",
+   "note": "Cumulative capacity needed for the 2030 goal"
+  },
+  "inss_conn": {
+   "value": 7000.0,
+   "unit": "MW",
+   "year": 2025,
+   "source": "INSS",
+   "url": "https://www.inss.org.il/wp-content/uploads/2025/12/Special-Publication-281225-sp.pdf",
+   "quote": "only 7,000 megawatts have been connected to the grid to date",
+   "note": "As of publication, December 2025"
+  },
+  "inss_grid_cost": {
+   "value": 22.0,
+   "unit": "NIS billion",
+   "year": 2025,
+   "source": "INSS",
+   "url": "https://www.inss.org.il/wp-content/uploads/2025/12/Special-Publication-281225-sp.pdf",
+   "quote": "The total cost of the program is around 22 billion NIS",
+   "note": "Transmission and substation programme; page 23"
+  },
+  "inss_grid_re": {
+   "value": 12.0,
+   "unit": "NIS billion",
+   "year": 2025,
+   "source": "INSS",
+   "url": "https://www.inss.org.il/wp-content/uploads/2025/12/Special-Publication-281225-sp.pdf",
+   "quote": "of which about 12 billion are designated for connecting renewable energy facilities",
+   "note": "Page 23"
+  },
+  "tender_gw": {
+   "value": 1.5,
+   "unit": "GW",
+   "year": 2025,
+   "source": "Enerdata",
+   "url": "https://www.enerdata.net/publications/daily-energy-news/israel-awards-15-gw-energy-storage-across-11-projects-latest-tender.html",
+   "quote": "awarded contracts for 1.5 GW of high-voltage battery storage capacity across 11 projects",
+   "note": "First central storage tender, February 2025"
+  },
+  "tender_projects": {
+   "value": 11.0,
+   "unit": "projects",
+   "year": 2025,
+   "source": "Enerdata",
+   "url": "https://www.enerdata.net/publications/daily-energy-news/israel-awards-15-gw-energy-storage-across-11-projects-latest-tender.html",
+   "quote": "awarded contracts for 1.5 GW of high-voltage battery storage capacity across 11 projects",
+   "note": ""
+  },
+  "bids_projects": {
+   "value": 29.0,
+   "unit": "projects",
+   "year": 2025,
+   "source": "Enerdata",
+   "url": "https://www.enerdata.net/publications/daily-energy-news/israel-awards-15-gw-energy-storage-across-11-projects-latest-tender.html",
+   "quote": "attracted 11 bidders proposing 29 projects for a total capacity of 4 GW",
+   "note": "Bids received"
+  },
+  "bids_gw": {
+   "value": 4.0,
+   "unit": "GW",
+   "year": 2025,
+   "source": "Enerdata",
+   "url": "https://www.enerdata.net/publications/daily-energy-news/israel-awards-15-gw-energy-storage-across-11-projects-latest-tender.html",
+   "quote": "attracted 11 bidders proposing 29 projects for a total capacity of 4 GW",
+   "note": "Bids received"
+  },
+  "ormat_mw": {
+   "value": 300.0,
+   "unit": "MW",
+   "year": 2025,
+   "source": "ESS News",
+   "url": "https://www.ess-news.com/?p=4172",
+   "quote": "combined capacity of around 300 MW/ 1200 MWh",
+   "note": "Two projects won by Ormat and its partner in the tender"
+  },
+  "ormat_mwh": {
+   "value": 1200.0,
+   "unit": "MWh",
+   "year": 2025,
+   "source": "ESS News",
+   "url": "https://www.ess-news.com/?p=4172",
+   "quote": "combined capacity of around 300 MW/ 1200 MWh",
+   "note": ""
+  },
+  "ormat_years": {
+   "value": 15.0,
+   "unit": "years",
+   "year": 2025,
+   "source": "ESS News",
+   "url": "https://www.ess-news.com/?p=4172",
+   "quote": "secured two separate 15-year fixed-price deals",
+   "note": "Tolling agreements"
+  },
+  "il_need_gw": {
+   "value": 2.0,
+   "unit": "GW",
+   "year": 2023,
+   "source": "Energy-Storage.news",
+   "url": "https://www.energy-storage.news/israel-adds-energy-storage-friendly-tariffs-to-maximise-renewable-energy-potential",
+   "quote": "Israel will need about 2GW/8GWh of energy storage",
+   "note": "Regulator modelling for 30% renewables"
+  },
+  "il_need_gwh": {
+   "value": 8.0,
+   "unit": "GWh",
+   "year": 2023,
+   "source": "Energy-Storage.news",
+   "url": "https://www.energy-storage.news/israel-adds-energy-storage-friendly-tariffs-to-maximise-renewable-energy-potential",
+   "quote": "Israel will need about 2GW/8GWh of energy storage",
+   "note": ""
+  },
+  "il_re_equiv_gw": {
+   "value": 12.0,
+   "unit": "GW",
+   "year": 2023,
+   "source": "Energy-Storage.news",
+   "url": "https://www.energy-storage.news/israel-adds-energy-storage-friendly-tariffs-to-maximise-renewable-energy-potential",
+   "quote": "equivalent to roughly 12GW of solar PV",
+   "note": "Solar needed for 30% renewables, per the regulator's modelling"
+  },
+  "il_2020_pv": {
+   "value": 777.0,
+   "unit": "MW",
+   "year": 2020,
+   "source": "Energy-Storage.news",
+   "url": "https://www.energy-storage.news/israel-adds-energy-storage-friendly-tariffs-to-maximise-renewable-energy-potential",
+   "quote": "awarded contracts to 777MW of PV with 3,072MWh of battery storage",
+   "note": "Earlier solar-plus-storage round"
+  },
+  "il_2020_mwh": {
+   "value": 3072.0,
+   "unit": "MWh",
+   "year": 2020,
+   "source": "Energy-Storage.news",
+   "url": "https://www.energy-storage.news/israel-adds-energy-storage-friendly-tariffs-to-maximise-renewable-energy-potential",
+   "quote": "awarded contracts to 777MW of PV with 3,072MWh of battery storage",
+   "note": ""
+  },
+  "sp_stor_now": {
+   "value": 600.0,
+   "unit": "MW",
+   "year": 2025,
+   "source": "Israel Ministry of Energy",
+   "url": "https://www.gov.il/BlobFolder/rfp/se-121126/he/energy-storage-121126.pdf",
+   "quote": "סך הספק האגירה המותקן במשק עמד על כ- 600 מגה-וואט",
+   "note": "Draft storage policy for public comment, November 2026 (Hebrew). Quote read from the Hebrew text; page numbers approximate. Installed storage; page 23"
+  },
+  "sp_energy_2030": {
+   "value": 40200.0,
+   "unit": "MWh",
+   "year": 2030,
+   "source": "Israel Ministry of Energy",
+   "url": "https://www.gov.il/BlobFolder/rfp/se-121126/he/energy-storage-121126.pdf",
+   "quote": "קיבולת אנרגיה של כ40,200- MWh",
+   "note": "Draft storage policy for public comment, November 2026 (Hebrew). Quote read from the Hebrew text; page numbers approximate. Forecast energy capacity; page 23"
+  },
+  "sp_dist_2030": {
+   "value": 3600.0,
+   "unit": "MW",
+   "year": 2030,
+   "source": "Israel Ministry of Energy",
+   "url": "https://www.gov.il/BlobFolder/rfp/se-121126/he/energy-storage-121126.pdf",
+   "quote": "בהיקף של כ3,600- מגה-וואט עד שנת 2030",
+   "note": "Draft storage policy for public comment, November 2026 (Hebrew). Quote read from the Hebrew text; page numbers approximate. Storage planned on the distribution grid; page 23"
+  },
+  "sp_tx_lo": {
+   "value": 1800.0,
+   "unit": "MW",
+   "year": 2030,
+   "source": "Israel Ministry of Energy",
+   "url": "https://www.gov.il/BlobFolder/rfp/se-121126/he/energy-storage-121126.pdf",
+   "quote": "1,800-2,000 מגה-וואט, עם משך פריקה של ארבע שעות לפחות",
+   "note": "Draft storage policy for public comment, November 2026 (Hebrew). Quote read from the Hebrew text; page numbers approximate. Transmission storage need, low end; page 24"
+  },
+  "sp_tx_hi": {
+   "value": 2000.0,
+   "unit": "MW",
+   "year": 2030,
+   "source": "Israel Ministry of Energy",
+   "url": "https://www.gov.il/BlobFolder/rfp/se-121126/he/energy-storage-121126.pdf",
+   "quote": "1,800-2,000 מגה-וואט, עם משך פריקה של ארבע שעות לפחות",
+   "note": "Draft storage policy for public comment, November 2026 (Hebrew). Quote read from the Hebrew text; page numbers approximate. Transmission storage need, high end; page 24"
+  },
+  "sp_as_lo": {
+   "value": 400.0,
+   "unit": "MW",
+   "year": 2030,
+   "source": "Israel Ministry of Energy",
+   "url": "https://www.gov.il/BlobFolder/rfp/se-121126/he/energy-storage-121126.pdf",
+   "quote": "נדרשים 400-500 מגה-וואט של אגירה לשירותים נלווים",
+   "note": "Draft storage policy for public comment, November 2026 (Hebrew). Quote read from the Hebrew text; page numbers approximate. Storage needed for ancillary services, low end; page 24"
+  },
+  "sp_as_hi": {
+   "value": 500.0,
+   "unit": "MW",
+   "year": 2030,
+   "source": "Israel Ministry of Energy",
+   "url": "https://www.gov.il/BlobFolder/rfp/se-121126/he/energy-storage-121126.pdf",
+   "quote": "נדרשים 400-500 מגה-וואט של אגירה לשירותים נלווים",
+   "note": "Draft storage policy for public comment, November 2026 (Hebrew). Quote read from the Hebrew text; page numbers approximate. High end; page 24"
+  },
+  "sp_tender_mw": {
+   "value": 1500.0,
+   "unit": "MW",
+   "year": 2025,
+   "source": "Israel Ministry of Energy",
+   "url": "https://www.gov.il/BlobFolder/rfp/se-121126/he/energy-storage-121126.pdf",
+   "quote": "הקצתה רשות החשמל סך של 1,500 מגה-וואט",
+   "note": "Draft storage policy for public comment, November 2026 (Hebrew). Quote read from the Hebrew text; page numbers approximate. Central tender allocation; page 24"
+  },
+  "sp_phs_total": {
+   "value": 800.0,
+   "unit": "MW",
+   "year": 2030,
+   "source": "Israel Ministry of Energy",
+   "url": "https://www.gov.il/BlobFolder/rfp/se-121126/he/energy-storage-121126.pdf",
+   "quote": "בסך הכול צפויה אגירה שאובה בהיקף של 800 מגה-",
+   "note": "Draft storage policy for public comment, November 2026 (Hebrew). Quote read from the Hebrew text; page numbers approximate. Pumped storage expected in total; page 25"
+  },
+  "sp_2035_lo": {
+   "value": 35.0,
+   "unit": "% of generation",
+   "year": 2035,
+   "source": "Israel Ministry of Energy",
+   "url": "https://www.gov.il/BlobFolder/rfp/se-121126/he/energy-storage-121126.pdf",
+   "quote": "ובוחנת יעדים של 40%-35% לשנת 2035",
+   "note": "Draft storage policy for public comment, November 2026 (Hebrew). Quote read from the Hebrew text; page numbers approximate. Renewable targets under consideration, low end; page 2"
+  },
+  "sp_2035_hi": {
+   "value": 40.0,
+   "unit": "% of generation",
+   "year": 2035,
+   "source": "Israel Ministry of Energy",
+   "url": "https://www.gov.il/BlobFolder/rfp/se-121126/he/energy-storage-121126.pdf",
+   "quote": "ובוחנת יעדים של 40%-35% לשנת 2035",
+   "note": "Draft storage policy for public comment, November 2026 (Hebrew). Quote read from the Hebrew text; page numbers approximate. High end; page 2"
+  },
+  "sp_btm_kw": {
+   "value": 15.0,
+   "unit": "kW",
+   "year": 2026,
+   "source": "Israel Ministry of Energy",
+   "url": "https://www.gov.il/BlobFolder/rfp/se-121126/he/energy-storage-121126.pdf",
+   "quote": "ההזרמה בנקודת החיבור מוגבלת ל 15 קילו-וואט בלבד",
+   "note": "Draft storage policy for public comment, November 2026 (Hebrew). Quote read from the Hebrew text; page numbers approximate. Export limit on the flexible-export track for behind-the-meter storage; page 27"
+  },
+  "sp_penalty": {
+   "value": 150.0,
+   "unit": "% of generation tariff",
+   "year": 2026,
+   "source": "Israel Ministry of Energy",
+   "url": "https://www.gov.il/BlobFolder/rfp/se-121126/he/energy-storage-121126.pdf",
+   "quote": "שגובהו 150% מתעריף הייצור",
+   "note": "Draft storage policy for public comment, November 2026 (Hebrew). Quote read from the Hebrew text; page numbers approximate. Penalty tariff for export above the limit; page 27"
+  },
+  "sp_free_h": {
+   "value": 100.0,
+   "unit": "hours per year",
+   "year": 2026,
+   "source": "Israel Ministry of Energy",
+   "url": "https://www.gov.il/BlobFolder/rfp/se-121126/he/energy-storage-121126.pdf",
+   "quote": "עד 100 שעות בשנה ללא פיצוי",
+   "note": "Draft storage policy for public comment, November 2026 (Hebrew). Quote read from the Hebrew text; page numbers approximate. Hours of limited dispatch without compensation; page 26"
+  },
+  "sp_dq_h": {
+   "value": 300.0,
+   "unit": "hours per year",
+   "year": 2026,
+   "source": "Israel Ministry of Energy",
+   "url": "https://www.gov.il/BlobFolder/rfp/se-121126/he/energy-storage-121126.pdf",
+   "quote": "עולה על 300 שעות לא יקבל תשובה חיובית",
+   "note": "Draft storage policy for public comment, November 2026 (Hebrew). Quote read from the Hebrew text; page numbers approximate. Above this many hours of limited dispatch a connection request gets no positive reply; page 26"
+  },
+  "sp_cycles": {
+   "value": 50.0,
+   "unit": "cycles per year",
+   "year": 2026,
+   "source": "Israel Ministry of Energy",
+   "url": "https://www.gov.il/BlobFolder/rfp/se-121126/he/energy-storage-121126.pdf",
+   "quote": "עד 50 מחזורי טעינה ופריקה נוספים בשנה",
+   "note": "Draft storage policy for public comment, November 2026 (Hebrew). Quote read from the Hebrew text; page numbers approximate. Extra paid cycles; page 26"
+  },
+  "sp_dev_year": {
+   "value": 2028.0,
+   "unit": "year",
+   "year": 2028,
+   "source": "Israel Ministry of Energy",
+   "url": "https://www.gov.il/BlobFolder/rfp/se-121126/he/energy-storage-121126.pdf",
+   "quote": "ולא לפני 1 בינואר 2028",
+   "note": "Draft storage policy for public comment, November 2026 (Hebrew). Quote read from the Hebrew text; page numbers approximate. Earliest start of real-time operation and the schedule-deviation rule; page 26"
+  },
+  "dc_approved": {
+   "value": 1500.0,
+   "unit": "MW",
+   "year": 2026,
+   "source": "Globes",
+   "url": "https://en.globes.co.il/en/article-1001550108",
+   "quote": "We managed to approve the connection of over 1,500 megawatts.",
+   "note": "Server farms; Noga official, 22 July 2026; lower bound"
+  },
+  "dc_year": {
+   "value": 2035.0,
+   "unit": "year",
+   "year": 2035,
+   "source": "Globes",
+   "url": "https://en.globes.co.il/en/article-1001550108",
+   "quote": "We used up the capacity of the system until 2035.",
+   "note": "Same article"
+  },
+  "dc_backlog": {
+   "value": 8000.0,
+   "unit": "MW",
+   "year": 2026,
+   "source": "Globes",
+   "url": "https://en.globes.co.il/en/article-1001550108",
+   "quote": "applications for connecting server farms to power amounted to 8,000 megawatts",
+   "note": "Before the new wave of requests"
+  },
+  "dc_new": {
+   "value": 19000.0,
+   "unit": "MW",
+   "year": 2026,
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/business-and-innovation/tech-and-start-ups/article-903172",
+   "quote": "server farms totaling approximately 19,000 megawatts were submitted to the system operator",
+   "note": "Requests in about two months, 21 July 2026"
+  },
+  "dc_reject": {
+   "value": 25000.0,
+   "unit": "MW",
+   "year": 2026,
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/business-and-innovation/tech-and-start-ups/article-903172",
+   "quote": "Noga will be forced to turn down connection requests totaling over 25,000 megawatts",
+   "note": "If nothing changes; 21 July 2026"
+  },
+  "dc_freeze": {
+   "value": 140.0,
+   "unit": "days",
+   "year": 2026,
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/business-and-innovation/tech-and-start-ups/article-903172",
+   "quote": "a halt in processing requests for 140 days",
+   "note": "Freeze on new requests"
+  },
+  "il_hot_day": {
+   "value": 14655.0,
+   "unit": "MW",
+   "year": 2026,
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/business-and-innovation/tech-and-start-ups/article-903172",
+   "quote": "total consumption in Israel reached 14,655 megawatts",
+   "note": "Hottest day of 2026 so far, as of 21 July"
+  },
+  "roof_2025": {
+   "value": 8400.0,
+   "unit": "systems",
+   "year": 2025,
+   "source": "Times of Israel",
+   "url": "https://www.timesofisrael.com/liveblog_entry/installation-of-solar-roofs-on-homes-jumped-30-last-year-ministry-says/",
+   "quote": "Around 8,400 systems were installed in 2025, compared with 6,500 the year before",
+   "note": "Residential rooftop systems"
+  },
+  "roof_2024": {
+   "value": 6500.0,
+   "unit": "systems",
+   "year": 2024,
+   "source": "Times of Israel",
+   "url": "https://www.timesofisrael.com/liveblog_entry/installation-of-solar-roofs-on-homes-jumped-30-last-year-ministry-says/",
+   "quote": "Around 8,400 systems were installed in 2025, compared with 6,500 the year before",
+   "note": "Residential rooftop systems"
+  },
+  "rt_lo": {
+   "value": 0.48,
+   "unit": "NIS per kWh",
+   "year": 2026,
+   "source": "Globes",
+   "url": "https://en.globes.co.il/en/article-1001550895",
+   "quote": "NIS 0.48 to NIS 0.54 per kilowatt-hour",
+   "note": "Current rooftop feed-in tariff, low end; article of 30 July 2026"
+  },
+  "rt_hi": {
+   "value": 0.54,
+   "unit": "NIS per kWh",
+   "year": 2026,
+   "source": "Globes",
+   "url": "https://en.globes.co.il/en/article-1001550895",
+   "quote": "NIS 0.48 to NIS 0.54 per kilowatt-hour",
+   "note": "High end"
+  },
+  "rt_end": {
+   "value": 2026.0,
+   "unit": "year",
+   "year": 2026,
+   "source": "Globes",
+   "url": "https://en.globes.co.il/en/article-1001550895",
+   "quote": "is set to expire at the end of 2026",
+   "note": "The current tariff"
+  },
+  "rt_cap": {
+   "value": 630.0,
+   "unit": "kW",
+   "year": 2026,
+   "source": "Globes",
+   "url": "https://en.globes.co.il/en/article-1001550895",
+   "quote": "up to 630 kilowatts",
+   "note": "Size limit of the rooftop scheme"
+  },
+  "rt_t2_lo": {
+   "value": 30.0,
+   "unit": "kW",
+   "year": 2026,
+   "source": "Globes",
+   "url": "https://en.globes.co.il/en/article-1001550895",
+   "quote": "intended for capacities between 30 and 100 kilowatts",
+   "note": "Second tier of the ministry proposal, low end"
+  },
+  "rt_t2_hi": {
+   "value": 100.0,
+   "unit": "kW",
+   "year": 2026,
+   "source": "Globes",
+   "url": "https://en.globes.co.il/en/article-1001550895",
+   "quote": "intended for capacities between 30 and 100 kilowatts",
+   "note": "High end"
+  },
+  "rt_decl": {
+   "value": 1.0,
+   "unit": "% per quarter",
+   "year": 2026,
+   "source": "Globes",
+   "url": "https://en.globes.co.il/en/article-1001550895",
+   "quote": "would be reduced by 1% each quarter",
+   "note": "Proposed decline of the first-tier tariff"
+  },
+  "rt_burden": {
+   "value": 900.0,
+   "unit": "NIS million",
+   "year": 2026,
+   "source": "Globes",
+   "url": "https://en.globes.co.il/en/article-1001550895",
+   "quote": "would add almost NIS 900 million to the tariff",
+   "note": "Extra cost of the further roof expansion under the existing model; the article gives the number of roofs"
+  },
+  "rt_burden_pct": {
+   "value": 2.5,
+   "unit": "% of the tariff",
+   "year": 2026,
+   "source": "Globes",
+   "url": "https://en.globes.co.il/en/article-1001550895",
+   "quote": "about 2.5% of it",
+   "note": "Same burden, as a share of the electricity tariff"
+  },
+  "pv_2024": {
+   "value": 900.0,
+   "unit": "MW",
+   "year": 2024,
+   "source": "pv magazine",
+   "url": "https://www.pv-magazine.com/2025/03/31/israel-installs-900-mw-of-pv-capacity-in-2024",
+   "quote": "installed 900 MW of photovoltaic capacity",
+   "note": "Electricity Authority data"
+  },
+  "pv_2023": {
+   "value": 1.1,
+   "unit": "GW",
+   "year": 2023,
+   "source": "pv magazine",
+   "url": "https://www.pv-magazine.com/2025/03/31/israel-installs-900-mw-of-pv-capacity-in-2024",
+   "quote": "1.1 GW of new PV capacity installed in 2023",
+   "note": ""
+  },
+  "roofs_target": {
+   "value": 1.6,
+   "unit": "GW",
+   "year": 2030,
+   "source": "pv magazine",
+   "url": "https://www.pv-magazine.com/2025/03/31/israel-installs-900-mw-of-pv-capacity-in-2024",
+   "quote": "aiming to add 1.6 GW of solar by 2030",
+   "note": "The 100,000 Solar Roofs programme"
+  },
+  "re_conn_2025": {
+   "value": 1.3,
+   "unit": "GW",
+   "year": 2025,
+   "source": "NewKerala (Electricity Authority report)",
+   "url": "https://www.newkerala.com/news/a/israels-production-renewable-green-energies-16-times-higher-839.htm",
+   "quote": "record renewable energy connections of 1.3 GW were achieved",
+   "note": "Secondary report of an Electricity Authority release"
+  },
+  "il_rocof": {
+   "value": 3.0,
+   "unit": "Hz/s",
+   "year": 2023,
+   "source": "Noga",
+   "url": "https://www.noga-iso.co.il/media/xtlfsuzk/technical-requirements-for-a-standalone-bess-managed-by-the-system-operator-v1123.pdf",
+   "quote": "operate normally for Rate of Change of Frequency of up to 3 Hz/s",
+   "note": "Requirement for stand-alone batteries on the high-voltage grid, version 11.2023"
+  }
+ },
+ "derived": {
+  "re_gap": 14.0,
+  "pace_need": 2.8,
+  "pace_recent": 1.75,
+  "stor_growth": 15.0,
+  "stor_vs_peak": 58.8235294117647,
+  "stor_vs_target": 3.9130434782608696,
+  "tender_need": 75.0,
+  "tender_noga": 83.33333333333333,
+  "tender_target": 65.21739130434783,
+  "bid_cover": 2.6666666666666665,
+  "ormat_dur": 4.0,
+  "il_dur": 4.0,
+  "il_2020_dur": 3.9536679536679538,
+  "inss_gap": 10000.0,
+  "inss_conn_sh": 41.1764705882353,
+  "grid_re_sh": 54.54545454545455,
+  "inss_pace": 2.0,
+  "pace_ratio": 1.5384615384615383,
+  "unmet_growth": 1.5230769230769232,
+  "dc_total": 27000.0,
+  "dc_total_peak": 1.7647058823529411,
+  "dc_app_peak": 9.803921568627452,
+  "dc_app_gas": 11.574967204259588,
+  "dc_rej_peak": 1.6339869281045751,
+  "roof_growth": 29.230769230769237,
+  "sp_dist_sh": 40.0,
+  "as_sh_lo": 4.444444444444445,
+  "as_sh_hi": 5.555555555555555
+ },
+ "sections": [
+  {
+   "key": "abstract",
+   "head": "Abstract",
+   "paras": [
+    "Israel's power system is small, mostly gas-fired and run as an electric island, so every service that keeps frequency and voltage steady has to be found inside the country [1, 2]. It is also changing fast: renewables supplied over 16% of consumption at the end of 2025, from about 8 GW of capacity [3], against a target of 30% of generation by 2030 [4]. This review asks what that transition now depends on: the network, storage, the system services that batteries and inverters must supply, and the tariff rules that decide who builds what.",
+    "Five findings frame the rest. First, the binding constraint is the network, not the panels. The 2030 goal needs 17,000 MW of renewable capacity and only 7,000 MW had been connected by late 2025 [5], so about 2 GW a year must connect, 1.5 times the record year [6]. Second, the renewable share has to rise by about 2.8 percentage points a year to reach the target, against about 1.8 in the two years to 2025; the two shares use different definitions, so the comparison is indicative. Third, storage is the fastest-moving part: the Electricity Authority expects over 9,000 MW by 2030, at least 15 times the less than 600 MW of 2024 [7], and the first central tender awarded 1.5 GW, which is 75% of the modelled power need [8, 9]. Fourth, data centres have become a rival claim on the same wires: connection requests of about 27,000 MW stand against a 2024 peak of 15.3 GW, and Noga froze new requests for 140 days in July 2026 [7, 10, 11]. Fifth, the tariff that has driven rooftop solar, a flat NIS 0.48 to 0.54 per kWh at every hour, expires at the end of 2026 [12].",
+    "Every number in this review is read from a cited page (a sentence copied from it is stored with each figure) or computed from those figures. Where sources differ in scope, the text says so. Judgements are marked as assessments and are not sourced figures. This review is the Israeli sequel to <a href=\"grid_services_review.html\">the grid services review</a>, which sets out the services and how other countries buy them."
+   ]
+  },
+  {
+   "key": "scorecard",
+   "head": "Where Israel stands against its own numbers",
+   "paras": [
+    "The first table sets each current figure beside the benchmark it is measured against and the size of the gap. Benchmarks come from different bodies (the Ministry of Energy, the Electricity Authority, the State Comptroller, the system operator) and do not all share a year or a definition, so each row names its basis. The gaps are arithmetic on the cited figures, not forecasts."
+   ]
+  },
+  {
+   "key": "system",
+   "head": "The system and what it has to carry",
+   "paras": [
+    "The sector's installed capacity was 24.6 GW in 2024. Natural gas produced 72% of electricity that year and coal 14% [7]. Gas-fired capacity stood at 12,959 MW at the end of June 2025, and the Authority expects conventional capacity to reach 18.9 GW in 2030 [7]. Peak demand in 2024 was 15.3 GW, reached in July [7]; the report prints the unit as megawatt-hours in its text, and the figure is read here as gigawatts.",
+    "<b>An electric island.</b> Noga's own engineers describe frequency response as a matter of great importance in an islanded system [2]. An Israeli feasibility study that treats the grid as an electric island notes that the country currently lacks operational ancillary-service markets [1]. The INSS adds that gas-based generation is concentrated at a small number of sites and that delivery depends on the national transmission system [13].",
+    "<b>Adequacy.</b> The State Comptroller's audit looked at whether enough plant will exist. In a scenario with delayed power plants it expected an installed capacity shortfall of 1,180 MW in 2027 and unmet demand of 6.5 hours in 2027, rising to 9.9 hours in 2028, a factor of 1.5 [14]. It also recorded Noga's warning of a risk of gas shortages for generation beginning in 2026, with damage of at least NIS 186 million in 2030 [14]. Adequacy is outside this review, but it matters here: when new firm plant is late, the system leans harder on the existing gas fleet, which also supplies most of the stability services (an assessment, not a sourced figure)."
+   ]
+  },
+  {
+   "key": "solar",
+   "head": "Solar growth against the 2030 and 2035 targets",
+   "paras": [
+    "<b>Additions.</b> Israel installed 1.1 GW of PV in 2023 and 900 MW in 2024 [15]. The Authority counts roughly 1 GW of renewable capacity connected in 2024 [7], and a secondary report of its 2025 release gives a record 1.3 GW of connections [6].",
+    "<b>Share.</b> The Ministry of Energy puts renewable capacity at about 8 GW at the end of 2025, supplying over 16% of consumption [3]. The State Comptroller measured 12.5% of generation at the end of 2023 [14]. The target is 30% of generation by 2030 [4], a gap of 14 points on the figures above, which are measured on different bases (consumption in one, generation in the other). The pace needed is 2.8 points a year against a recent pace of about 1.8; treat that as an order of magnitude only.",
+    "<b>Rooftops.</b> Residential rooftop installations numbered 8,400 in 2025, against 6,500 in 2024, a rise of 29.2% [16]. The Solar Roofs programme aims to add 1.6 GW by 2030 [15]. An industry estimate puts more than 60% of installed PV capacity in dual-use installations, where solar shares land with another use [17].",
+    "<b>Beyond 2030.</b> The ministry now targets 26 GW of renewables by 2035 [3], and the draft storage policy says renewable targets of 35 to 40% of generation for 2035 are under examination [18]. For scale, the regulator's earlier modelling linked the 30% goal to roughly 12 GW of solar [9]."
+   ]
+  },
+  {
+   "key": "grid",
+   "head": "The wires: connection, transmission and the queue",
+   "paras": [
+    "The INSS counts 17,000 MW of cumulative renewable capacity as the requirement for the 2030 goal and 7,000 MW as connected, so 10,000 MW remain and 41.2% is done [5]. Spread over the years left that is 2 GW a year, 1.5 times the record 1.3 GW connected in 2025 [6].",
+    "The transmission programme the INSS describes costs about NIS 22 billion, of which about NIS 12 billion, or 54.5%, is designated for connecting renewable facilities [5]. The INSS also notes that statutory approval of new lines can take many years, and discusses publishing the connection queue so that developers can see how many megawatts await connection [13].",
+    "The State Comptroller found that only 5 MW of solar-with-storage had been built at the time of its audit. Noga recommended storage of 1,800 MW by 2030, while the government target cited was 2,300 MW, and the audit noted that Noga had not yet prepared a plan to follow storage deployment [14]."
+   ]
+  },
+  {
+   "key": "datacentres",
+   "head": "A new claim on the same grid: data centres",
+   "paras": [
+    "In July 2026 Noga halted processing of new server-farm connection requests for 140 days [10]. In about two months it had received requests of about 19,000 MW, on top of a backlog of 8,000 MW [10, 11]: together 27,000 MW, or 1.8 times the 2024 peak demand of 15.3 GW [7]. Noga said that, absent a change, it would have to turn down requests totalling over 25,000 MW, 1.6 times that peak [10]. For a sense of scale, demand reached 14,655 MW on the hottest day of 2026 up to the date of the report [10].",
+    "Globes reports that connections of over 1,500 MW have been approved and that the capacity of the system has been used up until 2035 [11]. That approved amount equals 9.8% of the 2024 peak and 11.6% of existing gas-fired capacity. Reports differ on how much has been committed so far; the Authority and Noga are quoted with different figures in the press, so the approved amount is a lower bound [10, 11].",
+    "<b>Why this belongs in a solar-and-storage review.</b> Globes reports that the long neglect of the grid makes it hard to connect both solar plants and large customers such as server farms [11]. Data centres are firm, flat loads that solar supplies only in daylight, so without storage they draw on the same gas fleet and the same corridors the renewable programme needs. That is an assessment; no source quantifies the overlap."
+   ]
+  },
+  {
+   "key": "storage",
+   "head": "Storage: how much, what kind and on what terms",
+   "paras": [
+    "<b>In place and expected.</b> The Electricity Authority counted less than 600 MW of storage in 2024 and forecasts over 9,000 MW in 2030, which is 58.8% of the 2024 peak and 3.9 times the 2,300 MW government target cited in the Comptroller's audit [7, 14]. The draft storage policy agrees on the starting point, about 600 MW installed in 2025, and expects an energy capacity of about 40,200 MWh by 2030, of which about 3,600 MW (40% of the forecast) would sit on the distribution grid [18].",
+    "<b>What the system needs.</b> The draft puts the transmission-level need at 1,800 to 2,000 MW with a multi-hour discharge, and the storage needed for ancillary services at 400 to 500 MW [18]. The latter is only 4.4 to 5.6% of the forecast fleet. In plain terms, most of the storage Israel expects is for moving solar energy in time, not for holding frequency; the system services take a small share of the megawatts (an assessment from those figures). The regulator's earlier modelling reached the same shape: about 2 GW and 8 GWh, a duration of 4 hours [9].",
+    "<b>The central tender.</b> The first high-voltage tender drew 29 projects totalling 4 GW, 2.7 times the 1.5 GW awarded across 11 projects [8]. The awarded volume is 75% of the modelled power need, 83.3% of Noga's recommended 2030 storage and 65.2% of the government target. Winners included Enlight, EDF, Noy Storage, B-Light, Allied and Ormat [19]. Ormat's two projects total about 300 MW and 1,200 MWh, a duration of 4 hours, under fixed-price tolling agreements of 15 years [20]. The earlier 2020 round procured 777 MW of PV with 3,072 MWh of storage, a duration of 4 hours [9]. Published prices for the 2025 tender appear in the press in inconsistent units, so this review does not quote them.",
+    "<b>Rules of the road in the draft policy.</b> The draft sets out the terms under which storage connects. For behind-the-meter systems on the flexible-export track, export at the connection point is limited to 15 kW, with a penalty tariff of 150% of the generation tariff above it [18]. On dispatch limits, a plant may be asked to limit operation for up to 100 hours a year without compensation, and a connection request above 300 hours of such limits gets no positive reply; up to 50 extra cycles a year are paid [18]. Real-time operation and the half-hourly schedule-deviation rule start no earlier than 2028 [18]. The draft says storage targets are to be computed rather than set as norms, and proposes market-based schemes instead of quotas [18]."
+   ]
+  },
+  {
+   "key": "services",
+   "head": "System services and grid forming",
+   "paras": [
+    "Israel's first ancillary service is fast frequency response. Noga published an outline in June 2024 [21] and asked for participants in a pilot [22]; the cost is to be recovered through the system-service tariff the Authority publishes each year [21]. No price or volume series has been published that this review could find.",
+    "On the technical side, Noga's requirements for stand-alone batteries on the high-voltage grid include operating normally through a rate of change of frequency of up to 3 Hz per second [23]. In July 2026 Noga issued a type-test specification for grid-forming battery inverters on the high-voltage grid [24]. The Ministry of Energy's RFI records that Noga is evaluating demand response [25], and Noga has opened an RFI on repowering an existing steam-cycle plant in a hybrid configuration [26]. Noga has also asked for risk assessments of utility-scale lithium-ion batteries sited near substations and power stations [27].",
+    "The draft storage policy refers to synthetic inertia and black-start capability and wants the system operator to have full control of storage dispatch, but sets no grid-forming megawatt target and quantifies no curtailment [18]. The services themselves, and the way Great Britain, Australia, Ireland and others buy them, are covered in <a href=\"grid_services_review.html\">the grid services review</a>."
+   ]
+  },
+  {
+   "key": "tariffs",
+   "head": "Tariffs: what rooftop solar and storage are paid",
+   "paras": [
+    "Owners of rooftop systems of up to 630 kW are paid NIS 0.48 to 0.54 per kWh at every hour of the day, a tariff set to expire at the end of 2026 [12]. The ministry's proposal under review splits roofs into three tiers: a fixed tariff for the smallest roofs that falls by 1% each quarter; a lower daytime and higher night-time rate from 30 to 100 kW to encourage batteries; and a competitive market model with a premium for the largest [12]. Under the existing model, the further expansion the article describes would add almost NIS 900 million, about 2.5% of the tariff [12]. The flat all-hours rate pays the same for midday exports as for evening ones, which is why the proposal moves toward time-varying rates (an assessment).",
+    "<b>Storage and system charges.</b> The Authority introduced a supplementary tariff for distributed solar that uses storage, to shift solar output to night-time hours [9]. In 2026 a dispute arose over a system-service charge on rooftop solar connected to storage: the Authority told the Israel Electric Corporation to suspend retroactive collection and examine the matter [28, 29]. Retail tariffs continue to use a time-of-use structure [30]."
+   ]
+  },
+  {
+   "key": "conclusion",
+   "head": "Conclusion",
+   "paras": [
+    "The figures in this review point one way: the pace of Israel's solar and storage build-out now depends less on installing equipment than on the system around it (an assessment). Four constraints stand out, in the order the sources support them. <b>The network.</b> 10,000 MW of the capacity needed for 2030 is still to be connected, and the connection rate would have to be 1.5 times the record year [5, 6]. <b>Storage.</b> The Authority forecasts over 9,000 MW by 2030, while the first central tender awarded 1.5 GW, 65.2% of the 2,300 MW government target [7, 8, 14]. <b>Competing demand.</b> Data-centre requests of about 27,000 MW are 1.8 times the 2024 peak [7, 10, 11]. <b>The price signal.</b> The flat rooftop tariff of NIS 0.48 to 0.54 per kWh ends in 2026, and its replacement is still a proposal [12].",
+    "Three things are well supported by the sources: the gap between connected and needed renewable capacity, the distance between forecast storage and what has been awarded so far, and the size of the data-centre queue against peak demand. Three are not established. First, whether system services will become binding before energy shifting does: the ancillary-service storage need is only 4.4 to 5.6% of the forecast fleet [7, 18], and no inertia figure for the Israeli system is public. Second, how much solar is curtailed today, which no source publishes. Third, how the storage numbers fit together. The 2030 storage figures differ because they measure different things: a transmission-grid requirement of 1,800 to 2,000 MW, a government target of 2,300 MW and a forecast of everything that will be built, over 9,000 MW [7, 14, 18]. That reconciliation is our reading, and the final policy should state it."
+   ]
+  },
+  {
+   "key": "outlook",
+   "head": "Outlook and suggestions",
+   "paras": [
+    "These are suggestions for discussion, the author's reading of the evidence above. They are not sourced findings, and each one names the evidence it rests on. The last table lists the dated events that would confirm or change the picture.",
+    "<b>For the regulator and the system operator.</b> (a) Publish the connection queue and the volume of renewable output curtailed, each by voltage level. The INSS already discusses publishing the queue [13], and no curtailment figure was found for this review. (b) Move rooftop and storage payments to rates that vary through the day, as the ministry's proposal begins to do [12]. A flat NIS 0.48 to 0.54 rate pays the same for midday and evening output. (c) Publish volumes and prices for fast frequency response from its first procurement, so that investors can judge how much of a battery's revenue system services can carry [21]. (d) State the grid-forming requirement in megawatts, not only as a test specification; the draft storage policy sets no such target [18, 24]. (e) Decide how data centres are connected before further capacity is committed, for example by tying firm connection to on-site storage or curtailable load. The evidence is the queue of 27,000 MW against the 1,500 MW already approved [10, 11].",
+    "<b>For developers and investors.</b> (a) Size new storage for a duration of about 4 hours, which is what the regulator's modelling and the 4-hour tender projects share [9, 20]. (b) Do not rely on system services for the revenue case: the services take 4.4 to 5.6% of the forecast storage, so energy shifting has to carry most of it, and its value depends on tariff structure. (c) Plan for dispatch limits. The draft allows up to 100 hours a year of uncompensated limits and refuses connection above 300 hours [18]. (d) For rooftop projects, test the investment case without the flat tariff after 2026.",
+    "<b>For the next edition of this review.</b> The most valuable additions are: hourly system load and renewable output from Noga, which would allow the midday-minimum and curtailment question to be quantified instead of left open; the final storage policy; any published results of the frequency-response pilot; and a link to the Israel PV and storage cost index on this site, so that the policy numbers can be turned into levelised costs."
+   ]
+  },
+  {
+   "key": "limits",
+   "head": "Limits of this review",
+   "paras": [
+    "<b>Machine-assisted reading of PDFs.</b> Several figures come from long PDFs (the Authority's sector report, the State Comptroller's audit, the INSS paper and the Hebrew draft storage policy) read through a page summary and checked against the quoted sentence. Page numbers for the Hebrew draft are approximate. Check the figures against the originals before commercial use.",
+    "<b>Mixed bases.</b> The 2023 and 2025 renewable shares are measured differently (generation and consumption), the Authority prints its peak-demand unit inconsistently, and the INSS capacity figures are cumulative requirements, not forecasts. The rows in the first table say which is which.",
+    "<b>Press sources.</b> The data-centre figures, the tariff proposal and the secondary report of the 2025 connections come from the press and should be checked against Noga and Authority publications.",
+    "<b>Not found.</b> No public figure for curtailment of renewables, no inertia figure for the Israeli system and no price or volume series for ancillary services were found in the sources used. Storage tender prices are reported in inconsistent units and are not quoted.",
+    "<b>Assessments.</b> Sentences marked as assessments are the author's reading of the cited sources."
+   ]
+  }
+ ],
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://www.mdpi.com/1996-1073/18/11/2836",
+   "text": "Feasibility analysis of storage and renewable ancillary services in an electric-island grid, MDPI Energies (2025)"
+  },
+  {
+   "n": 2,
+   "url": "https://www.mdpi.com/1996-1073/16/8/3595",
+   "text": "Poliak and Shmilovitz (Noga ISO), assessing frequency response in an islanded system, MDPI Energies (2023)"
+  },
+  {
+   "n": 3,
+   "url": "https://www.pv-magazine.com/2026/05/29/israel-targets-26-gw-of-renewables-by-2035/",
+   "text": "pv magazine"
+  },
+  {
+   "n": 4,
+   "url": "https://iea-pvps.org/about-iea-pvps/members/israel/",
+   "text": "IEA PVPS"
+  },
+  {
+   "n": 5,
+   "url": "https://www.inss.org.il/wp-content/uploads/2025/12/Special-Publication-281225-sp.pdf",
+   "text": "INSS"
+  },
+  {
+   "n": 6,
+   "url": "https://www.newkerala.com/news/a/israels-production-renewable-green-energies-16-times-higher-839.htm",
+   "text": "NewKerala (Electricity Authority report)"
+  },
+  {
+   "n": 7,
+   "url": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/General_2024_25_Report.pdf",
+   "text": "Israel Electricity Authority"
+  },
+  {
+   "n": 8,
+   "url": "https://www.enerdata.net/publications/daily-energy-news/israel-awards-15-gw-energy-storage-across-11-projects-latest-tender.html",
+   "text": "Enerdata"
+  },
+  {
+   "n": 9,
+   "url": "https://www.energy-storage.news/israel-adds-energy-storage-friendly-tariffs-to-maximise-renewable-energy-potential",
+   "text": "Energy-Storage.news"
+  },
+  {
+   "n": 10,
+   "url": "https://www.jpost.com/business-and-innovation/tech-and-start-ups/article-903172",
+   "text": "Jerusalem Post"
+  },
+  {
+   "n": 11,
+   "url": "https://en.globes.co.il/en/article-1001550108",
+   "text": "Globes"
+  },
+  {
+   "n": 12,
+   "url": "https://en.globes.co.il/en/article-1001550895",
+   "text": "Globes"
+  },
+  {
+   "n": 13,
+   "url": "https://www.inss.org.il/publication/electricity-system/",
+   "text": "INSS, Securing Israel's electricity system: renewable energy, decentralization and climate security (2025)"
+  },
+  {
+   "n": 14,
+   "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2024/2024.11-75A-PartB/EN/2024.11-75A-PartB-202-Electricity-2030-Taktzir-EN.pdf",
+   "text": "State Comptroller of Israel"
+  },
+  {
+   "n": 15,
+   "url": "https://www.pv-magazine.com/2025/03/31/israel-installs-900-mw-of-pv-capacity-in-2024",
+   "text": "pv magazine"
+  },
+  {
+   "n": 16,
+   "url": "https://www.timesofisrael.com/liveblog_entry/installation-of-solar-roofs-on-homes-jumped-30-last-year-ministry-says/",
+   "text": "Times of Israel"
+  },
+  {
+   "n": 17,
+   "url": "https://www.pv-magazine.com/region/israel/",
+   "text": "pv magazine"
+  },
+  {
+   "n": 18,
+   "url": "https://www.gov.il/BlobFolder/rfp/se-121126/he/energy-storage-121126.pdf",
+   "text": "Israel Ministry of Energy"
+  },
+  {
+   "n": 19,
+   "url": "https://www.mercomindia.com/israel-winners-energy-storage-auction",
+   "text": "Mercom India, Israel announces winners of 1.5 GW energy storage auction"
+  },
+  {
+   "n": 20,
+   "url": "https://www.ess-news.com/?p=4172",
+   "text": "ESS News"
+  },
+  {
+   "n": 21,
+   "url": "https://www.noga-iso.co.il/media/mqgl1ecv/ffr-first-ancillary-service-israel-for-public-sharing-260624.pdf",
+   "text": "Noga, outline for establishing a fast frequency response ancillary service (June 2024)"
+  },
+  {
+   "n": 22,
+   "url": "https://www.noga-iso.co.il/media/3twgdqsz/בקשה-לקבלת-הצעות-rfi-להשתתפות-בפיילוט-לבחינת-שירות-נלווה-ffr.pdf",
+   "text": "Noga, RFI for a pilot to test the FFR ancillary service"
+  },
+  {
+   "n": 23,
+   "url": "https://www.noga-iso.co.il/media/xtlfsuzk/technical-requirements-for-a-standalone-bess-managed-by-the-system-operator-v1123.pdf",
+   "text": "Noga"
+  },
+  {
+   "n": 24,
+   "url": "https://www.noga-iso.co.il/media/laqhgbjz/דרישות-לבדיקות-ממירי-אגירה-למתקני-מתח-עליון-2026-07.pdf",
+   "text": "Noga, BESS grid-forming inverter test specification (22 July 2026)"
+  },
+  {
+   "n": 25,
+   "url": "https://www.gov.il/BlobFolder/rfp/tender-11-2026/he/rfi-11-2026.pdf",
+   "text": "State of Israel Ministry of Energy, RFI 11-2026 (Noga evaluating demand response)"
+  },
+  {
+   "n": 26,
+   "url": "https://www.noga-iso.co.il/media/efhd3my4/extension-hybrid-repowering.pdf",
+   "text": "Noga, RFI extension: hybrid repowering of an existing steam-cycle plant (July 2026)"
+  },
+  {
+   "n": 27,
+   "url": "https://www.noga-iso.co.il/media/kaqnhbhh/rfi-risk-assessment-of-utility-scale-bess.pdf",
+   "text": "Noga, RFI on risk assessment of utility-scale BESS (describes Noga)"
+  },
+  {
+   "n": 28,
+   "url": "https://en.globes.co.il/en/article-1001531374",
+   "text": "Globes, IEC suspends 'service' charges for rooftop solar panels (7 January 2026)"
+  },
+  {
+   "n": 29,
+   "url": "https://en.globes.co.il/en/article-1001547094",
+   "text": "Globes, IEC forced to cut retroactive charges for rooftop solar panels (25 June 2026)"
+  },
+  {
+   "n": 30,
+   "url": "https://www.gov.il/BlobFolder/rfp/tender-11-2026/he/RFI%2011-26-annex-a.pdf",
+   "text": "Israel Ministry of Energy, RFI 11-2026 annex A: Electricity Authority time-of-use tariff structure"
+  }
+ ],
+ "counts": {
+  "facts": 79,
+  "sources": 17
+ }
+}

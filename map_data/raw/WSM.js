@@ -1,0 +1,1 @@
+window.__pvRaw("WSM",{"18615":[["type","way"],["id",1380459707],["lat",-13.8240809],["lon",-171.89515795],["area_m2",7768.1],["tag name","Malaefono Solar Development"],["tag plant:method","photovoltaic"],["tag plant:output:electricity","3 MW"],["tag plant:source","solar"],["tag power","plant"],["tag start_date","2026-01-01"]]});

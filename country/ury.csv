@@ -1,0 +1,79 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+17246,Alto Cielo,Solar PV,20.0,"MW, basis not stated",,,,Alto Cielo S. A.,-30.419342,-57.45999,"gppd, osm"
+17247,Arapey Solar,Solar PV,10.0,"MW, basis not stated",,,,Giacotte S. A.,-30.871795,-57.454352,"gppd, osm"
+17248,Casalko,Solar PV,1.75,"MW, basis not stated",,,,Casalko S.A.,-32.209676,-58.005055,"gppd, osm"
+17249,Del Litoral,Solar PV,16.0,"MW, basis not stated",,,,Jolipark S. A.,-31.439934,-57.864292,"gppd, osm"
+17250,DICANO,Solar PV,11.25,"MW, basis not stated",,,,,-32.296,-58.025,gppd
+17251,El Naranjal,Solar PV,50.0,"MW, basis not stated",,,,Colidim S.A.,-31.261535,-57.872032,"gppd, osm"
+17252,FENIMA,Solar PV,9.5,"MW, basis not stated",,,,,-32.296,-58.02,gppd
+17253,La Jacinta,Solar PV,50.0,"MW, basis not stated",,2015.0,,Jacinta Solar Farm S.R.L.,-31.430563,-57.90798,"gppd, osm"
+17254,Manafra Solar,Solar PV,20.0,"MW, basis not stated",,,,Giacote S.A.,-32.607588,-57.437823,"gppd, osm"
+17255,Natelu,Solar PV,9.5,"MW, basis not stated",,,,Natelu S.A.,-33.260901,-57.991558,"gppd, osm"
+17256,PETILCORAN,Solar PV,9.5,"MW, basis not stated",,,,,-32.296,-58.015,gppd
+17257,Raditon,Solar PV,8.0,"MW, basis not stated",,,,Raditon S. A.,-32.386669,-58.133049,"gppd, osm"
+17258,Yarnel,Solar PV,9.5,"MW, basis not stated",,,,Yarnel S.A.,-32.686206,-57.605534,"gppd, osm"
+17951,Parque Fotovoltaico Punta del Tigre,Solar PV,30.0,MWdc,,,,UTE,-34.75062,-56.553776,osm
+17958,Vignano / TS / Abril,Solar PV,3.0,"MW, basis not stated",,,,,-32.295012,-58.024063,osm
+17959,Fenima / Dicano / Petilcoran,Solar PV,30.25,"MW, basis not stated",,,,Fenima S.A.;Petilcoran S. A.;Dicano S.A.,-32.287396,-58.028083,osm
+152093,ALUR,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",,,,,-30.3301,-57.622,gppd
+152094,BIOENER,"Other (biomass, waste, geothermal, ...)",12.0,"MW, basis not stated",,,,,-30.9392,-55.5583,gppd
+152095,CARACOLES 1 del PARQUE EÓLICO ING. EMANUELE CAMBILARGIU,Wind,10.0,"MW, basis not stated",,,,,-34.6269,-54.9575,gppd
+152096,CARACOLES 2 del PARQUE EÓLICO ING. EMANUELE CAMBILARGIU,Wind,10.0,"MW, basis not stated",,,,,-34.6481,-54.9661,gppd
+152097,COLONIA ARIAS,Wind,70.0,"MW, basis not stated",,,,,-33.8289,-56.5739,gppd
+152098,CONSTITUCIÓN,Hydro,333.0,"MW, basis not stated",,,,,-33.056,-57.4524,gppd
+152099,CTR,Gas,212.0,"MW, basis not stated",,,,,-34.8265,-56.2366,gppd
+152100,CUCHILLA DEL PERALTA I,Wind,50.0,"MW, basis not stated",,,,,-32.5701,-56.444,gppd
+152101,DR. GABRIEL TERRA,Hydro,152.0,"MW, basis not stated",,,,,-32.8319,-56.4221,gppd
+152102,ENGRAW,Wind,3.6,"MW, basis not stated",,,,,-34.2042,-55.748,gppd
+152103,FENIROL,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",,,,,-31.6987,-55.9331,gppd
+152104,GALOFER,"Other (biomass, waste, geothermal, ...)",14.0,"MW, basis not stated",,,,,-33.2505,-54.4018,gppd
+152105,JUAN PABLO TERRA,Wind,67.2,"MW, basis not stated",,,,,-30.409,-56.6401,gppd
+152106,LAS ROSAS,"Other (biomass, waste, geothermal, ...)",1.2,"MW, basis not stated",,,,,-34.8189,-54.9721,gppd
+152107,LIDERDAT,"Other (biomass, waste, geothermal, ...)",5.0,"MW, basis not stated",,,,,-32.3035,-58.0887,gppd
+152108,LUZ DE LOMA,Wind,20.0,"MW, basis not stated",,,,,-33.8663,-56.3405,gppd
+152109,LUZ DE MAR,Wind,18.0,"MW, basis not stated",,,,,-33.8763,-56.3505,gppd
+152110,LUZ DE RÍO,Wind,50.0,"MW, basis not stated",,,,,-33.8855,-56.4428,gppd
+152111,MARYSTAY,Wind,2.0,"MW, basis not stated",,,,,-34.6323,-56.5932,gppd
+152112,MELOWIND,Wind,50.0,"MW, basis not stated",,,,,-32.5828,-54.2302,gppd
+152113,MINAS I,Wind,42.0,"MW, basis not stated",,,,,-34.4647,-55.3065,gppd
+152114,MONTES DEL PLATA,"Other (biomass, waste, geothermal, ...)",180.0,"MW, basis not stated",,,,,-34.2196,-58.0495,gppd
+152115,MOTORES CENTRAL BATLLE,Oil,80.0,"MW, basis not stated",,,,,-34.8861,-56.1977,gppd
+152116,NUEVO MANANTIAL CENTRAL 2,Wind,4.0,"MW, basis not stated",,,,,-34.2862,-54.04,gppd
+152117,PAMPA,Wind,141.6,"MW, basis not stated",,,,,-32.2467,-56.215,gppd
+152118,PARQUE EÓLICO 18 DE JULIO,Wind,10.0,"MW, basis not stated",,,,,-33.6516,-53.5755,gppd
+152119,PARQUE EÓLICO ARTILLEROS,Wind,65.1,"MW, basis not stated",,,,,-34.3499,-57.5554,gppd
+152120,PARQUE EÓLICO CARAPÉ I,Wind,51.0,"MW, basis not stated",,,,,-34.395,-54.6951,gppd
+152121,PARQUE EÓLICO CARAPÉ II,Wind,40.0,"MW, basis not stated",,,,,-34.4028,-54.6783,gppd
+152122,PARQUE EÓLICO FLORIDA I,Wind,50.0,"MW, basis not stated",,,,,-34.0959,-56.1026,gppd
+152123,PARQUE EÓLICO FLORIDA II,Wind,49.5,"MW, basis not stated",,,,,-34.1172,-56.0892,gppd
+152124,PARQUE EÓLICO JULIETA,Wind,3.6,"MW, basis not stated",,,,,-33.0857,-55.1711,gppd
+152125,PARQUE EÓLICO KIYÚ,Wind,49.2,"MW, basis not stated",,,,,-34.6698,-56.8018,gppd
+152126,PARQUE EÓLICO LIBERTAD,Wind,7.7,"MW, basis not stated",,,,,-34.6346,-56.5865,gppd
+152127,PARQUE EÓLICO LOMA ALTA - CENTRAL 1,Wind,14.0,"MW, basis not stated",,,,,-34.2862,-54.0603,gppd
+152128,PARQUE EÓLICO MAGDALENA,Wind,17.2,"MW, basis not stated",,,,,-34.7458,-56.5731,gppd
+152129,PARQUE EÓLICO MALDONADO,Wind,50.0,"MW, basis not stated",,,,,-34.5154,-54.9075,gppd
+152130,PARQUE EÓLICO MALDONADO II,Wind,50.0,"MW, basis not stated",,,,,-34.4397,-54.8887,gppd
+152131,PARQUE EÓLICO MARÍA LUZ,Wind,9.75,"MW, basis not stated",,,,,-34.2931,-56.5275,gppd
+152132,PARQUE EÓLICO NUEVO PASTORALE I,Wind,49.2,"MW, basis not stated",,,,,-33.8948,-56.9202,gppd
+152133,PARQUE EÓLICO ROSARIO,Wind,9.0,"MW, basis not stated",,,,,-34.2265,-57.3366,gppd
+152134,PARQUE EÓLICO SOLÍS DE MATAOJO,Wind,10.0,"MW, basis not stated",,,,,-34.6403,-55.5541,gppd
+152135,PARQUE EÓLICO VENTUS I,Wind,9.0,"MW, basis not stated",,,,,-34.2805,-57.3341,gppd
+152136,PARQUE EÓLICO VILLA RODRÍGUEZ,Wind,10.0,"MW, basis not stated",,,,,-34.3783,-56.5944,gppd
+152137,PERALTA I GCEE,Wind,58.75,"MW, basis not stated",,,,,-32.5826,-56.3946,gppd
+152138,PERALTA II GCEE,Wind,58.75,"MW, basis not stated",,,,,-32.6004,-56.4196,gppd
+152139,PONLAR,"Other (biomass, waste, geothermal, ...)",7.5,"MW, basis not stated",,,,,-31.0751,-55.7559,gppd
+152140,PUNTA DEL TIGRE 7 Y 8,Gas,50.0,"MW, basis not stated",,,,,-34.7498,-56.5411,gppd
+152141,PUNTA DEL TIGRE A,Oil,300.0,"MW, basis not stated",,,,,-34.75,-56.5422,gppd
+152142,RINCÓN DE BAYGORRIA,Hydro,108.0,"MW, basis not stated",,,,,-32.8736,-56.8061,gppd
+152143,SALTO GRANDE,Hydro,945.0,"MW, basis not stated",,,,,-31.2749,-57.9382,gppd
+152144,SAN GREGORIO,Oil,1.44,"MW, basis not stated",,,,,-32.6135,-55.8344,gppd
+152145,SANTA FE,Wind,1.8,"MW, basis not stated",,,,,-34.6512,-56.5844,gppd
+152146,TALAS DEL MACIEL I,Wind,50.0,"MW, basis not stated",,,,,-33.6348,-56.7214,gppd
+152147,TALAS DEL MACIEL II,Wind,50.0,"MW, basis not stated",,,,,-33.605,-56.7117,gppd
+152148,TURBINA RÍO BRANCO,Oil,4.3,"MW, basis not stated",,,,,-32.6576,-53.3357,gppd
+152149,UPM,"Other (biomass, waste, geothermal, ...)",161.0,"MW, basis not stated",,,,,-33.1148,-58.2567,gppd
+152150,VALENTINES,Wind,70.0,"MW, basis not stated",,,,,-33.2672,-55.1021,gppd
+152151,WEYERHAEUSER,"Other (biomass, waste, geothermal, ...)",12.0,"MW, basis not stated",,,,,-31.6416,-55.9031,gppd
+152152,ZENDALEATHER,Gas,3.72,"MW, basis not stated",,,,,-34.8467,-56.2347,gppd
+181848,DataCenter de Google Uruguay,Data center,,,,,,Google,-34.815242,-55.995001,osm_dc
+178148,Datacenter Ingeniero José Luis Massera,Data center,,,,,,ANTEL,-34.72514,-55.947255,osm_dc

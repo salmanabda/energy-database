@@ -1,0 +1,33 @@
+{
+ "tech": "Hydro",
+ "label": "Pumped storage hydro",
+ "unit": "US$/kW",
+ "period": "2026Q4",
+ "base_year": 2026,
+ "end": 2036,
+ "xlsx": "israel_Hydro_cost_report.xlsx",
+ "docx": "israel_Hydro_cost_report.docx",
+ "html": "israel_Hydro_cost_report.html",
+ "segments": [
+  {
+   "segment": "pumped",
+   "label": "Pumped storage",
+   "basis": "Global reference",
+   "index": 4593,
+   "proj": {
+    "Conservative": {
+     "2030": 4593,
+     "2036": 4593
+    },
+    "Moderate": {
+     "2030": 4593,
+     "2036": 4593
+    },
+    "Advanced": {
+     "2030": 4484,
+     "2036": 4325
+    }
+   }
+  }
+ ]
+}

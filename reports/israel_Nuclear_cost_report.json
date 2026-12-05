@@ -1,0 +1,53 @@
+{
+ "tech": "Nuclear",
+ "label": "Nuclear",
+ "unit": "US$/kW",
+ "period": "2026Q4",
+ "base_year": 2026,
+ "end": 2036,
+ "xlsx": "israel_Nuclear_cost_report.xlsx",
+ "docx": "israel_Nuclear_cost_report.docx",
+ "html": "israel_Nuclear_cost_report.html",
+ "segments": [
+  {
+   "segment": "smr",
+   "label": "Small modular reactor (SMR)",
+   "basis": "Global reference",
+   "index": 9160,
+   "proj": {
+    "Conservative": {
+     "2030": 9160,
+     "2036": 9160
+    },
+    "Moderate": {
+     "2030": 9160,
+     "2036": 8624
+    },
+    "Advanced": {
+     "2030": 9160,
+     "2036": 7869
+    }
+   }
+  },
+  {
+   "segment": "large",
+   "label": "Large light-water reactor",
+   "basis": "Global reference",
+   "index": 8059,
+   "proj": {
+    "Conservative": {
+     "2030": 8059,
+     "2036": 8059
+    },
+    "Moderate": {
+     "2030": 8059,
+     "2036": 7587
+    },
+    "Advanced": {
+     "2030": 8059,
+     "2036": 6923
+    }
+   }
+  }
+ ]
+}

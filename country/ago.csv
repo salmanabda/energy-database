@@ -1,0 +1,29 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+21810,Central Fotovoltaica de Caraculo,Solar PV,25.0,"MW, basis not stated",,,,Solenova,-15.023905,12.623745,osm
+21811,Baía Farta Solar Plant,Solar PV,75.9,"MW, basis not stated",,2022.0,,PRODEL,-12.661469,13.184671,osm
+21945,Xangongo Hybrid Power Plant,Solar PV,5.0,"MW, basis not stated",,,,,-16.765305,14.983637,osm
+21947,Centra Solar Fotovoltaica da Estação Elevatória do Canal do Cafu,Solar PV,1.5,"MW, basis not stated",,,,,-16.491977,15.178744,osm
+21948,Central Fotovoltaica da Marlin – Chibia,Solar PV,5.94,"MW, basis not stated",,,,Marlin Granite,-15.282042,13.662292,osm
+21951,Central Solar Fotovoltaíca do Bíopio,Solar PV,144.9,"MW, basis not stated",,,,Empresa Pública de Produção de Electricidade,-12.39942,13.761344,osm
+21952,Central Híbrida do Longonjo,Solar PV,2.0,"MW, basis not stated",,,,,-12.916611,15.266882,osm
+21953,Londuimbali Hybrid Power Station,Solar PV,5.0,"MW, basis not stated",,,,Empresa Pública de Produção de Electricidade,-12.238214,15.32283,osm
+21955,Parque Solar Fotovoltaico do Cuito,Solar PV,14.65,"MW, basis not stated",,,,,-12.41997,16.857335,osm
+21956,Luena,Solar PV,27.0,"MW, basis not stated",,,,,-11.75617,19.949222,osm
+22342,Central Híbrida de Sanza Pombo,Solar PV,2.0,"MW, basis not stated",,,,,-7.311934,16.010366,osm
+22343,Saurimo,Solar PV,26.91,"MW, basis not stated",,,,,-9.673479,20.448274,osm
+22345,Lucapa,Solar PV,7.72,"MW, basis not stated",,,,,-8.483152,20.686817,osm
+128231,Biopio,Oil,22.8,"MW, basis not stated",,,,,-12.4706,13.7319,gppd
+128232,Biopio (hydro),Hydro,14.6,"MW, basis not stated",,,,,-12.4706,13.7319,gppd
+128233,Cambambe,Hydro,180.0,"MW, basis not stated",,,,,-9.7523,14.4809,gppd
+128234,Capanda,Hydro,520.0,"MW, basis not stated",,,,,-9.7955,15.4672,gppd
+128235,Cazenga,Gas,132.0,"MW, basis not stated",,,,,-8.8383,13.2344,gppd
+128236,Huambo,Oil,16.26,"MW, basis not stated",,,,,-12.76,15.75,gppd
+128237,Lobito,Gas,20.0,"MW, basis not stated",,,,,-12.37,13.57,gppd
+128238,Luanda Diesel,Oil,58.0,"MW, basis not stated",,,,,-8.8383,13.2344,gppd
+128239,Luanda Refinery,Oil,18.5,"MW, basis not stated",,,,,-8.8383,13.2344,gppd
+128240,Malongo,Oil,10.0,"MW, basis not stated",,,,,-5.55,12.2,gppd
+128241,Matala,Hydro,40.0,"MW, basis not stated",,,,,-14.7333,15.0333,gppd
+128242,Namibe,Gas,11.68,"MW, basis not stated",,,,,-15.1961,12.1522,gppd
+128243,Rio Luachimo,Hydro,16.0,"MW, basis not stated",,,,,-7.3,20.85,gppd
+128244,Xitoto,Oil,11.34,"MW, basis not stated",,,,,-15.3333,15.0,gppd
+183747,,Data center,,,,,,,-14.813566,13.441489,osm_dc

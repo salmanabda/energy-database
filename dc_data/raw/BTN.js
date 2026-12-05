@@ -1,0 +1,1 @@
+window.__pvRaw("BTN",{"181459":[["type","node"],["id",10182165798],["tag name","Community Information Center"],["tag operator","Nima Om"],["tag phone","+97517980169"],["tag telecom","data_center"]]});

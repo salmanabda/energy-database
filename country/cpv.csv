@@ -1,0 +1,7 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+6929,Praia,Solar PV,5.0,"MW, basis not stated",,,,,14.91,-23.544,gppd
+24585,"Sal 2,5 MW Solar PV",Solar PV,2.5,"MW, basis not stated",,2011.0,,Direcção Geral da Energia de Cabo Verde,16.626601,-22.913992,osm
+132620,Palmarejo,Oil,66.23,"MW, basis not stated",,,,,14.9,-23.55,gppd
+132621,Palmeira Electra,Oil,11.575,"MW, basis not stated",,,,,16.7667,-22.9833,gppd
+132622,Praia,Oil,10.0,"MW, basis not stated",,,,,14.928,-23.545,gppd
+181241,Data Center do Estado,Data center,,,,,,,14.926322,-23.495967,osm_dc

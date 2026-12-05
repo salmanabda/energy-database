@@ -1,0 +1,1 @@
+window.__pvRaw("EGY",{"181716":[["type","node"],["id",12638529683],["tag name","NutroCloud"],["tag operator","7tteam"],["tag ref","M1"],["tag telecom","data_center"],["tag website","https://nutro.cloud/"]]});

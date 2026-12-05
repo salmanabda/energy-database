@@ -1,0 +1,132 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+8757,Aalborg,Solar PV,16.6,"MW, basis not stated",,,,,57.2544,9.9886,gppd
+8758,Gadegårdsvejen Solcellepark,Solar PV,6.8,"MW, basis not stated",,2018.0,,,55.045322,15.07033,"gppd, osm"
+8759,Bornholm,Solar PV,10.0,"MW, basis not stated",,,,,55.155,14.87,gppd
+8760,Falster,Solar PV,10.0,"MW, basis not stated",,,,,54.825,11.975,gppd
+8761,Solcelleanlæg Pelsdyrparken,Solar PV,10.0,"MW, basis not stated",,2018.0,,,57.55777,9.947109,"gppd, osm"
+8762,Holbæk,Solar PV,10.0,"MW, basis not stated",,,,,55.76,11.72,gppd
+8763,Langelinje,Solar PV,10.0,"MW, basis not stated",,,,European Energy A/S,54.720066,11.288818,"gppd, osm"
+8764,Asnæs Solcellepark,Solar PV,43.2,"MW, basis not stated",,2015.0,Wirsol Solar AG,,55.647741,11.075162,"gppd, osm"
+8765,Læsø,Solar PV,10.0,"MW, basis not stated",,,,,57.295,11.015,gppd
+8766,Nees Solcellepark,Solar PV,39.8,"MW, basis not stated",,2017.0,,,56.386127,8.218623,"gppd, osm"
+8767,Sonderjylland,Solar PV,2.1,"MW, basis not stated",,2013.0,Danfoss Group,,55.0344,9.8195,gppd
+8768,Vandel,Solar PV,50.4,"MW, basis not stated",,,,,55.7,9.195,gppd
+76979,Solpark Tinglev,Solar PV,19.2,"MW, basis not stated",,2015.0,,,54.945791,9.268539,osm
+76980,,Solar PV,14.5,"MW, basis not stated",,2022.0,,,54.946561,9.276852,osm
+77062,Vollerup Solpark,Solar PV,25.0,"MW, basis not stated",,2018.0,,Nordic Solar,54.92817,9.862246,osm
+77064,Lysabild Solpark,Solar PV,33.0,"MW, basis not stated",,,,Nordic Solar,54.913463,9.996659,osm
+77067,Holmen Solpark,Solar PV,15.8,"MW, basis not stated",,2020.0,,Vores Sol Ejendomsselskab,55.851952,8.320772,osm
+77068,Nørhede - Hjortmose Solenergi I/S,Solar PV,15.2,"MW, basis not stated",,,,,56.091144,8.37135,osm
+77071,Kikkenborg Solcellepark,Solar PV,16.0,"MW, basis not stated",,2019.0,,,56.365819,8.314004,osm
+77072,Urup Solcellepark,Solar PV,50.2,"MW, basis not stated",,2024.0,,Lynggaard ApS,55.803922,8.790044,osm
+77073,Holsted Solar Park,Solar PV,140.9,"MW, basis not stated",,2024.0,,,55.529072,8.882681,osm
+77076,Vandel Solcellepark,Solar PV,111.0,"MW, basis not stated",,2021.0,,,55.699996,9.198191,osm
+77079,Solpark Stevning,Solar PV,27.0,"MW, basis not stated",,2022.0,,Better Energy Stevning P/S,55.011516,9.824245,osm
+77080,,Solar PV,5.407,"MW, basis not stated",,,,Assens Fjernvarme,55.256763,9.915182,osm
+77081,Ebberup Solcellepark,Solar PV,44.1,"MW, basis not stated",,,,Better Energy A/S,55.257624,9.989909,osm
+77087,Solcellepark Nørre Aaby,Solar PV,21.388,"MW, basis not stated",,2022.0,,Better Energy A/S,55.482783,9.856402,osm
+77093,Vildbjerg Vest Solcellepark,Solar PV,16.8,"MW, basis not stated",,2022.0,,,56.205172,8.734916,osm
+77094,Romvigvej Solcellepark,Solar PV,36.7,"MW, basis not stated",,2025.0,,,56.210468,8.787934,osm
+77095,St. Soels Energipark,Solar PV,18.9,"MW, basis not stated",,2022.0,,,56.269231,8.748736,osm
+77096,GreenLab Solcellepark,Solar PV,30.8,"MW, basis not stated",,2024.0,,,56.636365,8.981476,osm
+77102,Rejstrup Solcellepark,Solar PV,24.6,"MW, basis not stated",,2020.0,,Better Energy,56.520254,9.849805,osm
+77236,Grøn Verden Solcellepark,Solar PV,4.8,"MW, basis not stated",,2015.0,,Sydsol ApS,54.89584,11.120582,osm
+77450,Rødkilde Solceller,Solar PV,2.0,"MW, basis not stated",,,,Rødkilde Gods,55.069121,10.40016,osm
+77451,Solcelleparken Louisegård,Solar PV,8.14,"MW, basis not stated",,2021.0,,Solar Park Rødkilde 1 P/S,55.081326,10.406889,osm
+77453,Solcellepark OUH,Solar PV,3.8,"MW, basis not stated",,2020.0,,,55.357597,10.434762,osm
+77456,Kronborg Solceller,Solar PV,3.8,"MW, basis not stated",,2022.0,,,55.498352,10.337416,osm
+77458,Slagelse Solcellepark,Solar PV,20.9,"MW, basis not stated",,2020.0,,Better Energy,55.428751,11.445878,osm
+77464,Gimming Solcellepark,Solar PV,18.0,"MW, basis not stated",,2020.0,,Google og Better Energy,56.486743,10.114346,osm
+77465,Karevej Solcellepark,Solar PV,24.6,"MW, basis not stated",,2020.0,,,56.526947,10.287397,osm
+77468,Better Energy Næstved,Solar PV,51.0,"MW, basis not stated",,,,Better Energy,55.16292,11.902314,osm
+77469,Royal Unibrew Solcellepark,Solar PV,10.0,"MW, basis not stated",,,,Royal Unibrew,55.260824,12.102706,osm
+77470,Solpark Freerslev,Solar PV,80.0,"MW, basis not stated",,,,,55.333103,12.013913,osm
+77471,Turebylille Solcellepark,Solar PV,5.0,"MW, basis not stated",,,,,55.360048,12.07818,osm
+77473,Tryggevælde Solar Park,Solar PV,41.0,"MW, basis not stated",,,,,55.325214,12.219314,osm
+85098,Næssundvej Solcellepark,Solar PV,25.7,"MW, basis not stated",,2019.0,,,56.753819,8.680872,osm
+85099,Harre Solcellepark,Solar PV,37.6,"MW, basis not stated",,2020.0,,European Energy,56.717655,8.936579,osm
+85101,Navnsø Solcellepark,Solar PV,33.1,"MW, basis not stated",,2021.0,,,56.87789,9.459467,osm
+85105,Solcellepark Vedum Kær,Solar PV,15.0,"MW, basis not stated",,2022.0,,K/S Veddum Kær Sol,56.780799,10.194455,osm
+85106,Skelgårdsvej Solcellepark,Solar PV,25.0,"MW, basis not stated",,2022.0,,,57.17839,10.398982,osm
+85108,Læsø Solcellepark,Solar PV,6.7,"MW, basis not stated",,2018.0,,,57.268121,10.936589,osm
+85109,Ålbæk Solcellepark,Solar PV,17.3,"MW, basis not stated",,2021.0,,Frederikshavn Forsyning A/S,57.610768,10.419222,osm
+88017,Bjerndrup Solpark,Solar PV,56.07,"MW, basis not stated",,2022.0,,Better Energy Bjerndrup P/S,54.942336,9.324936,osm
+88020,Solcellepark Høvsøre,Solar PV,32.3,"MW, basis not stated",,2022.0,,Jysk Energi,56.439476,8.172376,osm
+88021,Skovgaard Energy Solcellepark,Solar PV,39.0,"MW, basis not stated",,2022.0,,,56.507096,8.192241,osm
+88022,Solar Park Kassø,Solar PV,238.0,"MW, basis not stated",,2022.0,,,55.022061,9.241674,osm
+88023,Mejls Solcellepark,Solar PV,49.8,"MW, basis not stated",,2022.0,,Better Energy Mejls P/S,55.695593,8.503891,osm
+88024,Vindingvej Solcellepark,Solar PV,38.4,"MW, basis not stated",,2022.0,,,55.866527,8.664043,osm
+88025,Gedmose Solcellepark,Solar PV,207.0,"MW, basis not stated",,2021.0,,Better Energy,56.377336,8.485584,osm
+88026,Stoholm Solcellepark,Solar PV,54.3,"MW, basis not stated",,2022.0,,,56.50333,9.160197,osm
+88027,Kvosted Solcellepark,Solar PV,79.8,"MW, basis not stated",,2022.0,,,56.534646,9.224209,osm
+88028,REMA 1000 Solcelleanlæg,Solar PV,3.6,"MW, basis not stated",,2022.0,,,55.838593,9.789736,osm
+88029,Voldby Solcellepark,Solar PV,44.4,"MW, basis not stated",,2022.0,,,56.222386,9.907369,osm
+88030,Solcellepark Fårvang,Solar PV,12.0,"MW, basis not stated",,2016.0,,Better Energy,56.270563,9.713538,osm
+88036,Rødby Fjord Solpark,Solar PV,71.0,"MW, basis not stated",,,,Encavis,54.704444,11.304388,osm
+88037,,Solar PV,70.0,"MW, basis not stated",,,,Better Energy Hoby P/S,54.727164,11.273976,osm
+88038,Solpark Horslunde,Solar PV,22.8,"MW, basis not stated",,,,MC-GROUP ApS,54.912106,11.209378,osm
+88047,Plus Pack Solceller,Solar PV,1.4,"MW, basis not stated",,2022.0,,,55.343684,10.398913,osm
+88048,Højby Solcellepark,Solar PV,24.95,"MW, basis not stated",,2023.0,,GreenGo Energy Group A/S,55.339969,10.453034,osm
+88049,Solcellepark Svendborg Øst,Solar PV,23.94,"MW, basis not stated",,2022.0,,Better Energy A/S,55.088117,10.646339,osm
+88050,Fraugde Solcellepark,Solar PV,60.0,"MW, basis not stated",,2024.0,,Better Energy Fraugde P/S,55.345138,10.502847,osm
+88051,Stouby Solcellepark,Solar PV,68.8,"MW, basis not stated",,2024.0,,,56.565679,10.156608,osm
+88052,Barmosen Solcellepark,Solar PV,84.0,"MW, basis not stated",,2022.0,,,55.048855,11.895015,osm
+88371,Bodelyngsvejen Solcellepark,Solar PV,6.8,"MW, basis not stated",,2018.0,,,55.063954,14.887649,osm
+88434,Solar Park Hanstholmvej,Solar PV,42.0,"MW, basis not stated",,,LHI Group,European Energy,57.077599,8.682848,osm
+88435,Vust Holme Solcellepark,Solar PV,23.5,"MW, basis not stated",,2022.0,,,57.090121,9.106601,osm
+88446,Badskær Solcellepark,Solar PV,55.5,"MW, basis not stated",,2023.0,,Better Energy Badskær P/S,57.300359,10.377618,osm
+135934,Amager,"Other (biomass, waste, geothermal, ...)",14.0,"MW, basis not stated",,,Dong Energy,,55.6899,12.633,gppd
+135935,Amager power station,Coal,330.0,"MW, basis not stated",,1982.0,HOFOR A/S,,55.6859,12.6277,gppd
+135936,Anholt,Wind,400.0,"MW, basis not stated",,2013.0,PKA PensionDanmark Ørsted,Ørsted,56.603,11.209,gppd
+135937,Asnaes power station,Coal,787.0,"MW, basis not stated",,1975.0,DONG Energy A/S,,55.6615,11.0809,gppd
+135938,Avedoerevaerket (AvedÃ¸re),Coal,815.0,"MW, basis not stated",,,Dong Energy,,55.6035,12.4812,gppd
+135939,Avedore Holme,Wind,11.0,"MW, basis not stated",,2009.0,Dong Energy,,55.6022,12.4611,gppd
+135940,Draeby Fed,Wind,9.2,"MW, basis not stated",,2010.0,100% Vattenfall,,55.4503,10.5215,gppd
+135941,Enstedvaerket,Coal,626.0,"MW, basis not stated",,1979.0,Dong Energy,,55.0206,9.4419,gppd
+135942,Esbjerg power station,Coal,378.0,"MW, basis not stated",,1992.0,Ørsted,Ørsted,55.4552,8.4544,gppd
+135943,Frederikshavn,Wind,8.0,"MW, basis not stated",,2003.0,Dong Energy,,57.4438,10.5621,gppd
+135944,Fyns power station,Coal,362.0,"MW, basis not stated",,1984.0,Fjernvarme Fyn,,55.4292,10.4104,gppd
+135945,H.C. Ã˜rsted,Gas,98.0,"MW, basis not stated",,,,,55.6761,12.5683,gppd
+135946,Hagesholm,Wind,23.0,"MW, basis not stated",,,100% Vattenfall,,55.7606,11.5615,gppd
+135947,Herning CHP,"Other (biomass, waste, geothermal, ...)",88.0,"MW, basis not stated",,2009.0,,,56.1214,9.0068,gppd
+135948,Hollandsbjerg,Wind,16.5,"MW, basis not stated",,2002.0,100% Vattenfall,,56.4845,10.2489,gppd
+135949,Horns Rev A,Wind,160.0,"MW, basis not stated",,2002.0,60% Vattenfall,,55.5297,7.9062,gppd
+135950,Horns Rev B,Wind,209.3,"MW, basis not stated",,2010.0,,,55.6,7.5825,gppd
+135951,Klim Fjordholme,Wind,67.2,"MW, basis not stated",,1996.0,95% Vattenfall,,57.0599,9.1563,gppd
+135952,Kyndbyvaerket,Oil,664.0,"MW, basis not stated",,,,,55.8134,11.8792,gppd
+135953,Middelgrunden,Wind,20.0,"MW, basis not stated",,2000.0,Dong Energy,,55.6908,12.6703,gppd
+135954,Nordjylland power station,Coal,716.0,"MW, basis not stated",,1989.0,Aalborg Forsyning,,57.0736,10.0416,gppd
+135955,NÃ¸rre Ã˜kse SÃ¸,Wind,17.3,"MW, basis not stated",,,100% Vattenfall,,57.1252,9.5452,gppd
+135956,Randers,Coal,52.0,"MW, basis not stated",,,,,56.4584,10.0475,gppd
+135957,Rejsby Hede,Wind,23.4,"MW, basis not stated",,1995.0,100% Vattenfall,,55.0373,8.6666,gppd
+135958,Roedsand 1,Wind,165.6,"MW, basis not stated",,2003.0,,,54.54,11.715,gppd
+135959,Roedsand 2,Wind,207.0,"MW, basis not stated",,2010.0,,,54.5228,11.5447,gppd
+135960,Ronland 1,Wind,17.0,"MW, basis not stated",,2003.0,Dansk Vindenergi ApS,,56.663,8.2202,gppd
+135961,Samso,Wind,23.0,"MW, basis not stated",,2003.0,Vindenergi Aps,,55.72,10.5801,gppd
+135962,Skaerbaekvaerket,Gas,392.0,"MW, basis not stated",,1997.0,,,55.513,9.6128,gppd
+135963,Sprogo,Wind,21.0,"MW, basis not stated",,2009.0,Great Belt Link,,55.3436,10.9603,gppd
+135964,Stigsnaesvaerket,Coal,264.0,"MW, basis not stated",,1970.0,,,55.2079,11.2528,gppd
+135965,Studstrupvaerket,Coal,730.0,"MW, basis not stated",,,Dong Energy,,56.2521,10.3423,gppd
+135966,SvanemÃ¸lle,Gas,81.0,"MW, basis not stated",,1985.0,,,55.7131,12.588,gppd
+135967,Tuno Knob,Wind,5.0,"MW, basis not stated",,1995.0,Dong Energy,,55.9694,10.3556,gppd
+135968,Vindeby,Wind,5.0,"MW, basis not stated",,,Dong Energy,,54.97,11.1301,gppd
+153648,,Storage (BESS),30.0,"MW, basis not stated",,,,EWII Energi,55.170778,14.724424,osm
+181550,Ribe Hostingcenter,Data center,,,,,,Ribe Mediehus,55.345385,8.773977,osm_dc
+181748,stoltenhoff.net,Data center,,,,,,,54.986839,9.443291,osm_dc
+181884,Kolo DK4 Viby J.,Data center,,,,,,Kolo,56.117579,10.155778,osm_dc
+181887,Kolo DK5 Copenhagen,Data center,,,,,,Kolo,55.705226,12.535328,osm_dc
+175227,Digital Realty Copenhagen CPH1,Data center,,,,,,Digital Realty,55.72764,12.377369,osm_dc
+178024,Adeo Datacenter ApS,Data center,,,,,,Adeo Datacenter ApS,55.667726,12.367781,osm_dc
+175235,,Data center,,,,,,GlobalConnect,55.662067,12.300239,osm_dc
+176083,,Data center,,,,,Nianet,,55.693321,12.420408,osm_dc
+183080,Google Data Center Fredericia,Data center,,,,2020.0,Google,Google,55.557974,9.653174,"osm_dc, wikidata_dc"
+183245,Foulum Data Center,Data center,,,,,APPLE ApS,Apple,56.483256,9.573909,"osm_dc, wikidata_dc"
+183464,Prime Data Centers - Saeby Campus AAL01,Data center,,,,,,Prime Data Centers,57.318648,10.50074,osm_dc
+183494,Meta Odense Data center,Data center,,,,,Cassin Networks ApS,Meta,55.366729,10.485049,"osm_dc, wikidata_dc"
+183735,Aeven EIA1,Data center,,,,,,Aeven,55.693514,12.416943,osm_dc
+178559,Bulk Infrastructure DK01 Campus,Data center,,,,,,Bulk Infrastructure,55.509028,8.496464,osm_dc
+178592,,Data center,,,,2002.0,,DigiPlex,55.66804,12.622162,osm_dc
+177546,Meta Odense Data Center,Data center,,,,,,Meta,55.36921,10.481129,osm_dc
+184453,Digital Realty Copenhagen CPH2,Data center,,,,,,Digital Realty,55.727794,12.376043,osm_dc
+184698,CPH01,Data center,,,,,,Microsoft,55.581177,12.099329,osm_dc
+185103,CPH07,Data center,,,,,,Microsoft,55.643701,12.259218,osm_dc

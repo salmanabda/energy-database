@@ -1,0 +1,1 @@
+window.__pvRaw("ALA",{"127952":[["type","way"],["id",1509282788],["lat",60.071211],["lon",20.1093471],["area_m2",57044.9],["tag fixme","resurvey"],["tag name","S\u00f6derby Solpark"],["tag plant:output:electricity","4.6 MW"],["tag plant:source","solar"],["tag power","plant"],["tag start_date","2026-03-01"]]});

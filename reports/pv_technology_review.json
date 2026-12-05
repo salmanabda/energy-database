@@ -1,0 +1,3663 @@
+{
+ "version": "tech_review_v1",
+ "title": "Photovoltaic technologies: a review of efficiencies, limits and markets",
+ "short": "PV technology review",
+ "generated": "2026-12-05",
+ "techs": {
+  "si": {
+   "label": "Crystalline silicon (single junction)",
+   "family": "Wafer-based",
+   "eg": 1.12,
+   "color": "#1450a3"
+  },
+  "perovskite": {
+   "label": "Perovskite (single junction)",
+   "family": "Emerging thin film",
+   "eg": 1.53,
+   "color": "#d9480f"
+  },
+  "pero_si": {
+   "label": "Perovskite/silicon tandem",
+   "family": "Tandem",
+   "eg": null,
+   "color": "#7048e8"
+  },
+  "cdte": {
+   "label": "Cadmium telluride (CdTe)",
+   "family": "Thin film",
+   "eg": 1.45,
+   "color": "#2b8a3e"
+  },
+  "cigs": {
+   "label": "CIGS",
+   "family": "Thin film",
+   "eg": 1.15,
+   "color": "#0c8599"
+  },
+  "organic": {
+   "label": "Organic (single junction)",
+   "family": "Emerging thin film",
+   "eg": 1.4,
+   "color": "#e64980"
+  },
+  "pero_cigs": {
+   "label": "Perovskite/CIGS tandem",
+   "family": "Tandem",
+   "eg": null,
+   "color": "#5f3dc4"
+  },
+  "pero_organic": {
+   "label": "Perovskite/organic tandem",
+   "family": "Tandem",
+   "eg": null,
+   "color": "#c2255c"
+  },
+  "iii_v": {
+   "label": "III-V multijunction (concentrator)",
+   "family": "Concentrator",
+   "eg": null,
+   "color": "#495057"
+  }
+ },
+ "records": [
+  {
+   "tech": "cdte",
+   "metric": "cell",
+   "eff": 15.8,
+   "year": 1993,
+   "date": "",
+   "holder": "USF",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "cdte",
+   "metric": "cell",
+   "eff": 16.5,
+   "year": 2001,
+   "date": "",
+   "holder": "NREL",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "cdte",
+   "metric": "cell",
+   "eff": 17.3,
+   "year": 2011,
+   "date": "",
+   "holder": "First Solar",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "cdte",
+   "metric": "cell",
+   "eff": 19.6,
+   "year": 2013,
+   "date": "",
+   "holder": "GE",
+   "certifier": "",
+   "area": "",
+   "basis": "verified",
+   "url": "https://www.pv-tech.org/first_solar_surpasses_ges_cdte_cell_efficiency_record/",
+   "quote": "beats the previous record of 19.6% set by technology partner and shareholder, GE, in 2013",
+   "added": ""
+  },
+  {
+   "tech": "cdte",
+   "metric": "cell",
+   "eff": 20.4,
+   "year": 2014,
+   "date": "2014-02-25",
+   "holder": "First Solar",
+   "certifier": "Newport TAC, confirmed by NREL",
+   "area": "",
+   "basis": "verified",
+   "url": "https://www.pv-tech.org/first_solar_surpasses_ges_cdte_cell_efficiency_record/",
+   "quote": "First Solar has reported a world record for a CdTe solar cell with a conversion efficiency of 20.4%",
+   "added": ""
+  },
+  {
+   "tech": "cdte",
+   "metric": "cell",
+   "eff": 21.0,
+   "year": 2014,
+   "date": "2014-08-06",
+   "holder": "First Solar",
+   "certifier": "Newport TAC",
+   "area": "",
+   "basis": "verified",
+   "url": "https://www.pv-tech.org/first_solar_hits_21.0_thin_film_pv_record",
+   "quote": "has achieved a 21.0% conversion rate in a cadmium-telluride (CdTe) PV cell",
+   "added": ""
+  },
+  {
+   "tech": "cdte",
+   "metric": "cell",
+   "eff": 21.5,
+   "year": 2015,
+   "date": "2015-02-05",
+   "holder": "First Solar",
+   "certifier": "Newport TAC",
+   "area": "",
+   "basis": "verified",
+   "url": "https://www.pv-tech.org/first_solar_pushes_verified_cdte_cell_efficiency_to_record_21-5",
+   "quote": "achieving 21.5% efficiency certified at the Newport Corporation's Technology and Applications Center (TAC) PV Lab",
+   "added": ""
+  },
+  {
+   "tech": "cdte",
+   "metric": "cell",
+   "eff": 22.1,
+   "year": 2016,
+   "date": "",
+   "holder": "First Solar",
+   "certifier": "Newport TAC",
+   "area": "",
+   "basis": "verified",
+   "url": "https://www.pv-tech.org/news/first-solar-pushes-cdte-cell-efficiency-to-record-22.1",
+   "quote": "First Solar has set a new world record research cell conversion efficiency of 22.1%",
+   "added": ""
+  },
+  {
+   "tech": "cdte",
+   "metric": "cell",
+   "eff": 23.1,
+   "year": 2024,
+   "date": "",
+   "holder": "First Solar",
+   "certifier": "NLR",
+   "area": "",
+   "basis": "verified",
+   "url": "https://www.osti.gov/pages/servlets/purl/3014970",
+   "quote": "The certified record CdTe cell, produced by First Solar, now stands at 23.1%",
+   "added": ""
+  },
+  {
+   "tech": "cigs",
+   "metric": "cell",
+   "eff": 18.8,
+   "year": 1999,
+   "date": "",
+   "holder": "NREL",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "cigs",
+   "metric": "cell",
+   "eff": 19.9,
+   "year": 2008,
+   "date": "",
+   "holder": "NREL",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "cigs",
+   "metric": "cell",
+   "eff": 20.4,
+   "year": 2013,
+   "date": "",
+   "holder": "Empa",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "cigs",
+   "metric": "cell",
+   "eff": 21.7,
+   "year": 2014,
+   "date": "",
+   "holder": "ZSW",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "cigs",
+   "metric": "cell",
+   "eff": 22.6,
+   "year": 2016,
+   "date": "",
+   "holder": "ZSW",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "cigs",
+   "metric": "cell",
+   "eff": 22.9,
+   "year": 2017,
+   "date": "",
+   "holder": "ZSW",
+   "certifier": "",
+   "area": "",
+   "basis": "verified",
+   "url": "https://www.uu.se/en/press/press-releases/2024/2024-02-26-uppsala-university-sets-new-world-record-for-cigs-solar-cells",
+   "quote": "The previous world record was 23.35% (Solar Frontier, Japan), preceded by 22.9% (ZSW, Germany)",
+   "added": ""
+  },
+  {
+   "tech": "cigs",
+   "metric": "cell",
+   "eff": 23.35,
+   "year": 2019,
+   "date": "2019",
+   "holder": "Solar Frontier",
+   "certifier": "",
+   "area": "",
+   "basis": "verified",
+   "url": "https://www.pv-magazine.com/2024/03/07/first-solars-unit-uppsala-university-present-cigs-solar-cell-with-world-record-efficiency-of-23-64/",
+   "quote": "beating the previous world record of 23.35% achieved in 2019 by Japan’s Solar Frontier",
+   "added": ""
+  },
+  {
+   "tech": "cigs",
+   "metric": "cell",
+   "eff": 23.64,
+   "year": 2024,
+   "date": "2024-02-26",
+   "holder": "Uppsala University / First Solar ETC",
+   "certifier": "Fraunhofer ISE",
+   "area": "",
+   "basis": "verified",
+   "url": "https://www.pv-magazine.com/2024/03/07/first-solars-unit-uppsala-university-present-cigs-solar-cell-with-world-record-efficiency-of-23-64/",
+   "quote": "a certified efficiency of 23.64%",
+   "added": ""
+  },
+  {
+   "tech": "iii_v",
+   "metric": "cell",
+   "eff": 46.0,
+   "year": 2015,
+   "date": "",
+   "holder": "Soitec/Fraunhofer ISE",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "iii_v",
+   "metric": "cell",
+   "eff": 47.6,
+   "year": 2022,
+   "date": "",
+   "holder": "Fraunhofer ISE",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "organic",
+   "metric": "cell",
+   "eff": 2.5,
+   "year": 2001,
+   "date": "",
+   "holder": "Linz",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "organic",
+   "metric": "cell",
+   "eff": 10.6,
+   "year": 2012,
+   "date": "",
+   "holder": "UCLA",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "organic",
+   "metric": "cell",
+   "eff": 11.5,
+   "year": 2015,
+   "date": "",
+   "holder": "HKUST",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "organic",
+   "metric": "cell",
+   "eff": 15.6,
+   "year": 2018,
+   "date": "",
+   "holder": "SCUT",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "organic",
+   "metric": "cell",
+   "eff": 18.2,
+   "year": 2020,
+   "date": "",
+   "holder": "SJTU",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "organic",
+   "metric": "cell",
+   "eff": 19.2,
+   "year": 2023,
+   "date": "",
+   "holder": "SJTU",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "organic",
+   "metric": "cell",
+   "eff": 20.0,
+   "year": 2024,
+   "date": "",
+   "holder": "SJTU",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "organic",
+   "metric": "cell",
+   "eff": 20.82,
+   "year": 2025,
+   "date": "2025",
+   "holder": "",
+   "certifier": "",
+   "area": "",
+   "basis": "verified",
+   "url": "https://www.eurekalert.org/news-releases/1118253",
+   "quote": "The report highlights a record PCE of 20.82% for single-junction organic cells",
+   "added": ""
+  },
+  {
+   "tech": "pero_cigs",
+   "metric": "cell",
+   "eff": 26.3,
+   "year": 2025,
+   "date": "",
+   "holder": "SNU/KIST",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "pero_cigs",
+   "metric": "cell",
+   "eff": 26.7,
+   "year": 2026,
+   "date": "",
+   "holder": "KIER",
+   "certifier": "Fraunhofer ISE",
+   "area": "",
+   "basis": "verified",
+   "url": "https://www.eurekalert.org/news-releases/1142560",
+   "quote": "achieved a certified world-record efficiency of 26.7% for perovskite/CIGS tandem solar cells",
+   "added": ""
+  },
+  {
+   "tech": "pero_organic",
+   "metric": "cell",
+   "eff": 26.4,
+   "year": 2025,
+   "date": "2025-06-26",
+   "holder": "NUS / SERIS",
+   "certifier": "",
+   "area": "1 cm2",
+   "basis": "verified",
+   "url": "https://cde.nus.edu.sg/news/perovskite-tandem-solar-cell-achieves-new-efficiency-record",
+   "quote": "certified world-record power conversion efficiency of 26.4 per cent over a one cm2 active area",
+   "added": ""
+  },
+  {
+   "tech": "pero_organic",
+   "metric": "cell",
+   "eff": 28.04,
+   "year": 2026,
+   "date": "2026-07",
+   "holder": "Chinese Academy of Sciences",
+   "certifier": "",
+   "area": "",
+   "basis": "verified",
+   "url": "https://english.cas.cn/newsroom/cas-in-media/202607/t20260715_1178426.shtml",
+   "quote": "The researchers achieved a certified steady-state power conversion efficiency of 28.04 percent using a perovskite-organic tandem solar cell",
+   "added": ""
+  },
+  {
+   "tech": "pero_si",
+   "metric": "cell",
+   "eff": 13.7,
+   "year": 2015,
+   "date": "",
+   "holder": "MIT/Stanford",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "pero_si",
+   "metric": "cell",
+   "eff": 23.6,
+   "year": 2016,
+   "date": "",
+   "holder": "Stanford/ASU",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "pero_si",
+   "metric": "cell",
+   "eff": 28.0,
+   "year": 2018,
+   "date": "",
+   "holder": "Oxford PV",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "pero_si",
+   "metric": "cell",
+   "eff": 29.15,
+   "year": 2020,
+   "date": "",
+   "holder": "HZB",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "pero_si",
+   "metric": "cell",
+   "eff": 29.52,
+   "year": 2020,
+   "date": "",
+   "holder": "Oxford PV",
+   "certifier": "NREL",
+   "area": "",
+   "basis": "verified",
+   "url": "https://www.pv-tech.org/news/oxford-pv-pushes-tandem-shj-perovskite-cell-conversion-efficiency-to-record-29.52",
+   "quote": "This perovskite on silicon solar has at 29.52%, certified by the National Renewable Energy Laboratory",
+   "added": ""
+  },
+  {
+   "tech": "pero_si",
+   "metric": "cell",
+   "eff": 31.25,
+   "year": 2022,
+   "date": "",
+   "holder": "EPFL/CSEM",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "pero_si",
+   "metric": "cell",
+   "eff": 32.5,
+   "year": 2022,
+   "date": "",
+   "holder": "HZB",
+   "certifier": "ESTI",
+   "area": "1.014 cm2",
+   "basis": "verified",
+   "url": "https://www.pv-tech.org/hzb-reaches-32-5-perovskite-silicon-tandem-cell-efficiency-reclaiming-world-record/",
+   "quote": "Helmholtz-Zentrum Berlin (HZB) has claimed a silicon/perovskite tandem cell efficiency of 32.5%",
+   "added": ""
+  },
+  {
+   "tech": "pero_si",
+   "metric": "cell",
+   "eff": 33.2,
+   "year": 2023,
+   "date": "2023-04-17",
+   "holder": "KAUST",
+   "certifier": "ESTI / NREL",
+   "area": "",
+   "basis": "verified",
+   "url": "https://www.pv-tech.org/saudi-researchers-set-new-33-2-efficiency-record-for-perovskite-tandem-pv-cell",
+   "quote": "recorded a 33.2% power conversion efficiency in a perovskite/silicon tandem solar cell",
+   "added": ""
+  },
+  {
+   "tech": "pero_si",
+   "metric": "cell",
+   "eff": 33.9,
+   "year": 2023,
+   "date": "2023-11",
+   "holder": "LONGi",
+   "certifier": "",
+   "area": "",
+   "basis": "verified",
+   "url": "https://www.longi.com/en/news/crystalline-silicon-perovskite-tandem-solar-cell-new-world-efficiency-2026/",
+   "quote": "lifted the efficiency to 33.9% in November 2023",
+   "added": ""
+  },
+  {
+   "tech": "pero_si",
+   "metric": "cell",
+   "eff": 34.6,
+   "year": 2024,
+   "date": "2024-06",
+   "holder": "LONGi",
+   "certifier": "",
+   "area": "",
+   "basis": "verified",
+   "url": "https://www.longi.com/en/news/crystalline-silicon-perovskite-tandem-solar-cell-new-world-efficiency-2026/",
+   "quote": "further to 34.6% in June 2024",
+   "added": ""
+  },
+  {
+   "tech": "pero_si",
+   "metric": "cell",
+   "eff": 34.85,
+   "year": 2025,
+   "date": "2025",
+   "holder": "LONGi",
+   "certifier": "",
+   "area": "",
+   "basis": "verified",
+   "url": "https://www.eurekalert.org/news-releases/1118253",
+   "quote": "These cells achieved a staggering certified efficiency of 34.85%",
+   "added": ""
+  },
+  {
+   "tech": "pero_si",
+   "metric": "cell",
+   "eff": 35.5,
+   "year": 2026,
+   "date": "2026-07-14",
+   "holder": "LONGi",
+   "certifier": "ESTI",
+   "area": "area not disclosed",
+   "basis": "verified",
+   "url": "https://www.longi.com/en/news/crystalline-silicon-perovskite-tandem-solar-cell-new-world-efficiency-2026/",
+   "quote": "has achieved a conversion efficiency of 35.5%, certified by the European Solar Test Installation (ESTI)",
+   "added": ""
+  },
+  {
+   "tech": "pero_si",
+   "metric": "large_cell",
+   "eff": 32.6,
+   "year": 2026,
+   "date": "2026-01-26",
+   "holder": "Trinasolar / Huairou Laboratory",
+   "certifier": "Fraunhofer ISE CalLab",
+   "area": "210 mm half-cut",
+   "basis": "verified",
+   "url": "https://www.trinasolar.com/en-glb/newsroom202601261109/",
+   "quote": "certified by Fraunhofer ISE CalLab, setting a new record on 210mm half-cut tandem solar cell",
+   "added": ""
+  },
+  {
+   "tech": "perovskite",
+   "metric": "cell",
+   "eff": 3.8,
+   "year": 2009,
+   "date": "",
+   "holder": "Kojima et al.",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "perovskite",
+   "metric": "cell",
+   "eff": 14.1,
+   "year": 2013,
+   "date": "",
+   "holder": "EPFL",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "perovskite",
+   "metric": "cell",
+   "eff": 17.9,
+   "year": 2014,
+   "date": "",
+   "holder": "KRICT",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "perovskite",
+   "metric": "cell",
+   "eff": 20.1,
+   "year": 2015,
+   "date": "",
+   "holder": "KRICT",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "perovskite",
+   "metric": "cell",
+   "eff": 22.1,
+   "year": 2016,
+   "date": "",
+   "holder": "KRICT/UNIST",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "perovskite",
+   "metric": "cell",
+   "eff": 23.7,
+   "year": 2018,
+   "date": "",
+   "holder": "ISCAS",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "perovskite",
+   "metric": "cell",
+   "eff": 25.2,
+   "year": 2019,
+   "date": "",
+   "holder": "KRICT/MIT",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "perovskite",
+   "metric": "cell",
+   "eff": 25.7,
+   "year": 2021,
+   "date": "",
+   "holder": "UNIST",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "perovskite",
+   "metric": "cell",
+   "eff": 26.1,
+   "year": 2023,
+   "date": "",
+   "holder": "USTC",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "perovskite",
+   "metric": "cell",
+   "eff": 26.7,
+   "year": 2024,
+   "date": "",
+   "holder": "USTC",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "perovskite",
+   "metric": "cell",
+   "eff": 27.3,
+   "year": 2025,
+   "date": "2025",
+   "holder": "",
+   "certifier": "",
+   "area": "small area",
+   "basis": "verified",
+   "url": "https://www.eurekalert.org/news-releases/1118253",
+   "quote": "Small-area single-junction perovskite cells reached a milestone efficiency of 27.3%",
+   "added": ""
+  },
+  {
+   "tech": "perovskite",
+   "metric": "cell",
+   "eff": 27.87,
+   "year": 2026,
+   "date": "2026-01-28",
+   "holder": "SolaEon",
+   "certifier": "NPVM (China)",
+   "area": "0.076 cm2",
+   "basis": "verified",
+   "url": "https://www.pv-magazine-india.com/?p=14142",
+   "quote": "has reported a 27.87% efficiency for a single-junction perovskite solar cell on a 0.076 cm² lab device",
+   "added": ""
+  },
+  {
+   "tech": "si",
+   "metric": "cell",
+   "eff": 6.0,
+   "year": 1954,
+   "date": "",
+   "holder": "Bell Labs",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "si",
+   "metric": "cell",
+   "eff": 20.0,
+   "year": 1985,
+   "date": "",
+   "holder": "UNSW",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "si",
+   "metric": "cell",
+   "eff": 23.1,
+   "year": 1990,
+   "date": "",
+   "holder": "UNSW",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "si",
+   "metric": "cell",
+   "eff": 24.7,
+   "year": 1999,
+   "date": "",
+   "holder": "UNSW",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "si",
+   "metric": "cell",
+   "eff": 25.6,
+   "year": 2014,
+   "date": "",
+   "holder": "Panasonic",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "si",
+   "metric": "cell",
+   "eff": 26.6,
+   "year": 2016,
+   "date": "",
+   "holder": "Kaneka",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "si",
+   "metric": "cell",
+   "eff": 26.81,
+   "year": 2022,
+   "date": "",
+   "holder": "LONGi",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "si",
+   "metric": "cell",
+   "eff": 27.3,
+   "year": 2024,
+   "date": "",
+   "holder": "LONGi",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "si",
+   "metric": "cell",
+   "eff": 27.81,
+   "year": 2025,
+   "date": "",
+   "holder": "LONGi",
+   "certifier": "",
+   "area": "",
+   "basis": "compiled",
+   "url": "",
+   "quote": "",
+   "added": ""
+  },
+  {
+   "tech": "si",
+   "metric": "cell",
+   "eff": 28.04,
+   "year": 2026,
+   "date": "2026-01",
+   "holder": "LONGi (HIBC)",
+   "certifier": "ISFH",
+   "area": "",
+   "basis": "verified",
+   "url": "https://www.longi.com/en/news/hybrid-interdigitated-back-contact-cell-record/",
+   "quote": "following LONGi's previous efficiency record of 28.04% set in January 2026",
+   "added": ""
+  },
+  {
+   "tech": "si",
+   "metric": "cell",
+   "eff": 28.13,
+   "year": 2026,
+   "date": "2026-04-28",
+   "holder": "LONGi (HIBC)",
+   "certifier": "ISFH",
+   "area": "large cell, 140 cm2",
+   "basis": "verified",
+   "url": "https://www.longi.com/en/news/hybrid-interdigitated-back-contact-cell-record/",
+   "quote": "certified by the Institute for Solar Energy Research Hamelin (ISFH) in Germany, achieving a photoelectric conversion efficiency of 28.13%",
+   "added": ""
+  },
+  {
+   "tech": "si",
+   "metric": "module",
+   "eff": 26.4,
+   "year": 2026,
+   "date": "2026-04-28",
+   "holder": "LONGi (HIBC module)",
+   "certifier": "NLR (formerly NREL)",
+   "area": "1.9 m2 encapsulated",
+   "basis": "verified",
+   "url": "https://www.longi.com/en/news/hybrid-interdigitated-back-contact-cell-record/",
+   "quote": "with efficiency breaking through to 26.4%",
+   "added": ""
+  }
+ ],
+ "facts": {
+  "installed_2025": {
+   "value": 698.0,
+   "unit": "GW",
+   "year": "2025",
+   "source": "IEA PVPS Snapshot of Global PV Markets 2026",
+   "url": "https://iea-pvps.org/snapshot-reports/snapshot-2026/",
+   "quote": "with an estimated 698 GW of new PV systems installed worldwide"
+  },
+  "cumulative_2025": {
+   "value": 2974.0,
+   "unit": "GW",
+   "year": "2025",
+   "source": "IEA PVPS Snapshot 2026 (via pv magazine)",
+   "url": "https://www.pv-magazine.com/2026/05/14/solar-approaches-3-tw-but-the-industry-faces-new-challenges/",
+   "quote": "Global solar PV capacity reached around 2,974 GW by end-2025"
+  },
+  "penetration_2026": {
+   "value": 10.5,
+   "unit": "% of electricity demand",
+   "year": "2026",
+   "source": "IEA PVPS Snapshot 2026 (via pv magazine)",
+   "url": "https://www.pv-magazine.com/2026/05/14/solar-approaches-3-tw-but-the-industry-faces-new-challenges/",
+   "quote": "Global theoretical PV penetration reached approximately 10.5% of electricity demand"
+  },
+  "shipments_2025": {
+   "value": 706.0,
+   "unit": "GW",
+   "year": "2025",
+   "source": "ITRPV 17th edition (via TaiyangNews)",
+   "url": "https://taiyangnews.info/technology/itrpv-sees-pv-shipments-stabilize-at-706-gw-in-2025",
+   "quote": "Global PV module shipments remained stable at 706 GW in 2025"
+  },
+  "module_price_2025": {
+   "value": 0.09,
+   "unit": "US$/W",
+   "year": "2025",
+   "source": "ITRPV 17th edition (via TaiyangNews)",
+   "url": "https://taiyangnews.info/technology/itrpv-sees-pv-shipments-stabilize-at-706-gw-in-2025",
+   "quote": "rising 9% YoY to $0.09/W"
+  },
+  "ntype_wafer_share": {
+   "value": 82.0,
+   "unit": "%",
+   "year": "2025",
+   "source": "ITRPV 17th edition (via pv magazine USA)",
+   "url": "https://pv-magazine-usa.com/2026/06/25/itrpv-global-solar-module-shipments-reached-approximately-706-gw-in-2025/",
+   "quote": "n-type wafers reaching around 82% share"
+  },
+  "share_topcon_itrpv": {
+   "value": 67.0,
+   "unit": "%",
+   "year": "2025",
+   "source": "ITRPV 17th edition (via TaiyangNews)",
+   "url": "https://taiyangnews.info/technology/projected-market-shares-of-different-solar-cell-technologies",
+   "quote": "while ITRPV estimates it at a noticeably lower 67%"
+  },
+  "share_topcon_cpia": {
+   "value": 87.0,
+   "unit": "%",
+   "year": "2025",
+   "source": "CPIA and Exawatt (via TaiyangNews)",
+   "url": "https://taiyangnews.info/technology/projected-market-shares-of-different-solar-cell-technologies",
+   "quote": "CPIA and Exawatt estimate TOPCon at ~87% market share"
+  },
+  "share_perc": {
+   "value": 14.0,
+   "unit": "%",
+   "year": "2025",
+   "source": "ITRPV 17th edition (via TaiyangNews)",
+   "url": "https://taiyangnews.info/technology/itrpv-sees-pv-shipments-stabilize-at-706-gw-in-2025",
+   "quote": "With around 14% market share, PERC is expected to disappear"
+  },
+  "share_topcon_2036": {
+   "value": 50.0,
+   "unit": "%",
+   "year": "2036",
+   "source": "ITRPV 17th edition (via TaiyangNews)",
+   "url": "https://taiyangnews.info/technology/itrpv-sees-pv-shipments-stabilize-at-706-gw-in-2025",
+   "quote": "TOPCon is projected to retain around 50% market share by 2036"
+  },
+  "share_bc_2036": {
+   "value": 28.0,
+   "unit": "%",
+   "year": "2036",
+   "source": "ITRPV 17th edition (via TaiyangNews)",
+   "url": "https://taiyangnews.info/technology/itrpv-sees-pv-shipments-stabilize-at-706-gw-in-2025",
+   "quote": "BC technologies are expected to increase their share to as much as 28%"
+  },
+  "share_tandem_2036": {
+   "value": 17.0,
+   "unit": "%",
+   "year": "2036",
+   "source": "ITRPV 17th edition (via TaiyangNews)",
+   "url": "https://taiyangnews.info/technology/itrpv-sees-pv-shipments-stabilize-at-706-gw-in-2025",
+   "quote": "Silicon-based tandem technologies are expected to exceed 17% market share by 2036"
+  },
+  "mod_eff_perc": {
+   "value": 21.7,
+   "unit": "%",
+   "year": "2025",
+   "source": "ITRPV 17th edition (via PV Tech)",
+   "url": "https://www.pv-tech.org/itrpv-2026-solar-industry-maintains-historic-learning-curve-despite-market-turbulence/",
+   "quote": "p-type mono-Si PERC modules remain at 21.7%"
+  },
+  "mod_eff_topcon": {
+   "value": 23.5,
+   "unit": "%",
+   "year": "2025",
+   "source": "ITRPV 17th edition (via PV Tech)",
+   "url": "https://www.pv-tech.org/itrpv-2026-solar-industry-maintains-historic-learning-curve-despite-market-turbulence/",
+   "quote": "n-type TOPCon modules now achieving 23.5% efficiency"
+  },
+  "mod_eff_hjt": {
+   "value": 23.5,
+   "unit": "%",
+   "year": "2025",
+   "source": "ITRPV 17th edition (via PV Tech)",
+   "url": "https://www.pv-tech.org/itrpv-2026-solar-industry-maintains-historic-learning-curve-despite-market-turbulence/",
+   "quote": "n-type TOPCon modules now achieving 23.5% efficiency, matching heterojunction (HJT) technology"
+  },
+  "mod_eff_tbc": {
+   "value": 24.1,
+   "unit": "%",
+   "year": "2025",
+   "source": "ITRPV 17th edition (via PV Tech)",
+   "url": "https://www.pv-tech.org/itrpv-2026-solar-industry-maintains-historic-learning-curve-despite-market-turbulence/",
+   "quote": "TOPCon-based back contact (TBC) technologies lead the pack at 24.1% efficiency"
+  },
+  "tandem_mod_2028": {
+   "value": 27.4,
+   "unit": "%",
+   "year": "2028",
+   "source": "ITRPV 17th edition (via TaiyangNews)",
+   "url": "https://taiyangnews.info/technology/itrpv-expects-topcon-to-lead-as-bc-and-tandem-technologies-expand",
+   "quote": "Tandem module efficiency is forecast to reach 27.4% in 2028 and 31% in 2036"
+  },
+  "tandem_mod_2036": {
+   "value": 31.0,
+   "unit": "%",
+   "year": "2036",
+   "source": "ITRPV 17th edition (via TaiyangNews)",
+   "url": "https://taiyangnews.info/technology/itrpv-expects-topcon-to-lead-as-bc-and-tandem-technologies-expand",
+   "quote": "Tandem module efficiency is forecast to reach 27.4% in 2028 and 31% in 2036"
+  },
+  "tandem_module_w": {
+   "value": 865.0,
+   "unit": "W",
+   "year": "2026",
+   "source": "Trinasolar",
+   "url": "https://www.trinasolar.com/au/newsroom202601261109/",
+   "quote": "has delivered a peak power output of 865W certified by TÜV SÜD"
+  },
+  "irena_lcoe": {
+   "value": 44.0,
+   "unit": "US$/MWh",
+   "year": "2025",
+   "source": "IRENA Renewable power generation costs in 2025 (abstract)",
+   "url": "https://tethys-engineering.pnnl.gov/publications/renewable-power-generation-costs-2025",
+   "quote": "remained unchanged compared to 2024, at USD 44 per megawatt hour"
+  },
+  "irena_wind_on": {
+   "value": 33.0,
+   "unit": "US$/MWh",
+   "year": "2025",
+   "source": "IRENA Renewable power generation costs in 2025 (via Balkan Green Energy News)",
+   "url": "https://balkangreenenergynews.com/irena-hybrid-renewable-systems-see-dramatic-cost-reductions/",
+   "quote": "onshore wind falling to USD 33/MWh and offshore wind to USD 78/MWh"
+  },
+  "irena_wind_off": {
+   "value": 78.0,
+   "unit": "US$/MWh",
+   "year": "2025",
+   "source": "IRENA Renewable power generation costs in 2025 (via Balkan Green Energy News)",
+   "url": "https://balkangreenenergynews.com/irena-hybrid-renewable-systems-see-dramatic-cost-reductions/",
+   "quote": "onshore wind falling to USD 33/MWh and offshore wind to USD 78/MWh"
+  },
+  "irena_tic": {
+   "value": 747.0,
+   "unit": "US$/kW",
+   "year": "2025",
+   "source": "IRENA Renewable power generation costs in 2025 (via oenergetice.cz)",
+   "url": "https://oenergetice.cz/en/renewable-energy/how-much-did-solar-power-plants-cost-in-2025",
+   "quote": "fell by a further 11% year on year to USD 747/kW"
+  },
+  "irena_tic_chg": {
+   "value": 11.0,
+   "unit": "%",
+   "year": "2025",
+   "source": "IRENA Renewable power generation costs in 2025 (via oenergetice.cz)",
+   "url": "https://oenergetice.cz/en/renewable-energy/how-much-did-solar-power-plants-cost-in-2025",
+   "quote": "fell by a further 11% year on year to USD 747/kW"
+  },
+  "lazard_lo": {
+   "value": 40.0,
+   "unit": "US$/MWh",
+   "year": "2026",
+   "source": "Lazard LCOE+ 2026 (via pv magazine)",
+   "url": "https://www.pv-magazine.com/2026/07/13/u-s-solar-lcoe-on-the-rise-lazard-says/",
+   "quote": "an LCOE range of approximately $40/MWh to $98/MWh"
+  },
+  "lazard_hi": {
+   "value": 98.0,
+   "unit": "US$/MWh",
+   "year": "2026",
+   "source": "Lazard LCOE+ 2026 (via pv magazine)",
+   "url": "https://www.pv-magazine.com/2026/07/13/u-s-solar-lcoe-on-the-rise-lazard-says/",
+   "quote": "an LCOE range of approximately $40/MWh to $98/MWh"
+  },
+  "lazard_ccgt_lo": {
+   "value": 51.0,
+   "unit": "US$/MWh",
+   "year": "2026",
+   "source": "Lazard LCOE+ 2026 (via pv magazine USA)",
+   "url": "https://pv-magazine-usa.com/2026/07/13/u-s-solar-lcoe-on-the-rise-lazard-says/",
+   "quote": "an LCOE range of approximately $51/MWh to $129/MWh"
+  },
+  "lazard_ccgt_hi": {
+   "value": 129.0,
+   "unit": "US$/MWh",
+   "year": "2026",
+   "source": "Lazard LCOE+ 2026 (via pv magazine USA)",
+   "url": "https://pv-magazine-usa.com/2026/07/13/u-s-solar-lcoe-on-the-rise-lazard-says/",
+   "quote": "an LCOE range of approximately $51/MWh to $129/MWh"
+  },
+  "fh_learning": {
+   "value": 26.7,
+   "unit": "% per doubling",
+   "year": "2026",
+   "source": "Fraunhofer ISE Photovoltaics Report (14 July 2026)",
+   "url": "https://ise.fraunhofer.de/en/publications/studies/photovoltaics-report.html",
+   "quote": "fall by an average of about 26.7% for every doubling of cumulative production"
+  },
+  "fh_lcoe": {
+   "value": 4.0,
+   "unit": "euro cents/kWh",
+   "year": "2026",
+   "source": "Fraunhofer ISE Photovoltaics Report (14 July 2026)",
+   "url": "https://ise.fraunhofer.de/en/publications/studies/photovoltaics-report.html",
+   "quote": "typical LCOE for large PV plants globally is around 4 ct€/kWh"
+  },
+  "fh_cagr": {
+   "value": 27.0,
+   "unit": "% per year",
+   "year": "2026",
+   "source": "Fraunhofer ISE Photovoltaics Report (14 July 2026)",
+   "url": "https://www.ise.fraunhofer.de/en/publications/studies/photovoltaics-report",
+   "quote": "CAGR of approximately 27%"
+  },
+  "itrpv_learning": {
+   "value": 26.0,
+   "unit": "% per doubling",
+   "year": "2025",
+   "source": "ITRPV 17th edition (via PV Tech)",
+   "url": "https://www.pv-tech.org/itrpv-2026-solar-industry-maintains-historic-learning-curve-despite-market-turbulence/",
+   "quote": "learning rate has increased to 26% for the period from 1976 to 2025"
+  },
+  "itrpv_learning_15": {
+   "value": 24.9,
+   "unit": "% per doubling",
+   "year": "2023",
+   "source": "ITRPV 17th edition (via PV Tech)",
+   "url": "https://www.pv-tech.org/itrpv-2026-solar-industry-maintains-historic-learning-curve-despite-market-turbulence/",
+   "quote": "up from 24.9% in the 15th edition"
+  },
+  "cap_wafer": {
+   "value": 1230.0,
+   "unit": "GW",
+   "year": "2025",
+   "source": "ITRPV 17th edition (via PV Tech)",
+   "url": "https://www.pv-tech.org/itrpv-2026-solar-industry-maintains-historic-learning-curve-despite-market-turbulence/?nocache=1",
+   "quote": "exceeded 1,230GWp by year-end 2025"
+  },
+  "uvid_dose": {
+   "value": 120.0,
+   "unit": "kWh/m2",
+   "year": "2026",
+   "source": "Kiwa PVEL, EU PVSEC 2026 UVID presentation",
+   "url": "https://www.kiwa.com/globalassets/us/pvel/news/kiwa-pvel-2026-eupvsec-uvid.pdf.pdf",
+   "quote": "UV exposure dose 120 kWh/m2 of UV (280-400 nm)"
+  },
+  "uvid_min": {
+   "value": 0.6,
+   "unit": "% power loss",
+   "year": "2025",
+   "source": "Kiwa PVEL, IEEE PVSC-53 UVID metastability",
+   "url": "https://careers.kiwa.com/globalassets/usa/pvel/resources/pvsc2025_uvid-metastability.pdf",
+   "quote": "TOPCon BOMs show 0.6% to 16.6% deg, median 3.1%"
+  },
+  "uvid_max": {
+   "value": 16.6,
+   "unit": "% power loss",
+   "year": "2025",
+   "source": "Kiwa PVEL, IEEE PVSC-53 UVID metastability",
+   "url": "https://careers.kiwa.com/globalassets/usa/pvel/resources/pvsc2025_uvid-metastability.pdf",
+   "quote": "TOPCon BOMs show 0.6% to 16.6% deg, median 3.1%"
+  },
+  "uvid_med_2025": {
+   "value": 3.1,
+   "unit": "% power loss",
+   "year": "2025",
+   "source": "Kiwa PVEL, IEEE PVSC-53 UVID metastability",
+   "url": "https://careers.kiwa.com/globalassets/usa/pvel/resources/pvsc2025_uvid-metastability.pdf",
+   "quote": "TOPCon BOMs show 0.6% to 16.6% deg, median 3.1%"
+  },
+  "uvid_med_2026": {
+   "value": 3.0,
+   "unit": "% power loss",
+   "year": "2026",
+   "source": "Kiwa PVEL PV Module Reliability Scorecard 2026",
+   "url": "https://www.scorecard.pvel.com/uvid",
+   "quote": "the current 3.0% median UVID power loss for TOPCon BOMs"
+  },
+  "uvid_fail_2025": {
+   "value": 6.0,
+   "unit": "% of BOMs",
+   "year": "2025",
+   "source": "Kiwa PVEL PV Module Reliability Scorecard 2026",
+   "url": "https://www.scorecard.pvel.com/uvid",
+   "quote": "decreased from 6% in the 2025 Scorecard to 3%"
+  },
+  "uvid_fail_2026": {
+   "value": 3.0,
+   "unit": "% of BOMs",
+   "year": "2026",
+   "source": "Kiwa PVEL PV Module Reliability Scorecard 2026",
+   "url": "https://www.scorecard.pvel.com/uvid",
+   "quote": "decreased from 6% in the 2025 Scorecard to 3%"
+  },
+  "uvid_field": {
+   "value": 2.2,
+   "unit": "% power loss",
+   "year": "2026",
+   "source": "Kiwa PVEL, PVRW 2026 UVID poster",
+   "url": "https://www.kiwa.com/globalassets/usa/pvel/resources/kiwa-pvel-pvrw-2026---uvid-poster.pdf",
+   "quote": "Significant degradation (median of -2.2%) in fielded modules."
+  },
+  "ag_perc": {
+   "value": 70.0,
+   "unit": "mg per M10 cell",
+   "year": "2025",
+   "source": "ITRPV 17th edition (via TaiyangNews)",
+   "url": "https://taiyangnews.info/technology/itrpv-expects-topcon-to-lead-as-bc-and-tandem-technologies-expand",
+   "quote": "approximately 70 mg for PERC, 88 mg for TOPCon"
+  },
+  "ag_topcon": {
+   "value": 88.0,
+   "unit": "mg per M10 cell",
+   "year": "2025",
+   "source": "ITRPV 17th edition (via TaiyangNews)",
+   "url": "https://taiyangnews.info/technology/itrpv-expects-topcon-to-lead-as-bc-and-tandem-technologies-expand",
+   "quote": "approximately 70 mg for PERC, 88 mg for TOPCon"
+  },
+  "ag_hjt": {
+   "value": 100.0,
+   "unit": "mg per M10 cell",
+   "year": "2025",
+   "source": "ITRPV 17th edition (via TaiyangNews)",
+   "url": "https://taiyangnews.info/technology/itrpv-expects-topcon-to-lead-as-bc-and-tandem-technologies-expand",
+   "quote": "100 mg for HJT, and 104 mg for IBC/TBC"
+  },
+  "ag_tbc": {
+   "value": 104.0,
+   "unit": "mg per M10 cell",
+   "year": "2025",
+   "source": "ITRPV 17th edition (via TaiyangNews)",
+   "url": "https://taiyangnews.info/technology/itrpv-expects-topcon-to-lead-as-bc-and-tandem-technologies-expand",
+   "quote": "100 mg for HJT, and 104 mg for IBC/TBC"
+  },
+  "ag_total": {
+   "value": 7244.0,
+   "unit": "tonnes",
+   "year": "2025",
+   "source": "ITRPV 17th edition (via Human Progress reprint of PV Tech)",
+   "url": "https://humanprogress.org/solar-industry-maintains-historic-learning-curve-despite-market-turbulence/?related=1740",
+   "quote": "consumed approximately 7,244 tons of silver"
+  },
+  "ag_share": {
+   "value": 21.4,
+   "unit": "% of world silver supply",
+   "year": "2025",
+   "source": "ITRPV 17th edition (via Human Progress reprint of PV Tech)",
+   "url": "https://humanprogress.org/solar-industry-maintains-historic-learning-curve-despite-market-turbulence/?related=1740",
+   "quote": "about 21.4% of the world's total silver supply"
+  },
+  "ag_topcon_mgw": {
+   "value": 10.0,
+   "unit": "mg/W",
+   "year": "2025",
+   "source": "ITRPV 17th edition (via Human Progress reprint of PV Tech)",
+   "url": "https://humanprogress.org/solar-industry-maintains-historic-learning-curve-despite-market-turbulence/?related=1740",
+   "quote": "TOPCon bifacial cells consumed approximately 10mg per watt at the cell level"
+  },
+  "ag_shj_mgw": {
+   "value": 12.0,
+   "unit": "mg/W",
+   "year": "2025",
+   "source": "ITRPV 17th edition (via Human Progress reprint of PV Tech)",
+   "url": "https://humanprogress.org/solar-industry-maintains-historic-learning-curve-despite-market-turbulence/?related=1740",
+   "quote": "SHJ cells used 12.0mg/W"
+  },
+  "ag_topcon_target": {
+   "value": 6.3,
+   "unit": "mg/W",
+   "year": "2036",
+   "source": "ITRPV 17th edition (via Human Progress reprint of PV Tech)",
+   "url": "https://humanprogress.org/solar-industry-maintains-historic-learning-curve-despite-market-turbulence/?related=1726",
+   "quote": "TOPCon cells expected to decrease to 6.3mg/W and SHJ cells to just 4.3mg/W"
+  },
+  "ag_shj_target": {
+   "value": 4.3,
+   "unit": "mg/W",
+   "year": "2036",
+   "source": "ITRPV 17th edition (via Human Progress reprint of PV Tech)",
+   "url": "https://humanprogress.org/solar-industry-maintains-historic-learning-curve-despite-market-turbulence/?related=1726",
+   "quote": "TOPCon cells expected to decrease to 6.3mg/W and SHJ cells to just 4.3mg/W"
+  },
+  "poly_2026": {
+   "value": 1.84,
+   "unit": "g/W",
+   "year": "2026",
+   "source": "ITRPV 17th edition (via TaiyangNews)",
+   "url": "https://taiyangnews.info/technology/itrpv-expects-topcon-to-lead-as-bc-and-tandem-technologies-expand",
+   "quote": "decline from 1.84 g/W in 2026 to 1.39 g/W in 2036"
+  },
+  "poly_2036": {
+   "value": 1.39,
+   "unit": "g/W",
+   "year": "2036",
+   "source": "ITRPV 17th edition (via TaiyangNews)",
+   "url": "https://taiyangnews.info/technology/itrpv-expects-topcon-to-lead-as-bc-and-tandem-technologies-expand",
+   "quote": "decline from 1.84 g/W in 2026 to 1.39 g/W in 2036"
+  },
+  "iea_ref_2025": {
+   "value": 72.0,
+   "unit": "% (excluding rare earths)",
+   "year": "2025",
+   "source": "IEA Global Critical Minerals Outlook 2026, executive summary",
+   "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2026/executive-summary",
+   "quote": "the average share of the top refining country rose to 72% in 2025"
+  },
+  "iea_ref_2023": {
+   "value": 70.0,
+   "unit": "% (excluding rare earths)",
+   "year": "2023",
+   "source": "IEA Global Critical Minerals Outlook 2026, executive summary",
+   "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2026/executive-summary",
+   "quote": "up from 70% in 2023"
+  },
+  "iea_top": {
+   "value": 90.0,
+   "unit": "% (more than)",
+   "year": "2025",
+   "source": "IEA Global Critical Minerals Outlook 2026, outlook",
+   "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2026/outlook",
+   "quote": "the top refiner, China, accounts for over 90% of global supply"
+  },
+  "fs_semi": {
+   "value": 90.0,
+   "unit": "% (more than)",
+   "year": "2026",
+   "source": "First Solar recycling brochure",
+   "url": "https://firstsolar.com/-/media/First-Solar/Sustainability-Documents/Recycling/First-Solar-Recycling-Brochure.ashx?dl=1",
+   "quote": "recovering more than 90% of the semiconductor material for reuse"
+  },
+  "fs_cycles": {
+   "value": 41.0,
+   "unit": "times",
+   "year": "2026",
+   "source": "First Solar recycling page",
+   "url": "https://www.firstsolar.com/Solutions/Recycling",
+   "quote": "can be recycled 41 times over"
+  },
+  "recycle_si": {
+   "value": 95.0,
+   "unit": "% by weight",
+   "year": "2026",
+   "source": "IEA PVPS Task 12 recycling report (via pv magazine)",
+   "url": "https://www.pv-magazine.com/2026/05/06/pv-module-recycling-technologies-progressing-says-iea-pvps/",
+   "quote": "9-Tech achieves 95 wt. % silicon recovery in a pilot-scale system"
+  }
+ },
+ "sq": [
+  {
+   "eg": 0.5,
+   "eta": 14.9,
+   "jsc": 66.73,
+   "vmp": 0.247,
+   "tandem": null
+  },
+  {
+   "eg": 0.51,
+   "eta": 15.39,
+   "jsc": 66.51,
+   "vmp": 0.255,
+   "tandem": null
+  },
+  {
+   "eg": 0.52,
+   "eta": 15.85,
+   "jsc": 66.17,
+   "vmp": 0.263,
+   "tandem": null
+  },
+  {
+   "eg": 0.53,
+   "eta": 16.29,
+   "jsc": 65.78,
+   "vmp": 0.271,
+   "tandem": null
+  },
+  {
+   "eg": 0.54,
+   "eta": 16.72,
+   "jsc": 65.35,
+   "vmp": 0.279,
+   "tandem": null
+  },
+  {
+   "eg": 0.55,
+   "eta": 17.1,
+   "jsc": 64.81,
+   "vmp": 0.288,
+   "tandem": null
+  },
+  {
+   "eg": 0.56,
+   "eta": 17.49,
+   "jsc": 64.27,
+   "vmp": 0.296,
+   "tandem": null
+  },
+  {
+   "eg": 0.57,
+   "eta": 17.88,
+   "jsc": 63.79,
+   "vmp": 0.304,
+   "tandem": null
+  },
+  {
+   "eg": 0.58,
+   "eta": 18.24,
+   "jsc": 63.2,
+   "vmp": 0.312,
+   "tandem": null
+  },
+  {
+   "eg": 0.59,
+   "eta": 18.6,
+   "jsc": 62.67,
+   "vmp": 0.321,
+   "tandem": null
+  },
+  {
+   "eg": 0.6,
+   "eta": 18.97,
+   "jsc": 62.19,
+   "vmp": 0.329,
+   "tandem": null
+  },
+  {
+   "eg": 0.61,
+   "eta": 19.35,
+   "jsc": 61.74,
+   "vmp": 0.338,
+   "tandem": null
+  },
+  {
+   "eg": 0.62,
+   "eta": 19.79,
+   "jsc": 61.48,
+   "vmp": 0.346,
+   "tandem": null
+  },
+  {
+   "eg": 0.63,
+   "eta": 20.2,
+   "jsc": 61.15,
+   "vmp": 0.355,
+   "tandem": null
+  },
+  {
+   "eg": 0.64,
+   "eta": 20.7,
+   "jsc": 61.09,
+   "vmp": 0.363,
+   "tandem": null
+  },
+  {
+   "eg": 0.65,
+   "eta": 21.23,
+   "jsc": 61.08,
+   "vmp": 0.372,
+   "tandem": null
+  },
+  {
+   "eg": 0.66,
+   "eta": 21.75,
+   "jsc": 61.08,
+   "vmp": 0.38,
+   "tandem": null
+  },
+  {
+   "eg": 0.67,
+   "eta": 22.28,
+   "jsc": 61.08,
+   "vmp": 0.389,
+   "tandem": null
+  },
+  {
+   "eg": 0.68,
+   "eta": 22.81,
+   "jsc": 61.08,
+   "vmp": 0.398,
+   "tandem": null
+  },
+  {
+   "eg": 0.69,
+   "eta": 23.32,
+   "jsc": 61.02,
+   "vmp": 0.407,
+   "tandem": null
+  },
+  {
+   "eg": 0.7,
+   "eta": 23.71,
+   "jsc": 60.68,
+   "vmp": 0.415,
+   "tandem": null
+  },
+  {
+   "eg": 0.71,
+   "eta": 24.02,
+   "jsc": 60.14,
+   "vmp": 0.424,
+   "tandem": null
+  },
+  {
+   "eg": 0.72,
+   "eta": 24.29,
+   "jsc": 59.55,
+   "vmp": 0.432,
+   "tandem": null
+  },
+  {
+   "eg": 0.73,
+   "eta": 24.55,
+   "jsc": 58.96,
+   "vmp": 0.441,
+   "tandem": null
+  },
+  {
+   "eg": 0.74,
+   "eta": 24.78,
+   "jsc": 58.31,
+   "vmp": 0.45,
+   "tandem": null
+  },
+  {
+   "eg": 0.75,
+   "eta": 25.0,
+   "jsc": 57.67,
+   "vmp": 0.458,
+   "tandem": null
+  },
+  {
+   "eg": 0.76,
+   "eta": 25.21,
+   "jsc": 57.02,
+   "vmp": 0.467,
+   "tandem": null
+  },
+  {
+   "eg": 0.77,
+   "eta": 25.4,
+   "jsc": 56.37,
+   "vmp": 0.475,
+   "tandem": null
+  },
+  {
+   "eg": 0.78,
+   "eta": 25.59,
+   "jsc": 55.72,
+   "vmp": 0.484,
+   "tandem": null
+  },
+  {
+   "eg": 0.79,
+   "eta": 25.78,
+   "jsc": 55.1,
+   "vmp": 0.493,
+   "tandem": null
+  },
+  {
+   "eg": 0.8,
+   "eta": 25.93,
+   "jsc": 54.43,
+   "vmp": 0.501,
+   "tandem": null
+  },
+  {
+   "eg": 0.81,
+   "eta": 26.09,
+   "jsc": 53.79,
+   "vmp": 0.51,
+   "tandem": null
+  },
+  {
+   "eg": 0.82,
+   "eta": 26.27,
+   "jsc": 53.22,
+   "vmp": 0.518,
+   "tandem": null
+  },
+  {
+   "eg": 0.83,
+   "eta": 26.48,
+   "jsc": 52.71,
+   "vmp": 0.527,
+   "tandem": null
+  },
+  {
+   "eg": 0.84,
+   "eta": 26.83,
+   "jsc": 52.47,
+   "vmp": 0.536,
+   "tandem": null
+  },
+  {
+   "eg": 0.85,
+   "eta": 27.19,
+   "jsc": 52.28,
+   "vmp": 0.545,
+   "tandem": null
+  },
+  {
+   "eg": 0.86,
+   "eta": 27.59,
+   "jsc": 52.14,
+   "vmp": 0.554,
+   "tandem": null
+  },
+  {
+   "eg": 0.87,
+   "eta": 28.03,
+   "jsc": 52.09,
+   "vmp": 0.563,
+   "tandem": null
+  },
+  {
+   "eg": 0.88,
+   "eta": 28.48,
+   "jsc": 52.06,
+   "vmp": 0.572,
+   "tandem": null
+  },
+  {
+   "eg": 0.89,
+   "eta": 28.95,
+   "jsc": 52.06,
+   "vmp": 0.581,
+   "tandem": null
+  },
+  {
+   "eg": 0.9,
+   "eta": 29.42,
+   "jsc": 52.06,
+   "vmp": 0.59,
+   "tandem": null
+  },
+  {
+   "eg": 0.91,
+   "eta": 29.89,
+   "jsc": 52.06,
+   "vmp": 0.599,
+   "tandem": null
+  },
+  {
+   "eg": 0.92,
+   "eta": 30.36,
+   "jsc": 52.05,
+   "vmp": 0.608,
+   "tandem": null
+  },
+  {
+   "eg": 0.93,
+   "eta": 30.69,
+   "jsc": 51.82,
+   "vmp": 0.617,
+   "tandem": null
+  },
+  {
+   "eg": 0.94,
+   "eta": 30.91,
+   "jsc": 51.43,
+   "vmp": 0.626,
+   "tandem": null
+  },
+  {
+   "eg": 0.95,
+   "eta": 31.09,
+   "jsc": 50.98,
+   "vmp": 0.635,
+   "tandem": null
+  },
+  {
+   "eg": 0.96,
+   "eta": 31.2,
+   "jsc": 50.42,
+   "vmp": 0.644,
+   "tandem": null
+  },
+  {
+   "eg": 0.97,
+   "eta": 31.29,
+   "jsc": 49.86,
+   "vmp": 0.653,
+   "tandem": null
+  },
+  {
+   "eg": 0.98,
+   "eta": 31.4,
+   "jsc": 49.34,
+   "vmp": 0.662,
+   "tandem": null
+  },
+  {
+   "eg": 0.99,
+   "eta": 31.48,
+   "jsc": 48.78,
+   "vmp": 0.671,
+   "tandem": null
+  },
+  {
+   "eg": 1.0,
+   "eta": 31.52,
+   "jsc": 48.18,
+   "vmp": 0.679,
+   "tandem": null
+  },
+  {
+   "eg": 1.01,
+   "eta": 31.58,
+   "jsc": 47.63,
+   "vmp": 0.688,
+   "tandem": null
+  },
+  {
+   "eg": 1.02,
+   "eta": 31.64,
+   "jsc": 47.09,
+   "vmp": 0.697,
+   "tandem": null
+  },
+  {
+   "eg": 1.03,
+   "eta": 31.71,
+   "jsc": 46.58,
+   "vmp": 0.706,
+   "tandem": null
+  },
+  {
+   "eg": 1.04,
+   "eta": 31.81,
+   "jsc": 46.12,
+   "vmp": 0.715,
+   "tandem": null
+  },
+  {
+   "eg": 1.05,
+   "eta": 31.88,
+   "jsc": 45.63,
+   "vmp": 0.724,
+   "tandem": null
+  },
+  {
+   "eg": 1.06,
+   "eta": 31.96,
+   "jsc": 45.17,
+   "vmp": 0.733,
+   "tandem": null
+  },
+  {
+   "eg": 1.07,
+   "eta": 32.09,
+   "jsc": 44.78,
+   "vmp": 0.742,
+   "tandem": null
+  },
+  {
+   "eg": 1.08,
+   "eta": 32.33,
+   "jsc": 44.56,
+   "vmp": 0.751,
+   "tandem": null
+  },
+  {
+   "eg": 1.09,
+   "eta": 32.59,
+   "jsc": 44.35,
+   "vmp": 0.76,
+   "tandem": null
+  },
+  {
+   "eg": 1.1,
+   "eta": 32.9,
+   "jsc": 44.23,
+   "vmp": 0.769,
+   "tandem": null
+  },
+  {
+   "eg": 1.11,
+   "eta": 33.21,
+   "jsc": 44.1,
+   "vmp": 0.778,
+   "tandem": null
+  },
+  {
+   "eg": 1.12,
+   "eta": 33.39,
+   "jsc": 43.81,
+   "vmp": 0.787,
+   "tandem": null
+  },
+  {
+   "eg": 1.13,
+   "eta": 33.45,
+   "jsc": 43.38,
+   "vmp": 0.796,
+   "tandem": null
+  },
+  {
+   "eg": 1.14,
+   "eta": 33.46,
+   "jsc": 42.89,
+   "vmp": 0.805,
+   "tandem": null
+  },
+  {
+   "eg": 1.15,
+   "eta": 33.48,
+   "jsc": 42.43,
+   "vmp": 0.815,
+   "tandem": null
+  },
+  {
+   "eg": 1.16,
+   "eta": 33.44,
+   "jsc": 41.91,
+   "vmp": 0.823,
+   "tandem": null
+  },
+  {
+   "eg": 1.17,
+   "eta": 33.43,
+   "jsc": 41.42,
+   "vmp": 0.832,
+   "tandem": null
+  },
+  {
+   "eg": 1.18,
+   "eta": 33.4,
+   "jsc": 40.93,
+   "vmp": 0.841,
+   "tandem": null
+  },
+  {
+   "eg": 1.19,
+   "eta": 33.35,
+   "jsc": 40.43,
+   "vmp": 0.85,
+   "tandem": null
+  },
+  {
+   "eg": 1.2,
+   "eta": 33.34,
+   "jsc": 39.97,
+   "vmp": 0.859,
+   "tandem": null
+  },
+  {
+   "eg": 1.21,
+   "eta": 33.26,
+   "jsc": 39.46,
+   "vmp": 0.868,
+   "tandem": null
+  },
+  {
+   "eg": 1.22,
+   "eta": 33.23,
+   "jsc": 39.0,
+   "vmp": 0.877,
+   "tandem": null
+  },
+  {
+   "eg": 1.23,
+   "eta": 33.17,
+   "jsc": 38.53,
+   "vmp": 0.886,
+   "tandem": null
+  },
+  {
+   "eg": 1.24,
+   "eta": 33.06,
+   "jsc": 38.0,
+   "vmp": 0.895,
+   "tandem": null
+  },
+  {
+   "eg": 1.25,
+   "eta": 32.98,
+   "jsc": 37.52,
+   "vmp": 0.904,
+   "tandem": null
+  },
+  {
+   "eg": 1.26,
+   "eta": 32.96,
+   "jsc": 37.11,
+   "vmp": 0.913,
+   "tandem": null
+  },
+  {
+   "eg": 1.27,
+   "eta": 32.92,
+   "jsc": 36.7,
+   "vmp": 0.923,
+   "tandem": null
+  },
+  {
+   "eg": 1.28,
+   "eta": 32.89,
+   "jsc": 36.3,
+   "vmp": 0.932,
+   "tandem": null
+  },
+  {
+   "eg": 1.29,
+   "eta": 32.98,
+   "jsc": 36.03,
+   "vmp": 0.941,
+   "tandem": null
+  },
+  {
+   "eg": 1.3,
+   "eta": 33.09,
+   "jsc": 35.8,
+   "vmp": 0.95,
+   "tandem": 13.85
+  },
+  {
+   "eg": 1.31,
+   "eta": 33.26,
+   "jsc": 35.62,
+   "vmp": 0.959,
+   "tandem": 14.25
+  },
+  {
+   "eg": 1.32,
+   "eta": 33.41,
+   "jsc": 35.43,
+   "vmp": 0.968,
+   "tandem": 14.64
+  },
+  {
+   "eg": 1.33,
+   "eta": 33.63,
+   "jsc": 35.32,
+   "vmp": 0.978,
+   "tandem": 14.94
+  },
+  {
+   "eg": 1.34,
+   "eta": 33.67,
+   "jsc": 35.02,
+   "vmp": 0.987,
+   "tandem": 15.5
+  },
+  {
+   "eg": 1.35,
+   "eta": 33.62,
+   "jsc": 34.64,
+   "vmp": 0.996,
+   "tandem": 16.26
+  },
+  {
+   "eg": 1.36,
+   "eta": 33.6,
+   "jsc": 34.3,
+   "vmp": 1.005,
+   "tandem": 16.95
+  },
+  {
+   "eg": 1.37,
+   "eta": 33.56,
+   "jsc": 33.94,
+   "vmp": 1.014,
+   "tandem": 17.68
+  },
+  {
+   "eg": 1.38,
+   "eta": 33.58,
+   "jsc": 33.65,
+   "vmp": 1.023,
+   "tandem": 18.33
+  },
+  {
+   "eg": 1.39,
+   "eta": 33.47,
+   "jsc": 33.24,
+   "vmp": 1.032,
+   "tandem": 19.14
+  },
+  {
+   "eg": 1.4,
+   "eta": 33.37,
+   "jsc": 32.84,
+   "vmp": 1.042,
+   "tandem": 19.97
+  },
+  {
+   "eg": 1.41,
+   "eta": 33.26,
+   "jsc": 32.44,
+   "vmp": 1.051,
+   "tandem": 20.8
+  },
+  {
+   "eg": 1.42,
+   "eta": 33.14,
+   "jsc": 32.04,
+   "vmp": 1.06,
+   "tandem": 21.65
+  },
+  {
+   "eg": 1.43,
+   "eta": 33.01,
+   "jsc": 31.64,
+   "vmp": 1.069,
+   "tandem": 22.51
+  },
+  {
+   "eg": 1.44,
+   "eta": 32.88,
+   "jsc": 31.24,
+   "vmp": 1.078,
+   "tandem": 23.36
+  },
+  {
+   "eg": 1.45,
+   "eta": 32.73,
+   "jsc": 30.83,
+   "vmp": 1.087,
+   "tandem": 24.25
+  },
+  {
+   "eg": 1.46,
+   "eta": 32.6,
+   "jsc": 30.45,
+   "vmp": 1.096,
+   "tandem": 25.09
+  },
+  {
+   "eg": 1.47,
+   "eta": 32.43,
+   "jsc": 30.04,
+   "vmp": 1.105,
+   "tandem": 25.99
+  },
+  {
+   "eg": 1.48,
+   "eta": 32.26,
+   "jsc": 29.63,
+   "vmp": 1.114,
+   "tandem": 26.89
+  },
+  {
+   "eg": 1.49,
+   "eta": 32.18,
+   "jsc": 29.31,
+   "vmp": 1.124,
+   "tandem": 27.65
+  },
+  {
+   "eg": 1.5,
+   "eta": 32.04,
+   "jsc": 28.94,
+   "vmp": 1.133,
+   "tandem": 28.48
+  },
+  {
+   "eg": 1.51,
+   "eta": 31.97,
+   "jsc": 28.64,
+   "vmp": 1.142,
+   "tandem": 29.19
+  },
+  {
+   "eg": 1.52,
+   "eta": 31.84,
+   "jsc": 28.29,
+   "vmp": 1.151,
+   "tandem": 30.01
+  },
+  {
+   "eg": 1.53,
+   "eta": 31.73,
+   "jsc": 27.97,
+   "vmp": 1.16,
+   "tandem": 30.75
+  },
+  {
+   "eg": 1.54,
+   "eta": 31.59,
+   "jsc": 27.62,
+   "vmp": 1.169,
+   "tandem": 31.57
+  },
+  {
+   "eg": 1.55,
+   "eta": 31.36,
+   "jsc": 27.2,
+   "vmp": 1.178,
+   "tandem": 32.53
+  },
+  {
+   "eg": 1.56,
+   "eta": 31.2,
+   "jsc": 26.85,
+   "vmp": 1.188,
+   "tandem": 33.36
+  },
+  {
+   "eg": 1.57,
+   "eta": 31.03,
+   "jsc": 26.5,
+   "vmp": 1.197,
+   "tandem": 34.19
+  },
+  {
+   "eg": 1.58,
+   "eta": 30.84,
+   "jsc": 26.14,
+   "vmp": 1.206,
+   "tandem": 35.05
+  },
+  {
+   "eg": 1.59,
+   "eta": 30.65,
+   "jsc": 25.77,
+   "vmp": 1.215,
+   "tandem": 35.92
+  },
+  {
+   "eg": 1.6,
+   "eta": 30.44,
+   "jsc": 25.4,
+   "vmp": 1.224,
+   "tandem": 36.8
+  },
+  {
+   "eg": 1.61,
+   "eta": 30.32,
+   "jsc": 25.11,
+   "vmp": 1.233,
+   "tandem": 37.53
+  },
+  {
+   "eg": 1.62,
+   "eta": 30.18,
+   "jsc": 24.8,
+   "vmp": 1.242,
+   "tandem": 38.34
+  },
+  {
+   "eg": 1.63,
+   "eta": 30.24,
+   "jsc": 24.66,
+   "vmp": 1.252,
+   "tandem": 38.85
+  },
+  {
+   "eg": 1.64,
+   "eta": 30.14,
+   "jsc": 24.4,
+   "vmp": 1.261,
+   "tandem": 39.42
+  },
+  {
+   "eg": 1.65,
+   "eta": 29.89,
+   "jsc": 24.02,
+   "vmp": 1.27,
+   "tandem": 40.31
+  },
+  {
+   "eg": 1.66,
+   "eta": 29.64,
+   "jsc": 23.65,
+   "vmp": 1.279,
+   "tandem": 41.18
+  },
+  {
+   "eg": 1.67,
+   "eta": 29.48,
+   "jsc": 23.35,
+   "vmp": 1.289,
+   "tandem": 41.91
+  },
+  {
+   "eg": 1.68,
+   "eta": 29.33,
+   "jsc": 23.06,
+   "vmp": 1.298,
+   "tandem": 42.61
+  },
+  {
+   "eg": 1.69,
+   "eta": 29.08,
+   "jsc": 22.7,
+   "vmp": 1.307,
+   "tandem": 43.4
+  },
+  {
+   "eg": 1.7,
+   "eta": 28.95,
+   "jsc": 22.44,
+   "vmp": 1.316,
+   "tandem": 43.99
+  },
+  {
+   "eg": 1.71,
+   "eta": 28.83,
+   "jsc": 22.19,
+   "vmp": 1.325,
+   "tandem": 44.5
+  },
+  {
+   "eg": 1.72,
+   "eta": 28.61,
+   "jsc": 21.86,
+   "vmp": 1.334,
+   "tandem": 44.88
+  },
+  {
+   "eg": 1.73,
+   "eta": 28.49,
+   "jsc": 21.62,
+   "vmp": 1.344,
+   "tandem": 44.96
+  },
+  {
+   "eg": 1.74,
+   "eta": 28.3,
+   "jsc": 21.33,
+   "vmp": 1.353,
+   "tandem": 44.82
+  },
+  {
+   "eg": 1.75,
+   "eta": 28.09,
+   "jsc": 21.02,
+   "vmp": 1.362,
+   "tandem": 44.58
+  },
+  {
+   "eg": 1.76,
+   "eta": 27.88,
+   "jsc": 20.73,
+   "vmp": 1.371,
+   "tandem": 44.27
+  },
+  {
+   "eg": 1.77,
+   "eta": 27.68,
+   "jsc": 20.44,
+   "vmp": 1.38,
+   "tandem": 43.95
+  },
+  {
+   "eg": 1.78,
+   "eta": 27.47,
+   "jsc": 20.14,
+   "vmp": 1.39,
+   "tandem": 43.59
+  },
+  {
+   "eg": 1.79,
+   "eta": 27.26,
+   "jsc": 19.86,
+   "vmp": 1.399,
+   "tandem": 43.24
+  },
+  {
+   "eg": 1.8,
+   "eta": 27.08,
+   "jsc": 19.6,
+   "vmp": 1.408,
+   "tandem": 42.9
+  },
+  {
+   "eg": 1.81,
+   "eta": 26.88,
+   "jsc": 19.32,
+   "vmp": 1.417,
+   "tandem": 42.54
+  },
+  {
+   "eg": 1.82,
+   "eta": 26.74,
+   "jsc": 19.09,
+   "vmp": 1.426,
+   "tandem": 42.25
+  },
+  {
+   "eg": 1.83,
+   "eta": 26.48,
+   "jsc": 18.79,
+   "vmp": 1.436,
+   "tandem": 41.79
+  },
+  {
+   "eg": 1.84,
+   "eta": 26.22,
+   "jsc": 18.48,
+   "vmp": 1.445,
+   "tandem": 41.32
+  },
+  {
+   "eg": 1.85,
+   "eta": 26.06,
+   "jsc": 18.25,
+   "vmp": 1.454,
+   "tandem": 41.01
+  },
+  {
+   "eg": 1.86,
+   "eta": 25.79,
+   "jsc": 17.95,
+   "vmp": 1.463,
+   "tandem": 40.52
+  },
+  {
+   "eg": 1.87,
+   "eta": 25.63,
+   "jsc": 17.72,
+   "vmp": 1.472,
+   "tandem": 40.2
+  },
+  {
+   "eg": 1.88,
+   "eta": 25.36,
+   "jsc": 17.42,
+   "vmp": 1.481,
+   "tandem": 39.72
+  },
+  {
+   "eg": 1.89,
+   "eta": 25.22,
+   "jsc": 17.22,
+   "vmp": 1.491,
+   "tandem": 39.43
+  },
+  {
+   "eg": 1.9,
+   "eta": 24.95,
+   "jsc": 16.93,
+   "vmp": 1.5,
+   "tandem": 38.94
+  },
+  {
+   "eg": 1.91,
+   "eta": 24.78,
+   "jsc": 16.71,
+   "vmp": 1.509,
+   "tandem": 38.61
+  },
+  {
+   "eg": 1.92,
+   "eta": 24.49,
+   "jsc": 16.41,
+   "vmp": 1.518,
+   "tandem": 38.11
+  },
+  {
+   "eg": 1.93,
+   "eta": 24.31,
+   "jsc": 16.19,
+   "vmp": 1.527,
+   "tandem": 37.75
+  },
+  {
+   "eg": 1.94,
+   "eta": 24.12,
+   "jsc": 15.97,
+   "vmp": 1.536,
+   "tandem": 37.39
+  },
+  {
+   "eg": 1.95,
+   "eta": 23.81,
+   "jsc": 15.67,
+   "vmp": 1.546,
+   "tandem": 36.86
+  },
+  {
+   "eg": 1.96,
+   "eta": 23.62,
+   "jsc": 15.45,
+   "vmp": 1.555,
+   "tandem": 36.5
+  },
+  {
+   "eg": 1.97,
+   "eta": 23.43,
+   "jsc": 15.24,
+   "vmp": 1.564,
+   "tandem": 36.15
+  },
+  {
+   "eg": 1.98,
+   "eta": 23.24,
+   "jsc": 15.02,
+   "vmp": 1.573,
+   "tandem": 35.8
+  },
+  {
+   "eg": 1.99,
+   "eta": 23.05,
+   "jsc": 14.81,
+   "vmp": 1.583,
+   "tandem": 35.44
+  },
+  {
+   "eg": 2.0,
+   "eta": 22.73,
+   "jsc": 14.52,
+   "vmp": 1.592,
+   "tandem": 34.89
+  },
+  {
+   "eg": 2.01,
+   "eta": 22.52,
+   "jsc": 14.3,
+   "vmp": 1.601,
+   "tandem": 34.51
+  },
+  {
+   "eg": 2.02,
+   "eta": 22.32,
+   "jsc": 14.09,
+   "vmp": 1.61,
+   "tandem": 34.13
+  },
+  {
+   "eg": 2.03,
+   "eta": 22.1,
+   "jsc": 13.87,
+   "vmp": 1.619,
+   "tandem": 33.74
+  },
+  {
+   "eg": 2.04,
+   "eta": 21.88,
+   "jsc": 13.65,
+   "vmp": 1.629,
+   "tandem": 33.35
+  },
+  {
+   "eg": 2.05,
+   "eta": 21.65,
+   "jsc": 13.43,
+   "vmp": 1.638,
+   "tandem": 32.95
+  },
+  {
+   "eg": 2.06,
+   "eta": 21.43,
+   "jsc": 13.22,
+   "vmp": 1.647,
+   "tandem": 32.56
+  },
+  {
+   "eg": 2.07,
+   "eta": 21.2,
+   "jsc": 13.01,
+   "vmp": 1.656,
+   "tandem": 32.16
+  },
+  {
+   "eg": 2.08,
+   "eta": 21.09,
+   "jsc": 12.87,
+   "vmp": 1.665,
+   "tandem": 31.94
+  },
+  {
+   "eg": 2.09,
+   "eta": 20.87,
+   "jsc": 12.66,
+   "vmp": 1.675,
+   "tandem": 31.55
+  },
+  {
+   "eg": 2.1,
+   "eta": 20.64,
+   "jsc": 12.45,
+   "vmp": 1.684,
+   "tandem": 31.15
+  },
+  {
+   "eg": 2.11,
+   "eta": 20.42,
+   "jsc": 12.25,
+   "vmp": 1.693,
+   "tandem": 30.77
+  },
+  {
+   "eg": 2.12,
+   "eta": 20.17,
+   "jsc": 12.04,
+   "vmp": 1.702,
+   "tandem": 30.35
+  },
+  {
+   "eg": 2.13,
+   "eta": 20.04,
+   "jsc": 11.89,
+   "vmp": 1.711,
+   "tandem": 30.1
+  },
+  {
+   "eg": 2.14,
+   "eta": 19.79,
+   "jsc": 11.68,
+   "vmp": 1.72,
+   "tandem": 29.68
+  },
+  {
+   "eg": 2.15,
+   "eta": 19.55,
+   "jsc": 11.47,
+   "vmp": 1.73,
+   "tandem": 29.26
+  },
+  {
+   "eg": 2.16,
+   "eta": 19.42,
+   "jsc": 11.34,
+   "vmp": 1.739,
+   "tandem": 29.02
+  },
+  {
+   "eg": 2.17,
+   "eta": 19.16,
+   "jsc": 11.13,
+   "vmp": 1.748,
+   "tandem": 28.6
+  },
+  {
+   "eg": 2.18,
+   "eta": 18.91,
+   "jsc": 10.92,
+   "vmp": 1.757,
+   "tandem": 28.18
+  },
+  {
+   "eg": 2.19,
+   "eta": 18.77,
+   "jsc": 10.79,
+   "vmp": 1.767,
+   "tandem": 27.93
+  },
+  {
+   "eg": 2.2,
+   "eta": 18.51,
+   "jsc": 10.58,
+   "vmp": 1.776,
+   "tandem": 27.5
+  },
+  {
+   "eg": 2.21,
+   "eta": 18.37,
+   "jsc": 10.44,
+   "vmp": 1.785,
+   "tandem": 27.24
+  },
+  {
+   "eg": 2.22,
+   "eta": 18.11,
+   "jsc": 10.24,
+   "vmp": 1.794,
+   "tandem": 26.81
+  },
+  {
+   "eg": 2.23,
+   "eta": 17.84,
+   "jsc": 10.04,
+   "vmp": 1.803,
+   "tandem": 26.37
+  },
+  {
+   "eg": 2.24,
+   "eta": 17.68,
+   "jsc": 9.9,
+   "vmp": 1.813,
+   "tandem": 26.1
+  },
+  {
+   "eg": 2.25,
+   "eta": 17.53,
+   "jsc": 9.76,
+   "vmp": 1.822,
+   "tandem": 25.83
+  },
+  {
+   "eg": 2.26,
+   "eta": 17.24,
+   "jsc": 9.55,
+   "vmp": 1.831,
+   "tandem": 25.38
+  },
+  {
+   "eg": 2.27,
+   "eta": 17.09,
+   "jsc": 9.42,
+   "vmp": 1.84,
+   "tandem": 25.11
+  },
+  {
+   "eg": 2.28,
+   "eta": 16.8,
+   "jsc": 9.22,
+   "vmp": 1.849,
+   "tandem": 24.66
+  },
+  {
+   "eg": 2.29,
+   "eta": 16.64,
+   "jsc": 9.08,
+   "vmp": 1.859,
+   "tandem": 24.39
+  },
+  {
+   "eg": 2.3,
+   "eta": 16.49,
+   "jsc": 8.95,
+   "vmp": 1.868,
+   "tandem": 24.13
+  },
+  {
+   "eg": 2.31,
+   "eta": 16.2,
+   "jsc": 8.75,
+   "vmp": 1.877,
+   "tandem": 23.67
+  },
+  {
+   "eg": 2.32,
+   "eta": 16.03,
+   "jsc": 8.62,
+   "vmp": 1.886,
+   "tandem": 23.39
+  },
+  {
+   "eg": 2.33,
+   "eta": 15.87,
+   "jsc": 8.49,
+   "vmp": 1.895,
+   "tandem": 23.12
+  },
+  {
+   "eg": 2.34,
+   "eta": 15.56,
+   "jsc": 8.28,
+   "vmp": 1.905,
+   "tandem": 22.64
+  },
+  {
+   "eg": 2.35,
+   "eta": 15.4,
+   "jsc": 8.16,
+   "vmp": 1.914,
+   "tandem": 22.37
+  },
+  {
+   "eg": 2.36,
+   "eta": 15.23,
+   "jsc": 8.03,
+   "vmp": 1.923,
+   "tandem": 22.09
+  },
+  {
+   "eg": 2.37,
+   "eta": 15.05,
+   "jsc": 7.9,
+   "vmp": 1.932,
+   "tandem": 21.81
+  },
+  {
+   "eg": 2.38,
+   "eta": 14.75,
+   "jsc": 7.7,
+   "vmp": 1.941,
+   "tandem": 21.34
+  },
+  {
+   "eg": 2.39,
+   "eta": 14.59,
+   "jsc": 7.58,
+   "vmp": 1.951,
+   "tandem": 21.08
+  },
+  {
+   "eg": 2.4,
+   "eta": 14.44,
+   "jsc": 7.47,
+   "vmp": 1.96,
+   "tandem": 20.83
+  },
+  {
+   "eg": 2.41,
+   "eta": 14.26,
+   "jsc": 7.34,
+   "vmp": 1.969,
+   "tandem": 20.55
+  },
+  {
+   "eg": 2.42,
+   "eta": 14.08,
+   "jsc": 7.21,
+   "vmp": 1.978,
+   "tandem": 20.26
+  },
+  {
+   "eg": 2.43,
+   "eta": 13.89,
+   "jsc": 7.08,
+   "vmp": 1.988,
+   "tandem": 19.96
+  },
+  {
+   "eg": 2.44,
+   "eta": 13.71,
+   "jsc": 6.96,
+   "vmp": 1.997,
+   "tandem": 19.67
+  },
+  {
+   "eg": 2.45,
+   "eta": 13.52,
+   "jsc": 6.83,
+   "vmp": 2.006,
+   "tandem": 19.37
+  },
+  {
+   "eg": 2.46,
+   "eta": 13.33,
+   "jsc": 6.7,
+   "vmp": 2.015,
+   "tandem": 19.08
+  },
+  {
+   "eg": 2.47,
+   "eta": 13.02,
+   "jsc": 6.52,
+   "vmp": 2.024,
+   "tandem": 18.61
+  },
+  {
+   "eg": 2.48,
+   "eta": 12.83,
+   "jsc": 6.39,
+   "vmp": 2.033,
+   "tandem": 18.32
+  },
+  {
+   "eg": 2.49,
+   "eta": 12.64,
+   "jsc": 6.27,
+   "vmp": 2.043,
+   "tandem": 18.02
+  },
+  {
+   "eg": 2.5,
+   "eta": 12.44,
+   "jsc": 6.14,
+   "vmp": 2.052,
+   "tandem": 17.71
+  },
+  {
+   "eg": 2.51,
+   "eta": 12.24,
+   "jsc": 6.01,
+   "vmp": 2.061,
+   "tandem": 17.4
+  },
+  {
+   "eg": 2.52,
+   "eta": 12.17,
+   "jsc": 5.95,
+   "vmp": 2.07,
+   "tandem": 17.28
+  },
+  {
+   "eg": 2.53,
+   "eta": 11.97,
+   "jsc": 5.83,
+   "vmp": 2.079,
+   "tandem": 16.98
+  },
+  {
+   "eg": 2.54,
+   "eta": 11.77,
+   "jsc": 5.71,
+   "vmp": 2.088,
+   "tandem": 16.68
+  },
+  {
+   "eg": 2.55,
+   "eta": 11.6,
+   "jsc": 5.6,
+   "vmp": 2.098,
+   "tandem": 16.41
+  },
+  {
+   "eg": 2.56,
+   "eta": 11.4,
+   "jsc": 5.48,
+   "vmp": 2.107,
+   "tandem": 16.12
+  },
+  {
+   "eg": 2.57,
+   "eta": 11.19,
+   "jsc": 5.36,
+   "vmp": 2.116,
+   "tandem": 15.8
+  },
+  {
+   "eg": 2.58,
+   "eta": 10.98,
+   "jsc": 5.23,
+   "vmp": 2.125,
+   "tandem": 15.48
+  },
+  {
+   "eg": 2.59,
+   "eta": 10.76,
+   "jsc": 5.11,
+   "vmp": 2.134,
+   "tandem": 15.16
+  },
+  {
+   "eg": 2.6,
+   "eta": 10.55,
+   "jsc": 4.99,
+   "vmp": 2.143,
+   "tandem": 14.85
+  },
+  {
+   "eg": 2.61,
+   "eta": 10.47,
+   "jsc": 4.92,
+   "vmp": 2.152,
+   "tandem": 14.71
+  },
+  {
+   "eg": 2.62,
+   "eta": 10.26,
+   "jsc": 4.8,
+   "vmp": 2.161,
+   "tandem": 14.4
+  },
+  {
+   "eg": 2.63,
+   "eta": 10.04,
+   "jsc": 4.68,
+   "vmp": 2.171,
+   "tandem": 14.08
+  },
+  {
+   "eg": 2.64,
+   "eta": 9.84,
+   "jsc": 4.57,
+   "vmp": 2.18,
+   "tandem": 13.77
+  },
+  {
+   "eg": 2.65,
+   "eta": 9.63,
+   "jsc": 4.45,
+   "vmp": 2.188,
+   "tandem": 13.46
+  },
+  {
+   "eg": 2.66,
+   "eta": 9.54,
+   "jsc": 4.39,
+   "vmp": 2.198,
+   "tandem": 13.33
+  },
+  {
+   "eg": 2.67,
+   "eta": 9.33,
+   "jsc": 4.28,
+   "vmp": 2.207,
+   "tandem": 13.02
+  },
+  {
+   "eg": 2.68,
+   "eta": 9.11,
+   "jsc": 4.16,
+   "vmp": 2.216,
+   "tandem": 12.69
+  },
+  {
+   "eg": 2.69,
+   "eta": 8.89,
+   "jsc": 4.04,
+   "vmp": 2.225,
+   "tandem": 12.37
+  },
+  {
+   "eg": 2.7,
+   "eta": 8.8,
+   "jsc": 3.99,
+   "vmp": 2.234,
+   "tandem": 12.24
+  },
+  {
+   "eg": 2.71,
+   "eta": 8.58,
+   "jsc": 3.87,
+   "vmp": 2.243,
+   "tandem": 11.92
+  },
+  {
+   "eg": 2.72,
+   "eta": 8.36,
+   "jsc": 3.76,
+   "vmp": 2.252,
+   "tandem": 11.6
+  },
+  {
+   "eg": 2.73,
+   "eta": 8.27,
+   "jsc": 3.7,
+   "vmp": 2.261,
+   "tandem": 11.46
+  },
+  {
+   "eg": 2.74,
+   "eta": 8.06,
+   "jsc": 3.59,
+   "vmp": 2.27,
+   "tandem": 11.16
+  },
+  {
+   "eg": 2.75,
+   "eta": 7.83,
+   "jsc": 3.48,
+   "vmp": 2.279,
+   "tandem": 10.83
+  },
+  {
+   "eg": 2.76,
+   "eta": 7.74,
+   "jsc": 3.42,
+   "vmp": 2.288,
+   "tandem": 10.69
+  },
+  {
+   "eg": 2.77,
+   "eta": 7.52,
+   "jsc": 3.31,
+   "vmp": 2.298,
+   "tandem": 10.38
+  },
+  {
+   "eg": 2.78,
+   "eta": 7.32,
+   "jsc": 3.21,
+   "vmp": 2.306,
+   "tandem": 10.09
+  },
+  {
+   "eg": 2.79,
+   "eta": 7.23,
+   "jsc": 3.16,
+   "vmp": 2.316,
+   "tandem": 9.96
+  },
+  {
+   "eg": 2.8,
+   "eta": 7.03,
+   "jsc": 3.06,
+   "vmp": 2.324,
+   "tandem": 9.67
+  },
+  {
+   "eg": 2.81,
+   "eta": 6.94,
+   "jsc": 3.01,
+   "vmp": 2.334,
+   "tandem": 9.54
+  },
+  {
+   "eg": 2.82,
+   "eta": 6.75,
+   "jsc": 2.92,
+   "vmp": 2.343,
+   "tandem": 9.27
+  },
+  {
+   "eg": 2.83,
+   "eta": 6.68,
+   "jsc": 2.87,
+   "vmp": 2.352,
+   "tandem": 9.17
+  },
+  {
+   "eg": 2.84,
+   "eta": 6.49,
+   "jsc": 2.78,
+   "vmp": 2.361,
+   "tandem": 8.89
+  },
+  {
+   "eg": 2.85,
+   "eta": 6.4,
+   "jsc": 2.73,
+   "vmp": 2.37,
+   "tandem": 8.77
+  },
+  {
+   "eg": 2.86,
+   "eta": 6.23,
+   "jsc": 2.65,
+   "vmp": 2.379,
+   "tandem": 8.52
+  },
+  {
+   "eg": 2.87,
+   "eta": 6.15,
+   "jsc": 2.6,
+   "vmp": 2.388,
+   "tandem": 8.41
+  },
+  {
+   "eg": 2.88,
+   "eta": 6.02,
+   "jsc": 2.54,
+   "vmp": 2.398,
+   "tandem": 8.22
+  },
+  {
+   "eg": 2.89,
+   "eta": 5.96,
+   "jsc": 2.51,
+   "vmp": 2.407,
+   "tandem": 8.13
+  },
+  {
+   "eg": 2.9,
+   "eta": 5.79,
+   "jsc": 2.43,
+   "vmp": 2.416,
+   "tandem": 7.89
+  },
+  {
+   "eg": 2.91,
+   "eta": 5.72,
+   "jsc": 2.38,
+   "vmp": 2.425,
+   "tandem": 7.78
+  },
+  {
+   "eg": 2.92,
+   "eta": 5.54,
+   "jsc": 2.3,
+   "vmp": 2.434,
+   "tandem": 7.53
+  },
+  {
+   "eg": 2.93,
+   "eta": 5.46,
+   "jsc": 2.26,
+   "vmp": 2.443,
+   "tandem": 7.41
+  },
+  {
+   "eg": 2.94,
+   "eta": 5.27,
+   "jsc": 2.17,
+   "vmp": 2.452,
+   "tandem": 7.15
+  },
+  {
+   "eg": 2.95,
+   "eta": 5.19,
+   "jsc": 2.13,
+   "vmp": 2.461,
+   "tandem": 7.04
+  },
+  {
+   "eg": 2.96,
+   "eta": 5.01,
+   "jsc": 2.05,
+   "vmp": 2.47,
+   "tandem": 6.79
+  },
+  {
+   "eg": 2.97,
+   "eta": 4.93,
+   "jsc": 2.01,
+   "vmp": 2.479,
+   "tandem": 6.67
+  },
+  {
+   "eg": 2.98,
+   "eta": 4.85,
+   "jsc": 1.97,
+   "vmp": 2.488,
+   "tandem": 6.55
+  },
+  {
+   "eg": 2.99,
+   "eta": 4.66,
+   "jsc": 1.89,
+   "vmp": 2.497,
+   "tandem": 6.3
+  },
+  {
+   "eg": 3.0,
+   "eta": 4.58,
+   "jsc": 1.85,
+   "vmp": 2.506,
+   "tandem": 6.18
+  }
+ ],
+ "analysis": [
+  {
+   "tech": "si",
+   "label": "Crystalline silicon (single junction)",
+   "family": "Wafer-based",
+   "eg": 1.12,
+   "record": 28.13,
+   "year": 2026,
+   "holder": "LONGi (HIBC)",
+   "certifier": "ISFH",
+   "limit": 33.4,
+   "limit_basis": "single junction at 1.12 eV",
+   "fraction": 0.842,
+   "headroom": 5.3,
+   "pace": 0.15,
+   "color": "#1450a3"
+  },
+  {
+   "tech": "perovskite",
+   "label": "Perovskite (single junction)",
+   "family": "Emerging thin film",
+   "eg": 1.53,
+   "record": 27.87,
+   "year": 2026,
+   "holder": "SolaEon",
+   "certifier": "NPVM (China)",
+   "limit": 31.7,
+   "limit_basis": "single junction at 1.53 eV",
+   "fraction": 0.878,
+   "headroom": 3.9,
+   "pace": 0.58,
+   "color": "#d9480f"
+  },
+  {
+   "tech": "pero_si",
+   "label": "Perovskite/silicon tandem",
+   "family": "Tandem",
+   "eg": null,
+   "record": 35.5,
+   "year": 2026,
+   "holder": "LONGi",
+   "certifier": "ESTI",
+   "limit": 45.0,
+   "limit_basis": "2-terminal detailed balance on Si, top cell 1.73 eV",
+   "fraction": 0.79,
+   "headroom": 9.5,
+   "pace": 1.19,
+   "color": "#7048e8"
+  },
+  {
+   "tech": "cdte",
+   "label": "Cadmium telluride (CdTe)",
+   "family": "Thin film",
+   "eg": 1.45,
+   "record": 23.1,
+   "year": 2024,
+   "holder": "First Solar",
+   "certifier": "NLR",
+   "limit": 32.7,
+   "limit_basis": "single junction at 1.45 eV",
+   "fraction": 0.706,
+   "headroom": 9.6,
+   "pace": 0.27,
+   "color": "#2b8a3e"
+  },
+  {
+   "tech": "cigs",
+   "label": "CIGS",
+   "family": "Thin film",
+   "eg": 1.15,
+   "record": 23.64,
+   "year": 2024,
+   "holder": "Uppsala University / First Solar ETC",
+   "certifier": "Fraunhofer ISE",
+   "limit": 33.5,
+   "limit_basis": "single junction at 1.15 eV",
+   "fraction": 0.706,
+   "headroom": 9.8,
+   "pace": 0.19,
+   "color": "#0c8599"
+  },
+  {
+   "tech": "organic",
+   "label": "Organic (single junction)",
+   "family": "Emerging thin film",
+   "eg": 1.4,
+   "record": 20.82,
+   "year": 2025,
+   "holder": "",
+   "certifier": "",
+   "limit": 33.4,
+   "limit_basis": "single junction at 1.40 eV",
+   "fraction": 0.624,
+   "headroom": 12.5,
+   "pace": 0.93,
+   "color": "#e64980"
+  },
+  {
+   "tech": "pero_cigs",
+   "label": "Perovskite/CIGS tandem",
+   "family": "Tandem",
+   "eg": null,
+   "record": 26.7,
+   "year": 2026,
+   "holder": "KIER",
+   "certifier": "Fraunhofer ISE",
+   "limit": null,
+   "limit_basis": "not compared (concentrator or tandem without a computed limit)",
+   "fraction": null,
+   "headroom": null,
+   "pace": 0.4,
+   "color": "#5f3dc4"
+  },
+  {
+   "tech": "pero_organic",
+   "label": "Perovskite/organic tandem",
+   "family": "Tandem",
+   "eg": null,
+   "record": 28.04,
+   "year": 2026,
+   "holder": "Chinese Academy of Sciences",
+   "certifier": "",
+   "limit": null,
+   "limit_basis": "not compared (concentrator or tandem without a computed limit)",
+   "fraction": null,
+   "headroom": null,
+   "pace": 1.64,
+   "color": "#c2255c"
+  },
+  {
+   "tech": "iii_v",
+   "label": "III-V multijunction (concentrator)",
+   "family": "Concentrator",
+   "eg": null,
+   "record": 47.6,
+   "year": 2022,
+   "holder": "Fraunhofer ISE",
+   "certifier": "",
+   "limit": null,
+   "limit_basis": "not compared (concentrator or tandem without a computed limit)",
+   "fraction": null,
+   "headroom": null,
+   "pace": 0.23,
+   "color": "#495057"
+  }
+ ],
+ "sections": [
+  {
+   "key": "abstract",
+   "head": "Abstract",
+   "paras": [
+    "This review summarises the state of photovoltaic (PV) conversion technologies in 2026 and is updated automatically as new certified results appear. Crystalline silicon remains the industrial workhorse: its record cell efficiency stands at 28.13% (LONGi (HIBC), certified by ISFH) against an intrinsic limit of 29.4% [1], and n-type TOPCon has replaced p-type PERC as the dominant mass-production architecture [2]. Perovskite/silicon tandems have reached 35.5%, the highest certified value of any non-concentrating cell and above the single-junction detailed-balance limit of 33.7% [3, 4]. We compare every technology with its detailed-balance limit computed from the AM1.5G spectrum, quantify the remaining headroom and the pace of record improvement, and relate laboratory progress to commercial module efficiencies and market shares. Later sections add cost and learning-curve data, ultraviolet-induced degradation, silver and critical-mineral supply, and end-of-life recycling, each tied to a cited source page."
+   ]
+  },
+  {
+   "key": "intro",
+   "head": "1. Introduction",
+   "paras": [
+    "Global PV deployment reached about 698 GW of new capacity in 2025, bringing the cumulative installed base to roughly 2,974 GW [5]. Module shipments of about 706 GW were dominated by monocrystalline n-type wafers, which reached about 82% of wafer supply, while module prices recovered slightly to about US$0.09 per watt [2].",
+    "Efficiency is the strongest lever on the cost of PV electricity because area-related costs (glass, frames, structures, land and labour) scale inversely with it. This review therefore centres on certified power conversion efficiency, measured under standard test conditions (1000 W/m², AM1.5G spectrum, 25 °C) by accredited laboratories and collected in the NLR Best Research-Cell Efficiency Chart and the Solar Cell Efficiency Tables [6, 7]."
+   ]
+  },
+  {
+   "key": "tech",
+   "head": "2. Cell technologies",
+   "paras": [
+    "<b>Crystalline silicon.</b> Since the first practical silicon cell of about 6% in 1954 [8], silicon has progressed through aluminium back-surface-field, PERC, heterojunction (SHJ), TOPCon and back-contact architectures. The current record of 28.13% by LONGi (HIBC) uses a hybrid interdigitated back-contact design, and the commercial module record stands at 26.4% [7]. Industrial modules reached about 23.5% for TOPCon and SHJ, 24.1% for TOPCon-based back contact and 21.7% for PERC [2].",
+    "<b>Thin films.</b> CdTe, commercialised at scale by First Solar, holds a cell record of 23.1% after group-V doping and Cd(Se,Te) alloying lifted open-circuit voltage above 900 mV [9]. CIGS reached 23.64% with silver alloying and steep gallium grading [10].",
+    "<b>Perovskites.</b> Metal-halide perovskites rose from 3.8% in 2009 [11] to 27.87% in 2026 for single-junction devices, the fastest improvement of any PV material. Many recent records are on small areas (below 1 cm²), and long-term operational stability remains the main barrier to commercialisation.",
+    "<b>Tandems.</b> Stacking a wide-gap perovskite top cell on a silicon bottom cell harvests high-energy photons with less thermalisation loss. The certified record is 35.5% (LONGi, 2026). Perovskite/CIGS (26.7%) and perovskite/organic (28.04%) tandems target lightweight and flexible applications. Under concentrated light, III-V multijunction cells hold the absolute record of 47.6%.",
+    "<b>Organic PV.</b> Non-fullerene acceptors raised single-junction organic cells to 20.82% [12]; their niche is semi-transparent and flexible products."
+   ]
+  },
+  {
+   "key": "records",
+   "head": "3. Evolution of record efficiencies",
+   "paras": [
+    "Figure 1 traces certified record cell efficiencies by technology. Recent records (solid markers) are linked to their certification announcements; earlier points (hollow markers) are transcribed from the NLR chart and efficiency tables [6, 7]. Over the last decade, the pace of record improvement was about 1.19 percentage points per year for perovskite/silicon tandems, 0.58 for single-junction perovskites and 0.15 for crystalline silicon (Table 2)."
+   ]
+  },
+  {
+   "key": "limits",
+   "head": "4. Theoretical limits and remaining headroom",
+   "paras": [
+    "The detailed-balance model of Shockley and Queisser [3] gives the upper bound for a single-junction cell that absorbs every photon above its bandgap and loses energy only by radiative recombination. Computed here from the ASTM G173 AM1.5G spectrum [13] at 300 K, the limit peaks at 33.7% for a bandgap of 1.34 eV, consistent with tabulated values [4]; at the silicon bandgap (1.12 eV) it is 33.4%. Including Auger recombination, the intrinsic limit of crystalline silicon is 29.4% [1].",
+    "For a two-terminal tandem on silicon, the same model with current matching gives 45.0% for an optimal top cell of 1.73 eV (Figure 2). Table 2 expresses each record as a fraction of its limit, f = η_record / η_SQ(E_g), and as headroom H = η_SQ(E_g) − η_record in percentage points."
+   ]
+  },
+  {
+   "key": "market",
+   "head": "5. From laboratory to market",
+   "paras": [
+    "Market shares of cell technologies differ between sources: for 2025 the ITRPV estimates TOPCon at about 67%, while CPIA and Exawatt estimate about 87%; PERC fell to about 14% [2]. By 2036 the roadmap expects TOPCon to hold about 50%, back-contact designs up to 28% and silicon-based tandems above 17%, with tandem module efficiencies of 27.4% in 2028 and 31% in 2036 [2]. A full-size perovskite/silicon tandem module of 3.1 m² has been certified at 865 W.",
+    "The record tandem cell is a laboratory device: its developer has stated that it has no active mass-production plan for crystalline silicon-perovskite tandem cells [14]. Wafer-stage capacity stood above 1,230 GW against module shipments of about 706 GW, so utilisation was at most about 57% [15, 2]."
+   ]
+  },
+  {
+   "key": "cost",
+   "head": "6. Cost, learning curve and levelised cost",
+   "paras": [
+    "IRENA puts the global weighted-average levelised cost of electricity (LCOE) of newly commissioned utility-scale solar PV at US$44 per MWh, unchanged from the previous year, against US$33 per MWh for onshore wind and US$78 per MWh for offshore wind [16, 17]. The global weighted-average total installed cost of solar PV fell by about 11% year on year to US$747 per kW [18].",
+    "For the United States, Lazard's latest levelised cost analysis gives unsubsidised utility-scale solar a range of US$40 to US$98 per MWh and gas combined cycle US$51 to US$129 per MWh [19, 20]. These ranges cover one country and follow a different methodology from the IRENA global average, so the two should not be read as a like-for-like comparison.",
+    "Fraunhofer ISE reports that module prices fall by an average of about 26.7% for every doubling of cumulative production, that the typical LCOE of large PV plants worldwide is around 4 euro cents per kWh, and that the global PV market is growing at a compound annual rate of approximately 27% [21]. The ITRPV puts the module learning rate at 26% over its full historical series, up from 24.9% in its fifteenth edition [15]. The learning curve is a long-run trend: module prices recovered slightly in the latest year after steep falls, so it does not imply a decline every year [2]."
+   ]
+  },
+  {
+   "key": "reliability",
+   "head": "7. Reliability and degradation",
+   "paras": [
+    "Field data compiled across thousands of systems give a median degradation rate of about 0.5-0.6% per year for crystalline silicon modules, with higher and more scattered rates for older thin-film products [22]. For perovskite-containing devices, outdoor stability over decades has not yet been demonstrated; accelerated tests (damp heat, light soaking, thermal cycling) are the current proxy.",
+    "Ultraviolet-induced degradation (UVID) is the main reliability concern raised for n-type modules. Kiwa PVEL's test applies a front-side ultraviolet dose of 120 kWh/m² [23]. Across the TOPCon bills of materials in its 2025 dataset, power loss ranged from 0.6% to 16.6% with a median of 3.1% [24]. The 2026 scorecard reports a median of 3% for TOPCon and a fall in the share of bills of materials with a UVID failure from 6% to 3% [25]. In TOPCon modules fielded for one year in Davis, California, median power loss was about 2.2% [26]. Kiwa PVEL's datasets and sample sizes differ between publications, so medians should be compared only within one dataset."
+   ]
+  },
+  {
+   "key": "materials",
+   "head": "8. Materials: silver, polysilicon and critical minerals",
+   "paras": [
+    "Silver remains one of the most expensive materials used in cell production [27]. In the latest year the average silver use per M10 cell was about 70 mg for PERC, 88 mg for TOPCon, 100 mg for heterojunction and 104 mg for back-contact cells [27], so TOPCon used about 26% more silver than PERC. Module shipments consumed about 7,244 tonnes of silver, equal to about 21.4% of world silver supply [28].",
+    "The ITRPV expects silver use to fall from about 10 to 6.3 mg/W for TOPCon (a cut of 37%) and from 12 to 4.3 mg/W for heterojunction (a cut of 64%) within a decade, through lower paste use, better metallisation and copper [28, 27]. Polysilicon use for TOPCon wafers of the largest format is forecast to fall from 1.84 to 1.39 g/W, a cut of 24% [27].",
+    "Supply concentration is a separate risk. Excluding rare earths, the IEA finds that the average share of the top refining country across key energy minerals rose to 72% in 2025 from 70% in 2023 [29], and that for gallium, graphite, manganese and rare earths the top refiner, China, supplies more than 90% of the world total [30]. These are averages for energy minerals in general, not PV-specific figures; this review does not quantify the exposure of PV to tellurium, indium or germanium."
+   ]
+  },
+  {
+   "key": "recycling",
+   "head": "9. End of life and recycling",
+   "paras": [
+    "First Solar states that it recovers more than 90% of the semiconductor material in its cadmium telluride modules for reuse and that one kilogram of that material can be recycled 41 times [31]. For crystalline silicon, the IEA PVPS Task 12 report describes a pilot-scale process that combines mechanical, thermal and chemical steps and recovers 95 percent by weight of the silicon [32]. These rates are reported by the process developers and are not independently audited here."
+   ]
+  },
+  {
+   "key": "outlook",
+   "head": "10. Outlook",
+   "paras": [
+    "Single-junction silicon is within about 1.3 percentage points of its intrinsic limit, so further gains in mass production will come mainly from back-contact designs and reduced optical and resistive losses. The next step change is the perovskite/silicon tandem, whose certified record already exceeds every single-junction limit; the decisive questions are stability, large-area uniformity and bankable field data. This review is regenerated whenever the review agent confirms a new certified record."
+   ]
+  }
+ ],
+ "refs": [
+  {
+   "n": 1,
+   "key": "niewelt",
+   "text": "Niewelt T. et al. Reassessment of the intrinsic bulk recombination in crystalline silicon. Sol. Energy Mater. Sol. Cells 235, 111467 (2022). https://doi.org/10.1016/j.solmat.2021.111467"
+  },
+  {
+   "n": 2,
+   "key": "itrpv",
+   "text": "VDMA. International Technology Roadmap for Photovoltaics (ITRPV), 17th edition, 2025 results (2026). https://www.qualenergia.it/wp-content/uploads/2026/06/ITRPV-17-Edition.pdf"
+  },
+  {
+   "n": 3,
+   "key": "sq",
+   "text": "Shockley W., Queisser H.J. Detailed balance limit of efficiency of p-n junction solar cells. J. Appl. Phys. 32, 510 (1961). https://doi.org/10.1063/1.1736034"
+  },
+  {
+   "n": 4,
+   "key": "ruhle",
+   "text": "Rühle S. Tabulated values of the Shockley-Queisser limit for single junction solar cells. Solar Energy 130, 139-147 (2016). https://doi.org/10.1016/j.solener.2016.02.015"
+  },
+  {
+   "n": 5,
+   "key": "pvps",
+   "text": "IEA PVPS Task 1. Snapshot of Global PV Markets 2026. Report IEA-PVPS T1-49:2026. https://doi.org/10.69766/WXLW1389"
+  },
+  {
+   "n": 6,
+   "key": "nlr",
+   "text": "National Laboratory of the Rockies (NLR, formerly NREL). Best Research-Cell Efficiency Chart. https://www.nrel.gov/pv/cell-efficiency.html"
+  },
+  {
+   "n": 7,
+   "key": "green68",
+   "text": "Green M.A. et al. Solar cell efficiency tables (Version 68). Joule (2026); reported by pv magazine, https://www.pv-magazine.com/2026/06/08/all-solar-cell-efficiencies-at-a-glance-updated-7/"
+  },
+  {
+   "n": 8,
+   "key": "chapin",
+   "text": "Chapin D.M., Fuller C.S., Pearson G.L. A new silicon p-n junction photocell for converting solar radiation into electrical power. J. Appl. Phys. 25, 676 (1954). https://doi.org/10.1063/1.1721711"
+  },
+  {
+   "n": 9,
+   "key": "cdte_roadmap",
+   "text": "CdTe photovoltaics roadmap. Joule 10 (2026). https://www.osti.gov/pages/servlets/purl/3014970"
+  },
+  {
+   "n": 10,
+   "key": "keller",
+   "text": "Keller J. et al. High-concentration silver alloying and steep back-contact gallium grading enabling CIGS solar cell with 23.6% efficiency. Nat. Energy (2024). https://doi.org/10.1038/s41560-024-01472-3"
+  },
+  {
+   "n": 11,
+   "key": "kojima",
+   "text": "Kojima A., Teshima K., Shirai Y., Miyasaka T. Organometal halide perovskites as visible-light sensitizers for photovoltaic cells. J. Am. Chem. Soc. 131, 6050 (2009). https://doi.org/10.1021/ja809598r"
+  },
+  {
+   "n": 12,
+   "key": "shen",
+   "text": "Shen W., Zhao Y., Liu F. Highlights of mainstream solar cell efficiencies in 2025. Front. Energy 20, 10508 (2026). https://doi.org/10.1007/s11708-026-1050-8"
+  },
+  {
+   "n": 13,
+   "key": "astm",
+   "text": "ASTM G173-03. Standard tables for reference solar spectral irradiances (AM1.5G), via pvlib. https://pvlib-python.readthedocs.io"
+  },
+  {
+   "n": 14,
+   "key": "pvmag_longi",
+   "text": "pv magazine. Longi sets new world record with 35.5%-efficient perovskite-silicon tandem cell, 15 July 2026. https://www.pv-magazine.com/2026/07/15/longi-sets-new-world-record-with-35-5-efficient-perovskite-silicon-tandem-cell/"
+  },
+  {
+   "n": 15,
+   "key": "itrpv_pvtech",
+   "text": "PV Tech. ITRPV 2026: Solar industry maintains historic learning curve despite market turbulence. https://www.pv-tech.org/itrpv-2026-solar-industry-maintains-historic-learning-curve-despite-market-turbulence/"
+  },
+  {
+   "n": 16,
+   "key": "irena",
+   "text": "IRENA. Renewable power generation costs in 2025 (July 2026), abstract. https://tethys-engineering.pnnl.gov/publications/renewable-power-generation-costs-2025"
+  },
+  {
+   "n": 17,
+   "key": "irena_bg",
+   "text": "Balkan Green Energy News. IRENA: hybrid renewable systems see dramatic cost reductions (reporting IRENA Renewable power generation costs in 2025). https://balkangreenenergynews.com/irena-hybrid-renewable-systems-see-dramatic-cost-reductions/"
+  },
+  {
+   "n": 18,
+   "key": "irena_news",
+   "text": "Novotny E. How much did solar power plants cost in 2025? oenergetice.cz, 16 July 2026 (reporting IRENA). https://oenergetice.cz/en/renewable-energy/how-much-did-solar-power-plants-cost-in-2025"
+  },
+  {
+   "n": 19,
+   "key": "lazard",
+   "text": "Lazard. Levelized Cost of Energy+ 2026 (LCOE version 19.0), as reported by pv magazine, 13 July 2026. https://www.pv-magazine.com/2026/07/13/u-s-solar-lcoe-on-the-rise-lazard-says/"
+  },
+  {
+   "n": 20,
+   "key": "lazard_ccgt",
+   "text": "Lazard. Levelized Cost of Energy+ 2026, as reported by pv magazine USA, 13 July 2026. https://pv-magazine-usa.com/2026/07/13/u-s-solar-lcoe-on-the-rise-lazard-says/"
+  },
+  {
+   "n": 21,
+   "key": "fraunhofer",
+   "text": "Fraunhofer ISE. Photovoltaics Report, version of 14 July 2026. https://ise.fraunhofer.de/en/publications/studies/photovoltaics-report.html"
+  },
+  {
+   "n": 22,
+   "key": "jordan",
+   "text": "Jordan D.C., Kurtz S.R., VanSant K., Newmiller J. Compendium of photovoltaic degradation rates. Prog. Photovolt. 24, 978-989 (2016). https://doi.org/10.1002/pip.2744"
+  },
+  {
+   "n": 23,
+   "key": "kiwa_eupvsec",
+   "text": "Kiwa PVEL. UV-induced degradation in TOPCon modules: linking accelerated testing and field evidence, EU PVSEC 2026. https://www.kiwa.com/globalassets/us/pvel/news/kiwa-pvel-2026-eupvsec-uvid.pdf.pdf"
+  },
+  {
+   "n": 24,
+   "key": "kiwa_pvsc",
+   "text": "Sinha A., Jaubert J.-N., Karin T., Kern D. UV-induced degradation in n-type modules: metastability and recovery pathways. IEEE PVSC-53 (2025). https://careers.kiwa.com/globalassets/usa/pvel/resources/pvsc2025_uvid-metastability.pdf"
+  },
+  {
+   "n": 25,
+   "key": "kiwa_scorecard",
+   "text": "Kiwa PVEL. PV Module Reliability Scorecard 2026, UVID test. https://www.scorecard.pvel.com/uvid"
+  },
+  {
+   "n": 26,
+   "key": "kiwa_poster",
+   "text": "Kiwa PVEL. UVID poster, PV Reliability Workshop 2026. https://www.kiwa.com/globalassets/usa/pvel/resources/kiwa-pvel-pvrw-2026---uvid-poster.pdf"
+  },
+  {
+   "n": 27,
+   "key": "itrpv_tn",
+   "text": "TaiyangNews. ITRPV expects TOPCon to lead as BC and tandem technologies expand (17th edition). https://taiyangnews.info/technology/itrpv-expects-topcon-to-lead-as-bc-and-tandem-technologies-expand"
+  },
+  {
+   "n": 28,
+   "key": "itrpv_hp",
+   "text": "Human Progress (reprint of PV Tech). Solar industry maintains historic learning curve despite market turbulence (ITRPV 17th edition). https://humanprogress.org/solar-industry-maintains-historic-learning-curve-despite-market-turbulence/"
+  },
+  {
+   "n": 29,
+   "key": "iea_cmo",
+   "text": "IEA. Global Critical Minerals Outlook 2026, executive summary. https://www.iea.org/reports/global-critical-minerals-outlook-2026/executive-summary"
+  },
+  {
+   "n": 30,
+   "key": "iea_cmo_outlook",
+   "text": "IEA. Global Critical Minerals Outlook 2026, outlook chapter. https://www.iea.org/reports/global-critical-minerals-outlook-2026/outlook"
+  },
+  {
+   "n": 31,
+   "key": "firstsolar",
+   "text": "First Solar. Recycling brochure and recycling page (company statements). https://www.firstsolar.com/Solutions/Recycling"
+  },
+  {
+   "n": 32,
+   "key": "pvps12",
+   "text": "pv magazine. PV module recycling technologies progressing, says IEA PVPS (Task 12 report), 6 May 2026. https://www.pv-magazine.com/2026/05/06/pv-module-recycling-technologies-progressing-says-iea-pvps/"
+  }
+ ],
+ "changes": [],
+ "si_limit": 29.4,
+ "counts": {
+  "records": 68,
+  "verified": 26,
+  "agent": 0
+ }
+}

@@ -1,0 +1,248 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+22914,Cirata Floating PV Power Plant,Solar PV,192.0,MWdc,,2023.0,,Pembangkitan Jawa Bali Masdar Solar Energi,-6.704007,107.334109,osm
+22915,PLTS Citeureup,Solar PV,32.5,"MW, basis not stated",,,,,-6.501014,106.942797,osm
+22916,PLTS Cirata,Solar PV,1.0,"MW, basis not stated",,,,PT Pembangkitan Jawa Bali,-6.673946,107.354449,osm
+22917,PLTS Pertiwi Lestari,Solar PV,36.0,"MW, basis not stated",,,,,-6.385135,107.271616,osm
+22919,PLTS Jakabaring,Solar PV,1.6,"MW, basis not stated",,,,,-3.010534,104.791065,osm
+22920,PLTS Belinyu,Solar PV,1.0,"MW, basis not stated",,,,,-1.600127,105.793542,osm
+22940,PLTS Sengkol,Solar PV,5.0,"MW, basis not stated",,,,,-8.793633,116.294557,osm
+22941,PLTS Sumbawa,Solar PV,26.8,"MW, basis not stated",,,,PT Amman Mineral Nusa Tenggara,-9.007812,116.804989,osm
+22943,PLTS Nusa Penida,Solar PV,3.5,"MW, basis not stated",,,,,-8.713284,115.583497,osm
+22944,PLTS Kayubihi Bangli,Solar PV,1.0,"MW, basis not stated",,2012.0,,PLN,-8.35423,115.366877,osm
+22945,PLTS Bali Timur,Solar PV,25.0,"MW, basis not stated",,,,Medco Solar Bali Timur,-8.218534,115.508582,osm
+22946,PLTS Kubu Karangasem Bali,Solar PV,1.0,"MW, basis not stated",,,,PLN,-8.254968,115.564679,osm
+22947,PLTS Selong,Solar PV,5.0,"MW, basis not stated",,,,,-8.658635,116.576443,osm
+22951,PLTS Pringgabaya,Solar PV,5.0,"MW, basis not stated",,,,,-8.518332,116.631934,osm
+22952,PLTS Sambelia,Solar PV,5.0,"MW, basis not stated",,,,,-8.432672,116.692368,osm
+22953,PLTS Bilacenge,Solar PV,7.0,"MW, basis not stated",,,,,-9.440168,119.079658,osm
+22963,PLTS Indocement,Solar PV,15.0,"MW, basis not stated",,,,,-3.256105,116.112217,osm
+22964,PLTS IKN,Solar PV,50.0,"MW, basis not stated",,,,PT Nusantara Sembcorp Solar Energi,-0.989802,116.638296,osm
+22969,PLTS Bunyut,Solar PV,2.0,"MW, basis not stated",,,,Indo Tambangraya Megah,-0.318685,115.856595,osm
+22971,PLTS Pertamina Cilacap,Solar PV,1.34,"MW, basis not stated",,,,,-7.703451,109.044129,osm
+22972,PLTS Kota Bukit Indah,Solar PV,100.0,"MW, basis not stated",,,,,-6.453354,107.462178,osm
+23071,Solar PV Power Plant,Solar PV,1.0,"MW, basis not stated",,2017.0,,PT Buana Energi Surya Persada,-9.53913,120.222795,osm
+23078,PLTS Selayar,Solar PV,1.398,"MW, basis not stated",,2021.0,,Perusahaan Listrik Negara,-6.046346,120.458534,osm
+23082,PLTS Oelpuah,Solar PV,5.0,"MW, basis not stated",,2015.0,,PT Lembaga Elektronik Nasional (LEN),-10.146917,123.748623,osm
+23084,PLTS Maumere,Solar PV,2.0,"MW, basis not stated",,,,,-8.62965,122.328292,osm
+23115,PLTS Arfai,Solar PV,1.0,"MW, basis not stated",,,,,-0.923998,134.026771,osm
+23116,PLTS Reremi,Solar PV,1.0,"MW, basis not stated",,,,,-0.843638,134.048371,osm
+31855,PLTS Karimun,Solar PV,5.0,"MW, basis not stated",,,,Karimun Power,1.012248,103.351913,osm
+31858,PLTS Batam,Solar PV,1.0,"MW, basis not stated",,,,,1.144317,104.000245,osm
+31859,PLTS Pertamina Dumai,Solar PV,2.0,"MW, basis not stated",,,,,1.642834,101.401951,osm
+31907,PLTS Sei Mangkei,Solar PV,2.0,"MW, basis not stated",,,,,3.140457,99.360218,osm
+32560,PLTS Indominco Mandiri,Solar PV,3.0,"MW, basis not stated",,,,Indominco Mandiri,0.019814,117.478179,osm
+36320,PLTS Isimu,Solar PV,14.5,"MW, basis not stated",,,,,0.622021,122.840923,osm
+36321,PLTS Gorontalo,Solar PV,2.0,"MW, basis not stated",,,,,0.953617,122.557711,osm
+36324,PLTS Likupang,Solar PV,15.0,"MW, basis not stated",,,,,1.655434,125.094473,osm
+139170,Amamapare Port power station,Coal,195.0,"MW, basis not stated",,1998.0,PT Puncakjaya Power,,-4.8278,136.8391,gppd
+139171,Ampenan,Oil,56.284,"MW, basis not stated",,,PLN - West Nusa Tenggara Regional Unit/NTB,,-8.5667,116.0667,gppd
+139172,Amurang power station,Coal,60.0,"MW, basis not stated",,2012.0,PLN,,1.1825,124.4806,gppd
+139173,Asahan I,Hydro,180.0,"MW, basis not stated",,,PT Bajradaya Sentranusa (China Huadian Corporation 70% + PJB 26.5%+Nusa Konstruksi Engineering 3.5%),,2.5113,99.259,gppd
+139174,Bakaru,Hydro,126.0,"MW, basis not stated",,,PLN-South&South East Sulawesi Regional Unit,,-3.1141,119.6042,gppd
+139175,Balambano,Hydro,130.0,"MW, basis not stated",,,PT. Inco,,-2.5213,121.357,gppd
+139176,Banten Serang power station,Coal,660.0,"MW, basis not stated",,2017.0,PT Lestari Baten Energi (LBE),,-5.883,106.0459,gppd
+139177,Batu Hijau power station,Coal,124.0,"MW, basis not stated",,1999.0,Pt Newmont Nusa Tenggara,,-8.9012,116.7382,gppd
+139178,Bengkok+Dago/saguling,Hydro,3.85,"MW, basis not stated",,,PLN - PT. Indonesia Power,,-6.6247,107.5564,gppd
+139179,Besai - Way Kanan,Hydro,92.8,"MW, basis not stated",,,PLN-South Sumatera Generation Unit,,-4.9822,104.8051,gppd
+139180,Bili bili,Hydro,20.1,"MW, basis not stated",,,PLN,,-5.2779,119.5817,gppd
+139181,Bitung - Menado,Oil,56.62,"MW, basis not stated",,,PLN-Nth & Ctrl Sulawesi & Gorontalo Reg Unit,,1.4451,125.1824,gppd
+139182,Celukan Bawang power station,Coal,381.0,"MW, basis not stated",,2015.0,PT General Energy Bali,,-8.1963,114.8516,gppd
+139183,Cikalong/saguling,Hydro,19.2,"MW, basis not stated",,,PLN - PT. Indonesia Power,,-6.9039,107.6186,gppd
+139184,Cikarang Babelan power station,Coal,280.0,"MW, basis not stated",,2017.0,PT Cikarang Listrindo,,-6.1161,107.052,gppd
+139185,Cilacap Sumber power station,Coal,1260.0,"MW, basis not stated",,2011.0,Sumber Segara Primadaya,,-7.6832,109.0964,gppd
+139186,CirataI & II,Hydro,1008.0,"MW, basis not stated",,,PLN - Java Bali Generation Unit / PT. PJB,,-6.7004,107.3671,gppd
+139187,Darajat 1,"Other (biomass, waste, geothermal, ...)",55.0,"MW, basis not stated",,,PLN – Indonesia Power,,-7.2173,107.7394,gppd
+139188,Darajat 2  3,"Other (biomass, waste, geothermal, ...)",215.0,"MW, basis not stated",,,PT. Chevron Geothermal Darajat  Ltd,,-7.2173,107.7394,gppd
+139189,Dieng,"Other (biomass, waste, geothermal, ...)",60.0,"MW, basis not stated",,,PT. Geo Dipa Energy,,-7.2061,109.9119,gppd
+139190,Giringan - Pamekasan,Hydro,3.2,"MW, basis not stated",,,PLN - Java Bali Generation Unit / PT. PJB,,-7.7201,111.6715,gppd
+139191,Golang - Pamekasan,Hydro,2.7,"MW, basis not stated",,,PLN - Java Bali Generation Unit / PT. PJB,,-8.1408,111.1317,gppd
+139192,Gunung Malang,Oil,25.536,"MW, basis not stated",,,PLN-East Kalimantan Regional Unit,,-6.7409,106.673,gppd
+139193,Gunung Salak,"Other (biomass, waste, geothermal, ...)",375.0,"MW, basis not stated",,,PT. Chevron Geothermal Salak  Ltd,,-6.7416,106.648,gppd
+139194,Jatiluhur,Hydro,186.0,"MW, basis not stated",,,Perum Jasa Tirta II,,-6.523,107.389,gppd
+139195,Kalteng-1 Pulang Pisau power station,Coal,120.0,"MW, basis not stated",,2015.0,PT PLN Persero,,-2.8226,114.2088,gppd
+139196,Kaltim Teluk Balikpapan power station,Coal,220.0,"MW, basis not stated",,2015.0,PLN,,-1.1704,116.7887,gppd
+139197,Kamojang 1  2  3,"Other (biomass, waste, geothermal, ...)",140.0,"MW, basis not stated",,,PLN – Indonesia Power,,-6.4239,107.4553,gppd
+139198,Kamojang 4,"Other (biomass, waste, geothermal, ...)",60.0,"MW, basis not stated",,,PT. Pertamina Geothermal Energy,,-6.4239,107.4553,gppd
+139199,Kayu Merah - Ternate,Oil,21.084,"MW, basis not stated",,,PLN - Maluku Regional Unit,,0.8,127.4,gppd
+139200,Keban Agung power station,Coal,270.0,"MW, basis not stated",,2015.0,PT Primanaya Energi,,-3.7515,103.6481,gppd
+139201,Kendari - Rental,Oil,36.3,"MW, basis not stated",,,PLN - Rental,,1.0591,120.798,gppd
+139202,Ketapang Smelter power station,Coal,80.0,"MW, basis not stated",,2016.0,PT Well Harvest Winning Alumina Refinery,,-2.3662,110.1573,gppd
+139203,Ketenger / mrica,Hydro,8.04,"MW, basis not stated",,,PLN - PT. Indonesia Power,,-7.5097,109.2778,gppd
+139204,Klambu/Mrica,Hydro,1.117,"MW, basis not stated",,,PLN - PT. Indonesia Power,,-7.0069,110.7964,gppd
+139205,Koto Panjang Kampar,Hydro,114.0,"MW, basis not stated",,,PLN,,0.2905,100.8814,gppd
+139206,Kracak/saguling,Hydro,18.9,"MW, basis not stated",,,PLN - PT. Indonesia Power,,-6.9039,107.6186,gppd
+139207,Lahendong (Binary Cycle),"Other (biomass, waste, geothermal, ...)",20.0,"MW, basis not stated",,,BPPT + Pertamina,,1.3346,124.8392,gppd
+139208,Lahendong IV,"Other (biomass, waste, geothermal, ...)",80.0,"MW, basis not stated",,,PLN + Pertamina Geothermal Energy,,1.2542,124.8225,gppd
+139209,Lamajan/saguling,Hydro,19.56,"MW, basis not stated",,,PLN - PT. Indonesia Power,,-6.9039,107.6186,gppd
+139210,Lampung Sebalang power station,Coal,200.0,"MW, basis not stated",,2015.0,PT PLN Persero,,-5.5859,105.3872,gppd
+139211,Larona,Hydro,165.0,"MW, basis not stated",,,PT. Inco,,-2.8194,121.5783,gppd
+139212,Lau Renun,Hydro,82.0,"MW, basis not stated",,,PLN - Pandan Sector,,3.0824,98.065,gppd
+139213,Lodoyo - Brantas,Hydro,4.5,"MW, basis not stated",,,PLN - Java Bali Generation Unit / PT. PJB,,-8.1613,112.2173,gppd
+139214,Maninjau III,Hydro,123.0,"MW, basis not stated",,,PLN-South Sumatera Generation Unit,,-0.2923,100.152,gppd
+139215,Medan Steel Mill Power Plant,Coal,60.0,"MW, basis not stated",,2017.0,PT Gahapi Nisco Steel,,3.6676,98.6654,gppd
+139216,Mendalan - Brantas,Hydro,23.0,"MW, basis not stated",,,PLN - Java Bali Generation Unit / PT. PJB,,-7.854,112.3316,gppd
+139217,Merak power station,Coal,120.0,"MW, basis not stated",,2014.0,PT Merak Energi,,-5.884,106.0642,gppd
+139218,Minahasa - rental,Oil,35.0,"MW, basis not stated",,,PLN - rental,,-1.4789,122.3858,gppd
+139219,Musi,Hydro,215.475,"MW, basis not stated",,,PLN-South Sumatera Generation Unit,,-3.766,102.435,gppd
+139220,Ngebel - Pamekasan,Hydro,2.2,"MW, basis not stated",,,PLN - Java Bali Generation Unit / PT. PJB,,-7.7891,111.6167,gppd
+139221,North Duri Cogeneration Plant,Gas,300.0,"MW, basis not stated",,,PT Mandau Cipta Tenaga Nusanatara (subsidiary of Chevron),,1.3722,101.226,gppd
+139222,PB. Sudirman/Mrica,Hydro,180.9,"MW, basis not stated",,,PLN - PT. Indonesia Power,,-7.3927,109.6054,gppd
+139223,PLTG (ex PLTD Sunyaragi),Gas,18.0,"MW, basis not stated",,,PLN-South Sumatera Generation Unit,,-7.4064,109.5842,gppd
+139224,PLTG Belawan,Gas,260.0,"MW, basis not stated",,,PLN / KITSUMBAGUT,,3.5833,98.6667,gppd
+139225,PLTG Belawan TTF,Gas,105.0,"MW, basis not stated",,,PLN / KITSUMBAGUT,,3.5833,98.6667,gppd
+139226,PLTG Cikarang Listrindo,Gas,150.0,"MW, basis not stated",,,PT. Cikarang Listrindo,,-6.1133,106.7788,gppd
+139227,PLTG Cilacap,Gas,55.0,"MW, basis not stated",,,PLN – Indonesia Power,,-7.7264,109.0094,gppd
+139228,PLTG Duri ex PLTG Sunyaragi Cent Java,Gas,20.0,"MW, basis not stated",,,PLN,,-7.4064,109.5842,gppd
+139229,PLTG Gilimanuk,Gas,133.0,"MW, basis not stated",,,PT. Indonesia Power,,-8.1716,114.4344,gppd
+139230,PLTG Grati,Gas,302.0,"MW, basis not stated",,,PT. Indonesia Power,,-7.6517,113.0244,gppd
+139231,PLTG Gresik,Gas,80.0,"MW, basis not stated",,,PLN – Java Bali Generation Unit / PT. PJB,,-7.1633,112.6615,gppd
+139232,PLTG Keramasan,Gas,145.0,"MW, basis not stated",,,PT Asta Keramasan Energy (AKE),,-2.9167,104.7458,gppd
+139233,PLTG Keramasan #1 2 3 4,Gas,65.0,"MW, basis not stated",,,PLN-South Sumatera Generation Unit,,-2.9167,104.7458,gppd
+139234,PLTG Krakatau Posco Energy,Gas,200.0,"MW, basis not stated",,,PT. Krakatau Posco Energy (JV : Korea Posco Energy (70%) + PT. Krakatau Daya Listrik (30%)),,-6.0048,105.9961,gppd
+139235,PLTG Muara Tawar B-3,Gas,420.0,"MW, basis not stated",,,PT. PJB,,-6.0867,106.9987,gppd
+139236,PLTG Muara Tawar Block 4,Gas,420.0,"MW, basis not stated",,,PT. PJB,,-6.0867,106.9987,gppd
+139237,PLTG Pemaron,Gas,97.0,"MW, basis not stated",,,PT. Indonesia Power,,-8.1189,115.0887,gppd
+139238,PLTG Pesanggaran,Gas,122.0,"MW, basis not stated",,,PT. Indonesia Power,,-8.7157,115.214,gppd
+139239,PLTG Priok,Gas,52.0,"MW, basis not stated",,,PT. Indonesia Power,,-6.1071,106.8716,gppd
+139240,PLTG Sengkang/Wajo,Gas,180.0,"MW, basis not stated",,,PT. Energy Sengkang,,-5.14,119.4221,gppd
+139241,PLTG Sunyaragi 1 2 3 4,Gas,80.0,"MW, basis not stated",,,PLN – Indonesia Power,,-7.4064,109.5842,gppd
+139242,PLTG Tarakan,Gas,23.0,"MW, basis not stated",,,PT. Cahaya Sakti,,3.3,117.6333,gppd
+139243,PLTG Tello,Gas,123.0,"MW, basis not stated",,,PLN-South&South East Sulawesi Regional Unit,,-5.14,119.4221,gppd
+139244,PLTGB Singkawang,Gas,9.0,"MW, basis not stated",,,PLT – rented from PT. Krista Inti Persada,,0.9,109.0,gppd
+139245,PLTGB Tanjung Batu,Gas,2.0,"MW, basis not stated",,,PLN – sewa,,-0.5,117.15,gppd
+139246,PLTGU Bekasi Power,Gas,130.0,"MW, basis not stated",,,PT. Bekasi Power/PT. Kawasan Industri Jababeka Tbk,,-6.2611,107.1528,gppd
+139247,PLTGU Belawan – Sicanang,Gas,817.0,"MW, basis not stated",,,PLN / KITSUMBAGUT,,3.7715,98.6687,gppd
+139248,PLTGU Cilegon,Gas,903.0,"MW, basis not stated",,,PLN Cilegon Generation Unit,,-5.9306,106.1042,gppd
+139249,PLTGU Grati,Gas,461.0,"MW, basis not stated",,,PT. Indonesia Power,,-7.6517,113.0244,gppd
+139250,PLTGU Gresik,Gas,1579.0,"MW, basis not stated",,,PLN – Java Bali Generation Unit / PT. PJB,,-7.1633,112.6615,gppd
+139251,PLTGU Krakatau Daya Listrik (KDL),Gas,400.0,"MW, basis not stated",,,PT. Krakatau Daya Listrik,,-5.9924,105.9849,gppd
+139252,PLTGU Muara Karang Block I,Gas,509.0,"MW, basis not stated",,,PLN – Java Bali Generation Unit / PT. PJB,,-6.1087,106.7877,gppd
+139253,PLTGU Muara Karang repowering,Gas,753.0,"MW, basis not stated",,,PLN – Java Bali Generation Unit / PT. PJB,,-6.1087,106.7877,gppd
+139254,PLTGU Muara Karang repowering Blok 2,Gas,210.0,"MW, basis not stated",,,PLN – Java Bali Generation Unit / PT. PJB,,-6.1087,106.7877,gppd
+139255,PLTGU Muara Tawar Block 1 &2,Gas,920.0,"MW, basis not stated",,,PT. PJB,,-6.0867,106.9987,gppd
+139256,PLTGU Muara Tawar Block 5,Gas,384.0,"MW, basis not stated",,,PT. PJB,,-6.0867,106.9987,gppd
+139257,PLTGU Priok Block 1   2,Gas,1180.0,"MW, basis not stated",,,PT. Indonesia Power,,-6.1102,106.8671,gppd
+139258,PLTGU Sengkang/Wajo,Gas,135.0,"MW, basis not stated",,,PT. Energy Sengkang,,-5.14,119.4221,gppd
+139259,PLTGU Tambak Lorok,Gas,1034.0,"MW, basis not stated",,,PLN – Indonesia Power,,-6.9505,110.434,gppd
+139260,PLTMG Panaran,Gas,24.0,"MW, basis not stated",,,bright PLN Batam,,0.1807,101.8444,gppd
+139261,PLTMG Pulau Bunyu,Gas,2.0,"MW, basis not stated",,,PLN,,3.5,117.8333,gppd
+139262,PLTMG Tj. Jabung,Gas,8.0,"MW, basis not stated",,,PT. Tanjung Jabung Power,,-1.0167,104.3667,gppd
+139263,PLTU - Palu - Mpanau - Tawaeli,Coal,30.0,"MW, basis not stated",,,PT. Pusaka Jaya Palu Power,,-0.8917,119.8707,gppd
+139264,PLTU -Jeneponto I & II,Coal,250.0,"MW, basis not stated",,,PT Bosowa Energy,,-5.6184,119.5506,gppd
+139265,PLTU Asam-asam 1 & 2,Coal,260.0,"MW, basis not stated",,,PLN - South Kalimantan Regional Unit,,-3.9253,115.1043,gppd
+139266,PLTU Banjarsari/Merapi Timur-Lahat,Coal,220.0,"MW, basis not stated",,,PT. Bukit Pembangkit Inovatif (PT BA 59.75%  PT PJB 29.15% dan PT Navigate Innovative Indonesia (PT NII) 11.1%),,-3.7241,103.6894,gppd
+139267,PLTU Banten 1 - Suralaya unit 8,Coal,625.0,"MW, basis not stated",,,PLN -.PT Indonesia Power - 2010,,-6.0585,106.4646,gppd
+139268,PLTU Banten 2 - Labuhan,Coal,600.0,"MW, basis not stated",,,PLN / 2010,,-6.3919,105.8288,gppd
+139269,PLTU Banten 3 - Teluk Naga/Lontar,Coal,945.0,"MW, basis not stated",,,PLN + Dongfang Electrik Corp  PT Dalle Energy,,-6.0585,106.4646,gppd
+139270,PLTU Bilibili,Coal,2.0,"MW, basis not stated",,,PLN-South&South East Sulawesi Regional Unit,,-2.5213,121.357,gppd
+139271,PLTU Bukit Asam,Coal,30.0,"MW, basis not stated",,,PT BA for own use,,-3.7316,103.7975,gppd
+139272,PLTU Cilacap 1 & 2,Coal,600.0,"MW, basis not stated",,,PT. Sumber Segara Primadaya,,-7.7513,109.0186,gppd
+139273,PLTU Cirebon,Coal,660.0,"MW, basis not stated",,,PT. Cirebon Electric Power,,-6.7704,108.6151,gppd
+139274,PLTU Embalut - Tanjung Batu,Coal,50.0,"MW, basis not stated",,,PT. Cahaya Fajar Kaltim,,-0.5,117.15,gppd
+139275,PLTU Gresik,Coal,600.0,"MW, basis not stated",,,PLN - Java Bali Generation Unit / PT. PJB,,-7.1633,112.6615,gppd
+139276,PLTU Hendratna,Coal,5.0,"MW, basis not stated",,,PT. Hendratna Plywood,,-2.5213,121.357,gppd
+139277,PLTU Jabar Selatan - Pelabuhan Ratu,Coal,1050.0,"MW, basis not stated",,,PLN,,-7.0242,106.5464,gppd
+139278,PLTU Jawa Barat - Indramayu,Coal,990.0,"MW, basis not stated",,,PLN + China National Electric Engineering Co.  Ltd. (CNEEC),,-6.2747,107.9704,gppd
+139279,PLTU Jawa Tengah 1 - Rembang,Coal,630.0,"MW, basis not stated",,,PLN(EPC : Zeland-Priamanaya-Tronoh),,-6.636,111.4749,gppd
+139280,PLTU Kaur,Coal,200.0,"MW, basis not stated",,,PLN,,-2.5213,121.357,gppd
+139281,PLTU Keramasan,Coal,25.0,"MW, basis not stated",,,PLN-South Sumatera Generation Unit,,-2.5213,121.357,gppd
+139282,PLTU Kupang,Coal,30.0,"MW, basis not stated",,,PT. Indonesia Power & electrindo Perkasa Utama,,-2.5213,121.357,gppd
+139283,PLTU Labuhan Angin,Coal,230.0,"MW, basis not stated",,,PLN - North Sumatera Generation Unit,,1.7176,98.7265,gppd
+139284,PLTU Lati,Coal,14.0,"MW, basis not stated",,,PLN - East Kalimantan Regional Unit,,-2.5213,121.357,gppd
+139285,PLTU Listrindo,Coal,2.5,"MW, basis not stated",,,PT. Listrindo (IPP),,-2.5213,121.357,gppd
+139286,PLTU Muara Karang,Coal,400.0,"MW, basis not stated",,,PLN - Java Bali Generation Unit / PT. PJB,,-6.1069,106.7882,gppd
+139287,PLTU NAD-Nagan Raya,Coal,220.0,"MW, basis not stated",,,PLN (EPC : Sinohydro Co. Ltd),,4.1089,96.1972,gppd
+139288,PLTU Ombilin - Sijantang - Sawahlunto,Coal,200.0,"MW, basis not stated",,,PLN-South Sumatera Generation Unit,,-0.6094,100.7535,gppd
+139289,PLTU Paiton I Unit 7 & 8,Coal,5355.0,"MW, basis not stated",,,PT. Paiton Energy Corp,,-7.7184,113.5827,gppd
+139290,PLTU Pakerin,Coal,34.0,"MW, basis not stated",,,PT. Pakerin (pulp industry),,-2.5213,121.357,gppd
+139291,PLTU Pangkalan Bun,Coal,14.0,"MW, basis not stated",,,PT. Energi Listrik Indonesia (subsidiary of PT. Eksploitasi Energi Indonesia),,-2.6833,111.6167,gppd
+139292,PLTU Pangkalan Susu 1 & 2,Coal,400.0,"MW, basis not stated",,,PLN (EPC : PT. Bagus Karya  Guangdong Power Engineering  PT. Nincec Multi Dimensi),,4.1196,98.2555,gppd
+139293,PLTU Perak,Coal,100.0,"MW, basis not stated",,,PLN - PT. Indonesia Power,,-7.2492,112.7508,gppd
+139294,PLTU Priok 3 & 4,Coal,100.0,"MW, basis not stated",,,PT. Indonesia Power,,-6.1071,106.8716,gppd
+139295,PLTU Rancong,Coal,30.0,"MW, basis not stated",,,PT. Jorindo Aceh Power,,-2.5213,121.357,gppd
+139296,PLTU Sanggau,Coal,14.0,"MW, basis not stated",,,PLN,,-2.5213,121.357,gppd
+139297,PLTU Simpang Belimbing,Coal,227.0,"MW, basis not stated",,,PT. Guo Hua Energy Musi Makmur,,-3.4,104.1158,gppd
+139298,PLTU Sulawesi Selatan - Barru/FTP1,Coal,100.0,"MW, basis not stated",,,PLN-South&South East Sulawesi Regional Unit,,-4.2931,119.6326,gppd
+139299,PLTU Sumbar - Teluk sirih Unit 1,Coal,112.0,"MW, basis not stated",,,PLN (EPC: CNTIC (China National Tecnical Import Corporation)),,-1.0772,100.3727,gppd
+139300,PLTU Suparma,Coal,27.0,"MW, basis not stated",,,PT. Suparma (pulp industry),,-2.5213,121.357,gppd
+139301,PLTU Suralaya,Coal,3400.0,"MW, basis not stated",,,PLN -.PT Indonesia Power,,-5.892,106.03,gppd
+139302,PLTU Tabalong,Coal,60.0,"MW, basis not stated",,,PT. Makmur Sejahtera Wisesa (owned by PT. Adaro),,-2.5213,121.357,gppd
+139303,PLTU Tambak Lorok,Coal,300.0,"MW, basis not stated",,,PLN - PT. Indonesia Power,,-6.9507,110.4304,gppd
+139304,PLTU Tanjung Alam Perkasa,Coal,7.5,"MW, basis not stated",,,PT. Tanjung Alam Perkasa,,-2.5213,121.357,gppd
+139305,PLTU Tanjung Enim -Bukit Asam,Coal,260.0,"MW, basis not stated",,,PLN-South Sumatera Generation Unit,,-3.7316,103.7975,gppd
+139306,PLTU Tanjung Jati B,Coal,1320.0,"MW, basis not stated",,,PT. Central Java Power,,-6.446,110.7423,gppd
+139307,PLTU Tanjung Jati B - expansion,Coal,1324.0,"MW, basis not stated",,,PT. Central Java Power (EPC : Korea Midland Power Co),,-6.446,110.7423,gppd
+139308,PLTU Tanjung Kasam,Coal,110.0,"MW, basis not stated",,,PT. Tanjung Kasam Power Batam (PT. TJK Power),,1.0455,104.133,gppd
+139309,PLTU Tarahan # 1  2,Coal,200.0,"MW, basis not stated",,,Indonesia Power,,-5.518,105.35,gppd
+139310,PLTU Tarahan 3 & 4 - Sebalang,Coal,200.0,"MW, basis not stated",,,PLN,,-5.518,105.35,gppd
+139311,PLTU Tello,Coal,25.0,"MW, basis not stated",,,PLN-South&South East Sulawesi Regional Unit,,-5.14,119.4221,gppd
+139312,PLTU Tonasa II (Boiler Turbine Generator),Coal,70.0,"MW, basis not stated",,,PT. Semen Gresik Tbk/PT. Semen Indonesia,,-4.7846,119.6163,gppd
+139313,Pacitan power station,Coal,630.0,"MW, basis not stated",,2011.0,PT PLN Persero,,-8.2578,111.3736,gppd
+139314,Pejengkolan/Mrica,Hydro,1.4,"MW, basis not stated",,,PLN - PT. Indonesia Power,,-7.5694,109.8006,gppd
+139315,Pekanbaru Tenayan power station,Coal,220.0,"MW, basis not stated",,2016.0,PT PLN Persero,,0.5644,101.5234,gppd
+139316,Pemaron BOO,Oil,45.0,"MW, basis not stated",,,PT. Cogindo DayaBersama - rental,,-8.1189,115.0887,gppd
+139317,Perawang Mill power station,Coal,755.0,"MW, basis not stated",,2009.0,PT Indah Kiat Pulp & Paper,,0.6893,101.6191,gppd
+139318,Pesanggaran,Oil,75.78,"MW, basis not stated",,,INDONESIA POWER UNIT,,-8.7157,115.214,gppd
+139319,Pesanggaran BOO,Oil,75.0,"MW, basis not stated",,,Anggreko International - rental,,-8.7157,115.214,gppd
+139320,Pesanggaran BOT,Oil,51.0,"MW, basis not stated",,,Anggreko International - rental,,-8.7157,115.214,gppd
+139321,Plengan/Saguling,Hydro,6.87,"MW, basis not stated",,,PLN - PT. Indonesia Power,,-6.9039,107.6186,gppd
+139322,Purwakarta Indorama Power Station,Coal,60.0,"MW, basis not stated",,2006.0,PT Indorama Synthetics Tbk,,-6.5539,107.4137,gppd
+139323,Riam Kanan/pangeran Muhamad Nur,Hydro,30.0,"MW, basis not stated",,,PLN,,-3.5156,115.0074,gppd
+139324,Saguling,Hydro,700.72,"MW, basis not stated",,,PLN - PT. Indonesia Power,,-6.9126,107.3663,gppd
+139325,Sempor/Mrica,Hydro,1.0,"MW, basis not stated",,,PLN - PT. Indonesia Power,,-7.4733,109.3331,gppd
+139326,Sengguruh - Brantas,Hydro,29.0,"MW, basis not stated",,,PLN - Java Bali Generation Unit / PT. PJB,,-8.1764,112.551,gppd
+139327,Sidorejo/Mrica,Hydro,1.4,"MW, basis not stated",,,PLN - PT. Indonesia Power,,-7.4764,110.2622,gppd
+139328,Sigura gura (asahan II),Hydro,286.0,"MW, basis not stated",,,PT. Indonesia Asahan aluminium,,2.5196,99.2793,gppd
+139329,Silae,Oil,43.7,"MW, basis not stated",,,PLN-Nth & Ctrl Sulawesi & Gorontalo Reg Unit,,-0.8917,119.8707,gppd
+139330,Singkarak,Hydro,175.0,"MW, basis not stated",,,PLN-South Sumatera Generation Unit,,-0.6909,100.6034,gppd
+139331,Sipansihaporas,Hydro,50.0,"MW, basis not stated",,,PLN - North Sumatera Generation Unit,,1.7427,98.7792,gppd
+139332,Sulawesi Mining power station,Coal,280.0,"MW, basis not stated",,2016.0,Sulawesi Mining Investment,,-2.8274,122.1553,gppd
+139333,Suppa - Pare pare,Oil,60.0,"MW, basis not stated",,,PT. Makasar Power (Alsons Power Holdings Corp + Toyota Tsusho Corp/Tomen + Singapore Power),,-4.0135,119.6255,gppd
+139334,Sutami / Karangkates - Brantas,Hydro,105.0,"MW, basis not stated",,,PLN - Java Bali Generation Unit / PT. PJB,,-8.1606,112.4443,gppd
+139335,Talang Padang,Oil,12.5,"MW, basis not stated",,,PLN-South Sumatera Generation Unit,,-0.9492,100.3543,gppd
+139336,Tangga (asahan II),Hydro,317.0,"MW, basis not stated",,,PT. Indonesia Asahan aluminium,,2.5479,99.3028,gppd
+139337,Tanjung Awar-Awar power station,Coal,700.0,"MW, basis not stated",,2012.0,PT PLN Persero,,-6.8105,111.9955,gppd
+139338,Tegineneng,Oil,28.2,"MW, basis not stated",,,PLN-South Sumatera Generation Unit,,-5.6015,104.7988,gppd
+139339,Tello,Oil,50.092,"MW, basis not stated",,,PLN-South&South East Sulawesi Regional Unit,,-5.14,119.4221,gppd
+139340,Tenau Kupang,Oil,34.73,"MW, basis not stated",,,PLN - East Nusa Tenggara Regional Unit/NTT,,-10.1667,123.5833,gppd
+139341,Timo / Mrica,Hydro,12.0,"MW, basis not stated",,,PLN - PT. Indonesia Power,,-6.9485,110.4069,gppd
+139342,Tulungagung - Brantas,Hydro,36.0,"MW, basis not stated",,,PLN - Java Bali Generation Unit / PT. PJB,,-8.0657,111.9025,gppd
+139343,Ubrug/saguling,Hydro,18.36,"MW, basis not stated",,,PLN - PT. Indonesia Power,,-6.9039,107.6186,gppd
+139344,Ulubelu 1 & 2,"Other (biomass, waste, geothermal, ...)",110.0,"MW, basis not stated",,,PT. PLN,,-5.3096,104.5733,gppd
+139345,Wayang Windu,"Other (biomass, waste, geothermal, ...)",227.0,"MW, basis not stated",,,PT. Star Energy,,-7.1966,107.6258,gppd
+139346,Wlingi - Brantas,Hydro,54.0,"MW, basis not stated",,,PLN - Java Bali Generation Unit / PT. PJB,,-8.0776,112.3311,gppd
+139347,Wonorejo - Pamekasan,Hydro,6.3,"MW, basis not stated",,,PLN - Java Bali Generation Unit / PT. PJB,,-8.1136,112.2869,gppd
+173272,PLTS Tembesi,Solar PV,46.0,MWdc,,,,,1.004949,104.032935,osm
+181201,Data Center Kominfo Kota Dumai,Data center,,,,,,Kominfo,1.678661,101.460352,osm_dc
+181269,"Piyhost - Web, Software Developer",Data center,,,,,,Piyhost,-6.297596,106.732536,osm_dc
+181381,Lab Komputer,Data center,,,,,,,-6.894816,112.066943,osm_dc
+179505,Data Center TVRI,Data center,,,,,,ICT,-6.212287,106.801224,osm_dc
+181405,BOX METER,Data center,,,,,,,-2.855913,114.499332,osm_dc
+181542,Traffic Management Center,Data center,,,,,,,-1.243074,116.895035,osm_dc
+179978,AREA31,Data center,,,,,,PT. Dunia Virtual Online,-6.444473,106.871701,osm_dc
+181766,KOTOKNET MEDIA SOLUTIONS,Data center,,,,,,,-6.213505,106.342124,osm_dc
+181774,Foto Copy  kampus 2 UBH,Data center,,,,,,,-0.877606,100.382045,osm_dc
+179899,Nodeast Cloud Data Center,Data center,,,,,,PT Era Daya Cipta,-6.26397,106.789288,osm_dc
+181820,Nodeast Cloud (srv03.dyaksanala),Data center,,,,,,PT Era Daya Cipta,-7.004779,110.435153,osm_dc
+181821,Nodeast Cloud Data Center,Data center,,,,,,PT Era Daya Cipta,-6.359894,106.838374,osm_dc
+181959,CloudHQ,Data center,,,,,,CloudHQ,-6.194636,106.83921,osm_dc
+180601,,Data center,,,,,,,-6.234564,106.826776,osm_dc
+180682,Cyber Tower,Data center,,,,,,,-6.237877,106.823502,osm_dc
+180593,Equinix,Data center,,,,,,Equinix,-6.237274,106.823126,osm_dc
+179390,EDGE1,Data center,,,,,,Digital Edge Indonesia,-6.239053,106.824514,osm_dc
+175859,Yellowstone Data Center,Data center,,,,,,,-6.21536,106.836919,osm_dc
+180413,GTN Data Center,Data center,,,,,,Graha Teknologi Nusantara,-6.34602,107.167084,osm_dc
+180452,EDGE2,Data center,,,,2024.0,,EDGE DC,-6.213977,106.835147,osm_dc
+179903,DCI Indonesia H2-01,Data center,,,,2022.0,,DCI Indonesia,-6.408382,107.249382,osm_dc
+179104,Purwokerto Data Center,Data center,,,,,,Neutral DataCenter,-7.410502,109.244027,osm_dc
+185690,Microsoft JKT09,Data center,,,,,,Microsoft,-6.377737,107.25202,osm_dc
+185691,Amazon Web Services,Data center,,,,,,Amazon Web Services,-6.383677,107.253857,osm_dc
+185692,Microsoft JKT02,Data center,,,,,,Microsoft,-6.389944,107.262214,osm_dc
+179902,DCI Indonesia H2-02,Data center,,,,2022.0,,DCI Indonesia,-6.40787,107.250381,osm_dc
+185694,Microsoft JKT05,Data center,,,,,,Microsoft,-6.372338,107.192879,osm_dc
+185695,Microsoft JKT11,Data center,,,,,,Microsoft,-6.374156,107.19331,osm_dc
+185696,Amazon Web Services,Data center,,,,,,Amazon Web Services,-6.378449,107.189873,osm_dc
+185697,Princeton Digital JC3,Data center,,,,,,Princeton Digital Group,-6.374671,107.190291,osm_dc
+185698,Digital Hyperspace Jakarta,Data center,,,,,,Digital Hyperspace Indonesia,-6.370178,107.191972,osm_dc
+180153,STT Jakarta 1,Data center,,,,,,Singapore Technologies Telemedia,-6.37401,107.201067,osm_dc
+185700,Amazon Web Services,Data center,,,,,,Amazon Web Services,-6.420064,107.355543,osm_dc

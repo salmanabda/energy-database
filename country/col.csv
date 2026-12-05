@@ -1,0 +1,88 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+8325,El Paso,Solar PV,86.2,"MW, basis not stated",,,,,9.69,-73.765,gppd
+8326,Yumbo,Solar PV,9.8,"MW, basis not stated",,,,,3.554567,-76.498422,"gppd, osm"
+23611,,Solar PV,1.8,"MW, basis not stated",,,,,3.124849,-76.462086,osm
+23612,,Solar PV,3.7,"MW, basis not stated",,,,,3.168551,-76.452237,osm
+23621,Quantum solar farm,Solar PV,19.9,"MW, basis not stated",,,,,3.592316,-76.43117,osm
+23622,Buga 1 solar farm,Solar PV,9.9,"MW, basis not stated",,,,,3.935409,-76.304657,osm
+23623,,Solar PV,9.0,"MW, basis not stated",,,,,4.038869,-76.186012,osm
+23625,,Solar PV,8.8,"MW, basis not stated",,,,,4.285773,-76.083997,osm
+23627,,Solar PV,13.0,"MW, basis not stated",,,,,3.115577,-75.274962,osm
+23629,,Solar PV,25.0,"MW, basis not stated",,,,,4.040656,-74.976464,osm
+23630,Celsia Solar Espinal,Solar PV,10.0,"MW, basis not stated",,2020.0,,Celsia,4.156361,-74.882143,osm
+23631,Celsia Solar Flandes,Solar PV,20.0,"MW, basis not stated",,2023.0,,Celsia,4.243612,-74.877099,osm
+23632,Celsia Solar Dulima,Solar PV,20.0,"MW, basis not stated",,2023.0,,Celsia,4.248832,-74.859332,osm
+23633,Celsia Solar Yuma,Solar PV,10.0,"MW, basis not stated",,2023.0,,Celsia,4.256566,-74.861089,osm
+23634,Celsia Solar Lanceros,Solar PV,10.0,"MW, basis not stated",,2023.0,,Celsia,4.214258,-74.739174,osm
+23636,,Solar PV,3.1,"MW, basis not stated",,,,,4.718542,-75.923365,osm
+23637,,Solar PV,3.7,"MW, basis not stated",,,,,4.814278,-75.749416,osm
+23638,,Solar PV,3.7,"MW, basis not stated",,,,,4.816095,-75.74489,osm
+23642,,Solar PV,25.0,"MW, basis not stated",,,,,5.103447,-74.897919,osm
+23643,,Solar PV,13.0,"MW, basis not stated",,,,,5.207085,-74.865174,osm
+23644,,Solar PV,8.6,"MW, basis not stated",,,,,5.146993,-74.691394,osm
+23645,,Solar PV,8.6,"MW, basis not stated",,,,,5.151191,-74.687376,osm
+23646,,Solar PV,12.0,"MW, basis not stated",,,,,5.183184,-74.697118,osm
+23689,Montelíbano Solar S.A.S. E.S.P,Solar PV,11.0,"MW, basis not stated",,,,,7.968096,-75.371017,osm
+23690,,Solar PV,4.1,"MW, basis not stated",,,,,7.980666,-75.21818,osm
+23691,Aquasol,Solar PV,1.5,"MW, basis not stated",,,,,8.006927,-76.204829,osm
+23694,,Solar PV,27.0,"MW, basis not stated",,,,,8.436503,-75.602245,osm
+23695,,Solar PV,98.0,"MW, basis not stated",,,,,8.691399,-75.791856,osm
+23696,,Solar PV,10.0,"MW, basis not stated",,,,,8.843252,-76.032547,osm
+23698,,Solar PV,8.8,"MW, basis not stated",,,,,8.010303,-75.299778,osm
+23699,,Solar PV,32.0,"MW, basis not stated",,,,,8.491897,-74.857128,osm
+23701,,Solar PV,16.0,"MW, basis not stated",,,,,9.107309,-75.42684,osm
+23703,Parque Solar Sincé Ventus – Sucre Colombia,Solar PV,19.9,"MW, basis not stated",,,,,9.223352,-75.11206,osm
+23709,,Solar PV,8.4,"MW, basis not stated",,,,,4.375493,-73.226683,osm
+23712,Los Llanos Solar Forest,Solar PV,19.9,"MW, basis not stated",,,,,4.21321,-72.031442,osm
+23713,Parque Solar Jeques,Solar PV,9.9,"MW, basis not stated",,2025.0,,GreenYellow,5.239592,-73.781334,osm
+23714,,Solar PV,3.2,"MW, basis not stated",,,,,5.346893,-73.708659,osm
+23718,,Solar PV,27.0,"MW, basis not stated",,,,,6.875387,-73.781776,osm
+23719,,Solar PV,14.0,"MW, basis not stated",,,,,8.068685,-73.197076,osm
+23731,,Solar PV,13.0,"MW, basis not stated",,,,,10.321624,-75.485904,osm
+23733,YurbaQua,Solar PV,1.37,MWdc,,,,,10.389057,-75.446638,osm
+23736,Parque Solar Fundacion,Solar PV,100.0,"MW, basis not stated",,,,,10.484327,-74.230277,osm
+23740,Parque Solares Bolivar,Solar PV,89.0,"MW, basis not stated",,,,,10.579164,-74.888548,osm
+23742,Parque Solar Guayepo I & II,Solar PV,462.4,MWdc,,2023.0,Enel Colombia,Enel Colombia,10.609923,-74.805085,osm
+23743,,Solar PV,24.0,"MW, basis not stated",,,,,10.780223,-74.887125,osm
+23745,,Solar PV,63.0,"MW, basis not stated",,,,,10.839059,-74.838524,osm
+23753,Granja Solar Universidad del Norte - Promigas,Solar PV,3.12,"MW, basis not stated",,,,Renewable Energy Systems,11.023783,-74.850931,osm
+23754,,Solar PV,1.7,"MW, basis not stated",,,,,11.034707,-74.827071,osm
+23755,,Solar PV,13.0,"MW, basis not stated",,,,,10.883924,-74.158198,osm
+24337,Granja Solar Energía de Pereira,Solar PV,6.24,"MW, basis not stated",,,,Empresa de Energía de Pereira S.A. ESP,4.815297,-75.747736,osm
+24342,Guayepo III,Solar PV,180.0,"MW, basis not stated",,,,Enel Green Power,10.564991,-74.804854,osm
+135780,Calderas,Hydro,26.0,"MW, basis not stated",,,Isagen S.A.,,7.7918,-74.7732,gppd
+135781,Cantral La Tasajera,Hydro,306.0,"MW, basis not stated",,,EPM,,6.3771,-75.4478,gppd
+135782,Cartagena,Oil,188.0,"MW, basis not stated",,,ENDESA,,10.3555,-75.5109,gppd
+135783,Central Guadalupe III,Hydro,270.0,"MW, basis not stated",,,EPM,,6.8145,-75.2406,gppd
+135784,Central Guatapé,Hydro,560.0,"MW, basis not stated",,,EPM,,6.32,-75.1659,gppd
+135785,Chivor,Hydro,1000.0,"MW, basis not stated",,,AES Chivor,,4.9008,-73.2969,gppd
+135786,Gavio,Hydro,1200.0,"MW, basis not stated",,,Emgesa,,4.7247,-73.4831,gppd
+135787,Gecelca power station,Coal,164.0,"MW, basis not stated",,2016.0,Gecelca SAESP,,7.9911,-75.5946,gppd
+135788,Jaguas,Hydro,170.0,"MW, basis not stated",,,Isagen S.A.,,6.2944,-75.0259,gppd
+135789,La Sierra,Gas,460.0,"MW, basis not stated",,,EPM,,6.2345,-74.5614,gppd
+135790,Miel I,Hydro,396.0,"MW, basis not stated",,,Isagen S.A.,,5.5606,-74.8866,gppd
+135791,Porce III,Hydro,660.0,"MW, basis not stated",,,EPM,,6.9394,-75.1398,gppd
+135792,San Carlos,Hydro,1246.0,"MW, basis not stated",,,Isagen S.A.,,6.2108,-74.8405,gppd
+135793,Sogamoso,Hydro,820.0,"MW, basis not stated",,,Isagen S.A.,,7.1003,-73.4056,gppd
+135794,Termobarranquilla,Gas,918.0,"MW, basis not stated",,,TEBSA,,10.9368,-74.7643,gppd
+135795,Termocentro,Gas,300.0,"MW, basis not stated",,,Isagen S.A.,,6.4656,-74.3912,gppd
+135796,Termoflores,Gas,670.0,"MW, basis not stated",,,Termoflores S.A.E.S.P,,11.0253,-74.8112,gppd
+135797,Termoguajira power station,Coal,330.0,"MW, basis not stated",,1985.0,Gecelca SAESP,,11.2622,-73.4156,gppd
+135798,Termopaipa power station,Coal,346.0,"MW, basis not stated",,1987.0,Empresa de Energía de Boyacá,,5.7682,-73.1472,gppd
+135799,Termotasajero power station,Coal,323.0,"MW, basis not stated",,2000.0,Termotasajero SAESP,,7.8473,-72.6328,gppd
+135800,Termovalle,Gas,205.0,"MW, basis not stated",,,Termovalle S.A.,,3.5649,-76.4532,gppd
+135801,Termozipa Corral power station,Coal,230.0,"MW, basis not stated",,1975.0,Emgesa SAESP,,4.9708,-73.9473,gppd
+135802,Troneras Central,Hydro,40.0,"MW, basis not stated",,,EPM,,6.7244,-75.2817,gppd
+181731,Sala E,Data center,,,,,,,4.074744,-73.583882,osm_dc
+178315,,Data center,,,,,,,4.754528,-74.064846,osm_dc
+184119,KIO Data Centers BOG1,Data center,,,,,,,4.674901,-74.155087,osm_dc
+180113,Equinix BG2,Data center,,,,,,Equinix,4.671006,-74.161406,osm_dc
+184838,VIVE DIGITAL,Data center,,,,,,,4.820382,-72.286484,osm_dc
+185095,,Data center,,,,,,,4.684658,-74.086022,osm_dc
+185155,,Data center,,,,,,,6.2893,-73.145227,osm_dc
+185227,,Data center,,,,,,,7.095757,-73.126882,osm_dc
+185302,Araguaney,Data center,,,,,,Telefonica,5.4159,-72.294786,osm_dc
+185324,CENTRO CONCILIACION DE LA UNIVERSIDAD DE SANTANDER,Data center,,,,,,,10.478405,-73.247339,osm_dc
+185325,Programa desarrollo y paz del Cesar,Data center,,,,,,,10.478457,-73.24748,osm_dc
+185492,,Data center,,,,,,,5.342448,-72.39081,osm_dc
+186109,TELECOM,Data center,,,,,,,9.71563,-75.122022,osm_dc

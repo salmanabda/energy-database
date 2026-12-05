@@ -1,0 +1,16 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+26712,Al Kharsaah Solar Power Project,Solar PV,800.0,MWdc,,2022.0,,,25.238884,51.014822,osm
+26713,,Solar PV,417.0,"MW, basis not stated",,,,,25.012405,51.529186,osm
+26720,Ras Laffan Solar Power Project,Solar PV,458.0,MWdc,,2025.0,QatarEnergy,Samsung C&T; JA Solar Holdings (삼성물산(주)),25.897331,51.443004,osm
+141763,Al Saliyah GT Power Plant Qatar,Gas,134.0,"MW, basis not stated",,,,,25.2065,51.3926,gppd
+141764,Al Wajbha GT Power Plant Qatar,Gas,301.0,"MW, basis not stated",,,,,25.2997,51.4046,gppd
+141765,Doha South Super GT Power Plant Qatar,Gas,67.0,"MW, basis not stated",,,,,25.194,51.5246,gppd
+141766,Mesaieed CCGT Power Plant Qatar,Gas,2007.0,"MW, basis not stated",,,,,24.9753,51.5783,gppd
+141767,Qatalum CCGT Power Plant Qatar,Gas,1350.0,"MW, basis not stated",,,,,24.9713,51.5811,gppd
+141768,Ras Abu Fontas A OCGT Cogen Power Plant Qatar,Gas,626.0,"MW, basis not stated",,,,,25.2058,51.6174,gppd
+141769,Ras Abu Fontas B OCGT Cogen Power Plant Qatar,Gas,609.0,"MW, basis not stated",,,,,25.1989,51.6166,gppd
+141770,Ras Abu Fontas B-1 OCGT Power Plant Qatar,Gas,376.0,"MW, basis not stated",,,,,25.1978,51.6167,gppd
+141771,Ras Abu Fontas B-2 OCGT Cogen Power Plant Qatar,Gas,567.0,"MW, basis not stated",,,,,25.1964,51.6159,gppd
+141772,Ras Laffan A Cogen GT Power Plant Qatar,Gas,756.0,"MW, basis not stated",,,,,25.9228,51.5452,gppd
+141773,Ras Laffan B CCGT Power Plant Qatar,Gas,1025.0,"MW, basis not stated",,,,,25.9243,51.5481,gppd
+141774,Ras Laffan C (Ras Qartas) CCGT Power Plant Qatar,Gas,2730.0,"MW, basis not stated",,,,,25.936,51.5235,gppd

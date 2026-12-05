@@ -1,0 +1,33 @@
+{
+ "tech": "CSP",
+ "label": "Solar thermal (CSP, tower with storage)",
+ "unit": "US$/kW",
+ "period": "2026Q4",
+ "base_year": 2026,
+ "end": 2036,
+ "xlsx": "israel_CSP_cost_report.xlsx",
+ "docx": "israel_CSP_cost_report.docx",
+ "html": "israel_CSP_cost_report.html",
+ "segments": [
+  {
+   "segment": "csp",
+   "label": "Solar thermal",
+   "basis": "Israel",
+   "index": 9091,
+   "proj": {
+    "Conservative": {
+     "2030": 9091,
+     "2036": 9091
+    },
+    "Moderate": {
+     "2030": 7194,
+     "2036": 6892
+    },
+    "Advanced": {
+     "2030": 6270,
+     "2036": 5812
+    }
+   }
+  }
+ ]
+}
