@@ -1,0 +1,66 @@
+id,city,country,fixed_kwh_per_kwp_year,fixed_usd_per_mwh,horizontal_axis_usd_per_mwh,two_axis_usd_per_mwh
+dz-alg,"Algiers","Algeria",1552.2,43.0,37.2,33.3
+br-bsb,"Brasilia","Brazil",1575.2,42.3,34.5,32.5
+br-sao,"Sao Paulo","Brazil",1364.4,48.9,42.6,39.6
+ca-yyc,"Calgary","Canada",1508.9,44.2,38.6,31.7
+ca-tor,"Toronto","Canada",1307.4,51.0,47.3,41.0
+cl-anf,"Antofagasta","Chile",1991.1,33.5,25.6,23.7
+cn-bj,"Beijing","China",1546.0,43.1,38.3,32.6
+cn-cd,"Chengdu","China",1011.2,66.0,55.8,51.6
+cn-gz,"Guangzhou","China",1212.6,55.0,45.4,42.2
+cn-sh,"Shanghai","China",1288.5,51.8,43.7,39.7
+cn-ur,"Urumqi","China",1739.5,38.3,33.5,28.1
+eg-asw,"Aswan","Egypt",1949.5,34.2,26.8,24.7
+eg-cai,"Cairo","Egypt",1819.7,36.7,29.5,26.9
+et-add,"Addis Ababa","Ethiopia",1598.0,41.7,33.6,32.2
+fr-mrs,"Marseille","France",1626.6,41.0,34.5,29.8
+fr-par,"Paris","France",1148.7,58.1,50.0,43.7
+de-ham,"Hamburg","Germany",989.5,67.4,58.1,50.6
+de-muc,"Munich","Germany",1140.7,58.5,50.6,44.2
+gr-ath,"Athens","Greece",1574.5,42.4,34.7,31.1
+in-che,"Chennai","India",1494.4,44.6,34.7,33.1
+in-del,"Delhi","India",1623.1,41.1,33.4,30.1
+in-jod,"Jodhpur","India",1676.5,39.8,32.2,29.2
+in-mum,"Mumbai","India",1525.1,43.7,35.0,32.6
+il-bsh,"Beer Sheva","Israel",1772.3,37.6,30.9,28.2
+il-eil,"Eilat","Israel",1844.8,36.2,29.4,26.8
+il-hfa,"Haifa","Israel",1686.9,39.5,32.5,29.7
+il-jer,"Jerusalem","Israel",1722.5,38.7,31.2,28.5
+il-tlv,"Tel Aviv","Israel",1721.5,38.7,31.8,29.0
+it-mil,"Milan","Italy",1358.8,49.1,42.8,37.2
+it-pmo,"Palermo","Italy",1532.3,43.5,35.8,32.1
+it-rom,"Rome","Italy",1493.2,44.7,37.2,32.7
+jp-osa,"Osaka","Japan",1349.3,49.4,41.7,37.0
+jp-sap,"Sapporo","Japan",1356.1,49.2,43.2,37.1
+jp-tok,"Tokyo","Japan",1284.0,51.9,44.3,39.0
+jo-amm,"Amman","Jordan",1783.9,37.4,30.0,27.3
+mx-mex,"Mexico City","Mexico",1730.8,38.5,30.4,28.5
+mx-mty,"Monterrey","Mexico",1645.9,40.5,31.7,29.3
+ma-cas,"Casablanca","Morocco",1721.2,38.7,31.9,28.8
+ma-oua,"Ouarzazate","Morocco",1879.1,35.5,28.5,25.7
+nl-ams,"Amsterdam","Netherlands",1026.5,65.0,55.8,48.6
+ng-abv,"Abuja","Nigeria",1535.4,43.4,36.0,34.5
+ng-kan,"Kano","Nigeria",1748.3,38.1,30.5,29.1
+ng-los,"Lagos","Nigeria",1410.5,47.3,38.9,37.5
+pk-khi,"Karachi","Pakistan",1719.5,38.8,31.0,28.3
+pk-lhe,"Lahore","Pakistan",1608.4,41.5,34.0,30.4
+pl-waw,"Warsaw","Poland",1052.6,63.4,54.6,47.7
+sa-jed,"Jeddah","Saudi Arabia",1813.4,36.8,29.7,27.8
+sa-ruh,"Riyadh","Saudi Arabia",1777.1,37.5,31.5,29.2
+za-jnb,"Johannesburg","South Africa",1736.9,38.4,31.7,28.9
+kr-seo,"Seoul","South Korea",1407.2,47.4,43.8,37.8
+es-bcn,"Barcelona","Spain",1570.9,42.5,36.1,31.5
+es-mad,"Madrid","Spain",1620.4,41.2,33.9,29.8
+es-svq,"Seville","Spain",1671.8,39.9,32.4,28.8
+tr-ank,"Ankara","Turkey",1475.6,45.2,37.8,33.9
+tr-ayt,"Antalya","Turkey",1648.5,40.5,33.4,29.9
+tr-ist,"Istanbul","Turkey",1372.5,48.6,40.6,36.5
+ae-dxb,"Dubai","United Arab Emirates",1722.1,38.7,32.7,30.2
+gb-edi,"Edinburgh","United Kingdom",909.0,73.4,65.9,56.0
+gb-lon,"London","United Kingdom",1022.9,65.2,57.2,49.4
+us-chi,"Chicago","United States",1391.5,47.9,45.1,39.2
+us-hou,"Houston","United States",1400.9,47.6,38.0,34.8
+us-la,"Los Angeles","United States",1781.7,37.4,28.8,25.9
+us-nyc,"New York","United States",1404.7,47.5,40.0,34.7
+us-phx,"Phoenix","United States",1830.6,36.4,28.4,25.5
+# Yield: EU JRC PVGIS. Installed cost 667 US$/kW (IRENA Renewable power generation costs in 2025 (via GreentechLead)); O&M 1.0% of installed cost per year, discount rate 7.0%, 25 years, 0.5% output loss per year are assumptions. LCOE = (cost + discounted O&M) / discounted energy, calculated by Joule Intelligence. Trackers: same installed cost as fixed.

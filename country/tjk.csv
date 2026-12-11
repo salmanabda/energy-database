@@ -1,0 +1,12 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+95464,Asht solar power plant 250 MW,Solar PV,250.0,"MW, basis not stated",,,,,40.670727,70.404071,osm
+143679,Baipaza,Hydro,600.0,"MW, basis not stated",,,Barki Tojik,,38.2674,69.1237,gppd
+143680,Dushanbe,Oil,430.0,"MW, basis not stated",,,Barki Tojik,,38.6106,68.7726,gppd
+143681,Golovnaya,Hydro,210.0,"MW, basis not stated",,,Barki Tojik,,37.8839,68.937,gppd
+143682,Kairakkum,Hydro,126.0,"MW, basis not stated",,,Barki Tojik,,40.2759,69.815,gppd
+143683,Khorog,Hydro,10.0,"MW, basis not stated",,,Pamir Energy (PPP set up by AKFED and IFC),,37.4897,71.553,gppd
+143684,Nurek,Hydro,3015.0,"MW, basis not stated",,1972.0,Barki Tojik,,38.3717,69.3481,gppd
+143685,Sangtuda 1,Hydro,700.0,"MW, basis not stated",,2009.0,IPP,,38.0435,69.0583,gppd
+143686,Varzob 1,Hydro,11.0,"MW, basis not stated",,,Barki Tojik,,38.586,68.7785,gppd
+143687,Varzob 2,Hydro,14.4,"MW, basis not stated",,,Barki Tojik,,38.6122,68.7767,gppd
+143688,Yavan,Oil,180.0,"MW, basis not stated",,1969.0,Barki Tojik,,38.296,68.932,gppd

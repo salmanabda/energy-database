@@ -1,0 +1,1 @@
+window.__pvRaw("ASM",{"18610":[["type","way"],["id",427269032],["lat",-14.326445450000001],["lon",-170.72250150000002],["area_m2",9997.2],["tag operator","American Samoa Power Authority"],["tag plant:method","photovoltaic"],["tag plant:output:electricity","1.75 MW"],["tag plant:source","solar"],["tag power","plant"]]});

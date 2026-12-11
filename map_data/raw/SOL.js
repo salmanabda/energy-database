@@ -1,0 +1,1 @@
+window.__pvRaw("SOL",{"24955":[["type","way"],["id",965745508],["lat",10.399924649999999],["lon",44.97188495],["area_m2",104329.1],["tag barrier","fence"],["tag plant:method","photovoltaic"],["tag plant:output:electricity","7 MW"],["tag plant:source","solar"],["tag power","plant"]]});

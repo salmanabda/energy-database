@@ -1,0 +1,12 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11907,Nouakchott (Solar),Solar PV,30.0,"MW, basis not stated",,,,,18.1528,-15.9842,gppd
+11908,Zouérate I,Solar PV,3.0,"MW, basis not stated",,2018.0,,SNIM,22.724032,-12.457921,"gppd, osm"
+24595,Centrale Solaire de Sheikh Zayed محطة للطاقة الشمسية,Solar PV,15.0,"MW, basis not stated",,2013.0,,Somelec,18.152983,-15.982987,osm
+24597,Centrale Solaire de Toujounine محطة الطاقة الشمسية في توجونين,Solar PV,50.0,"MW, basis not stated",,2017.0,,Somelec,18.092458,-15.889919,osm
+24602,Tasiast,Solar PV,34.0,"MW, basis not stated",,2023.0,,,20.540859,-15.541894,osm
+24648,Zouérate II,Solar PV,12.0,"MW, basis not stated",,,,,22.721163,-12.457997,osm
+140140,Guelbs El Rhein,Oil,66.6,"MW, basis not stated",,,,,22.8767,-12.302,gppd
+140141,Nouadhibou,Gas,120.0,"MW, basis not stated",,,,,20.8954,-17.0572,gppd
+140142,Nouakchott (Thermal),Oil,51.804,"MW, basis not stated",,,,,18.046,-15.9748,gppd
+140143,Nouakchott (Wind),Wind,30.0,"MW, basis not stated",,,,,17.9651,-15.9851,gppd
+140144,Zouerate,Oil,14.4,"MW, basis not stated",,,,,22.7231,-12.484,gppd

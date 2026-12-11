@@ -1,0 +1,19 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+12757,Kabulasoke Solar Power Station,Solar PV,20.0,"MW, basis not stated",,2018.0,,MSS Xsabo Solar Power Limited,0.152096,31.820731,"gppd, osm"
+12758,Soroti Solar Power Station,Solar PV,10.0,"MW, basis not stated",,,,,1.685605,33.658289,"gppd, osm"
+12759,Tororo Solar North Power Station,Solar PV,10.0,"MW, basis not stated",,2017.0,,Tororo Solar North Limited,0.630781,34.110978,"gppd, osm"
+24888,Nkonge Solar Farm,Solar PV,20.0,"MW, basis not stated",,,,Xsabo Nkonge Solarline,0.214716,31.214202,osm
+24890,Mayuge Solar Power Station,Solar PV,10.0,"MW, basis not stated",,,,,0.489371,33.429731,osm
+24894,Busitema University Solar Farm,Solar PV,4.0,"MW, basis not stated",,,,,0.550581,34.018437,osm
+24895,Tororo South,Solar PV,10.0,"MW, basis not stated",,,,,0.590408,34.139317,osm
+24906,Ediofe Missiom,Solar PV,1.3,"MW, basis not stated",,,,,3.014849,30.895142,osm
+143893,Bugoye,Hydro,11.0,"MW, basis not stated",,,,,0.3055,30.098,gppd
+143894,Bujagali Falls,Hydro,250.0,"MW, basis not stated",,,,,0.4982,33.1374,gppd
+143895,Ishasha River,Hydro,10.0,"MW, basis not stated",,,,,-0.8815,29.6707,gppd
+143896,Kakira Sugar Works,"Other (biomass, waste, geothermal, ...)",12.0,"MW, basis not stated",,,,,0.44,33.2,gppd
+143897,Kiira,Hydro,205.0,"MW, basis not stated",,,,,0.4503,33.1857,gppd
+143898,Lugogo Substation,Oil,50.0,"MW, basis not stated",,,,,0.358,32.694,gppd
+143899,Mubuku-3,Hydro,10.5,"MW, basis not stated",,,,,0.3241,30.046,gppd
+143900,Narubale,Hydro,180.0,"MW, basis not stated",,,,,0.4432,33.1852,gppd
+181357,ESolutionsUG,Data center,,,,,,ESolutionsUG,0.279905,32.540459,osm_dc
+179276,Raxio UG1,Data center,,,,,,,0.347007,32.689732,osm_dc

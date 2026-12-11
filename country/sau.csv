@@ -1,0 +1,104 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+12223,Al Khafji,Solar PV,20.0,"MW, basis not stated",,,,,28.487,48.457,gppd
+12224,Dhahran,Solar PV,10.5,"MW, basis not stated",,2012.0,Saudi Aramco,,26.33,50.108,gppd
+12225,Duba 1 ISCC,Solar PV,43.0,"MW, basis not stated",,,,,27.35,35.715,gppd
+12226,KAPSARC Solar Plant,Solar PV,3.5,"MW, basis not stated",,2012.0,King Abdullah Petroleum Studies and Research center,,24.866369,46.701845,"gppd, osm"
+12227,Layla,Solar PV,10.0,"MW, basis not stated",,,,,22.25,46.61,gppd
+12228,Waad Al Shamal ISCC,Solar PV,50.0,"MW, basis not stated",,,,,31.62,38.795,gppd
+26612,"Al Shuaibah Solar PV IPP, KSA",Solar PV,2060.0,MWdc,,2025.0,Shuaibah Two Electrical Energy Company,,20.736848,39.585246,osm
+26613,Rabigh Solar PV Park,Solar PV,300.0,"MW, basis not stated",,,,Al Jomaih Energy and Water,22.578403,39.168254,osm
+26651,,Solar PV,50.0,"MW, basis not stated",,,,,27.756481,35.444752,osm
+26674,Sakaka solar plant,Solar PV,300.0,"MW, basis not stated",,2019.0,,شركة سكاكا للطاقة الشمسية,29.727209,40.095916,osm
+26683,Layla Solar PV Plant,Solar PV,20.0,"MW, basis not stated",,,,,22.329169,46.679321,osm
+26685,Al Hanakiyah 1 PV Project,Solar PV,1100.0,"MW, basis not stated",,,,,24.528583,40.742844,osm
+26691,Ar Rass 1 solar project,Solar PV,900.0,"MW, basis not stated",,2024.0,,,25.60556,43.595993,osm
+26703,Sudair PV IPP,Solar PV,1500.0,MWdc,,2023.0,Sudair One Renewable Energy Company & Consortium ACWA Power,,25.76608,45.586307,osm
+26707,NADEC solar photovoltaic IPP,Solar PV,30.0,"MW, basis not stated",,2021.0,,Engie SA,24.066999,48.985784,osm
+26721,,Solar PV,61.0,"MW, basis not stated",,,,ACCIONA,26.878724,49.805854,osm
+26722,,Solar PV,45.5,"MW, basis not stated",,,,Jazlah Water Desalination Company,26.880389,49.801582,osm
+142305,ABQ PP,Gas,162.0,"MW, basis not stated",,2002.0,Saudi Aramco,,25.94,49.688,gppd
+142306,AL WAJH,Oil,263.4,"MW, basis not stated",,2013.0,Saudi Electricity Company (SEC),,26.23,36.487,gppd
+142307,AL-JOUF,Oil,348.0,"MW, basis not stated",,2012.0,Saudi Electricity Company (SEC),,29.78,40.012,gppd
+142308,AL-QURAYYAT,Oil,532.7,"MW, basis not stated",,2016.0,Saudi Electricity Company (SEC),,31.26,37.424,gppd
+142309,ALBAHA,Oil,81.03,"MW, basis not stated",,1983.0,Saudi Electricity Company (SEC),,20.09,41.439,gppd
+142310,ARAR,Oil,408.6,"MW, basis not stated",,2015.0,Saudi Electricity Company (SEC),,30.93,41.056,gppd
+142311,ASIR,Oil,695.82,"MW, basis not stated",,2006.0,Saudi Electricity Company (SEC),,18.25,42.578,gppd
+142312,Ain Dar,Gas,55.0,"MW, basis not stated",,1980.0,Saudi Cement Company,,25.82,49.339,gppd
+142313,Alkhobar,Oil,1188.8,"MW, basis not stated",,1999.0,Saline Water Conversion Corporation (SWCC),,26.18,50.209,gppd
+142314,BERI (SEC),Gas,195.0,"MW, basis not stated",,1977.0,Saudi Electricity Company (SEC),,27.19,49.721,gppd
+142315,BERI GP,Gas,298.0,"MW, basis not stated",,2005.0,Saudi Aramco,,26.96,49.595,gppd
+142316,BISHA,Oil,364.6,"MW, basis not stated",,2006.0,Saudi Electricity Company (SEC),,19.99,42.393,gppd
+142317,BURAIDAH,Oil,104.5,"MW, basis not stated",,1982.0,Saudi Electricity Company (SEC),,26.4,43.944,gppd
+142318,DAMMAM,Gas,397.9,"MW, basis not stated",,2000.0,Saudi Electricity Company (SEC),,26.38,50.093,gppd
+142319,DUBA,Oil,185.0,"MW, basis not stated",,1989.0,Saudi Electricity Company (SEC),,27.37,35.659,gppd
+142320,FARAS,Gas,1244.0,"MW, basis not stated",,2009.0,Saudi Electricity Company (SEC),,27.46,46.864,gppd
+142321,GHAZLAN,Gas,4256.0,"MW, basis not stated",,2003.0,Saudi Electricity Company (SEC),,26.85,49.896,gppd
+142322,HAIL1,Oil,48.4,"MW, basis not stated",,1983.0,Saudi Electricity Company (SEC),,27.47,41.742,gppd
+142323,HAIL2,Oil,794.25,"MW, basis not stated",,2012.0,Saudi Electricity Company (SEC),,27.46,41.742,gppd
+142324,Hajr for Electricity Production Co. Station,Gas,4098.0,"MW, basis not stated",,2014.0,Hajr for Electricity Production Company,,25.83,50.132,gppd
+142325,Hofuf,Oil,189.0,"MW, basis not stated",,2008.0,Saudi Cement Company,,25.31,49.343,gppd
+142326,JAZAN,Oil,1520.9,"MW, basis not stated",,2016.0,Saudi Electricity Company (SEC),,16.94,42.633,gppd
+142327,JEDDAH (SWCC),Oil,931.0,"MW, basis not stated",,1981.0,Saline Water Conversion Corporation (SWCC),,21.55,39.118,gppd
+142328,JEDDAH NO.2,Oil,157.9,"MW, basis not stated",,1978.0,Saudi Electricity Company (SEC),,21.45,39.186,gppd
+142329,JEDDAH NO.3,Oil,771.0,"MW, basis not stated",,2005.0,Saline Water Conversion,,21.43,39.205,gppd
+142330,JEDDAH SOUTH,Oil,2892.0,"MW, basis not stated",,2016.0,Saudi Electricity Company (SEC),Saudi Electricity,21.21,39.177,gppd
+142331,JUAYMAH,Gas,121.2,"MW, basis not stated",,1976.0,Saudi Electricity Company (SEC),,26.8,50.006,gppd
+142332,JUAYMAH CO-GENERATION GAS PLANT,Gas,496.7,"MW, basis not stated",,2015.0,Tihama Power Generation Company,,26.8,50.005,gppd
+142333,JUBAIL (SWCC),Gas,1570.0,"MW, basis not stated",,1982.0,Saline Water Conversion Corporation (SWCC),,26.91,49.769,gppd
+142334,JUBAIL COGEN (JEC),Gas,250.0,"MW, basis not stated",,2005.0,Jubail Energy Company,,27.02,49.531,gppd
+142335,Khursaniyah,Gas,447.0,"MW, basis not stated",,2012.0,Saudi Aramco,,27.15,49.207,gppd
+142336,LAYLA,Oil,102.0,"MW, basis not stated",,1987.0,Saudi Electricity Company (SEC),,22.31,46.662,gppd
+142337,MADINAH - 1,Oil,60.2,"MW, basis not stated",,2015.0,Saudi Electricity Company (SEC),,24.53,39.676,gppd
+142338,MADINAH - 2,Oil,270.1,"MW, basis not stated",,1998.0,Saudi Electricity Company (SEC),,24.53,39.676,gppd
+142339,MAKKAH,Oil,795.6,"MW, basis not stated",,1982.0,Saudi Electricity Company (SEC),,21.47,39.799,gppd
+142340,MARAFIQ IWPP (1),Gas,2941.3,"MW, basis not stated",,2010.0,Jubail Water and Power Company,,26.9,49.769,gppd
+142341,Manifa CO-GENERATION PLANT,Gas,374.5,"MW, basis not stated",,2014.0,Saudi Aramco,,27.58,48.868,gppd
+142342,NAJRAN,Oil,486.97,"MW, basis not stated",,2013.0,Saudi Electricity Company (SEC),,17.6,44.337,gppd
+142343,Power Station (Paper Factory),Oil,15.6,"MW, basis not stated",,2007.0,Obeikan Paper Industries Company,,24.53,46.86,gppd
+142344,QAISUMAH,Oil,143.8,"MW, basis not stated",,1985.0,Saudi Electricity Company (SEC),,28.35,46.049,gppd
+142345,QASSIM CENTRAL,Oil,1610.68,"MW, basis not stated",,2012.0,Saudi Electricity Company (SEC),,26.2,44.015,gppd
+142346,QATIF G-1,Gas,144.0,"MW, basis not stated",,2004.0,Saudi Aramco,,26.55,49.932,gppd
+142347,QURAYYAH -STEAM,Gas,2500.0,"MW, basis not stated",,1992.0,Saudi Electricity Company (SEC),,25.86,50.118,gppd
+142348,QURAYYAH- CC,Gas,3846.0,"MW, basis not stated",,2014.0,Saudi Electricity Company (SEC),,25.86,50.118,gppd
+142349,RABEC P/P,Oil,1320.0,"MW, basis not stated",,2013.0,Rabigh Electric Company,,22.65,39.068,gppd
+142350,RABIGH,Oil,4348.3,"MW, basis not stated",,2010.0,Saudi Electricity Company (SEC),,22.66,39.033,gppd
+142351,RABIGH IWSPP,Oil,840.0,"MW, basis not stated",,2016.0,Rabigh Arabian Water and Electricity Company,,22.71,39.021,gppd
+142352,RABIGH-2,Oil,2800.0,"MW, basis not stated",,2014.0,Saudi Electricity Company (SEC),,22.67,39.037,gppd
+142353,RAFHA,Oil,305.6,"MW, basis not stated",,2016.0,Saudi Electricity Company (SEC),,29.62,43.526,gppd
+142354,RAS Al Khair,Gas,1460.0,"MW, basis not stated",,2015.0,Saline Water Conversion Corporation (SWCC),,27.53,49.143,gppd
+142355,RAS TANURA CO-GENERATION PLANT,Gas,153.0,"MW, basis not stated",,2006.0,Tihama Power Generation Company,,26.69,50.103,gppd
+142356,RIYADH REF,Gas,66.0,"MW, basis not stated",,2005.0,Saudi Aramco,,24.52,46.865,gppd
+142357,Riyadh 10,Oil,3589.71,MWdc,,2010.0,Saudi Electricity Co.,Saudi Electricity,24.41,47.013,gppd
+142358,Riyadh 11,Oil,1756.0,"MW, basis not stated",,2013.0,Durmah Electric Company,,24.79,45.627,gppd
+142359,Riyadh 12,Gas,2055.6,"MW, basis not stated",,2016.0,Saudi Electricity Company (SEC),,24.79,45.621,gppd
+142360,Riyadh 3,Oil,70.0,"MW, basis not stated",,1972.0,Saudi Electricity Company (SEC),,24.65,46.728,gppd
+142361,Riyadh 4,Oil,336.6,"MW, basis not stated",,1978.0,Saudi Electricity Company (SEC),,24.65,46.671,gppd
+142362,Riyadh 5,Oil,608.0,"MW, basis not stated",,1982.0,Saudi Electricity Company (SEC),,24.76,46.592,gppd
+142363,Riyadh 7,Gas,1315.6,"MW, basis not stated",,2005.0,Saudi Electricity Company (SEC),,24.57,46.883,gppd
+142364,Riyadh 8,Gas,2071.92,"MW, basis not stated",,2008.0,Saudi Electricity Company (SEC),,24.6,46.571,gppd
+142365,Riyadh 9,Oil,3760.0,"MW, basis not stated",,1995.0,Saudi Electricity Co.,,24.95,47.065,gppd
+142366,SAFANIYAH,Gas,75.0,"MW, basis not stated",,1974.0,Saudi Electricity Company (SEC),,28.01,48.751,gppd
+142367,SHAIBA,Oil,1190.7,"MW, basis not stated",,2009.0,Shuaibah Water and Electricity Company,,20.63,39.552,gppd
+142368,SHAIBA (SEC),Oil,6794.0,"MW, basis not stated",,2013.0,Saudi Electricity Company (SEC),,20.63,39.555,gppd
+142369,SHAROURA,Oil,261.52,"MW, basis not stated",,2014.0,Saudi Electricity Company (SEC),,17.33,47.093,gppd
+142370,SHEDGUM,Gas,1100.5,"MW, basis not stated",,1983.0,Saudi Electricity Company (SEC),,25.68,49.433,gppd
+142371,SHEDGUM CO-GENERATION GAS PLANT,Gas,496.7,"MW, basis not stated",,2015.0,Tihama Power Generation Company,,25.68,49.449,gppd
+142372,SHUAIBA (SWCC),Oil,910.8,"MW, basis not stated",,2000.0,Saline Water Conversion Corporation (SWCC),,17.66,42.063,gppd
+142373,SHUQAIQ IWPP,Oil,1020.0,"MW, basis not stated",,2010.0,Shuqiaq Water and Electricity Company,,17.66,42.077,gppd
+142374,TABARJAL,Oil,103.2,"MW, basis not stated",,2002.0,Saudi Electricity Company (SEC),,30.46,38.214,gppd
+142375,TABUK-1,Oil,102.0,"MW, basis not stated",,1982.0,Saudi Electricity Company (SEC),,28.47,36.519,gppd
+142376,TABUK-2,Oil,985.4,"MW, basis not stated",,2013.0,Saudi Electricity Company (SEC),,28.47,36.521,gppd
+142377,TABUK-3,Oil,20.0,"MW, basis not stated",,2016.0,Saudi Electricity Company (SEC),,28.47,36.517,gppd
+142378,TABUK-4,Oil,20.0,"MW, basis not stated",,2016.0,Saudi Electricity Company (SEC),,28.47,36.522,gppd
+142379,TAIF,Oil,126.6,"MW, basis not stated",,1981.0,Saudi Electricity Company (SEC),,21.28,40.407,gppd
+142380,TIHAMA,Oil,742.75,"MW, basis not stated",,2008.0,Saudi Electricity Company (SEC),,19.1,41.156,gppd
+142381,UTHMANIYAH,Gas,320.0,"MW, basis not stated",,1975.0,Saudi Electricity Company (SEC),,25.19,49.312,gppd
+142382,UTHMANIYAH CO-GENERATION GAS PLANT,Gas,496.7,"MW, basis not stated",,2015.0,Tihama Power Generation Company,,25.19,49.307,gppd
+142383,Wasit Gas Plant,Gas,1412.0,"MW, basis not stated",,2016.0,Saudi Aramco,,27.11,49.312,gppd
+142384,YANBU (ARAM),Gas,82.5,"MW, basis not stated",,2005.0,Saudi Aramco,,23.98,38.257,gppd
+142385,YANBU (SEC),Oil,54.3,"MW, basis not stated",,1983.0,Saudi Electricity Company (SEC),,24.12,38.118,gppd
+142386,YANBU (SWCC),Oil,519.8,"MW, basis not stated",,1998.0,Saline Water Conversion Corporation (SWCC),,23.86,38.383,gppd
+142387,YANBU PLANT,Oil,865.8,"MW, basis not stated",,2013.0,Power and Water Utility Company for Jubail and Yanbu (MARAFIQ),,23.97,38.219,gppd
+142388,YANBU PLANT 2,Oil,825.0,"MW, basis not stated",,2016.0,Power and Water Utility Company for Jubail and Yanbu (MARAFIQ),,23.87,38.366,gppd
+185045,Neom Hyper Scale Data Center,Data center,,,,,,,27.474435,35.602693,osm_dc
+185786,Ezditek RUH01,Data center,,,,,,Ezditek,24.866954,46.713969,osm_dc

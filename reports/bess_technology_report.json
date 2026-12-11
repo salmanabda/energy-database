@@ -1,0 +1,182 @@
+{
+ "tech": "bess",
+ "title": "Battery energy storage: deployment and cost",
+ "name": "Battery storage",
+ "color": "#9c36b5",
+ "scope": "Grid and behind-the-meter batteries, mainly lithium-ion, which shift electricity in time and provide fast reserves. This report follows how much is installed each year and what packs cost.",
+ "generated": "2026-12-11",
+ "headlines": [
+  "Worldwide, 108 GW of batteries were added in 2025 (IEA); BloombergNEF counts 112 GW because it also includes other non-pumped storage.",
+  "The average lithium-ion pack cost 108 US$/kWh in 2025; packs for stationary storage cost 70 US$/kWh.",
+  "The United States added 18.9 GW."
+ ],
+ "facts": [
+  {
+   "key": "additions_bnef_gw",
+   "label": "Annual storage additions, BNEF",
+   "value": 112.0,
+   "unit": "GW",
+   "year": 2025,
+   "source": "BloombergNEF via pv magazine",
+   "url": "https://www.pv-magazine.com/2026/05/11/bloombergnef-confirms-energy-storage-has-reached-the-100-gw-era/",
+   "quote": "confirming that 112 GW was installed in 2025",
+   "note": "BNEF excludes pumped hydro; the IEA counts batteries only, hence the gap",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "additions_gw",
+   "label": "Annual battery additions, IEA",
+   "value": 108.0,
+   "unit": "GW",
+   "year": 2025,
+   "source": "IEA Global Energy Review 2026",
+   "url": "https://www.iea.org/reports/global-energy-review-2026/technology-battery-storage",
+   "quote": "108 GW of new battery storage capacity was deployed worldwide",
+   "note": "",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "cumulative_gw",
+   "label": "Operational battery capacity",
+   "value": 250.0,
+   "unit": "GW",
+   "year": 2025,
+   "source": "Rystad Energy via pv magazine",
+   "url": "https://www.pv-magazine.com/2026/02/05/global-bess-capacity-tops-250-gw-overtaking-pumped-hydro-for-first-time/",
+   "quote": "global operational storage capacity surpassed 250 GW",
+   "note": "A lower bound ('surpassed'); other trackers give higher totals",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "lfp_pack_price",
+   "label": "LFP pack price, all segments",
+   "value": 81.0,
+   "unit": "US$/kWh",
+   "year": 2025,
+   "source": "BloombergNEF press release",
+   "url": "https://about.bnef.com/insights/clean-transport/lithium-ion-battery-pack-prices/",
+   "quote": "Average LFP battery pack prices across all segments came in at $81/kWh",
+   "note": "",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "pack_price",
+   "label": "Li-ion pack price, all segments",
+   "value": 1474.0,
+   "unit": "US$/kWh",
+   "year": 2010,
+   "source": "BloombergNEF via Energy-Storage.news",
+   "url": "https://www.energy-storage.news/?p=91801",
+   "quote": "around US$1,474/kWh (adjusted to real 2025 dollars)",
+   "note": "Real 2025 dollars",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "pack_price",
+   "label": "Li-ion pack price, all segments",
+   "value": 139.0,
+   "unit": "US$/kWh",
+   "year": 2023,
+   "source": "BloombergNEF via Energy-Storage.news",
+   "url": "https://www.energy-storage.news/?p=91801",
+   "quote": "the average fell from US$139/kWh in 2023",
+   "note": "Dollars of the survey year; not deflated",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "pack_price",
+   "label": "Li-ion pack price, all segments",
+   "value": 115.0,
+   "unit": "US$/kWh",
+   "year": 2024,
+   "source": "BloombergNEF via Energy-Storage.news",
+   "url": "https://www.energy-storage.news/?p=91801",
+   "quote": "to US$115/kWh toward the end of 2024",
+   "note": "Dollars of the survey year; not deflated",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "pack_price",
+   "label": "Li-ion pack price, all segments",
+   "value": 108.0,
+   "unit": "US$/kWh",
+   "year": 2025,
+   "source": "BloombergNEF press release",
+   "url": "https://about.bnef.com/insights/clean-transport/lithium-ion-battery-pack-prices-fall-to-108-per-kilowatt-hour",
+   "quote": "dropped 8% since 2024 to a record low of $108 per kilowatt-hour",
+   "note": "",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "stationary_pack_price",
+   "label": "Stationary-storage pack price",
+   "value": 70.0,
+   "unit": "US$/kWh",
+   "year": 2025,
+   "source": "BloombergNEF press release",
+   "url": "https://about.bnef.com/insights/clean-energy/lithium-ion-battery-pack-prices-fall-to-108-per-kilowatt-hour-despite-rising-metal-prices-bloombergnef/",
+   "quote": "Battery pack prices for stationary storage dropped to $70/kWh in 2025",
+   "note": "Packs only, not installed systems",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "us_additions_gw",
+   "label": "United States additions",
+   "value": 18.9,
+   "unit": "GW",
+   "year": 2025,
+   "source": "ACP and Wood Mackenzie via GCN",
+   "url": "https://gcn.com/battery-installations-worldwide-crossed-108-gigawatts/20027/",
+   "quote": "record 18.9 gigawatts of battery energy storage system installations in 2025",
+   "note": "",
+   "basis": "seed",
+   "added": ""
+  }
+ ],
+ "series": {
+  "pack_price": [
+   {
+    "year": 2010,
+    "value": 1474.0,
+    "unit": "US$/kWh",
+    "label": "Li-ion pack price, all segments",
+    "source": "BloombergNEF via Energy-Storage.news",
+    "url": "https://www.energy-storage.news/?p=91801"
+   },
+   {
+    "year": 2023,
+    "value": 139.0,
+    "unit": "US$/kWh",
+    "label": "Li-ion pack price, all segments",
+    "source": "BloombergNEF via Energy-Storage.news",
+    "url": "https://www.energy-storage.news/?p=91801"
+   },
+   {
+    "year": 2024,
+    "value": 115.0,
+    "unit": "US$/kWh",
+    "label": "Li-ion pack price, all segments",
+    "source": "BloombergNEF via Energy-Storage.news",
+    "url": "https://www.energy-storage.news/?p=91801"
+   },
+   {
+    "year": 2025,
+    "value": 108.0,
+    "unit": "US$/kWh",
+    "label": "Li-ion pack price, all segments",
+    "source": "BloombergNEF press release",
+    "url": "https://about.bnef.com/insights/clean-transport/lithium-ion-battery-pack-prices-fall-to-108-per-kilowatt-hour"
+   }
+  ]
+ },
+ "agent_added": []
+}

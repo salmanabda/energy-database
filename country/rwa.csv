@@ -1,0 +1,13 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+12221,Rwamagana Solar Power Station,Solar PV,8.5,"MW, basis not stated",,2015.0,Scatec Solar Company & GigaWatt Global Cooperatief,Gigawatt Global,-2.026065,30.376454,"gppd, osm"
+22639,Nasho Power,Solar PV,3.3,"MW, basis not stated",,,,,-2.09783,30.745113,osm
+142295,Gisenyi,"Other (biomass, waste, geothermal, ...)",3.78,"MW, basis not stated",,2010.0,RIG (Rwanda Investment Group),,-1.727,29.256,gppd
+142296,Jabana 1,Oil,7.8,"MW, basis not stated",,2005.0,Rwanda Energy Group Limited (REG)  Government of Rwanda,,-1.891,30.066,gppd
+142298,KivuWatt,Gas,26.0,"MW, basis not stated",,2016.0,KivuWatt Limited (ContourGlobal),,-2.068,29.32,gppd
+142299,Mukungwa,Hydro,12.0,"MW, basis not stated",,1982.0,Estab Pub Prod Trans Dist Elec,,-1.582,29.655,gppd
+142300,Mukungwa II,Hydro,2.5,"MW, basis not stated",,2010.0,Rwanda Energy Group Limited (REG)  Government of Rwanda,,-1.582,29.655,gppd
+142301,Ntaruka,Hydro,11.5,"MW, basis not stated",,1959.0,Rwanda Energy Group Limited (REG)  Government of Rwanda,,-1.477,29.75,gppd
+142302,Nyabarongo I,Hydro,28.0,"MW, basis not stated",,2014.0,Rwanda Energy Group Limited (REG)  Government of Rwanda,,-1.989,29.633,gppd
+142303,Rusizi I,Hydro,29.8,"MW, basis not stated",,1958.0,Rwanda Energy Group Limited (REG)  Government of Rwanda,,-2.509,28.875,gppd
+142304,Rusizi II,Hydro,43.8,"MW, basis not stated",,1989.0,Rwanda Energy Group Limited (REG)  Government of Rwanda,,-2.633,28.903,gppd
+181941,BYIMANA meteological center,Data center,,,,,,,-2.144181,29.743641,osm_dc

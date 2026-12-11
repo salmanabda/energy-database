@@ -1,0 +1,41 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11953,Minbu I,Solar PV,50.0,"MW, basis not stated",,,,,20.2,94.8,gppd
+33334,Minbu Solar Power Plant,Solar PV,170.0,"MW, basis not stated",,,,,20.053601,94.679579,osm
+33338,,Solar PV,8.0,"MW, basis not stated",,,,,19.833212,96.287409,osm
+33340,,Solar PV,7.2,"MW, basis not stated",,,,,19.849234,96.284585,osm
+33342,,Solar PV,7.1,"MW, basis not stated",,,,,19.863282,96.299581,osm
+33356,,Solar PV,23.0,"MW, basis not stated",,,,,22.2749,96.304114,osm
+140466,Ahlone,Gas,154.2,"MW, basis not stated",,,Myanmar Electric Power Enterprise (MEPE),,16.78,96.131,gppd
+140467,Baluchaung BHP (1),Hydro,28.0,"MW, basis not stated",,1992.0,Myanmar Electric Power Enterprise (MEPE),,19.57,97.316,gppd
+140468,Baluchaung BHP (2),Hydro,168.0,"MW, basis not stated",,1974.0,Myanmar Electric Power Enterprise (MEPE),,19.56,97.359,gppd
+140469,Hlawga,Gas,154.2,"MW, basis not stated",,,,,16.98,96.125,gppd
+140470,KengTawn,Hydro,54.0,"MW, basis not stated",,2008.0,,,20.91,97.975,gppd
+140471,Khabaung,Hydro,30.0,"MW, basis not stated",,2008.0,,,19.16,96.717,gppd
+140472,Kinda,Hydro,56.0,"MW, basis not stated",,1985.0,,,21.81,95.589,gppd
+140473,Kun,Hydro,60.0,"MW, basis not stated",,2011.0,,,18.42,96.364,gppd
+140474,Kyaukse,Gas,102.0,"MW, basis not stated",,2014.0,Myanmar Electric Power Enterprise,APR Energy,21.6,86.213,gppd
+140475,Kyee ON Kyee Wa,Hydro,74.0,"MW, basis not stated",,2012.0,,,18.9,96.221,gppd
+140476,Kyunchaung,Gas,54.3,"MW, basis not stated",,1974.0,,,21.03,94.418,gppd
+140477,Malamyine,Coal,45.0,"MW, basis not stated",,2017.0,Pacific Link Cement,,16.5,97.662,gppd
+140478,Mann,Gas,36.9,"MW, basis not stated",,1978.0,,,21.19,94.803,gppd
+140479,Mawlamyaing,Gas,12.0,"MW, basis not stated",,1980.0,,,16.47,97.654,gppd
+140480,Mone,Hydro,75.0,"MW, basis not stated",,2004.0,,,20.48,94.255,gppd
+140481,Myanaung,Gas,34.7,"MW, basis not stated",,,,,18.31,95.297,gppd
+140482,Ngam Tae,Gas,230.0,"MW, basis not stated",,2017.0,Myanmar Lighting,,16.46,97.655,gppd
+140483,Paunglaung,Hydro,280.0,"MW, basis not stated",,2005.0,,,19.78,96.333,gppd
+140484,Phyu Creek,Hydro,65.0,"MW, basis not stated",,2017.0,,,18.51,96.354,gppd
+140485,Sedawgyi,Hydro,25.0,"MW, basis not stated",,1989.0,,,22.35,96.323,gppd
+140486,Shwedaung,Gas,55.35,"MW, basis not stated",,1984.0,,,18.73,95.229,gppd
+140487,Shwegyin,Hydro,75.2,"MW, basis not stated",,2011.0,,,19.68,96.291,gppd
+140488,Shweli (1),Hydro,600.0,"MW, basis not stated",,2008.0,,,23.7,97.507,gppd
+140489,Tarpein-1,Hydro,240.0,"MW, basis not stated",,2011.0,,,24.42,97.525,gppd
+140490,Thakayta,Gas,92.0,"MW, basis not stated",,1990.0,,,16.81,96.226,gppd
+140491,Thaphanseik,Hydro,30.0,"MW, basis not stated",,2002.0,,,23.31,95.358,gppd
+140492,Thaton,Gas,50.95,"MW, basis not stated",,,,,16.96,97.408,gppd
+140493,Tigyit,Coal,120.0,"MW, basis not stated",,2005.0,,,20.43,96.702,gppd
+140494,Yeywa,Hydro,790.0,"MW, basis not stated",,2010.0,,,21.67,96.473,gppd
+140495,Ye‰Ûªnew,Hydro,25.0,"MW, basis not stated",,2007.0,,,19.07,95.442,gppd
+140496,Ywama,Gas,70.3,"MW, basis not stated",,,,,16.9,96.089,gppd
+140497,Zaungtu,Hydro,20.0,"MW, basis not stated",,2000.0,,,18.42,96.387,gppd
+140498,Zawgyi (1),Hydro,18.0,"MW, basis not stated",,1995.0,,,21.57,96.873,gppd
+140499,Zawgyi (2),Hydro,12.0,"MW, basis not stated",,1998.0,,,21.4,86.897,gppd

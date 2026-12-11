@@ -1,0 +1,21 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+10354,Gomoa Onyaadze,Solar PV,20.0,"MW, basis not stated",,2016.0,,Meinergy,5.343943,-0.703653,"gppd, osm"
+24540,BXC Oyandze,Solar PV,20.0,"MW, basis not stated",,,,Beijing Xiaocheng Company,5.3711,-0.693246,osm
+24541,University of Ghana,Solar PV,2.0,"MW, basis not stated",,,,,5.633435,-0.181407,osm
+24546,Premium Foods - Kwaso,Solar PV,2.0,"MW, basis not stated",,,,,6.61469,-1.459885,osm
+24548,Bui Solar Farm,Solar PV,50.0,"MW, basis not stated",,2024.0,,,8.258385,-2.24709,osm
+24549,Bui Floating Solar Farm,Solar PV,5.0,MWdc,,,,,8.265479,-2.25329,osm
+24551,Yendi Solar,Solar PV,50.0,"MW, basis not stated",,2025.0,,Bui Power Authority,9.474228,-0.050166,osm
+24566,Nadowli-Kaleo District solar project,Solar PV,5.8,"MW, basis not stated",,,,,10.172746,-2.533618,osm
+24567,Kaleo Solar Farm - Phase II,Solar PV,15.0,"MW, basis not stated",,,,,10.166587,-2.535359,osm
+24568,Kaleo Solar Farm - Phase I,Solar PV,15.0,"MW, basis not stated",,,,,10.180031,-2.534204,osm
+24569,,Solar PV,6.5,"MW, basis not stated",,,,,10.66524,-2.900278,osm
+24570,Navrongo,Solar PV,2.5,"MW, basis not stated",,2013.0,,,10.923343,-1.055516,osm
+24571,Gbane Shanxi Mine,Solar PV,4.0,"MW, basis not stated",,,,,10.68247,-0.681447,osm
+138229,Aksombo,Hydro,1038.0,"MW, basis not stated",,1961.0,,,6.2998,0.0594,gppd
+138230,Bui,Hydro,400.0,"MW, basis not stated",,2013.0,,,8.1822,-2.1661,gppd
+138231,Kpong,Hydro,160.0,"MW, basis not stated",,1982.0,,,6.1201,0.1255,gppd
+138232,Takoradi 1,Gas,330.0,"MW, basis not stated",,,,,4.8833,-1.75,gppd
+138233,Tema,Gas,160.0,"MW, basis not stated",,2008.0,,,5.67,-0.02,gppd
+181478,National Data Centre,Data center,,,,,,Government of Ghana,5.551976,-0.195969,osm_dc
+184239,MTN Ghana Tetteh Quarshie Switch Center,Data center,,,,,,,5.625825,-0.181396,osm_dc

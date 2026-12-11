@@ -1,0 +1,1334 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+6786,13th Side Road Solar Power Plant,Solar PV,9.5,"MW, basis not stated",,,Skypower Ltd / Sunedison,Skypower,42.853325,-80.35975,"gppd, osm"
+6787,Adelaide 1,Solar PV,10.0,"MW, basis not stated",,,Met Fiera Solar Adelaide 1 LP,Met Axium Solar Adelaide 1 Limited Partnership,42.965162,-81.672191,"gppd, osm"
+6788,Alderville First Nation Solar Facility,Solar PV,5.0,"MW, basis not stated",,,Alderville Solar LP,Alderville First Nation,44.192398,-78.095339,"gppd, osm"
+6789,Alfred Solar Energy Project,Solar PV,10.0,"MW, basis not stated",,,2225228 Ontario Inc,SunE Alfred LP (SunEdison) formerly 2225049 Ontario Inc.,45.537747,-74.888539,"gppd, osm"
+6790,Amherstburg II,Solar PV,15.0,"MW, basis not stated",,,Ge Energy Financial (90%) / Fiera Axium Infrastructure (10%),Enbridge,42.115099,-83.065806,"gppd, osm"
+6791,Amherstburg Solar Park,Solar PV,20.0,"MW, basis not stated",,,Capstone Infrastructure Corp,Capstone,42.164993,-83.08523,"gppd, osm"
+6792,Amherstburg Solar,Solar PV,20.0,"MW, basis not stated",,,Enbridge,Capstone Infrastructure,42.145538,-83.077744,"gppd, osm"
+6793,Aria Solar,Solar PV,9.0,"MW, basis not stated",,,Concord Aria Partnership,Canadian Solar,44.624552,-79.84501,"gppd, osm"
+6794,Arnprior Solar Project,Solar PV,23.4,"MW, basis not stated",,,EDF Energies Nouvelles,EDF Renewables,45.410175,-76.270723,"gppd, osm"
+6795,Balsam Lake Solar Farm,Solar PV,3.0,"MW, basis not stated",,,Balsam Lake LP,Balsam Lake Green Energy,44.649704,-78.758186,"gppd, osm"
+6796,Bassano,Solar PV,2.0,"MW, basis not stated",,,,,50.7807,-112.46,gppd
+6797,Beamlight Solar Project,Solar PV,10.0,"MW, basis not stated",,,Beamlight LP,Concorde,44.257444,-79.288861,"gppd, osm"
+6798,Belleville TS Demorestville Solar Energy Project,Solar PV,10.0,"MW, basis not stated",,,Sune Demorestville LP,2225051 Ontario Inc. (also Axio Power and SunEdison),44.065876,-77.258692,"gppd, osm"
+6799,Abw Solar Belmont,Solar PV,20.0,"MW, basis not stated",,,Ge Energy Financial (90%) / Fiera Axium Infrastructure (10%),First Solar,42.89096,-81.111889,"gppd, osm"
+6800,Black Bay 2,Solar PV,1.0,"MW, basis not stated",,,2397995 Ontario Inc,,48.943272,-88.314514,"gppd, osm"
+6801,Little Creek Solar Project,Solar PV,10.0,"MW, basis not stated",,,Bluearth Renewables Inc,Canadian Solar,44.20694,-76.924908,"gppd, osm"
+6802,Breen 2,Solar PV,10.0,"MW, basis not stated",,,Met Fiera Solar Breen 2 LP,Recurrent Energy,42.987015,-80.958619,"gppd, osm"
+6803,Brockville 1 Solar Facility,Solar PV,10.0,"MW, basis not stated",,,TransCanada Energy Ltd,Axium Infinity Solar,44.634036,-75.699036,"gppd, osm"
+6804,Brockville 2 Solar Facility,Solar PV,9.0,"MW, basis not stated",,,TransCanada Energy Ltd,Axium Infinity Solar,44.631535,-75.804371,"gppd, osm"
+6805,Brockville Solar Farm,Solar PV,10.0,"MW, basis not stated",,,Brockville Solar Inc,EffiSolar,44.597959,-75.737202,"gppd, osm"
+6806,Brooks Solar 1,Solar PV,15.0,"MW, basis not stated",,2017.0,,Elemental Energy,50.576471,-111.868227,"gppd, osm"
+6807,Burritts Rapids Solar Farm,Solar PV,7.0,"MW, basis not stated",,,TransCanada Energy Ltd,Canadian Solar,44.980676,-75.822425,"gppd, osm"
+6808,CityLights Solar Farm,Solar PV,10.0,"MW, basis not stated",,,Axium City Light LP,Renewable Energy Trust Capital Inc.,45.159171,-75.22671,"gppd, osm"
+6809,Cornwall Solar,Solar PV,10.0,"MW, basis not stated",,2014.0,Cornwall Solar Inc,Algonquin Power,45.104921,-74.693367,"gppd, osm"
+6810,Dave Rampel Solar Farm,Solar PV,10.0,"MW, basis not stated",,2015.0,Rainy River First Nations Solar 3 LP,Rainy River First Nations,48.716595,-94.2564,"gppd, osm"
+6811,David Brown Solar Park,Solar PV,10.0,"MW, basis not stated",,,Saturn Solar 2 LP,Saturn Power Inc.,45.006141,-75.00347,"gppd, osm"
+6812,DiscoveryLight,Solar PV,10.0,"MW, basis not stated",,,Axium Discovery Light LP,DiscoveryLightLP (aka Canadian Solar Solutions Inc.),44.439994,-79.06917,"gppd, osm"
+6813,EarthLight Solar Farm,Solar PV,10.0,"MW, basis not stated",,,Concord Earthlight Partnership,EarthLight LP (Canadian Solar),44.284467,-79.283336,"gppd, osm"
+6814,Effisolar Beckwith,Solar PV,10.0,"MW, basis not stated",,,Beckwith Solar Inc,,45.0564,-76.0795,gppd
+6815,Elmsley East / West,Solar PV,24.0,"MW, basis not stated",,,EDF Energies Nouvelles,,44.8406,-76.0866,gppd
+6816,Enbridge Tilbury,Solar PV,5.0,"MW, basis not stated",,,Enbridge Inc,Enbridge Income Fund,42.274266,-82.426245,"gppd, osm"
+6817,Erie Ridge Solar Field,Solar PV,10.0,"MW, basis not stated",,,Sunedison / Skypower Ltd,,42.444119,-81.84788,"gppd, osm"
+6818,First Light 1,Solar PV,9.1,"MW, basis not stated",,,Sunedison / Skypower Ltd,SunEdison / Sky Power,44.289929,-76.925212,"gppd, osm"
+6819,First Light 2,Solar PV,10.4,"MW, basis not stated",,,Sunedison / Skypower Ltd,SunEdison / Sky Power,44.298112,-76.943001,"gppd, osm"
+6820,Fort William,Solar PV,10.9,"MW, basis not stated",,,Not Reported,SkyPower,48.361716,-89.254123,"gppd, osm"
+6821,FotoLight Solar Farm,Solar PV,10.0,"MW, basis not stated",,,Axium Foto Light LP,Renewable Energy Trust Capital Inc.,44.024037,-77.091702,"gppd, osm"
+6822,Glenarm Solar Farm,Solar PV,10.0,"MW, basis not stated",,,Csi Glenarm LP,DIF Infrastructure,44.467535,-78.966423,"gppd, osm"
+6823,GoldLight Solar Project,Solar PV,10.0,"MW, basis not stated",,,Goldlight LP,GoldLight LP (Canadian Solar),44.290019,-79.296636,"gppd, osm"
+6824,GoodLight Solar Project,Solar PV,10.0,"MW, basis not stated",,,Goodlight LP,BluEarth Renewables,44.511342,-78.989079,"gppd, osm"
+6825,Grand Renewable Solar,Solar PV,100.0,"MW, basis not stated",,,Grand Renewable Solar LP,Samsung Renewable Energy;Six Nations of the Grand River,42.891094,-79.811848,"gppd, osm"
+6826,Green Acres Solar Farm,Solar PV,2.0,"MW, basis not stated",,,Private,Hutterite Colony,50.906035,-112.708966,"gppd, osm"
+6827,Hybridyne Solar Project,Solar PV,2.0,"MW, basis not stated",,,Potentia Solar 14 LP,Hybridyne Power Generation Site A Inc.,43.929309,-78.546329,"gppd, osm"
+6828,Illumination,Solar PV,10.0,"MW, basis not stated",,,Illumination LP,Illumination LP (Canadian Solar),44.059637,-78.864127,"gppd, osm"
+6829,Ingersoll 1,Solar PV,9.5,"MW, basis not stated",,,Fiera Solar Ingersoll 1 LP,Recurrent Energy,43.086883,-80.845777,"gppd, osm"
+6830,Kap Solar Project,Solar PV,6.0,"MW, basis not stated",,,New Ospvf 7 LP,Ontario Solar PV Fields,49.374874,-82.392896,"gppd, osm"
+6831,SunMine,Solar PV,1.05,"MW, basis not stated",,,City of Kimberley,Teck Resources Limited,49.668904,-115.948068,"gppd, osm"
+6832,Kingston Gardiner Hwy2 North,Solar PV,10.0,"MW, basis not stated",,,Sune Westbrook LP,,44.2966,-76.633,gppd
+6833,Kingston Gardiner Hwy2 South,Solar PV,10.0,"MW, basis not stated",,,Sune Hwy 2 S LP,,44.2712,-76.6719,gppd
+6834,Kingston Gardiner TS Odessa Solar Project,Solar PV,10.0,"MW, basis not stated",,,Sune Odessa LP,Axio Power and SunEdison,44.269066,-76.770597,"gppd, osm"
+6835,Kingston Gardiner TS Unity Road Solar Project,Solar PV,10.0,"MW, basis not stated",,,Sune Unity LP,SunEdison,44.322619,-76.564524,"gppd, osm"
+6836,Lily Lake,Solar PV,10.0,"MW, basis not stated",,,Peterborough Utilities Inc,Peterborough Utilities Inc.,44.314567,-78.397227,"gppd, osm"
+6837,Liskeard 1,Solar PV,10.0,"MW, basis not stated",,,TransCanada Energy Ltd,,47.5126,-79.708,gppd
+6838,Liskeard 3,Solar PV,10.0,"MW, basis not stated",,,TransCanada Energy Ltd,,47.49,-79.7115,gppd
+6839,Liskeard 4,Solar PV,10.0,"MW, basis not stated",,,TransCanada Energy Ltd,,47.5049,-79.7115,gppd
+6840,Longueuil TS Malbouef,Solar PV,10.0,"MW, basis not stated",,,Sune Alfred LP,,45.570701,-74.819127,"gppd, osm"
+6841,Loyalist Solar,Solar PV,54.0,"MW, basis not stated",,,,BluEarth Renewables,44.338613,-76.976051,"gppd, osm"
+6842,LunarLight Solar Farm,Solar PV,10.0,"MW, basis not stated",,,Lunarlight LP,Renewable Energy Trust Capital Inc.,44.319242,-77.431675,"gppd, osm"
+6843,Mattawiskwia Solar Project,Solar PV,10.0,"MW, basis not stated",,,New Ospvf 10 LP,Ontario Solar PV Fields,49.678494,-83.686525,"gppd, osm"
+6844,Midhurst 2,Solar PV,3.5,"MW, basis not stated",,,Met Fiera Solar Midhurst 2 LP,,44.5392,-79.765,gppd
+6845,Midhurst 3,Solar PV,3.5,"MW, basis not stated",,,Met Fiera Solar Midhurst 3 LP,Recurrent Energy,44.474689,-79.570764,"gppd, osm"
+6846,Midhurst 4,Solar PV,6.5,"MW, basis not stated",,,Met Fiera Solar Midhurst 4 LP,Recurrent Energy,44.472155,-79.559923,"gppd, osm"
+6847,Midhurst 6,Solar PV,8.5,"MW, basis not stated",,,Met Fiera Solar Midhurst 6 LP,,44.4762,-79.7194,gppd
+6848,Midhurst 2,Solar PV,3.5,"MW, basis not stated",,,,Recurrent Energy,44.539147,-79.762902,"gppd, osm"
+6849,Mighty Solar Project,Solar PV,10.0,"MW, basis not stated",,,Concord Mightysolar Partnership,Concord Green Energy,45.124821,-75.256708,"gppd, osm"
+6850,Mississippi Mills Solar Park,Solar PV,10.0,"MW, basis not stated",,,TransCanada Energy Ltd,Canadian Solar,45.302048,-76.244012,"gppd, osm"
+6851,Morley Solar Farm,Solar PV,10.0,"MW, basis not stated",,2015.0,Rainy River First Nations Solar 1 LP,Rainy River First Nations,48.704611,-94.245445,"gppd, osm"
+6852,Nanticoke Solar Farm,Solar PV,44.0,"MW, basis not stated",,,,Ontario Power Generation;Six Nations of the Grand River Development Corporation;Mississaugas of the Credit First Nation,42.807638,-80.035585,"gppd, osm"
+6853,Napanee TS Taylor Kidd,Solar PV,10.0,"MW, basis not stated",,,Sune Taylor Kidd LP,,44.2175,-76.7082,gppd
+6854,Norfolk-Bloomsburg TS Solar Project,Solar PV,10.0,"MW, basis not stated",,,Sune Norfolk Bloomsburg LP,2225050 Ontario Inc. (c/o Axio Power),42.874958,-80.296648,"gppd, osm"
+6855,Burk's Falls West Solar Project,Solar PV,10.0,"MW, basis not stated",,,Northland Power Solar Burks Falls West LP,Northland Power,45.609812,-79.422092,"gppd, osm"
+6856,Northland Power Solar Abitibi,Solar PV,10.0,"MW, basis not stated",,,Northland Power Solar Abitibi LP,,49.1444,-80.9717,gppd
+6857,Belleville North Generating Station,Solar PV,10.0,"MW, basis not stated",,2013.0,Northland Power Solar Belleville North LP,Northland Power,44.062408,-77.336014,"gppd, osm"
+6858,Belleville South Generating Station,Solar PV,10.0,"MW, basis not stated",,2013.0,Northland Power Solar Belleville South LP,Northland Power,44.062975,-77.315313,"gppd, osm"
+6859,Burk's Falls East Solar Project,Solar PV,10.0,"MW, basis not stated",,2013.0,Northland Power Solar Burks Falls East LP,Northland Power,45.610078,-79.355735,"gppd, osm"
+6860,Crosby Generating Station,Solar PV,10.0,"MW, basis not stated",,2013.0,Northland Power Solar Crosby LP,Northland Power,44.66908,-76.308015,"gppd, osm"
+6861,Northland Power Solar Empire,Solar PV,10.0,"MW, basis not stated",,,Northland Power Solar Empire LP,,49.1258,-80.9915,gppd
+6862,Glendale Solar Project,Solar PV,10.0,"MW, basis not stated",,,Northland Power Solar Glendale LP,Northland Power Inc.,45.100165,-74.717456,"gppd, osm"
+6863,Northland Power Long Lakes Solar Project,Solar PV,10.0,"MW, basis not stated",,,Northland Power Solar Long Lake LP,Northland Power Solar Long Lakes Inc. operating as Northland Power Solar Long Lake L.P.,49.141852,-81.284648,"gppd, osm"
+6864,Northland Power Solar Martin's Meadows,Solar PV,10.0,"MW, basis not stated",,,Northland Power Solar Martin's Meadows LP,,49.1433,-80.9888,gppd
+6865,McCann Solar Project,Solar PV,10.0,"MW, basis not stated",,,Northland Power Solar Mccann LP,Northland Power Inc.,44.684623,-76.273734,"gppd, osm"
+6866,North Burgess Generating Station,Solar PV,10.0,"MW, basis not stated",,,Northland Power Solar North Burgess LP,Northland Power,44.817857,-76.307269,"gppd, osm"
+6867,Rideau Lakes Generating Station,Solar PV,10.0,"MW, basis not stated",,2013.0,Northland Power Solar Rideau Lakes LP,Northland Power,44.665984,-76.277632,"gppd, osm"
+6868,Orillia 3,Solar PV,6.5,"MW, basis not stated",,,Met Fiera Solar Orillia 1 LP,Recurrent Energy,44.584638,-79.492869,"gppd, osm"
+6869,Orillia 2,Solar PV,10.0,"MW, basis not stated",,,Met Fiera Solar Orillia 2 LP,Recurrent Energy,44.579626,-79.499843,"gppd, osm"
+6870,Orillia 3 Solar,Solar PV,6.5,"MW, basis not stated",,,Fiera Solar Orillia 3 LP,Orillia 3 ULC,44.569193,-79.483156,"gppd, osm"
+6871,Penn Energy - Brantgate Solar Project,Solar PV,8.0,"MW, basis not stated",,,Brantgate Solar Farm Partnership,Penn Energy Renewables Ltd.,43.048482,-80.388149,"gppd, osm"
+6872,Edwardsburgh Morrisburg Solar Project,Solar PV,10.0,"MW, basis not stated",,,Edwardsburgh Solar Farm Partnership,"Penn Energy Renewables, Ltd",44.72646,-75.493393,"gppd, osm"
+6873,Hamilton (Port Hope 4) Solar Facility,Solar PV,10.0,"MW, basis not stated",,,Hamilton Solar Farm Partnership,Penn Energy,44.023488,-78.122511,"gppd, osm"
+6874,Penn Energy - Ridgefield Solar Project,Solar PV,8.0,"MW, basis not stated",,,Ridgefield Solar Farm Partnership,Ridgefield Solar Farm Partnership,44.442419,-78.689034,"gppd, osm"
+6875,Roseplain Solar Farm,Solar PV,6.5,"MW, basis not stated",,,Roseplain Solar Farm Partnership,Roseplain General Partner 1 Inc. Roseplain General Partner 2 Inc. operating as Roseplain Solar Farm Partnership (Penn Energy),44.061328,-79.186078,"gppd, osm"
+6876,South Glengarry Solar Project,Solar PV,10.0,"MW, basis not stated",,,South Glengarry Solar Farm Partnership,Penn Energy,45.107954,-74.685032,"gppd, osm"
+6877,Penn Energy - Van Dorp Solar Projects,Solar PV,10.0,"MW, basis not stated",,,Port Hope Solar Farm Partnership,Port Hope Solar Farm Partnership,43.947803,-78.391756,"gppd, osm"
+6878,Lindsay Solar Farm,Solar PV,10.0,"MW, basis not stated",,,Lindsay Solar LP,"Perpetual Energy Systems, LLC",44.432836,-78.69812,"gppd, osm"
+6879,Oro-Medonte Solar Farm,Solar PV,11.5,"MW, basis not stated",,,Oro-Medonte Solar Farm Inc,BlackRock,44.502954,-79.612353,"gppd, osm"
+6880,Ramore Solar Project,Solar PV,8.0,"MW, basis not stated",,,New Ospvf 11 LP,Ontario Solar PV Fields,48.441569,-80.325681,"gppd, osm"
+6881,RayLight Solar Park,Solar PV,10.0,"MW, basis not stated",,,Concord Raylight Partnership,RayLight LP (aka Canadian Solar),44.694489,-79.845865,"gppd, osm"
+6882,Ruby Farms,Solar PV,2.0,"MW, basis not stated",,,Vine Fresh Produce Limited,Vine Fresh Produce Limited,42.953816,-81.669289,"gppd, osm"
+6883,Ryerse,Solar PV,9.1,"MW, basis not stated",,,Skypower Ltd / Sunedison,SkyPower,42.78388,-80.265963,"gppd, osm"
+6884,SSM 1 (Carpin Rd.),Solar PV,12.0,"MW, basis not stated",,,Starwood Energy,,46.5236,-84.4456,gppd
+6885,SSM 1 (Leigh's Bay Rd.),Solar PV,12.0,"MW, basis not stated",,,Starwood Energy,,46.5171,-84.4261,gppd
+6886,Starwood Solar Sault Ste. Marie 2/3,Solar PV,45.0,"MW, basis not stated",,,Starwood Energy,KKR Global Infrastructure,46.545839,-84.282589,"gppd, osm"
+6887,Sarnia Solar Energy Project,Solar PV,80.0,"MW, basis not stated",,,Enbridge,First Solar,42.94502,-82.328886,"gppd, osm"
+6889,Silvercreek Solar Park,Solar PV,10.0,"MW, basis not stated",,,Silvercreek Nominee Inc,Silvercreek Solar Park,42.696779,-80.975271,"gppd, osm"
+6890,Simcoe Solar Energy Centre 1,Solar PV,10.0,"MW, basis not stated",,,Terraform Ontario Solar LP,TerraForm Power,44.477505,-78.963036,"gppd, osm"
+6891,Simcoe Solar Energy Centre 3,Solar PV,10.0,"MW, basis not stated",,,Terraform Ontario Solar LP,TerraForm Power,44.418393,-78.889573,"gppd, osm"
+6892,Smiths Falls 1 Solar Facility,Solar PV,6.0,"MW, basis not stated",,,Aurora Smiths Falls 1 LP,Recurrent Energy,44.872496,-76.003406,"gppd, osm"
+6893,Smiths Falls 2 Solar Facility,Solar PV,13.0,"MW, basis not stated",,,Aurora Smiths Falls 2 LP,Recurrent Energy,44.953892,-76.11648,"gppd, osm"
+6894,Smiths Falls 3 Solar Facility,Solar PV,6.5,"MW, basis not stated",,,Aurora Smiths Falls 3 LP,Recurrent Energy,44.930104,-76.119226,"gppd, osm"
+6895,Smiths Falls 4 Solar Facility,Solar PV,10.0,"MW, basis not stated",,,Aurora Smiths Falls 4 LP,Recurrent Energy,44.944155,-76.137875,"gppd, osm"
+6896,Smiths Falls 5 Solar Facility,Solar PV,13.0,"MW, basis not stated",,,Aurora Smiths Falls 5 LP,Recurrent Energy,44.923738,-76.1374,"gppd, osm"
+6897,Smiths Falls 6 Solar Facility,Solar PV,13.0,"MW, basis not stated",,,Aurora Smiths Falls 6 LP,Recurrent Energy,44.858012,-75.985248,"gppd, osm"
+6898,Kingston Solar,Solar PV,100.0,"MW, basis not stated",,,Kingston Solar LP,Samsung Renewable Energy;Six Nations of the Grand River,44.272002,-76.669977,"gppd, osm"
+6899,Solar Concentrating Steam Power Plant,Solar PV,1.0,"MW, basis not stated",,,,,50.0378,-110.7199,gppd
+6900,Solar Spirit 4 Solar Farm,Solar PV,10.0,"MW, basis not stated",,,Sune Solar Spirit LP,2224375 Ontario Inc. (SunEdison),44.233056,-77.357056,"gppd, osm"
+6901,Marsh Hill Solar Farm,Solar PV,10.0,"MW, basis not stated",,,Marsh Hill III LP,2327461 Ontario Inc.,44.150488,-79.04909,"gppd, osm"
+6902,Sunderland Solar Farm,Solar PV,10.0,"MW, basis not stated",,,Sunderland Solar Farm LP,2327049 Ontario Inc. Solray,44.280423,-79.034702,"gppd, osm"
+6903,Southgate Solar,Solar PV,50.0,"MW, basis not stated",,,Southgate Solar LP,Southgate Solar LP (Samsung),44.099148,-80.745949,"gppd, osm"
+6904,SparkleLight Solar Farm,Solar PV,10.0,"MW, basis not stated",,,Sparklelight LP,BluEarth Renewables,44.461402,-79.062475,"gppd, osm"
+6905,Spring Valley ON,Solar PV,9.0,"MW, basis not stated",,,,,44.632,-75.805,gppd
+6906,Moore Solar,Solar PV,20.0,"MW, basis not stated",,,Nextera Energy Inc,NextEra Energy Canadian Operating Services,42.868124,-82.420824,"gppd, osm"
+6907,Sombra Solar Energy Centre,Solar PV,20.0,"MW, basis not stated",,,Nextera Energy Partners LP,NextEra Energy Canadian Operating Services,42.711441,-82.461115,"gppd, osm"
+6908,Saint Isidore Solar,Solar PV,12.0,"MW, basis not stated",,,EDF Energies Nouvelles,EDF Renewables,45.429003,-74.937945,"gppd, osm"
+6909,St. Isidore B,Solar PV,12.0,"MW, basis not stated",,,EDF Energies Nouvelles,,45.3637,-74.9092,gppd
+6910,Stardale Solar Farm,Solar PV,33.2,"MW, basis not stated",,,Innergex Inc,Innergex,45.502409,-74.526736,"gppd, osm"
+6911,Stone Mills,Solar PV,11.0,"MW, basis not stated",,,Dif Infrastructure III,DIF Infrastructure,44.295822,-76.895446,"gppd, osm"
+6912,SunEdison Bruining 1 Solar Project,Solar PV,10.0,"MW, basis not stated",,,Sune South Stormont LP,SunE South Stormont GP Corp. (SunEdison),44.986796,-75.020152,"gppd, osm"
+6913,Newboro 1,Solar PV,10.0,"MW, basis not stated",,2014.0,Sune Ray LP,SunEdison,44.67516,-76.268101,"gppd, osm"
+6914,Newsboro 4,Solar PV,10.0,"MW, basis not stated",,2014.0,Sune Newboro 4 LP,SunEdison,44.651988,-76.355641,"gppd, osm"
+6915,SunE Rutley Solar Farm,Solar PV,10.0,"MW, basis not stated",,,Sune Rutley LP,SunEdison,45.016796,-74.966969,"gppd, osm"
+6916,Sunningdale 1 Solar Energy Project,Solar PV,7.0,"MW, basis not stated",,,Re Sunningdale LP,RE Sunningdale 1 ULC,43.073353,-81.157806,"gppd, osm"
+6917,Sunny Shores Solar Project (Glen Manor),Solar PV,10.0,"MW, basis not stated",,,Sunny Shores LP,Spark Solar,44.054831,-77.155598,"gppd, osm"
+6918,Thunder Bay Airport Solar Farm,Solar PV,8.5,"MW, basis not stated",,2011.0,Skypower / Canadian Solar,SkyPower,48.366778,-89.327098,"gppd, osm"
+6919,Highlight Solar Project,Solar PV,10.0,"MW, basis not stated",,,Concord Val Caron Partnership,CSI GP Val Caron Ltd. (Canadian Solar),46.675696,-80.91965,"gppd, osm"
+6920,Vanzwolf Solar Farm,Solar PV,5.0,"MW, basis not stated",,2015.0,Rainy River First Nations Solar 2 LP,Rainy River First Nations,48.709234,-94.254047,"gppd, osm"
+6921,Wainright Solar Park,Solar PV,10.0,"MW, basis not stated",,,New Ospvf 1 LP,Ontario Solar PV Fields 1LP,49.836696,-92.843235,"gppd, osm"
+6922,Abw Solar Walpole,Solar PV,20.0,"MW, basis not stated",,,Ge Energy Financial (90%) / Fiera Axium Infrastructure (10%),First Solar,42.936757,-80.143137,"gppd, osm"
+6923,Waubaushene 3,Solar PV,10.0,"MW, basis not stated",,,Aurora Waubaushene 3 LP,,44.656515,-79.811637,"gppd, osm"
+6924,Waubaushene 4,Solar PV,8.0,"MW, basis not stated",,,Aurora Waubaushene 4 LP,Recurrent Energy,44.773397,-79.636996,"gppd, osm"
+6925,Waubaushene 5,Solar PV,5.0,"MW, basis not stated",,,Aurora Waubaushene 5 LP,Recurrent Energy,44.768846,-79.604045,"gppd, osm"
+6926,Welland Ridge Road Solar Project,Solar PV,10.0,"MW, basis not stated",,,Sune Welland Ridge LP,SunE Welland Ridge GP Corp. operating as SunE Welland Ridge LP,42.97241,-79.19713,"gppd, osm"
+6927,SunE Rutley Solar Farm,Solar PV,10.0,"MW, basis not stated",,,TransCanada Energy Ltd,SunEdison,45.004953,-74.974346,"gppd, osm"
+6928,Windsor Solar Project,Solar PV,50.0,"MW, basis not stated",,,Windsor Solar LP,Samsung Renewable Energy,42.275934,-82.94139,"gppd, osm"
+37906,Ulkatcho Energy Corporation,Solar PV,3.8,"MW, basis not stated",,,,,52.417283,-125.23686,osm
+37908,Tŝilhqot’in Solar Farm,Solar PV,1.25,"MW, basis not stated",,,,Tŝilhqot'in Nation,51.935947,-122.978475,osm
+39235,Monarch Solar,Solar PV,24.0,"MW, basis not stated",,2022.0,,Concord Monarch Partnership,49.833078,-112.974982,osm
+39236,Coaldale Solar,Solar PV,23.0,"MW, basis not stated",,2022.0,,Concord Coaldale Partnership,49.80771,-112.578387,osm
+39237,Wrentham Solar Project,Solar PV,41.4,"MW, basis not stated",,2023.0,,Solar Krafte,49.519619,-112.034436,osm
+39238,Alberta Solar One,Solar PV,10.5,"MW, basis not stated",,2021.0,,"Enbridge, Morgan Solar Inc",49.840093,-111.570802,osm
+39239,Yellow Lake Solar,Solar PV,19.0,"MW, basis not stated",,2021.0,,BluEarth Renewables,49.651873,-111.511504,osm
+39240,Burdett Solar,Solar PV,20.0,"MW, basis not stated",,2021.0,,BluEarth Renewables,49.818431,-111.545536,osm
+39247,Claresholm Solar 1,Solar PV,58.0,"MW, basis not stated",,2021.0,,Capstone Infrastructure,50.055952,-113.424743,osm
+39248,Claresholm Solar 2,Solar PV,75.0,"MW, basis not stated",,2021.0,,Capstone Infrastructure,50.050228,-113.399663,osm
+39249,Stavely Solar Farm,Solar PV,17.0,"MW, basis not stated",,2023.0,,,50.168676,-113.603093,osm
+39252,Travers Solar,Solar PV,465.0,"MW, basis not stated",,2021.0,Copenhagen Infrastructure Partners,Greengate Power Corporation,50.255496,-112.730814,osm
+39253,Clydesdale Solar,Solar PV,75.0,"MW, basis not stated",,2022.0,,Capital Power,50.289918,-112.410074,osm
+39254,Wheatcrest Solar Project,Solar PV,50.0,"MW, basis not stated",,2023.0,,BluEarth Renewables,50.269996,-112.398599,osm
+39255,Vulcan Solar,Solar PV,22.0,"MW, basis not stated",,2022.0,,,50.364512,-113.227394,osm
+39256,Barlow Solar Park,Solar PV,27.0,"MW, basis not stated",,2023.0,,DP Energy,50.954162,-113.987493,osm
+39257,Deerfoot Solar Park,Solar PV,37.0,"MW, basis not stated",,2023.0,,DP Energy,50.944797,-113.964232,osm
+39260,Sollair Energy Project,Solar PV,75.0,"MW, basis not stated",,,,General Land and Power,51.336334,-113.978561,osm
+39261,East Strathmore Solar Project,Solar PV,20.5,"MW, basis not stated",,2022.0,,Elemental Energy,51.02698,-113.161915,osm
+39263,Michichi Creek Solar Farm,Solar PV,13.0,"MW, basis not stated",,2023.0,,Concord Green Energy,51.443327,-112.666989,osm
+39264,Michichi Solar,Solar PV,25.0,"MW, basis not stated",,2023.0,,Capstone Infrastructure,51.496586,-112.706263,osm
+39265,Drumheller Solar Farm,Solar PV,96.0,"MW, basis not stated",,,,Drumheller Solar Corporation,51.514215,-112.759071,osm
+39266,Prairie Sunlight II Solar,Solar PV,25.0,"MW, basis not stated",,2020.0,,Solar Krafte Utilities,49.993492,-112.045432,osm
+39267,Prairie Sunlight III Solar,Solar PV,22.0,"MW, basis not stated",,2020.0,,Solar Krafte Utilities,50.095221,-112.111607,osm
+39268,Hays Solar,Solar PV,23.0,"MW, basis not stated",,2021.0,,Canadian Solar,50.083153,-111.774857,osm
+39269,Tilley Solar,Solar PV,23.0,"MW, basis not stated",,2025.0,,,50.488381,-111.614442,osm
+39271,Suffield Solar Facility,Solar PV,23.0,"MW, basis not stated",,2020.0,,BluEarth Renewables,50.270144,-111.272422,osm
+39272,Jenner Solar,Solar PV,23.0,"MW, basis not stated",,2021.0,,Canadian Solar,50.750596,-111.123967,osm
+39273,Kneehill Solar,Solar PV,25.0,"MW, basis not stated",,2023.0,,Capstone Infrastructure,51.740033,-113.282363,osm
+39274,Innisfail Solar,Solar PV,22.0,"MW, basis not stated",,2020.0,,Elemental Energy,52.046366,-113.974513,osm
+39277,Chappice Lake Solar-Storage Project,Solar PV,14.0,"MW, basis not stated",,2023.0,,Elemental Energy,50.218874,-110.442674,osm
+39278,Empress Solar,Solar PV,39.0,"MW, basis not stated",,2023.0,,,50.695689,-110.010869,osm
+39279,Highfield Solar Facility,Solar PV,10.0,"MW, basis not stated",,2021.0,,Saturn Power,50.130704,-107.434657,osm
+39283,Daylight Sun,Solar PV,13.5,"MW, basis not stated",,2022.0,,EPCOR,53.468708,-113.611398,osm
+39285,3NE Solar Farm,Solar PV,2.2,"MW, basis not stated",,,,Three Nations Energy,58.765311,-111.103394,osm
+40340,Fisher River,Solar PV,1.0,"MW, basis not stated",,,,Fisher River Cree Nation,51.440532,-97.384781,osm
+41004,CPKCR Solar Farm,Solar PV,1.755,"MW, basis not stated",,,,Canadian Pacific Kansas City Railway,50.997666,-114.006043,osm
+41005,Strathmore Solar Farm,Solar PV,40.5,"MW, basis not stated",,2022.0,,Capital Power,51.029488,-113.366635,osm
+41006,Brooks Solar II Project,Solar PV,28.0,"MW, basis not stated",,2022.0,,Elemental Energy,50.579628,-111.863378,osm
+42574,Windsor Solar Farm,Solar PV,50.0,"MW, basis not stated",,,,Samsung Renewable Energy,42.283967,-82.93226,osm
+42609,West Elgin Solar Farm,Solar PV,1.1,"MW, basis not stated",,,,Intech,42.564104,-81.685057,osm
+42619,Abw Solar Belmont,Solar PV,20.0,"MW, basis not stated",,,,First Solar,42.893793,-81.123634,osm
+42620,Breen 2,Solar PV,10.0,"MW, basis not stated",,,,Recurrent Energy,42.983497,-80.962026,osm
+42623,Sunningdale 1 Solar Energy Project,Solar PV,7.0,"MW, basis not stated",,,,RE Sunningdale 1 ULC,43.071741,-81.154085,osm
+42626,Ingersoll 1,Solar PV,9.5,"MW, basis not stated",,,,Recurrent Energy,43.086765,-80.847986,osm
+42627,Ingersoll 1,Solar PV,9.5,"MW, basis not stated",,,,Recurrent Energy,43.084513,-80.847025,osm
+42628,Ingersoll 1,Solar PV,9.5,"MW, basis not stated",,,,Recurrent Energy,43.090274,-80.84672,osm
+42629,Ingersoll 1,Solar PV,9.5,"MW, basis not stated",,,,Recurrent Energy,43.087238,-80.843074,osm
+42630,Ingersoll 1,Solar PV,9.5,"MW, basis not stated",,,,Recurrent Energy,43.088882,-80.84419,osm
+42631,Ingersoll 1,Solar PV,9.5,"MW, basis not stated",,,,Recurrent Energy,43.089718,-80.841888,osm
+43633,13th Side Road Solar Power Plant,Solar PV,9.5,"MW, basis not stated",,,,Skypower,42.858788,-80.361333,osm
+43648,Welland Ridge Road Solar Project,Solar PV,10.0,"MW, basis not stated",,,,SunE Welland Ridge GP Corp. operating as SunE Welland Ridge LP,42.970935,-79.191964,osm
+45787,Starwood Solar Sault Ste. Marie,Solar PV,35.0,"MW, basis not stated",,,,EDF Renewables,46.517608,-84.426254,osm
+45788,Starwood Solar Sault Ste. Marie 2/3,Solar PV,45.0,"MW, basis not stated",,,,KKR Global Infrastructure,46.54237,-84.27823,osm
+45789,Starwood Solar Sault Ste. Marie 2/3,Solar PV,45.0,"MW, basis not stated",,,,KKR Global Infrastructure,46.540733,-84.278293,osm
+45790,Starwood Solar Sault Ste. Marie 2/3,Solar PV,45.0,"MW, basis not stated",,,,KKR Global Infrastructure,46.550216,-84.284545,osm
+45791,Starwood Solar Sault Ste. Marie 2/3,Solar PV,45.0,"MW, basis not stated",,,,KKR Global Infrastructure,46.547466,-84.275737,osm
+45792,Starwood Solar Sault Ste. Marie 2/3,Solar PV,45.0,"MW, basis not stated",,,,KKR Global Infrastructure,46.54224,-84.28247,osm
+45794,Starwood Solar Sault Ste. Marie 2/3,Solar PV,45.0,"MW, basis not stated",,,,KKR Global Infrastructure,46.540848,-84.272531,osm
+45816,Mattawiskwia Solar Project,Solar PV,10.0,"MW, basis not stated",,,,Ontario Solar PV Fields,49.681458,-83.69661,osm
+45828,Midhurst 6,Solar PV,3.5,"MW, basis not stated",,,,Recurrent Energy,44.476209,-79.721386,osm
+45836,EarthLight Solar Farm,Solar PV,10.0,"MW, basis not stated",,,,EarthLight LP (Canadian Solar),44.281102,-79.288206,osm
+45837,EarthLight Solar Farm,Solar PV,10.0,"MW, basis not stated",,,,EarthLight LP (Canadian Solar),44.27668,-79.286252,osm
+45852,GoodLight Solar Project,Solar PV,10.0,"MW, basis not stated",,,,BluEarth Renewables,44.510379,-78.995953,osm
+45861,Hamilton (Port Hope 4) Solar Facility,Solar PV,10.0,"MW, basis not stated",,,,Penn Energy,44.016869,-78.119268,osm
+45889,Solar Spirit 4 Solar Farm,Solar PV,10.0,"MW, basis not stated",,,,2224375 Ontario Inc. (SunEdison),44.234608,-77.363492,osm
+45890,Solar Spirit 4 Solar Farm,Solar PV,10.0,"MW, basis not stated",,,,2224375 Ontario Inc. (SunEdison),44.238575,-77.361606,osm
+45891,Solar Spirit 4 Solar Farm,Solar PV,10.0,"MW, basis not stated",,,,2224375 Ontario Inc. (SunEdison),44.239606,-77.366484,osm
+45902,Sunny Shores Solar Project (Glen Manor),Solar PV,10.0,"MW, basis not stated",,,,Spark Solar,44.057294,-77.163232,osm
+45941,Elmsley Solar West,Solar PV,12.0,"MW, basis not stated",,,,EDF Renewables,44.840236,-76.086064,osm
+45942,Elmsley Solar East,Solar PV,12.0,"MW, basis not stated",,,,EDF Renewables,44.848308,-76.070118,osm
+45983,Beckwith Solar,Solar PV,12.7,"MW, basis not stated",,,,"EffiSolar Energy, Engie Energy Services International and Mitsui. Engie Energy Services International",45.166456,-76.142459,osm
+45989,Parkway Solar,Solar PV,12.7,"MW, basis not stated",,,,GS One-Parkway Solar Farm LP,45.304403,-75.465164,osm
+45998,Barlow Solar,Solar PV,10.0,"MW, basis not stated",,,,EDF Renewables,45.046329,-74.814023,osm
+46002,St. Isidore,Solar PV,24.0,"MW, basis not stated",,,,EDF Renewables,45.363575,-74.909168,osm
+46020,Ramore Solar Project,Solar PV,8.0,"MW, basis not stated",,,,Ontario Solar PV Fields,48.44025,-80.329864,osm
+46464,Centrale Robert-A.-Boyd,Solar PV,1.5,"MW, basis not stated",,,,Hydro-Québec,45.62047,-73.378732,osm
+46639,Berwick Solar Garden,Solar PV,4.8,"MW, basis not stated",,,,Alternative Resource Energy Authority,45.057303,-64.727648,osm
+46649,Amherst Solar Garden,Solar PV,2.0,"MW, basis not stated",,,,Nova Scotia Power,45.813839,-64.224023,osm
+46650,Shediac Smart Energy Community Project,Solar PV,1.63,"MW, basis not stated",,,,NB Power,46.204377,-64.53459,osm
+46653,Summerside Sunbank,Solar PV,21.6,"MW, basis not stated",,,,City of Summerside,46.401144,-63.815981,osm
+46654,Summerside Sunbank,Solar PV,21.0,"MW, basis not stated",,,,City of Summerside,46.40078,-63.801949,osm
+46655,Slemon Park Microgrid,Solar PV,10.0,"MW, basis not stated",,,,,46.448524,-63.810387,osm
+47611,Solar Sault Ste. Marie,Solar PV,23.0,"MW, basis not stated",,,,First Solar,46.52384,-84.446177,osm
+47613,Cochrane Solar Farm,Solar PV,30.0,"MW, basis not stated",,,,Northland Power,49.134093,-80.981386,osm
+47627,Sandhurst Shores Solar Farm,Solar PV,10.0,"MW, basis not stated",,,,SunEdison,44.13208,-76.894664,osm
+47643,Liskeard Solar Projects,Solar PV,30.0,"MW, basis not stated",,,,TransCanada Energy Ltd.,47.501358,-79.711558,osm
+47663,Centrale solaire Gabrielle-Bodis,Solar PV,8.0,"MW, basis not stated",,2021.0,,Hydro-Québec,45.414474,-73.436555,osm
+47681,Mahone Bay Solar Plant,Solar PV,6.0,"MW, basis not stated",,,,Town of Mahone Bay,44.441058,-64.367706,osm
+127936,Sa/See Energy,Solar PV,1.9,"MW, basis not stated",,,,Copper Niisuu LP and White River First Nation,62.383165,-140.888247,osm
+131604,Aberfeldie,Hydro,24.0,"MW, basis not stated",,,BC Hydro,,49.4933,-115.3624,gppd
+131605,Abitibi Canyon,Hydro,349.0,"MW, basis not stated",,,,,49.8822,-81.567,gppd
+131606,Abénaquis,Hydro,2.1,"MW, basis not stated",,,Ville de Sherbrooke /Hydro Sherbrooke,,45.4052,-71.8932,gppd
+131607,Adam-Cunningham,Hydro,7.0,"MW, basis not stated",,,Hydro Saguenay,,48.6581,-71.1708,gppd
+131608,Adelaide,Wind,59.9,"MW, basis not stated",,,Kerwood Wind  LP,,42.9877,-81.7068,gppd
+131609,Adelaide (Suncor),Wind,40.0,"MW, basis not stated",,,Suncor Adelaide Wind LP,,43.0184,-81.7392,gppd
+131610,Aeolus,Wind,3.0,"MW, basis not stated",,,PEI Energy Corp,,47.0368,-64.0051,gppd
+131611,Aguasabon,Hydro,45.0,"MW, basis not stated",,,,,48.7867,-87.161,gppd
+131612,Aishihik,Hydro,37.0,"MW, basis not stated",,,,,61.0351,-137.0509,gppd
+131613,Akolkolex,Hydro,10.0,"MW, basis not stated",,,TransAlta (100%),,50.8227,-118.0295,gppd
+131614,AlPac Boyle,"Other (biomass, waste, geothermal, ...)",125.0,"MW, basis not stated",,,APF Athabasca,,54.921,-112.8622,gppd
+131615,Alexander,Hydro,69.0,"MW, basis not stated",,,,,49.1355,-88.358,gppd
+131616,Algoma Cogeneration,Gas,63.0,"MW, basis not stated",,2009.0,Essar Steel Algoma,,49.5244,-84.3712,gppd
+131617,Almonte,Hydro,5.0,"MW, basis not stated",,,,,45.2258,-76.1981,gppd
+131618,Amherst Community Wind Farm,Wind,6.0,"MW, basis not stated",,,Natural Forces,,45.83,-64.144,gppd
+131619,Amherst I,Wind,31.5,"MW, basis not stated",,,,,45.8267,-64.2417,gppd
+131620,Andrews,Hydro,47.0,"MW, basis not stated",,,Brookfield Renewable Power Inc,,47.2386,-84.6461,gppd
+131621,Annacis Island Wwtp,"Other (biomass, waste, geothermal, ...)",3.2,"MW, basis not stated",,,,,49.1668,-122.9497,gppd
+131622,Annapolis Tidal,"Other (biomass, waste, geothermal, ...)",20.0,"MW, basis not stated",,,Nova Scotia Power Inc,,44.753,-65.5119,gppd
+131623,Appleton,Hydro,1.4,"MW, basis not stated",,,Canadian Hydro Developers  Inc,,45.1829,-76.1267,gppd
+131624,Ardenville,Wind,69.0,"MW, basis not stated",,,TransAlta,,49.583,-113.4351,gppd
+131625,Armow,Wind,180.0,"MW, basis not stated",,,Sp Armow Wind Ontario LP,,44.2044,-81.4574,gppd
+131626,Armstrong Cogeneration,"Other (biomass, waste, geothermal, ...)",20.0,"MW, basis not stated",,,Tolko BC,,50.3922,-119.2259,gppd
+131627,Arnprior,Hydro,82.0,"MW, basis not stated",,,,,45.4187,-76.347,gppd
+131628,Arrow Lakes,Hydro,185.0,"MW, basis not stated",,,Columbia Power (50%) / Columbia Basin Trust (50%),,49.343,-117.7688,gppd
+131629,Arthur,Wind,10.0,"MW, basis not stated",,,Arthur Wind Farm Ltd Partnership,,43.8478,-80.5152,gppd
+131630,Ash River,Hydro,28.0,"MW, basis not stated",,,BC Hydro,,49.3734,-125.1506,gppd
+131631,Ashlu Creek,Hydro,49.9,"MW, basis not stated",,,Innergex Inc,,49.9143,-123.325,gppd
+131632,Atholville,"Other (biomass, waste, geothermal, ...)",21.0,"MW, basis not stated",,,,,47.9927,-66.7225,gppd
+131633,Atikokan-G1,"Other (biomass, waste, geothermal, ...)",215.0,"MW, basis not stated",,,Ontario Power Generation Inc,,48.8381,-91.5708,gppd
+131634,Aubrey Falls,Hydro,162.0,"MW, basis not stated",,,Brookfield Renewable Power Inc,,46.9095,-83.2129,gppd
+131635,Auburn,Hydro,2.0,"MW, basis not stated",,,,,44.3235,-78.314,gppd
+131636,Auld's Mountain,Wind,4.6,"MW, basis not stated",,,,,45.5949,-62.3745,gppd
+131637,Aurora,Gas,85.0,"MW, basis not stated",,1999.0,Syncrude,,50.65,-102.0843,gppd
+131638,Aurora,Gas,160.0,"MW, basis not stated",,,Syncrude,,57.298,-111.506,gppd
+131639,Avon 1,Hydro,4.6,"MW, basis not stated",,,,,44.8815,-64.2173,gppd
+131640,Avon 2,Hydro,3.5,"MW, basis not stated",,,,,44.8732,-64.2288,gppd
+131641,Avondale Community Wind Park,Wind,1.6,"MW, basis not stated",,,Northumberland Wind Field Inc,,45.633,-62.2784,gppd
+131642,Ayers-1,Hydro,4.8,"MW, basis not stated",,,Ayers Limitée,,45.6367,-74.3605,gppd
+131643,Ayers-2,Hydro,1.0,"MW, basis not stated",,,Ayers Limitée,,45.6436,-74.3539,gppd
+131644,Baddeck Community Wind Project,Wind,1.7,"MW, basis not stated",,,Scotian Wind Fields,,46.147,-60.6962,gppd
+131645,Baie-des-Sables,Wind,109.5,"MW, basis not stated",,,TransCanada Wind (72%) / Innergex Inc (38%),,48.7066,-67.8841,gppd
+131646,Balzac,Gas,120.0,"MW, basis not stated",,,Encana/Nexen,,51.1912,-113.9424,gppd
+131647,Barr Creek,Hydro,4.4,"MW, basis not stated",,,Synex (80%) / Ehattesaht Tribe (20%),,49.9278,-126.7602,gppd
+131648,Barrachois,Wind,4.0,"MW, basis not stated",,,,,46.1529,-60.4071,gppd
+131649,Barrage-Larocque,Hydro,10.6,"MW, basis not stated",,,Hydro Bromptonville Inc/Kruger,,45.4791,-71.9532,gppd
+131650,Barrett Chute,Hydro,176.0,"MW, basis not stated",,,,,45.2499,-76.759,gppd
+131651,Barrier,Hydro,13.0,"MW, basis not stated",,,TransAlta (100%),,51.0342,-115.0409,gppd
+131652,Barrington (Watts Wind II),Wind,3.2,"MW, basis not stated",,,,,43.5196,-65.6624,gppd
+131653,Batawa,Hydro,5.0,"MW, basis not stated",,,Innergex Inc,,44.1685,-77.5881,gppd
+131654,Bateston Wind Project,Wind,2.3,"MW, basis not stated",,,Celtic Current LP,,45.993,-59.9077,gppd
+131655,Battle River,Coal,689.0,"MW, basis not stated",,,ATCO Power,,52.4685,-112.1339,gppd
+131656,Bay D'espoir,Hydro,604.0,"MW, basis not stated",,,,,47.9901,-55.7997,gppd
+131657,Bayside Power,Gas,290.0,"MW, basis not stated",,,Emera Energy,,45.2753,-66.0263,gppd
+131658,Bear Mountain,Wind,102.0,"MW, basis not stated",,,Bear Mountain Wind LP,,55.7041,-120.4264,gppd
+131659,Beare Road LFG,"Other (biomass, waste, geothermal, ...)",5.0,"MW, basis not stated",,,E. S. Fox Ltd,,43.8233,-79.1639,gppd
+131660,Bearspaw,Hydro,17.0,"MW, basis not stated",,,TransAlta (100%),,51.1012,-114.2823,gppd
+131661,Beauharnois,Hydro,1877.0,"MW, basis not stated",,,Hydro-Québec,,45.3141,-73.9088,gppd
+131662,Beaumont,Hydro,270.0,"MW, basis not stated",,,Hydro-Québec,,47.5561,-72.8362,gppd
+131663,Becker Cogeneration,"Other (biomass, waste, geothermal, ...)",15.0,"MW, basis not stated",,,1721027 Ontario Inc O/A Becker Cogeneration Plant,,49.2105,-84.6673,gppd
+131664,Beechwood,Hydro,112.0,"MW, basis not stated",,,,,46.5428,-67.6687,gppd
+131665,Belding,Hydro,1.6,"MW, basis not stated",,,Ville de Coaticook,,45.146,-71.8078,gppd
+131666,Belle-Rivière,Hydro,1.0,"MW, basis not stated",,,La Société d'Énergie Belle-Rivière Inc,,48.4417,-71.7389,gppd
+131667,Belledune,Coal,467.0,"MW, basis not stated",,,,,47.9073,-65.863,gppd
+131668,Belleterre,Hydro,2.2,"MW, basis not stated",,,Algonquin Power,,47.5739,-78.5576,gppd
+131669,Belly River,Hydro,3.0,"MW, basis not stated",,,TransAlta (100%),,49.315,-113.5743,gppd
+131670,Bensfort Road LFG,"Other (biomass, waste, geothermal, ...)",1.6,"MW, basis not stated",,,Lfg Power Corp,,44.2271,-78.2873,gppd
+131671,Bersimis-1,Hydro,1178.0,"MW, basis not stated",,,Hydro-Québec,,49.2947,-69.5514,gppd
+131672,Bersimis-2,Hydro,869.0,"MW, basis not stated",,,Hydro-Québec,,49.1754,-69.2263,gppd
+131673,Big Beaver Falls,Hydro,5.5,"MW, basis not stated",,,Amik-Bbf Hydrokap LP,,49.2998,-82.5273,gppd
+131674,Big Chute,Hydro,10.0,"MW, basis not stated",,,,,44.8843,-79.6761,gppd
+131675,Big Eddy,Hydro,8.0,"MW, basis not stated",,,,,45.0206,-79.753,gppd
+131676,Big Eddy Inco,Hydro,27.6,"MW, basis not stated",,,Vale Canada Limited/Vale Canada Limi,,46.3839,-81.5781,gppd
+131677,Big Falls,Hydro,10.6,"MW, basis not stated",,,,,44.138,-64.9353,gppd
+131678,Big Silver Creek,Hydro,40.6,"MW, basis not stated",,,Innergex Inc,,49.693,-121.8591,gppd
+131679,Bighorn,Hydro,120.0,"MW, basis not stated",,,TransAlta (100%),,52.3081,-116.3245,gppd
+131680,Bingham Chute,Hydro,1.0,"MW, basis not stated",,,,,46.0761,-79.3968,gppd
+131681,Bird-1-2,Hydro,4.8,"MW, basis not stated",,,Fiducie R.S.P. Hydro Inc/ Boralex Inc,,46.7489,-71.7104,gppd
+131682,Bishops Falls,Hydro,14.4,"MW, basis not stated",,,,,49.0154,-55.4722,gppd
+131683,Bisnett Line,Wind,9.0,"MW, basis not stated",,,Gengrowth,,42.2787,-81.9917,gppd
+131684,Black Pond,Wind,2.0,"MW, basis not stated",,,,,43.7516,-66.0204,gppd
+131685,Blackspring Ridge,Wind,298.8,"MW, basis not stated",,,EDF/Enbridge,,50.1525,-112.8226,gppd
+131686,Blue Trail,Wind,66.0,"MW, basis not stated",,,TransAlta,,49.6687,-113.4522,gppd
+131687,Bluefish,Hydro,7.5,"MW, basis not stated",,,,,62.6718,-114.2615,gppd
+131688,Bluewater,Wind,59.2,"MW, basis not stated",,,Varna Wind  LP,,43.4846,-81.6282,gppd
+131689,Bone Creek,Hydro,19.0,"MW, basis not stated",,,TransAlta (100%),,52.2553,-119.1808,gppd
+131690,Bonnington Falls,Hydro,16.2,"MW, basis not stated",,,Nelson Hydro,,49.4582,-117.4854,gppd
+131691,Bornish,Wind,72.9,"MW, basis not stated",,,Bornish Wind  LP,,43.1128,-81.7024,gppd
+131692,Boston Bar,Hydro,9.0,"MW, basis not stated",,,Boston Bar LP,,49.8113,-121.4585,gppd
+131693,Boulder Creek,Hydro,25.3,"MW, basis not stated",,,Innergex Inc (66.7%) / Ledcor Power Group (33.3%),,50.635,-123.405,gppd
+131694,Boundary Dam,Coal,672.0,"MW, basis not stated",,,Saskatchewan Power Corp,,49.0961,-103.0305,gppd
+131695,Bow Lake,Wind,58.3,"MW, basis not stated",,,Nodin Kitagan LP,,47.2214,-84.5235,gppd
+131696,Box Canyon,Hydro,15.0,"MW, basis not stated",,,,,49.6006,-123.4267,gppd
+131697,Box Springs,Wind,6.0,"MW, basis not stated",,,,,50.1004,-110.7276,gppd
+131698,Bracebridge Falls,Hydro,1.9,"MW, basis not stated",,,Bracebridge Generation Limited,,45.0388,-79.3086,gppd
+131699,Brampton Biomass,"Other (biomass, waste, geothermal, ...)",15.1,"MW, basis not stated",,,,,43.697,-79.6825,gppd
+131700,Brandon,Gas,385.0,"MW, basis not stated",,,,,49.8449,-99.8902,gppd
+131701,Brandon,Coal,98.0,"MW, basis not stated",,1958.0,Manitoba Hydro,,49.8453,-99.8918,gppd
+131702,Brandywine Creek,Hydro,8.0,"MW, basis not stated",,,Run of River Power,,50.0579,-123.1312,gppd
+131703,Brandywine Creek Small Hydro,Hydro,8.0,"MW, basis not stated",,,Rockford Energy Corp,,49.9783,-123.1417,gppd
+131704,Brazeau,Hydro,355.0,"MW, basis not stated",,,TransAlta (100%),,52.9101,-115.3754,gppd
+131705,Brenton Community Wind Project,Wind,2.0,"MW, basis not stated",,,Scotian Wind Fields,,43.974,-66.0826,gppd
+131706,Bridge River 1,Hydro,180.0,"MW, basis not stated",,,BC Hydro,,50.7299,-122.24,gppd
+131707,Bridge River 2,Hydro,298.0,"MW, basis not stated",,,,,50.7231,-122.2434,gppd
+131708,Brighton Beach,Gas,541.3,"MW, basis not stated",,,Shell Energy North America (Canada) Inc,,42.2798,-83.0946,gppd
+131709,Brilliant,Hydro,140.0,"MW, basis not stated",,,Columbia Power (50%) / Columbia Basin Trust (50%),,49.3249,-117.6207,gppd
+131710,Brilliant Expansion 1,Hydro,120.0,"MW, basis not stated",,,Columbia Power (50%) / Columbia Basin Trust (50%),,49.3231,-117.6198,gppd
+131711,Brisay,Hydro,469.0,"MW, basis not stated",,,Hydro-Québec,,54.4491,-70.5121,gppd
+131712,Britannia LFG,"Other (biomass, waste, geothermal, ...)",5.5,"MW, basis not stated",,,Region of Peel,,43.6067,-79.6972,gppd
+131713,Brompton Biomass Cogeneration,"Other (biomass, waste, geothermal, ...)",26.0,"MW, basis not stated",,,Kruger Energy,,45.4807,-71.9524,gppd
+131714,Brooklyn Energy Centre,"Other (biomass, waste, geothermal, ...)",30.0,"MW, basis not stated",,,,,44.0515,-64.6956,gppd
+131715,Brown Lake,Hydro,7.2,"MW, basis not stated",,,Innergex Inc,,54.0273,-129.8437,gppd
+131716,Bruce A,Nuclear,3220.0,"MW, basis not stated",,,Bruce Power LP,,44.3391,-81.5747,gppd
+131718,Bryson,Hydro,56.0,"MW, basis not stated",,,Hydro-Québec,,45.6611,-76.6318,gppd
+131719,Buchans,Hydro,1.8,"MW, basis not stated",,,,,48.822,-56.8314,gppd
+131720,Buckingham,Hydro,11.2,"MW, basis not stated",,,Fiducie Boralex Énergie/Boralex Inc,,45.5895,-75.4223,gppd
+131721,Bull Creek,Wind,29.2,"MW, basis not stated",,,Bluearth Renewables,,52.5091,-110.0831,gppd
+131722,Burk's Falls,Hydro,1.1,"MW, basis not stated",,,Bracebridge Generation Limited,,45.6198,-79.4118,gppd
+131723,Burns Bog LFG,"Other (biomass, waste, geothermal, ...)",8.0,"MW, basis not stated",,,VF Clean Energy,,49.0977,-123.0159,gppd
+131724,Burnside,Oil,132.0,"MW, basis not stated",,,,,44.7148,-63.61,gppd
+131725,Burrard,Gas,950.0,"MW, basis not stated",,,BC Hydro,,49.2988,-122.8906,gppd
+131726,Béarn Sawmill,"Other (biomass, waste, geothermal, ...)",7.0,"MW, basis not stated",,,,,47.2847,-79.3356,gppd
+131727,Bécancour,Gas,507.0,"MW, basis not stated",,,TransCanada Energy Ltd,,46.3675,-72.4037,gppd
+131728,Bécancour (HQ),Gas,411.0,"MW, basis not stated",,,Hydro-Québec,,46.3919,-72.3523,gppd
+131729,Bésy,Hydro,18.4,"MW, basis not stated",,,Hydro Saguenay,,48.4403,-71.2467,gppd
+131730,Cache Creek LFG,"Other (biomass, waste, geothermal, ...)",5.0,"MW, basis not stated",,,,,50.7873,-121.3197,gppd
+131731,Calabogie,Hydro,5.0,"MW, basis not stated",,,,,45.3047,-76.7087,gppd
+131732,Calgary Energy Centre,Gas,300.0,"MW, basis not stated",,,Calpine,,51.1805,-113.9373,gppd
+131733,Calm Lake,Hydro,8.8,"MW, basis not stated",,,H2O Power LP,,48.7937,-92.154,gppd
+131734,Calstock,"Other (biomass, waste, geothermal, ...)",38.0,"MW, basis not stated",,,Atlantic Power Corp,,49.7456,-84.0736,gppd
+131735,Cameron Falls - BRP,Hydro,4.2,"MW, basis not stated",,,,,46.2822,-82.1493,gppd
+131736,Cameron Falls - OPG,Hydro,92.0,"MW, basis not stated",,,,,49.1536,-88.3457,gppd
+131737,Camp Three Rapids,Hydro,5.5,"MW, basis not stated",,,Amik-Ctr Hydrokap LP,,49.2964,-82.5373,gppd
+131738,Campbellford,Hydro,2.0,"MW, basis not stated",,,Campbellford-Seymour Electric Generation Inc,,44.3351,-77.7725,gppd
+131739,Canoe Creek Hydro,Hydro,6.0,"MW, basis not stated",,,,,49.1769,-125.3956,gppd
+131740,Cap-aux-Meules,Oil,66.0,"MW, basis not stated",,1952.0,Hydro Quebec,,47.3745,-61.8858,gppd
+131741,Cape Broyle,Hydro,6.3,"MW, basis not stated",,,,,47.0959,-52.9372,gppd
+131742,Cape Scott,Wind,99.0,"MW, basis not stated",,,Gdf Suez Canada (40%) / Mitsui (30%) / Fiera Axium (30%),,50.789,-128.0033,gppd
+131743,Cardinal,Gas,156.3,"MW, basis not stated",,,Cardinal Power LP,,44.7846,-75.3779,gppd
+131744,Cariboo Pulp & Paper  Company,"Other (biomass, waste, geothermal, ...)",61.0,"MW, basis not stated",,,Daishowa-Marubeni International Ltd (Dmi) & West Fraser Mills Ltd (50/50),,52.997,-122.4853,gppd
+131745,Caribou,Wind,99.0,"MW, basis not stated",,,,,47.5071,-66.4135,gppd
+131746,Caribou Falls,Hydro,91.0,"MW, basis not stated",,,,,50.2625,-94.9744,gppd
+131747,Carillon,Hydro,753.0,"MW, basis not stated",,,Hydro-Québec,,45.5687,-74.383,gppd
+131748,Carleton,Wind,109.5,"MW, basis not stated",,,Innergex Inc (38%),,48.2065,-66.139,gppd
+131749,Carmichael,Hydro,20.0,"MW, basis not stated",,,,,49.1458,-82.0308,gppd
+131750,Carseland,Gas,80.0,"MW, basis not stated",,2001.0,TransCanada,,50.8466,-113.5816,gppd
+131751,Cascade,Hydro,36.0,"MW, basis not stated",,,TransAlta (100%),,51.2002,-115.5021,gppd
+131752,Cascade Street,Hydro,1.2,"MW, basis not stated",,,Bracebridge Generation Limited,,45.3504,-80.0267,gppd
+131753,Castle Creek,Hydro,6.0,"MW, basis not stated",,,Castle Mountain Hydro Ltd,,53.1092,-120.1942,gppd
+131754,Castle River,Wind,39.5,"MW, basis not stated",,,Vision Quest (TransAlta),,49.516,-114.0276,gppd
+131755,Castle Rock Ridge,Wind,75.9,"MW, basis not stated",,,Enel,,49.5561,-113.963,gppd
+131756,Cat Arm,Hydro,127.0,"MW, basis not stated",,,,,50.0258,-56.765,gppd
+131757,Catalyst Paper Crofton,"Other (biomass, waste, geothermal, ...)",38.0,"MW, basis not stated",,,,,48.8757,-123.65,gppd
+131758,Catalyst Paper Port Alberni,"Other (biomass, waste, geothermal, ...)",17.0,"MW, basis not stated",,,,,49.2474,-124.8112,gppd
+131759,Cavalier,Gas,120.0,"MW, basis not stated",,,Encana,,51.0056,-113.1716,gppd
+131760,Cedar Point,Wind,100.0,"MW, basis not stated",,,Cedar Point II LP,,43.0828,-82.0528,gppd
+131761,Cedar Road LFG,"Other (biomass, waste, geothermal, ...)",1.4,"MW, basis not stated",,,Cedar Road LFG Inc,,49.1184,-123.8964,gppd
+131762,Centennial,Wind,149.4,"MW, basis not stated",,,Saskatchewan Power Corp,,50.1621,-107.4579,gppd
+131763,Centrale Hydro-Canyon Saint-Joachim,Hydro,23.2,"MW, basis not stated",,,Société Hydro-Canyon Saint-Joachim Inc,,47.072,-70.877,gppd
+131764,Centrale Lefrançois,Hydro,7.9,"MW, basis not stated",,,Innergex Inc,,46.4235,-72.9684,gppd
+131765,Centrale Val-Jalbert,Hydro,16.0,"MW, basis not stated",,,Énergie Hydroélectrique Ouiatchouan (Société en Commandite),,48.4334,-72.1672,gppd
+131766,Centrale de La Courbe du Sault,Hydro,25.0,"MW, basis not stated",,,Société D’énergie Rivière Sheldrake Inc,,50.3135,-64.9098,gppd
+131767,Chapais,"Other (biomass, waste, geothermal, ...)",28.0,"MW, basis not stated",,,,,49.7709,-74.8568,gppd
+131768,Chapleau Cogeneration,"Other (biomass, waste, geothermal, ...)",7.2,"MW, basis not stated",,,Tembec Inc,,47.8431,-83.428,gppd
+131769,Charlot River,Hydro,10.0,"MW, basis not stated",,,Saskatchewan Power Corp,,59.6123,-109.1129,gppd
+131770,Charlottetown Thermal Generating Station,Oil,109.0,"MW, basis not stated",,,Maritime Electric Co Ltd,,46.2383,-63.1182,gppd
+131771,Charlottetown Thermal Generating Station,Oil,62.0,"MW, basis not stated",,1955.0,Maritime Electric,,46.2384,-63.1181,gppd
+131772,Charlottetown Thermal Generating Station,Oil,50.0,"MW, basis not stated",,2005.0,Maritime Electric,,46.2384,-63.1181,gppd
+131773,Chatham,Wind,101.2,"MW, basis not stated",,,Kruger Energy Chatham LP,,42.2065,-82.3226,gppd
+131774,Chats Fall / Chute-des-Chats,Hydro,192.0,"MW, basis not stated",,,Ontario Power Generation/Hydro-Electric Power Commission of Ontario,,45.4752,-76.2382,gppd
+131775,Chaudiere 2,Hydro,8.4,"MW, basis not stated",,,Energy Ottawa Inc,,45.4191,-75.7139,gppd
+131776,Chaudiere 4,Hydro,9.3,"MW, basis not stated",,,Energy Ottawa Inc,,45.4204,-75.7149,gppd
+131777,Cheakamus,Hydro,158.0,"MW, basis not stated",,,BC Hydro,,49.9337,-123.291,gppd
+131778,Chebucto Pockwock,Wind,10.0,"MW, basis not stated",,,,,44.7707,-63.8379,gppd
+131779,Chelsea,Hydro,152.0,"MW, basis not stated",,,Hydro-Québec,,45.5125,-75.7775,gppd
+131780,Chenaux,Hydro,144.0,"MW, basis not stated",,,Ontario Power Generation (OPG),,45.5838,-76.6738,gppd
+131781,Chetwynd,"Other (biomass, waste, geothermal, ...)",12.0,"MW, basis not stated",,,,,55.7235,-121.565,gppd
+131782,Chiblow Lake,Hydro,1.7,"MW, basis not stated",,,1149377 Ontario Limited,,46.3126,-83.0655,gppd
+131783,Chicoutimi,Hydro,8.2,"MW, basis not stated",,,Hydro Saguenay,,48.4262,-71.0763,gppd
+131784,Chin Chute,Wind,30.0,"MW, basis not stated",,,Suncor / EHN/ Enbridge,,49.6933,-112.3292,gppd
+131785,Chin Hydro Plant,Hydro,11.0,"MW, basis not stated",,,,,49.6756,-112.3446,gppd
+131786,China Creek,Hydro,6.5,"MW, basis not stated",,,Synex (12.5%) / Hupacasath & Ucluelet  First Nations & the City of Port Alberni (87.5%),,49.1856,-124.7395,gppd
+131787,Christina Lake,Gas,179.0,"MW, basis not stated",,,MEG Energy,,55.665,-110.7185,gppd
+131788,Churchill Falls,Hydro,5428.0,"MW, basis not stated",,,,,53.5294,-63.9651,gppd
+131789,Chute,Hydro,3.0,"MW, basis not stated",,,Hydro-Electric Power Commission of Ontario,,47.84,-80.4486,gppd
+131790,Chute Garneau,Hydro,5.3,"MW, basis not stated",,,Ville de Saguenay /Hydro-Jonquière,,48.3864,-71.1289,gppd
+131791,Chute-Allard,Hydro,62.0,"MW, basis not stated",,,Hydro-Québec,,47.8929,-73.7183,gppd
+131792,Chute-Bell,Hydro,10.0,"MW, basis not stated",,,Hydro-Québec,,45.774,-74.6844,gppd
+131793,Chute-Blanche,Hydro,1.4,"MW, basis not stated",,,Hydro-Morin (Société en Nom Collectif),,48.8425,-72.0661,gppd
+131794,Chute-Burroughs,Hydro,1.6,"MW, basis not stated",,,Hydro-Québec,,45.1463,-72.0186,gppd
+131795,Chute-Hemmings,Hydro,29.0,"MW, basis not stated",,,Hydro-Québec,,45.8632,-72.4502,gppd
+131796,Chute-aux-Galets,Hydro,13.6,"MW, basis not stated",,,Hydro Saguenay,,48.6511,-71.2034,gppd
+131797,Chute-des-Passes,Hydro,854.4,"MW, basis not stated",,,Rio Tinto Alcan,,49.8374,-71.1665,gppd
+131798,Chute-du-Diable,Hydro,305.8,"MW, basis not stated",,,Rio Tinto Alcan,,48.7807,-71.6974,gppd
+131799,Chute-à-Caron,Hydro,224.0,"MW, basis not stated",,,Rio Tinto (Rt),,48.4506,-71.2536,gppd
+131800,Chute-à-la-Savane,Hydro,258.0,"MW, basis not stated",,,Rio Tinto Alcan,,48.7536,-71.8395,gppd
+131801,Chutes à Thompson,Hydro,9.9,"MW, basis not stated",,,Société d’énergie Rivière Franquelin Inc,,49.3083,-67.86,gppd
+131802,Chutes-de-la-Chaudière,Hydro,25.0,"MW, basis not stated",,,Innergex Inc,,46.7154,-71.285,gppd
+131803,Chutes-à-Gorry,Hydro,10.8,"MW, basis not stated",,,Société d'Énergie Columbus Inc,,46.7904,-72.0082,gppd
+131804,Clayton Falls,Hydro,2.0,"MW, basis not stated",,,BC Hydro,,52.3701,-126.8139,gppd
+131805,Clear Creek,Wind,9.9,"MW, basis not stated",,,,,42.5879,-80.5722,gppd
+131806,Clergue,Hydro,52.0,"MW, basis not stated",,,Brookfield Renewable Power Inc,,46.5148,-84.3472,gppd
+131807,Clover Bar,Gas,250.0,"MW, basis not stated",,,Capital Power,,53.5871,-113.3652,gppd
+131808,Clover Bar LFG,"Other (biomass, waste, geothermal, ...)",4.8,"MW, basis not stated",,,Capital Power,,53.5956,-113.3322,gppd
+131809,Clowhom,Hydro,33.0,"MW, basis not stated",,,BC Hydro,,49.7109,-123.5321,gppd
+131810,Coleson Cove,Oil,972.0,"MW, basis not stated",,,,,45.1538,-66.2023,gppd
+131811,Comber East / West,Wind,165.6,"MW, basis not stated",,,2016 Comber Wind LP,,42.2195,-82.5614,gppd
+131812,Conestogo,Wind,22.9,"MW, basis not stated",,,Conestogo Wind  LP,,43.7943,-80.5888,gppd
+131813,Coniston,Hydro,4.0,"MW, basis not stated",,,,,46.4746,-80.8183,gppd
+131814,Corner Brook Cogeneration,"Other (biomass, waste, geothermal, ...)",15.3,"MW, basis not stated",,,Kruger,,48.9561,-57.9496,gppd
+131815,Corra Linn,Hydro,51.0,"MW, basis not stated",,,,,49.4689,-117.4686,gppd
+131816,Cory Cogeneration,Gas,260.0,"MW, basis not stated",,,Saskpower (50%) / ATCO Power (50%),,52.0927,-106.8533,gppd
+131817,Coteau Creek,Hydro,186.0,"MW, basis not stated",,,Saskatchewan Power Corp,,51.2748,-106.8736,gppd
+131818,Cowie Falls,Hydro,7.4,"MW, basis not stated",,,,,44.0744,-64.7707,gppd
+131819,Cowley North,Wind,19.5,"MW, basis not stated",,,Canadian Hydro Developers,,49.5619,-114.1075,gppd
+131820,Creignishrear,Wind,2.0,"MW, basis not stated",,,,,45.7262,-61.4167,gppd
+131821,Crossfield Energy Centre,Gas,120.0,"MW, basis not stated",,,Enmax Energy Corp,,51.3972,-114.0147,gppd
+131822,Crowe Bay,Hydro,2.0,"MW, basis not stated",,,,,44.3353,-77.7723,gppd
+131823,Crowsnest Pass ERG,"Other (biomass, waste, geothermal, ...)",11.0,"MW, basis not stated",,,,,49.6474,-114.7151,gppd
+131824,Cruickshank,Wind,8.3,"MW, basis not stated",,,,,44.2478,-81.5714,gppd
+131825,Crystal Falls,Hydro,8.0,"MW, basis not stated",,,,,46.4501,-79.8629,gppd
+131826,Culliton Creek,Hydro,15.0,"MW, basis not stated",,,,,49.8772,-123.1599,gppd
+131827,Cultus,Wind,9.9,"MW, basis not stated",,,,,42.6009,-80.6048,gppd
+131828,Cypress,Wind,10.5,"MW, basis not stated",,,Saskatchewan Power Corp,,50.0195,-108.4936,gppd
+131829,Cypress Creek,Hydro,2.8,"MW, basis not stated",,,Synex,,49.8427,-126.1277,gppd
+131830,Côte-Sainte-Catherine-1-2-3,Hydro,11.1,"MW, basis not stated",,,Algonquin Power,,45.4066,-73.5691,gppd
+131831,Côte-de-Beaupré,Wind,23.5,"MW, basis not stated",,,Boralex,,47.3006,-70.881,gppd
+131832,Dalhousie Mountain,Wind,51.0,"MW, basis not stated",,,,,45.5757,-62.9755,gppd
+131833,Daniel-Larocque (Mont-Laurier),Hydro,2.7,"MW, basis not stated",,,Algonquin Power,,46.5547,-75.4999,gppd
+131834,Darlington,Nuclear,3740.0,"MW, basis not stated",,,,,43.8697,-78.7239,gppd
+131835,Dasque,Hydro,12.0,"MW, basis not stated",,,,,54.3835,-128.9149,gppd
+131836,De l'Érable,Wind,100.0,"MW, basis not stated",,,Elecnor,,46.1059,-71.6839,gppd
+131837,Decew Falls 1,Hydro,23.0,"MW, basis not stated",,,,,43.1183,-79.2643,gppd
+131838,Decew Falls 2,Hydro,144.0,"MW, basis not stated",,,,,43.1189,-79.2612,gppd
+131839,Deep Brook,Hydro,9.1,"MW, basis not stated",,,,,44.0805,-64.7909,gppd
+131840,Deer Lake,Hydro,129.0,"MW, basis not stated",,,,,49.1699,-57.4363,gppd
+131841,Des Moulins I,Wind,135.7,"MW, basis not stated",,,Invenergy Wind Canada,,46.1637,-71.3546,gppd
+131842,Des Moulins II,Wind,21.2,"MW, basis not stated",,,Invenergy Wind Canada,,48.0433,-67.5268,gppd
+131843,Des-Joachims,Hydro,429.0,"MW, basis not stated",,,Ontario Power Generation (OPG),,46.1827,-77.697,gppd
+131844,Destec - Kingston,Gas,140.0,"MW, basis not stated",,,Northland Power,,44.2098,-76.7247,gppd
+131845,Diavik Mine,Wind,9.2,"MW, basis not stated",,,Diavik Diamond Mines Inc,,64.4912,-110.3423,gppd
+131846,Dickie Brook,Hydro,2.6,"MW, basis not stated",,,,,45.3492,-61.5032,gppd
+131847,Dickson Dam,Hydro,15.0,"MW, basis not stated",,,Algonquin Power,,52.0527,-114.2229,gppd
+131848,Digby,Wind,30.8,"MW, basis not stated",,,,,44.5914,-65.9444,gppd
+131849,District Heating,"Other (biomass, waste, geothermal, ...)",1.2,"MW, basis not stated",,,Fort Chicago Energy Partners of Calgary,,46.2516,-63.1079,gppd
+131850,Dokie,Wind,144.0,"MW, basis not stated",,,Alterra Power Corp (51%) / GE Energy Financial Services (,,55.8118,-122.2474,gppd
+131851,Dolbeau,"Other (biomass, waste, geothermal, ...)",26.5,"MW, basis not stated",,,,,48.8794,-72.2174,gppd
+131852,Domtar - Windsor,"Other (biomass, waste, geothermal, ...)",30.0,"MW, basis not stated",,,Domtar Inc,,45.5658,-71.981,gppd
+131853,Domtar Espanola Mill,Hydro,18.0,"MW, basis not stated",,,Domtar Inc,,46.2697,-81.7706,gppd
+131854,Domtar Pulp Mill (Kamloops),"Other (biomass, waste, geothermal, ...)",76.0,"MW, basis not stated",,,Domtar Inc,,50.6894,-120.4053,gppd
+131855,Donnacona,Hydro,4.8,"MW, basis not stated",,,Algonquin Power,,46.6785,-71.7458,gppd
+131856,Doran Taylor,Hydro,6.0,"MW, basis not stated",,,,,49.2964,-125.2755,gppd
+131857,Douglas Creek,Hydro,27.0,"MW, basis not stated",,,Innergex Inc (50%) / Harrison Hydro Project (50%),,49.7676,-122.151,gppd
+131858,Drummondville,Hydro,16.0,"MW, basis not stated",,,Hydro-Québec,,45.8869,-72.4841,gppd
+131859,Dufferin,Hydro,40.6,"MW, basis not stated",,,Énergie La Lièvre  Sec/Énergie Brookfield Inc,,45.5844,-75.4178,gppd
+131860,Dufferin,Wind,91.4,"MW, basis not stated",,,Dufferin Wind Power Inc,,44.2134,-80.2673,gppd
+131861,Dunford,Hydro,45.0,"MW, basis not stated",,,Brookfield Renewable Power Inc,,47.9069,-84.7156,gppd
+131862,Dupont Maitland,Gas,50.0,"MW, basis not stated",,1992.0,TransAlta,,44.6334,-75.616,gppd
+131863,E B Campbell,Hydro,289.0,"MW, basis not stated",,,Saskatchewan Power Corp,,53.689,-103.3475,gppd
+131864,Eagle River,Hydro,1.8,"MW, basis not stated",,,,,49.7911,-93.1969,gppd
+131865,East Angus,Hydro,2.3,"MW, basis not stated",,,Forces Motrices Saint-François Inc/Boralex Inc,,45.4827,-71.6623,gppd
+131866,East Durham,Wind,22.4,"MW, basis not stated",,,East Durham Wind  LP,,44.1972,-80.7005,gppd
+131867,East LFG,"Other (biomass, waste, geothermal, ...)",1.0,"MW, basis not stated",,,St. Catharines Hydro Generation Inc / Glenridge Gas Utilization Inc,,43.1216,-79.1739,gppd
+131868,East Lake St. Clair,Wind,99.0,"MW, basis not stated",,,East Lake St. Clair Wind LP,,42.4776,-82.3603,gppd
+131869,East Toba,Hydro,123.0,"MW, basis not stated",,,,,50.6751,-123.9603,gppd
+131870,East Twin,Hydro,2.0,"MW, basis not stated",,,,,53.4581,-120.3834,gppd
+131871,East Windsor Cogeneration,Gas,92.0,"MW, basis not stated",,2009.0,SaskPower,,42.3258,-83.0005,gppd
+131872,Eastern Kings,Wind,30.0,"MW, basis not stated",,,PEI Energy Corp,,46.4525,-62.0682,gppd
+131873,Eastmain-1,Hydro,480.0,"MW, basis not stated",,,Hydro-Québec,,52.1818,-76.051,gppd
+131874,Eastmain-1-A,Hydro,768.0,"MW, basis not stated",,,Hydro-Québec,,52.1793,-76.0418,gppd
+131875,Eastview LFG,"Other (biomass, waste, geothermal, ...)",1.7,"MW, basis not stated",,,Envida Community Energy Inc,,43.5741,-80.2323,gppd
+131876,Eddy Ottawa (Powerhouses 2 & 3),Hydro,9.2,"MW, basis not stated",,,Energy Ottawa Inc,,45.4208,-75.7185,gppd
+131877,Edmundston,Hydro,9.0,"MW, basis not stated",,,,,47.3626,-68.3236,gppd
+131878,Eldorado Reservoir,Hydro,1.1,"MW, basis not stated",,,District of Lake Country,,50.019,-119.3589,gppd
+131879,Elko,Hydro,12.0,"MW, basis not stated",,,BC Hydro,,49.2901,-115.1046,gppd
+131880,Ellershouse Wind Farm,Wind,16.4,"MW, basis not stated",,,Alternative Resource Energy Authority,,44.9316,-64.0276,gppd
+131881,Elliot Chute,Hydro,2.0,"MW, basis not stated",,,,,46.0602,-79.3894,gppd
+131882,Elora,Hydro,1.0,"MW, basis not stated",,,2405489 Ontario Inc,,43.6809,-80.4329,gppd
+131883,Erie Shores,Wind,99.0,"MW, basis not stated",,,Erie Shores Wind Farm LP,,42.6476,-80.7695,gppd
+131884,Erieau,Wind,99.0,"MW, basis not stated",,,Erieau Wind LP,,42.3011,-82.0047,gppd
+131885,Ermine,Gas,92.0,"MW, basis not stated",,2009.0,Macquarie Power & Infrastructure Income Fund,,51.873,-109.0399,gppd
+131886,Ernestown,Wind,10.0,"MW, basis not stated",,,Ernestown Windpark LP,,44.228,-76.7195,gppd
+131887,Espanola Mill,"Other (biomass, waste, geothermal, ...)",25.0,"MW, basis not stated",,,,,46.2691,-81.7672,gppd
+131888,Eugenia,Hydro,6.0,"MW, basis not stated",,,,,44.3398,-80.537,gppd
+131889,Fairmont,Wind,4.6,"MW, basis not stated",,,,,45.6824,-61.9913,gppd
+131890,Falls River,Hydro,7.0,"MW, basis not stated",,,BC Hydro,,53.9835,-129.7342,gppd
+131891,Fenelon Falls,Hydro,2.6,"MW, basis not stated",,,,,44.5356,-78.7373,gppd
+131892,Fermeuse,Wind,27.0,"MW, basis not stated",,,,,46.9699,-52.97,gppd
+131893,Ferndale,Wind,5.1,"MW, basis not stated",,,,,44.9465,-81.2632,gppd
+131894,Fire Creek,Hydro,23.0,"MW, basis not stated",,,Innergex Inc (50%) / Harrison Hydro Project (50%),,49.7834,-122.2347,gppd
+131895,Firebag,Gas,104.0,"MW, basis not stated",,,Suncor,,57.2356,-110.85,gppd
+131898,Fitzpatrick Mountain,Wind,1.6,"MW, basis not stated",,,,,45.6264,-62.9013,gppd
+131899,Fitzsimmons Creek,Hydro,7.5,"MW, basis not stated",,,Innergex Inc (66.7%) / Ledcor Power Group (33.3%),,50.1056,-122.9448,gppd
+131900,Forrest Kerr,Hydro,195.0,"MW, basis not stated",,,AltaGas,,56.7172,-130.6866,gppd
+131901,Fort Frances,Hydro,9.4,"MW, basis not stated",,,H2O Power LP,,48.6091,-93.4023,gppd
+131902,Fort Saskatchewan (TransAlta),Gas,118.0,"MW, basis not stated",,,TransAlta (30%) / Strongwater Energy Ltd (70%),,53.736,-113.1734,gppd
+131903,Foster Creek,Gas,80.0,"MW, basis not stated",,2003.0,AbitibiBowater,,55.0674,-110.536,gppd
+131904,Fourth Lake,Hydro,2.2,"MW, basis not stated",,,,,44.3696,-65.7193,gppd
+131905,Frampton,Wind,24.0,"MW, basis not stated",,,,,46.4445,-70.737,gppd
+131906,Frankford,Hydro,3.0,"MW, basis not stated",,,,,44.1865,-77.5945,gppd
+131907,Fraser,Hydro,2.9,"MW, basis not stated",,,Hydro-Fraser Inc,,47.841,-69.5317,gppd
+131908,Fraser Lake Biomass,"Other (biomass, waste, geothermal, ...)",12.0,"MW, basis not stated",,,West Fraser Mills Ltd,,54.0673,-124.7484,gppd
+131909,Fraser Richmond Soil & Fiber,"Other (biomass, waste, geothermal, ...)",1.0,"MW, basis not stated",,,Harvest,,49.1597,-123.0378,gppd
+131910,Frogmore,Wind,9.9,"MW, basis not stated",,,,,42.6069,-80.6598,gppd
+131911,Front Line,Wind,9.0,"MW, basis not stated",,,Gengrowth,,42.3964,-81.8657,gppd
+131912,Frontenac,Hydro,2.2,"MW, basis not stated",,,Ville de Sherbrooke /Hydro Sherbrooke,,45.4023,-71.8984,gppd
+131913,Furry Creek,Hydro,10.0,"MW, basis not stated",,,Furry Creek Power Ltd,,49.5793,-123.202,gppd
+131914,G.M. Shrum,Hydro,2730.0,"MW, basis not stated",,,BC Hydro,,56.0148,-122.1957,gppd
+131915,GTAA Cogeneration,Gas,90.0,"MW, basis not stated",,2006.0,Cartier Énergie,,43.6911,-79.6105,gppd
+131916,Gaetz Brook,Wind,2.3,"MW, basis not stated",,,,,44.7588,-63.2043,gppd
+131917,Galetta,Hydro,1.6,"MW, basis not stated",,,Canadian Hydro Developers  Inc,,45.4262,-76.2537,gppd
+131918,Ganaraska,Wind,17.6,"MW, basis not stated",,,Ganaraska Wind Development Joint Venture,,44.0197,-78.581,gppd
+131919,Gardiner Mines (Cape Breton University),Wind,5.4,"MW, basis not stated",,,Gardner Mines Wind Farm LP,,46.195,-60.0839,gppd
+131920,Gartshore,Hydro,23.0,"MW, basis not stated",,,Brookfield Renewable Power Inc,,47.2402,-84.5835,gppd
+131921,Gatineau (Bowater),"Other (biomass, waste, geothermal, ...)",15.0,"MW, basis not stated",,,,,45.4792,-75.6552,gppd
+131922,Geisler Falls / Corkery Falls,Hydro,2.9,"MW, basis not stated",,,Carlisle LP No. 1,,45.9879,-79.419,gppd
+131923,Genesee,Coal,1376.0,"MW, basis not stated",,,Capital Power & TransAlta,,53.3446,-114.3049,gppd
+131924,Gesner,Wind,10.0,"MW, basis not stated",,,,,42.5193,-81.7571,gppd
+131925,Ghost,Hydro,51.0,"MW, basis not stated",,,TransAlta (100%),,51.2188,-114.7078,gppd
+131926,Ghost Pine,Wind,81.6,"MW, basis not stated",,,Finavera,,51.8723,-113.3181,gppd
+131927,Gisborne,Hydro,3.5,"MW, basis not stated",,,,,46.5677,-60.5252,gppd
+131928,Gitchi Animki Bezhig,Hydro,8.9,"MW, basis not stated",,,Pic Mobert Hydro Inc,,48.6439,-85.7659,gppd
+131929,Gitchi Animki Niizh,Hydro,10.0,"MW, basis not stated",,,Pic Mobert Hydro Inc,,48.5977,-85.8779,gppd
+131930,Gitzler Falls,Hydro,1.2,"MW, basis not stated",,,Carlisle Ltd Partnership,,46.0022,-79.4247,gppd
+131931,Glace Bay / Donkin,Wind,1.6,"MW, basis not stated",,,,,46.218,-59.981,gppd
+131932,Glen Dhu,Wind,62.1,"MW, basis not stated",,,,,45.6467,-62.2216,gppd
+131933,Glen Miller,Hydro,8.0,"MW, basis not stated",,,Glen Miller Power LP,,44.1525,-77.5819,gppd
+131934,Glenford,Hydro,5.0,"MW, basis not stated",,,Algonquin Power,,46.8385,-71.9405,gppd
+131935,Gold River,"Other (biomass, waste, geothermal, ...)",90.0,"MW, basis not stated",,,Green Island Energy,,49.6827,-126.1253,gppd
+131936,Golden,"Other (biomass, waste, geothermal, ...)",8.0,"MW, basis not stated",,,Louisiana-Pacific Canada Engineered Wood Products Ltd,,51.3047,-116.9761,gppd
+131937,Goreway,Gas,875.0,"MW, basis not stated",,,Goreway Station Partnership,,43.7465,-79.6799,gppd
+131938,Gosfield,Wind,50.6,"MW, basis not stated",,,Gosfield Wind LP,,42.1269,-82.6835,gppd
+131939,Goshen,Wind,102.4,"MW, basis not stated",,,Goshen Wind  LP,,43.2986,-81.6144,gppd
+131940,Goulais,Wind,25.3,"MW, basis not stated",,,Chi-Wiikwedong LP,,46.6615,-84.3587,gppd
+131941,Gracey,Wind,10.0,"MW, basis not stated",,,,,42.2718,-82.4882,gppd
+131942,Grand Bend,Wind,99.3,"MW, basis not stated",,,Grand Bend Wind LP,,43.3937,-81.6578,gppd
+131943,Grand Falls,Hydro,75.0,"MW, basis not stated",,,,,48.9254,-55.6678,gppd
+131944,Grand Falls / Grand Sault,Hydro,66.0,"MW, basis not stated",,,,,47.0429,-67.7369,gppd
+131945,Grand Rapids,Hydro,479.0,"MW, basis not stated",,,,,53.16,-99.2863,gppd
+131946,Grand Renewable Energy Park,Wind,149.0,"MW, basis not stated",,,Grand Renewable Wind LP,,42.8814,-79.7879,gppd
+131947,Grand Valley I / II,Wind,19.8,"MW, basis not stated",,,Grand Valley 1 LP,,44.0078,-80.3556,gppd
+131949,Grand-Mère,Hydro,67.0,"MW, basis not stated",,,Hydro-Québec,,46.6152,-72.6793,gppd
+131950,Grande Prairie EcoPower,"Other (biomass, waste, geothermal, ...)",25.0,"MW, basis not stated",,,Canadian Gas and Electric,,55.1602,-118.8184,gppd
+131951,Grande-Dame,Hydro,1.7,"MW, basis not stated",,,Ville de Magog,,45.2727,-72.1054,gppd
+131952,Grandview,Gas,90.0,"MW, basis not stated",,2004.0,Hydro Quebec,,45.2727,-66.0677,gppd
+131953,Granite Canal,Hydro,41.0,"MW, basis not stated",,,,,48.1966,-56.8152,gppd
+131954,Great Falls,Hydro,129.0,"MW, basis not stated",,,,,50.4616,-96.0095,gppd
+131955,Green River,Hydro,3.0,"MW, basis not stated",,,Edmunston Energy,,47.4684,-68.2354,gppd
+131956,Greenfield,Wind,3.2,"MW, basis not stated",,,,,45.3467,-63.139,gppd
+131957,Greenfield Energy Centre,Gas,1005.0,"MW, basis not stated",,2008.0,Calpine and Mitsui,Mitsui &,42.7701,-82.4528,gppd
+131958,Greenwich,Wind,98.9,"MW, basis not stated",,,Greenwich Wind Farm  LP,,48.7606,-88.7667,gppd
+131959,Grey Highlands,Wind,18.5,"MW, basis not stated",,,Grey Highlands Clean Energy Development LP,,44.3085,-80.3138,gppd
+131960,Grey Highlands Zero Emission People (Zep),Wind,10.0,"MW, basis not stated",,,Capstone Infrastructure Corp 50%,,44.314,-80.289,gppd
+131961,Grimsby Bioreactor,"Other (biomass, waste, geothermal, ...)",1.0,"MW, basis not stated",,,Grimsby Energy Inc,,43.1474,-79.5389,gppd
+131962,Gros Morne I,Wind,100.5,"MW, basis not stated",,,Innergex Inc (38%) / TransCanada (42%),,49.181,-65.4615,gppd
+131964,Gulch,Hydro,7.0,"MW, basis not stated",,,Nova Scotia Power Inc,,44.5672,-65.6346,gppd
+131965,Gunn's Hill,Wind,18.0,"MW, basis not stated",,,Gunn's Hill LP,,43.0858,-80.7142,gppd
+131966,H R Milner,Coal,150.0,"MW, basis not stated",,,Maxim Power Corp,,54.0071,-119.1032,gppd
+131967,HAF Energy,Wind,9.0,"MW, basis not stated",,,Vineland Power Inc,,43.122,-79.7108,gppd
+131968,Haa-ak-suuk Creek Hydro,Hydro,6.0,"MW, basis not stated",,,Haa-ak-suuk Creek Hydro LP,,49.2479,-125.3837,gppd
+131969,Hagues Reach,Hydro,4.0,"MW, basis not stated",,,,,44.2752,-77.7954,gppd
+131970,Halkirk,Wind,149.4,"MW, basis not stated",,,Capital Power,,52.2609,-112.0271,gppd
+131971,Halton Hills,Gas,712.0,"MW, basis not stated",,,TransCanada Corp,,43.5613,-79.8447,gppd
+131972,Hamilton (Digester Gas) Cogenertion,"Other (biomass, waste, geothermal, ...)",1.6,"MW, basis not stated",,,Hamilton Renewable Power Inc,,43.2534,-79.77,gppd
+131973,Hanna Chute,Hydro,1.0,"MW, basis not stated",,,,,45.0008,-79.2977,gppd
+131974,Hardwood Lands Community Wind Project,Wind,6.0,"MW, basis not stated",,,WEB Windenergie AG,,45.0892,-63.5178,gppd
+131975,Hardwoods,Gas,54.0,"MW, basis not stated",,1977.0,TransCanada,,47.4166,-53.5314,gppd
+131976,Harmac,"Other (biomass, waste, geothermal, ...)",55.0,"MW, basis not stated",,,Nanaimo Forest Products Ltd,,49.1385,-123.8571,gppd
+131977,Harmon,Hydro,220.0,"MW, basis not stated",,,Ontario Power Generation,,50.1112,-82.2081,gppd
+131978,Harris,Hydro,12.0,"MW, basis not stated",,,Brookfield Renewable Power Inc,,47.9572,-84.8303,gppd
+131979,Harrow,Wind,39.6,"MW, basis not stated",,,,,42.0323,-82.9618,gppd
+131980,Hart-Jaune,Hydro,51.0,"MW, basis not stated",,,Hydro-Québec,,51.7849,-67.9119,gppd
+131981,Hartland LFG,"Other (biomass, waste, geothermal, ...)",2.0,"MW, basis not stated",,,Capital Regional District,,48.5392,-123.4624,gppd
+131982,Hauer Creek,Hydro,2.0,"MW, basis not stated",,,,,52.9342,-119.4562,gppd
+131983,Haute-Yamaska-Roland Thibault Cogeneration,"Other (biomass, waste, geothermal, ...)",3.0,"MW, basis not stated",,,,,45.4634,-72.7809,gppd
+131984,Healey Falls,Hydro,18.0,"MW, basis not stated",,,Ontario Power Generation Inc,,44.373,-77.7787,gppd
+131985,Hearts Content,Hydro,3.5,"MW, basis not stated",,,,,47.8628,-53.3758,gppd
+131986,Hells Gate,Hydro,6.8,"MW, basis not stated",,,,,45.0466,-64.4121,gppd
+131987,Hermanville / Clearspring,Wind,30.0,"MW, basis not stated",,,PEI Energy Corp,,46.4543,-62.3146,gppd
+131988,Heywood,Hydro,7.2,"MW, basis not stated",,,St. Catharines Hydro Generation Inc,,43.199,-79.2646,gppd
+131989,Higgins Mountain,Wind,3.6,"MW, basis not stated",,,,,45.5892,-63.614,gppd
+131990,High Falls,Hydro,5.4,"MW, basis not stated",,,High Falls Development Partnership,,48.4434,-92.3562,gppd
+131991,High Falls (Lièvre),Hydro,114.1,"MW, basis not stated",,,Énergie La Lièvre  Sec/Énergie Brookfield Inc,,45.8396,-75.6456,gppd
+131992,High Falls (OPG),Hydro,3.0,"MW, basis not stated",,,,,44.9538,-76.6087,gppd
+131993,High Falls (Worthington),Hydro,19.3,"MW, basis not stated",,,,,46.3792,-81.5696,gppd
+131994,Hillside Boularderie,Wind,4.0,"MW, basis not stated",,,,,46.2448,-60.3488,gppd
+131995,Hinds Lake,Hydro,75.0,"MW, basis not stated",,,,,49.0825,-57.2014,gppd
+131996,Hinton Pulp,"Other (biomass, waste, geothermal, ...)",52.0,"MW, basis not stated",,,,,53.4153,-117.5717,gppd
+131997,Hluey Lake (SNP),Hydro,3.0,"MW, basis not stated",,,,,58.3547,-130.256,gppd
+131998,Hogg,Hydro,18.0,"MW, basis not stated",,,Brookfield Renewable Power Inc,,47.2134,-84.6188,gppd
+131999,Hollingsworth,Hydro,23.0,"MW, basis not stated",,,Brookfield Renewable Power Inc,,47.9605,-84.504,gppd
+132000,Hollow Bridge,Hydro,5.3,"MW, basis not stated",,,,,45.0036,-64.3764,gppd
+132001,Holyrood,Oil,490.0,"MW, basis not stated",,,,,47.4532,-53.0976,gppd
+132002,Horizon (CNRL),Gas,103.0,"MW, basis not stated",,,CNRL Horizon,,57.3393,-111.7578,gppd
+132003,Horse Chops,Hydro,8.3,"MW, basis not stated",,,,,47.132,-52.9816,gppd
+132004,Horseshoe,Hydro,14.0,"MW, basis not stated",,,TransAlta (100%),,51.118,-115.0343,gppd
+132005,Hound Chute,Hydro,9.0,"MW, basis not stated",,,Umh Energy Partnership  An Ontario General Partnership of Ontario Power Generation Inc and Umh Energy Inc,,47.3047,-79.6966,gppd
+132006,Howe Sound Pulp & Paper Corp,"Other (biomass, waste, geothermal, ...)",112.0,"MW, basis not stated",,,,,49.522,-123.4862,gppd
+132007,Hull (Chute Des Chaudières),Hydro,12.0,"MW, basis not stated",,,Energy Ottawa Inc,,45.4235,-75.7207,gppd
+132008,Hull-2,Hydro,27.0,"MW, basis not stated",,,Energy Ottawa Inc,,45.4217,-75.7197,gppd
+132009,Humber Treatment Plant,"Other (biomass, waste, geothermal, ...)",4.7,"MW, basis not stated",,,,,43.6333,-79.4806,gppd
+132010,Huron,Wind,9.0,"MW, basis not stated",,,,,44.3115,-81.5463,gppd
+132011,Hwy 101 Landfill,"Other (biomass, waste, geothermal, ...)",2.0,"MW, basis not stated",,,,,44.8112,-63.7758,gppd
+132012,Hystad,Hydro,6.0,"MW, basis not stated",,,,,52.8413,-119.3524,gppd
+132013,Index Energy Mills Road Corp,"Other (biomass, waste, geothermal, ...)",17.8,"MW, basis not stated",,,Index Energy Mills Road Corp,,43.8474,-79.0249,gppd
+132014,Intercon Pulp Mill,"Other (biomass, waste, geothermal, ...)",32.0,"MW, basis not stated",,,,,53.9235,-122.6957,gppd
+132015,Interlakes,Hydro,5.0,"MW, basis not stated",,,TransAlta (100%),,50.6335,-115.1392,gppd
+132016,Iona Island Wwtp LFG,"Other (biomass, waste, geothermal, ...)",4.0,"MW, basis not stated",,,,,49.2186,-123.2015,gppd
+132017,Irish Mountain,Wind,2.0,"MW, basis not stated",,,,,45.4933,-62.6245,gppd
+132018,Iroquois Falls,Gas,131.0,"MW, basis not stated",,,,,48.7692,-80.6666,gppd
+132019,Iroquois Falls,Hydro,29.0,"MW, basis not stated",,,H2O Power LP,,48.7638,-80.6688,gppd
+132020,Island Falls (H2O),Hydro,38.0,"MW, basis not stated",,,H2O Power LP,,49.5772,-81.3821,gppd
+132021,Island Falls (Sk),Hydro,111.0,"MW, basis not stated",,,Saskatchewan Power Corp,,55.5284,-102.3561,gppd
+132022,Island Generation,Gas,275.0,"MW, basis not stated",,,Capital Power,,50.0694,-125.2815,gppd
+132023,Isle Madame,Wind,2.0,"MW, basis not stated",,,,,45.569,-61.0745,gppd
+132024,Isle-Maligne,Hydro,463.8,"MW, basis not stated",,,Rio Tinto (Rt),,48.5771,-71.6347,gppd
+132025,Jamie Creek,Hydro,21.0,"MW, basis not stated",,,Jamie Creek LP,,50.8282,-123.0568,gppd
+132026,Jardin d'Éole,Wind,133.3,"MW, basis not stated",,,Northland Power Inc,,48.7355,-67.6658,gppd
+132027,Jean-Guérin,Hydro,5.9,"MW, basis not stated",,,Société d'Énergie Columbus Inc,,46.6353,-71.0477,gppd
+132028,Jean-Lesage (Manic-2),Hydro,1229.0,"MW, basis not stated",,,Hydro-Québec,,49.3213,-68.3467,gppd
+132029,Jenpeg,Hydro,115.0,"MW, basis not stated",,,,,54.5432,-98.0282,gppd
+132030,Jericho,Wind,149.0,"MW, basis not stated",,,Jericho Wind  LP,,43.1333,-81.8938,gppd
+132031,Jim-Gray,Hydro,63.0,"MW, basis not stated",,,Hydro Saguenay,,48.6987,-71.2125,gppd
+132032,Jimmie Creek (Upper Toba Valley),Hydro,62.0,"MW, basis not stated",,,,,50.604,-124.0249,gppd
+132033,Joey-Tanenbaum,Hydro,17.0,"MW, basis not stated",,,Coulonge Énergie (Société en Commandite)/Hydro-Pontiac Inc,,45.8781,-76.6961,gppd
+132034,Joffre,Gas,480.0,"MW, basis not stated",,,ATCO / Nova / Capital Power,,52.3078,-113.5468,gppd
+132035,John Hart,Hydro,126.0,"MW, basis not stated",,,BC Hydro,,50.044,-125.3109,gppd
+132036,Jones Falls,Hydro,2.4,"MW, basis not stated",,,Fortis Generation East LP,,44.5476,-76.2367,gppd
+132037,Jonquière,Hydro,4.9,"MW, basis not stated",,,Hydro Saguenay,,48.4167,-71.2555,gppd
+132038,Jonquière 1,Hydro,4.5,"MW, basis not stated",,,Ville de Saguenay,,48.4221,-71.2534,gppd
+132039,Jordan River,Hydro,170.0,"MW, basis not stated",,,BC Hydro,,48.4297,-124.0523,gppd
+132040,K2 Wind,Wind,270.0,"MW, basis not stated",,,K2 Wind Ontario LP,,43.9373,-81.6399,gppd
+132041,Kaizer Meadow,Wind,2.0,"MW, basis not stated",,,,,44.7278,-64.2544,gppd
+132042,Kakabeka,Hydro,25.0,"MW, basis not stated",,,,,48.3975,-89.6165,gppd
+132043,Kananaskis,Hydro,19.0,"MW, basis not stated",,,TransAlta (100%),,51.0969,-115.0582,gppd
+132044,Kapuskasing,Hydro,2.8,"MW, basis not stated",,,,,49.4131,-82.4299,gppd
+132045,Kearl,Gas,100.0,"MW, basis not stated",,2014.0,Domtar,,50.6897,-120.0878,gppd
+132046,Keephills,Coal,1253.0,"MW, basis not stated",,,Capital Power (50%) / TransAlta (50%),,53.4487,-114.4501,gppd
+132047,Kelsey,Hydro,286.0,"MW, basis not stated",,,,,56.0405,-96.5379,gppd
+132048,Kemano,Hydro,896.0,"MW, basis not stated",,,,,53.5632,-127.9426,gppd
+132049,Kemptown,Wind,5.0,"MW, basis not stated",,,,,45.4485,-63.1148,gppd
+132050,Kenora,Hydro,6.0,"MW, basis not stated",,,H2O Power LP,,49.7725,-94.5035,gppd
+132051,Kent Breeze,Wind,20.0,"MW, basis not stated",,,TransAlta (100%),,42.5452,-82.0506,gppd
+132052,Kent Hills 1 / 2,Wind,150.0,"MW, basis not stated",,,TransAlta (83%),,45.8194,-64.8894,gppd
+132053,Ketch Harbour Wind Power Project,Wind,4.6,"MW, basis not stated",,,Watts Wind,,44.5372,-63.6098,gppd
+132054,Kettle,Hydro,1220.0,"MW, basis not stated",,,,,56.3817,-94.6346,gppd
+132055,Kettles Hill,Wind,63.0,"MW, basis not stated",,,Kettles Hill Wind Energy,,49.5159,-113.8218,gppd
+132056,Kingsbridge 1,Wind,39.6,"MW, basis not stated",,,Cp Renewable Energy (Kingsbridge) LP,,43.8589,-81.692,gppd
+132057,Kingston Mills,Hydro,1.9,"MW, basis not stated",,,Fortis Generation East LP,,44.2934,-76.4405,gppd
+132058,Kipling,Hydro,232.0,"MW, basis not stated",,,Ontario Power Generation,,50.1449,-82.2086,gppd
+132059,Kirkland G1-G5,Gas,122.0,"MW, basis not stated",,,,,48.135,-80.0405,gppd
+132060,Kokish River,Hydro,45.0,"MW, basis not stated",,,,,50.5199,-126.8755,gppd
+132061,Kootenay Canal,Hydro,570.0,"MW, basis not stated",,,BC Hydro,,49.4533,-117.5179,gppd
+132062,Kruger Products Paper Mill,"Other (biomass, waste, geothermal, ...)",14.0,"MW, basis not stated",,,,,49.2013,-122.9366,gppd
+132063,Kwoiek Creek,Hydro,49.9,"MW, basis not stated",,,Innergex Inc (50%) / Kanaka Bar Indian Band (50%),,50.1051,-121.5671,gppd
+132064,L'Anse-à-Valleau,Wind,100.5,"MW, basis not stated",,,Cartier Wind Energy,,49.0798,-64.6289,gppd
+132065,La Gabelle,Hydro,131.0,"MW, basis not stated",,,Hydro-Québec,,46.4491,-72.7393,gppd
+132066,La Grande-1,Hydro,1436.0,"MW, basis not stated",,1994.0,Hydro-Québec,Hydro‑Québec,53.7323,-78.5712,gppd
+132067,La Grande-2-A,Hydro,2106.0,"MW, basis not stated",,1991.0,Hydro-Quebéc,Hydro Quebec,53.7808,-77.5483,gppd
+132068,La Grande-3,Hydro,2417.0,"MW, basis not stated",,1984.0,Hydro-Québec,Hydro-Quebec,53.7274,-75.9874,gppd
+132069,La Grande-4,Hydro,2772.0,"MW, basis not stated",,1984.0,Hydro-Quebec,Societe d’energie de la Baie James,53.8864,-73.466,gppd
+132070,La Mitis,Wind,24.6,"MW, basis not stated",,,EDF Energies Nouvelles (70%) / Energie Renouvelable de La Mitis (30%),,48.3694,-67.8251,gppd
+132071,La Sarre-1,Hydro,1.1,"MW, basis not stated",,,Centrale Hydroélectrique La Sarre 1/Hydro-Abitibi Inc,,48.8473,-79.1497,gppd
+132072,La Tuque,Hydro,294.0,"MW, basis not stated",,,Hydro-Québec,,47.4446,-72.7987,gppd
+132073,Lac Seul / Ear Falls,Hydro,29.0,"MW, basis not stated",,,Ontario Power Generation Inc,,50.6307,-93.2206,gppd
+132074,Lac-Alfred,Wind,300.0,"MW, basis not stated",,,Enbridge (67.5%) / EDF Energies Nouvelles (20%) / Mrc of La Mitis & Matapedia (12.5%),,48.4194,-67.7137,gppd
+132075,Lac-Robertson,Hydro,22.0,"MW, basis not stated",,,Hydro-Québec,,50.9989,-59.0621,gppd
+132076,Lachenaie Landfill,"Other (biomass, waste, geothermal, ...)",4.0,"MW, basis not stated",,,,,45.7326,-73.5346,gppd
+132077,Lachute LFG,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",,,Lidya Energy,,45.6093,-74.2492,gppd
+132078,Ladore Falls,Hydro,47.0,"MW, basis not stated",,,BC Hydro,,50.0173,-125.393,gppd
+132079,Lafleche LFG,"Other (biomass, waste, geothermal, ...)",4.2,"MW, basis not stated",,,Moose Creek Energy LP,,45.3044,-74.9928,gppd
+132080,Laforge-1,Hydro,878.0,"MW, basis not stated",,,Hydro-Québec,,54.1693,-72.6146,gppd
+132081,Laforge-2,Hydro,319.0,"MW, basis not stated",,,Hydro-Québec,,54.5909,-71.2787,gppd
+132082,Lajoie,Hydro,25.0,"MW, basis not stated",,,BC Hydro,,50.8397,-122.8559,gppd
+132083,Lake Buntzen 1,Hydro,59.0,"MW, basis not stated",,,BC Hydro,,49.3706,-122.8736,gppd
+132084,Lake Buntzen 2,Hydro,17.8,"MW, basis not stated",,,BC Hydro,,49.3757,-122.8684,gppd
+132085,Lake Superior,Gas,110.0,"MW, basis not stated",,,,,46.5158,-84.3689,gppd
+132086,Lakefield,Hydro,2.0,"MW, basis not stated",,,,,44.421,-78.2722,gppd
+132087,Lameque,Wind,45.0,"MW, basis not stated",,,,,47.8494,-64.6187,gppd
+132088,Lamont Creek,Hydro,27.0,"MW, basis not stated",,,Innergex Inc (50%) / Harrison Hydro Project (50%),,49.569,-122.3446,gppd
+132089,Landis,Gas,79.0,"MW, basis not stated",,1975.0,Ontario Power Generation,,52.1988,-108.4509,gppd
+132090,Laurie River I,Hydro,5.0,"MW, basis not stated",,,,,56.2508,-101.1171,gppd
+132091,Laurie River II,Hydro,5.1,"MW, basis not stated",,,,,56.2251,-101.0094,gppd
+132092,Le Granit,Wind,24.6,"MW, basis not stated",,,EDF Energies Nouvelles (70%) / Energie du Granit (30%),,45.6994,-70.58,gppd
+132093,Le Nordais (Phase 1 - Cap Chat),Wind,56.3,"MW, basis not stated",,,Transalta,,49.0673,-66.7573,gppd
+132094,Le Nordais 2 (Matane),Wind,42.8,"MW, basis not stated",,,TransAlta (100%),,48.7816,-67.6097,gppd
+132095,Le Plateau 1,Wind,138.6,"MW, basis not stated",,,Invenergy Wind Canada & Regie Intermunicipale de L'energie Gaspesie-Iles-de-la-Madeleine,,48.0503,-67.4303,gppd
+132097,Lebreux,Hydro,1.0,"MW, basis not stated",,,Hydro Canomore Inc,,48.1545,-65.3474,gppd
+132098,Lennox,Gas,2140.0,"MW, basis not stated",,,Ontario Power Generation,Ontario Power Generation,44.1442,-76.848,gppd
+132099,Lequille,Hydro,26.0,"MW, basis not stated",,,,,44.7267,-65.4967,gppd
+132100,Les Cèdres,Hydro,113.0,"MW, basis not stated",,,Hydro-Québec,,45.3089,-74.0273,gppd
+132101,Lethbridge,"Other (biomass, waste, geothermal, ...)",4.0,"MW, basis not stated",,,ECB Enviro,,49.7094,-112.7742,gppd
+132102,Liberty Energy Centre,"Other (biomass, waste, geothermal, ...)",11.4,"MW, basis not stated",,,,,43.2608,-79.792,gppd
+132103,Limerock,Wind,5.0,"MW, basis not stated",,,,,45.5397,-62.8225,gppd
+132104,Limestone,Hydro,1350.0,"MW, basis not stated",,,,,56.5075,-94.1097,gppd
+132105,Lingan,Coal,620.0,"MW, basis not stated",,,,,46.2358,-60.039,gppd
+132106,Lingan,Wind,18.1,"MW, basis not stated",,,,,46.2453,-60.0387,gppd
+132107,Little Long,Hydro,205.0,"MW, basis not stated",,,Ontario Power Generation,,50.0036,-82.1649,gppd
+132108,Little River Harbour,Wind,2.0,"MW, basis not stated",,,,,43.7532,-66.0303,gppd
+132109,Lockston,Hydro,3.0,"MW, basis not stated",,,,,48.4008,-53.3786,gppd
+132110,Lois Lake,Hydro,37.0,"MW, basis not stated",,,,,49.7699,-124.317,gppd
+132111,London Street,Hydro,4.1,"MW, basis not stated",,,Peterborough Utilities Inc,,44.3114,-78.3143,gppd
+132112,Long Lake,Hydro,31.0,"MW, basis not stated",,,Regional Power Inc,,56.0623,-130.0185,gppd
+132113,Long Sault Rapids,Hydro,18.0,"MW, basis not stated",,,Algonquin Power,,49.2136,-81.0204,gppd
+132114,Long Spruce,Hydro,980.0,"MW, basis not stated",,,,,56.3978,-94.3687,gppd
+132115,Longlac Biomass Cogeneration,"Other (biomass, waste, geothermal, ...)",25.0,"MW, basis not stated",,,,,49.7678,-86.5421,gppd
+132116,Lookout Brook,Hydro,6.2,"MW, basis not stated",,,,,48.3662,-58.2939,gppd
+132117,Lorenzetta Creek,Hydro,3.0,"MW, basis not stated",,,Zella Holdings Ltd,,49.3277,-121.6013,gppd
+132118,Lower Bear,Hydro,10.0,"MW, basis not stated",,,,,49.748,-123.5159,gppd
+132119,Lower Bonnington,Hydro,54.0,"MW, basis not stated",,,,,49.4617,-117.5004,gppd
+132120,Lower Clowhom,Hydro,11.0,"MW, basis not stated",,,Hydromax Energy Ltd,,49.8176,-123.3973,gppd
+132121,Lower Great Brook,Hydro,3.9,"MW, basis not stated",,,,,44.09,-64.848,gppd
+132122,Lower Lake Falls,Hydro,7.2,"MW, basis not stated",,,,,44.1577,-64.9772,gppd
+132123,Lower Notch,Hydro,274.0,"MW, basis not stated",,,,,47.1389,-79.4541,gppd
+132124,Lower St Croix,Hydro,3.0,"MW, basis not stated",,,,,44.9613,-64.0331,gppd
+132125,Lower Sturgeon,Hydro,14.0,"MW, basis not stated",,,Umh Energy Partnership  An Ontario General Partnership of Ontario Power Generation Inc and Umh Energy Inc,,48.8132,-81.4875,gppd
+132126,Lumsden,Hydro,2.8,"MW, basis not stated",,,,,45.0275,-64.3967,gppd
+132127,MacKay,Hydro,62.0,"MW, basis not stated",,,Brookfield Renewable Power Inc,,47.2688,-84.4364,gppd
+132128,MacKay River,Gas,165.0,"MW, basis not stated",,,TransCanada,,57.0413,-111.9055,gppd
+132129,MacKenzie Conifex Green Energy,"Other (biomass, waste, geothermal, ...)",36.0,"MW, basis not stated",,,Conifex Power Inc,,55.337,-123.1823,gppd
+132130,MacLeod Flats,Wind,3.0,"MW, basis not stated",,,Vision Quest (TransAlta),,49.6868,-113.4752,gppd
+132131,Mactaquac,Hydro,668.0,"MW, basis not stated",,,,,45.9551,-66.8665,gppd
+132132,Magpie,Hydro,40.6,"MW, basis not stated",,,Magpie (Société en Commandite),,50.3228,-64.4542,gppd
+132133,Magrath,Wind,30.0,"MW, basis not stated",,,Suncor / EHN/ Enbridge,,49.3859,-112.9488,gppd
+132134,Mahkeses,Gas,168.0,"MW, basis not stated",,,Imperial Oil,,54.5838,-110.3934,gppd
+132135,Malay Falls,Hydro,3.0,"MW, basis not stated",,,,,44.9877,-62.4841,gppd
+132136,Mamquam,Hydro,58.0,"MW, basis not stated",,,Atlantic Power Corp,,49.7214,-123.0919,gppd
+132137,Manic-1,Hydro,184.0,"MW, basis not stated",,,Hydro-Québec,,49.1913,-68.3294,gppd
+132138,Manic-5,Hydro,1596.0,"MW, basis not stated",,,Hydro-Québec,,50.6398,-68.7267,gppd
+132139,Manic-5-PA,Hydro,1064.0,"MW, basis not stated",,,Hydro-Québec,,50.6467,-68.7395,gppd
+132140,Manitou Falls,Hydro,73.0,"MW, basis not stated",,,,,50.5837,-93.4554,gppd
+132141,Maquatua,Hydro,1.1,"MW, basis not stated",,,Corporation Sakami Eeyou,,53.0035,-78.7935,gppd
+132142,Marathon Pulp Inc,"Other (biomass, waste, geothermal, ...)",15.5,"MW, basis not stated",,,,,48.7186,-86.3941,gppd
+132143,Marches-Naturelles,Hydro,4.2,"MW, basis not stated",,,Boralex Énergie (Société en Commandite) /Boralex Inc,,46.8941,-71.1587,gppd
+132144,Marion 3 Creek,Hydro,5.0,"MW, basis not stated",,,,,49.2342,-125.3569,gppd
+132145,Marmora,Hydro,1.0,"MW, basis not stated",,,Shaman Power Corp,,44.4851,-77.6876,gppd
+132146,Martock Ridge,Wind,6.0,"MW, basis not stated",,,,,44.927,-64.1192,gppd
+132147,Maryvale,Wind,6.0,"MW, basis not stated",,,,,45.7288,-62.0635,gppd
+132148,Massif du Sud,Wind,150.0,"MW, basis not stated",,,Enbridge (80%) / EDF Energies Nouvelles (20%),,46.5668,-70.4849,gppd
+132149,Masson,Hydro,119.4,"MW, basis not stated",,,Énergie La Lièvre  Sec/Énergie Brookfield Inc,,45.5432,-75.4203,gppd
+132150,Matabitchuan,Hydro,10.0,"MW, basis not stated",,,,,47.1233,-79.4946,gppd
+132151,Matthias,Hydro,3.0,"MW, basis not stated",,,Orillia Power Generation Corp,,44.9934,-79.2019,gppd
+132152,Mayo A,Hydro,5.0,"MW, basis not stated",,,,,63.654,-135.9155,gppd
+132153,Mayo B,Hydro,10.0,"MW, basis not stated",,,,,63.6329,-135.9283,gppd
+132154,McBride Lake,Wind,75.2,"MW, basis not stated",,,Vision Quest (TransAlta),,49.6123,-113.4815,gppd
+132155,McCormick,Hydro,235.0,"MW, basis not stated",,,Société en Commandite Hydroélectrique Manicouagan (Schm),,49.193,-68.3268,gppd
+132156,McDougall,Hydro,8.6,"MW, basis not stated",,,Fiducie R.S.P. Hydro Inc/ Boralex Inc,,46.7405,-71.6955,gppd
+132157,McIntosh Creek,Hydro,1.0,"MW, basis not stated",,,Snowshoe Power Ltd,,53.3687,-120.3754,gppd
+132158,McKenzie Falls,Hydro,1.1,"MW, basis not stated",,,,,49.8047,-93.1887,gppd
+132159,McLean's Mountain,Wind,60.0,"MW, basis not stated",,,McLean's Mountain Wind LP,,45.9355,-81.9835,gppd
+132160,McLymont Creek,Hydro,66.0,"MW, basis not stated",,,,,56.6872,-130.7975,gppd
+132161,McMahon Cogeneration,Gas,120.0,"MW, basis not stated",,,Spectra Energy (50%) / ATCO Pwer (50%),,56.1447,-120.6686,gppd
+132162,McNair Creek,Hydro,10.0,"MW, basis not stated",,,,,49.5158,-123.5015,gppd
+132163,McPhail,Hydro,13.0,"MW, basis not stated",,,Brookfield Renewable Power Inc,,47.9054,-84.6705,gppd
+132164,McVittie,Hydro,3.0,"MW, basis not stated",,,,,46.2846,-80.8484,gppd
+132165,Mcarthur,Hydro,56.0,"MW, basis not stated",,,,,50.3981,-95.9977,gppd
+132166,Mears Creek,Hydro,3.8,"MW, basis not stated",,,Synex,,49.872,-126.2136,gppd
+132167,Meikle Wind,Wind,185.0,"MW, basis not stated",,,,,55.2856,-121.4691,gppd
+132168,Melancthon I,Wind,67.5,"MW, basis not stated",,,Melancthon Wolfe Wind LP,,44.082,-80.287,gppd
+132170,Memphrémagog,Hydro,1.8,"MW, basis not stated",,,Ville de Magog,,45.263,-72.1435,gppd
+132171,Menihek,Hydro,18.7,"MW, basis not stated",,,,,54.4711,-66.6125,gppd
+132172,Mercier,Hydro,55.0,"MW, basis not stated",,,Hydro-Québec,,46.7173,-75.9825,gppd
+132173,Meridian Cogeneration,Gas,210.0,"MW, basis not stated",,,TransAlta Ltd / Husky Oil Ltd,,53.2593,-109.9512,gppd
+132174,Merrick Landfill,"Other (biomass, waste, geothermal, ...)",1.6,"MW, basis not stated",,,North Bay Hydro Services Inc,,46.5158,-79.4932,gppd
+132175,Merrickville,Hydro,2.0,"MW, basis not stated",,,,,44.9178,-75.8373,gppd
+132176,Mesgi'g Ugju's'n,Wind,149.3,"MW, basis not stated",,,Innergex Inc (50%) / Mi’gmawei Mawiomi Business Corp (50%),,48.2505,-66.7255,gppd
+132177,Methals,Hydro,3.0,"MW, basis not stated",,,,,44.9397,-64.4315,gppd
+132178,Meyersburg,Hydro,5.0,"MW, basis not stated",,,,,44.2482,-77.8019,gppd
+132179,Mica,Hydro,2746.0,"MW, basis not stated",,,BC Hydro,,52.0759,-118.5705,gppd
+132180,Middle,Hydro,8.0,"MW, basis not stated",,,,,54.3787,-128.8852,gppd
+132181,Mill Lake,Hydro,2.2,"MW, basis not stated",,,,,44.7116,-63.8962,gppd
+132182,Millbank,Oil,397.0,"MW, basis not stated",,,,,47.0738,-65.4552,gppd
+132183,Millbrook,Wind,6.0,"MW, basis not stated",,,Millbrook Community Wind Inc,,45.3263,-63.3441,gppd
+132184,Miller Creek,Hydro,33.0,"MW, basis not stated",,,Innergex Inc,,50.3499,-122.8714,gppd
+132185,Milltown,Hydro,3.0,"MW, basis not stated",,,,,45.1755,-67.2929,gppd
+132186,Minashtuk,Hydro,12.1,"MW, basis not stated",,,Minashtuk (Société en Commandite),,48.9062,-72.2053,gppd
+132187,Minden,Hydro,4.0,"MW, basis not stated",,,Orillia Power Generation Corp,,44.941,-78.7083,gppd
+132188,Miramichi,"Other (biomass, waste, geothermal, ...)",42.0,"MW, basis not stated",,,,,46.9697,-65.5943,gppd
+132189,Misema,Hydro,3.0,"MW, basis not stated",,,TransAlta (100%),,47.8996,-79.8759,gppd
+132190,Mission,Hydro,16.0,"MW, basis not stated",,,Brookfield Renewable Power Inc,,47.9384,-84.8373,gppd
+132191,Mississauga,Gas,122.0,"MW, basis not stated",,,TransAlta (50%),,43.6987,-79.6434,gppd
+132192,Mitis-1,Hydro,6.0,"MW, basis not stated",,,Hydro-Québec,,48.6036,-68.1376,gppd
+132193,Mitis-2,Hydro,4.0,"MW, basis not stated",,,Hydro-Québec,,48.6219,-68.1378,gppd
+132194,Mobile,Hydro,12.0,"MW, basis not stated",,,,,47.2479,-52.8418,gppd
+132195,Mohawk Point,Wind,9.9,"MW, basis not stated",,,,,42.8514,-79.4903,gppd
+132196,Mont Copper,Wind,54.0,"MW, basis not stated",,,NextEra Energy,,48.9399,-65.5271,gppd
+132197,Mont Miller,Wind,54.0,"MW, basis not stated",,,NextEra Energy,,48.98,-65.4958,gppd
+132198,Mont Rothery,Wind,74.0,"MW, basis not stated",,,EDF Energies Nouvelles 50%,,48.972,-65.3796,gppd
+132199,Mont-Louis,Wind,100.5,"MW, basis not stated",,,Northland Power,,49.1818,-65.6502,gppd
+132200,Montagne-Sèche,Wind,58.5,"MW, basis not stated",,,Innergex Inc (38%) / TransCanada (42%),,49.178,-64.9418,gppd
+132201,Montmagny,Hydro,2.1,"MW, basis not stated",,,Innergex Montmagny (Société en Commandite),,46.9872,-70.5492,gppd
+132202,Montrose,Hydro,73.0,"MW, basis not stated",,,,,50.6231,-124.1873,gppd
+132203,Montérégie,Wind,101.2,"MW, basis not stated",,,,,45.2748,-73.5774,gppd
+132204,Moose Rapids,Hydro,1.4,"MW, basis not stated",,,Canadian Hydro Developers  Inc,,46.6292,-80.6646,gppd
+132205,Moresby Lake,Hydro,6.0,"MW, basis not stated",,,Atlantic Power Corp,,52.9345,-132.1282,gppd
+132206,Morris,Hydro,1.1,"MW, basis not stated",,,,,47.2537,-52.9358,gppd
+132207,Morse,Wind,23.0,"MW, basis not stated",,,Algonquin Power,,50.3989,-106.9585,gppd
+132208,Mother Earth I,Wind,4.0,"MW, basis not stated",,,Mere General Partner Inc,,45.8185,-82.1428,gppd
+132209,Mountain Chute,Hydro,170.0,"MW, basis not stated",,,,,45.1957,-76.9074,gppd
+132210,Mulgrave,Wind,2.3,"MW, basis not stated",,,,,45.6207,-61.4343,gppd
+132211,Murdock-Wilson,Hydro,61.2,"MW, basis not stated",,,Hydro Saguenay,,48.452,-71.2132,gppd
+132212,Muskeg River,Gas,202.0,"MW, basis not stated",,,ATCO Power,,57.2537,-111.5064,gppd
+132213,Nabiye,Gas,170.0,"MW, basis not stated",,,Imperial Oil,,54.7265,-110.3441,gppd
+132214,Nairn,Hydro,4.5,"MW, basis not stated",,,,,46.344,-81.5734,gppd
+132215,Namewaminikan,Hydro,10.0,"MW, basis not stated",,,Namewaminikan Hydro Inc,,49.6826,-88.0049,gppd
+132216,Napier Wind,Wind,4.1,"MW, basis not stated",,,WPD Napier Wind Inc,,42.9564,-81.7328,gppd
+132217,Naylor,Wind,10.0,"MW, basis not stated",,,,,42.1941,-82.8105,gppd
+132218,Nechako Lumber,"Other (biomass, waste, geothermal, ...)",1.8,"MW, basis not stated",,,Nechako Lumber Co. Ltd,,54.0147,-124.0513,gppd
+132219,Nepisiguit Falls,Hydro,11.0,"MW, basis not stated",,,,,47.4055,-65.7918,gppd
+132220,New Chelsea,Hydro,3.7,"MW, basis not stated",,,,,48.0292,-53.2104,gppd
+132221,New Glasgow (Watts Wind II),Wind,6.4,"MW, basis not stated",,,,,45.5057,-62.6099,gppd
+132222,New Richmond,Wind,67.8,"MW, basis not stated",,,TransAlta (100%),,48.1999,-65.7166,gppd
+132223,Nictaux,Hydro,7.2,"MW, basis not stated",,,,,44.9091,-65.0299,gppd
+132224,Nine Mile River,Wind,4.0,"MW, basis not stated",,,,,45.0222,-63.6552,gppd
+132225,Nipawin,Hydro,255.0,"MW, basis not stated",,,Saskatchewan Power Corp,,53.321,-104.0431,gppd
+132226,Nipissing,Hydro,2.0,"MW, basis not stated",,,,,46.0967,-79.4796,gppd
+132227,Norman,Hydro,9.5,"MW, basis not stated",,,H2O Power LP,,49.7717,-94.5243,gppd
+132228,North Battleford,Gas,260.0,"MW, basis not stated",,,Saskatchewan Power Corp,,52.6832,-108.1715,gppd
+132229,North Beaverbank,Wind,8.0,"MW, basis not stated",,,,,44.9155,-63.6815,gppd
+132230,North Cape,Wind,10.6,"MW, basis not stated",,,PEI Energy Corp,,47.0485,-63.995,gppd
+132231,North Maiden,Wind,10.0,"MW, basis not stated",,,,,42.1538,-82.8478,gppd
+132232,Northern Prairie,Gas,85.0,"MW, basis not stated",,2008.0,Northland Power,,57.0335,-111.6019,gppd
+132233,Northern Pulp Nova Scotia Pictou Mill,"Other (biomass, waste, geothermal, ...)",26.0,"MW, basis not stated",,,,,45.6533,-62.7183,gppd
+132234,Northwest Stave River,Hydro,17.5,"MW, basis not stated",,,Innergex Inc,,49.6281,-122.4625,gppd
+132235,Northwood Green Power,"Other (biomass, waste, geothermal, ...)",63.0,"MW, basis not stated",,,,,53.9792,-122.6936,gppd
+132236,Norway,Wind,9.0,"MW, basis not stated",,,Suez Renewable Energy,,47.0078,-64.0206,gppd
+132237,Nuttby Mountain,Wind,50.6,"MW, basis not stated",,,,,45.5599,-63.2194,gppd
+132238,OPG 7 Gomberg,Wind,1.8,"MW, basis not stated",,,,,43.8123,-79.074,gppd
+132239,Ocean Falls,Hydro,15.0,"MW, basis not stated",,,,,52.3511,-127.6862,gppd
+132240,Okikendawt,Hydro,10.0,"MW, basis not stated",,,Okikendawt Hydro LP,,46.1238,-80.0145,gppd
+132241,Old Man 2,Wind,46.0,"MW, basis not stated",,,Mainstream,,49.5708,-113.8534,gppd
+132242,Old Man River,Wind,3.6,"MW, basis not stated",,,,,49.5777,-113.8702,gppd
+132243,Old Woman Falls,Hydro,5.5,"MW, basis not stated",,,Nipiy-Owf Hydrokap LP,,49.1651,-82.7136,gppd
+132244,Oldman River,Hydro,32.0,"MW, basis not stated",,,ATCO Power,,49.561,-113.896,gppd
+132245,Optimist,Wind,1.0,"MW, basis not stated",,,,,49.5312,-114.0538,gppd
+132246,Ottawa Health Sciences Centre,Gas,68.0,"MW, basis not stated",,1992.0,Enbridge,,45.4019,-75.6557,gppd
+132247,Otter Rapids,Hydro,182.0,"MW, basis not stated",,,,,50.1812,-81.6373,gppd
+132248,Otto Holden,Hydro,243.0,"MW, basis not stated",,,Ontario Power Generation (OPG),,46.3784,-78.7276,gppd
+132249,Outardes-2,Hydro,523.0,"MW, basis not stated",,,Hydro-Québec,,49.1448,-68.3894,gppd
+132250,Outardes-3,Hydro,1026.0,"MW, basis not stated",,,Hydro-Québec,,49.5576,-68.7256,gppd
+132251,Outardes-4,Hydro,785.0,"MW, basis not stated",,,Hydro-Québec,,49.7037,-68.9038,gppd
+132252,Outlet Works,Hydro,20.5,"MW, basis not stated",,,,,52.9626,-115.5891,gppd
+132253,Oxley,Wind,6.0,"MW, basis not stated",,,Henry Verhoeven,,42.0066,-82.8803,gppd
+132254,Paradise,Hydro,4.2,"MW, basis not stated",,,,,44.8117,-65.2186,gppd
+132255,Paradise River,Hydro,8.0,"MW, basis not stated",,,,,47.6182,-54.4315,gppd
+132256,Parker Mountain,Wind,2.0,"MW, basis not stated",,,,,44.786,-65.4905,gppd
+132257,Paton,Hydro,1.6,"MW, basis not stated",,,Ville de Sherbrooke /Hydro Sherbrooke,,45.3994,-71.8996,gppd
+132258,Paugan,Hydro,226.0,"MW, basis not stated",,,Hydro-Québec,,45.8097,-75.9309,gppd
+132259,Peace Canyon,Hydro,694.0,"MW, basis not stated",,,BC Hydro,,55.9826,-121.995,gppd
+132260,Peace River Pulp,"Other (biomass, waste, geothermal, ...)",30.0,"MW, basis not stated",,,Daishowa-Marubeni,,56.3711,-117.1856,gppd
+132261,Pennask,Wind,15.0,"MW, basis not stated",,,Zero Emissions Pennask,,49.9256,-120.1093,gppd
+132262,Pentecôte,Hydro,2.0,"MW, basis not stated",,,Pouvoir Riverin Inc (Société en Commandite) /Algonquin Power Fund (Canada)  Inc,,49.7858,-67.157,gppd
+132263,Peter Sutherlan Sr.,Hydro,28.0,"MW, basis not stated",,,Coral Rapids Power  OPG,,49.962,-81.5226,gppd
+132264,Peterborough Robert G. Lake,Hydro,8.0,"MW, basis not stated",,,,,44.3653,-78.2928,gppd
+132265,Petites-Bergeronnes,Hydro,4.2,"MW, basis not stated",,,Société d'Énergie Columbus Inc,,48.2614,-69.6265,gppd
+132266,Petty Harbour,Hydro,4.9,"MW, basis not stated",,,,,47.4654,-52.7123,gppd
+132267,Pickering A,Nuclear,1084.0,"MW, basis not stated",,,,,43.8107,-79.0689,gppd
+132269,Pierre-De Saurel,Wind,24.6,"MW, basis not stated",,,Pierre-De Saurel MCR,,45.967,-72.9274,gppd
+132270,Pierres Brook,Hydro,4.3,"MW, basis not stated",,,,,47.2884,-52.821,gppd
+132271,Pine Creek (Atlin),Hydro,2.1,"MW, basis not stated",,,Xeitl LP,,59.5825,-133.6448,gppd
+132272,Pine Falls,Hydro,84.0,"MW, basis not stated",,,,,50.5671,-96.1783,gppd
+132273,Pine Portage,Hydro,144.0,"MW, basis not stated",,,,,49.3074,-88.3103,gppd
+132274,Pingston Creek,Hydro,45.0,"MW, basis not stated",,,TransAlta (50%),,50.5501,-117.9484,gppd
+132275,Plateau I / II,Wind,18.0,"MW, basis not stated",,,Plateau Wind LP,,44.247,-80.3944,gppd
+132276,Plateau III,Wind,9.0,"MW, basis not stated",,,Plateau Wind LP,,44.1886,-80.3088,gppd
+132277,Pocaterra,Hydro,15.0,"MW, basis not stated",,,TransAlta (100%),,50.6993,-115.1194,gppd
+132278,Point Aconi,Coal,171.0,"MW, basis not stated",,,,,46.3216,-60.3295,gppd
+132279,Point Aconi Wind Project,Wind,1.9,"MW, basis not stated",,,Celtic Current,,46.322,-60.32,gppd
+132280,Point Lepreau,Nuclear,660.0,"MW, basis not stated",,,,,45.0686,-66.4543,gppd
+132281,Point Tupper,Wind,23.4,"MW, basis not stated",,,,,45.572,-61.3112,gppd
+132282,Point Tupper,Coal,154.0,"MW, basis not stated",,,,,45.587,-61.3483,gppd
+132283,Pointe du Bois,Hydro,75.0,"MW, basis not stated",,,,,50.2981,-95.5481,gppd
+132284,Pointes aux Roches,Wind,48.6,"MW, basis not stated",,,Pointe-aux-Roches Wind LP,,42.2841,-82.5284,gppd
+132285,Pont-Arnaud,Hydro,8.0,"MW, basis not stated",,,Ville de Saguenay /Hydro-Jonquière,,48.4069,-71.1232,gppd
+132286,Poplar Creek,Gas,360.0,"MW, basis not stated",,,TransAlta,,57.008,-111.4868,gppd
+132287,Poplar River,Coal,582.0,"MW, basis not stated",,,Saskatchewan Power Corp,,49.0579,-105.4851,gppd
+132288,Port Alice,"Other (biomass, waste, geothermal, ...)",26.1,"MW, basis not stated",,,Neucel,,50.3839,-127.4509,gppd
+132289,Port Alma,Wind,101.2,"MW, basis not stated",,,Kruger Energy Port Alma LP,,42.1839,-82.2851,gppd
+132290,Port Dover / Nanticoke,Wind,104.4,"MW, basis not stated",,,Capital Power (PDN) LP,,42.8392,-80.0274,gppd
+132291,Port Hawkesbury,"Other (biomass, waste, geothermal, ...)",60.0,"MW, basis not stated",,,Nova Scotia Power Inc,,45.5982,-61.3601,gppd
+132292,Port Ryerse,Wind,10.0,"MW, basis not stated",,,Boralex,,42.7677,-80.2521,gppd
+132293,Porters Lake Wind Power Project,Wind,3.2,"MW, basis not stated",,,Watts Wind,,44.725,-63.3569,gppd
+132294,Portlands,Gas,624.0,"MW, basis not stated",,,Portlands Energy Centre LP,,43.6495,-79.3311,gppd
+132295,Portneuf-1 (Chute du 4 Milles),Hydro,7.5,"MW, basis not stated",,,Innergex (Société en Commandite)/Innergex Inc,,48.6585,-69.1325,gppd
+132296,Portneuf-2 (Chute Phillias),Hydro,11.7,"MW, basis not stated",,,Innergex (Société en Commandite)/Innergex Inc,,48.6548,-69.1762,gppd
+132297,Portneuf-3 (Les Crans Serrés),Hydro,8.7,"MW, basis not stated",,,Innergex (Société en Commandite)/Innergex Inc,,48.6913,-69.3389,gppd
+132298,Powell Lake,Hydro,38.0,"MW, basis not stated",,,,,49.8723,-124.5577,gppd
+132299,Powell River,"Other (biomass, waste, geothermal, ...)",48.0,"MW, basis not stated",,,,,49.8731,-124.5544,gppd
+132300,Première-Chute,Hydro,131.0,"MW, basis not stated",,,Hydro-Québec,,47.6007,-79.4524,gppd
+132301,Primrose,Gas,85.0,"MW, basis not stated",,1998.0,Hydro Quebec,,54.6963,-110.7238,gppd
+132302,Prince,Wind,189.0,"MW, basis not stated",,,Brookfield Power Wind Prince LP,,46.6126,-84.4792,gppd
+132303,Prince George Pulp and Paper Mill,"Other (biomass, waste, geothermal, ...)",60.0,"MW, basis not stated",,,Canadian Forest Products Ltd,,53.9218,-122.6851,gppd
+132304,Proof Line,Wind,6.6,"MW, basis not stated",,,,,43.1571,-82.0184,gppd
+132305,Providence Bay,Wind,1.6,"MW, basis not stated",,,Schneider Power Providence Bay Inc,,45.7291,-82.295,gppd
+132306,Ptarmigan Creek,Hydro,3.3,"MW, basis not stated",,,Synex (11%),,53.6785,-120.911,gppd
+132307,Pubnico Point 1 / 2,Wind,30.6,"MW, basis not stated",,,,,43.603,-65.8038,gppd
+132308,Puntledge,Hydro,24.0,"MW, basis not stated",,,BC Hydro,,49.665,-125.0939,gppd
+132309,Péribonka,Hydro,385.0,"MW, basis not stated",,,Hydro-Québec,,49.5077,-71.1824,gppd
+132310,Quality Wind,Wind,142.2,"MW, basis not stated",,,Capital Power,,55.1846,-120.8547,gppd
+132311,Queen Elizabeth,Gas,634.0,"MW, basis not stated",,,Saskatchewan Power Corp,,52.0944,-106.705,gppd
+132312,Quixote,Wind,2.3,"MW, basis not stated",,,Quixote One Wind Energy Corp,,44.2734,-81.5794,gppd
+132313,RSP-2,Hydro,6.5,"MW, basis not stated",,,Fiducie Boralex Énergie/Boralex Inc,,48.7319,-69.1706,gppd
+132314,RSP-3,Hydro,5.3,"MW, basis not stated",,,Fiducie Boralex Énergie/Boralex Inc,,48.7351,-69.0648,gppd
+132315,Ragged Chute,Hydro,6.6,"MW, basis not stated",,,Ragged Chute Energy Inc,,47.2763,-79.6714,gppd
+132316,Ragged Rapids,Hydro,8.0,"MW, basis not stated",,,,,45.018,-79.6883,gppd
+132317,Raging River 2,Hydro,8.0,"MW, basis not stated",,,Aquila Infrastructure,,50.3884,-127.2335,gppd
+132318,Raglan Mine,Wind,3.0,"MW, basis not stated",,,Glencore,,61.7028,-73.6762,gppd
+132319,Rainbow Lake A,Gas,88.0,"MW, basis not stated",,1961.0,SaskPower,,58.4471,-119.2383,gppd
+132321,Raleigh,Wind,78.0,"MW, basis not stated",,,Terraform Iwg Ontario Holdings  LLC,,42.2743,-82.1824,gppd
+132322,Ranney Falls,Hydro,10.0,"MW, basis not stated",,,,,44.2921,-77.802,gppd
+132323,Rapide-2,Hydro,67.0,"MW, basis not stated",,,Hydro-Québec,,47.9336,-78.5761,gppd
+132324,Rapide-7,Hydro,67.0,"MW, basis not stated",,,Hydro-Québec,,47.7685,-78.3102,gppd
+132325,Rapide-Blanc,Hydro,204.0,"MW, basis not stated",,,Hydro-Québec,,47.7964,-72.9735,gppd
+132326,Rapide-des-Cœurs,Hydro,76.0,"MW, basis not stated",,,Hydro-Québec,,47.7866,-73.3753,gppd
+132327,Rapides-Farmer,Hydro,104.0,"MW, basis not stated",,,Hydro-Québec,,45.4989,-75.7632,gppd
+132328,Rapides-des-Cèdres,Hydro,9.3,"MW, basis not stated",,,Énergie La Lièvre  SEC,,46.1009,-75.648,gppd
+132329,Rapides-des-Quinze,Hydro,103.0,"MW, basis not stated",,,Hydro-Québec,,47.5906,-79.2944,gppd
+132330,Rapides-des-Îles,Hydro,176.0,"MW, basis not stated",,,Hydro-Québec,,47.5768,-79.3546,gppd
+132331,Rattle Brook,Hydro,4.0,"MW, basis not stated",,,,,49.8876,-56.8359,gppd
+132332,Rattling Brook,Hydro,15.1,"MW, basis not stated",,,,,49.0675,-55.298,gppd
+132333,Ravenswood,Wind,9.9,"MW, basis not stated",,,,,43.1751,-81.9812,gppd
+132334,Rawdon,Hydro,2.5,"MW, basis not stated",,,Algonquin Power,,46.0458,-73.7294,gppd
+132335,Raymond,Hydro,18.0,"MW, basis not stated",,,,,49.4071,-112.6924,gppd
+132336,Rayner,Hydro,46.0,"MW, basis not stated",,,Brookfield Renewable Power Inc,,46.4337,-83.3838,gppd
+132337,Red Lily,Wind,26.4,"MW, basis not stated",,,Algonquin Power,,50.1919,-101.7433,gppd
+132338,Red Rock Falls,Hydro,41.0,"MW, basis not stated",,,Brookfield Renewable Power Inc,,46.315,-83.2905,gppd
+132339,René-Lévesque (Manic-3),Hydro,1326.0,"MW, basis not stated",,,Hydro-Québec,,49.7408,-68.5945,gppd
+132340,Revelstoke,Hydro,2480.0,"MW, basis not stated",,,BC Hydro,,51.0486,-118.1939,gppd
+132341,Revelstoke District,"Other (biomass, waste, geothermal, ...)",1.5,"MW, basis not stated",,,City of Revelstoke,,50.9866,-118.1976,gppd
+132342,Richardson,Wind,10.0,"MW, basis not stated",,,,,42.2364,-82.4566,gppd
+132343,Rideau Falls,Hydro,2.0,"MW, basis not stated",,,Fortis Generation East LP,,45.4422,-75.6959,gppd
+132344,Ridge,Hydro,3.5,"MW, basis not stated",,,,,44.5538,-65.583,gppd
+132345,Rimouski (La Pulpe),Hydro,3.7,"MW, basis not stated",,,Fiducie Boralex Énergie/Boralex Inc,,48.4112,-68.5532,gppd
+132346,Ripley,Wind,76.0,"MW, basis not stated",,,Suncor Energy Products Inc & Acciona Wind Energy Canada Inc,,44.0524,-81.6558,gppd
+132347,Rivière du Moulin 1,Wind,150.0,"MW, basis not stated",,,EDF Energies Nouvelles,,47.9745,-71.0996,gppd
+132349,Rivière-des-Prairies,Hydro,54.0,"MW, basis not stated",,,Hydro-Québec,,45.5895,-73.6572,gppd
+132350,Rivière-du-Loup,Hydro,2.6,"MW, basis not stated",,,Algonquin Power,,47.8305,-69.53,gppd
+132351,Robert H Saunders,Hydro,1045.0,"MW, basis not stated",,,,,45.0088,-74.7905,gppd
+132352,Robert O. Pickard,"Other (biomass, waste, geothermal, ...)",2.4,"MW, basis not stated",,,,,45.4625,-75.5875,gppd
+132353,Robert-Bourassa,Hydro,5616.0,"MW, basis not stated",,,Hydro-Québec,,53.7818,-77.5305,gppd
+132354,Rocher-de-Grand-Mère,Hydro,230.0,"MW, basis not stated",,,Hydroelectric,,46.6139,-72.6751,gppd
+132355,Rock Forest,Hydro,2.9,"MW, basis not stated",,,Ville de Sherbrooke /Hydro Sherbrooke,,45.3418,-71.9935,gppd
+132356,Rocky Pond,Hydro,3.3,"MW, basis not stated",,,,,47.2104,-52.895,gppd
+132357,Romaine-1,Hydro,270.0,"MW, basis not stated",,,,,50.3854,-63.2607,gppd
+132358,Romaine-2,Hydro,640.0,"MW, basis not stated",,,Hydro-Québec,,50.6246,-63.1941,gppd
+132359,Roncevaux,Wind,74.8,"MW, basis not stated",,,Invenergy Wind LLC,,48.1381,-67.4388,gppd
+132360,Rose Blanche,Hydro,6.0,"MW, basis not stated",,,,,47.6519,-58.713,gppd
+132361,Roseway,Hydro,2.0,"MW, basis not stated",,,Nova Scotia Power Inc,,43.7823,-65.3439,gppd
+132362,Rundle,Hydro,50.0,"MW, basis not stated",,,TransAlta (100%),,51.0887,-115.3736,gppd
+132363,Ruskin,Hydro,105.0,"MW, basis not stated",,,BC Hydro,,49.195,-122.4083,gppd
+132364,Ruth Falls,Hydro,7.1,"MW, basis not stated",,,,,44.9341,-62.5005,gppd
+132365,Rutherford Creek,Hydro,49.9,"MW, basis not stated",,,Innergex Inc,,50.2727,-122.867,gppd
+132367,SEC Windsor,Hydro,5.7,"MW, basis not stated",,,Hydro-Windsor (Société en Commandite) /Innergex,,45.558,-72.0077,gppd
+132368,Sable,Wind,13.8,"MW, basis not stated",,,Municipality of the District of Guysborough,,45.3161,-60.9995,gppd
+132369,Saint John,"Other (biomass, waste, geothermal, ...)",29.7,"MW, basis not stated",,,,,45.2589,-66.0945,gppd
+132370,Saint Rose,Wind,2.0,"MW, basis not stated",,,,,46.3307,-61.1768,gppd
+132371,Saint-Alban,Hydro,8.2,"MW, basis not stated",,,Algonquin Power,,46.71,-72.0768,gppd
+132372,Saint-Damase,Wind,23.5,"MW, basis not stated",,,Algonquin Power,,48.6248,-67.8674,gppd
+132373,Saint-Félicien (Fibrek),"Other (biomass, waste, geothermal, ...)",42.7,"MW, basis not stated",,,PF Résolu Canada Inc,,48.7465,-72.5128,gppd
+132374,Saint-Lambert,Hydro,5.8,"MW, basis not stated",,,Placements Énergétiques Blx Inc/Boralex Inc,,45.4959,-73.5153,gppd
+132375,Saint-Narcisse,Hydro,15.0,"MW, basis not stated",,,Hydro-Québec,,46.5484,-72.4102,gppd
+132376,Saint-Nicéphore LFG,"Other (biomass, waste, geothermal, ...)",7.6,"MW, basis not stated",,,,,45.8228,-72.3688,gppd
+132377,Saint-Philémon,Wind,24.0,"MW, basis not stated",,,Capstone (51%),,46.6594,-70.3566,gppd
+132378,Saint-Raphaël,Hydro,3.5,"MW, basis not stated",,,Algonquin Power,,46.7982,-70.7366,gppd
+132379,Saint-Robert-Bellarmin,Wind,80.0,"MW, basis not stated",,,Enbridge (50%) / EDF Energies Nouvelles (20%) / Fiera Axium & Régime & Desjardins (30%),,45.6746,-70.5751,gppd
+132380,Sainte-Brigitte-des-Saults,Hydro,4.2,"MW, basis not stated",,,Algonquin Power,,46.0312,-72.4791,gppd
+132381,Sainte-Marguerite-1-1a,Hydro,30.5,"MW, basis not stated",,,Innergex Inc (50%) / Desjardins Group Pension Plan (50%),,50.1971,-66.6362,gppd
+132382,Sainte-Marguerite-2,Hydro,24.0,"MW, basis not stated",,,Compagnie Gulf Power,,50.2123,-66.6583,gppd
+132383,Sainte-Marguerite-3,Hydro,882.0,"MW, basis not stated",,,Hydroelectric,,50.7128,-66.7814,gppd
+132384,Sakwi Creek,Hydro,6.0,"MW, basis not stated",,,Sakwi Creek Hydro LP,,49.3326,-121.8801,gppd
+132385,Salmon Inlet (Sechelt Creek),Hydro,17.0,"MW, basis not stated",,,,,49.6775,-123.5481,gppd
+132386,Sandy Brook,Hydro,5.5,"MW, basis not stated",,,,,48.891,-55.8228,gppd
+132387,Sandy Falls,Hydro,6.0,"MW, basis not stated",,,Umh Energy Partnership  An Ontario General Partnership of Ontario Power Generation Inc and Umh Energy Inc,,48.5113,-81.4434,gppd
+132388,Sandy Lake,Hydro,3.6,"MW, basis not stated",,,,,44.7116,-63.896,gppd
+132389,Sarcelle,Hydro,150.0,"MW, basis not stated",,,Hydroelectric,,52.6678,-76.6326,gppd
+132390,Sarnia LFG,"Other (biomass, waste, geothermal, ...)",1.6,"MW, basis not stated",,,,,42.0279,-82.5638,gppd
+132391,Saskatoon Landfill,"Other (biomass, waste, geothermal, ...)",1.6,"MW, basis not stated",,,Saskatoon Light & Power,,52.0997,-106.7057,gppd
+132392,Savona ERG,"Other (biomass, waste, geothermal, ...)",6.0,"MW, basis not stated",,,,,50.7488,-120.8551,gppd
+132393,Scarfe Lake,Hydro,2.3,"MW, basis not stated",,,1149377 Ontario Limited,,46.2659,-83.0127,gppd
+132394,Scotford (Shell),Gas,170.0,"MW, basis not stated",,,ATCO Power,,53.7985,-113.0943,gppd
+132395,Scotford Air Liquide,Gas,80.0,"MW, basis not stated",,2000.0,ATCO,,53.7987,-113.0848,gppd
+132396,Scott Falls,Hydro,22.0,"MW, basis not stated",,,Brookfield Renewable Power Inc,,47.9101,-84.7447,gppd
+132397,Seal Cove,Hydro,3.5,"MW, basis not stated",,,,,47.4574,-53.0678,gppd
+132398,Seegen 2 (Burnaby Incinerator),"Other (biomass, waste, geothermal, ...)",25.0,"MW, basis not stated",,,,,49.1864,-122.9777,gppd
+132402,Selkirk,Gas,125.0,"MW, basis not stated",,,,,50.1344,-96.8518,gppd
+132403,Senneterre,"Other (biomass, waste, geothermal, ...)",35.0,"MW, basis not stated",,,Boralex Inc,,48.3838,-77.223,gppd
+132404,Sept-Chutes,Hydro,22.0,"MW, basis not stated",,,Hydro-Québec,,47.1227,-70.8286,gppd
+132405,Serpent,Hydro,7.2,"MW, basis not stated",,,,,46.219,-82.4409,gppd
+132406,Seton,Hydro,48.0,"MW, basis not stated",,,BC Hydro,,50.6727,-121.9241,gppd
+132407,Settlers Landing,Wind,8.0,"MW, basis not stated",,,Settlers Landing Wind Development Joint Venture,,44.102,-78.6562,gppd
+132408,Seven Mile,Hydro,805.0,"MW, basis not stated",,,BC Hydro,,49.0302,-117.5041,gppd
+132409,Seven Sisters,Hydro,165.0,"MW, basis not stated",,,,,50.1204,-96.0177,gppd
+132410,Seymour,Hydro,6.0,"MW, basis not stated",,,,,44.3215,-77.782,gppd
+132411,Shand,Coal,276.0,"MW, basis not stated",,,Saskatchewan Power Corp,,49.0751,-102.8641,gppd
+132412,Shawinigan-2,Hydro,200.0,"MW, basis not stated",,,Hydro-Québec,,46.5359,-72.7673,gppd
+132413,Shawinigan-3,Hydro,194.0,"MW, basis not stated",,,Hydro-Québec,,46.5338,-72.7656,gppd
+132414,Sheerness,Coal,816.0,"MW, basis not stated",,,ATCO Power,,51.4426,-111.7919,gppd
+132415,Sheet Harbour,Hydro,10.0,"MW, basis not stated",,,,,44.9558,-62.4982,gppd
+132416,Shekak (Nagagami),Hydro,18.0,"MW, basis not stated",,,,,49.8087,-84.499,gppd
+132417,Shepard,Gas,873.0,"MW, basis not stated",,,Enmax,,50.9713,-113.8858,gppd
+132418,Shinish Creek Wind Farm,Wind,15.0,"MW, basis not stated",,,,,49.6602,-120.1222,gppd
+132419,Shipshaw,Hydro,959.1,"MW, basis not stated",,,Rio Tinto (Rt),,48.4484,-71.2148,gppd
+132420,Shuswap Falls,Hydro,6.0,"MW, basis not stated",,,BC Hydro,,50.296,-118.8133,gppd
+132421,Sidney,Hydro,4.0,"MW, basis not stated",,,,,44.1315,-77.5934,gppd
+132422,Sills Island,Hydro,2.0,"MW, basis not stated",,,,,44.21,-77.5975,gppd
+132423,Silver Falls,Hydro,48.0,"MW, basis not stated",,,,,48.6609,-89.5974,gppd
+132424,Sinnott,Wind,6.5,"MW, basis not stated",,,Canadian Hydro Developers,,49.5325,-113.9773,gppd
+132425,Sir Adam Beck 1,Hydro,450.0,"MW, basis not stated",,,,,43.1492,-79.0443,gppd
+132426,Sir Adam Beck 2,Hydro,1499.0,"MW, basis not stated",,,,,43.1456,-79.0436,gppd
+132427,Sir Adam Beck Pump,Hydro,174.0,"MW, basis not stated",,,,,43.1446,-79.0599,gppd
+132428,Sissiboo Falls,Hydro,5.3,"MW, basis not stated",,,,,44.4308,-65.8722,gppd
+132429,Sisson,Hydro,9.0,"MW, basis not stated",,,,,47.266,-67.2434,gppd
+132430,Site Nordique,Wind,4.1,"MW, basis not stated",,,Technocentre Eolien,,48.9869,-64.4527,gppd
+132431,Skookum Power (Mamquam Skookum),Hydro,25.0,"MW, basis not stated",,,,,49.7205,-122.9956,gppd
+132432,Skookumchuk,"Other (biomass, waste, geothermal, ...)",51.0,"MW, basis not stated",,,,,49.5284,-115.7578,gppd
+132433,Skyway 8,Wind,9.5,"MW, basis not stated",,,Capstone Infrastructure Corp,,44.0845,-80.3919,gppd
+132434,Slave Falls,Hydro,68.0,"MW, basis not stated",,,,,50.2221,-95.5687,gppd
+132435,Slave Lake,"Other (biomass, waste, geothermal, ...)",9.0,"MW, basis not stated",,,Slave Lake Pulp,,55.2509,-114.5181,gppd
+132436,Smoky Falls,Hydro,267.0,"MW, basis not stated",,,Ontario Power Generation,,50.0609,-82.1609,gppd
+132437,Smooth Rock Falls,Hydro,7.4,"MW, basis not stated",,,Gemini-Srf Power Corp,,49.2857,-81.6376,gppd
+132438,Snare Cascades,Hydro,4.3,"MW, basis not stated",,,,,63.4211,-116.2238,gppd
+132439,Snare Falls / Johnny Simpson,Hydro,7.4,"MW, basis not stated",,,,,63.439,-116.1873,gppd
+132440,Snare Forks,Hydro,10.2,"MW, basis not stated",,,,,63.3252,-116.2977,gppd
+132441,Snare Rapids / Ted Humphrys,Hydro,8.5,"MW, basis not stated",,,,,63.5114,-116.0053,gppd
+132442,Snowy Ridge,Wind,10.0,"MW, basis not stated",,,Snowy Ridge Wind Development Joint Venture,,44.1689,-78.6293,gppd
+132443,Soave Hydroponics,"Other (biomass, waste, geothermal, ...)",12.0,"MW, basis not stated",,,,,42.0644,-82.6805,gppd
+132444,Société de Cogénération Saint-Félicien,"Other (biomass, waste, geothermal, ...)",21.0,"MW, basis not stated",,,Green Leaf,,48.6379,-72.4337,gppd
+132445,Soderglen,Wind,70.5,"MW, basis not stated",,,Gw Power/Nexen (Advertized as 70 Mw - Keep An Eye On This),,49.5385,-113.5231,gppd
+132446,Soo River 2,Hydro,13.0,"MW, basis not stated",,,,,50.2842,-122.9776,gppd
+132447,South Branch,Wind,30.0,"MW, basis not stated",,,South Dundas Windfarm LP,,44.9437,-75.371,gppd
+132448,South Canoe,Wind,102.0,"MW, basis not stated",,,,,44.7668,-64.335,gppd
+132449,South Cape Mabou,Wind,2.0,"MW, basis not stated",,,,,46.1508,-61.3816,gppd
+132450,South Cranberry Creek 2,Hydro,9.0,"MW, basis not stated",,,Advanced Energy Systems 1 LP,,50.7716,-118.1041,gppd
+132451,South Falls,Hydro,5.0,"MW, basis not stated",,,,,45.0031,-79.3054,gppd
+132452,South Kent,Wind,270.0,"MW, basis not stated",,,South Kent Wind LP,,42.3495,-82.1071,gppd
+132453,South Side,Wind,10.0,"MW, basis not stated",,,Gengrowth LP1,,42.084,-83.0425,gppd
+132454,South Slocan,Hydro,54.0,"MW, basis not stated",,,,,49.4555,-117.5197,gppd
+132455,South Sutton Creek,Hydro,5.0,"MW, basis not stated",,,South Sutton Creek Hydro Inc,,49.2876,-125.3092,gppd
+132456,Spillimacheen,Hydro,4.0,"MW, basis not stated",,,BC Hydro,,50.9034,-116.4089,gppd
+132457,Spray,Hydro,112.0,"MW, basis not stated",,,TransAlta (100%),,51.0745,-115.4024,gppd
+132458,Springhill,Wind,1.2,"MW, basis not stated",,,,,45.6115,-64.0239,gppd
+132459,Springwood,Wind,8.2,"MW, basis not stated",,,WPD Springwood Wind Inc,,43.7838,-80.404,gppd
+132460,Spy Hill,Gas,86.0,"MW, basis not stated",,2011.0,TransAlta,,57.0335,-111.6019,gppd
+132461,Squamish Power Project,Hydro,1.0,"MW, basis not stated",,,Woodfibre LNG Ltd,,49.6761,-123.2614,gppd
+132462,St-Thomas,"Other (biomass, waste, geothermal, ...)",9.4,"MW, basis not stated",,,,,46.0639,-73.2555,gppd
+132463,St. Clair,Gas,577.0,"MW, basis not stated",,,St. Clair Power LP,,42.8973,-82.3984,gppd
+132464,St. Columban,Wind,33.0,"MW, basis not stated",,,St. Columban Energy LP,,43.5505,-81.2896,gppd
+132465,St. George,Hydro,15.0,"MW, basis not stated",,,,,45.1283,-66.8279,gppd
+132466,St. Joseph,Wind,138.0,"MW, basis not stated",,,Pattern Energy,,49.1345,-97.4205,gppd
+132467,St. Lawrence,Wind,27.0,"MW, basis not stated",,,,,46.95,-55.4293,gppd
+132468,St. Léon 1 / 2,Wind,120.5,"MW, basis not stated",,,Algonquin Power,,49.3472,-98.6345,gppd
+132469,St. Mary,Hydro,2.0,"MW, basis not stated",,,TransAlta (100%),,49.3665,-113.1087,gppd
+132470,St. Mary River,Hydro,7.0,"MW, basis not stated",,,Irrican Hydro,,49.4526,-112.7165,gppd
+132471,Stanley Adamson Powerhouse,Hydro,3.9,"MW, basis not stated",,,Trent Energy Inc,,44.3522,-78.2948,gppd
+132472,Stanton Dairy Farm,"Other (biomass, waste, geothermal, ...)",1.3,"MW, basis not stated",,,Stanton Dairy Farm,,43.1003,-81.373,gppd
+132473,Star Lake,Hydro,18.4,"MW, basis not stated",,,,,48.5523,-57.2057,gppd
+132474,Stave Falls,Hydro,91.0,"MW, basis not stated",,,BC Hydro,,49.2288,-122.3561,gppd
+132475,Steephill,Hydro,16.0,"MW, basis not stated",,,Brookfield Renewable Power Inc,,48.0778,-84.7394,gppd
+132476,Stephenville,Gas,54.0,"MW, basis not stated",,1948.0,NB Power,,48.55,-58.5818,gppd
+132477,Stewartville,Hydro,182.0,"MW, basis not stated",,,,,45.4071,-76.5064,gppd
+132478,Stinson,Hydro,5.0,"MW, basis not stated",,,,,46.5213,-80.7104,gppd
+132479,Stokke Creek,Hydro,22.0,"MW, basis not stated",,,Innergex Inc (50%) / Harrison Hydro Project (50%),,49.7111,-122.0343,gppd
+132480,Strathcona,Hydro,64.0,"MW, basis not stated",,,BC Hydro,,49.9981,-125.5856,gppd
+132481,Sturgeon Falls,Hydro,8.8,"MW, basis not stated",,,H2O Power LP,,48.7443,-92.2839,gppd
+132482,Sudbury LFG,"Other (biomass, waste, geothermal, ...)",1.6,"MW, basis not stated",,,Greater Sudbury Utilities,,46.507,-80.9002,gppd
+132483,Summerhaven,Wind,124.4,"MW, basis not stated",,,Summerhaven Wind  LP,,42.87,-79.9377,gppd
+132484,Summerside,Wind,12.0,"MW, basis not stated",,,City of Summerside Electric Utility,,46.4344,-63.8035,gppd
+132485,Summerview 1,Wind,70.2,"MW, basis not stated",,,Vision Quest (TransAlta),,49.5829,-113.7931,gppd
+132487,Sunbridge,Wind,11.2,"MW, basis not stated",,,Suncor Enrgy Inc / Enbridge Inc,,50.0781,-108.393,gppd
+132488,Suncor Utility Plant,Gas,70.0,"MW, basis not stated",,1967.0,TransAlta,,45.4019,-75.6557,gppd
+132489,Sundance,Coal,2141.0,"MW, basis not stated",,,TransAlta Corp.,,53.5075,-114.5569,gppd
+132490,Swanton Line,Wind,10.0,"MW, basis not stated",,,,,42.2638,-82.2682,gppd
+132491,Swift Rapids,Hydro,7.9,"MW, basis not stated",,,Orillia Power Generation Corp,,44.8569,-79.5396,gppd
+132492,T.-D.-Bouchard,Hydro,2.3,"MW, basis not stated",,,Algonquin Power,,45.6219,-72.9498,gppd
+132493,Taber,Wind,85.1,"MW, basis not stated",,,Enmax Green Power Inc,,49.7184,-111.9266,gppd
+132494,Talbot,Wind,98.9,"MW, basis not stated",,,Talbot Windfarm  LP,,42.4375,-81.7961,gppd
+132495,Taltson,Hydro,18.3,"MW, basis not stated",,,,,60.4186,-111.3949,gppd
+132496,Taylor Coulee,Hydro,12.7,"MW, basis not stated",,,Canadian Hydro Developers,,49.3336,-112.8871,gppd
+132497,Taylor Lumber,"Other (biomass, waste, geothermal, ...)",1.2,"MW, basis not stated",,,,,45.0447,-63.1389,gppd
+132498,Tembec Kapuskasing,"Other (biomass, waste, geothermal, ...)",15.0,"MW, basis not stated",,,,,49.4089,-82.4248,gppd
+132499,Tembec Témiscaming 1-2,"Other (biomass, waste, geothermal, ...)",58.1,"MW, basis not stated",,,Tembec Inc,,46.7094,-79.0954,gppd
+132500,Tennant Lake,Hydro,3.1,"MW, basis not stated",,,,,49.5674,-125.6215,gppd
+132501,Terrace Bay,"Other (biomass, waste, geothermal, ...)",20.0,"MW, basis not stated",,,,,48.7975,-87.1066,gppd
+132503,The Eye of the Wind,Wind,1.5,"MW, basis not stated",,,,,49.3875,-123.074,gppd
+132504,The Pas Mill,"Other (biomass, waste, geothermal, ...)",22.8,"MW, basis not stated",,,,,53.8615,-101.2175,gppd
+132505,Thelwood,Hydro,8.2,"MW, basis not stated",,,Boliden Westmin Ltd,,49.5424,-125.5642,gppd
+132506,Thibaudeau-Ricard,Hydro,5.3,"MW, basis not stated",,,Thibaudeau-Ricard Inc,,46.5529,-72.7587,gppd
+132507,Thomas Low,Hydro,4.0,"MW, basis not stated",,,Renfrew Power Generation Inc,,45.4796,-76.6894,gppd
+132508,Thorold CGS,Gas,285.0,"MW, basis not stated",,,Thorold Cogen LP,,43.1071,-79.1983,gppd
+132509,Three Sisters,Hydro,3.0,"MW, basis not stated",,,TransAlta (100%),,50.9985,-115.3746,gppd
+132510,Thunder Bay Condensing Turbine,"Other (biomass, waste, geothermal, ...)",62.4,"MW, basis not stated",,,Resolute FP Canada Inc,,48.3579,-89.2317,gppd
+132511,Thunderbay G3,"Other (biomass, waste, geothermal, ...)",135.0,"MW, basis not stated",,,Ontario Power Generation Inc,,48.3596,-89.2217,gppd
+132512,Thurso 1-2,"Other (biomass, waste, geothermal, ...)",24.0,"MW, basis not stated",,,,,45.5982,-75.2557,gppd
+132513,Tide Water,Hydro,4.2,"MW, basis not stated",,,Nova Scotia Power Inc,,44.6914,-63.8913,gppd
+132514,Tinker,Hydro,36.8,"MW, basis not stated",,,Algonquin Power,,46.8097,-67.7665,gppd
+132515,Tipella Creek,Hydro,18.0,"MW, basis not stated",,,Innergex Inc (50%) / Harrison Hydro Project (50%),,49.7409,-122.1622,gppd
+132516,Tobique,Hydro,20.0,"MW, basis not stated",,,,,46.7801,-67.6953,gppd
+132517,Tolko Kelowna Cogeneration,"Other (biomass, waste, geothermal, ...)",15.0,"MW, basis not stated",,,Tolko Industries Ltd,,49.9014,-119.4994,gppd
+132518,Topsail,Hydro,2.6,"MW, basis not stated",,,,,47.5395,-52.9191,gppd
+132519,Tors Cove,Hydro,6.9,"MW, basis not stated",,,,,47.2107,-52.8483,gppd
+132520,Toulnustouc,Hydro,526.0,"MW, basis not stated",,,Hydro-Québec,,49.9705,-68.1591,gppd
+132521,Trail Road LFG,"Other (biomass, waste, geothermal, ...)",6.0,"MW, basis not stated",,,Powertrail Inc,,45.2372,-75.7637,gppd
+132522,TransAlta Sarnia Cogeneration,Gas,444.0,"MW, basis not stated",,,TransAlta Generation Partnership  An Alberta General Partnership of TransAlta Generation Ltd and TransAlta Corp,,42.9346,-82.4381,gppd
+132523,Trenche,Hydro,302.0,"MW, basis not stated",,,Hydro-Québec,,47.7521,-72.8783,gppd
+132524,Trenton,Coal,307.0,"MW, basis not stated",,,,,45.6211,-62.6481,gppd
+132525,Tretheway Creek,Hydro,21.2,"MW, basis not stated",,,Innergex Inc,,49.7038,-122.0796,gppd
+132526,Trethewey Falls,Hydro,2.0,"MW, basis not stated",,,,,44.9884,-79.2714,gppd
+132527,Truro Heights,Wind,4.0,"MW, basis not stated",,,Truro Heights Community Wind Inc,,45.3181,-63.3411,gppd
+132528,Tufts Cove,Gas,500.0,"MW, basis not stated",,,,,44.6782,-63.5946,gppd
+132529,Tusket,Hydro,2.7,"MW, basis not stated",,,,,43.8821,-65.9778,gppd
+132530,Twin Falls,Hydro,27.5,"MW, basis not stated",,,H2O Power LP,,48.7468,-80.5817,gppd
+132531,Twin Falls (Iron Ore),Hydro,225.0,"MW, basis not stated",,,,,53.4963,-64.5158,gppd
+132532,Twin Falls (Kagiano),Hydro,5.0,"MW, basis not stated",,,Kagiano Power Corp,,49.1899,-86.1172,gppd
+132533,Twin Rivers,"Other (biomass, waste, geothermal, ...)",39.0,"MW, basis not stated",,,,,47.3702,-68.3318,gppd
+132534,Tyson Creek,Hydro,9.0,"MW, basis not stated",,,,,49.8371,-123.6858,gppd
+132535,Témiscouata 1,Wind,23.5,"MW, basis not stated",,,Boralex,,47.6363,-69.1225,gppd
+132537,UBC Nexterra Bioenergy Research and Demonstration Facility,"Other (biomass, waste, geothermal, ...)",2.0,"MW, basis not stated",,,,,49.2602,-123.2545,gppd
+132538,UNBC Bioenergy Plant,"Other (biomass, waste, geothermal, ...)",4.4,"MW, basis not stated",,,University of Northern British Columbia,,53.8926,-122.8149,gppd
+132539,Umbata Falls,Hydro,23.0,"MW, basis not stated",,,Umbata Falls LP,,48.5358,-86.1442,gppd
+132540,Underwood,Wind,181.5,"MW, basis not stated",,,Enbridge Renewable Energy Infrastructure LP,,44.3416,-81.4533,gppd
+132541,Upper Bear,Hydro,10.0,"MW, basis not stated",,,,,49.7954,-123.5721,gppd
+132542,Upper Bonnington,Hydro,66.0,"MW, basis not stated",,,,,49.4601,-117.4842,gppd
+132543,Upper Clowhom,Hydro,11.0,"MW, basis not stated",,,Hydromax Energy Ltd,,49.8543,-123.4461,gppd
+132544,Upper Lake Falls,Hydro,5.4,"MW, basis not stated",,,,,44.1574,-64.9984,gppd
+132545,Upper Lillooet River,Hydro,81.4,"MW, basis not stated",,,Innergex (66.7%) / Ledcor Power Group (33.3%),,50.657,-123.4476,gppd
+132547,Upper Salmon,Hydro,84.0,"MW, basis not stated",,,,,48.1835,-56.1725,gppd
+132548,Upper St Croix,Hydro,2.0,"MW, basis not stated",,,,,44.9267,-64.0394,gppd
+132549,Upper Stave River,Hydro,33.0,"MW, basis not stated",,,Innergex Inc (50%) / Harrison Hydro Project (50%),,49.566,-122.3503,gppd
+132550,Valerie Falls,Hydro,10.0,"MW, basis not stated",,,Valerie Falls Ltd Partnership,,48.7918,-91.705,gppd
+132551,Valley Power,"Other (biomass, waste, geothermal, ...)",12.0,"MW, basis not stated",,,Algonquin Power,,53.2063,-114.9826,gppd
+132552,Valleyview,Gas,90.0,"MW, basis not stated",,2001.0,GE & Plutonic Power,,54.94,-117.237,gppd
+132553,Vanderwell Contractors (1971),"Other (biomass, waste, geothermal, ...)",4.0,"MW, basis not stated",,,Vanderwell Contractors (1971),,55.264,-114.5893,gppd
+132554,Vegreville Biodigester,"Other (biomass, waste, geothermal, ...)",1.0,"MW, basis not stated",,,Highmark Renewables,,53.6934,-111.9786,gppd
+132555,Vents du Kempt,Wind,101.1,"MW, basis not stated",,,Le Club Éolectric (51%),,48.3172,-67.1408,gppd
+132556,Victoria Junction,Oil,66.0,"MW, basis not stated",,1975.0,Eolectric,,46.1668,-60.1151,gppd
+132557,Viger-Denonville,Wind,24.6,"MW, basis not stated",,,Innergex Inc (50%) / RCM of Rivière-du-Loup,,47.9173,-69.216,gppd
+132558,Volcano Creek,Hydro,18.0,"MW, basis not stated",,,,,56.7289,-130.5977,gppd
+132559,W.R. Beatty,Hydro,11.7,"MW, basis not stated",,,Waltham Énergie  Sec/Hydro-Pontiac Inc,,45.9167,-76.9223,gppd
+132560,Wabageshik,Hydro,3.4,"MW, basis not stated",,,,,46.3163,-81.5207,gppd
+132561,Wahleach,Hydro,65.0,"MW, basis not stated",,,BC Hydro,,49.2366,-121.6807,gppd
+132562,Wainfleet,Wind,9.0,"MW, basis not stated",,,Wainfleet Wind Energy Inc,,42.8978,-79.3854,gppd
+132563,Wainwright Falls,Hydro,1.1,"MW, basis not stated",,,,,49.8217,-92.8763,gppd
+132564,Walden North,Hydro,16.0,"MW, basis not stated",,,Innergex (51%) / Cayoose Creek Development Corp (49%),,50.6605,-121.9833,gppd
+132565,Walter Hardman,Hydro,8.0,"MW, basis not stated",,,BC Hydro,,50.8139,-118.06,gppd
+132566,Walton Community Wind Project,Wind,2.0,"MW, basis not stated",,,Scotian Wind Fields,,45.197,-63.9688,gppd
+132567,Waneta,Hydro,493.2,"MW, basis not stated",,,BC Hydro (33%) / Teck Metals (66%),,49.0041,-117.6129,gppd
+132568,Waneta Expansion,Hydro,335.0,"MW, basis not stated",,,Fortis Inc (51%) / Columbia Power (32.5%) / Columbia Basin Trust (16.5%),,49.0047,-117.616,gppd
+132569,Wasdell Falls,Hydro,1.6,"MW, basis not stated",,,Wasdell Falls Power Corp,,44.7808,-79.2937,gppd
+132570,Water Street Pumphouse,Hydro,1.3,"MW, basis not stated",,,Peterborough Utilities Commission,,44.3371,-78.3131,gppd
+132571,Waterloo,Hydro,8.0,"MW, basis not stated",,,Saskatchewan Power Corp,,59.6319,-109.0555,gppd
+132572,Waterloo LFG,"Other (biomass, waste, geothermal, ...)",4.6,"MW, basis not stated",,,,,43.4375,-80.5801,gppd
+132573,Waterton Hydro,Hydro,3.0,"MW, basis not stated",,,TransAlta (100%),,49.3291,-113.6732,gppd
+132574,Waterton Wind,Wind,3.9,"MW, basis not stated",,,Vision Quest (TransAlta),,49.1897,-113.6806,gppd
+132575,Watsons Brook,Hydro,9.3,"MW, basis not stated",,,,,48.9415,-57.9282,gppd
+132576,Watts Wind,Wind,1.5,"MW, basis not stated",,,,,44.8991,-62.4661,gppd
+132577,Wawaitin,Hydro,15.0,"MW, basis not stated",,,Umh Energy Partnership  An Ontario General Partnership of Ontario Power Generation Inc and Umh Energy Inc,,48.3472,-81.4806,gppd
+132578,Wawatay,Hydro,13.5,"MW, basis not stated",,,,,48.6604,-86.2325,gppd
+132579,Wedgeport (Watts Wind II),Wind,1.6,"MW, basis not stated",,,,,43.7528,-66.0139,gppd
+132580,Weedon,Hydro,4.5,"MW, basis not stated",,,Ville de Sherbrooke /Hydro Sherbrooke,,45.6617,-71.4636,gppd
+132581,Weican R/D,Wind,10.0,"MW, basis not stated",,,Weican,,47.0329,-64.0168,gppd
+132582,Welland,Hydro,12.0,"MW, basis not stated",,,,,43.1547,-79.1924,gppd
+132583,Wellington,Hydro,5.0,"MW, basis not stated",,,Saskatchewan Power Corp,,59.6274,-109.0178,gppd
+132584,Wells,Hydro,239.0,"MW, basis not stated",,,Brookfield Renewable Power Inc,,46.4315,-83.3859,gppd
+132585,West Cape 1,Wind,19.8,"MW, basis not stated",,,Suez Renewable Energy,,46.7197,-64.3694,gppd
+132587,West Lincoln Niagara Region Wind Farm,Wind,230.0,"MW, basis not stated",,,,,42.9993,-79.5035,gppd
+132588,West Lorne Biooil Cogeneration,"Other (biomass, waste, geothermal, ...)",3.0,"MW, basis not stated",,,,,42.6039,-81.6116,gppd
+132589,West Nipissing,Hydro,8.7,"MW, basis not stated",,,West Nipissing Power Generation,,46.3695,-79.9357,gppd
+132590,West Windsor,Gas,122.8,"MW, basis not stated",,,West Windsor Power,,42.2807,-83.0876,gppd
+132591,Westbury,Hydro,4.3,"MW, basis not stated",,,Ville de Sherbrooke /Hydro Sherbrooke,,45.498,-71.6201,gppd
+132592,Westlock (Dapp),"Other (biomass, waste, geothermal, ...)",17.0,"MW, basis not stated",,,Drayton Valley Power (SPRD Program),,54.4153,-114.1769,gppd
+132593,Weyerhaeuser Grande Prairie,"Other (biomass, waste, geothermal, ...)",48.0,"MW, basis not stated",,,Weyerhaeuser,,55.0711,-118.6907,gppd
+132594,Weymouth Falls,Hydro,19.2,"MW, basis not stated",,,,,44.4075,-65.9491,gppd
+132595,Whatshan,Hydro,54.0,"MW, basis not stated",,,BC Hydro,,49.9106,-118.0718,gppd
+132596,Whistler,Hydro,7.6,"MW, basis not stated",,,Rockford Energy Corp,,50.1062,-122.9458,gppd
+132597,Whitby,Gas,50.0,"MW, basis not stated",,1998.0,BC Hydro,,43.8594,-78.9033,gppd
+132598,White Otter Falls,Hydro,5.5,"MW, basis not stated",,,Nipiy-Wof Hydrokap LP,,49.2189,-82.6888,gppd
+132599,White River,"Other (biomass, waste, geothermal, ...)",7.5,"MW, basis not stated",,,,,48.594,-85.3008,gppd
+132600,White Rock,Hydro,2.9,"MW, basis not stated",,,,,45.0623,-64.3807,gppd
+132601,Whitecourt,"Other (biomass, waste, geothermal, ...)",25.0,"MW, basis not stated",,,Whitecourt Power Partnership,,54.1624,-115.7336,gppd
+132602,Whitedog Falls,Hydro,68.0,"MW, basis not stated",,,,,50.1145,-94.8691,gppd
+132603,Whitehorse,Hydro,40.0,"MW, basis not stated",,,,,60.6984,-135.0435,gppd
+132604,Whittington,Wind,6.2,"MW, basis not stated",,,WPD Whittington Wind Inc,,44.0045,-80.1628,gppd
+132605,Whynotts,Wind,4.0,"MW, basis not stated",,,,,44.4078,-64.4662,gppd
+132606,Williams Lake,"Other (biomass, waste, geothermal, ...)",68.0,"MW, basis not stated",,,Atlantic Power Corp,,52.1613,-122.1712,gppd
+132607,Wilson's Falls,Hydro,2.3,"MW, basis not stated",,,Bracebridge Generation Limited,,45.0624,-79.3106,gppd
+132608,Windsor Cogeneration,Gas,68.0,"MW, basis not stated",,1996.0,Capital Power,,42.2876,-82.9803,gppd
+132609,Wintering Hills,Wind,88.0,"MW, basis not stated",,,Suncor / Teck,,51.2214,-112.5779,gppd
+132610,Wm Ottawa Landfill,"Other (biomass, waste, geothermal, ...)",6.4,"MW, basis not stated",,,Waste Management of Canada Corp,,45.2816,-75.9593,gppd
+132611,Wolfe Island,Wind,197.8,"MW, basis not stated",,,Melancthon Wolfe Wind LP,,44.179,-76.4725,gppd
+132612,Woolwich Bio-En,"Other (biomass, waste, geothermal, ...)",2.9,"MW, basis not stated",,,Woolwich Bio-En Inc,,43.6043,-80.5497,gppd
+132613,Wreck Cove,Hydro,200.0,"MW, basis not stated",,,,,46.5314,-60.4402,gppd
+132614,Wuskwatim,Hydro,211.0,"MW, basis not stated",,,Wuskwatim Power Ltd,,55.5383,-98.4938,gppd
+132615,Yellowhead,Gas,138.0,"MW, basis not stated",,,Saskatchewan Power Corp,,52.7234,-108.2318,gppd
+132616,York Energy Centre,Gas,393.0,"MW, basis not stated",,,York Energy Centre LP,,44.0757,-79.5309,gppd
+132617,Zeballos Lake,Hydro,23.0,"MW, basis not stated",,,,,50.0535,-126.7797,gppd
+132618,Zellstoff Celgar Mill,"Other (biomass, waste, geothermal, ...)",78.0,"MW, basis not stated",,,Mercer International Group,,49.3361,-117.7275,gppd
+132619,Zephyr,Wind,10.0,"MW, basis not stated",,,,,42.9238,-81.9063,gppd
+152775,WindCharger Battery Storage,Storage (BESS),10.0,"MW, basis not stated",,2020.0,,TransAlta,49.58285,-113.794236,osm
+152776,,Storage (BESS),1.0,"MW, basis not stated",,2013.0,,,51.36534,-116.526917,osm
+153012,Oneida Energy Storage,Storage (BESS),250.0,"MW, basis not stated",,2025.0,Northland Power Inc.,Oneida LP,42.829201,-80.060881,osm
+153117,Elmsdale Battey Storage,Storage (BESS),6.0,"MW, basis not stated",,,,Nova Scotia Power,44.963538,-63.49903,osm
+153118,WEICan R&D Park,Storage (BESS),1.0,"MW, basis not stated",,,,Wind Energy Institute of Canada,47.032823,-64.01705,osm
+171776,,Solar PV,3.4,"MW, basis not stated",,,,Ameresco,45.82593,-66.447876,osm
+171777,,Solar PV,5.5,"MW, basis not stated",,,,Ameresco,45.825282,-66.442547,osm
+175140,Equinix TR1,Data center,,,,,,Equinix,43.644529,-79.384389,osm_dc
+181133,Pathway Communications,Data center,,,,1995.0,,,43.857356,-79.356543,osm_dc
+181243,,Data center,,,,,,,49.274393,-122.912312,osm_dc
+181271,Centre de données d'Hydro-Québec,Data center,,,,,,Hydro-Québec,45.883905,-72.527888,osm_dc
+177764,,Data center,,,,,,,49.264798,-123.103763,osm_dc
+180173,MT2,Data center,,,,,,Equinix,45.412619,-74.050506,osm_dc
+176554,Rack & Data,Data center,,,,,,,43.423052,-80.472772,osm_dc
+181438,The Internet Centre Inc,Data center,,,,,,,53.477329,-113.475935,osm_dc
+179269,Cologix,Data center,,,,,,Cologix,45.879305,-72.546429,osm_dc
+177401,Colo RIve-Sud,Data center,,,,,,,45.522956,-73.520165,osm_dc
+181558,,Data center,,,,,,,44.654981,-63.594253,osm_dc
+178804,Equinix VA1,Data center,,,,,,Equinix,49.260569,-123.01124,osm_dc
+179278,VAN4,Data center,,,,,,Cologix,49.28355,-123.108711,osm_dc
+179027,,Data center,,,,,,,49.284509,-123.111689,osm_dc
+181757,Hive Digital Technologies,Data center,,,,,,,45.636864,-74.287993,osm_dc
+176308,VAN2,Data center,,,,,,Cologix,49.286962,-123.119472,osm_dc
+175990,VAN1,Data center,,,,,,Cologix,49.284456,-123.111783,osm_dc
+180305,VAN5,Data center,,,,,,Cologix,49.284417,-123.111845,osm_dc
+179151,,Data center,,,,,,Carrier Connect Data Solutions,49.287624,-123.115111,osm_dc
+181829,Colosseum Online Inc.,Data center,,,,,,,43.779373,-79.489782,osm_dc
+181892,Telus M3 Data Center,Data center,,,planned,,,,49.266638,-123.102272,osm_dc
+176216,Qu Data Centres CGY1,Data center,,,,,,Qu Data Centres,51.055991,-113.990197,osm_dc
+181898,Qu Edmonton EDM1,Data center,,,,,,Qu,53.543407,-113.495991,osm_dc
+176362,Wolfpaw EDM1,Data center,,,,,,Wolfpaw,53.541463,-113.492734,osm_dc
+180268,eStruxture CAL-2,Data center,,,,,,eStruxture,51.201525,-113.932706,osm_dc
+181901,eStruxture CAL-3,Data center,,,,,,eStruxture,51.20156,-113.932138,osm_dc
+181902,Sturgeon Data Centre,Data center,,,,,,Meta,53.824502,-113.198728,osm_dc
+181903,Prairie Sky Strathmore Campus,Data center,,,,,,Prairie Sky Data Solutions,51.032514,-113.396999,osm_dc
+178932,Whipcord LDC01,Data center,,,,,,Whipcord Edge,49.735399,-112.800421,osm_dc
+175708,,Data center,,,,,,ThinkTel Communications,53.544125,-113.494215,osm_dc
+181906,Teton Digital Northern Forge Campus (Approximate Location),Data center,,,,,,Teton Digital,54.376393,-116.801147,osm_dc
+181907,Bitdeer Fox Creek (Approximate Location),Data center,,,,,,,54.390671,-116.820317,osm_dc
+181909,Beacon Heartland AI Data Center Hub,Data center,,,,,,Beacon Data Centers,53.84107,-113.19407,osm_dc
+181910,4WEB Edmonton Data Centre,Data center,,,,,,4Web,53.569778,-113.567666,osm_dc
+176969,eStruxture CAL-1,Data center,,,,,,,50.99236,-113.955743,osm_dc
+178810,Equinix,Data center,,,,,,Equinix,51.047982,-114.009374,osm_dc
+180932,Cologix CGY1,Data center,,,,,,Cologix,51.047217,-114.080123,osm_dc
+176011,DataHiveTwo,Data center,,,,,,DataHive,51.046542,-114.079264,osm_dc
+178809,Equinix Calgary CL1,Data center,,,,,,Equinix,51.045291,-114.068868,osm_dc
+182001,Telus,Data center,,,,,,,43.705005,-79.360532,osm_dc
+182025,11:11 Systems,Data center,,,,,,,43.598248,-79.750131,osm_dc
+182027,11:11 Systems,Data center,,,,,,,43.603315,-79.735382,osm_dc
+182079,Keel Infrastructure,Data center,,,,,,,45.392644,-71.930889,osm_dc
+179740,,Data center,,,,,,,43.644642,-79.384175,osm_dc
+177565,Edgeconnex Toronto,Data center,,,,,,EdgeConneX,43.809286,-79.342588,osm_dc
+177474,Digital Realty Toronto YYZ10,Data center,,,,,,,43.838316,-79.323474,osm_dc
+182159,Urbacon Data Centre,Data center,,,,,,,43.740701,-79.620904,osm_dc
+182164,Compass,Data center,,,,,,Compass,43.601622,-79.528969,osm_dc
+182190,Rogers Data Center,Data center,,,,,,,43.844291,-79.364859,osm_dc
+178805,Equinix Markham TR5,Data center,,,,,,Equinix,43.846849,-79.333177,osm_dc
+177475,Digital Realty Toronto YYZ11,Data center,,,,,,Digital Realty,43.778949,-79.540643,osm_dc
+176215,Qu Data Centres CGY2,Data center,,,,,,Qu Data Centres,51.04387,-114.09216,osm_dc
+182342,Marysville Place,Data center,,,,,,,45.978243,-66.58879,osm_dc
+180418,Cologix TOR4,Data center,,,,,,,43.850741,-79.342653,osm_dc
+178393,VAN3,Data center,,,,,,Cologix,49.259432,-123.029666,osm_dc
+178808,Equinix KA1,Data center,,,,,,Equinix,50.675557,-120.379876,osm_dc
+182631,RBC Guelph Data Centre,Data center,,,,,,Royal Bank of Canada,43.496874,-80.208703,osm_dc
+182669,,Data center,,,,,,Vidéotron,45.528623,-73.610646,osm_dc
+182810,Ascent TOR1,Data center,,,,,,"Ascent, LLC",43.427496,-80.371994,osm_dc
+182820,CGI,Data center,,,,,,,43.601323,-79.74629,osm_dc
+176062,Telus Calgary Internet Data Centre,Data center,,,,,,,51.043952,-114.09597,osm_dc
+176521,Equinix TR2,Data center,,,,,,Equinix,43.650928,-79.361767,osm_dc
+176771,Cyxtera Toronto YYZ1,Data center,,,,,,Cyxtera,43.594507,-79.753128,osm_dc
+178807,Equinix OT1,Data center,,,,,,Equinix,45.57467,-75.398413,osm_dc
+183025,Ministry of Government Services Data Centre,Data center,,,,,,The Government of Ontario,43.484099,-80.194152,osm_dc
+183081,,Data center,,,,,,,43.604881,-79.740136,osm_dc
+183090,Maxxam Analytics International Inc.,Data center,,,,,,,43.60568,-79.741216,osm_dc
+183260,Bell Aliant PEI,Data center,,,,,,Bell Canada,46.251017,-63.143695,osm_dc
+179271,,Data center,,,,,,,45.497226,-73.563403,osm_dc
+176968,Equinix CL3 Calgary,Data center,,,,,,Equinix,50.976621,-113.956589,osm_dc
+177758,Vantage Data Centers Montreal I,Data center,,,,,,Vantage Data Centers,45.486669,-73.756131,osm_dc
+183476,Telus,Data center,,,,,,,49.143207,-102.994495,osm_dc
+183505,,Data center,,,,,,,43.833351,-79.320538,osm_dc
+183506,Rogers,Data center,,,,,,,43.826884,-79.343188,osm_dc
+177048,Nüday Networks,Data center,,,,,,,43.826949,-79.334479,osm_dc
+176743,Equinix TR6,Data center,,,,,,Equinix,43.743841,-79.716656,osm_dc
+176742,Equinix TR7,Data center,,,,,,Equinix,43.744941,-79.717826,osm_dc
+183787,,Data center,,,,,,Amazon,45.623691,-73.381301,osm_dc
+183837,Telus Kamloops Data Centre,Data center,,,,,,,50.677138,-120.377428,osm_dc
+183886,SaskTel,Data center,,,,,,,50.287673,-107.825843,osm_dc
+183887,SaskTel,Data center,,,,,,,50.284749,-107.802369,osm_dc
+179744,,Data center,,,,,,,44.337386,-79.67047,osm_dc
+178449,Vantage Montreal II,Data center,,,,,,Vantage Data Centers,45.474637,-73.800069,osm_dc
+178803,Equinix IBX (WI1),Data center,,,,,,Equinix,49.825022,-97.178015,osm_dc
+176772,Cyxtera Toronto YYZ2,Data center,,,,,,Cyxtera,43.838268,-79.316742,osm_dc
+184238,,Data center,,,,,,Bell Canada,45.530188,-73.606836,osm_dc
+184450,Hut 8,Data center,,,,,,Hut 8,50.092962,-110.738477,osm_dc
+177795,,Data center,,,,,,,51.301813,-113.982923,osm_dc
+184593,QScale,Data center,,,,,,,46.676157,-71.325063,osm_dc
+184762,,Data center,,,,,,Amazon,45.62299,-73.38246,osm_dc
+185164,Microsoft centre de données de Lévis,Data center,,,under construction,,,Pomerleau,46.70795,-71.258448,osm_dc
+185165,Microsoft centre de données de L’Ancienne-Lorette,Data center,,,under construction,,,,46.790331,-71.347707,osm_dc
+185166,Microsoft centre de données Donnaconna,Data center,,,under construction,,,,46.683532,-71.716041,osm_dc
+180306,Cologix,Data center,,,,,,Cologix,45.480786,-73.769792,osm_dc
+186079,OVHcloud Beauharnois Data Center,Data center,,,,,,OVHcloud,45.308611,-73.89401,osm_dc
+177757,Vantage Data Centers,Data center,,,,,,Vantage Data Centers,46.795077,-71.30511,osm_dc
+186360,Data center of Université Laval,Data center,,,,2019.0,Laval University,,46.781336,-71.281103,wikidata_dc

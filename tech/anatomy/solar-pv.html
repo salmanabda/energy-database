@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solar PV plant anatomy</title>
+<meta name="claude:search" content="An illustrated explainer of a utility-scale solar photovoltaic plant, level by level from a single silicon cell to the module, string, tracker row, power block, whole plant and grid substation. Each level has a technical drawing with numbered parts and a parts list, followed by a table of voltage and current at every step and a chain of typical energy losses. Styled like an engineering drawing sheet in navy, blue and amber.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a technical explainer for an energy researcher, calm and exact
+   IDEA an engineering drawing set: one sheet per level, numbered balloons and a parts list
+   PICTURE each level drawn large (cell section, exploded module, string, tracker, block, plant, substation)
+   COLOUR Joule brand: navy ground for the header, white sheets, blue silicon, amber sun and current
+   TYPE Source Serif 4 600 headings + Inter text
+   LAYOUT header with a zoom ladder of all seven levels; then sheets, drawing left and parts list right; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1830);--ink:light-dark(#0e2240,#e8eef6);--mute:light-dark(#4a5b74,#a9b8cc);--rule:light-dark(#d9e1ea,#22385a);--panel:light-dark(#f3f6fa,#10213d);--navy:#0e2240;--blue:#1450a3;--sky:#2b8fd6;--sun:#f2a93b;--si:light-dark(#1b3f7a,#2a5aa6);--poly:light-dark(#5f86c4,#6f95d0);--metal:light-dark(#9aa7b5,#7d8ca0);--glass:light-dark(#bfe0f5,#3d6f99);--enc:light-dark(#efe9d6,#4d5566);--ground:light-dark(#e9e3d4,#1d2b42);--line:light-dark(#0e2240,#c9d6e6)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,5vw,52px)}
+h2{font-size:clamp(24px,3vw,32px)}
+h3{font-size:20px}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{background:var(--navy);color:#fff}
+.hero p{color:#c9d6e6;max-width:62ch;font-size:17px;margin:14px 0 0}
+.ladder{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;margin-top:28px}
+.ladder a{display:block;text-decoration:none;background:#13305a;border-radius:6px;padding:8px 8px 10px;border:1px solid #23477c;transition:border-color .2s}
+.ladder a:hover,.ladder a:focus-visible{border-color:var(--sun);outline:none}
+.ladder .mini{position:relative;height:92px;background:#f6f8fb;border-radius:3px}
+.ladder .mini svg{position:absolute;inset:0;width:100%;height:100%}
+.ladder b{display:block;font-weight:600;margin-top:8px;font-size:15px}
+.ladder small{display:block;color:#a9c3e3;font-size:13px;white-space:nowrap}
+.sheet{border-top:1px solid var(--rule)}
+.sheet .wrap{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:start}
+.fig{position:relative;min-height:420px;background:var(--panel);border:1px solid var(--rule);border-radius:6px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.sheet .wrap>div:first-child{position:sticky;top:20px}
+.tb{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--mute);margin-top:8px}
+.no{color:var(--blue);font-weight:600}
+:root[data-theme=dark] .no{color:var(--sky)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
+.chips span{background:var(--panel);border:1px solid var(--rule);border-radius:99px;padding:3px 11px;font-size:14px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.txt p{margin:0 0 14px}
+ol.bom{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+ol.bom li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;padding:8px 0;border-bottom:1px solid var(--rule);font-size:15px}
+ol.bom i{font-style:normal;width:24px;height:24px;border-radius:50%;background:var(--sun);color:var(--navy);font-weight:600;font-size:13px;display:grid;place-items:center}
+ol.bom em{font-style:normal;color:var(--mute)}
+svg text{font-family:Inter,system-ui,sans-serif}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}
+th,td{padding:8px 10px;border-bottom:1px solid var(--rule);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{font-weight:600;font-size:14px;color:var(--mute)}
+td .bar{display:inline-block;height:9px;border-radius:2px;vertical-align:middle;margin-right:8px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.lede{color:var(--mute);margin:10px 0 20px;max-width:65ch}
+.loss{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 4.2em;gap:10px;align-items:center;font-size:15px;padding:5px 0;border-bottom:1px solid var(--rule)}
+.loss .track{height:16px;background:var(--panel);border-radius:2px;position:relative}
+.loss .fill{position:absolute;inset:0 auto 0 0;background:var(--blue);border-radius:2px}
+.loss .cut{position:absolute;top:0;bottom:0;background:var(--sun)}
+.loss .gain{position:absolute;top:0;bottom:0;background:var(--sky)}
+.loss b{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pr{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(40px,6vw,64px);line-height:1;color:var(--blue)}
+:root[data-theme=dark] .pr{color:var(--sky)}
+.note{font-size:14px;color:var(--mute)}
+footer{border-top:1px solid var(--rule)}
+@media(max-width:900px){.ladder{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.ladder a{flex:0 0 150px;scroll-snap-align:start}}
+@media(max-width:760px){.sheet .wrap,.two{grid-template-columns:minmax(0,1fr)}.fig{min-height:300px}.sheet .wrap>div:first-child{position:static}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 5px}td .bar{display:none}.loss{grid-template-columns:minmax(0,8.5em) minmax(0,1fr) 3.8em;font-size:14px}}
+@media(prefers-reduced-motion:reduce){.ladder a{transition:none}}
+</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512' width='512' height='512'%3E%3Crect width='512' height='512' rx='96' fill='%230e2240'/%3E%3Cg transform='translate(76,60) scale(3.6)'%3E%3Ccircle cx='50' cy='13' r='8' fill='%23f2a93b'/%3E%3Cpath d='M20 57 A30 30 0 0 1 80 57 Z' fill='%23ffffff'/%3E%3Cpath d='M44.6 27.5 A30 30 0 0 1 55.4 27.5 L55.4 57 L44.6 57 Z' fill='%232b8fd6'/%3E%3Crect x='24' y='61' width='52' height='20' fill='%23ffffff'/%3E%3Crect x='14' y='85' width='72' height='7' rx='2' fill='%23ffffff'/%3E%3C/g%3E%3C/svg%3E"><style>@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap");
+.gs-top{background:#0e2240;color:#c9d6e6;font:12.5px/1 "Inter",system-ui,sans-serif;padding:8px 24px;display:flex;gap:18px;
+  justify-content:space-between;flex-wrap:wrap}
+.gs-top a{color:#fff;text-decoration:none}.gs-top a:hover{text-decoration:underline}
+.gs-head{background:#fff;color:#0e2240;display:flex;align-items:center;gap:22px;padding:0 24px;min-height:64px;flex-wrap:wrap;
+  font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;position:relative;z-index:1000;border-bottom:1px solid #d9e1ea}
+.gs-brand{display:flex;align-items:center;gap:11px;color:#0e2240;text-decoration:none;font:600 19px/1 "Source Serif 4",Georgia,serif}
+.gs-brand .jo-logo{display:block;height:36px;width:auto}
+.gs-brand b{font:400 13px/1 "Inter",system-ui,sans-serif;color:#5b6b80;margin-left:2px}
+.gs-nav{display:flex;flex-wrap:wrap;gap:0;margin-left:auto;align-self:stretch}
+.gs-nav a{color:#0e2240;text-decoration:none;padding:0 11px;font-size:14px;font-weight:500;display:flex;align-items:center;
+  border-bottom:2px solid transparent;margin-bottom:-1px}
+.gs-nav a:hover{color:#1450a3}
+.gs-nav a.on{color:#1450a3;border-bottom-color:#1450a3}
+.gs-nav a:focus-visible,.gs-brand:focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+.gs-menu{display:none;margin-left:auto;background:none;border:1px solid #d9e1ea;color:#0e2240;border-radius:4px;
+  padding:4px 10px;font-size:18px;cursor:pointer}
+.gs-dd{position:relative;display:flex;align-items:stretch}
+.gs-dd>button{background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;color:#0e2240;font:500 14px "Inter",system-ui,sans-serif;
+  padding:0 11px;cursor:pointer;display:flex;align-items:center;gap:4px}
+.gs-dd>button:after{content:"";border:4px solid transparent;border-top-color:currentColor;margin-top:4px}
+.gs-dd.on>button{color:#1450a3;border-bottom-color:#1450a3}.gs-dd>button:hover{color:#1450a3}
+.gs-dd>button:focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+.gs-sub{display:none;position:absolute;top:100%;left:0;min-width:230px;background:#fff;border:1px solid #d9e1ea;border-radius:0 0 6px 6px;
+  box-shadow:0 8px 20px rgba(14,34,64,.12);padding:6px 0;z-index:1001}
+.gs-dd:hover .gs-sub,.gs-dd:focus-within .gs-sub{display:block}
+.gs-sub a{display:block;padding:8px 16px;border:0;margin:0;font-weight:400}.gs-sub a.on{color:#1450a3;font-weight:600;border:0}
+.gs-sub a small{display:block;color:#5b6b80;font-size:12px}
+@media(max-width:1020px){.gs-menu{display:block}.gs-nav{display:none;width:100%;padding-bottom:10px;flex-direction:column}
+  .gs-nav.open{display:flex}.gs-nav a{padding:9px 4px;border-bottom:0}
+  .gs-dd{flex-direction:column;align-items:stretch}.gs-dd>button{padding:9px 4px;border:0;justify-content:flex-start}
+  .gs-sub{display:block;position:static;box-shadow:none;border:0;padding:0 0 4px 14px;min-width:0}.gs-sub a{padding:7px 4px}}
+.gs-foot{border-top:3px solid #f2a93b;background:#0e2240;color:#a9bbd0;font:13.5px/1.7 "Inter",system-ui,sans-serif;padding:40px 24px 30px;margin-top:64px}
+.gs-foot a{color:#e3ebf5;text-decoration:none}.gs-foot a:hover{text-decoration:underline}
+.gs-foot .in{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:24px 40px}
+.gs-foot h4{color:#fff;font:600 14px/1.3 "Inter",sans-serif;margin:0 0 8px}
+.gs-foot .nm{color:#fff;font:600 18px/1.3 "Source Serif 4",Georgia,serif;margin-bottom:6px}
+.gs-foot .legal{max-width:1200px;margin:28px auto 0;padding-top:16px;border-top:1px solid rgba(255,255,255,.12);font-size:12.5px}
+@media(max-width:760px){.gs-foot .in{grid-template-columns:1fr 1fr}.gs-top span+span{display:none}}
+</style><style>
+.th-tabs{display:flex;flex-wrap:wrap;gap:0;margin:0 0 18px;border-bottom:1px solid #d9e1ea;font:500 14.5px/1 "Inter",system-ui,sans-serif}
+.th-tabs a{padding:11px 14px;color:#33465f;text-decoration:none;border-bottom:2px solid transparent;margin-bottom:-1px}
+.th-tabs a:hover{color:#1450a3}.th-tabs a.on{color:#1450a3;border-bottom-color:#1450a3;font-weight:600}
+.th-tabs a:focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+.th-tabbar{background:#fff;border-bottom:1px solid #d9e1ea;padding:0 max(5vw,16px)}
+.th-tabbar .th-tabs{margin:0;border-bottom:0;max-width:1280px}
+</style></head>
+<body>
+<div class="gs-top"><span>Free and open energy data, sourced value by value</span><span><a href="../../news.html">News</a> &nbsp; <a href="../../contact.html">Contact</a></span></div><header class="gs-head"><a class="gs-brand" href="../../index.html"><svg class="jo-logo" role="img" aria-label="Joule Intelligence" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 312 56" width="201" height="36"><g transform="translate(4,4) scale(0.48)"><circle cx="50" cy="13" r="8" fill="#f2a93b"/><path d="M20 57 A30 30 0 0 1 80 57 Z" fill="#0e2240"/><path d="M44.6 27.5 A30 30 0 0 1 55.4 27.5 L55.4 57 L44.6 57 Z" fill="#2b8fd6"/><rect x="24" y="61" width="52" height="20" fill="#0e2240"/><rect x="14" y="85" width="72" height="7" rx="2" fill="#0e2240"/></g><path d="M65.23 21.490000000000002 68.23 21.79C68.32 32.8 68.35 33.43 68.35 35.71C68.35 38.89 68.29 40.72 67.96 42.31L67.3 41.8C66.37 41.08 65.83 40.84 64.93 40.84C63.97 40.84 63.22 41.23 63.01 42.46C63.25 43.72 64.45 44.17 66.07 44.17C67.54 44.17 68.95 43.66 70.18 42.13C71.59 40.42 71.98 38.65 71.98 33.85V29.259999999999998C71.98 26.71 71.98 24.22 72.03999999999999 21.76L74.59 21.490000000000002V20.080000000000002H65.23ZM83.86 40.42C87.88 40.42 91.09 37.66 91.09 32.83C91.09 28.0 87.69999999999999 25.21 83.86 25.21C79.99 25.21 76.63 28.03 76.63 32.83C76.63 37.63 79.81 40.42 83.86 40.42ZM83.86 38.98C81.67 38.98 80.53 37.0 80.53 32.86C80.53 28.72 81.67 26.68 83.86 26.68C86.02 26.68 87.22 28.72 87.22 32.86C87.22 37.0 86.02 38.98 83.86 38.98ZM104.14 40.27 109.24000000000001 40.0V38.77L107.41 38.41V29.740000000000002L107.5 25.72L107.11 25.39L102.01 26.08V27.19L103.93 27.58L103.81 36.22C102.73 37.27 101.5 37.93 100.39 37.93C99.04 37.93 98.32000000000001 37.15 98.32000000000001 34.9V29.740000000000002L98.47 25.72L98.11 25.39L92.89 26.020000000000003V27.19L94.84 27.61L94.75 35.02C94.69 38.98 96.31 40.42 98.8 40.42C100.69 40.42 102.43 39.49 103.9 37.63ZM110.83 40.0H118.63V38.77L116.56 38.38C116.53 36.82 116.5 35.26 116.5 33.7V22.51L116.61999999999999 18.25L116.17 17.98L110.74 19.330000000000002V20.5L112.92999999999999 20.8V33.7C112.92999999999999 35.26 112.89999999999999 36.82 112.86999999999999 38.38L110.83 38.77ZM127.63 26.68C129.16 26.68 130.20999999999998 27.700000000000003 130.20999999999998 29.77C130.20999999999998 30.85 129.85 31.48 128.29 31.48H124.24C124.47999999999999 27.91 126.07 26.68 127.63 26.68ZM127.78 40.42C130.87 40.42 132.51999999999998 39.13 133.78 36.94L132.97 36.28C131.89 37.51 130.63 38.05 128.92 38.05C126.25 38.05 124.36 36.31 124.21 32.89H133.45C133.57 32.44 133.63 31.9 133.63 31.240000000000002C133.63 27.61 131.2 25.21 127.63 25.21C123.64 25.21 120.46 28.21 120.46 32.980000000000004C120.46 37.72 123.39999999999999 40.42 127.78 40.42Z" fill="#0e2240"/><path d="M144.97 40V38.59L149.08 38.14H149.83L154 38.59V40ZM147.46 40Q147.52 38.47 147.535 36.94Q147.55 35.41 147.55 33.835Q147.55 32.26 147.55 30.7V29.41Q147.55 27.85 147.55 26.29Q147.55 24.73 147.535 23.17Q147.52 21.61 147.46 20.08H151.51Q151.48 21.58 151.45 23.14Q151.42 24.7 151.42 26.26Q151.42 27.82 151.42 29.41V30.7Q151.42 32.23 151.42 33.79Q151.42 35.35 151.45 36.895Q151.48 38.44 151.51 40ZM144.97 21.49V20.08H154V21.49L149.83 21.94H149.08ZM156.19 40V38.77L159.25 38.17H160.69L163.6 38.77V40ZM158.11 40Q158.14 39.31 158.155 38.185Q158.17 37.06 158.185 35.845Q158.2 34.63 158.2 33.7V32.11Q158.2 31.27 158.185 30.7Q158.17 30.13 158.155 29.62Q158.14 29.11 158.11 28.51L155.98 28.24V27.13L160.99 25.21L161.47 25.51L161.77 28.93V28.99V33.7Q161.77 34.63 161.785 35.845Q161.8 37.06 161.815 38.185Q161.83 39.31 161.86 40ZM165.31 40V38.77L168.31 38.17H169.75L172.72 38.77V40ZM167.17 40Q167.2 39.31 167.215 38.2Q167.23 37.09 167.245 35.875Q167.26 34.66 167.26 33.7V30.88Q167.26 29.08 166.765 28.405Q166.27 27.73 165.16 27.73Q164.53 27.73 163.87 27.955Q163.21 28.18 162.52 28.645Q161.83 29.11 161.08 29.86L160.84 28.3H161.26Q162.07 27.28 162.97 26.605Q163.87 25.93 164.845 25.57Q165.82 25.21 166.78 25.21Q168.73 25.21 169.78 26.5Q170.83 27.79 170.83 30.58V33.7Q170.83 34.66 170.845 35.875Q170.86 37.09 170.875 38.2Q170.89 39.31 170.92 40ZM177.67 27.43V25.63H183.13V27.43ZM179.68 40.42Q177.91 40.42 176.875 39.52Q175.84 38.62 175.84 36.64Q175.84 35.98 175.855 35.365Q175.87 34.75 175.87 33.88V27.43H173.65V25.9L177.28 25.45L175.84 26.53L177.22 21.49H179.62L179.47 26.23V26.83V36.31Q179.47 37.42 179.905 37.93Q180.34 38.44 181.06 38.44Q181.54 38.44 181.96 38.245Q182.38 38.05 182.89 37.69L183.61 38.44Q183.22 39.07 182.65 39.52Q182.08 39.97 181.345 40.195Q180.61 40.42 179.68 40.42ZM191.95 40.42Q189.76 40.42 188.11 39.55Q186.46 38.68 185.545 37.015Q184.63 35.35 184.63 32.98Q184.63 30.58 185.59 28.84Q186.55 27.1 188.185 26.155Q189.82 25.21 191.8 25.21Q193.6 25.21 194.935 25.96Q196.27 26.71 197.035 28.06Q197.8 29.41 197.8 31.24Q197.8 31.75 197.755 32.155Q197.71 32.56 197.62 32.89H186.22V31.48H192.46Q193.66 31.48 194.02 31.03Q194.38 30.58 194.38 29.77Q194.38 28.72 194.05 28.03Q193.72 27.34 193.135 27.01Q192.55 26.68 191.8 26.68Q190.96 26.68 190.165 27.235Q189.37 27.79 188.875 29.05Q188.38 30.31 188.38 32.5Q188.38 34.33 188.98 35.575Q189.58 36.82 190.645 37.435Q191.71 38.05 193.09 38.05Q194.38 38.05 195.355 37.615Q196.33 37.18 197.14 36.28L197.95 36.94Q197.32 38.02 196.51 38.8Q195.7 39.58 194.59 40Q193.48 40.42 191.95 40.42ZM199.36 40V38.77L202.48 38.17H203.89L207.16 38.77V40ZM201.37 40Q201.4 38.95 201.415 37.9Q201.43 36.85 201.445 35.8Q201.46 34.75 201.46 33.7V20.8L199.27 20.5V19.33L204.7 17.98L205.15 18.25L205.03 22.51V33.7Q205.03 34.75 205.045 35.8Q205.06 36.85 205.075 37.9Q205.09 38.95 205.12 40ZM208.66 40V38.77L211.78 38.17H213.19L216.46 38.77V40ZM210.67 40Q210.7 38.95 210.715 37.9Q210.73 36.85 210.745 35.8Q210.76 34.75 210.76 33.7V20.8L208.57 20.5V19.33L214 17.98L214.45 18.25L214.33 22.51V33.7Q214.33 34.75 214.345 35.8Q214.36 36.85 214.375 37.9Q214.39 38.95 214.42 40ZM218.17 40V38.77L221.2 38.17H222.64L225.58 38.77V40ZM220.06 40Q220.09 39.31 220.105 38.185Q220.12 37.06 220.135 35.845Q220.15 34.63 220.15 33.7V32.29Q220.15 31.06 220.135 30.235Q220.12 29.41 220.06 28.51L217.93 28.24V27.13L223.33 25.21L223.81 25.51L223.72 29.74V33.7Q223.72 34.63 223.735 35.845Q223.75 37.06 223.765 38.185Q223.78 39.31 223.81 40ZM221.8 22.6Q220.84 22.6 220.195 22Q219.55 21.4 219.55 20.47Q219.55 19.51 220.195 18.91Q220.84 18.31 221.8 18.31Q222.73 18.31 223.39 18.91Q224.05 19.51 224.05 20.47Q224.05 21.4 223.39 22Q222.73 22.6 221.8 22.6ZM232.99 47.02Q230.89 47.02 229.615 46.54Q228.34 46.06 227.755 45.265Q227.17 44.47 227.17 43.51Q227.17 42.73 227.575 42.07Q227.98 41.41 228.88 40.84Q229.78 40.27 231.22 39.82L231.52 40.06Q230.98 40.48 230.635 40.915Q230.29 41.35 230.14 41.8Q229.99 42.25 229.99 42.82Q229.99 43.69 230.41 44.275Q230.83 44.86 231.655 45.145Q232.48 45.43 233.71 45.43Q235.36 45.43 236.44 45.085Q237.52 44.74 238.06 44.125Q238.6 43.51 238.6 42.76Q238.6 41.8 237.97 41.185Q237.34 40.57 235.84 40.57H232.63Q231.97 40.57 231.4 40.525Q230.83 40.48 230.38 40.39V40.27Q229.24 39.97 228.64 39.325Q228.04 38.68 228.04 37.69Q228.04 36.79 228.655 35.89Q229.27 34.99 230.59 33.94V33.61L231.67 34.12Q231.13 34.69 230.875 35.14Q230.62 35.59 230.62 36.07Q230.62 36.85 231.1 37.21Q231.58 37.57 232.6 37.57H236.11Q238.06 37.57 239.26 38.065Q240.46 38.56 241.015 39.445Q241.57 40.33 241.57 41.56Q241.57 42.61 241 43.585Q240.43 44.56 239.35 45.34Q238.27 46.12 236.665 46.57Q235.06 47.02 232.99 47.02ZM233.65 34.96Q231.82 34.96 230.515 34.375Q229.21 33.79 228.535 32.695Q227.86 31.6 227.86 30.1Q227.86 28.6 228.55 27.505Q229.24 26.41 230.545 25.81Q231.85 25.21 233.68 25.21Q234.73 25.21 235.6 25.405Q236.47 25.6 237.145 25.975Q237.82 26.35 238.33 26.86L238.42 26.95Q238.93 27.55 239.215 28.345Q239.5 29.14 239.5 30.1Q239.5 31.57 238.795 32.665Q238.09 33.76 236.785 34.36Q235.48 34.96 233.65 34.96ZM233.62 33.7Q234.46 33.7 235.045 33.235Q235.63 32.77 235.93 31.945Q236.23 31.12 236.23 30.01Q236.23 28.93 235.93 28.135Q235.63 27.34 235.075 26.92Q234.52 26.5 233.71 26.5Q232.9 26.5 232.315 26.95Q231.73 27.4 231.43 28.195Q231.13 28.99 231.13 30.1Q231.13 31.18 231.415 31.99Q231.7 32.8 232.255 33.25Q232.81 33.7 233.62 33.7ZM237.28 27.58V26.68H237.49L241.3 25.18L241.75 25.48V27.58ZM250.33 40.42Q248.14 40.42 246.49 39.55Q244.84 38.68 243.925 37.015Q243.01 35.35 243.01 32.98Q243.01 30.58 243.97 28.84Q244.93 27.1 246.565 26.155Q248.2 25.21 250.18 25.21Q251.98 25.21 253.315 25.96Q254.65 26.71 255.415 28.06Q256.18 29.41 256.18 31.24Q256.18 31.75 256.135 32.155Q256.09 32.56 256 32.89H244.6V31.48H250.84Q252.04 31.48 252.4 31.03Q252.76 30.58 252.76 29.77Q252.76 28.72 252.43 28.03Q252.1 27.34 251.515 27.01Q250.93 26.68 250.18 26.68Q249.34 26.68 248.545 27.235Q247.75 27.79 247.255 29.05Q246.76 30.31 246.76 32.5Q246.76 34.33 247.36 35.575Q247.96 36.82 249.025 37.435Q250.09 38.05 251.47 38.05Q252.76 38.05 253.735 37.615Q254.71 37.18 255.52 36.28L256.33 36.94Q255.7 38.02 254.89 38.8Q254.08 39.58 252.97 40Q251.86 40.42 250.33 40.42ZM258.37 40V38.77L261.43 38.17H262.87L265.78 38.77V40ZM260.29 40Q260.32 39.31 260.335 38.185Q260.35 37.06 260.365 35.845Q260.38 34.63 260.38 33.7V32.11Q260.38 31.27 260.365 30.7Q260.35 30.13 260.335 29.62Q260.32 29.11 260.29 28.51L258.16 28.24V27.13L263.17 25.21L263.65 25.51L263.95 28.93V28.99V33.7Q263.95 34.63 263.965 35.845Q263.98 37.06 263.995 38.185Q264.01 39.31 264.04 40ZM267.49 40V38.77L270.49 38.17H271.93L274.9 38.77V40ZM269.35 40Q269.38 39.31 269.395 38.2Q269.41 37.09 269.425 35.875Q269.44 34.66 269.44 33.7V30.88Q269.44 29.08 268.945 28.405Q268.45 27.73 267.34 27.73Q266.71 27.73 266.05 27.955Q265.39 28.18 264.7 28.645Q264.01 29.11 263.26 29.86L263.02 28.3H263.44Q264.25 27.28 265.15 26.605Q266.05 25.93 267.025 25.57Q268 25.21 268.96 25.21Q270.91 25.21 271.96 26.5Q273.01 27.79 273.01 30.58V33.7Q273.01 34.66 273.025 35.875Q273.04 37.09 273.055 38.2Q273.07 39.31 273.1 40ZM284.02 40.42Q281.8 40.42 280.18 39.52Q278.56 38.62 277.675 36.955Q276.79 35.29 276.79 32.95Q276.79 30.49 277.78 28.765Q278.77 27.04 280.45 26.125Q282.13 25.21 284.17 25.21Q285.64 25.21 286.84 25.765Q288.04 26.32 288.82 27.25Q289.6 28.18 289.72 29.32Q289.54 30.01 289.135 30.34Q288.73 30.67 288.04 30.67Q287.23 30.67 286.72 30.16Q286.21 29.65 286.09 28.57L285.58 26.17L287.38 27.37Q286.66 26.98 285.955 26.83Q285.25 26.68 284.59 26.68Q283.51 26.68 282.58 27.295Q281.65 27.91 281.095 29.2Q280.54 30.49 280.54 32.44Q280.54 34.39 281.155 35.62Q281.77 36.85 282.805 37.45Q283.84 38.05 285.1 38.05Q285.82 38.05 286.495 37.885Q287.17 37.72 287.785 37.33Q288.4 36.94 288.97 36.25L289.81 36.94Q289.24 38.05 288.43 38.83Q287.62 39.61 286.54 40.015Q285.46 40.42 284.02 40.42ZM299.02 40.42Q296.83 40.42 295.18 39.55Q293.53 38.68 292.615 37.015Q291.7 35.35 291.7 32.98Q291.7 30.58 292.66 28.84Q293.62 27.1 295.255 26.155Q296.89 25.21 298.87 25.21Q300.67 25.21 302.005 25.96Q303.34 26.71 304.105 28.06Q304.87 29.41 304.87 31.24Q304.87 31.75 304.825 32.155Q304.78 32.56 304.69 32.89H293.29V31.48H299.53Q300.73 31.48 301.09 31.03Q301.45 30.58 301.45 29.77Q301.45 28.72 301.12 28.03Q300.79 27.34 300.205 27.01Q299.62 26.68 298.87 26.68Q298.03 26.68 297.235 27.235Q296.44 27.79 295.945 29.05Q295.45 30.31 295.45 32.5Q295.45 34.33 296.05 35.575Q296.65 36.82 297.715 37.435Q298.78 38.05 300.16 38.05Q301.45 38.05 302.425 37.615Q303.4 37.18 304.21 36.28L305.02 36.94Q304.39 38.02 303.58 38.8Q302.77 39.58 301.66 40Q300.55 40.42 299.02 40.42Z" fill="#1450a3"/></svg></a><button class="gs-menu" aria-label="Menu" aria-expanded="false" onclick="var n=this.nextElementSibling;n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button><nav class="gs-nav" aria-label="Main"><a href="../../index.html">Home</a><a href="../../technologies.html" class=on>Technologies</a><div class="gs-dd"><button type="button" aria-haspopup="true">Maps</button><div class="gs-sub"><a href="../../map.html">Power plants<small>Every plant on one map, with sources</small></a><a href="../../datacenters.html">Data centers<small>Data-centre sites worldwide</small></a><a href="../../tables.html">Tables and downloads<small>The same records as tables and CSV</small></a></div></div><div class="gs-dd"><button type="button" aria-haspopup="true">Research</button><div class="gs-sub"><a href="../../research/index.html">Lab studies<small>Pre-registered, verified studies</small></a><a href="../../reports-library.html">Reports<small>Technology and grid reviews</small></a><a href="../../reports.html">Cost intelligence<small>Global prices, regions and countries</small></a><a href="../../methodology.html">Methodology<small>How every value is checked</small></a></div></div><a href="../../news.html">News</a><a href="../../podcast.html">Podcast</a><a href="../../video.html">Video</a><a href="../../tools.html">Tools</a><div class="gs-dd"><button type="button" aria-haspopup="true">Company</button><div class="gs-sub"><a href="../../services.html">Services</a><a href="../../about.html">About</a><a href="../../contact.html">Contact</a></div></div></nav></header><div class="th-tabbar"><nav class="th-tabs" aria-label="Solar photovoltaics pages"><a href="../solar-pv.html">Report</a><a href="../maps/solar-pv.html">Concept map</a><a href="../anatomy/solar-pv.html" class=on aria-current=page>Plant anatomy</a><a href="../module-anatomy/solar-pv.html">Module anatomy</a><a href="../cell-anatomy/solar-pv.html">TOPCon cell</a></nav></div>
+<header class="band hero"><div class="wrap">
+<h1>Anatomy of a solar PV plant, from cell to grid</h1>
+<p>Seven levels, each one built from many copies of the one before: a 0.6-volt silicon cell, a 600-watt module, a 1,100-volt string, a tracker row, a 4 MW power block, a 100 MW plant and the substation that hands its power to the grid at 132 kV.</p>
+<nav class="ladder" id="ladder" aria-label="Levels"></nav>
+</div></header>
+<main id="sheets"></main>
+<section class="band" id="flow"><div class="wrap" style="display:grid;gap:clamp(36px,5vw,64px)">
+<div>
+<h2>Voltage climbs at every step; current peaks at the inverter, then falls</h2>
+<p class="lede">The same power moves from a 0.6 V cell to a 132 kV line. Each step up in voltage lets thinner cables carry it with less loss, which is why the plant is built as a ladder of series connections and transformers. Figures are for one example 100 MWac plant with 600 W modules.</p>
+<div class="tbl"><table id="ptab"><thead><tr><th>Level</th><th>Count</th><th>Voltage</th><th>Current</th><th>Power each</th></tr></thead><tbody></tbody></table></div>
+<p class="note"><span class="bar" style="display:inline-block;width:18px;height:9px;background:var(--sun);border-radius:2px"></span> current, log scale. AC currents use three phases: I = P ÷ (√3 × V).</p>
+</div>
+<div>
+<h2>Of the energy the nameplate promises at the measured sunlight, about 85% reaches the meter</h2>
+<p class="lede">A typical loss chain from an energy yield report for a sunny single-axis tracker site. The ratio of energy delivered to what the nameplate would give at the measured sunlight is the performance ratio.</p>
+<div id="losses"></div>
+<p style="margin:18px 0 4px">Performance ratio</p>
+<div class="pr" id="prv"></div>
+<p class="note">Typical values, rounded; each project's own yield study sets its numbers. Hot sites lose more to temperature, dusty ones to soiling; bifacial gain depends on ground albedo.</p>
+</div>
+</div></section>
+<footer class="band"><div class="wrap note">
+<p style="margin:0 0 6px">All figures are typical for a utility-scale plant built in 2025–2026 and rounded; designs vary by site, supplier and grid code. Cell technology and module trends: <a href="https://www.pv-tech.org/itrpv-2026-solar-industry-maintains-historic-learning-curve-despite-market-turbulence/">ITRPV 17th edition (2026)</a>, which puts 2025 module shipments at about 706 GW, most of them TOPCon. Plant cost: NREL utility-scale PV benchmark, Q1 2024 (single-axis tracker, about $1.15 per watt DC, DC/AC ratio 1.34). Voltage levels in Israel differ: 22 kV distribution and 161 kV transmission.</p>
+</div></footer>
+<script>
+{
+const L=[
+{id:'cell',name:'Cell',scale:'0.6 V · 4 W',h:'A slice of silicon thinner than paper turns light into about 0.6 volts',
+chips:['≈0.6 V at max power','≈7 A','≈4 W','25–26% efficient','182 × 91 mm'],
+p:['A modern cell is a wafer of n-type silicon about 130 µm thick, cut in half to reduce resistive loss. Light frees electrons (blue) and leaves holes (orange rings). The boron emitter on the front and the passivating contact on the back, a tunnel oxide under doped polysilicon, pull them to opposite faces, where silver fingers collect them. That rear contact is the TOPCon design that made most cells shipped in 2025.','Every silicon cell gives about the same voltage whatever its size; a bigger cell only gives more current. So the rest of the plant is about adding voltage in series and current in parallel.'],
+bom:[['Front fingers','screen-printed silver paste, the largest cost after the wafer'],['Anti-reflective coating','aluminium oxide and silicon nitride, gives the blue colour'],['Boron emitter (p+)','forms the p–n junction just below the surface'],['n-type silicon wafer','about 130 µm, where light is absorbed'],['Tunnel oxide','about 1.5 nm, lets electrons through but not holes'],['Doped polysilicon (n+)','the passivating rear contact'],['Rear fingers','bifacial cells collect light from the back too'],['Half-cut cell face','fine wires replace thick busbars']],draw:cell},
+{id:'module',name:'Module',scale:'≈43 V · 600 W',h:'144 half-cells laminated in glass make a 600-watt module',
+chips:['≈43 V','≈14 A','580–630 W','22–23.5% efficient','≈2.3 × 1.1 m','32–38 kg'],
+p:['The cells are soldered or wired into two halves of 72 cells in series, and the halves run in parallel: 72 × 0.6 V gives about 43 V, and two halves of 7 A give about 14 A. Three bypass diodes in the junction box each guard one sub-string, so a shaded patch costs a third of the module instead of all of it.','Utility modules are now mostly glass on both sides, so light reflected from the ground adds 5–10% through the rear (bifaciality around 80%). Makers warrant about 30 years, with output falling about 0.4% a year.'],
+bom:[['Front glass','2 mm tempered, anti-reflective'],['Encapsulant','POE or EPE film on both sides of the cells'],['Cell matrix','144 half-cells in 6 strings of 24'],['Rear glass','2 mm, lets the rear face work'],['Aluminium frame','stiffness and the clamping points'],['Junction box','three bypass diodes'],['Cables and MC4 connectors','plug the module into its neighbours']],draw:module},
+{id:'string',name:'String',scale:'≈1,100 V · 16 kW',h:'26 to 28 modules in series reach about 1,100 volts',
+chips:['26–28 modules','≈1,100 V','≈14 A','≈16 kWp','1,500 V DC limit'],
+p:['Modules are plugged positive to negative so their voltages add while the current stays that of one module. The number in a string is set by the coldest sunny morning: module voltage rises as temperature falls, and the string’s open-circuit voltage must stay under 1,500 V DC, the rating of the cables, connectors and inverters.','Because it is a series chain, the weakest module limits the string. Mismatch, a cracked cell or one shaded panel shows up as lost current for all of them, which is what string monitoring looks for.'],
+bom:[['PV module','one of 26–28 in the chain'],['Series connection','MC4 plug, + to −'],['Home-run cables','the string’s + and − leads, 4–6 mm² solar cable'],['Voltage builds','≈43 V per module, ≈1,100 V at the end'],['Combiner input','a fuse on each pole, or an inverter input']],draw:string},
+{id:'tracker',name:'Tracker row',scale:'2–3 strings · ≈45 kW',h:'A single-axis tracker turns each row to follow the sun from east to west',
+chips:['≈84 modules a row','±55–60° rotation','+15–25% energy vs fixed tilt','GCR 0.3–0.45'],
+p:['Rows run north to south. One slewing drive turns a torque tube carrying the modules, one module high in portrait (1P) or two (2P). In the early morning and late evening the controller backtracks, flattening the rows so they don’t shade each other, and in high wind it stows them.','The row spacing, given as the ground coverage ratio (module area over land area), trades land against shading. Fixed-tilt tables, cheaper and simpler, remain common at high latitudes, on steep or costly land and on rooftops.'],
+bom:[['Modules, 1P','2 to 3 strings per row'],['Torque tube','the steel beam the modules clamp to'],['Slewing drive and motor','one per row, near the centre'],['Driven steel piles','1.5–3 m deep, no concrete'],['Tracker controller','inclinometer, small panel and battery, wireless link'],['Rotation','east in the morning, west in the evening'],['String harness','cables clipped under the modules']],draw:tracker},
+{id:'block',name:'Power block',scale:'≈5.5 MWp → 4.2 MW',h:'Strings meet in combiner boxes and an inverter turns DC into grid AC',
+chips:['≈340 strings','≈5.5 MWp DC','≈4.2 MW AC','DC/AC ≈1.3','98.5–99% inverter efficiency'],
+p:['In the central design, combiner boxes gather about 24 strings each and send a few heavy DC cables to a skid holding a 3–5 MVA inverter, a transformer and medium-voltage switchgear. The other common design spreads string inverters of about 300 kW along the rows and collects AC instead.','The inverter is deliberately smaller than the array: a DC/AC ratio near 1.3 means it clips a little on the sunniest hours but runs near full load far more of the time. It also sets the operating point of every string (maximum power point tracking) and holds the plant’s grid behaviour. The skid transformer lifts its 600–800 V output to 33 kV.'],
+bom:[['Tracker rows','about 120 rows in this block'],['Combiner box','string fuses, surge protection, a DC switch'],['DC trunk cables','buried, 1,500 V'],['Central inverter','3–5 MVA, or string inverters instead'],['Skid transformer','800 V to 33 kV'],['Ring main unit','medium-voltage switchgear and protection'],['MV cable','to the next block and the substation']],draw:block},
+{id:'plant',name:'Plant',scale:'100 MWac',h:'Two dozen power blocks on about 200 hectares make a 100 MW plant',
+chips:['≈130 MWp / 100 MWac','≈217,000 modules','≈24 blocks','150–250 ha','≈$1.15 per W DC (US)'],
+p:['Blocks are daisy-chained on buried 33 kV feeders, usually four to eight, that run to the plant substation. Around them sit the roads, drainage, a fence with cameras, a building for operations and spares, and weather stations that measure the sunlight on the module plane, the ground’s reflectance, module temperature and wind, so that real output can be checked against expected output.','A growing share of new plants also carry a battery, joined on the DC side next to the inverters or on the AC side at the substation.'],
+bom:[['Power block','≈4.2 MWac each'],['Internal roads','also the cable routes'],['MV collection feeders','33 kV, buried'],['Weather station','irradiance, albedo, temperature, wind'],['Plant substation','see the next level'],['Operations building','SCADA room, spares, workshop'],['Fence and cameras','security and wildlife corridors']],draw:plant},
+{id:'grid',name:'Grid connection',scale:'33 → 132 kV',h:'The substation lifts power to transmission voltage, and a controller makes the plant behave like a power station',
+chips:['33 → 132 kV','≈120 MVA transformer','≈440 A on the line'],
+p:['The main power transformer steps the collected 33 kV up to the transmission voltage. Breakers, protection relays and the revenue meter sit between it and the line. The power plant controller measures at the point of connection and sends set-points to every inverter about every second.','This is where grid services live. Grid codes ask the plant to hold voltage with reactive power, ride through faults without tripping, cut output when frequency rises, limit ramp rates and follow curtailment orders. With a battery or grid-forming inverters it can also offer fast frequency response and synthetic inertia.'],
+bom:[['33 kV switchgear','one bay per collection feeder'],['Main power transformer','33/132 kV, oil-cooled'],['HV breaker and disconnector','isolates the plant from the grid'],['Instrument transformers and meter','revenue metering and protection'],['Line gantry','where the plant ends and the grid begins'],['Transmission line','132 kV to the grid substation'],['Control room','plant controller, SCADA, protection, telecoms to the grid operator']],draw:grid}
+];
+/* ---------- drawings: shapes in an 800 x 500 box; balloons [x,y] drawn at true size ---------- */
+const R=(x,y,w,h,f,ex='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" ${ex}/>`;
+const P=(pts,f,ex='')=>`<polygon points="${pts.map(p=>p.join(',')).join(' ')}" fill="${f}" ${ex}/>`;
+const ln=(x1,y1,x2,y2,c='var(--line)',w=2,ex='')=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="${w}" ${ex}/>`;
+function cell(){let s='';const ys=[143,154,166,272,372,384,407];
+for(let i=0;i<5;i++){const x=90+i*95;s+=ln(x,22,x+34,118,'var(--sun)',4,'stroke-linecap="round"')+P([[x+34,124],[x+24,108],[x+42,110]],'var(--sun)')}
+s+=R(40,150,520,8,'var(--sky)')+R(40,158,520,16,'var(--sun)','opacity=".85"')+R(40,174,520,196,'var(--si)')+R(40,370,520,5,'#d9e1ea')+R(40,375,520,18,'var(--poly)')+R(40,393,520,7,'var(--sky)');
+for(let x=58;x<560;x+=52)s+=R(x,136,12,14,'var(--metal)')+R(x,400,12,14,'var(--metal)');
+[[170,250],[300,300],[430,230],[520,320]].forEach(([x,y])=>{s+=`<circle cx="${x}" cy="${y}" r="9" fill="var(--sky)" stroke="#fff" stroke-width="2"/>`+ln(x,y+12,x,y+48,'#fff',2,'opacity=".7"')});
+[[230,300],[370,250],[480,280]].forEach(([x,y])=>{s+=`<circle cx="${x}" cy="${y}" r="8" fill="none" stroke="var(--sun)" stroke-width="3"/>`+ln(x,y-12,x,y-48,'var(--sun)',2,'opacity=".8"')});
+ys.forEach((y,i)=>{s+=`<path d="M560 ${y} L578 ${y} L600 ${110+i*44}" fill="none" stroke="var(--mute)" stroke-width="1.5"/>`});
+s+=R(650,180,130,66,'var(--si)','rx="2"');for(let i=0;i<12;i++)s+=ln(656+i*10.5,180,656+i*10.5,246,'var(--metal)',1.2);for(let j=0;j<10;j++)s+=ln(650,186+j*6,780,186+j*6,'#8fb3e0',.6,'opacity=".6"');
+return{s,b:[...ys.map((y,i)=>[612,110+i*44]),[715,280]]}}
+function module(){let s='';const x=180,w=400,h=58,d=80;const q=y=>[[x+d,y],[x+d+w,y],[x+w,y+h],[x,y+h]];const pt=(y,u,v)=>[x+d*(1-v)+u*w,y+v*h];
+const ys=[30,98,166,234,302,380];
+s+=P(q(ys[0]),'var(--glass)','opacity=".75" stroke="var(--line)" stroke-width="1.5"');
+s+=P(q(ys[1]),'var(--enc)','opacity=".9" stroke="var(--line)" stroke-width="1"');
+s+=P(q(ys[2]),'var(--si)','opacity=".25" stroke="var(--line)" stroke-width="1"');
+for(let i=0;i<12;i++)for(let j=0;j<6;j++){const u0=.02+i*.08,u1=u0+.07,v0=.06+j*.15,v1=v0+.13;s+=P([pt(ys[2],u0,v0),pt(ys[2],u1,v0),pt(ys[2],u1,v1),pt(ys[2],u0,v1)],'var(--si)')}
+s+=P(q(ys[3]),'var(--enc)','opacity=".9" stroke="var(--line)" stroke-width="1"');
+s+=P(q(ys[4]),'var(--glass)','opacity=".75" stroke="var(--line)" stroke-width="1.5"');
+s+=P(q(ys[5]),'none','stroke="var(--metal)" stroke-width="7" stroke-linejoin="round"');
+const jx=x+d+w-120,jy=ys[4]+10;s+=R(jx,jy,54,20,'var(--navy)','rx="3" stroke="#fff" stroke-width="1"');
+s+=`<path d="M${jx+54} ${jy+6} C640 ${jy},660 ${jy+40},700 ${jy+52}" fill="none" stroke="var(--line)" stroke-width="3"/><path d="M${jx+54} ${jy+14} C630 ${jy+30},650 ${jy+70},690 ${jy+86}" fill="none" stroke="var(--line)" stroke-width="3"/>`+R(700,jy+46,26,12,'var(--blue)','rx="2"')+R(690,jy+80,26,12,'var(--sun)','rx="2"');
+ys.forEach((y,i)=>{if(i<5||i==5)s+=ln(148,y+h/2,x+d/2-4,y+h/2,'var(--mute)',1.5)});
+return{s,b:[[136,ys[0]+29],[136,ys[1]+29],[136,ys[2]+29],[136,ys[4]+29],[136,ys[5]+29],[jx+27,jy-14],[750,jy+70]].map((b,i)=>i==3?b:b),extra:[[136,ys[3]+29,2]]}}
+function mod(x,y,w=44,h=84){let s=R(x,y,w,h,'var(--si)','stroke="var(--metal)" stroke-width="2"');s+=ln(x+w/3,y,x+w/3,y+h,'#8fb3e0',.7)+ln(x+2*w/3,y,x+2*w/3,y+h,'#8fb3e0',.7);for(let k=1;k<6;k++)s+=ln(x,y+k*h/6,x+w,y+k*h/6,'#8fb3e0',.7);return s}
+function string(){let s='';const x0=150,st=44;for(let r=0;r<2;r++){const y=r?210:50;for(let i=0;i<14;i++)s+=mod(x0+i*st,y,38,84);
+s+=`<path d="M${x0+19} ${y+96} H${x0+13*st+19}" stroke="var(--sun)" stroke-width="3" fill="none"/>`;for(let i=0;i<13;i++)s+=`<circle cx="${x0+i*st+41}" cy="${y+96}" r="3.5" fill="var(--line)"/>`}
+s+=`<path d="M${x0+13*st+19} 146 C${x0+13*st+60} 146,${x0+13*st+60} 306,${x0+13*st+19} 306" stroke="var(--sun)" stroke-width="3" fill="none"/>`;
+s+=`<path d="M${x0+19} 146 H70 V380" stroke="var(--blue)" stroke-width="4" fill="none"/><path d="M${x0+19} 306 H92 V380" stroke="var(--sun)" stroke-width="4" fill="none"/>`;
+s+=R(44,380,72,56,'var(--metal)','rx="4"')+R(60,394,10,22,'var(--navy)')+R(86,394,10,22,'var(--navy)');
+s+=`<defs><linearGradient id="vg" x1="0" x2="1"><stop offset="0" stop-color="#f2a93b" stop-opacity=".1"/><stop offset="1" stop-color="#f2a93b"/></linearGradient></defs>`+R(150,400,612,18,'url(#vg)','rx="3"');
+return{s,b:[[x0+19,32],[x0+3*st+41,166],[44,250],[470,450],[80,462]]}}
+function tracker(){let s='';s+=R(0,420,800,80,'var(--ground)');
+s+=`<circle cx="70" cy="70" r="30" fill="var(--sun)"/>`;
+s+=R(144,262,12,158,'var(--metal)');s+=`<path d="M150 255 m-125 0 a125 125 0 0 1 250 0" fill="none" stroke="var(--mute)" stroke-width="1.5" stroke-dasharray="6 6"/>`;
+s+=`<g transform="rotate(-32 150 255)">${R(55,247,190,10,'var(--si)','stroke="var(--metal)" stroke-width="2"')}</g><circle cx="150" cy="258" r="10" fill="var(--metal)" stroke="var(--line)" stroke-width="1.5"/>`;
+s+=P([[40,160],[54,140],[60,166]],'var(--mute)');
+s+=ln(310,40,310,440,'var(--rule)',1.5,'stroke-dasharray="4 6"');
+for(let x=350;x<=770;x+=60)s+=R(x-5,262,10,158,'var(--metal)');
+s+=R(340,254,440,10,'var(--metal)','rx="3"');
+for(let x=340;x<780;x+=29.3)s+=R(x+1,190,27,58,'var(--si)','stroke="var(--metal)" stroke-width="1.5"');
+s+=ln(340,250,780,250,'var(--sun)',2.5,'stroke-dasharray="2 5"');
+s+=R(544,262,32,30,'var(--navy)','rx="4" stroke="var(--metal)" stroke-width="2"')+`<circle cx="560" cy="277" r="8" fill="var(--sun)"/>`;
+s+=R(624,300,34,26,'var(--sky)','rx="3"')+P([[620,300],[662,300],[652,286],[630,286]],'var(--si)');
+return{s,b:[[420,176],[400,276],[560,320],[710,340],[690,300],[270,120],[740,236]]}}
+function block(){let s='';s+=R(20,20,760,460,'var(--ground)','rx="6"');
+const rows=(y0,h)=>{let t='';for(let i=0;i<18;i++)t+=R(40+i*26,y0,14,h,'var(--si)','rx="2"');return t};
+s+=rows(40,180)+rows(270,180)+R(30,226,560,38,'var(--bg)','opacity=".55"');
+const cb=[100,220,340,460];cb.forEach(x=>{for(let i=-2;i<=2;i++){s+=ln(x+i*26,220,x,240,'var(--sun)',1.5)+ln(x+i*26,270,x,252,'var(--sun)',1.5)}s+=R(x-10,236,20,20,'var(--metal)','stroke="var(--line)" stroke-width="1.5"')});
+s+=`<path d="M110 250 H600" stroke="var(--blue)" stroke-width="6" fill="none"/>`;
+s+=R(600,200,170,100,'var(--bg)','stroke="var(--line)" stroke-width="2" rx="4"')+R(612,212,60,76,'var(--sky)','rx="3"')+R(680,212,46,76,'var(--sun)','rx="3"')+R(732,212,28,76,'var(--metal)','rx="3"');
+for(let k=0;k<4;k++)s+=ln(686+k*11,222,686+k*11,278,'var(--navy)',2);
+s+=`<path d="M746 300 V420 H790" stroke="var(--line)" stroke-width="4" fill="none"/>`+P([[790,412],[800,420],[790,428]],'var(--line)');
+return{s,b:[[47,30],[340,282],[540,236],[642,180],[703,320],[746,186],[770,402]]}}
+function plant(u){let s='';s+=R(0,0,800,500,'var(--ground)');
+s+=`<defs><pattern id="rw${u}" width="9" height="10" patternUnits="userSpaceOnUse"><rect width="6" height="10" fill="var(--si)"/></pattern></defs>`;
+s+=`<rect x="34" y="34" width="662" height="432" fill="none" stroke="var(--mute)" stroke-width="2.5" stroke-dasharray="10 6"/>`;
+for(let r=0;r<4;r++)for(let c=0;c<6;c++){const x=50+c*105,y=50+r*100;s+=R(x,y,95,84,`url(#rw${u})`)+R(x+82,y+76,12,8,'var(--sun)')}
+for(let r=0;r<4;r++){const y=50+r*100+90;s+=`<path d="M60 ${y} H${r<3?700:700}" stroke="var(--blue)" stroke-width="3" fill="none"/>`}
+s+=`<path d="M700 140 V420 M700 440 H712" stroke="var(--blue)" stroke-width="3" fill="none"/>`;
+s+=R(708,368,80,96,'var(--bg)','stroke="var(--line)" stroke-width="2"')+R(722,384,30,30,'var(--sun)')+R(722,424,52,26,'var(--metal)');
+s+=R(706,46,56,40,'var(--sky)','stroke="var(--line)" stroke-width="1.5"');
+s+=ln(560,456,560,436,'var(--line)',2)+`<circle cx="560" cy="432" r="5" fill="var(--sun)"/>`+ln(160,456,160,436,'var(--line)',2)+`<circle cx="160" cy="432" r="5" fill="var(--sun)"/>`;
+return{s,b:[[97,92],[260,146],[640,440],[560,416],[748,354],[734,104],[34,250]]}}
+function pylon(x,b,h){return`<path d="M${x-h*.18} ${b} L${x} ${b-h} L${x+h*.18} ${b} M${x-h*.3} ${b-h*.75} H${x+h*.3} M${x-h*.22} ${b-h*.5} H${x+h*.22} M${x-h*.12} ${b} L${x+h*.08} ${b-h*.5} M${x+h*.12} ${b} L${x-h*.08} ${b-h*.5}" stroke="var(--line)" stroke-width="2" fill="none"/>`}
+function grid(){let s='';s+=R(0,410,800,90,'var(--ground)');
+s+=R(30,300,110,110,'var(--metal)')+R(42,316,22,40,'var(--navy)')+R(74,316,22,40,'var(--navy)')+R(106,316,22,40,'var(--navy)');
+for(let k=0;k<3;k++)s+=ln(53+k*32,410,53+k*32,470,'var(--blue)',4);
+s+=ln(140,330,200,330,'var(--line)',3);
+s+=R(200,290,130,120,'var(--blue)','rx="6"');for(let k=0;k<6;k++)s+=R(206+k*20,300,8,100,'var(--navy)','opacity=".55"');s+=R(200,276,130,16,'var(--sky)');
+for(let k=0;k<3;k++)s+=R(222+k*36,220,10,58,'var(--metal)')+R(218+k*36,214,18,10,'var(--metal)');
+s+=ln(330,240,390,240,'var(--line)',3)+R(392,240,16,170,'var(--metal)')+R(380,226,40,18,'var(--sun)','rx="3"')+ln(420,234,470,234,'var(--line)',3);
+s+=R(466,250,12,160,'var(--metal)')+`<circle cx="472" cy="238" r="12" fill="var(--sky)" stroke="var(--line)" stroke-width="2"/>`;
+s+=R(530,150,10,260,'var(--metal)')+R(600,150,10,260,'var(--metal)')+R(522,150,96,10,'var(--metal)');s+=ln(484,238,570,160,'var(--line)',2.5);
+s+=pylon(700,410,230)+pylon(790,410,150);s+=`<path d="M570 160 Q635 200 700 196 Q745 210 790 274" stroke="var(--line)" stroke-width="2" fill="none"/>`;
+s+=R(200,40,150,96,'var(--bg)','stroke="var(--line)" stroke-width="2" rx="4"')+R(214,56,56,36,'var(--sky)')+R(280,56,56,36,'var(--si)')+ln(330,40,330,6,'var(--line)',2)+`<circle cx="330" cy="6" r="5" fill="var(--sun)"/>`;
+return{s,b:[[85,282],[265,190],[400,206],[472,212],[570,132],[730,150],[200,30]]}}
+function render(svg,lv,bal,uid){const W=svg.clientWidth,H=svg.clientHeight;if(!W||!H)return;const pad=bal?16:4,k=Math.min((W-2*pad)/800,(H-2*pad)/500),ox=(W-800*k)/2,oy=(H-500*k)/2;const d=lv.draw(uid);
+let b='';if(bal){const all=d.b.map((p,i)=>[p[0],p[1],i+1]).concat(d.extra||[]);const r=W<480?10:12;b=all.map(([x,y,n])=>`<g><circle cx="${ox+x*k}" cy="${oy+y*k}" r="${r}" fill="var(--sun)" stroke="var(--bg)" stroke-width="2"/><text x="${ox+x*k}" y="${oy+y*k+4.5}" text-anchor="middle" font-size="${W<480?12:13}" font-weight="600" fill="#0e2240">${n}</text></g>`).join('')}
+svg.innerHTML=`<g transform="translate(${ox},${oy}) scale(${k})">${d.s}</g>${b}`}
+/* ---------- build ---------- */
+const lad=document.getElementById('ladder'),sh=document.getElementById('sheets');
+lad.innerHTML=L.map((l,i)=>`<a href="#${l.id}"><div class="mini"><svg data-i="${i}" aria-hidden="true"></svg></div><b>${l.name}</b><small>${l.scale}</small></a>`).join('');
+sh.innerHTML=L.map((l,i)=>`<section class="band sheet" id="${l.id}"><div class="wrap"><div><div class="fig"><svg data-i="${i}" data-b="1" role="img" aria-label="Drawing of the ${l.name.toLowerCase()} with numbered parts"></svg></div><div class="tb"><span><span class="no">Level ${i+1} of 7</span> · ${l.name}</span><span>${l.scale}</span></div></div><div class="txt"><h2>${l.h}</h2><div class="chips">${l.chips.map(c=>`<span>${c}</span>`).join('')}</div>${l.p.map(p=>`<p>${p}</p>`).join('')}<ol class="bom">${l.bom.map((b,j)=>`<li><i>${j+1}</i><span>${b[0]} <em>· ${b[1]}</em></span></li>`).join('')}</ol></div></div></section>`).join('');
+const svgs=[...document.querySelectorAll('svg[data-i]')];
+const ro=new ResizeObserver(es=>{for(const e of es){const s=e.target,i=+s.dataset.i;render(s,L[i],!!s.dataset.b,i+(s.dataset.b?'b':'m'))}});
+svgs.forEach(s=>ro.observe(s));
+/* ---------- power table ---------- */
+const sq=Math.sqrt(3);
+const T=[['Cell','31.2 million',0.6,7,4.2,'DC'],['Module','217,000',43,14,600,'DC'],['String (27 modules)','8,000',1100,14,15400,'DC'],['Tracker row (3 strings)','2,700',1100,42,46200,'DC'],['Inverter input','24',1100,0,5.5e6,'DC'],['Inverter output','24',800,0,4.2e6,'AC'],['Block on the feeder','24',33000,0,4.2e6,'AC'],['Plant at 33 kV','1',33000,0,1e8,'AC'],['Grid line','1',132000,0,1e8,'AC']];
+T.forEach(t=>{if(!t[3])t[3]=t[5]=='DC'?t[4]/t[2]:t[4]/(sq*t[2])});
+const fv=v=>v>=1000?(v/1000).toLocaleString('en',{maximumFractionDigits:1})+' kV':v+' V';
+const fi=a=>(a>=100?Math.round(a/10)*10:Math.round(a)).toLocaleString('en')+' A';
+const fp=p=>p>=1e6?(p/1e6).toLocaleString('en',{maximumFractionDigits:1})+' MW':p>=1000?(p/1000).toLocaleString('en',{maximumFractionDigits:1})+' kW':p+' W';
+const lmax=Math.log10(6000);
+document.querySelector('#ptab tbody').innerHTML=T.map(t=>`<tr><td>${t[0]}</td><td>${t[1]}</td><td>${fv(t[2])} ${t[5]}</td><td><span class="bar" style="width:${Math.max(4,Math.log10(t[3])/lmax*60).toFixed(0)}px;background:var(--sun)"></span>${fi(t[3])}</td><td>${fp(t[4])}</td></tr>`).join('');
+/* ---------- losses ---------- */
+const LS=[['Soiling',-2],['Angle of incidence',-2.5],['Bifacial rear gain',5],['Temperature',-7],['Module quality and mismatch',-2],['DC cables',-1],['Inverter',-1.5],['Inverter clipping',-1],['Transformers and AC cables',-1.5],['Availability',-1]];
+let rem=100;const rows=LS.map(([n,v])=>{const before=rem;rem=rem*(1+v/100);return{n,v,before,after:rem}});
+const sc=x=>x/108*100;
+document.getElementById('losses').innerHTML=`<div class="loss"><span>Nameplate at measured sunlight</span><div class="track"><div class="fill" style="width:${sc(100)}%"></div></div><b>100%</b></div>`+rows.map(r=>`<div class="loss"><span>${r.n}</span><div class="track"><div class="fill" style="width:${sc(Math.min(r.before,r.after))}%"></div><div class="${r.v<0?'cut':'gain'}" style="left:${sc(Math.min(r.before,r.after))}%;width:${sc(Math.abs(r.after-r.before))}%"></div></div><b>${r.v>0?'+':'−'}${Math.abs(r.v)}%</b></div>`).join('');
+document.getElementById('prv').textContent=Math.round(rem)+'%';
+}
+</script>
+</body>
+</html>

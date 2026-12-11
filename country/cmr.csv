@@ -1,0 +1,12 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+24738,Douala International Airport,Solar PV,1.2,"MW, basis not stated",,,,,4.015959,9.715371,osm
+24833,Centrale Solaire de Guider,Solar PV,18.0,"MW, basis not stated",,,,,9.879821,13.923566,osm
+24834,Centrale Solaire de Maroua,Solar PV,18.0,"MW, basis not stated",,,,Scatec,10.644727,14.34654,osm
+131596,Bafoussam,Oil,10.62,"MW, basis not stated",,,,,5.4667,10.4167,gppd
+131597,Douala Bassa,Oil,14.14,"MW, basis not stated",,,,,4.05,9.7,gppd
+131598,Edea,Hydro,154.2,"MW, basis not stated",,,,,3.8127,10.1278,gppd
+131599,Garoua,Oil,16.0,"MW, basis not stated",,,,,9.3,13.4,gppd
+131600,Kribi,Gas,200.0,"MW, basis not stated",,,,,3.01,9.96,gppd
+131601,Lagdo,Hydro,80.0,"MW, basis not stated",,,,,9.0594,13.6882,gppd
+131602,Limbe,Oil,10.62,"MW, basis not stated",,,,,4.0167,9.2,gppd
+131603,Song Loulou,Hydro,396.0,"MW, basis not stated",,,,,4.078,10.4649,gppd

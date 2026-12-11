@@ -1,0 +1,10 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+21805,Jwaneng Solar,Solar PV,100.0,"MW, basis not stated",,2026.0,,Sinotswana,-24.598502,24.775998,osm
+21807,BUAN Agrivoltaics,Solar PV,1.0,"MW, basis not stated",,,,BUAN,-24.594219,25.94347,osm
+21808,Phakalane Solar Power Plant,Solar PV,1.3,"MW, basis not stated",,,,Botswana Power Corporation,-24.573768,25.968768,osm
+21926,Solar Park,Solar PV,1.0,"MW, basis not stated",,2023.0,,,-18.401434,21.838804,osm
+22295,Mmadinare - Phase 1,Solar PV,60.0,"MW, basis not stated",,2026.0,,,-21.93994,27.815487,osm
+22296,Mmadinare - Phase 2,Solar PV,60.0,"MW, basis not stated",,,,,-21.929963,27.817361,osm
+22297,Bobonong,Solar PV,3.0,"MW, basis not stated",,,,,-22.035313,28.474952,osm
+129213,Morpule,Coal,732.0,"MW, basis not stated",,,Botswana Power Corporation,,-22.5223,27.0491,gppd
+129214,Sua Pan Soda Ash,Coal,14.0,"MW, basis not stated",,,,,-21.1667,27.5167,gppd

@@ -1,0 +1,1 @@
+window.__pvRaw("DZA",{"181925":[["type","node"],["id",14251473696],["tag addr:city","Akbou"],["tag addr:postcode","06001"],["tag addr:street","Route de la gare"],["tag check_date","2026-10-05"],["tag contact:phone","+213770373856"],["tag name","OneCloud"],["tag name:en","OneCloud"],["tag phone","+213770233938"],["tag telecom","data_center"]]});

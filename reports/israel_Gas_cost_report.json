@@ -1,0 +1,53 @@
+{
+ "tech": "Gas",
+ "label": "Natural gas power",
+ "unit": "US$/kW",
+ "period": "2026Q4",
+ "base_year": 2026,
+ "end": 2036,
+ "xlsx": "israel_Gas_cost_report.xlsx",
+ "docx": "israel_Gas_cost_report.docx",
+ "html": "israel_Gas_cost_report.html",
+ "segments": [
+  {
+   "segment": "ccgt",
+   "label": "Combined cycle (CCGT)",
+   "basis": "Israel",
+   "index": 1728,
+   "proj": {
+    "Conservative": {
+     "2030": 1728,
+     "2036": 1728
+    },
+    "Moderate": {
+     "2030": 1707,
+     "2036": 1677
+    },
+    "Advanced": {
+     "2030": 1687,
+     "2036": 1627
+    }
+   }
+  },
+  {
+   "segment": "ocgt_chp",
+   "label": "Open cycle, peaker or CHP",
+   "basis": "Global reference",
+   "index": 1187,
+   "proj": {
+    "Conservative": {
+     "2030": 1187,
+     "2036": 1187
+    },
+    "Moderate": {
+     "2030": 1173,
+     "2036": 1152
+    },
+    "Advanced": {
+     "2030": 1159,
+     "2036": 1118
+    }
+   }
+  }
+ ]
+}

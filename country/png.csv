@@ -1,0 +1,19 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+23119,,Solar PV,1.0,"MW, basis not stated",,,,,-9.191714,147.339291,osm
+141067,Hides,Gas,72.0,"MW, basis not stated",,,Barrick Mining,,-6.0048,142.8096,gppd
+141068,Kanudi,Oil,24.0,"MW, basis not stated",,1999.0,PNG Power Limited,,-9.4318,147.1428,gppd
+141069,Lae,Oil,30.0,"MW, basis not stated",,,Daewoo International,,-6.738,146.9912,gppd
+141070,Lake Hargy,Hydro,1.5,"MW, basis not stated",,,PNG Power Limited,,-5.3392,151.1341,gppd
+141071,Lihir,"Other (biomass, waste, geothermal, ...)",30.0,"MW, basis not stated",,2005.0,Lihir Gold Ltd.,,-3.1245,152.6464,gppd
+141072,Ok Menga,Hydro,57.0,"MW, basis not stated",,,OK Tedi Mining,,-5.2448,141.1364,gppd
+141073,Ok Tedi,Oil,45.0,"MW, basis not stated",,,OK Tedi Mining,,-5.2095,141.1827,gppd
+141074,Pauanda,Hydro,12.0,"MW, basis not stated",,,PNG Power Limited,,-6.0161,144.0579,gppd
+141075,Porgera,Oil,13.0,"MW, basis not stated",,,Barrick Mining,,-5.4655,143.1095,gppd
+141076,Ramu,Hydro,75.0,"MW, basis not stated",,,PNG Power Limited,,-6.2505,145.9805,gppd
+141077,Sirinumu Dam,Hydro,1.5,"MW, basis not stated",,,PNG Power Limited,,-9.4791,147.4465,gppd
+141078,Tabubil,Oil,16.0,"MW, basis not stated",,,OK Tedi Mining,,-5.2773,141.2323,gppd
+141079,Tolkuma,Oil,3.5,"MW, basis not stated",,,Petromin Mining,,-8.5659,147.1383,gppd
+141080,Ulagunan,Oil,8.4,"MW, basis not stated",,,PNG Power Limited,,-4.3557,152.2454,gppd
+141081,Yonki Toe of Dam,Hydro,18.0,"MW, basis not stated",,,PNG Power Limited,,-6.2482,145.9744,gppd
+184418,,Data center,,,,,,Post PNG,-5.858071,144.229459,osm_dc
+185136,Vodafone Data Centre,Data center,,,,,,,-6.737443,146.990572,osm_dc

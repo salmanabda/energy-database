@@ -1,0 +1,113 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+10355,Aerino,Solar PV,5.5,"MW, basis not stated",,,,,39.338834,22.76804,"gppd, osm"
+10356,Agrilia Baka Solar Power Plant,Solar PV,4.9,"MW, basis not stated",,,Enel Green Power Hellas SA,,37.084096,21.62994,"gppd, osm"
+10357,Aitoloakarnania,Solar PV,5.0,"MW, basis not stated",,,,,38.409049,21.385706,"gppd, osm"
+10358,Alasia Solar Power Plant,Solar PV,1.5,"MW, basis not stated",,,Enel Green Power,,37.470093,23.418135,"gppd, osm"
+10359,Athens Airport Solar Power Plant,Solar PV,8.0,"MW, basis not stated",,,Athens International Airport SA,,37.924767,23.948128,"gppd, osm"
+10360,Axiochori Solar Power Plant,Solar PV,6.0,"MW, basis not stated",,,Enel Green Power Hellas SA,,40.859316,22.675331,"gppd, osm"
+10361,Dimossia Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,Advanced Photon Dynamics SA,,38.294254,23.262643,"gppd, osm"
+10362,Domokos,Solar PV,10.4,"MW, basis not stated",,,,,39.10108,22.335826,"gppd, osm"
+10363,Drama,Solar PV,5.0,"MW, basis not stated",,,,,41.1824,24.059929,"gppd, osm"
+10364,Florina Solar Power Plant,Solar PV,4.3,"MW, basis not stated",,,AES Solar Energy Ltd,,40.823014,21.517895,"gppd, osm"
+10365,Helpe,Solar PV,8.7,"MW, basis not stated",,,,,40.947,24.427,gppd
+10366,Karditsa,Solar PV,9.0,"MW, basis not stated",,,,,39.308822,21.920161,"gppd, osm"
+10367,Kastoria,Solar PV,6.0,"MW, basis not stated",,,,,40.514213,21.146977,"gppd, osm"
+10368,Kavasila Solar Power Plant,Solar PV,4.9,"MW, basis not stated",,,Enel Green Power Hellas SA,,37.888757,21.266508,"gppd, osm"
+10369,Kourtesi 1 Solar Power Plant,Solar PV,4.9,"MW, basis not stated",,,Enel Green Power Hellas SA,,37.960866,21.343238,"gppd, osm"
+10370,Kourtesi 2 Solar Power Plant,Solar PV,4.9,"MW, basis not stated",,,Enel Green Power Hellas SA,,37.960607,21.348241,"gppd, osm"
+10371,Koutsopodi Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,Elliniki Technodomiki Anemos SA,,37.650694,22.655412,"gppd, osm"
+10372,Limnochori Solar Power Plant,Solar PV,4.8,"MW, basis not stated",,,Enel Green Power Hellas SA,,38.131631,21.447402,"gppd, osm"
+10373,Magiko Solar Power Plant,Solar PV,1.9,"MW, basis not stated",,,F/V Parko Xanthi,,41.0576,24.8927,gppd
+10374,Mesokomo,Solar PV,5.0,"MW, basis not stated",,,,,40.56,23.35,gppd
+10375,Mithras,Solar PV,6.0,"MW, basis not stated",,,,,40.331892,21.800606,"gppd, osm"
+10376,Moutsara 1 Solar Power Plant,Solar PV,7.0,"MW, basis not stated",,,Astraios Energeiakh SA,,40.650371,22.191687,"gppd, osm"
+10378,Palaiochora,Solar PV,9.0,"MW, basis not stated",,,,,37.918165,21.426089,"gppd, osm"
+10379,Palioklisi Solar Power Plant,Solar PV,1.9,"MW, basis not stated",,,Martifer Solar,,39.123844,20.720326,"gppd, osm"
+10380,Panagia Solar Power Plant,Solar PV,4.0,"MW, basis not stated",,,Sky Development RES SA,,39.095809,22.214609,"gppd, osm"
+10381,Polydamada Solar Power Plant,Solar PV,9.99,MWdc,,2011.0,Selected Volt,,39.36418,22.394558,"gppd, osm"
+10382,Preveza Solar Power Plant,Solar PV,4.0,"MW, basis not stated",,,Astraios Energeiakh SA,,38.983048,20.733593,"gppd, osm"
+10383,Pyrgos Solar Power Plant,Solar PV,1.7,"MW, basis not stated",,,,,37.724953,21.44518,"gppd, osm"
+10384,Φωτοβολταϊκό Πάρκο,Solar PV,7.5,"MW, basis not stated",,,Quest,,38.37864,23.33776,"gppd, osm"
+10385,Rodopi,Solar PV,4.5,"MW, basis not stated",,,,,41.116014,25.096897,"gppd, osm"
+10386,Skala I,Solar PV,6.0,"MW, basis not stated",,,,,36.863642,22.636545,"gppd, osm"
+10387,Skala II-IV,Solar PV,23.0,"MW, basis not stated",,,,,36.866127,22.633657,"gppd, osm"
+10388,Stroussi Solar Power Plant,Solar PV,6.4,"MW, basis not stated",,,Enel Green Power Hellas SA,,37.900371,21.231982,"gppd, osm"
+10389,Φωτοβολταϊκό Πάρκο,Solar PV,5.0,"MW, basis not stated",,,Energa Fotovoltaika SA,,38.374258,23.361368,"gppd, osm"
+10390,Tripolis Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,Rokas Heliaki II EPE,,37.511677,22.418094,"gppd, osm"
+10391,Volos Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,,,39.369545,22.882132,"gppd, osm"
+10392,Xirokambi,Solar PV,6.0,"MW, basis not stated",,,,,36.954409,22.490192,"gppd, osm"
+59260,,Solar PV,1.2,"MW, basis not stated",,,,,38.103125,23.226394,osm
+59261,,Solar PV,1.2,"MW, basis not stated",,,,,38.105461,23.230193,osm
+59262,,Solar PV,1.2,"MW, basis not stated",,,,,38.105257,23.228379,osm
+59267,,Solar PV,1.2,"MW, basis not stated",,,,,38.065455,23.302121,osm
+59319,Solar power plant,Solar PV,1.805,"MW, basis not stated",,2011.0,,L.T.Z. ILIOENERGEIAKI S.A.,38.912397,20.84654,osm
+59563,,Solar PV,3.15,"MW, basis not stated",,,,,38.564657,21.410631,osm
+60144,Margariti solar farm,Solar PV,35.0,"MW, basis not stated",,2023.0,,WIRTGEN INVEST Energy,39.340076,20.459073,osm
+60145,Margariti Solar Farm,Solar PV,10.0,"MW, basis not stated",,2023.0,,WIRTGEN INVEST Energy,39.334613,20.452995,osm
+60213,Margariti Solar Farm,Solar PV,5.0,"MW, basis not stated",,2023.0,,WIRTGEN INVEST Energy,39.352953,20.456937,osm
+60770,Megala Kalyvia solar farm,Solar PV,38.0,"MW, basis not stated",,2020.0,,,39.485835,21.760011,osm
+61376,Θηβαϊκή Ενεργειακή Α.Ε.,Solar PV,1.28,"MW, basis not stated",,,,Θηβαϊκή Ενεργειακή Α.Ε.,38.324867,23.387926,osm
+63026,NOE Constructions,Solar PV,1.0,"MW, basis not stated",,,,NOE Constructions,38.083001,23.627582,osm
+86592,Mikrovouni solar farm,Solar PV,20.0,"MW, basis not stated",,2020.0,,,38.522027,23.185696,osm
+138234,Agios Dimitrios power station,Coal,1595.0,"MW, basis not stated",,1988.0,PPC,,40.3941,21.9256,gppd
+138235,Agios Georgiou,Gas,360.0,"MW, basis not stated",,,AGIOS GEORGIOS,,37.9539,23.6104,gppd
+138236,Aliveri,Gas,420.0,"MW, basis not stated",,,Public Power Company of Greece,,38.3896,24.0524,gppd
+138237,Amyntaio power station,Coal,600.0,"MW, basis not stated",,1987.0,PPC,,40.6192,21.6832,gppd
+138238,Ano Liosia,"Other (biomass, waste, geothermal, ...)",24.0,"MW, basis not stated",,,,,38.0773,23.6544,gppd
+138239,Assomata,Hydro,108.0,"MW, basis not stated",,1985.0,,,40.4738,22.2421,gppd
+138240,Atherinolakkos,Oil,102.0,"MW, basis not stated",,,Public Power Company of Greece,,35.0038,26.1397,gppd
+138241,Chania,Gas,134.0,"MW, basis not stated",,1998.0,Public Power Company of Greece,,35.488,24.0384,gppd
+138242,Chonos,Wind,4.5,"MW, basis not stated",,2006.0,TERNA,,35.2132,26.2265,gppd
+138243,DERVENI-MIKRO DERVENI-SLIVA,Wind,24.0,"MW, basis not stated",,2015.0,TERNA,,37.4791,23.1276,gppd
+138244,DIDIMOS LOFOS,Wind,26.0,"MW, basis not stated",,2005.0,TERNA,,41.0557,25.9811,gppd
+138245,Florina power station,Coal,330.0,"MW, basis not stated",,2003.0,PPC,,40.8122,21.6027,gppd
+138246,GOURI MELES,Wind,32.2,"MW, basis not stated",,2014.0,TERNA,,38.2118,23.4278,gppd
+138247,Heron I,Gas,148.0,"MW, basis not stated",,2010.0,Public Power Company of Greece,,38.2801,23.3264,gppd
+138249,Ilarionas,Hydro,154.0,"MW, basis not stated",,2011.0,,,40.0966,21.8039,gppd
+138250,KREKEZA MOUGOLIOS,Wind,12.0,"MW, basis not stated",,2011.0,TERNA,,38.1582,23.5843,gppd
+138251,Kardia power station,Coal,1250.0,"MW, basis not stated",,1978.0,PPC,,40.4102,21.7856,gppd
+138252,Kastraki,Hydro,320.0,"MW, basis not stated",,1969.0,,,38.7413,21.3654,gppd
+138253,Korinthos Power Plant,Gas,437.0,"MW, basis not stated",,2012.0,Korinthos Power,,37.9208,23.0665,gppd
+138254,Kotomini,Gas,485.0,"MW, basis not stated",,2002.0,Public Power Company of Greece,,41.0646,25.4899,gppd
+138255,Kremasta,Hydro,437.0,"MW, basis not stated",,1965.0,,,38.8904,21.4996,gppd
+138256,LOGGARAKIA,Wind,18.0,"MW, basis not stated",,2014.0,TERNA,,37.479,23.1277,gppd
+138257,Ladhon,Hydro,70.0,"MW, basis not stated",,1955.0,,,37.7654,21.9829,gppd
+138258,Lavrio,Gas,723.0,"MW, basis not stated",,,Public Power Company of Greece,,37.7463,24.0666,gppd
+138259,Linoperamata,Oil,193.0,"MW, basis not stated",,,Public Power Company of Greece,,35.34,25.0523,gppd
+138260,Louros Dam,Hydro,10.0,"MW, basis not stated",,1954.0,,,39.2514,20.8657,gppd
+138261,MYTOULA,Wind,34.2,"MW, basis not stated",,2006.0,TERNA,,41.0931,25.9346,gppd
+138262,Megalopoli power station,Coal,600.0,"MW, basis not stated",,1979.0,PPC,,37.4174,22.1079,gppd
+138263,Megalopolis V,Gas,811.0,"MW, basis not stated",,,Public Power Company of Greece,,37.418,22.1083,gppd
+138264,Messochora,Hydro,160.0,"MW, basis not stated",,1995.0,,,39.4646,21.3021,gppd
+138265,PERDIKOKORIFI,Wind,14.45,"MW, basis not stated",,2006.0,TERNA,,38.2327,23.4986,gppd
+138266,Perdikas,Hydro,320.0,"MW, basis not stated",,,Public Power Corporation (PPC),,40.5664,21.6759,gppd
+138267,Pigae Aoos,Hydro,210.0,"MW, basis not stated",,1989.0,,,39.6871,20.8421,gppd
+138268,Plastiras,Hydro,130.0,"MW, basis not stated",,1959.0,,,39.2413,21.7479,gppd
+138269,Platanovryssi,Hydro,108.0,"MW, basis not stated",,1997.0,,,41.3371,24.4546,gppd
+138270,Polyphyto,Hydro,124.0,"MW, basis not stated",,1974.0,,,40.3013,22.1004,gppd
+138271,Pournari,Hydro,334.0,"MW, basis not stated",,1981.0,,,39.1871,21.0263,gppd
+138272,Protergia Power Plant,Gas,444.0,"MW, basis not stated",,2011.0,Protergia,,38.3585,22.6883,gppd
+138273,Ptolemais,Coal,620.0,"MW, basis not stated",,,,,40.4809,21.7274,gppd
+138274,Pyrgari,Wind,5.4,"MW, basis not stated",,2001.0,TERNA,,38.3489,24.2017,gppd
+138275,Sfikia,Hydro,315.0,"MW, basis not stated",,1985.0,,,40.3954,22.1913,gppd
+138276,Smokovo,Hydro,10.0,"MW, basis not stated",,1994.0,,,39.1463,22.0629,gppd
+138277,South Rhodes Power Plant,Oil,206.0,"MW, basis not stated",,,Public Power Company of Greece,,36.3789,28.0186,gppd
+138278,Stratos,Hydro,150.0,"MW, basis not stated",,1988.0,,,38.6788,21.3254,gppd
+138279,Sykia,Hydro,160.0,"MW, basis not stated",,,,,39.3136,21.413,gppd
+138280,TSIKNA PRINIAS PROFITIS ILIAS PYRGARI,Wind,11.22,"MW, basis not stated",,2001.0,TERNA,,38.2863,24.2386,gppd
+138281,TSILIKOKA,Wind,10.2,"MW, basis not stated",,2000.0,TERNA,,38.3313,24.1926,gppd
+138282,TSOUKA TSOUGARI,Wind,12.0,"MW, basis not stated",,2000.0,TERNA,,38.2713,24.2366,gppd
+138283,Thessaloniki Power Plant,Gas,390.0,"MW, basis not stated",,2005.0,Elpedison Energy,,40.6872,22.885,gppd
+138284,Thissavros,Hydro,381.0,"MW, basis not stated",,1996.0,,,41.3537,24.3629,gppd
+138285,Thisvi Power Station,Gas,421.0,"MW, basis not stated",,2010.0,Elpedison Energy,,38.2365,22.95,gppd
+171007,ΣΑΗΕ «Σανίδα»,Storage (BESS),20.0,"MW, basis not stated",,,,,38.360099,23.116658,osm
+181345,Nova Shop,Data center,,,,,,,36.416786,28.154783,osm_dc
+181948,,Data center,,,,,,,38.140406,23.839403,osm_dc
+182942,COSMOTE,Data center,,,,,,,39.619775,19.919108,osm_dc
+183471,OTE Data Center,Data center,,,,,,,35.364042,24.477272,osm_dc
+176866,Med Nautilus,Data center,,,,,,Ti Sparkle,38.072685,23.7736,osm_dc
+184701,Athens 3,Data center,,,,,,,37.871653,23.87062,osm_dc
+184702,Athens 1,Data center,,,,,,,37.871349,23.869962,osm_dc
+176351,Athens 2,Data center,,,,,,,37.871168,23.870337,osm_dc
+184716,,Data center,,,,,,,39.549829,19.880983,osm_dc
+185092,Κέντρο Δεδομένων Λούρος,Data center,,,,,,GRNET / ΕΔΥΤΕ,39.250461,20.865369,osm_dc

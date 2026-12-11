@@ -1,0 +1,1 @@
+window.__pvSmall("RWA",{"22637":[-1.88431,30.01626,0.25,"Kigali Solaire - Kigali Photovoltaic Power Plant",170,"",22637,4,"MW, basis not stated",9.0,"l",0,null,0,null,null,"",0,null,"",""],"22638":[-2.27568,30.26193,null,"",170,"",22638,4,"",23.0,"l",0,null,0,null,null,"",0,null,"",""]});

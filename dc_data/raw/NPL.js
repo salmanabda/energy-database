@@ -1,0 +1,1 @@
+window.__pvRaw("NPL",{"181755":[["type","node"],["id",13232462034],["tag name","Statistics Coordination Office, Jumla"],["tag telecom","data_center"]],"181767":[["type","node"],["id",13354931908],["tag name","computer lab"],["tag operator","training"],["tag ref","csit"],["tag telecom","data_center"]]});

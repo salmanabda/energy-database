@@ -1,0 +1,15 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+22350,Solawazi Kigoma,Solar PV,5.0,"MW, basis not stated",,,,,-4.898858,29.688095,osm
+22905,Kishapu Solar PV Park,Solar PV,50.0,"MW, basis not stated",,,,TANESCO,-3.642312,33.59106,osm
+143689,Hale,Hydro,21.0,"MW, basis not stated",,,Tanzania Electric Supply Company,,-5.2981,38.6041,gppd
+143690,IPTL Tanzania,Oil,100.0,"MW, basis not stated",,,IPPs,,-6.6741,39.1873,gppd
+143691,Kidatu,Hydro,204.0,"MW, basis not stated",,1975.0,Tanzania Electric Supply Company,,-7.6354,36.8837,gppd
+143692,Kihansi,Hydro,180.0,"MW, basis not stated",,1999.0,Tanzania Electric Supply Company,,-8.575,35.8513,gppd
+143693,Mtera,Hydro,80.0,"MW, basis not stated",,1980.0,Tanzania Electric Supply Company,,-7.1363,35.9838,gppd
+143694,Mtwara,Gas,18.0,"MW, basis not stated",,,Tanzania Electric Supply Company,,-10.26,40.041,gppd
+143695,Nyakato,Gas,63.0,"MW, basis not stated",,2012.0,Tanzania Electric Supply Company,,-2.524,32.9662,gppd
+143696,Nyumba ya Mungu,Hydro,8.0,"MW, basis not stated",,1966.0,Tanzania Electric Supply Company,,-3.8213,37.4679,gppd
+143697,Pangani Falls,Hydro,68.0,"MW, basis not stated",,1995.0,Tanzania Electric Supply Company,,-5.3491,38.6503,gppd
+143698,Tegeta,Gas,45.0,"MW, basis not stated",,,Tanzania Electric Supply Company,,-6.6741,39.1843,gppd
+143699,Ubungo Gas (Songas),Gas,207.5,"MW, basis not stated",,,Tanzania Electric Supply Company,,-6.7945,39.2086,gppd
+185379,,Data center,,,,,,Wingu Africa,-6.716489,39.201495,osm_dc

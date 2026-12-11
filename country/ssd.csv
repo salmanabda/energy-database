@@ -1,0 +1,5 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+24848,UN Compound - Wau,Solar PV,1.25,"MW, basis not stated",,,,,7.714783,27.966038,osm
+24915,UN House - Juba,Solar PV,1.0,"MW, basis not stated",,,,,4.81677,31.540401,osm
+24926,Juba Solar Power Station,Solar PV,20.0,"MW, basis not stated",,,,,4.869474,31.489888,osm
+24927,Ezra Power - Juba,Solar PV,30.0,"MW, basis not stated",,,,,4.84369,31.636977,osm

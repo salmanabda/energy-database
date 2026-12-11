@@ -1,0 +1,31 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+53840,Centrale Photovoltaïque de Tozeur (Phase 1),Solar PV,10.0,"MW, basis not stated",,,,الشركة التونسية للكهرباء والغاز,33.908355,8.049128,osm
+53841,Centrale Photovoltaïque de Tozeur (Phase 2),Solar PV,10.0,"MW, basis not stated",,,,الشركة التونسية للكهرباء والغاز,33.907891,8.04386,osm
+143764,Aroussia,Hydro,4.8,"MW, basis not stated",,1956.0,,,36.7996,9.7726,gppd
+143765,Bir Mcherga 1,Gas,486.0,"MW, basis not stated",,1997.0,,,36.4634,10.0567,gppd
+143766,Bouchemma 1,Gas,185.0,"MW, basis not stated",,1977.0,,,33.9181,10.0376,gppd
+143767,Bouherthma,Hydro,1.2,"MW, basis not stated",,2003.0,,,36.672,8.7884,gppd
+143768,Feriana 1,Gas,236.0,"MW, basis not stated",,2005.0,,,34.9054,8.5408,gppd
+143769,Fernana,Hydro,1.2,"MW, basis not stated",,1962.0,,,36.592,8.706,gppd
+143770,Ghannouch,Gas,415.0,"MW, basis not stated",,2011.0,,,33.9263,10.0932,gppd
+143771,Ghannouch,Gas,22.0,"MW, basis not stated",,1973.0,,,33.9263,10.0932,gppd
+143772,Goulette,Gas,123.0,"MW, basis not stated",,2005.0,,,36.8148,10.2897,gppd
+143773,IPP Rades 2,Gas,470.0,"MW, basis not stated",,2002.0,,,36.799,10.2865,gppd
+143774,Kasseb,Hydro,1.0,"MW, basis not stated",,1969.0,,,36.7611,9.0024,gppd
+143775,Kasserine,Gas,68.0,"MW, basis not stated",,1984.0,,,35.2031,8.7709,gppd
+143776,Korba 1,Gas,56.0,"MW, basis not stated",,1978.0,,,36.5809,10.8288,gppd
+143777,Menzel Bourguiba,Gas,44.0,"MW, basis not stated",,1978.0,,,37.1482,9.8006,gppd
+143778,Metline,Wind,72.0,"MW, basis not stated",,2013.0,,,37.1946,10.061,gppd
+143779,Nebeur,Hydro,13.0,"MW, basis not stated",,1956.0,,,36.3144,8.7026,gppd
+143780,Rades A1,Gas,700.0,"MW, basis not stated",,1985.0,,,36.7967,10.283,gppd
+143781,Sfax,Gas,44.0,"MW, basis not stated",,1977.0,,,34.8073,10.7031,gppd
+143782,Sidi Daoued,Wind,70.0,"MW, basis not stated",,,,,37.0419,10.9363,gppd
+143783,Sidi Salem,Hydro,33.0,"MW, basis not stated",,1983.0,,,36.59,9.397,gppd
+143784,Sousse A,Gas,320.0,"MW, basis not stated",,1980.0,,,35.7848,10.6791,gppd
+143785,Sousse B,Gas,364.0,"MW, basis not stated",,1995.0,,,35.7848,10.6791,gppd
+143786,Sousse C,Gas,424.0,"MW, basis not stated",,2014.0,,,35.7855,10.6782,gppd
+143787,Sousse D,Gas,424.0,"MW, basis not stated",,2015.0,,,35.7855,10.6782,gppd
+143788,Thyna 1,Gas,375.0,"MW, basis not stated",,2004.0,,,34.6868,10.6424,gppd
+143789,Tunis - Sud 1,Gas,66.0,"MW, basis not stated",,1975.0,,,36.7659,10.2015,gppd
+143790,Zarzis,Gas,34.0,"MW, basis not stated",,1984.0,,,33.4701,11.0112,gppd
+181505,الهيكل الخاص الهدى لتقديم الدروس الخصوصية,Data center,,,,,,,36.69821,10.160728,osm_dc

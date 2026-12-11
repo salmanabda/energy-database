@@ -1,0 +1,1 @@
+window.__pvRaw("CYN",{"89478":[["type","way"],["id",704343249],["lat",35.36781465],["lon",34.073754199999996],["area_m2",29534.7],["tag name","Kaya Solar"],["tag plant:method","photovoltaic"],["tag plant:output:electricity","2 MW"],["tag plant:source","solar"],["tag power","plant"]]});

@@ -1,0 +1,1 @@
+window.__pvRaw("BMU",{"45736":[["type","way"],["id",921915633],["lat",32.35818055],["lon",-64.68546695],["area_m2",79258.9],["tag name","St. David's Solar"],["tag plant:method","photovoltaic"],["tag plant:output:electricity","6 MW"],["tag plant:source","solar"],["tag power","plant"],["tag start_date","2021-11"]]});

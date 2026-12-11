@@ -1,0 +1,40 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+21959,Kalongwe Mine,Solar PV,20.0,"MW, basis not stated",,2025.0,,,-11.024401,25.241564,osm
+21960,Kamoa Copper Solar/BESS - Green World Energie,Solar PV,200.0,"MW, basis not stated",,,,,-10.724144,25.253,osm
+21961,Kamoa Copper Solar/BESS - CBE,Solar PV,233.0,"MW, basis not stated",,,,Cross Boundary Energy,-10.725103,25.268147,osm
+21963,,Solar PV,6.0,"MW, basis not stated",,,,,-10.699841,25.458245,osm
+21964,,Solar PV,4.0,"MW, basis not stated",,,,,-10.693713,25.472887,osm
+21965,Luila Resources,Solar PV,9.0,"MW, basis not stated",,,,,-10.662272,25.34838,osm
+21966,Chengtun Congo Resources,Solar PV,10.0,"MW, basis not stated",,,,,-10.626819,25.474487,osm
+21967,,Solar PV,1.0,"MW, basis not stated",,,,,-10.625357,25.477716,osm
+21968,Mineral Metal Technology (MMT) SARL,Solar PV,7.0,"MW, basis not stated",,,,,-10.638394,25.49499,osm
+21969,,Solar PV,16.0,"MW, basis not stated",,,,,-10.62473,25.485056,osm
+21970,,Solar PV,18.0,"MW, basis not stated",,,,,-10.832169,25.728181,osm
+21971,Kisanfu,Solar PV,10.0,"MW, basis not stated",,,,,-10.795132,25.920489,osm
+21972,Brother Mining,Solar PV,18.0,"MW, basis not stated",,,,,-10.698901,25.977742,osm
+21973,COMIKA/Wanbao,Solar PV,24.0,"MW, basis not stated",,,,,-10.662168,25.987687,osm
+21974,Kai Peng Mining,Solar PV,20.0,"MW, basis not stated",,,,,-10.964714,26.62756,osm
+21975,Centrale solaire photovoltaïque de Fungurume,Solar PV,3.6,"MW, basis not stated",,,,Kipay Energy,-10.548392,26.361314,osm
+21976,Kambove Mining,Solar PV,27.0,"MW, basis not stated",,,,,-10.864834,26.628692,osm
+22332,Lupoto Mine,Solar PV,24.0,"MW, basis not stated",,,,,-11.612466,27.284777,osm
+22333,Lukuni,Solar PV,3.0,"MW, basis not stated",,,,Huayou,-11.517656,27.423883,osm
+22334,Luisha Mine Phase I,Solar PV,8.0,"MW, basis not stated",,2026.0,,,-11.17256,27.000094,osm
+22335,Mabende,Solar PV,18.0,"MW, basis not stated",,,,,-11.139504,27.453374,osm
+22348,Manono,Solar PV,1.0,"MW, basis not stated",,2018.0,,SNEL,-7.304789,27.397443,osm
+22349,Manono Zijin Solar Farm,Solar PV,5.0,"MW, basis not stated",,,,Zijin,-7.279553,27.48167,osm
+22354,Nuru Solar PV Metrogrid,Solar PV,1.3,"MW, basis not stated",,2020.0,,NURU Sarl,-1.641328,29.193841,osm
+24844,Kibali,Solar PV,16.0,"MW, basis not stated",,,,,3.088789,29.579202,osm
+135919,Djeno Total,Gas,50.0,"MW, basis not stated",,2002.0,Total Sa,Société Congolaise de Production d’Electricité (SCPE),-4.9154,11.9362,gppd
+135920,Imboulou,Hydro,120.0,"MW, basis not stated",,2011.0,Société National d\'Electricité (SNE),,-2.9347,16.1278,gppd
+135921,Inga II,Hydro,1424.0,"MW, basis not stated",,1982.0,,,-5.5267,13.6206,gppd
+135922,Katende,Hydro,64.0,"MW, basis not stated",,2016.0,Ministere De L'energie (cd),,-6.3581,22.4472,gppd
+135923,Koni,Hydro,42.0,"MW, basis not stated",,1950.0,,,-10.7184,27.2839,gppd
+135924,M'Sha,Hydro,68.0,"MW, basis not stated",,,,,-10.752,27.245,gppd
+135926,Mwadingusha,Hydro,68.0,"MW, basis not stated",,1930.0,,,-10.7452,27.2447,gppd
+135927,Nseke,Hydro,260.0,"MW, basis not stated",,1956.0,Societe Nationale D'elec,,-10.3044,25.4068,gppd
+135928,Nzilo,Hydro,228.0,"MW, basis not stated",,1957.0,Societe Nationale D'elec,,-10.5024,25.4458,gppd
+135929,Pointe-Noire,Oil,13.24,"MW, basis not stated",,,,,-4.7947,11.8461,gppd
+135930,Rutshuru,Hydro,13.8,"MW, basis not stated",,2015.0,,,-1.2258,29.46,gppd
+135931,Ruzizi I,Hydro,81.0,"MW, basis not stated",,1958.0,Societe Nationale D'elec,,-2.6334,28.9027,gppd
+135932,Zongo 1,Hydro,75.0,"MW, basis not stated",,1945.0,Societe Nationale D'elec,,-4.7779,14.9059,gppd
+135933,Zongo II,Hydro,150.0,"MW, basis not stated",,2017.0,Ministry of energy,,-4.7779,14.9059,gppd

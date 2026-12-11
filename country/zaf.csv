@@ -1,0 +1,286 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+12235,Adams Solar PV 2,Solar PV,75.0,"MW, basis not stated",,2017.0,Aurora Power Solutions,Enel Green Power,-27.3655,23.01363,"gppd, osm"
+12236,Aries Solar Power project,Solar PV,11.0,"MW, basis not stated",,2014.0,Juwi Renewable Energies (Pty) Ltd,Aries Solar,-29.496363,20.785197,"gppd, osm"
+12237,Aurora-Rietvlei Solar Power,Solar PV,10.0,"MW, basis not stated",,2014.0,SolaireDirect Southern Africa (Pty) Ltd,,-32.642982,18.502952,"gppd, osm"
+12238,Bokpoort Solar Power Plant,Solar thermal (CSP),50.0,"MW, basis not stated",,2016.0,ACWA Power Solafrica Bokpoort CSP Power Plant (Pty) Ltd,,-28.727,21.9951,gppd
+12239,Boshof Solar Park,Solar PV,66.0,"MW, basis not stated",,2014.0,Boshoff Solar Power Plant Shareholders,,-28.467899,25.191852,"gppd, osm"
+12240,De Aar Solar Power,Solar PV,48.0,"MW, basis not stated",,2014.0,Mainstream Renewable Energy,,-30.616315,24.034217,"gppd, osm"
+12241,De Aar - Mulilo Solar Power Plant,Solar PV,9.7,"MW, basis not stated",,2014.0,Mulilo Renewable Energy Solar PV De Aar,,-30.628,24.0054,gppd
+12242,Phelan Energy Group: DE AAR – Project 1,Solar PV,90.0,"MW, basis not stated",,2016.0,Solar Capital De Aar 3,,-30.594992,24.100861,"gppd, osm"
+12244,Dreunberg Power Plant,Solar PV,75.0,"MW, basis not stated",,2014.0,Linde Solar Power Plant,Scatec,-30.837174,26.210937,"gppd, osm"
+12245,Droogfontein Solar Power,Solar PV,45.4,"MW, basis not stated",,2014.0,Mainstream Renewable Energy,,-28.611762,24.751961,"gppd, osm"
+12246,Greefspan Solar Park,Solar PV,9.9,"MW, basis not stated",,2012.0,AE-AMD Independent Power Producer 1 (Pty) Ltd,,-29.390294,23.310936,"gppd, osm"
+12247,Herbert Solar Park,Solar PV,22.0,"MW, basis not stated",,2013.0,AE-AMD Independent Power Producer 1 (Pty) Ltd,dSolar,-28.999995,23.801193,"gppd, osm"
+12248,Jasper Solar Energy Project,Solar PV,75.0,"MW, basis not stated",,2014.0,Jasper Solar Park,Jasper Power,-28.307178,23.383349,"gppd, osm"
+12249,Kalkbult,Solar PV,75.0,"MW, basis not stated",,2013.0,Abengoa Solar,Scatec,-30.159263,24.137114,"gppd, osm"
+12250,Kalkbult Solar Power Plant,Solar PV,75.0,"MW, basis not stated",,,Scatec Solar,,-31.727,23.192,gppd
+12251,Karoo,Solar PV,50.4,"MW, basis not stated",,,,,-31.7318,23.163,gppd
+12252,Kathu CSP,Solar thermal (CSP),100.0,"MW, basis not stated",,,,,-27.613,23.025,gppd
+12253,REISA Solar,Solar PV,75.0,"MW, basis not stated",,2014.0,Building Power,,-27.601527,22.920222,"gppd, osm"
+12254,Khi Solar Power Plant,Solar PV,50.0,"MW, basis not stated",,2016.0,Abengoa Solar,,-28.538,21.0777,gppd
+12255,Konkoonsies 2 Solar PV Park,Solar PV,75.0,"MW, basis not stated",,,,,-28.891197,19.562499,"gppd, osm"
+12256,Konkoonsies Solar PV,Solar PV,9.65,"MW, basis not stated",,2014.0,Juwi Renewable Energies (Pty) Ltd,,-28.889097,19.55525,"gppd, osm"
+12257,Lesedi Solar Park,Solar PV,64.0,"MW, basis not stated",,2014.0,Lesedi Solar Park,Lesedi Solar,-28.314856,23.36002,"gppd, osm"
+12258,Letsatsi Solar Power Station,Solar PV,75.0,MWdc,,2014.0,Letsatsi Solar Energy Limited,Letsatsi Power,-28.920285,25.921094,"gppd, osm"
+12259,Linde Solar Farm,Solar PV,40.0,"MW, basis not stated",,2014.0,Scatec Solar,Scatec,-30.998231,24.650491,"gppd, osm"
+12260,Mulilo Renewable Energy Solar PV De Aar,Solar PV,10.0,"MW, basis not stated",,2014.0,Mulilo,Mulilo,-30.627876,24.005529,"gppd, osm"
+12261,Mulilo Prieska PV,Solar PV,75.0,"MW, basis not stated",,2016.0,Sonnedix,Mulilo,-30.036586,22.314667,"gppd, osm"
+12262,Paleisheuwel Solar Plant,Solar PV,82.5,"MW, basis not stated",,,Electra Capital (Pty) Ltd,Enel Green Power,-32.420754,18.728321,"gppd, osm"
+12263,Prieska - Mulilo Solar Power Plant,Solar PV,19.9,"MW, basis not stated",,,Mulilo Renewable Energy Solar PV Prieska,,-29.968,22.3199,gppd
+12264,Mulilo Sonnedix Prieska PV,Solar PV,75.0,"MW, basis not stated",,2016.0,Juwi Renewable Energies (Pty) Ltd,Mulilo Sonnedix Prieska PV (RF) (PTY) LTD,-30.021722,22.362448,"gppd, osm"
+12265,Pulida Solar Power Station,Solar PV,82.5,"MW, basis not stated",,2017.0,Enel Green Power,Enel Green Power,-29.044258,24.925445,"gppd, osm"
+12266,RustMo1 Solar Farm,Solar PV,7.0,"MW, basis not stated",,2013.0,Momentous Energy,,-25.738408,27.418538,"gppd, osm"
+12267,Sishen Solar Energy Facility,Solar PV,74.0,"MW, basis not stated",,2014.0,ACCIONA Energy (51%)  Aveng (29%)  Soul City (10%)  Dibeng Community Solar Energy Trust (10%),Acciona Energy SA Global (Pty) Ltd,-27.577314,22.927495,"gppd, osm"
+12268,SlimSun Swartland Solar Park,Solar PV,5.0,"MW, basis not stated",,2015.0,SlimSun,SlimSun,-33.349964,18.529778,"gppd, osm"
+12269,De Aar 3 Solar Power,Solar PV,90.0,"MW, basis not stated",,2014.0,Solar Capital,De Aar Solar Power,-30.579603,24.07907,"gppd, osm"
+12271,Soutpan Solar Park,Solar PV,28.0,"MW, basis not stated",,2014.0,Erika Energy (Pty) Ltd,Soutpan Solar Power,-22.99198,29.251215,"gppd, osm"
+12273,Tom Burke Solar Park,Solar PV,66.0,"MW, basis not stated",,2017.0,Enel Green Power,Enel Green Power,-23.071411,27.983782,"gppd, osm"
+12274,Soitec Touwsrivier Solar Energy Facility,Solar PV,36.0,"MW, basis not stated",,2014.0,Public Investment Corporation (PIC)  Government Employee Pension Fund (GEPF)  SOITEC,Soitec,-33.413784,19.925657,"gppd, osm"
+12275,Upington Solar Plant,Solar PV,9.9,"MW, basis not stated",,2016.0,Enel Green Power S.p.a,Enel Green Power,-28.418364,21.268014,"gppd, osm"
+12276,Vredendal Solar Power Park,Solar PV,10.0,"MW, basis not stated",,2014.0,Solairedirect Southern Africa,Vredendal Solar Power Company,-31.634505,18.505391,"gppd, osm"
+12277,Witkop Solar Park,Solar PV,33.0,"MW, basis not stated",,2015.0,Core Energy (Pty) Ltd,SunEdison,-24.040864,29.367287,"gppd, osm"
+12278,Xina One,Solar PV,100.0,"MW, basis not stated",,,,,-28.895,19.592,gppd
+18000,RDM Solar Farm,Solar PV,5.0,"MW, basis not stated",,,,,-34.065006,18.781537,osm
+18003,P&B Limeworks Solar Plant,Solar PV,1.0,"MW, basis not stated",,2022.0,,P&B Limeworks,-34.515636,20.074071,osm
+18005,Darling Green Estate,Solar PV,1.0,"MW, basis not stated",,,,,-33.378181,18.402731,osm
+18007,Fair Cape Dairy,Solar PV,1.0,"MW, basis not stated",,,,,-33.75197,18.606125,osm
+18014,Atlantis Foundries Solar Farm,Solar PV,13.0,"MW, basis not stated",,,,,-33.598269,18.477089,osm
+18015,Atlantis,Solar PV,7.0,"MW, basis not stated",,2025.0,,City of Cape Town,-33.576045,18.483064,osm
+18022,Marlenique,Solar PV,1.1,"MW, basis not stated",,,,,-33.825774,18.957463,osm
+18023,Profile Feeds,Solar PV,1.0,"MW, basis not stated",,,,,-33.799444,18.903895,osm
+18039,Karsten Fruit Packers,Solar PV,1.03,"MW, basis not stated",,,,,-33.298324,19.036358,osm
+18047,Worcester East Pumps,Solar PV,2.0,"MW, basis not stated",,,,,-33.700419,19.464501,osm
+18057,Withoogte Water Treatment,Solar PV,1.2,"MW, basis not stated",,,,,-33.068056,18.666368,osm
+18070,Howbill Farms Solar Farm,Solar PV,1.135,"MW, basis not stated",,,,,-33.106523,19.354963,osm
+18073,Grootfontein,Solar PV,225.0,"MW, basis not stated",,,,,-32.956936,19.946274,osm
+18086,Riversdale,Solar PV,10.0,"MW, basis not stated",,2016.0,,Hessequa Municipality,-34.125085,21.239752,osm
+18090,Hartenbos WTW,Solar PV,2.2,"MW, basis not stated",,,,,-34.105945,22.10101,osm
+18104,George Erf 464,Solar PV,1.0,"MW, basis not stated",,,,,-33.982955,22.450775,osm
+18105,Lancewood,Solar PV,1.0,"MW, basis not stated",,,,,-33.978729,22.47418,osm
+18113,Chief Dawid Stuurman International Airport Solar Farm,Solar PV,1.0,"MW, basis not stated",,,,Airports Company of SA,-33.994367,25.602642,osm
+18114,Nelson Mandela University Solar Farm,Solar PV,1.0,"MW, basis not stated",,,,,-34.006747,25.671594,osm
+18129,Klein Karoo Intenational,Solar PV,1.0,"MW, basis not stated",,,,,-33.60843,22.231051,osm
+18147,Sovereign Foods - Kelvin,Solar PV,1.504,"MW, basis not stated",,,,,-33.787305,25.409245,osm
+18148,Ibhayi Brewery Solar Farm,Solar PV,1.0,"MW, basis not stated",,,,,-33.836916,25.539384,osm
+18151,Coega Steels,Solar PV,5.0,"MW, basis not stated",,,,,-33.751504,25.68791,osm
+18152,Cerebos Refinery,Solar PV,2.2,"MW, basis not stated",,,,,-33.768692,25.698874,osm
+18185,SunCentral Phase 1,Solar PV,228.0,"MW, basis not stated",,,,,-30.883266,24.324753,osm
+18187,Ukuqala Solar,Solar PV,105.0,"MW, basis not stated",,,,,-30.620171,24.001539,osm
+18190,Ukuqala Solar,Solar PV,105.0,"MW, basis not stated",,2026.0,,Mulilo,-30.679024,24.092067,osm
+18192,Du Plessis Dam Solar PV2,Solar PV,105.0,"MW, basis not stated",,2026.0,,Etana,-30.630008,24.058234,osm
+18195,Mooi Plaats,Solar PV,240.0,"MW, basis not stated",,2026.0,,Envusa,-31.292574,24.742005,osm
+18243,Solar Capital Orange PV,Solar PV,75.0,"MW, basis not stated",,2022.0,,,-30.506526,19.610094,osm
+18272,Oya Solar Plant,Solar PV,155.0,"MW, basis not stated",,,,,-32.90494,20.198873,osm
+21471,Mulilo Renewable Energy Solar PV Prieska,Solar PV,20.0,"MW, basis not stated",,,,Mulilo,-29.967246,22.31989,osm
+21523,Boikanyo Solar,Solar PV,55.0,"MW, basis not stated",,2021.0,,,-29.385615,23.310189,osm
+21531,,Solar PV,1.124,"MW, basis not stated",,,,,-28.667335,20.382849,osm
+21539,Dyason’s Klip 2,Solar PV,86.0,"MW, basis not stated",,2020.0,,Scatec Solar,-28.56854,21.058415,osm
+21540,Dyason’s Klip 1,Solar PV,86.0,"MW, basis not stated",,2020.0,,Scatec Solar,-28.571456,21.07287,osm
+21541,Sirius Solar PV Project One,Solar PV,86.0,"MW, basis not stated",,2020.0,,Scatec,-28.543566,21.096489,osm
+21549,Umoyalanga - Avondale,Solar PV,115.0,"MW, basis not stated",,,,,-28.355428,21.575438,osm
+21559,Adams Solar PV,Solar PV,10.0,"MW, basis not stated",,,,SOLA,-27.386772,23.003719,osm
+21590,Genade Boerdery – Zuurgat,Solar PV,1.0,"MW, basis not stated",,,,,-29.551017,24.002193,osm
+21591,Henbrie Boerdery,Solar PV,1.2,"MW, basis not stated",,2023.0,,,-29.191396,23.738116,osm
+21659,iTau Milling - Quaggafontein,Solar PV,3.2,"MW, basis not stated",,,,,-29.132056,26.139316,osm
+21660,UFS Main Campus,Solar PV,3.688,"MW, basis not stated",,,,University of the Free State,-29.105342,26.173952,osm
+21683,Matla A Bokone Solar,Solar PV,75.0,"MW, basis not stated",,2020.0,,,-28.567621,24.701129,osm
+21746,Sonvanger,Solar PV,100.0,"MW, basis not stated",,2026.0,,,-28.428438,26.676452,osm
+21749,Springbok,Solar PV,150.0,"MW, basis not stated",,,,,-28.193315,26.812367,osm
+21752,NWK Christiana,Solar PV,1.0,"MW, basis not stated",,,,,-27.895342,25.175777,osm
+21774,Harmony Eland,Solar PV,10.0,"MW, basis not stated",,2023.0,,,-27.926403,26.708061,osm
+21775,Harmony Nyala,Solar PV,10.0,"MW, basis not stated",,2023.0,,,-27.92166,26.683107,osm
+21776,Khauta Cluster,Solar PV,506.0,"MW, basis not stated",,,,,-27.893584,26.862269,osm
+21777,Harmony Tshepong,Solar PV,10.0,"MW, basis not stated",,2023.0,,,-27.868185,26.704195,osm
+21778,Grootspruit,Solar PV,75.0,"MW, basis not stated",,,,,-27.738432,26.776731,osm
+21780,Waterloo Solar Farm,Solar PV,75.0,"MW, basis not stated",,2020.0,,Waterloo Solar,-27.03918,24.788781,osm
+21788,Bokamoso Solar PV,Solar PV,67.9,"MW, basis not stated",,,,Bokamoso Solar PV,-27.166579,26.402085,osm
+21793,Nicolor Solar Farm,Solar PV,5.0,"MW, basis not stated",,,,,-26.901679,26.808264,osm
+21797,PPC - Slurry,Solar PV,10.0,"MW, basis not stated",,2026.0,,,-25.819803,25.830712,osm
+21800,Selema 2,Solar PV,100.0,"MW, basis not stated",,2023.0,,,-26.055669,26.101444,osm
+21801,Selema 3,Solar PV,100.0,"MW, basis not stated",,,,,-26.042952,26.132915,osm
+21802,Selema 1,Solar PV,130.0,"MW, basis not stated",,2025.0,,,-26.029614,26.128603,osm
+21803,Zeerust Solar Park,Solar PV,75.0,"MW, basis not stated",,2021.0,,EIMS,-25.57434,26.068053,osm
+21806,PPC - Dwaalboom,Solar PV,30.0,"MW, basis not stated",,,,,-24.805625,26.842795,osm
+21999,Frankfort Solar Farm,Solar PV,3.78,"MW, basis not stated",,,,Rural Free State (Pty) Limited,-27.28243,28.481779,osm
+22012,Nestle Harrismith Solar Farm,Solar PV,1.0,"MW, basis not stated",,,,,-28.278593,29.125032,osm
+22019,Newcastle Mall,Solar PV,3.3,"MW, basis not stated",,,,,-27.776335,29.944831,osm
+22022,Teraco Sediba,Solar PV,120.0,"MW, basis not stated",,,,,-26.944498,27.470968,osm
+22027,Damlaagte Solar PV Plant,Solar PV,97.5,"MW, basis not stated",,2025.0,,Mainstream Renewable Power,-26.791449,27.630736,osm
+22028,Ilikwa Solar PV Plant,Solar PV,50.0,"MW, basis not stated",,,,Mainstream Renewable Power,-26.813283,27.622283,osm
+22030,Sasol Coalplex,Solar PV,3.3,"MW, basis not stated",,,,Sasol,-26.830122,27.875274,osm
+22031,AECI Mining Chemicals,Solar PV,1.5,"MW, basis not stated",,,,AECI,-26.822475,27.852283,osm
+22032,Safripol Solar Farm,Solar PV,10.0,"MW, basis not stated",,,,,-26.802821,27.866146,osm
+22033,Omnia Solar Farm,Solar PV,10.0,"MW, basis not stated",,,,,-26.809767,27.866585,osm
+22037,Glen Douglas Solar Plant,Solar PV,4.0,"MW, basis not stated",,,,Afrimat,-26.508086,28.061116,osm
+22038,Sedibeng Brewery Solar Plant,Solar PV,7.0,"MW, basis not stated",,2022.0,,,-26.430521,28.063339,osm
+22050,Rhovan,Solar PV,25.0,"MW, basis not stated",,,,,-25.572746,27.57066,osm
+22058,Nooitgedacht Microgrid,Solar PV,1.5,"MW, basis not stated",,,,,-26.023875,27.877586,osm
+22063,Henkel Alrode,Solar PV,1.8,"MW, basis not stated",,,,,-26.319761,28.135492,osm
+22069,Rand Refinery,Solar PV,4.5,"MW, basis not stated",,,,,-26.220527,28.147527,osm
+22071,ERGO Solar farm,Solar PV,60.0,"MW, basis not stated",,2023.0,,DRD Gold,-26.287966,28.362678,osm
+22072,Mpact Springs,Solar PV,5.4,"MW, basis not stated",,,,,-26.256265,28.411873,osm
+22073,McCains - Springs,Solar PV,1.0,"MW, basis not stated",,,,,-26.284537,28.459975,osm
+22075,CBI-Electric Solar Farm,Solar PV,1.1,"MW, basis not stated",,,,,-26.157021,28.193386,osm
+22077,Modderfontein,Solar PV,4.0,"MW, basis not stated",,,,AECI,-26.094887,28.174,osm
+22078,Khanyisa Solar Plant,Solar PV,1.1,"MW, basis not stated",,2021.0,,Unilever,-26.189872,28.267309,osm
+22085,Chalmar Beef,Solar PV,1.2,"MW, basis not stated",,,,,-26.009387,28.371231,osm
+22089,Vametco Mini-Grid,Solar PV,3.5,"MW, basis not stated",,,,Bushveld Minerals,-25.571465,27.874182,osm
+22091,De Wildt Solar project,Solar PV,50.0,"MW, basis not stated",,2021.0,,De Wildt,-25.638136,27.932441,osm
+22096,Midstream Estate,Solar PV,12.0,"MW, basis not stated",,,,Bondev,-25.932025,28.198036,osm
+22097,Rosema Bricks,Solar PV,1.0,"MW, basis not stated",,,,,-25.937575,28.265613,osm
+22100,Pitsana Mills,Solar PV,1.04,"MW, basis not stated",,,,,-25.958226,28.359214,osm
+22102,Pretoria West Ferrosilicon Plant Solar Farm,Solar PV,1.359,"MW, basis not stated",,,,,-25.764636,28.145286,osm
+22103,PPC Hercules,Solar PV,2.36,"MW, basis not stated",,,,Green Yellow,-25.724705,28.171048,osm
+22110,Elikhulu Solar Farm,Solar PV,10.0,"MW, basis not stated",,2022.0,,Pan African Resources,-26.466565,29.091278,osm
+22129,Highveld Industrial Park,Solar PV,8.0,"MW, basis not stated",,2024.0,,,-25.890477,29.093332,osm
+22133,Alzu Solar Farm,Solar PV,1.123,"MW, basis not stated",,,,,-25.893796,29.652571,osm
+22138,Zondereinde,Solar PV,80.0,"MW, basis not stated",,2025.0,,Northam,-24.846856,27.365085,osm
+22141,Thaba Mine Solar Farm,Solar PV,1.0,"MW, basis not stated",,2012.0,,,-24.753953,27.352042,osm
+22150,Liverpool Solar Plant,Solar PV,10.0,"MW, basis not stated",,2024.0,,,-24.907262,27.48982,osm
+22156,Nestle Babelegi,Solar PV,1.0,"MW, basis not stated",,2022.0,,,-25.350735,28.277562,osm
+22210,Mogalakwena Hydrogen Electrolyzer,Solar PV,3.5,"MW, basis not stated",,,,,-23.968439,28.923521,osm
+22213,Ivanplats,Solar PV,5.0,"MW, basis not stated",,,,,-24.081737,28.968305,osm
+22218,Lephalale Solar Project,Solar PV,70.0,"MW, basis not stated",,2025.0,,Cennergi,-23.635177,27.596073,osm
+22220,Waterberg Boerdery,Solar PV,2.0,"MW, basis not stated",,2024.0,,,-23.677608,28.191897,osm
+22251,Palmietfontein,Solar PV,2.0,"MW, basis not stated",,,,Marlo Farms,-23.751177,29.418952,osm
+22287,Wiggil Farming,Solar PV,1.1,"MW, basis not stated",,,,,-22.867136,29.179846,osm
+22355,Aggeneys Solar Power Plant,Solar PV,40.0,"MW, basis not stated",,,,,-29.239548,18.890221,osm
+22356,Kenhardt,Solar PV,540.0,MWdc,,2024.0,Scatec,Scatec,-29.217375,21.302884,osm
+22358,South Deep Solar Plant,Solar PV,60.0,"MW, basis not stated",,,,,-26.41117,27.654341,osm
+22359,Maxion Wheels,Solar PV,2.9,"MW, basis not stated",,,,,-26.313406,28.133689,osm
+22455,Barberton Mines,Solar PV,10.0,"MW, basis not stated",,,,Pan African Resources,-25.734758,31.066022,osm
+22485,Radley Landgoed,Solar PV,1.0,"MW, basis not stated",,,,,-25.524143,31.479195,osm
+22531,Letaba Citrus Processors,Solar PV,2.0,"MW, basis not stated",,,,,-23.863982,30.293409,osm
+22535,Bushvalley Chickens,Solar PV,2.0,"MW, basis not stated",,,,,-23.783131,30.382145,osm
+22550,Tshikondeni,Solar PV,1.0,"MW, basis not stated",,,,Cennergi,-22.507786,30.951882,osm
+142460,Acacia,Gas,171.0,"MW, basis not stated",,1976.0,Eskom,,-33.8841,18.5336,gppd
+142461,Amakhala Emoyeni Wind Farm,Wind,134.4,"MW, basis not stated",,2016.0,Cennergi,,-32.875,25.9977,gppd
+142462,Ankerlig,Oil,1327.0,"MW, basis not stated",,2007.0,Eskom,,-33.592,18.4607,gppd
+142463,Arnot power station,Coal,2352.0,"MW, basis not stated",,1973.0,Eskom,,-25.9444,29.7917,gppd
+142464,Bethlehem Hydro,Hydro,7.0,"MW, basis not stated",,2009.0,Bethlehem Hydro Proprietary Limited,,-28.217,28.3631,gppd
+142465,Bisasar Road Landfill,"Other (biomass, waste, geothermal, ...)",6.5,"MW, basis not stated",,2008.0,Ethekwini Municipality,,-29.813,30.9821,gppd
+142466,Camden power station,Coal,1600.0,"MW, basis not stated",,1968.0,Eskom,,-26.6201,30.0911,gppd
+142467,Chaba Wind Farm,Wind,21.0,"MW, basis not stated",,2015.0,InnoWind (Pty) Ltd Subsidiary of EDF Energies Nouvelles (EDF EN) Group,,-32.5912,27.9631,gppd
+142468,Coega IDZ Windfarm,Wind,73.8,"MW, basis not stated",,2010.0,Electrawinds Africa and Indian Ocean Islands (Pty),,-33.676,25.6028,gppd
+142469,Cookhouse,Wind,138.6,"MW, basis not stated",,2014.0,African Clean Energy Developments (Pty) Limited,,-32.742,25.9242,gppd
+142470,Darling Wind Farm,Wind,5.2,"MW, basis not stated",,2008.0,Darling Wind power,,-33.3173,18.2586,gppd
+142471,Dassieklip,Wind,27.0,"MW, basis not stated",,2014.0,BioTherm Energy,,-34.227,19.3727,gppd
+142472,Dorper Wind Farm,Wind,100.0,"MW, basis not stated",,2014.0,Dorper Wind Development,,-31.4802,26.4407,gppd
+142473,Drakensberg,Hydro,1000.0,"MW, basis not stated",,1981.0,Eskom,,-28.5651,29.0842,gppd
+142474,Dundee Biogas,"Other (biomass, waste, geothermal, ...)",2.22,"MW, basis not stated",,2016.0,Dundee Biogas Power,,-28.119,30.3584,gppd
+142475,Duvha power station,Coal,3600.0,"MW, basis not stated",,1982.0,Eskom,,-25.9595,29.3409,gppd
+142476,Ferro Waste Heat Plant,"Other (biomass, waste, geothermal, ...)",2.2,"MW, basis not stated",,,International Ferro Metals SA,,-25.725,27.6115,gppd
+142477,Gariep,Hydro,360.0,"MW, basis not stated",,1971.0,Eskom,,-30.624,25.504,gppd
+142478,Gouda Wind Farm,Wind,138.0,"MW, basis not stated",,2015.0,ACCIONA Energía (54.9%); Royal bafokeng Holdings (25.1%); Soul City (10%); Gouda Wind Energy Community Trust (10%),,-33.2665,19.0225,gppd
+142479,Gourikwa,Oil,740.0,"MW, basis not stated",,2007.0,Eskom,,-34.1653,21.9608,gppd
+142480,Grahamstown,"Other (biomass, waste, geothermal, ...)",3.5,"MW, basis not stated",,2013.0,Nollen Group,,-33.315,26.4908,gppd
+142481,Grassridge Wind Farm,Wind,61.5,"MW, basis not stated",,2015.0,InnoWind (Pty) Ltd Subsidiary of EDF Energies Nouvelles (EDF EN) Group,,-33.6763,25.6029,gppd
+142482,Grootvlei power station,Coal,1190.0,"MW, basis not stated",,1972.0,Eskom,,-26.7695,28.4995,gppd
+142483,Hendrina power station,Coal,2000.0,"MW, basis not stated",,1973.0,Eskom,,-26.0314,29.6014,gppd
+142484,Hernic Waste Heat Plant,"Other (biomass, waste, geothermal, ...)",25.47,"MW, basis not stated",,2013.0,Hernic Ferrochrome,,-25.662,27.837,gppd
+142485,Hopefield,Wind,66.6,"MW, basis not stated",,2014.0,Umoya Energy,,-33.093,18.3987,gppd
+142486,Jeffrey's Bay Wind Farm,Wind,138.0,"MW, basis not stated",,2014.0,Globeleq,,-33.9962,24.8435,gppd
+142487,Karoo Renewable Energy Facility (Nobelsfontein Wind),Wind,73.8,"MW, basis not stated",,2014.0,South African Renewable Green Energy,,-27.602,22.9201,gppd
+142488,Kelvin power station,Coal,600.0,"MW, basis not stated",,1964.0,Aldwych International Ltd,,-26.1158,28.194,gppd
+142489,Kendal power station,Coal,4116.0,"MW, basis not stated",,1990.0,Eskom,,-26.088,28.9689,gppd
+142490,Khobab Wind,Wind,140.0,"MW, basis not stated",,,Lekela POwer,,-30.4642,19.5233,gppd
+142491,Klawer Wind Farm,Wind,30.0,"MW, basis not stated",,2014.0,Energie Baden Württemberg Kraftwerke AG (Germany) and Private entity G7 Renewable Energies (Pty) Ltd (South Africa),,-31.8394,18.5638,gppd
+142492,Koeberg,Nuclear,1940.0,"MW, basis not stated",,1984.0,Eskom,,-33.6737,18.4281,gppd
+142493,Komati Power Station,Coal,1000.0,"MW, basis not stated",,1963.0,Eskom,,-26.0899,29.4725,gppd
+142494,Kriel power station,Coal,3000.0,"MW, basis not stated",,1978.0,Eskom,,-26.254,29.1801,gppd
+142495,Kusile Power Station,Coal,794.0,"MW, basis not stated",,2018.0,Eskom,,-25.9194,28.9156,gppd
+142496,Lethabo power station,Coal,3708.0,"MW, basis not stated",,1987.0,Eskom,,-26.7403,27.975,gppd
+142497,Loeriesfontein 2,Wind,140.0,"MW, basis not stated",,2017.0,Mainstream Renewable Power / Actis,,-30.4037,19.5891,gppd
+142498,Lomati,"Other (biomass, waste, geothermal, ...)",10.1,"MW, basis not stated",,,Lomati Energy,,-25.772,31.0406,gppd
+142499,Longyuan Mulilo De Aar Maanhaarberg Wind Energy Facility,Wind,100.0,"MW, basis not stated",,2017.0,Longyuan South Africa Renewables / Mulilo,,-30.7259,23.9137,gppd
+142500,Longyuan Mulilo Green Energy De Aar 2 North Wind Energy Facility,Wind,144.0,"MW, basis not stated",,2017.0,Longyuan South Africa Renewables / Mulilo,,-30.5411,24.26,gppd
+142501,Majuba power station,Coal,4110.0,"MW, basis not stated",,1999.0,Eskom,,-27.0955,29.7706,gppd
+142502,Mariannhill Landfill,"Other (biomass, waste, geothermal, ...)",2.0,"MW, basis not stated",,,Mariannhill Landfill,,-29.848,30.8359,gppd
+142503,Matimba power station,Coal,3990.0,"MW, basis not stated",,1987.0,Eskom Holdings SOC Ltd,Eskom Holdings SOC Ltd,-23.6678,27.6128,gppd
+142504,Matla power station,Coal,3600.0,"MW, basis not stated",,1981.0,Eskom,,-26.2804,29.1423,gppd
+142505,Neusberg,Hydro,12.57,"MW, basis not stated",,,,,-28.772,20.7431,gppd
+142506,Nouport Wind Farm,Wind,80.0,"MW, basis not stated",,2016.0,Mainstream Renewable Power,,-31.1759,25.0224,gppd
+142507,Palmiet,Hydro,400.0,"MW, basis not stated",,1988.0,Eskom,,-34.1972,18.9736,gppd
+142508,PetroSA Biogas Plant,"Other (biomass, waste, geothermal, ...)",4.2,"MW, basis not stated",,2007.0,The Petroleum Oil and Gas Corporation of South Africa,,-34.145,22.1045,gppd
+142509,Port Rex,Gas,171.0,"MW, basis not stated",,1976.0,Eskom,,-33.0274,27.8838,gppd
+142510,Pretoria West power station,Coal,180.0,"MW, basis not stated",,1952.0,,,-25.7584,28.1467,gppd
+142511,Red Cap,Wind,80.0,"MW, basis not stated",,2015.0,Red Cap Kouga Wind Farm Ltd,,-34.136,24.7105,gppd
+142512,Rooiwal power station,Coal,300.0,"MW, basis not stated",,1966.0,Tshwane Electricity Division,,-25.555,28.2376,gppd
+142513,Sere,Wind,100.0,"MW, basis not stated",,2015.0,Eskom,,-31.5128,18.0914,gppd
+142514,Tsitsikamma Community Wind Farm,Wind,95.0,"MW, basis not stated",,2016.0,Cennergi,Cennergi,-34.0731,24.5057,gppd
+142515,Tutuka power station,Coal,3654.0,"MW, basis not stated",,1987.0,Eskom,,-26.7767,29.3527,gppd
+142516,Van Stadens,Wind,27.0,"MW, basis not stated",,2014.0,MetroWind,,-33.963,25.2422,gppd
+142517,Vanderkloof,Hydro,240.0,"MW, basis not stated",,1977.0,Eskom,,-29.9934,24.7338,gppd
+142518,Waainek Wind Farm,Wind,23.0,"MW, basis not stated",,2016.0,InnoWind (Pty) Ltd Subsidiary of EDF Energies Nouvelles (EDF EN) Group,,-33.3238,26.4642,gppd
+142519,West Coast 1,Wind,94.0,"MW, basis not stated",,2015.0,ENGIE (43%)  Investec Bank Limited (34.5%) and KTH (20%),,-32.834,18.0061,gppd
+152456,Hex BESS,Storage (BESS),20.0,"MW, basis not stated",,2023.0,,Eskom,-33.634675,19.477333,osm
+152457,Paleisheuwel BESS,Storage (BESS),9.5,"MW, basis not stated",,,,,-32.422891,18.734631,osm
+152458,Skaapvlei BESS,Storage (BESS),80.0,"MW, basis not stated",,,,Eskom,-31.525768,18.10747,osm
+152459,Graafwater BESS,Storage (BESS),5.0,"MW, basis not stated",,,,,-32.182462,18.599902,osm
+152460,Melkhout BESS,Storage (BESS),35.0,"MW, basis not stated",,,,,-34.000266,24.782843,osm
+152461,,Storage (BESS),94.5,"MW, basis not stated",,,,,-32.905086,20.20882,osm
+152462,Umoyilanga–Dassiesridge,Storage (BESS),45.0,"MW, basis not stated",,,,,-33.601608,25.492504,osm
+152463,MTHS BESS,Storage (BESS),105.0,"MW, basis not stated",,2026.0,,Mulilo,-30.676437,24.06752,osm
+152476,Kenhardt Battery Storage,Storage (BESS),225.0,"MW, basis not stated",,2022.0,Scatec,Scatec,-29.201966,21.313532,osm
+152477,Umoyalanga - Avondale BESS,Storage (BESS),30.0,"MW, basis not stated",,,,,-28.36703,21.572857,osm
+152478,Mogobe BESS,Storage (BESS),100.0,"MW, basis not stated",,,,,-27.778445,23.090922,osm
+152480,Elandskop BESS,Storage (BESS),8.0,"MW, basis not stated",,2024.0,,,-29.672004,30.076915,osm
+152481,Pongola BESS,Storage (BESS),40.0,"MW, basis not stated",,,,,-27.448682,31.639277,osm
+171772,Stibium Mine - Consmurch,Solar PV,5.068,"MW, basis not stated",,2025.0,,Stibium Resources,-23.895637,30.700326,osm
+172529,Supreme Poultry - Tigane,Solar PV,3.0,"MW, basis not stated",,,,,-26.738591,26.429934,osm
+172919,Bandini Cheese,Solar PV,2.0,"MW, basis not stated",,,,,-26.229284,27.789514,osm
+174903,De La Bat,Solar PV,1.1,"MW, basis not stated",,2026.0,,National Institute for the Deaf,-33.634307,19.457371,osm
+181049,BT Games,Data center,,,,,,Apple Inc.,-26.182545,28.240977,osm_dc
+181737,Cool Ideas Victory Park Datacentre,Data center,,,,,,Cool Ideas,-26.141507,28.009341,osm_dc
+179770,OADC Rondebosch,Data center,,,,,,Open Access Data Centres,-33.96039,18.472241,osm_dc
+182719,BCX NDC1,Data center,,,,,,BCX,-25.978431,28.123898,osm_dc
+183129,Rosebank Exchange,Data center,,,,,,Telkom,-26.14682,28.043485,osm_dc
+175713,Teraco JB1 Isando Campus,Data center,,,,,,Terao Data Environments,-26.137907,28.197406,osm_dc
+178078,Teraco JB2 Bredell Campus,Data center,,,,,,,-26.075205,28.278115,osm_dc
+183699,Grade 1 classes,Data center,,,,,,,-26.156746,28.026576,osm_dc
+183820,,Data center,,,,,,BCX,-25.978483,28.124151,osm_dc
+177391,Parklands,Data center,,,,,,NTT,-26.146687,28.036839,osm_dc
+183822,ADC Samrand Campus,Data center,,,,,,Africa Data Centres,-25.930109,28.13956,osm_dc
+183872,Teraco JB3 Isando Campus,Data center,,,,,,,-26.137139,28.199262,osm_dc
+183873,Teraco Satellite Earth Station,Data center,,,,,,,-26.138382,28.198951,osm_dc
+176499,Xneelo Samrand Campus,Data center,,,,,,Xneelo,-25.927513,28.141339,osm_dc
+183875,Teraco JB1 East,Data center,,,,,,Teraco,-26.137798,28.197756,osm_dc
+183876,Teraco JB1 West,Data center,,,,,,Teraco,-26.138119,28.197107,osm_dc
+178951,Digital Parks Africa,Data center,,,,,,,-25.928051,28.151504,osm_dc
+180374,Teraco CT2,Data center,,,,,,,-33.90644,18.67881,osm_dc
+184349,OpenAccess Data Centres DUR1,Data center,,,,,,OpenAccess Data Centres,-30.020576,30.909812,osm_dc
+184457,Amazon Web Services,Data center,,,,,,Amazon Web Services,-34.02771,18.721174,osm_dc
+184477,Teraco JB3 Data Centre,Data center,,,,,,Teraco,-26.13726,28.199195,osm_dc
+179768,OADC Isando,Data center,,,,,,Open Access Data Centres,-26.135693,28.199929,osm_dc
+184487,JB2 Data Centre,Data center,,,,,,Teraco,-26.075315,28.277766,osm_dc
+184497,Vantage JNB11,Data center,,,,,,,-26.018585,28.117592,osm_dc
+184712,Teraco JB4 Data Centre,Data center,,,,,,Teraco,-26.024416,28.269401,osm_dc
+184750,Teraco JB5 Isando Campus,Data center,,,,,,Teraco,-26.13497,28.200832,osm_dc
+180537,Equinix,Data center,,,,,,Equinix,-26.155548,28.197903,osm_dc
+177767,,Data center,,,,,,Africa Data Centres,-26.009554,28.120168,osm_dc
+178753,Africa Data Centres JHB2,Data center,,,,,,Africa Data Centres,-25.929768,28.139575,osm_dc
+184754,,Data center,,,,,,,-25.920265,28.139685,osm_dc
+179188,NTT,Data center,,,,,,NTT,-25.920389,28.139618,osm_dc
+184756,,Data center,,,,,,Xneelo,-25.927286,28.141925,osm_dc
+184757,Amazon AWS CPT - Atlantic,Data center,,,,,,,-33.814421,18.54853,osm_dc
+184760,,Data center,,,,,,Sentech,-33.875223,18.595524,osm_dc
+184893,Computer labs and server room,Data center,,,,,,,-26.156314,28.026687,osm_dc
+184914,,Data center,,,,,,,-25.928149,28.151552,osm_dc
+184915,,Data center,,,,,,BCX,-25.974943,28.122191,osm_dc
+184916,BCX NDC2,Data center,,,,,,BCX,-25.975011,28.122202,osm_dc
+184917,,Data center,,,,,,Vodacom,-25.974602,28.126926,osm_dc
+184918,,Data center,,,,,,MTN,-26.066027,28.073148,osm_dc
+184919,MTN Newlands,Data center,,,,,,MTN,-26.177653,27.965956,osm_dc
+184920,,Data center,,,,,,,-26.177446,27.966024,osm_dc
+184921,,Data center,,,,,,,-26.177517,27.966285,osm_dc
+184922,,Data center,,,,,,,-26.177858,27.966159,osm_dc
+184923,,Data center,,,,,,,-26.17809,27.966017,osm_dc
+184924,,Data center,,,,,,,-26.175033,27.963947,osm_dc
+184925,,Data center,,,,,,,-26.213164,28.159885,osm_dc
+184926,,Data center,,,,,,Telkom,-26.212469,28.159982,osm_dc
+184927,,Data center,,,,,,,-26.213202,28.159995,osm_dc
+184928,,Data center,,,,,,,-26.212558,28.160061,osm_dc
+184929,,Data center,,,,,,,-26.148369,27.932097,osm_dc
+184930,NexAxis Randview Datacentre,Data center,,,,,,NexAxis | Harlequin Duck Properties,-26.090126,27.983655,osm_dc
+185094,Teraco JB5 Data Centre,Data center,,,,,,Teraco,-26.134987,28.200834,osm_dc
+185349,,Data center,,,,,,,-33.906079,18.680707,osm_dc

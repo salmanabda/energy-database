@@ -1,0 +1,133 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+6727,Kristal,Solar PV,99.5,"MW, basis not stated",,,,,51.203,5.265,gppd
+6728,Loghidden City,Solar PV,13.0,"MW, basis not stated",,,,,51.273,4.288,gppd
+6729,Wilmarsdonk,Solar PV,3.7,"MW, basis not stated",,,,,51.2709,4.3812,gppd
+68200,Burgo Ardennes,Solar PV,9.7,"MW, basis not stated",,2024.0,,Burgo Ardennes,49.550978,5.508452,osm
+68203,Railpark - Arlon,Solar PV,1.0,"MW, basis not stated",,2017.0,,Perpetum Energy,49.690633,5.74561,osm
+72681,,Solar PV,2.0,MWdc,,,,,50.952937,3.221752,osm
+72891,Centrale solaire photovoltaïque de Tertre,Solar PV,6.4,"MW, basis not stated",,2020.0,,Gallée Energy,50.462477,3.823322,osm
+72894,,Solar PV,2.0,"MW, basis not stated",,,,,50.479579,3.873351,osm
+72900,,Solar PV,6.124,MWdc,,,,,50.568626,4.09926,osm
+72908,,Solar PV,6.0,"MW, basis not stated",,,,,50.455659,4.503508,osm
+72913,Helios,Solar PV,60.0,"MW, basis not stated",,2024.0,,INEOS,50.455007,4.67551,osm
+72914,LCL Wallonia One Solar Park,Solar PV,1.6,"MW, basis not stated",,2021.0,,LCL Wallonia One,50.50301,4.719266,osm
+72924,Zonneberg,Solar PV,15.0,"MW, basis not stated",,,,,51.188693,3.787945,osm
+72988,Avernas,Solar PV,2.603,"MW, basis not stated",,,,Infrabel,50.7126,5.059977,osm
+73037,Solar Park Heusden-Zolder,Solar PV,4.5,"MW, basis not stated",,,,,51.044259,5.328637,osm
+73065,,Solar PV,1.006,MWdc,,,,,51.007352,5.700266,osm
+73090,,Solar PV,7.04,MWdc,,2020.0,,Floating PV,51.228799,5.147116,osm
+87539,,Solar PV,31.0,"MW, basis not stated",,,,,50.479675,3.999977,osm
+87541,Solar Park The Loop,Solar PV,5.5,MWdc,,,,,51.02428,3.684002,osm
+129097,AALTER TJ,Oil,18.6,"MW, basis not stated",,,,,51.0902,3.4469,gppd
+129098,ANGLEUR TG 41,Gas,128.0,"MW, basis not stated",,,,,50.6177,5.5837,gppd
+129099,AWIRS 4,"Other (biomass, waste, geothermal, ...)",95.0,"MW, basis not stated",,2005.0,,,50.5851,5.418,gppd
+129100,Aalst Syral GT,Gas,43.0,"MW, basis not stated",,,,,50.936,4.0355,gppd
+129101,Aalst Syral ST,Gas,5.0,"MW, basis not stated",,,,,50.936,4.0355,gppd
+129102,Amercoeur 1 R TGV,Gas,451.0,"MW, basis not stated",,1994.0,,,50.4304,4.3955,gppd
+129103,Aspiravi Wuustwezel,Wind,22.1,"MW, basis not stated",,,,,51.2488,3.2166,gppd
+129104,BEERSE TJ,Oil,33.2,"MW, basis not stated",,,,,51.3193,4.853,gppd
+129105,BUDA TJ,Oil,18.6,"MW, basis not stated",,,,,50.9079,4.4155,gppd
+129106,BUTGENBACH,Hydro,1.8,"MW, basis not stated",,,,,50.4359,6.2106,gppd
+129107,Belwind Phase 1,Wind,171.0,"MW, basis not stated",,2010.0,,,51.66,2.8,gppd
+129108,Beveren 2 Indaver,"Other (biomass, waste, geothermal, ...)",20.0,"MW, basis not stated",,,,,51.2119,4.2563,gppd
+129109,Beveren Ineos Phenolchemie,Gas,22.8,"MW, basis not stated",,,,,51.2119,4.2563,gppd
+129110,CIERREUX TJ,Oil,18.6,"MW, basis not stated",,,,,50.2444,5.9302,gppd
+129111,COO,Hydro,1164.0,"MW, basis not stated",,,,,50.3849,5.8618,gppd
+129112,DOEL 4,Nuclear,2910.0,"MW, basis not stated",,1985.0,,,51.3254,4.2597,gppd
+129113,DROGENBOS DM 51,Gas,5.0,"MW, basis not stated",,,,,50.8023,4.299,gppd
+129114,DROGENBOS GT0,Gas,48.0,"MW, basis not stated",,,,,50.8023,4.299,gppd
+129115,DROGENBOS TGV,Gas,465.0,"MW, basis not stated",,,,,50.8023,4.299,gppd
+129116,Deux-Acren TJ,Oil,18.6,"MW, basis not stated",,,,,50.7303,3.8531,gppd
+129117,Electrawinds biomassa Oostende,"Other (biomass, waste, geothermal, ...)",17.9,"MW, basis not stated",,,,,51.2234,2.9119,gppd
+129118,Froidchapelle Wind,Wind,25.0,"MW, basis not stated",,,,,50.2233,4.32,gppd
+129119,HAM-GENT WKK,Gas,52.0,"MW, basis not stated",,2006.0,,,51.05,3.7167,gppd
+129120,HEID-DE-GOREUX 1,Hydro,8.0,"MW, basis not stated",,,,,50.426,5.7328,gppd
+129121,HERDERSBRUG STEG,Gas,465.0,"MW, basis not stated",,1998.0,,,51.2629,3.2112,gppd
+129122,HERDERSBRUG WIND,Wind,3.0,"MW, basis not stated",,,,,51.2622,3.2132,gppd
+129123,HU AMPSIN-NEUVILLE,Hydro,9.9,"MW, basis not stated",,,,,50.5335,5.2962,gppd
+129124,HU ANDENNE,Hydro,9.0,"MW, basis not stated",,,,,50.4928,5.07,gppd
+129125,HU GRAND-MALADES,Hydro,5.0,"MW, basis not stated",,,,,50.4665,4.8992,gppd
+129126,HU IVOZ-RAMET,Hydro,10.0,"MW, basis not stated",,,,,50.5922,5.4613,gppd
+129127,HU LIXHE,Hydro,20.0,"MW, basis not stated",,,,,50.7517,5.6863,gppd
+129128,HU MONSIN,Hydro,19.7,"MW, basis not stated",,,,,50.6517,5.6308,gppd
+129129,INESCO WKK,Gas,138.0,"MW, basis not stated",,,,,51.2198,4.3266,gppd
+129130,IVBO,"Other (biomass, waste, geothermal, ...)",16.0,"MW, basis not stated",,,,,51.2089,3.2242,gppd
+129131,Incinerateur THUMAIDE (IPALLE),"Other (biomass, waste, geothermal, ...)",32.0,"MW, basis not stated",,,,,50.5415,3.6301,gppd
+129132,Intradel Herstal,"Other (biomass, waste, geothermal, ...)",32.0,"MW, basis not stated",,,,,50.6642,5.6235,gppd
+129133,LANGERBRUGGE STORA ST 2,"Other (biomass, waste, geothermal, ...)",50.0,"MW, basis not stated",,,,,51.05,3.7167,gppd
+129134,LANGERLO 1,Coal,470.0,"MW, basis not stated",,1968.0,,,50.9405,5.4906,gppd
+129135,LANGERLO 4 REPOWERING,Gas,86.0,"MW, basis not stated",,,,,50.934,5.4784,gppd
+129136,La Vierre,Hydro,1.9,"MW, basis not stated",,,,,49.733,5.377,gppd
+129137,Marcinelle Energie (Carsid),Gas,405.0,"MW, basis not stated",,2011.0,,,50.4138,4.4067,gppd
+129138,Noordschote TJ,Oil,18.6,"MW, basis not stated",,,,,50.9548,2.8103,gppd
+129139,Northwind,Wind,216.0,"MW, basis not stated",,2013.0,Aspiravi Holding NV,A&P Wind Services NV,51.6186,2.8998,gppd
+129140,PLATE TAILLE T,Hydro,144.0,"MW, basis not stated",,,,,50.1884,4.3861,gppd
+129141,RINGVAART STEG,Gas,357.0,"MW, basis not stated",,1998.0,,,51.1049,3.7257,gppd
+129142,RODENHUIZE 4,"Other (biomass, waste, geothermal, ...)",268.0,"MW, basis not stated",,,,,51.1341,3.777,gppd
+129143,RODENHUIZE WIND,Wind,4.5,"MW, basis not stated",,,,,51.1357,3.7878,gppd
+129144,SAINT-GHISLAIN STEG,Gas,350.0,"MW, basis not stated",,2000.0,,,50.4719,3.8248,gppd
+129145,SCHELLE WIND,Wind,4.5,"MW, basis not stated",,,,,51.1265,4.3226,gppd
+129146,Schaerbeek Siomab ST1,"Other (biomass, waste, geothermal, ...)",45.0,"MW, basis not stated",,,,,50.8504,4.3488,gppd
+129147,T-power Beringen,Gas,422.0,"MW, basis not stated",,2011.0,,,51.0586,5.1056,gppd
+129148,TIHANGE 1N,Nuclear,962.0,"MW, basis not stated",,2025.0,"Engie Electrabel , EDF Luminus",Electrabel,50.5342,5.2751,gppd
+129150,Thorntonbank - C-Power - Area NE,Wind,147.6,"MW, basis not stated",,2013.0,,,51.556,2.9689,gppd
+129152,WM Park Powerport Zeebrugge,Wind,12.0,"MW, basis not stated",,,,,51.329,3.1819,gppd
+129153,Wilrijk Isvag,"Other (biomass, waste, geothermal, ...)",10.5,"MW, basis not stated",,,,,51.1673,4.3951,gppd
+129154,Windvision Estinnes WIND,Wind,80.0,"MW, basis not stated",,,,,50.4116,4.0804,gppd
+129155,ZEEBRUGGE WIND,Wind,12.0,"MW, basis not stated",,,,,51.3596,3.2219,gppd
+129156,Zedelgem TJ,Oil,18.6,"MW, basis not stated",,,,,51.1424,3.1368,gppd
+129157,Zeebrugge 2 Fluxys,Gas,40.0,"MW, basis not stated",,,,,51.329,3.1819,gppd
+129158,Zeebrugge TJ,Oil,18.6,"MW, basis not stated",,,,,51.329,3.1819,gppd
+129159,Zelzate 2 Knippegroen,Gas,315.0,"MW, basis not stated",,2010.0,,,51.1587,3.8068,gppd
+129160,Zelzate TJ,Oil,18.6,"MW, basis not stated",,,,,51.1896,3.8078,gppd
+129161,Zwijndrecht Lanxess GT,Gas,43.0,"MW, basis not stated",,,,,51.2382,4.3408,gppd
+153450,Batterijpark Oostende,Storage (BESS),24.0,"MW, basis not stated",,,,,51.211858,2.978168,osm
+153462,Harmignies BESS,Storage (BESS),75.0,"MW, basis not stated",,,,ESG,50.415263,4.018206,osm
+153463,Battery Energy Storage System de Ville-sur-Haine,Storage (BESS),50.0,"MW, basis not stated",,,,Eneco,50.469904,4.069456,osm
+153464,Deux-Acren BESS,Storage (BESS),50.0,"MW, basis not stated",,,,Corsica Sole,50.727192,3.85418,osm
+153465,Batterijpark Ruien Energy Storage,Storage (BESS),25.0,"MW, basis not stated",,,,,50.781602,3.488625,osm
+153474,ENGIE Energy Storage Park,Storage (BESS),6.0,"MW, basis not stated",,,,ENGIE,50.803065,4.298551,osm
+153475,Vilvoorde Battery Park,Storage (BESS),200.0,"MW, basis not stated",,2025.0,ENGIE,ENGIE,50.942875,4.425162,osm
+153476,Batterijpark TotalEnergies Antwerpen,Storage (BESS),25.0,"MW, basis not stated",,,,Total Energies,51.27031,4.317813,osm
+153479,Batterijpark Brecht,Storage (BESS),25.0,"MW, basis not stated",,,,Aspiravi,51.352916,4.626893,osm
+153480,Estor-lux,Storage (BESS),10.0,"MW, basis not stated",,,,bstor,49.999711,5.686488,osm
+153482,Batterijpark Terhills,Storage (BESS),18.2,"MW, basis not stated",,,,Centrica,51.006621,5.711215,osm
+175620,LCL Brussels-North,Data center,,,,,,LCL,50.887414,4.455488,osm_dc
+179798,Digital Realty Brussels BRU4 Datacenter,Data center,,,,,,Digital Realty,50.873612,4.503209,osm_dc
+179797,Digital Realty Brussels BRU3 Datacenter,Data center,,,,,,Digital Realty,50.873524,4.50231,osm_dc
+175566,Ghent Edge Data Center,Data center,,,,,,nLighten,50.986992,3.767892,osm_dc
+181712,DC Mechelen,Data center,,,,,,Datacenter United,51.016961,4.480427,osm_dc
+179543,DC Flanders,Data center,,,,,,Datacenter United,51.264081,4.399391,osm_dc
+175260,LCL Antwerp,Data center,,,,,,LCL Belgium nv,51.264217,4.403088,osm_dc
+178952,DC Evere,Data center,,,,,,Datacenter United,50.879803,4.393961,osm_dc
+178662,DC Antwerp,Data center,,,,,,Datacenter United,51.263145,4.414468,osm_dc
+179893,Brussels DC,Data center,,,,,,Datacenter United,50.881423,4.454138,osm_dc
+175178,Digital Realty Brussels BRU1,Data center,,,,,,Digital Realty,50.870611,4.476137,osm_dc
+175336,BRU001,Data center,,,,,,,50.871947,4.504501,osm_dc
+178953,DC Machelen,Data center,,,,,,Datacenter United,50.911627,4.42306,osm_dc
+182280,Keyes Datacenter,Data center,,,,,,Keyes,51.018159,4.496853,osm_dc
+182354,Google Data Center,Data center,,,,2010.0,,Google,50.467671,3.864462,osm_dc
+176112,,Data center,,,,2013.0,,Unix-Solutions BV,50.875341,4.499385,osm_dc
+179415,Datacenter Oostkamp,Data center,,,,,,Data Center United,51.166658,3.236175,osm_dc
+182449,Google Data Center GBL1,Data center,,,,2009.0,,Google,50.469213,3.865393,osm_dc
+182459,S10,Data center,,,,,,,51.02373,3.712263,osm_dc
+182464,DC Moeskroen,Data center,,,,,,Datacenter United,50.752178,3.228764,osm_dc
+182473,O,Data center,,,,,,,50.814796,4.383485,osm_dc
+176152,Datacenter Gent,Data center,,,,,,Datacenter United,51.027089,3.683385,osm_dc
+179416,Datacenter Burcht,Data center,,,,,,Datacenter United / DCstar nv,51.211078,4.347,osm_dc
+183123,,Data center,,,,2015.0,,,50.466112,3.86482,osm_dc
+183256,Parc d'activités économiques Vaux-sur-Sûre - Nives (ZAEM)),Data center,,,,,,IDELUX,49.940304,5.60158,osm_dc
+183299,Telenet servergebouw,Data center,,,,,,Telenet Group NV,51.036052,4.485413,osm_dc
+183545,,Data center,,,,2018.0,,,50.464738,3.860433,osm_dc
+175890,LCL Datacenter,Data center,,,,,,,50.913456,4.037555,osm_dc
+177934,DC Hasselt 1,Data center,,,,,,Datacenter United,50.931795,5.304837,osm_dc
+175219,Colt Evere,Data center,,,,,,Colt Technology Services nv,50.85761,4.411719,osm_dc
+175867,DC Hasselt 2,Data center,,,,,,,50.938312,5.363641,osm_dc
+183879,,Data center,,,,2019.0,,,50.464337,3.865862,osm_dc
+175576,Wallonie Data Center (WDC),Data center,,,,,,,50.580624,5.261737,osm_dc
+184882,,Data center,,,,2023.0,,,50.461558,3.863486,osm_dc
+185061,Datacenter Base-Telenet,Data center,,,,,,Telenet Group NV,51.143628,4.378441,osm_dc
+180448,Nexus Datacenter,Data center,,,,,Penta Infra,VUB;UZ Brussel,50.881954,4.288927,osm_dc
+185772,Google Datacenter,Data center,,,,2026.0,,Google,50.437268,4.574773,osm_dc
+178477,BRU01,Data center,,,,2026.0,,Kevlinx,50.907081,4.404455,osm_dc
+177608,LCL Wallonia One,Data center,,,,,,LCL,50.503162,4.717555,osm_dc

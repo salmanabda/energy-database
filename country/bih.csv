@@ -1,0 +1,32 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+58224,City Of Trebinje solar project,Solar PV,2.2,"MW, basis not stated",,,,,42.638438,18.396946,osm
+58227,Skrbotno solar PV park,Solar PV,60.0,"MW, basis not stated",,,,,42.790139,18.426526,osm
+58228,City Of Čapljina solar project I,Solar PV,1.2,"MW, basis not stated",,,,,43.076939,17.680387,osm
+58229,City Of Čapljina solar project II,Solar PV,5.5,"MW, basis not stated",,,,,43.176531,17.644955,osm
+58233,Town Of Stolac solar project,Solar PV,4.1,"MW, basis not stated",,,,,43.148906,17.875571,osm
+58251,Republika Srpska solar project II,Solar PV,2.6,"MW, basis not stated",,,,,43.091901,18.157128,osm
+77748,Petjnik,Solar PV,45.0,"MW, basis not stated",,,,,43.339319,17.351629,osm
+77749,Grad Ljubuški solar project II,Solar PV,2.4,"MW, basis not stated",,,,,43.32819,17.443773,osm
+77761,Republika Srpska solar project III,Solar PV,1.5,"MW, basis not stated",,,,,43.220134,18.201951,osm
+77785,"FNE ""Čađavica""",Solar PV,1.0,"MW, basis not stated",,,,"""Siming trade"" d.o.o. Foča",44.789456,19.08523,osm
+129193,Bocac Hydroelectric Power Plant Bosnia and Herzegovina,Hydro,110.0,"MW, basis not stated",,,,,44.5075,17.1618,gppd
+129194,Capljina Pumped Storage Power Plant Bosnia and Herzegovina,Hydro,420.0,"MW, basis not stated",,,,,43.0133,17.8041,gppd
+129195,Dubrovnik Hydroelectric Power Plant Bosnia and Herzegovina,Hydro,216.0,"MW, basis not stated",,,,,42.6037,18.2357,gppd
+129196,Gacko Coal CHP Power Plant Bosnia and Herzegovina,Coal,300.0,"MW, basis not stated",,,,,43.1724,18.5128,gppd
+129197,Grabovica Hydroelectric Power Plant Bosnia and Herzegovina,Hydro,115.0,"MW, basis not stated",,,,,43.5872,17.7189,gppd
+129198,Jablanica Hydroelectric Power Plant Bosnia and Herzegovina,Hydro,180.0,"MW, basis not stated",,,,,43.6924,17.7325,gppd
+129199,Jajce I Hidroelektrana Bosnia and Herzegovina,Hydro,48.0,"MW, basis not stated",,,,,44.3774,17.2816,gppd
+129200,Jajce II Hidroelektrana Bosnia and Herzegovin,Hydro,30.0,"MW, basis not stated",,,,,44.4279,17.2404,gppd
+129201,Kakanj CHP Power Plant Bosnia and Herzegovina,Coal,450.0,"MW, basis not stated",,,,,44.0899,18.1143,gppd
+129202,Krupa Hydroelectric Power Plant Bosnia and Herzegovina,Hydro,48.5,"MW, basis not stated",,,,,44.5624,17.135,gppd
+129203,Mostar Hydroelectric Power Plant Bosnia and Herzegovina,Hydro,75.0,"MW, basis not stated",,,,,43.3776,17.8449,gppd
+129204,Mostarsko Blato Hydroelectric Power Plant Bosnia and Herzegovina,Hydro,60.0,"MW, basis not stated",,,,,43.2989,17.794,gppd
+129205,Pec Mlini Hydroelectric Power Plant Bosnia and Herzegovina,Hydro,30.0,"MW, basis not stated",,,,,43.3375,17.3261,gppd
+129206,Rama Hydroelectric Power Plant Bosnia and Herzegovina,Hydro,160.0,"MW, basis not stated",,,,,43.747,17.6758,gppd
+129207,Salakovac Hydroelectric Power Plant Bosnia and Herzegovina,Hydro,210.0,"MW, basis not stated",,,,,43.4478,17.8369,gppd
+129208,Trebinje I Hydroelectric Power Plant Bosnia and Herzegovina,Hydro,180.0,"MW, basis not stated",,,,,42.7338,18.4971,gppd
+129209,Trebinje II Hydroelectric Power Plant Bosnia and Herzegovina,Hydro,8.0,"MW, basis not stated",,,,,42.7066,18.3805,gppd
+129210,Tuzla CHP Power Plant Bosnia and Herzegovina,Coal,730.0,"MW, basis not stated",,,,,44.5215,18.6056,gppd
+129211,Ugljevik CHP Coal Power Plant Bosnia and Herzegovina,Coal,300.0,"MW, basis not stated",,,,,44.6829,18.9671,gppd
+129212,Visegrad Hydroelectric Power Plant Bosnia and Herzegovina,Hydro,315.0,"MW, basis not stated",,,,,43.7603,19.2891,gppd
+183995,m:tel,Data center,,,,,,,44.778755,17.200568,osm_dc

@@ -1,0 +1,1 @@
+window.__pvSmall("BDI",{"22351":[-3.35598,29.38425,null,"Centre Hospitalo\u2013Universitaire de Kamenge (CHUK) Solar Plant",16,"",22351,4,"",5.8,"l",0,null,0,null,null,"",0,null,"",""],"22352":[-3.66384,29.97885,null,"",16,"",22352,4,"",3.2,"l",0,null,0,null,null,"",0,null,"",""]});

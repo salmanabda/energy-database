@@ -1,0 +1,1343 @@
+{
+ "version": "grid_services_review_v1",
+ "title": "Grid services: what they are, which technologies provide them, and how countries buy them",
+ "short": "Grid services review",
+ "generated": "2026-12-11",
+ "facts": {
+  "acer_cong_cost": {
+   "value": 4.3,
+   "unit": "EUR billion",
+   "year": 2024,
+   "source": "ACER",
+   "url": "https://www.acer.europa.eu/monitoring/cross-zonal-electricity-trade-2025",
+   "quote": "EU TSOs spent €4.3 billion on 60 TWh",
+   "note": "Remedial actions to manage congestion, EU-wide"
+  },
+  "acer_cong_twh": {
+   "value": 60.0,
+   "unit": "TWh",
+   "year": 2024,
+   "source": "ACER",
+   "url": "https://www.acer.europa.eu/monitoring/cross-zonal-electricity-trade-2025",
+   "quote": "EU TSOs spent €4.3 billion on 60 TWh",
+   "note": "Volume of redispatch and countertrading"
+  },
+  "acer_bal_welfare": {
+   "value": 1.6,
+   "unit": "EUR billion",
+   "year": 2024,
+   "source": "ACER",
+   "url": "https://www.acer.europa.eu/monitoring/MMR/electricity-market-integration-2025",
+   "quote": "Balancing market integration delivered €1.6 billion in 2024",
+   "note": "Welfare gain from joint balancing platforms"
+  },
+  "acer_cap_mech": {
+   "value": 6.5,
+   "unit": "EUR billion",
+   "year": 2024,
+   "source": "ACER",
+   "url": "https://acer.europa.eu/monitoring/security-of-eu-electricity-supply-2025",
+   "quote": "In 2024, capacity mechanisms cost €6.5 billion",
+   "note": "Adequacy, not a grid service in the narrow sense"
+  },
+  "acer_sos_total": {
+   "value": 11.0,
+   "unit": "EUR billion",
+   "year": 2024,
+   "source": "ACER",
+   "url": "https://www.acer.europa.eu/news/eu11-billion-spent-eu-wide-fragmented-electricity-security-supply-support-2024",
+   "quote": "Almost €11 billion was spent in 2024 across the EU",
+   "note": "Source says almost; all national security-of-supply measures"
+  },
+  "eu_afrr_platform": {
+   "value": 2022.0,
+   "unit": "year",
+   "year": 2022,
+   "source": "ENTSO-E / ACER",
+   "url": "https://acer.europa.eu/electricity/market-rules/electricity-balancing/balancing-energy-platforms",
+   "quote": "Implementation deadline: July 2022.",
+   "note": "European platform for automatic frequency restoration reserve | rechecked 2026-12-06: unverifiable"
+  },
+  "neso_total": {
+   "value": 891887599.01,
+   "unit": "GBP",
+   "year": 2024,
+   "source": "NESO",
+   "url": "https://www.neso.energy/document/371936/download",
+   "quote": "NESO spent a total of £891,887,599.01 on Balancing Services",
+   "note": "Regulatory year April 2024 to March 2025"
+  },
+  "neso_stab": {
+   "value": 84772084.09,
+   "unit": "GBP",
+   "year": 2024,
+   "source": "NESO",
+   "url": "https://www.neso.energy/document/371936/download",
+   "quote": "NESO spent £84,772,084.09 on Stability contracts last year",
+   "note": "Inertia and short circuit level contracts"
+  },
+  "neso_react": {
+   "value": 144581644.02,
+   "unit": "GBP",
+   "year": 2024,
+   "source": "NESO",
+   "url": "https://www.neso.energy/document/371936/download",
+   "quote": "In total, NESO spent £144,581,644.02 on Reactive Power this regulatory year.",
+   "note": "Voltage support"
+  },
+  "neso_dc": {
+   "value": 52264575.28,
+   "unit": "GBP",
+   "year": 2024,
+   "source": "NESO",
+   "url": "https://www.neso.energy/document/371936/download",
+   "quote": "In total, NESO spent £52,264,575.28 on DC",
+   "note": "Dynamic Containment, the fast frequency response product"
+  },
+  "neso_res": {
+   "value": 361615158.95,
+   "unit": "GBP",
+   "year": 2024,
+   "source": "NESO",
+   "url": "https://www.neso.energy/document/371936/download",
+   "quote": "NESO spent £361,615,158.95 on reserve services throughout the previous regulatory year",
+   "note": ""
+  },
+  "neso_therm": {
+   "value": 170707788.74,
+   "unit": "GBP",
+   "year": 2024,
+   "source": "NESO",
+   "url": "https://www.neso.energy/document/371936/download",
+   "quote": "NESO spent £170,707,788.74 on Thermal services in the past regulatory year",
+   "note": "Services listed as thermal in the report"
+  },
+  "dfs_uses": {
+   "value": 44.0,
+   "unit": "times",
+   "year": 2025,
+   "source": "NESO",
+   "url": "https://www.neso.energy/nearly-2-million-households-and-businesses-registered-demand-flexibility-service-dfs-last-winter",
+   "quote": "was used 44 times last winter at a cost of £1.2 million",
+   "note": "Winter 2024/25"
+  },
+  "dfs_cost": {
+   "value": 1.2,
+   "unit": "GBP million",
+   "year": 2025,
+   "source": "NESO",
+   "url": "https://www.neso.energy/nearly-2-million-households-and-businesses-registered-demand-flexibility-service-dfs-last-winter",
+   "quote": "was used 44 times last winter at a cost of £1.2 million",
+   "note": "Winter 2024/25"
+  },
+  "dfs_mwh": {
+   "value": 5421.0,
+   "unit": "MWh",
+   "year": 2025,
+   "source": "NESO",
+   "url": "https://www.neso.energy/nearly-2-million-households-and-businesses-registered-demand-flexibility-service-dfs-last-winter",
+   "quote": "with 5,421 MWh accepted",
+   "note": "Energy of accepted bids"
+  },
+  "gb_rev_2022": {
+   "value": 150.0,
+   "unit": "GBP thousand per MW-year",
+   "year": 2022,
+   "source": "Modo Energy",
+   "url": "https://modoenergy.com/research/en/october-2025-germany-afrr-saturation-bess-frequency-services",
+   "quote": "batteries in Great Britain earned over £150k/MW/year",
+   "note": "Source says over"
+  },
+  "gb_rev_2023": {
+   "value": 50.0,
+   "unit": "GBP thousand per MW-year",
+   "year": 2023,
+   "source": "Modo Energy",
+   "url": "https://modoenergy.com/research/en/october-2025-germany-afrr-saturation-bess-frequency-services",
+   "quote": "revenues had fallen to around £50,000/MW/year",
+   "note": "Source says around"
+  },
+  "fcas_q2_26": {
+   "value": 9.2,
+   "unit": "AUD million",
+   "year": 2026,
+   "source": "AEMO Quarterly Energy Dynamics Q2 2026",
+   "url": "https://www.aemo.com.au/-/media/files/major-publications/qed/2026/qed-q2-2026.pdf",
+   "quote": "In Q2 2026, total FCAS costs were $9.2 million",
+   "note": "Quarter to June 2026, NEM | rechecked 2026-12-06: secondary"
+  },
+  "fcas_fall": {
+   "value": 61.0,
+   "unit": "%",
+   "year": 2026,
+   "source": "AEMO Quarterly Energy Dynamics Q2 2026",
+   "url": "https://www.aemo.com.au/-/media/files/major-publications/qed/2026/qed-q2-2026.pdf",
+   "quote": "total FCAS costs decreased by $14 million (-61%)",
+   "note": "Against the same quarter of 2025 | rechecked 2026-12-06: secondary"
+  },
+  "bat_fcas_prev": {
+   "value": 54.0,
+   "unit": "% of FCAS volume",
+   "year": 2025,
+   "source": "AEMO Quarterly Energy Dynamics Q2 2026",
+   "url": "https://www.aemo.com.au/-/media/files/major-publications/qed/2026/qed-q2-2026.pdf",
+   "quote": "increasing from 54% in Q2 2025 to 68% this quarter",
+   "note": "Battery share of FCAS | rechecked 2026-12-06: secondary"
+  },
+  "bat_fcas_now": {
+   "value": 68.0,
+   "unit": "% of FCAS volume",
+   "year": 2026,
+   "source": "AEMO Quarterly Energy Dynamics Q2 2026",
+   "url": "https://www.aemo.com.au/-/media/files/major-publications/qed/2026/qed-q2-2026.pdf",
+   "quote": "increasing from 54% in Q2 2025 to 68% this quarter",
+   "note": "Battery share of FCAS | rechecked 2026-12-06: secondary"
+  },
+  "fcas_q3_25": {
+   "value": 73.0,
+   "unit": "AUD million",
+   "year": 2025,
+   "source": "Australian Energy Regulator",
+   "url": "https://www.aer.gov.au/system/files/2025-11/AER%20-%20Electricity%20prices%20above%20%245%2C000%20MWh%20-%20July%20to%20September%202025.pdf",
+   "quote": "Total FCAS costs for Q3 2025 totalled approximately $73 million",
+   "note": "Quarter to September 2025; a different quarter from the figure above"
+  },
+  "bess_fcas_77": {
+   "value": 77.0,
+   "unit": "%",
+   "year": 2025,
+   "source": "pv-tech",
+   "url": "https://www.pv-tech.org/australias-solar-pv-and-storage-sectors-drive-record-q3-2025-performance",
+   "quote": "accounting for 77% of the contingency and regulation market volume in Q3 2025",
+   "note": "Source says in certain regions"
+  },
+  "nem_re_peak": {
+   "value": 80.4,
+   "unit": "%",
+   "year": 2026,
+   "source": "AEMO",
+   "url": "https://www.aemo.com.au/about/aemo-quarterly-review",
+   "quote": "renewable generation reached a record 80.4% share during September",
+   "note": "Monthly share, National Electricity Market"
+  },
+  "gfm_target_gw": {
+   "value": 5.0,
+   "unit": "GW",
+   "year": 2025,
+   "source": "Transgrid",
+   "url": "https://www.transgrid.com.au/media-publications/news-articles/critical-grid-stabilising-batteries-to-charge-nsw-energy-transition/",
+   "quote": "reaching the 5 GW target for grid-forming batteries we put forward",
+   "note": "Target for third-party grid-forming batteries"
+  },
+  "gfm_sc_equiv": {
+   "value": 17.0,
+   "unit": "synchronous condensers",
+   "year": 2025,
+   "source": "Transgrid",
+   "url": "https://www.transgrid.com.au/media-publications/news-articles/critical-grid-stabilising-batteries-to-charge-nsw-energy-transition/",
+   "quote": "equivalent system strength support of 17 synchronous condensers",
+   "note": "Transgrid's equivalence for that battery fleet"
+  },
+  "gfm_swap_mw": {
+   "value": 900.0,
+   "unit": "MW",
+   "year": 2026,
+   "source": "Transgrid final MCC assessment (25 Aug 2026)",
+   "url": "https://www.transgrid.com.au/media/m5ycbumc/260825_transgrid_system-strength_final-mcc-report-1.pdf",
+   "quote": "three `Phase 2' synchronous condensers and 900 MW of grid-forming BESS",
+   "note": "Proposed substitution for planned synchronous condensers | rechecked 2026-12-06: secondary"
+  },
+  "synccon_rise": {
+   "value": 38.0,
+   "unit": "%",
+   "year": 2026,
+   "source": "Transgrid final MCC assessment (25 Aug 2026)",
+   "url": "https://www.transgrid.com.au/media/m5ycbumc/260825_transgrid_system-strength_final-mcc-report-1.pdf",
+   "quote": "`Phase 1' synchronous condenser costs are 38% higher than the PACR estimate",
+   "note": "Cost increase reported by Transgrid; headline wording | rechecked 2026-12-06: secondary"
+  },
+  "caiso_bat_cap": {
+   "value": 8.0,
+   "unit": "%",
+   "year": 2024,
+   "source": "CAISO Department of Market Monitoring",
+   "url": "https://www.caiso.com/documents/department-of-market-monitoring-update-jul-2024.pdf",
+   "quote": "About 8 percent of battery capacity was scheduled for upward regulation",
+   "note": "Share of battery capacity"
+  },
+  "caiso_bat_reg": {
+   "value": 80.0,
+   "unit": "%",
+   "year": 2024,
+   "source": "CAISO Department of Market Monitoring",
+   "url": "https://www.caiso.com/documents/department-of-market-monitoring-update-jul-2024.pdf",
+   "quote": "meeting about 80 percent of upward regulation",
+   "note": "Share of the upward regulation requirement"
+  },
+  "caiso_bat_nameplate": {
+   "value": 12.0,
+   "unit": "%",
+   "year": 2024,
+   "source": "CAISO Department of Market Monitoring",
+   "url": "https://www.caiso.com/documents/department-of-market-monitoring-update-jul-2024.pdf",
+   "quote": "nearly 12 percent of the system's nameplate capacity",
+   "note": "Battery share of CAISO nameplate capacity, source says nearly"
+  },
+  "ercot_as_aug": {
+   "value": 10.53,
+   "unit": "US$ million",
+   "year": 2025,
+   "source": "ERCOT",
+   "url": "https://www.ercot.com/files/docs/2025/09/22/ERCOT-Monthly-Operational-Overview-August-2025.pdf",
+   "quote": "Ancillary Services for August 2025 totaled $10.53M",
+   "note": "Monthly cost of all ancillary services"
+  },
+  "ercot_as_sep": {
+   "value": 6.24,
+   "unit": "US$ million",
+   "year": 2025,
+   "source": "ERCOT",
+   "url": "https://www.ercot.com/files/docs/2025/10/17/ERCOT-Monthly-Operational-Overview-September-2025.pdf",
+   "quote": "Ancillary Services for September 2025 totaled $6.24M",
+   "note": "Monthly cost of all ancillary services"
+  },
+  "ercot_reg_s": {
+   "value": 4.0,
+   "unit": "seconds",
+   "year": 2025,
+   "source": "ERCOT",
+   "url": "https://www.ercot.com/files/docs/2025/09/15/15-Recommendation-regarding-2026-ERCOT-Methodologies-for-Determining-Minimum-Ancillary-Service-Requirements.pdf",
+   "quote": "Resources respond every 4 seconds to balance load and generation",
+   "note": "Regulation service"
+  },
+  "ercot_regup_pct": {
+   "value": 18.3,
+   "unit": "%",
+   "year": 2026,
+   "source": "ERCOT",
+   "url": "https://www.ercot.com/files/docs/2025/09/15/15-Recommendation-regarding-2026-ERCOT-Methodologies-for-Determining-Minimum-Ancillary-Service-Requirements.pdf",
+   "quote": "Regulation Up average hourly quantities are increasing 81 MW (18.3%)",
+   "note": "Proposed 2026 against 2025, from forecast error"
+  },
+  "ercot_regup_mw": {
+   "value": 81.0,
+   "unit": "MW",
+   "year": 2026,
+   "source": "ERCOT",
+   "url": "https://www.ercot.com/files/docs/2025/09/15/15-Recommendation-regarding-2026-ERCOT-Methodologies-for-Determining-Minimum-Ancillary-Service-Requirements.pdf",
+   "quote": "Regulation Up average hourly quantities are increasing 81 MW (18.3%)",
+   "note": "Proposed 2026 against 2025"
+  },
+  "jp_slot": {
+   "value": 30.0,
+   "unit": "minutes",
+   "year": 2024,
+   "source": "Tensor Energy",
+   "url": "https://www.tensorenergy.jp/en/research/grid-frequency-balancing-market",
+   "quote": "Every product is traded in 30-minute slots with a minimum bid of 1 MW",
+   "note": "Japan balancing market"
+  },
+  "jp_min_bid": {
+   "value": 1.0,
+   "unit": "MW",
+   "year": 2024,
+   "source": "Tensor Energy",
+   "url": "https://www.tensorenergy.jp/en/research/grid-frequency-balancing-market",
+   "quote": "Every product is traded in 30-minute slots with a minimum bid of 1 MW",
+   "note": "Japan balancing market"
+  },
+  "jp_hz_east": {
+   "value": 50.0,
+   "unit": "Hz",
+   "year": 2024,
+   "source": "OCCTO",
+   "url": "https://www.occto.or.jp/en/assets/en/information_disclosure/report_on_the_quality/of_electricity_supply_data_for_fy2024/2024_qualityofelectricity_260113.pdf",
+   "quote": "Eastern and Western areas use 50 and 60 Hz, respectively",
+   "note": "Eastern Japan"
+  },
+  "jp_hz_west": {
+   "value": 60.0,
+   "unit": "Hz",
+   "year": 2024,
+   "source": "OCCTO",
+   "url": "https://www.occto.or.jp/en/assets/en/information_disclosure/report_on_the_quality/of_electricity_supply_data_for_fy2024/2024_qualityofelectricity_260113.pdf",
+   "quote": "Eastern and Western areas use 50 and 60 Hz, respectively",
+   "note": "Western Japan"
+  },
+  "de_proc_gw": {
+   "value": 4.5,
+   "unit": "GW",
+   "year": 2025,
+   "source": "Modo Energy",
+   "url": "https://modoenergy.com/research/october-2025-germany-afrr-saturation-bess-frequency-services",
+   "quote": "TSOs procure around 4.5 GW of capacity",
+   "note": "Across the battery-relevant services"
+  },
+  "de_afrr_share": {
+   "value": 90.0,
+   "unit": "%",
+   "year": 2025,
+   "source": "Modo Energy",
+   "url": "https://modoenergy.com/research/october-2025-germany-afrr-saturation-bess-frequency-services",
+   "quote": "90% of that is dedicated to automatic Frequency Restoration Reserve (aFRR)",
+   "note": ""
+  },
+  "de_bess_afrr": {
+   "value": 580.0,
+   "unit": "MW",
+   "year": 2025,
+   "source": "Modo Energy",
+   "url": "https://modoenergy.com/research/en/october-2025-germany-afrr-saturation-bess-frequency-services",
+   "quote": "Around 580 MW of battery capacity have currently pre-qualified for aFRR",
+   "note": "Prequalified, not necessarily contracted"
+  },
+  "de_afrr_price": {
+   "value": 13.0,
+   "unit": "EUR per MW-hour",
+   "year": 2024,
+   "source": "GEM Energy Analytics",
+   "url": "https://gemenergyanalytics.substack.com/p/the-german-afrr-capacity-market-a",
+   "quote": "average aFRR capacity price was approximately 13 €/MW per hour",
+   "note": "Upward capacity"
+  },
+  "de_afrr_start": {
+   "value": 30.0,
+   "unit": "seconds",
+   "year": 2025,
+   "source": "Modo Energy",
+   "url": "https://modoenergy.com/research/en/germany-september-2025-afrr-explained-ancillary-services-opportunity-grid-frequency-service",
+   "quote": "begin responding within 30 s and reach full activation within 5 min",
+   "note": "aFRR start of response"
+  },
+  "de_afrr_full": {
+   "value": 5.0,
+   "unit": "minutes",
+   "year": 2025,
+   "source": "Modo Energy",
+   "url": "https://modoenergy.com/research/en/germany-september-2025-afrr-explained-ancillary-services-opportunity-grid-frequency-service",
+   "quote": "begin responding within 30 s and reach full activation within 5 min",
+   "note": "aFRR full activation"
+  },
+  "de_mfrr_min": {
+   "value": 7.5,
+   "unit": "minutes (lead time, down to)",
+   "year": 2025,
+   "source": "Bundesnetzagentur",
+   "url": "https://bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Netzengpassmanagement/Engpassmanagement/Regelenergie/start.html",
+   "quote": "ist mit einer Vorlaufzeit von bis hinunter zu 7,5 Minuten zur erbringen",
+   "note": "Manual frequency restoration reserve | rechecked 2026-12-06: wrong"
+  },
+  "de_proc_since": {
+   "value": 2001.0,
+   "unit": "year",
+   "year": 2001,
+   "source": "Amprion",
+   "url": "https://www.amprion.net/Energy-Market/Market-Platform/Control-Energy/",
+   "quote": "Since 2001, German TSOs procure the required FCR, aFRR and mFRR",
+   "note": "Open, transparent market for reserves"
+  },
+  "ie_snsp_now": {
+   "value": 75.0,
+   "unit": "%",
+   "year": 2024,
+   "source": "EirGrid and SONI",
+   "url": "https://cms.eirgrid.ie/sites/default/files/publications/DS3-System-Services-Tariffs-Consultation-27-March-2024.pdf",
+   "quote": "a power system that operates at 75% SNSP",
+   "note": "System non-synchronous penetration limit in operation"
+  },
+  "ie_snsp_goal": {
+   "value": 95.0,
+   "unit": "%",
+   "year": 2030,
+   "source": "EirGrid and SONI Operational Policy Roadmap 2025-2035",
+   "url": "https://cms.eirgrid.ie/sites/default/files/publications/EirGrid-SONI-Operational-Policy-Roadmap-2025-2035.pdf",
+   "quote": "Our aim is to achieve the ability to operate up to 95% SNSP by 2030",
+   "note": "| rechecked 2026-12-06: secondary"
+  },
+  "ie_ds3_start": {
+   "value": 2016.0,
+   "unit": "year",
+   "year": 2016,
+   "source": "EirGrid and SONI",
+   "url": "https://cms.eirgrid.ie/sites/default/files/publications/SOEF-Markets-FASS-DS3-System-Services-Tariffs-FASS-The-Gap-Consultation-Paper-January-2025.pdf",
+   "quote": "became operational in 2016 and have been one of the key initiatives",
+   "note": "DS3 regulated arrangements"
+  },
+  "ie_fass_live": {
+   "value": 2027.0,
+   "unit": "year",
+   "year": 2027,
+   "source": "EirGrid and SONI",
+   "url": "https://cms.eirgrid.ie/sites/default/files/publications/2026-April-FASS-Non-reserve-Services-Consultation-Paper.pdf",
+   "quote": "At FASS Go-live in May 2027, the TSOs propose that the competitive",
+   "note": "Planned start of the future arrangements for system services"
+  },
+  "in_sras_mw": {
+   "value": 1.0,
+   "unit": "MW",
+   "year": 2022,
+   "source": "CERC (Ancillary Services) Regulations 2022",
+   "url": "https://www.cercind.gov.in/Regulations/Ancillary-Service-Regulations-2022.pdf",
+   "quote": "can provide minimum response of 1 MW",
+   "note": "Draft regulations, 2021 | rechecked 2026-12-06: secondary"
+  },
+  "in_sras_s": {
+   "value": 30.0,
+   "unit": "seconds",
+   "year": 2022,
+   "source": "CERC (Ancillary Services) Regulations 2022",
+   "url": "https://www.cercind.gov.in/Regulations/Ancillary-Service-Regulations-2022.pdf",
+   "quote": "is capable of responding to SRAS signal within 30 seconds",
+   "note": "Draft regulations, 2021 | rechecked 2026-12-06: secondary"
+  },
+  "in_regs": {
+   "value": 2022.0,
+   "unit": "year",
+   "year": 2022,
+   "source": "CERC",
+   "url": "https://cercind.gov.in/2024/orders/249-MP-2023.pdf",
+   "quote": "was notified by the Commission on 31st January 2022",
+   "note": "CERC Ancillary Services Regulations"
+  },
+  "cn_peak_prov": {
+   "value": 16.0,
+   "unit": "provinces",
+   "year": 2025,
+   "source": "Dialogue Earth",
+   "url": "https://dialogue.earth/en/?p=60119455",
+   "quote": "As of April 2025, 16 provinces had peak-regulation markets, 15 had frequency-regulation markets",
+   "note": ""
+  },
+  "cn_freq_prov": {
+   "value": 15.0,
+   "unit": "provinces",
+   "year": 2025,
+   "source": "Dialogue Earth",
+   "url": "https://dialogue.earth/en/?p=60119455",
+   "quote": "As of April 2025, 16 provinces had peak-regulation markets, 15 had frequency-regulation markets",
+   "note": ""
+  },
+  "cn_storage_gw": {
+   "value": 100.0,
+   "unit": "GW",
+   "year": 2025,
+   "source": "Dialogue Earth",
+   "url": "https://dialogue.earth/en/energy/after-the-mandate-chinas-energy-storage-sector-one-year-on/",
+   "quote": "China had 100 gigawatts of new energy storage systems installed",
+   "note": "New-type storage, end of September 2025"
+  },
+  "cn_phs_build": {
+   "value": 218.0,
+   "unit": "GW",
+   "year": 2025,
+   "source": "International Hydropower Association (primary)",
+   "url": "https://www.hydropower.org/news/year-of-the-water-battery-global-pumped-storage-capacity-surpasses-200-gw",
+   "quote": "more than 300 GW of hydropower under construction, including 218 GW of pumped storage",
+   "note": "Under construction in China | rechecked 2026-12-06: secondary"
+  },
+  "phs_gw": {
+   "value": 201.0,
+   "unit": "GW",
+   "year": 2025,
+   "source": "International Hydropower Association (primary)",
+   "url": "https://www.hydropower.org/news/year-of-the-water-battery-global-pumped-storage-capacity-surpasses-200-gw",
+   "quote": "Total pumped storage installed capacity: 201 GW",
+   "note": "Source says surpassed | rechecked 2026-12-06: secondary"
+  },
+  "hydro_gw": {
+   "value": 1469.0,
+   "unit": "GW",
+   "year": 2025,
+   "source": "International Hydropower Association (primary)",
+   "url": "https://www.hydropower.org/news/year-of-the-water-battery-global-pumped-storage-capacity-surpasses-200-gw",
+   "quote": "Global hydropower capacity reached 1,469 GW by the end of 2025",
+   "note": "Conventional and pumped storage | rechecked 2026-12-06: secondary"
+  },
+  "phs_add": {
+   "value": 11.7,
+   "unit": "GW",
+   "year": 2025,
+   "source": "International Hydropower Association (primary)",
+   "url": "https://www.hydropower.org/news/year-of-the-water-battery-global-pumped-storage-capacity-surpasses-200-gw",
+   "quote": "Pumped storage capacity added in 2025: 11.7 GW",
+   "note": "Added in the year | rechecked 2026-12-06: secondary"
+  },
+  "phs_build": {
+   "value": 243.0,
+   "unit": "GW",
+   "year": 2025,
+   "source": "International Hydropower Association (primary)",
+   "url": "https://www.hydropower.org/news/year-of-the-water-battery-global-pumped-storage-capacity-surpasses-200-gw",
+   "quote": "with a further 243 GW currently under construction worldwide",
+   "note": "Pumped storage under construction | rechecked 2026-12-06: secondary"
+  },
+  "bh_inertia": {
+   "value": 370.0,
+   "unit": "MW-seconds",
+   "year": 2026,
+   "source": "pv magazine",
+   "url": "https://www.pv-magazine.com/2026/05/14/grid-forming-tech-on-centre-stage-as-search-for-system-resilience-steps-up/",
+   "quote": "provide 370 megawatt-seconds (MWs) of synthetic inertia and 116 megavolt amps (MVA)",
+   "note": "Blackhillock battery, Scotland"
+  },
+  "bh_scl": {
+   "value": 116.0,
+   "unit": "MVA",
+   "year": 2026,
+   "source": "pv magazine",
+   "url": "https://www.pv-magazine.com/2026/05/14/grid-forming-tech-on-centre-stage-as-search-for-system-resilience-steps-up/",
+   "quote": "provide 370 megawatt-seconds (MWs) of synthetic inertia and 116 megavolt amps (MVA)",
+   "note": "Short circuit level contribution, Blackhillock"
+  },
+  "coal_mw": {
+   "value": 100.0,
+   "unit": "MW",
+   "year": 2026,
+   "source": "pv magazine",
+   "url": "https://www.pv-magazine.com/?p=341857",
+   "quote": "A 100 MW coal plant might provide 500 megavolt amperes (MVA)",
+   "note": "Basis for the comparison"
+  },
+  "coal_scl": {
+   "value": 500.0,
+   "unit": "MVA",
+   "year": 2026,
+   "source": "pv magazine",
+   "url": "https://www.pv-magazine.com/?p=341857",
+   "quote": "A 100 MW coal plant might provide 500 megavolt amperes (MVA)",
+   "note": "Short circuit level, illustrative"
+  },
+  "wind_scl": {
+   "value": 100.0,
+   "unit": "MVA",
+   "year": 2026,
+   "source": "pv magazine",
+   "url": "https://www.pv-magazine.com/?p=341857",
+   "quote": "An equivalent wind farm might provide 100 MVA",
+   "note": "Short circuit level, illustrative"
+  },
+  "iber_secs": {
+   "value": 90.0,
+   "unit": "seconds",
+   "year": 2025,
+   "source": "POWER Magazine",
+   "url": "https://www.powermag.com/?p=253764",
+   "quote": "collapsed in less than 90 seconds",
+   "note": "Spain and Portugal, 28 April 2025"
+  },
+  "iber_people": {
+   "value": 50.0,
+   "unit": "million people",
+   "year": 2025,
+   "source": "POWER Magazine",
+   "url": "https://www.powermag.com/?p=253764",
+   "quote": "more than 50 million people lost electricity",
+   "note": "Other sources give about 60 million"
+  },
+  "iber_hours": {
+   "value": 16.0,
+   "unit": "hours",
+   "year": 2025,
+   "source": "ENTSO-E Expert Panel Final Report (primary)",
+   "url": "https://eepublicdownloads.blob.core.windows.net/public-cdn-container/clean-documents/Publications/2025/iberian-blackout/Final%20Report%20on%20the%20Grid%20Incident%20in%20Spain%20and%20Portugal%20on%2028%20April%202025.pdf",
+   "quote": "was completed in 12 hours in Portugal and 16 hours in Spain",
+   "note": "Longest restoration time in some regions | rechecked 2026-12-06: secondary"
+  },
+  "iber_mw": {
+   "value": 500.0,
+   "unit": "MW",
+   "year": 2025,
+   "source": "ENTSO-E Expert Panel Final Report (primary)",
+   "url": "https://eepublicdownloads.blob.core.windows.net/public-cdn-container/clean-documents/Publications/2025/iberian-blackout/Final%20Report%20on%20the%20Grid%20Incident%20in%20Spain%20and%20Portugal%20on%2028%20April%202025.pdf",
+   "quote": "in Spain decreased by approximately 500 MW",
+   "note": "Plants in fixed power factor mode absorbed less reactive power | rechecked 2026-12-06: secondary"
+  },
+  "iber_recs": {
+   "value": 23.0,
+   "unit": "recommendations",
+   "year": 2026,
+   "source": "PV Tech",
+   "url": "https://www.pv-tech.org/combination-of-voltage-and-oscillation-caused-iberian-blackout-says-entso-e-report/",
+   "quote": "In total, the report suggested 23 recommendations.",
+   "note": "ENTSO-E expert panel final report | rechecked 2026-12-06: wrong"
+  },
+  "il_tender_gw": {
+   "value": 1.5,
+   "unit": "GW",
+   "year": 2025,
+   "source": "Enerdata",
+   "url": "https://www.enerdata.net/publications/daily-energy-news/israel-awards-15-gw-energy-storage-across-11-projects-latest-tender.html",
+   "quote": "awarded contracts for 1.5 GW of high-voltage battery storage capacity across 11 projects",
+   "note": "Israel Electricity Authority tender, 2025"
+  },
+  "il_need_gw": {
+   "value": 2.0,
+   "unit": "GW",
+   "year": 2023,
+   "source": "POWER Magazine (alternative to Energy-Storage.news)",
+   "url": "https://www.powermag.com/israel-adding-energy-storage-to-support-grid-integration-for-renewables/",
+   "quote": "Israel needs about 2 GW/8 GWh of energy storage online",
+   "note": "Regulator modelling of the need | rechecked 2026-12-06: secondary"
+  },
+  "il_need_gwh": {
+   "value": 8.0,
+   "unit": "GWh",
+   "year": 2023,
+   "source": "POWER Magazine (alternative to Energy-Storage.news)",
+   "url": "https://www.powermag.com/israel-adding-energy-storage-to-support-grid-integration-for-renewables/",
+   "quote": "Israel needs about 2 GW/8 GWh of energy storage online",
+   "note": "Regulator modelling of the need | rechecked 2026-12-06: secondary"
+  },
+  "il_re_target": {
+   "value": 30.0,
+   "unit": "%",
+   "year": 2030,
+   "source": "IEA PVPS Israel country update",
+   "url": "https://iea-pvps.org/about-iea-pvps/members/israel/",
+   "quote": "national target of achieving 30% renewable electricity generation by 2030",
+   "note": ""
+  },
+  "il_rocof": {
+   "value": 3.0,
+   "unit": "Hz per second",
+   "year": 2023,
+   "source": "Noga",
+   "url": "https://www.noga-iso.co.il/media/xtlfsuzk/technical-requirements-for-a-standalone-bess-managed-by-the-system-operator-v1123.pdf",
+   "quote": "operate normally for Rate of Change of Frequency of up to 3 Hz/s",
+   "note": "Requirement for standalone BESS on the high-voltage grid"
+  }
+ },
+ "derived": {
+  "neso_total_m": 891.88759901,
+  "neso_res_m": 361.61515894999997,
+  "neso_therm_m": 170.70778874,
+  "neso_react_m": 144.58164402,
+  "neso_stab_m": 84.77208409,
+  "neso_dc_m": 52.26457528,
+  "neso_res_sh": 40.54492509497775,
+  "neso_therm_sh": 19.140056317577077,
+  "neso_react_sh": 16.210747204074416,
+  "neso_stab_sh": 9.504794570986014,
+  "neso_dc_sh": 5.859995736908323,
+  "neso_listed_sh": 91.26051892452358,
+  "acer_unit": 71.66666666666667,
+  "caiso_ratio": 10.0,
+  "bat_fcas_gain": 14.0,
+  "gfm_per_cond": 294.11764705882354,
+  "scl_ratio": 5.0,
+  "phs_share": 13.68277739959156,
+  "cn_phs_share": 89.7119341563786,
+  "dfs_unit": 221.36137244050914,
+  "gb_rev_fall": 66.66666666666667,
+  "de_bess_share": 14.320987654320987,
+  "ie_snsp_step": 20.0,
+  "il_cover": 75.0,
+  "il_dur": 4.0,
+  "afrr_ramp_s": 300.0,
+  "neso_vs_m": 229.35372811000002,
+  "neso_vs_ratio": 4.388320901514461
+ },
+ "sections": [
+  {
+   "key": "abstract",
+   "head": "Abstract",
+   "paras": [
+    "Grid services are the functions that keep an electricity system inside its operating limits from second to second: holding frequency, holding voltage, supplying enough fault current for protection to work, and restarting the system after a collapse. For a century they came free with large rotating machines. As wind, solar and batteries replace those machines, each service has to be defined, measured and bought. This review sets out the services, which technologies can provide each and how, and how nine systems (Great Britain, Germany and the EU, Texas, California, Australia, Ireland, Japan, India and China) procure them, then turns to Israel.",
+    "Four findings frame the rest. First, where markets allow it, batteries have taken the fast frequency products: in California about 8% of battery capacity was scheduled for upward regulation and met about 80% of the requirement [1], and in Australia batteries supplied 68% of frequency control services in the quarter to June 2026 [2]. Second, that success erodes prices: as frequency services saturated, Great Britain's battery revenues fell by about 66.7% between 2022 and 2023 [3]. Third, batteries and solar do not yet replace everything. Inertia, short-circuit level and voltage control are still mostly supplied by rotating machines, and the Iberian blackout, in which the system collapsed in less than 90 seconds, centred on a loss of voltage control [4, 5]. Fourth, the bill is large and growing: Great Britain's system operator spent £892 million on balancing services in the regulatory year that began in April 2024 [6], and EU operators spent €4.3 billion on congestion alone [7].",
+    "Every number in this review is read from a cited page (a sentence copied from it is stored with each figure) or computed from those figures. Where sources disagree or differ in scope, the text says so. Judgements, such as which technology can provide which service, are marked as assessments and are not sourced figures."
+   ]
+  },
+  {
+   "key": "services",
+   "head": "What grid services are",
+   "paras": [
+    "Grid operators and regulators use different names for the same functions. ENTSO-E groups them under three umbrella terms, the first being frequency services [8]. This review uses the working groups in the first table below: frequency (inertia, containment, restoration and manual reserves), voltage, short-circuit level, restoration after a blackout, congestion and ramping. Adequacy, having enough capacity at all, is a separate product, although some regulators bundle it with flexibility.",
+    "<b>Frequency.</b> Frequency is the system-wide measure of the balance between supply and demand. Three layers act in sequence. Inertia, the energy stored in spinning machines, slows the first change. Containment reserve (FCR, primary response) arrests the change within seconds. Restoration reserves (aFRR, then mFRR) bring frequency back to target and free the faster reserves for the next event. ERCOT's regulation service is dispatched every 4 seconds [9]; Germany's aFRR must start responding within 30 seconds and be fully active within 5 minutes [10], and mFRR must be delivered with a lead time down to 7.5 minutes [11]. NREL stresses that inertia is only one of several services and that it works together with primary frequency response [12].",
+    "<b>Voltage.</b> Voltage cannot be moved across a network the way frequency can, so reactive power has to be supplied near where it is needed. GB's operator spent £145 million on reactive power in the regulatory year that began in April 2024 alone [6]. The Iberian blackout is the recent warning of what happens when voltage control fails [5].",
+    "<b>Short-circuit level (system strength).</b> Protection relays need a large fault current to see a fault, and grid-following inverters need a stiff voltage to synchronise to. A coal plant of 100 MW might supply about 500 MVA of short-circuit level, an equivalent wind farm about 100 MVA [13], a ratio of 5. Inverter-based resources do not inherently provide system strength, and most existing ones require it [14].",
+    "<b>Restoration (black start).</b> After a collapse, some plants must be able to start without grid power and re-energise the network. Hydropower is the classic provider, and the IHA lists black start among the services hydropower supplies [15]. In Iberia restoration took up to 16 hours in some regions [16].",
+    "<b>Congestion and ramping.</b> Congestion management moves output away from overloaded lines. EU operators spent €4.3 billion on 60 TWh of remedial actions in 2024, about 71.7 euros per MWh [7]. Ramping covers fast changes in net load and forecast error: ERCOT expects its regulation-up requirement to rise 18.3% in 2026 because of larger intra-hour forecast errors [9].",
+    "<b>Adequacy is separate.</b> Capacity mechanisms cost EU consumers €6.5 billion in 2024, and all national security-of-supply support came to almost €11 billion [17, 18]. These sums overlap with, but are not part of, the grid services in this review."
+   ]
+  },
+  {
+   "key": "tech",
+   "head": "Which technology provides which service, and how",
+   "paras": [
+    "The technology table below is an assessment, not a measurement: it records where the sources in this section say a technology can provide a service, can only partly, or normally cannot. Equipment and market rules change what is possible in a given system.",
+    "<b>Synchronous machines (coal, gas, biomass).</b> Heavy rotating turbines supply inertia, fault current and voltage control as a by-product of spinning [13]. Their primary frequency response is largely derived from relatively slow mechanical systems [12], and inverter-based plants and batteries respond faster than steam units [19].",
+    "<b>Hydropower and pumped storage.</b> The IHA lists flexibility, reserve capacity, balancing, inertia, voltage support and black start among the services hydropower provides [15]. Pumped storage has passed 201 GW worldwide, at least 13.7% of the 1,469 GW of hydropower; 11.7 GW was added in 2025 and 243 GW is under construction, 218 GW of it (89.7%) in China [20].",
+    "<b>Nuclear.</b> Most nuclear plants run at constant output because their costs are mostly fixed, and the IAEA notes that flexible operation raises operation and maintenance costs [21]. Plants can follow load and regulate frequency, and the NEA study examines the technical limits and the effect on fuel and equipment [22]. Like other synchronous machines they add inertia and fault current while running [13].",
+    "<b>Batteries.</b> A battery with a fast inverter can switch between charging and discharging in a fraction of a second, which suits frequency products [19]. In its 2022 review the market monitor found that batteries provided over half of CAISO's regulation up and down requirements [23]. By 2024, batteries meeting 80% of upward regulation from 8% of their capacity was a ratio of 10 to one [1]. In Germany the TSOs procure around 4.5 GW across the battery-relevant services, 90% of it aFRR, and 580 MW of batteries had prequalified for aFRR [3, 24], equal to about 14.3% of the aFRR volume procured (prequalified is not contracted, so this is an upper marker). The limit is energy content: a battery can supply short, fast services well and long ones only at high cost [25]. A standard grid-following battery does not supply inertia [12].",
+    "<b>Solar PV and wind.</b> IEA PVPS found that PV systems, alone or with storage, can provide a range of frequency services, with limits from irradiation, response speed and fast frequency measurement [19]. In a CAISO test with a large solar plant, performance was comparable to or better than conventional resources [26]. Upward reserve needs headroom, that is, running below the available output (general engineering practice, not from a cited page). Grid-following plants contribute little short-circuit level [13]. In the Iberian event about 500 MW of large renewable plant reduced output, and because those plants ran at a fixed power factor their reactive power absorption fell with it, pushing voltage higher [16]. ENTSO-E's recommendations include that solar plants should help with voltage control [16].",
+    "<b>Grid-forming inverters.</b> A grid-forming inverter sets its own voltage waveform instead of following the grid's. At Blackhillock in Scotland, grid-forming battery inverters provide 370 MW-seconds of synthetic inertia and 116 MVA of short-circuit contribution [27]. Australia's Transgrid targets 5 GW of third-party grid-forming batteries, equivalent to 17 synchronous condensers or about 294 MW per condenser [28]. The credibility question is open: AEMO does not yet count grid-forming batteries towards minimum system strength, and Transgrid's final plan pairs fewer synchronous condensers than first planned with 900 MW of grid-forming batteries, after condenser costs rose 38% above the earlier estimate; only one condenser is directly replaced by batteries [29]. AEMO named grid-forming batteries a priority action for 2026 [30].",
+    "<b>Synchronous condensers.</b> A synchronous condenser is a spinning machine with no turbine: it supplies inertia, voltage control and fault current, and no energy. It is the incumbent answer to system strength where coal retires [28].",
+    "<b>Demand response.</b> Large and small loads can supply reserve and margin. GB's Demand Flexibility Service was used 44 times in the winter that ended in March 2025, cost £1.2 million and accepted 5,421 MWh, or about £221 per MWh [31]. India's rules open secondary and tertiary reserve to demand response and storage [32], and Israel's operator is evaluating demand response solutions [33]."
+   ]
+  },
+  {
+   "key": "market",
+   "head": "What markets have shown",
+   "paras": [
+    "<b>Batteries win fast products.</b> In the quarter to June 2026 batteries supplied 68% of Australian frequency control services, up from 54% a year earlier, a gain of 14 percentage points [2]. A separate report put the battery share at 77% of the contingency and regulation market volume in some regions in 2025 [34].",
+    "<b>Prices fall.</b> Total frequency control cost in the NEM was A$9.2 million in the June quarter, 61% below the same quarter a year earlier [2]. For scale, the regulator reported about A$73 million for the quarter to September 2025; that is a different quarter with different conditions, so the two are not a like-for-like trend [35]. In Great Britain batteries earned over £150 thousand per MW-year in 2022 and around £50 thousand in 2023, a fall of 66.7% [3].",
+    "<b>Rules decide who benefits.</b> Texas moved to buy ancillary services in real time together with energy (real-time co-optimisation plus batteries, in December 2025) [36], and storage then took a larger share of ERCOT's contingency reserve [37]. The monthly cost of all ERCOT ancillary services was $10.5 million in August 2025 and $6.2 million in September [38, 39].",
+    "<b>What batteries have not replaced.</b> Inertia, short-circuit level and voltage control remain largely with synchronous plant, hydropower and condensers, with grid-forming batteries beginning to take part of that role. The Iberian blackout is the case that matters."
+   ]
+  },
+  {
+   "key": "iberia",
+   "head": "Case: the Iberian blackout",
+   "paras": [
+    "In late April 2025 the Spanish and Portuguese systems collapsed in less than 90 seconds, and more than 50 million people lost electricity [4]. The ENTSO-E expert panel found no single cause: an uncontrolled, rapid rise in voltage, loss of voltage control and cascading disconnections of generation, inverter-based plant among them [5, 40]. Key voltage-control equipment was switched by hand, and protection settings at many plants differed from requirements [16, 41]. The panel issued 23 recommendations [42].",
+    "For grid services the lesson is specific. Voltage control is a service that has to be specified, measured and paid for, and a plant held at a fixed power factor does not adjust its reactive power to the voltage. The report summarised in the trade press found the cause was not an overload from too much solar feed-in but a lack of voltage management [43]."
+   ]
+  },
+  {
+   "key": "costs",
+   "head": "What grid services cost",
+   "paras": [
+    "The GB chart below splits the GB operator's balancing spend for the regulatory year starting April 2024. Reserve was the largest item at £362 million (40.5%), followed by thermal services at £171 million (19.1%), reactive power at £145 million (16.2%), stability contracts (inertia and short-circuit level) at £84.8 million (9.5%) and Dynamic Containment, the fast frequency product, at £52.3 million (5.9%) [6]. These five items make up 91.3% of the £892 million total; the report's other items are not extracted here. Voltage and stability contracts together cost £229 million, 4.4 times the Dynamic Containment spend.",
+    "Across the EU the sums are larger (EU chart): €4.3 billion for congestion management, €6.5 billion for capacity mechanisms and almost €11 billion for all security-of-supply support in 2024. The categories overlap and are not additive. ACER estimates that integrating balancing markets delivered €1.6 billion of welfare gains in 2024 [7, 17, 18, 44]."
+   ]
+  },
+  {
+   "key": "procure",
+   "head": "How countries procure grid services",
+   "paras": [
+    "Five design choices separate the systems in the procurement table: who buys (one operator or several), how (regulated tariff, auction, bilateral contract), how often (daily, weekly, multi-year), whether energy and services are cleared together, and who pays (network charges or the energy bill). The summaries below give the main features.",
+    "<b>Great Britain.</b> NESO buys separate products for stability, reactive power, frequency response and reserve, and runs the Demand Flexibility Service [6]. The Demand Flexibility Service began as a winter emergency tool and was repositioned as a merit-based margin tool [45]; it now operates year-round [46]. NESO raised its Dynamic Moderation requirement from the September auction after reviewing frequency quality [47].",
+    "<b>Germany and the EU.</b> The four German TSOs have bought FCR, aFRR and mFRR on an open market since 2001 [48]; FCR volumes are set at European level, and FCR and aFRR are tendered daily through a joint platform [11]. The cost is borne by consumers through network charges [49]. The European aFRR platform has operated since 2022 [50]. The aFRR capacity price averaged about €13 per MW-hour for upward capacity in 2024 [51].",
+    "<b>Texas (ERCOT).</b> ERCOT buys regulation up and down, responsive reserve, ECRS and non-spinning reserve to balance supply and demand [36]. Requirements are set each year by a published methodology, and for 2026 it proposes a probabilistic method for ECRS and non-spin [9].",
+    "<b>California.</b> CAISO procures ancillary services in its day-ahead market and re-dispatches in real time. Batteries were 12% of nameplate capacity in 2024 and a larger share of regulation [1].",
+    "<b>Australia.</b> Frequency control services are spot markets in the NEM [2]. System strength is different: new generators remediate their impact or pay a charge to a system strength service provider, usually the local network operator [52]. Transgrid is moving to contract grid-forming batteries alongside condensers [28].",
+    "<b>Ireland.</b> The DS3 programme, operational since 2016, was built to run the system with up to 75% non-synchronous generation [53, 54]. The ambition is now 95%, a step of 20 percentage points, which needs a new framework [55]. The Future Arrangements for System Services start in 2027, with a Low Carbon Inertia Services bundle that includes inertia and reactive power [56].",
+    "<b>Japan.</b> The Electric Power Reserve eXchange runs a balancing market in which every product trades in 30-minute slots with a minimum bid of 1 MW [57]. Since 2024 all balancing capacity has been procured across regions [58], and batteries have become one of the main suppliers of primary reserve [57]. The country runs at 50 hertz in the east and 60 in the west [59], so frequency is controlled in separate synchronised areas.",
+    "<b>India.</b> The CERC Ancillary Services Regulations were notified in 2022 [60] and define primary, secondary and tertiary reserve ancillary services, with others, such as voltage control and black start, to follow [61, 62]. The national operator is the nodal agency [61]. In the draft text, secondary reserve needs a 1 MW minimum block and a response within 30 seconds of a signal [63], and storage and demand response are eligible [32].",
+    "<b>China.</b> Provincial markets carry the load: as of April 2025, 16 provinces had peak-regulation markets and 15 had frequency-regulation markets [64]. In February 2024 the national planners standardised service types, market design and price ceilings [65], and national measures propose ramping and rotational-inertia services [66]. New-type storage reached 100 GW by the end of September 2025 [67]."
+   ]
+  },
+  {
+   "key": "israel",
+   "head": "Israel",
+   "paras": [
+    "<b>The system.</b> Israel is an electrical island, so it cannot borrow inertia or reserves from neighbours, and a study with Israeli experts found regulatory and infrastructure barriers that limit non-conventional sources from providing ancillary services [68]. Noga, a wholly government-owned company, is the independent system operator [69]. The national target is 30% renewable electricity by 2030 [70].",
+    "<b>Frequency.</b> Noga's outline for the first ancillary service in Israel is fast frequency response (FFR). The outline indicates that Noga sets the requirement ahead of time according to system needs and that the service cost is recovered through system costs in the tariff the Electricity Authority publishes each year [71]. Noga also sought participants for a pilot to test the service [72]. We found no public price or volume series for it.",
+    "<b>Storage under operator control.</b> The Electricity Authority awarded 1.5 GW of high-voltage storage, 75% of the 2 GW the regulator's earlier modelling found necessary (at 8 GWh, a duration of 4 hours, reported in 2023; newer official forecasts are much larger) [73, 74]. Noga's technical requirements place standalone batteries under the operator's control and require them to operate normally through a rate of change of frequency of up to 3 hertz per second [75]. In July 2026 Noga published type-test requirements for grid-forming battery inverters on the high-voltage grid [76].",
+    "<b>Synchronous plant and demand.</b> Noga has asked for information on hybrid repowering of an existing steam-cycle plant [77] and is evaluating demand response [33]. Our reading is that both fit a system that wants to keep synchronous services while adding storage.",
+    "<b>What this means for PV.</b> Israel's PV fleet will be asked for more than energy as the renewable share rises. The reasonable expectations, which are our reading of the sources above and not a published rule, are that new plants will be asked for voltage control, that PV-plus-storage plants can sell frequency response, and that grid-forming capability will become a connection requirement. The gap is public data: Israel publishes little on the price or volume of its ancillary services."
+   ]
+  },
+  {
+   "key": "limits",
+   "head": "Limits and what the data cannot show",
+   "paras": [
+    "<b>Scope differs.</b> A cost per quarter in Australia, a regulatory year in Great Britain and a calendar year in the EU are not comparable without adjustment, and the text does not compare them.",
+    "<b>Secondary sources.</b> Some market figures come from trade analysts and vendors (Modo Energy, Phelas, GEM Energy Analytics, GridBeyond); they should be checked against operator data before commercial use. The FCAS figures quoted through GridBeyond are AEMO's own.",
+    "<b>Prequalified is not contracted.</b> Capacity prequalified for a service says little about what a plant earns.",
+    "<b>Assessments are judgements.</b> The technology table reflects the cited sources. It is not a substitute for a plant-specific study.",
+    "<b>Not covered.</b> Concentrated solar with storage, geothermal, interconnectors and high-voltage direct-current links, distribution-level flexibility markets, and the cost of grid-forming controls are outside the sourced set."
+   ]
+  }
+ ],
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://www.caiso.com/documents/department-of-market-monitoring-update-jul-2024.pdf",
+   "text": "CAISO Department of Market Monitoring"
+  },
+  {
+   "n": 2,
+   "url": "https://www.aemo.com.au/-/media/files/major-publications/qed/2026/qed-q2-2026.pdf",
+   "text": "AEMO Quarterly Energy Dynamics Q2 2026"
+  },
+  {
+   "n": 3,
+   "url": "https://modoenergy.com/research/en/october-2025-germany-afrr-saturation-bess-frequency-services",
+   "text": "Modo Energy"
+  },
+  {
+   "n": 4,
+   "url": "https://www.powermag.com/?p=253764",
+   "text": "POWER Magazine"
+  },
+  {
+   "n": 5,
+   "url": "https://www.entsoe.eu/news/2026/03/20/entso-e-publishes-expert-panel-final-report-on-28-april-2025-blackout-in-spain-and-Portugal/",
+   "text": "ENTSO-E, final report of the expert panel on the 28 April 2025 blackout"
+  },
+  {
+   "n": 6,
+   "url": "https://www.neso.energy/document/371936/download",
+   "text": "NESO"
+  },
+  {
+   "n": 7,
+   "url": "https://www.acer.europa.eu/monitoring/cross-zonal-electricity-trade-2025",
+   "text": "ACER"
+  },
+  {
+   "n": 8,
+   "url": "https://www.mdpi.com/1996-1073/18/11/2836",
+   "text": "MDPI Energies, Feasibility analysis of storage and renewable ancillary services (ENTSO-E classes)"
+  },
+  {
+   "n": 9,
+   "url": "https://www.ercot.com/files/docs/2025/09/15/15-Recommendation-regarding-2026-ERCOT-Methodologies-for-Determining-Minimum-Ancillary-Service-Requirements.pdf",
+   "text": "ERCOT"
+  },
+  {
+   "n": 10,
+   "url": "https://modoenergy.com/research/en/germany-september-2025-afrr-explained-ancillary-services-opportunity-grid-frequency-service",
+   "text": "Modo Energy"
+  },
+  {
+   "n": 11,
+   "url": "https://bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Netzengpassmanagement/Engpassmanagement/Regelenergie/start.html",
+   "text": "Bundesnetzagentur"
+  },
+  {
+   "n": 12,
+   "url": "https://www.nrel.gov/docs/fy20osti/73856.pdf",
+   "text": "NREL, Inertia and the power grid: a guide without the spin"
+  },
+  {
+   "n": 13,
+   "url": "https://www.pv-magazine.com/?p=341857",
+   "text": "pv magazine"
+  },
+  {
+   "n": 14,
+   "url": "https://aemo.com.au/-/media/files/initiatives/victorian-system-strength-requirement-rit/victorian-system-strength-requirement-rit-t-pacr.pdf?la=en",
+   "text": "AEMO, Victorian system strength requirement RIT-T PACR"
+  },
+  {
+   "n": 15,
+   "url": "https://indd.adobe.com/view/publication/21b06c58-a5c8-48de-b710-99dd5650b33e/pd6w/publication-web-resources/pdf/IHA2026_WHO_report_02.pdf",
+   "text": "IHA, World Hydropower Outlook 2026"
+  },
+  {
+   "n": 16,
+   "url": "https://eepublicdownloads.blob.core.windows.net/public-cdn-container/clean-documents/Publications/2025/iberian-blackout/Final%20Report%20on%20the%20Grid%20Incident%20in%20Spain%20and%20Portugal%20on%2028%20April%202025.pdf",
+   "text": "ENTSO-E Expert Panel Final Report (primary)"
+  },
+  {
+   "n": 17,
+   "url": "https://acer.europa.eu/monitoring/security-of-eu-electricity-supply-2025",
+   "text": "ACER"
+  },
+  {
+   "n": 18,
+   "url": "https://www.acer.europa.eu/news/eu11-billion-spent-eu-wide-fragmented-electricity-security-supply-support-2024",
+   "text": "ACER"
+  },
+  {
+   "n": 19,
+   "url": "https://iea-pvps.org/wp-content/uploads/2024/08/IEA-PVPS-T14-17-2024-EXEC-SUMM-Frequency-Services.pdf",
+   "text": "IEA PVPS Task 14, frequency services from PV systems (executive summary)"
+  },
+  {
+   "n": 20,
+   "url": "https://www.hydropower.org/news/year-of-the-water-battery-global-pumped-storage-capacity-surpasses-200-gw",
+   "text": "International Hydropower Association (primary)"
+  },
+  {
+   "n": 21,
+   "url": "https://www.iaea.org/node/81227",
+   "text": "IAEA, flexible nuclear operation and its costs"
+  },
+  {
+   "n": 22,
+   "url": "https://www.oecd.org/en/publications/technical-and-economic-aspects-of-load-following-with-nuclear-power-plants_29e7df00-en.html",
+   "text": "OECD NEA, Technical and economic aspects of load following with nuclear power plants"
+  },
+  {
+   "n": 23,
+   "url": "https://www.caiso.com/Documents/2022-Special-Report-on-Battery-Storage-Jul-7-2023.pdf",
+   "text": "CAISO Department of Market Monitoring, 2022 special report on battery storage"
+  },
+  {
+   "n": 24,
+   "url": "https://modoenergy.com/research/october-2025-germany-afrr-saturation-bess-frequency-services",
+   "text": "Modo Energy"
+  },
+  {
+   "n": 25,
+   "url": "https://www.pv-magazine.de/2025/07/14/marktmachtbericht-2023-2024-wer-dominiert-den-regelenergiemarkt-und-was-bedeutet-das-fuer-batteriespeicher/",
+   "text": "pv magazine Germany, market power report on the balancing market"
+  },
+  {
+   "n": 26,
+   "url": "https://www.caiso.com/documents/usingrenewablestooperatelowcarbongrid-faq.pdf",
+   "text": "CAISO, Using renewables to operate a low-carbon grid (FAQ)"
+  },
+  {
+   "n": 27,
+   "url": "https://www.pv-magazine.com/2026/05/14/grid-forming-tech-on-centre-stage-as-search-for-system-resilience-steps-up/",
+   "text": "pv magazine"
+  },
+  {
+   "n": 28,
+   "url": "https://www.transgrid.com.au/media-publications/news-articles/critical-grid-stabilising-batteries-to-charge-nsw-energy-transition/",
+   "text": "Transgrid"
+  },
+  {
+   "n": 29,
+   "url": "https://www.transgrid.com.au/media/m5ycbumc/260825_transgrid_system-strength_final-mcc-report-1.pdf",
+   "text": "Transgrid final MCC assessment (25 Aug 2026)"
+  },
+  {
+   "n": 30,
+   "url": "https://www.energy-storage.news/aemo-sets-grid-forming-bess-as-a-priority-action-for-2026-set-to-form-the-heartbeat-of-new-south-wales/",
+   "text": "Energy-Storage.news, AEMO sets grid-forming BESS as a 2026 priority action"
+  },
+  {
+   "n": 31,
+   "url": "https://www.neso.energy/nearly-2-million-households-and-businesses-registered-demand-flexibility-service-dfs-last-winter",
+   "text": "NESO"
+  },
+  {
+   "n": 32,
+   "url": "https://www.iexindia.com/pdf/Innovation-March-2022.pdf",
+   "text": "IEX India, CERC ancillary services regulations 2022 highlights"
+  },
+  {
+   "n": 33,
+   "url": "https://www.gov.il/BlobFolder/rfp/tender-11-2026/he/rfi-11-2026.pdf",
+   "text": "State of Israel Ministry of Energy, RFI 11-2026 (Noga evaluating demand response)"
+  },
+  {
+   "n": 34,
+   "url": "https://www.pv-tech.org/australias-solar-pv-and-storage-sectors-drive-record-q3-2025-performance",
+   "text": "pv-tech"
+  },
+  {
+   "n": 35,
+   "url": "https://www.aer.gov.au/system/files/2025-11/AER%20-%20Electricity%20prices%20above%20%245%2C000%20MWh%20-%20July%20to%20September%202025.pdf",
+   "text": "Australian Energy Regulator"
+  },
+  {
+   "n": 36,
+   "url": "https://www.ercot.com/files/docs/2023/06/06/Ancillary-Services-Handout.pdf",
+   "text": "ERCOT, Ancillary Services handout (RTC+B, December 2025)"
+  },
+  {
+   "n": 37,
+   "url": "https://www.esig.energy/attachment/serve/20260318-real-time-co-optimization-plus-batteries-rtcb",
+   "text": "ESIG, Real-time co-optimization plus batteries"
+  },
+  {
+   "n": 38,
+   "url": "https://www.ercot.com/files/docs/2025/09/22/ERCOT-Monthly-Operational-Overview-August-2025.pdf",
+   "text": "ERCOT"
+  },
+  {
+   "n": 39,
+   "url": "https://www.ercot.com/files/docs/2025/10/17/ERCOT-Monthly-Operational-Overview-September-2025.pdf",
+   "text": "ERCOT"
+  },
+  {
+   "n": 40,
+   "url": "https://www.tdworld.com/reliability-and-resiliency/article/55387488/the-iberian-outage-a-unique-and-perplexing-event",
+   "text": "T&D World, The Iberian outage: a unique and perplexing event"
+  },
+  {
+   "n": 41,
+   "url": "https://www.pv-magazine.com/2026/03/23/entso-e-report-finds-systemic-failures-behind-2025-iberian-blackout/",
+   "text": "pv magazine, Entso-E report finds systemic failures behind the Iberian blackout"
+  },
+  {
+   "n": 42,
+   "url": "https://www.pv-tech.org/combination-of-voltage-and-oscillation-caused-iberian-blackout-says-entso-e-report/",
+   "text": "PV Tech"
+  },
+  {
+   "n": 43,
+   "url": "https://www.bayern-innovativ.de/en/emagazine/detail/entsoe-presents-final-report-for-iberia-power-outage",
+   "text": "E&M powernews via Bayern Innovativ, Entsoe presents final report"
+  },
+  {
+   "n": 44,
+   "url": "https://www.acer.europa.eu/monitoring/MMR/electricity-market-integration-2025",
+   "text": "ACER"
+  },
+  {
+   "n": 45,
+   "url": "https://www.ofgem.gov.uk/sites/default/files/2026-03/DFS-A18-Decision-2026.pdf",
+   "text": "Ofgem, decision on Demand Flexibility Service terms (2026)"
+  },
+  {
+   "n": 46,
+   "url": "https://www.neso.energy/document/360106/download",
+   "text": "NESO, Power Responsive annual report"
+  },
+  {
+   "n": 47,
+   "url": "https://www.neso.energy/document/369076/download",
+   "text": "NESO, response reform webinar (Dynamic Moderation requirement)"
+  },
+  {
+   "n": 48,
+   "url": "https://www.amprion.net/Energy-Market/Market-Platform/Control-Energy/",
+   "text": "Amprion"
+  },
+  {
+   "n": 49,
+   "url": "https://www.smard.de/page/en/topic-article/5892/196374",
+   "text": "Bundesnetzagentur SMARD, the balancing energy market"
+  },
+  {
+   "n": 50,
+   "url": "https://acer.europa.eu/electricity/market-rules/electricity-balancing/balancing-energy-platforms",
+   "text": "ENTSO-E / ACER"
+  },
+  {
+   "n": 51,
+   "url": "https://gemenergyanalytics.substack.com/p/the-german-afrr-capacity-market-a",
+   "text": "GEM Energy Analytics"
+  },
+  {
+   "n": 52,
+   "url": "https://www.aemc.gov.au/media/101794",
+   "text": "AEMC, system strength charges and service providers"
+  },
+  {
+   "n": 53,
+   "url": "https://cms.eirgrid.ie/sites/default/files/publications/DS3-System-Services-Tariffs-Consultation-27-March-2024.pdf",
+   "text": "EirGrid and SONI"
+  },
+  {
+   "n": 54,
+   "url": "https://cms.eirgrid.ie/sites/default/files/publications/SOEF-Markets-FASS-DS3-System-Services-Tariffs-FASS-The-Gap-Consultation-Paper-January-2025.pdf",
+   "text": "EirGrid and SONI"
+  },
+  {
+   "n": 55,
+   "url": "https://cms.eirgrid.ie/sites/default/files/publications/EirGrid-SONI-Operational-Policy-Roadmap-2025-2035.pdf",
+   "text": "EirGrid and SONI Operational Policy Roadmap 2025-2035"
+  },
+  {
+   "n": 56,
+   "url": "https://cms.eirgrid.ie/sites/default/files/publications/2026-April-FASS-Non-reserve-Services-Consultation-Paper.pdf",
+   "text": "EirGrid and SONI"
+  },
+  {
+   "n": 57,
+   "url": "https://www.tensorenergy.jp/en/research/grid-frequency-balancing-market",
+   "text": "Tensor Energy"
+  },
+  {
+   "n": 58,
+   "url": "https://www.occto.or.jp/en/works/no3.html",
+   "text": "OCCTO, Supply-demand balancing market scheme"
+  },
+  {
+   "n": 59,
+   "url": "https://www.occto.or.jp/en/assets/en/information_disclosure/report_on_the_quality/of_electricity_supply_data_for_fy2024/2024_qualityofelectricity_260113.pdf",
+   "text": "OCCTO"
+  },
+  {
+   "n": 60,
+   "url": "https://cercind.gov.in/2024/orders/249-MP-2023.pdf",
+   "text": "CERC"
+  },
+  {
+   "n": 61,
+   "url": "https://grid-india.in/wp-content/uploads/2024/03/Ancillary-Service-Regulations-2022.pdf",
+   "text": "CERC (Ancillary Services) Regulations, 2022"
+  },
+  {
+   "n": 62,
+   "url": "https://cer.iitk.ac.in/assets/downloads/CBP/presentation/Day2/DSO_Evolution_and_Emerging_Landscape_for_Ancillary_Services2025.pdf",
+   "text": "Grid-India, evolution and emerging landscape for ancillary services (July 2025)"
+  },
+  {
+   "n": 63,
+   "url": "https://www.cercind.gov.in/Regulations/Ancillary-Service-Regulations-2022.pdf",
+   "text": "CERC (Ancillary Services) Regulations 2022"
+  },
+  {
+   "n": 64,
+   "url": "https://dialogue.earth/en/?p=60119455",
+   "text": "Dialogue Earth"
+  },
+  {
+   "n": 65,
+   "url": "https://rmi.org/app/uploads/dlm_uploads/2025/01/final-2024-China-Power-Market-Outlook-10-Key-Trends-for-Market-Players-2501117.pdf",
+   "text": "RMI, 2024 China power market outlook"
+  },
+  {
+   "n": 66,
+   "url": "https://www.eiri.tsinghua.edu.cn/en/NEWSROOM/Archive/87051e485e0b4afdbd748f813bfc04a1.htm",
+   "text": "Tsinghua EIRI, ramping ancillary service markets in China"
+  },
+  {
+   "n": 67,
+   "url": "https://dialogue.earth/en/energy/after-the-mandate-chinas-energy-storage-sector-one-year-on/",
+   "text": "Dialogue Earth"
+  },
+  {
+   "n": 68,
+   "url": "https://cris.iucc.ac.il/en/publications/feasibility-analysis-of-storage-and-renewable-energy-ancillary-se/",
+   "text": "Feasibility analysis of storage and renewable ancillary services in an electric-island grid (Israeli experts)"
+  },
+  {
+   "n": 69,
+   "url": "https://www.noga-iso.co.il/media/kaqnhbhh/rfi-risk-assessment-of-utility-scale-bess.pdf",
+   "text": "Noga, RFI on risk assessment of utility-scale BESS (describes Noga)"
+  },
+  {
+   "n": 70,
+   "url": "https://iea-pvps.org/about-iea-pvps/members/israel/",
+   "text": "IEA PVPS Israel country update"
+  },
+  {
+   "n": 71,
+   "url": "https://www.noga-iso.co.il/media/mqgl1ecv/ffr-first-ancillary-service-israel-for-public-sharing-260624.pdf",
+   "text": "Noga, outline for establishing a fast frequency response ancillary service (June 2024)"
+  },
+  {
+   "n": 72,
+   "url": "https://www.noga-iso.co.il/media/3twgdqsz/בקשה-לקבלת-הצעות-rfi-להשתתפות-בפיילוט-לבחינת-שירות-נלווה-ffr.pdf",
+   "text": "Noga, RFI for a pilot to test the FFR ancillary service"
+  },
+  {
+   "n": 73,
+   "url": "https://www.enerdata.net/publications/daily-energy-news/israel-awards-15-gw-energy-storage-across-11-projects-latest-tender.html",
+   "text": "Enerdata"
+  },
+  {
+   "n": 74,
+   "url": "https://www.powermag.com/israel-adding-energy-storage-to-support-grid-integration-for-renewables/",
+   "text": "POWER Magazine (alternative to Energy-Storage.news)"
+  },
+  {
+   "n": 75,
+   "url": "https://www.noga-iso.co.il/media/xtlfsuzk/technical-requirements-for-a-standalone-bess-managed-by-the-system-operator-v1123.pdf",
+   "text": "Noga"
+  },
+  {
+   "n": 76,
+   "url": "https://www.noga-iso.co.il/media/laqhgbjz/דרישות-לבדיקות-ממירי-אגירה-למתקני-מתח-עליון-2026-07.pdf",
+   "text": "Noga, BESS grid-forming inverter test specification (22 July 2026)"
+  },
+  {
+   "n": 77,
+   "url": "https://www.noga-iso.co.il/media/efhd3my4/extension-hybrid-repowering.pdf",
+   "text": "Noga, RFI extension: hybrid repowering of an existing steam-cycle plant (July 2026)"
+  }
+ ],
+ "tech": {
+  "cols": [
+   "Inertia",
+   "Fast frequency / FCR",
+   "Regulation and reserves",
+   "Voltage / reactive",
+   "Short-circuit level",
+   "Black start",
+   "Ramping / flexibility"
+  ],
+  "rows": [
+   [
+    "Synchronous steam and gas plant",
+    [
+     "Yes",
+     "Partly",
+     "Yes",
+     "Yes",
+     "Yes",
+     "Partly",
+     "Partly"
+    ]
+   ],
+   [
+    "Hydropower and pumped storage",
+    [
+     "Yes",
+     "Yes",
+     "Yes",
+     "Yes",
+     "Yes",
+     "Yes",
+     "Yes"
+    ]
+   ],
+   [
+    "Nuclear",
+    [
+     "Yes",
+     "Partly",
+     "Limited",
+     "Yes",
+     "Yes",
+     "Limited",
+     "Limited"
+    ]
+   ],
+   [
+    "Batteries, grid-following",
+    [
+     "No",
+     "Yes",
+     "Yes",
+     "Partly",
+     "Limited",
+     "Limited",
+     "Yes"
+    ]
+   ],
+   [
+    "Batteries, grid-forming",
+    [
+     "Yes",
+     "Yes",
+     "Yes",
+     "Yes",
+     "Partly",
+     "Partly",
+     "Yes"
+    ]
+   ],
+   [
+    "Solar PV and wind, grid-following",
+    [
+     "No",
+     "Partly",
+     "Partly",
+     "Partly",
+     "Limited",
+     "No",
+     "Partly"
+    ]
+   ],
+   [
+    "Synchronous condenser",
+    [
+     "Yes",
+     "No",
+     "No",
+     "Yes",
+     "Yes",
+     "No",
+     "No"
+    ]
+   ],
+   [
+    "Demand response",
+    [
+     "No",
+     "Partly",
+     "Yes",
+     "No",
+     "No",
+     "No",
+     "Yes"
+    ]
+   ]
+  ]
+ },
+ "counts": {
+  "facts": 78,
+  "sources": 43
+ }
+}

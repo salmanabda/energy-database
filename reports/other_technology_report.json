@@ -1,0 +1,68 @@
+{
+ "tech": "other",
+ "title": "Other renewables: bioenergy, geothermal and the total",
+ "name": "Other renewables",
+ "color": "#2f9e44",
+ "scope": "Bioenergy and geothermal power, set against the total renewable fleet, from IRENA statistics.",
+ "generated": "2026-12-11",
+ "headlines": [
+  "Renewables reached 5,149 GW in 2025, 49.4% of installed capacity.",
+  "Bioenergy added 3.4 GW and geothermal 0.3 GW."
+ ],
+ "facts": [
+  {
+   "key": "bioenergy_additions_gw",
+   "label": "Bioenergy capacity added",
+   "value": 3.4,
+   "unit": "GW",
+   "year": 2025,
+   "source": "IRENA via GDN",
+   "url": "https://www.gdnonline.com/Details/1380180",
+   "quote": "Bioenergy: capacity increased by 3.4 GW",
+   "note": "Japan 1.1 GW, China 0.8 GW, Brazil 0.6 GW",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "geothermal_additions_gw",
+   "label": "Geothermal capacity added",
+   "value": 0.3,
+   "unit": "GW",
+   "year": 2025,
+   "source": "IRENA via New Energy World",
+   "url": "https://ei-dev.energyinst.org/knowledge/new-energy-world/article?id=140214",
+   "quote": "geothermal energy by 0.3 GW (1.7%)",
+   "note": "Philippines and Indonesia 0.1 GW each",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "renewables_gw",
+   "label": "All renewables, installed",
+   "value": 5149.0,
+   "unit": "GW",
+   "year": 2025,
+   "source": "IRENA Renewable Capacity Statistics 2026",
+   "url": "https://solarquarter.com/2026/04/01/irena-reports-global-renewable-capacity-hits-5149-gw-in-2025-s-world-adds-record-692-gw/",
+   "quote": "Global renewable energy capacity reached 5,149 gigawatts (GW) in 2025",
+   "note": "Includes solar, wind and hydro",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "renewables_share",
+   "label": "Renewables share of installed capacity",
+   "value": 49.4,
+   "unit": "%",
+   "year": 2025,
+   "source": "IRENA via The Register",
+   "url": "https://www.theregister.com/offbeat/2026/04/01/renewables-hit-494-of-global-electricity-capacity-in-2025/5229341",
+   "quote": "renewables accounted for 49.4 percent of global installed electricity capacity",
+   "note": "",
+   "basis": "seed",
+   "added": ""
+  }
+ ],
+ "series": {},
+ "agent_added": []
+}

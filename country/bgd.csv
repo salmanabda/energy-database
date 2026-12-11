@@ -1,0 +1,73 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+6718,Gopalganj,Solar PV,5.0,"MW, basis not stated",,,,,26.585,84.145,gppd
+6719,Technaf Solartech Energy,Solar PV,20.0,"MW, basis not stated",,,,Technaf Solartech Energy Limited,20.982046,92.255685,"gppd, osm"
+31626,Manikganj Solar Park,Solar PV,35.0,"MW, basis not stated",,,,Spectra Solar Park Limited,23.781,89.824652,osm
+31628,Sirajgonj Solar Power Plant,Solar PV,6.55,"MW, basis not stated",,,,Northwest Power Generation Company Limited,24.38606,89.749176,osm
+31630,Sarishabari Solar Power Plant,Solar PV,3.0,"MW, basis not stated",,,,,24.772373,89.842679,osm
+31631,Intraco Solar 30 MW,Solar PV,30.0,"MW, basis not stated",,2022.0,,,25.998757,89.153613,osm
+31632,200MW Teesta Solar Ltd,Solar PV,200.0,"MW, basis not stated",,2023.0,,Teesta Solar Ltd.,25.62704,89.539499,osm
+31636,,Solar PV,8.0,"MW, basis not stated",,,,Sympa Solar Power Limited,26.48364,88.410528,osm
+31845,Mongla Orion Solar,Solar PV,100.0,"MW, basis not stated",,,,Orion Power,22.573815,89.568599,osm
+33241,Kaptai solar power plant,Solar PV,7.0,"MW, basis not stated",,,,,22.490374,92.226765,osm
+33246,Sutiakhali Solar Power Plant,Solar PV,50.0,"MW, basis not stated",,,,,24.701848,90.460385,osm
+129025,Amnura,Oil,50.0,"MW, basis not stated",,2011.0,,,24.6301,88.4006,gppd
+129026,Ashuganj (Aggreko),Gas,1649.0,"MW, basis not stated",,,Aggreko,,24.0426,91.0158,gppd
+129027,Baghabari GT 1,Gas,223.0,"MW, basis not stated",,1999.0,,,24.1361,89.5933,gppd
+129028,Barabkunda (Regent),Oil,22.0,"MW, basis not stated",,2016.0,,,22.5713,91.6841,gppd
+129029,Barishal GT-unit-1 2,Gas,40.0,"MW, basis not stated",,1987.0,,,22.6588,90.3373,gppd
+129030,Barupukuria ST 1,Coal,250.0,"MW, basis not stated",,,,,25.5502,88.9527,gppd
+129031,Bera Peaking,Oil,71.0,"MW, basis not stated",,2011.0,,,24.0895,89.6176,gppd
+129032,Bheramara GT (Unit-1 2 3),Oil,560.0,"MW, basis not stated",,1976.0,,,24.0487,89.0173,gppd
+129033,Bhola CCPP GT-1 2 ST,Gas,227.0,"MW, basis not stated",,2009.0,,,22.4786,90.7101,gppd
+129034,Bogra GBB,Gas,42.0,"MW, basis not stated",,2009.0,,,24.8408,89.3506,gppd
+129035,CLCPC Keranigonj,Oil,100.0,"MW, basis not stated",,,,,23.6473,90.3473,gppd
+129036,Chittagong Roazan,Gas,553.0,"MW, basis not stated",,,,,22.457,91.9784,gppd
+129037,Faridpur,Oil,54.0,"MW, basis not stated",,,,,23.6183,89.7733,gppd
+129038,Fenchuganj (Barakatullah),Gas,296.0,"MW, basis not stated",,,,,24.6863,91.9189,gppd
+129039,Feni (Doreen),Gas,33.0,"MW, basis not stated",,2009.0,Doreen Power Company,,23.9186,90.6926,gppd
+129040,Ghorasal ST :Unit-3,Gas,861.0,"MW, basis not stated",,1986.0,,,23.9797,90.637,gppd
+129041,Gopalganj Peaking,Oil,109.0,"MW, basis not stated",,,,,23.9797,90.637,gppd
+129042,Hathazari,Oil,98.0,"MW, basis not stated",,2012.0,,,22.4918,91.8051,gppd
+129043,Hobiganj (Confidence-EP),Gas,11.0,"MW, basis not stated",,,Confidence EP,,24.2639,91.379,gppd
+129044,Horippur Power CCPP,Gas,946.0,"MW, basis not stated",,2008.0,,,23.6839,90.5314,gppd
+129045,Jamalpur RPP,Oil,95.0,"MW, basis not stated",,,,,24.9103,89.9607,gppd
+129046,Jangalia (Summit),Gas,85.0,"MW, basis not stated",,2009.0,Summit Corporation Limited,,23.4289,91.17,gppd
+129047,Jhulda,Oil,100.0,"MW, basis not stated",,2012.0,,,22.2972,91.8062,gppd
+129048,Kaptai Hydro:Unit-1 2 3 4 5,Hydro,230.0,"MW, basis not stated",,1962.0,Bangladesh Power Development Board,,22.495,92.216,gppd
+129049,Karanigonj (Powerpac),Oil,100.0,"MW, basis not stated",,2012.0,Power Pac,,23.6783,90.4295,gppd
+129050,Katakhali (Peaking),Oil,100.0,"MW, basis not stated",,,,,24.366,88.6763,gppd
+129051,Kathpotti 52 mw,Oil,52.0,"MW, basis not stated",,,,,23.5699,90.4804,gppd
+129052,Khulna (KPCL-2),Gas,510.0,"MW, basis not stated",,,Summit Corporation Limited,,22.8646,89.5357,gppd
+129053,Kodda Gajipur,Oil,149.0,"MW, basis not stated",,,,,23.9904,90.3429,gppd
+129054,Madanganj (Summit),Oil,157.0,"MW, basis not stated",,,Summit Corporation Limited,,23.59,90.5153,gppd
+129055,Meghnaghat CCPP,Gas,855.0,"MW, basis not stated",,2002.0,Summit Corporation Limited,,23.6112,90.6007,gppd
+129056,Mymensingh,Gas,210.0,"MW, basis not stated",,,,,24.7611,90.4193,gppd
+129057,Narshingdi (Doreen),Oil,22.0,"MW, basis not stated",,,Doreen Power Company,,23.9186,90.6926,gppd
+129058,Noapara (khanjahan ali),Oil,40.0,"MW, basis not stated",,2011.0,Khanjahan Ali Power Company,,22.3602,91.7812,gppd
+129059,Northen 55 MW,Oil,55.0,"MW, basis not stated",,,,,23.8094,90.2433,gppd
+129060,Pagla (DPA),Oil,50.0,"MW, basis not stated",,,,,23.6584,90.4584,gppd
+129061,Patenga 50 MW,Oil,50.0,"MW, basis not stated",,,,,22.2385,91.8129,gppd
+129062,Rangpur GT,Oil,20.0,"MW, basis not stated",,1988.0,,,25.7233,89.2432,gppd
+129063,Santahar Peaking,Oil,50.0,"MW, basis not stated",,,,,24.7972,88.9839,gppd
+129064,Shahjibazar 330 MW,Gas,536.0,"MW, basis not stated",,,,,24.2532,91.3751,gppd
+129065,Shiddirganj ST,Gas,210.0,"MW, basis not stated",,2012.0,,,23.6846,90.517,gppd
+129066,Shikalbaha Peaking (GT),Oil,261.0,"MW, basis not stated",,,,,22.3227,91.8651,gppd
+129067,Siddhirganj (Dutch Bangla),Gas,520.0,"MW, basis not stated",,,Dutch Bangala,,24.3884,89.7436,gppd
+129068,Siddirgonj (Desh),Oil,96.0,"MW, basis not stated",,,,,23.6825,90.5252,gppd
+129069,Summit Barisal 110MW,Gas,110.0,"MW, basis not stated",,,Summit Corporation Limited,,22.659,90.3364,gppd
+129070,Summit Bibiana-2,Gas,341.0,"MW, basis not stated",,,Summit Corporation Limited,,24.6358,91.6587,gppd
+129071,Summit Power  Comilla,Gas,25.0,"MW, basis not stated",,,Summit Corporation Limited,,23.44,91.1869,gppd
+129072,Summit Power  Maona,Gas,33.0,"MW, basis not stated",,,Summit Corporation Limited,,24.2276,90.4201,gppd
+129073,Summit Power (Madhabdi+Ashulia),Gas,80.0,"MW, basis not stated",,,Summit Corporation Limited,,23.8901,90.0323,gppd
+129074,Summit Power Rupgonj,Gas,33.0,"MW, basis not stated",,,Summit Corporation Limited,,23.755,90.5496,gppd
+129075,Sylhet (Energyprima),Gas,222.0,"MW, basis not stated",,,EnergyPrima,,24.9096,91.83,gppd
+129076,Thakurgaon (RZ),Oil,47.0,"MW, basis not stated",,,,,26.0383,88.4256,gppd
+129077,Titas(Dautkandi),Oil,52.0,"MW, basis not stated",,,Dautkandi,,23.5461,90.7779,gppd
+129078,Tongi GT,Gas,105.0,"MW, basis not stated",,,,,23.897,90.4123,gppd
+129079,Ullapara (Summit),Gas,11.0,"MW, basis not stated",,2009.0,Summit Corporation Limited,,24.3071,89.5512,gppd
+181142,,Data center,,,,,,,22.720152,89.069116,osm_dc
+183727,,Data center,,,,,,,24.071556,90.229401,osm_dc
+183889,Bangladesh Data Center Company Limited (BDCCL),Data center,,,,,,,24.071453,90.229448,osm_dc
+180527,Bangladesh Technosity Limited,Data center,,,,,,,24.065276,90.235911,osm_dc
+185361,Summit Communications Limited,Data center,,,,,,,24.063997,90.232031,osm_dc
+185508,,Data center,,,,,,,24.064033,90.232063,osm_dc

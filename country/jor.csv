@@ -1,0 +1,40 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11860,Al Ambaratouria,Solar PV,51.0,"MW, basis not stated",,,,,32.345976,36.293115,"gppd, osm"
+11861,Al Badiya,Solar PV,10.0,"MW, basis not stated",,,,,32.183,36.693,gppd
+11863,Safawi Solar Plant,Solar PV,51.0,"MW, basis not stated",,,,,32.088502,37.031245,"gppd, osm"
+11864,Azraq,Solar PV,5.0,"MW, basis not stated",,,,,32.343,36.255,gppd
+11865,JUST,Solar PV,5.0,"MW, basis not stated",,,,,32.482093,35.986097,"gppd, osm"
+11866,Jordan Solar One PV Park,Solar PV,20.0,"MW, basis not stated",,,,,32.440676,36.098831,"gppd, osm"
+11867,Jordanian Royal Court,Solar PV,5.6,"MW, basis not stated",,,,,31.967382,35.935869,"gppd, osm"
+11868,Kempinski,Solar PV,5.0,"MW, basis not stated",,,,,31.264656,35.804679,"gppd, osm"
+11869,MaSP} Al Zanbaq,Solar PV,10.0,"MW, basis not stated",,,,,30.153,35.81,gppd
+11870,MaSP} EJRE,Solar PV,20.0,"MW, basis not stated",,,,,30.147,35.817,gppd
+11871,MaSP} Ennera,Solar PV,10.0,"MW, basis not stated",,,,,30.142,35.813,gppd
+11872,MaSP} Falcon,Solar PV,20.0,"MW, basis not stated",,,,,30.155,35.817,gppd
+11873,MaSP} GLAE,Solar PV,10.0,"MW, basis not stated",,,,,30.141,35.815,gppd
+11874,MaSP} Shams,Solar PV,52.5,"MW, basis not stated",,,,,30.145,35.825,gppd
+11875,MaSP} SunE,Solar PV,20.0,"MW, basis not stated",,,,,30.159,35.813,gppd
+11876,MaSP} Ward Al Joury,Solar PV,10.0,"MW, basis not stated",,,,,30.144,35.81,gppd
+11877,MaSP} Zahrat Al Salam,Solar PV,10.0,"MW, basis not stated",,,,,30.149,35.809,gppd
+11878,Mafraq I,Solar PV,50.0,"MW, basis not stated",,,,,32.345864,36.283362,"gppd, osm"
+11879,Oryx solar farm,Solar PV,10.0,"MW, basis not stated",,2016.0,,,30.215908,35.614602,"gppd, osm"
+11880,Quweira Solar Power Plant,Solar PV,103.0,"MW, basis not stated",,,,,29.734522,35.361378,"gppd, osm"
+11881,Shamsuna,Solar PV,10.1,"MW, basis not stated",,,,,29.394255,35.027403,"gppd, osm"
+11882,Sul,Solar PV,5.0,"MW, basis not stated",,,,,31.05,35.746,gppd
+11883,Sunrise Power Plant,Solar PV,50.0,"MW, basis not stated",,,,ACWA Power,32.36409,36.293877,"gppd, osm"
+11884,Zaatari,Solar PV,12.9,"MW, basis not stated",,,,,32.281686,36.324305,"gppd, osm"
+89038,Shams Ma'an Solar Power Plant,Solar PV,160.0,"MW, basis not stated",,2016.0,State of Jordan,Arabia One for Renewable Energy;Diamond Generating Europe Limited,30.148919,35.82144,osm
+89151,South Amman Solar Power Plant,Solar PV,46.33,"MW, basis not stated",,2020.0,,BELECTRIC Gulf,31.659881,35.914327,osm
+89198,Baynouna Solar Power Plant,Solar PV,200.0,"MW, basis not stated",,2020.0,,,31.876503,36.214039,osm
+89199,5MW Photovoltaic Solar Plant @ Azraq,Solar PV,5.0,"MW, basis not stated",,,,,31.873286,36.768276,osm
+89202,AM Solar,Solar PV,52.0,"MW, basis not stated",,,,,31.9079,36.10249,osm
+89284,,Solar PV,10.0,"MW, basis not stated",,,,,32.343408,36.255387,osm
+89297,Al-Risha PV Power Plant,Solar PV,50.0,"MW, basis not stated",,,,,32.566768,39.001073,osm
+139936,Al Qatrana CCGT Power Plant Jordan,Gas,373.0,"MW, basis not stated",,,,,31.2226,36.0197,gppd
+139937,Amman East (AES Jordan) CCGT Power Plant Jordan,Gas,620.0,"MW, basis not stated",,,,,31.8997,36.0801,gppd
+139938,Aqaba Thermal Power Plant Jordan,Gas,650.0,"MW, basis not stated",,,,,29.378,34.977,gppd
+139939,Hussein Thermal Power Plant Jordan,Oil,382.0,"MW, basis not stated",,,,,32.119,36.125,gppd
+139940,IPP3 ICE Power Plant Jordan,Gas,573.0,"MW, basis not stated",,,,,31.9101,36.0939,gppd
+139941,Rehab CCGT Power Plant Jordan,Gas,357.0,"MW, basis not stated",,,,,32.3311,36.0506,gppd
+139942,Risha OCGT Power Plant Jordan,Gas,150.0,"MW, basis not stated",,,,,32.5724,39.0111,gppd
+139943,Samra CCGT Power Plant Jordan,Gas,1031.0,"MW, basis not stated",,,,,32.1433,36.1418,gppd

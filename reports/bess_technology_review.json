@@ -1,0 +1,994 @@
+{
+ "version": "bess_review_v1",
+ "title": "Battery energy storage: chemistries, costs, safety and deployment",
+ "short": "BESS technology review",
+ "generated": "2026-12-11",
+ "facts": {
+  "lfp_cycles": {
+   "value": 6000.0,
+   "unit": "cycles",
+   "year": 2025,
+   "source": "Energy-Storage.news",
+   "url": "https://www.energy-storage.news/?p=98619",
+   "quote": "most LFP batteries exceeding 6,000 cycles compared to 4,000 for NMC",
+   "note": "Typical figure; cell makers claim above 10,000 for some cells"
+  },
+  "nmc_cycles": {
+   "value": 4000.0,
+   "unit": "cycles",
+   "year": 2025,
+   "source": "Energy-Storage.news",
+   "url": "https://www.energy-storage.news/?p=98619",
+   "quote": "most LFP batteries exceeding 6,000 cycles compared to 4,000 for NMC",
+   "note": ""
+  },
+  "lfp_cycles_new": {
+   "value": 12000.0,
+   "unit": "cycles",
+   "year": 2025,
+   "source": "Energy-Storage.news",
+   "url": "https://www.energy-storage.news/beyond-314ah-a-comparison-of-large-format-lfp-battery-cells-for-bess/",
+   "quote": "a cycle life of at least 12,000 cycles",
+   "note": "Large-format 500 Ah-class BESS cells, manufacturer data"
+  },
+  "rte_lo": {
+   "value": 90.0,
+   "unit": "%",
+   "year": 2026,
+   "source": "pv magazine USA",
+   "url": "https://pv-magazine-usa.com/2026/07/15/lithium-still-dominates-battery-storage-but-for-how-long/",
+   "quote": "round-trip efficiencies of about 90% to 95%",
+   "note": "Lower end of the range quoted"
+  },
+  "rte_hi": {
+   "value": 95.0,
+   "unit": "%",
+   "year": 2026,
+   "source": "pv magazine USA",
+   "url": "https://pv-magazine-usa.com/2026/07/15/lithium-still-dominates-battery-storage-but-for-how-long/",
+   "quote": "round-trip efficiencies of about 90% to 95%",
+   "note": "Upper end of the range quoted"
+  },
+  "nmc_wh_lo": {
+   "value": 150.0,
+   "unit": "Wh/kg",
+   "year": 2025,
+   "source": "Sinovoltaics",
+   "url": "https://sinovoltaics.com/energy-storage/storage/battery-cell-chemistry-in-bess-lfp-vs-nmc-which-is-better/",
+   "quote": "NMC batteries have a higher energy density (150-250 Wh/kg)",
+   "note": "Cell level; other sources give higher ranges for NMC 811"
+  },
+  "nmc_wh_hi": {
+   "value": 250.0,
+   "unit": "Wh/kg",
+   "year": 2025,
+   "source": "Sinovoltaics",
+   "url": "https://sinovoltaics.com/energy-storage/storage/battery-cell-chemistry-in-bess-lfp-vs-nmc-which-is-better/",
+   "quote": "NMC batteries have a higher energy density (150-250 Wh/kg)",
+   "note": ""
+  },
+  "lfp_wh_lo": {
+   "value": 90.0,
+   "unit": "Wh/kg",
+   "year": 2025,
+   "source": "Sinovoltaics",
+   "url": "https://sinovoltaics.com/energy-storage/storage/battery-cell-chemistry-in-bess-lfp-vs-nmc-which-is-better/",
+   "quote": "LFP batteries have a lower energy density (90-160 Wh/kg)",
+   "note": "Advanced LFP reaches about 205 Wh/kg (see lfp_wh_adv)"
+  },
+  "lfp_wh_hi": {
+   "value": 160.0,
+   "unit": "Wh/kg",
+   "year": 2025,
+   "source": "Sinovoltaics",
+   "url": "https://sinovoltaics.com/energy-storage/storage/battery-cell-chemistry-in-bess-lfp-vs-nmc-which-is-better/",
+   "quote": "LFP batteries have a lower energy density (90-160 Wh/kg)",
+   "note": ""
+  },
+  "lfp_wh_adv": {
+   "value": 205.0,
+   "unit": "Wh/kg",
+   "year": 2026,
+   "source": "pv magazine",
+   "url": "https://www.pv-magazine.com/2026/11/13/sodium-ion-batteries-close-gap-with-lithium-ion-as-utility-scale-storage-opportunities-grow/",
+   "quote": "approximately 205 Wh/kg for advanced lithium iron phosphate (LFP) batteries",
+   "note": ""
+  },
+  "na_wh": {
+   "value": 175.0,
+   "unit": "Wh/kg",
+   "year": 2026,
+   "source": "pv magazine",
+   "url": "https://www.pv-magazine.com/2026/11/13/sodium-ion-batteries-close-gap-with-lithium-ion-as-utility-scale-storage-opportunities-grow/",
+   "quote": "commercial cells reaching energy densities of 175 Wh/kg",
+   "note": "Commercial sodium-ion cell level"
+  },
+  "lfp_cheaper_nmc": {
+   "value": 40.0,
+   "unit": "%",
+   "year": 2025,
+   "source": "IEA Global EV Outlook 2026",
+   "url": "https://iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries",
+   "quote": "LFP battery packs were more than 40% cheaper on average",
+   "note": "Lower bound; part reflects lower energy-density requirements of stationary storage"
+  },
+  "lfp_share_storage": {
+   "value": 90.0,
+   "unit": "%",
+   "year": 2026,
+   "source": "IEA commentary",
+   "url": "https://iea.org/commentaries/global-battery-markets-are-growing-strongly-and-so-are-the-supply-risks",
+   "quote": "more than 90% of battery storage applications rely on LFP batteries",
+   "note": "Lower bound"
+  },
+  "china_cell_share": {
+   "value": 80.0,
+   "unit": "%",
+   "year": 2025,
+   "source": "IEA commentary",
+   "url": "https://www.iea.org/commentaries/global-battery-markets-are-growing-strongly-and-so-are-the-supply-risks?hl=es-US",
+   "quote": "manufacturing well over 80% of all batteries in 2025",
+   "note": "Lower bound; all lithium-ion batteries, not only storage"
+  },
+  "growth_5y": {
+   "value": 20.0,
+   "unit": "x",
+   "year": 2025,
+   "source": "IEA commentary",
+   "url": "https://www.iea.org/commentaries/global-battery-markets-are-growing-strongly-and-so-are-the-supply-risks?hl=es-US",
+   "quote": "more than 20-fold in storage capacity over the past five years",
+   "note": "Lower bound"
+  },
+  "utility_share": {
+   "value": 80.0,
+   "unit": "%",
+   "year": 2025,
+   "source": "IEA Global Energy Review 2026",
+   "url": "https://www.iea.org/reports/global-energy-review-2026/technology-battery-storage",
+   "quote": "Around 80% of new battery capacity in 2025 was utility",
+   "note": "Remainder is behind the meter"
+  },
+  "china_add_share": {
+   "value": 60.0,
+   "unit": "%",
+   "year": 2025,
+   "source": "IEA Global Energy Review 2026",
+   "url": "https://www.iea.org/reports/global-energy-review-2026/technology-battery-storage",
+   "quote": "accounting for around 60% of global additions",
+   "note": "Share of 2025 additions"
+  },
+  "additions_gw": {
+   "value": 108.0,
+   "unit": "GW",
+   "year": 2025,
+   "source": "IEA Global Energy Review 2026",
+   "url": "https://www.iea.org/reports/global-energy-review-2026/technology-battery-storage",
+   "quote": "108 GW of new battery storage capacity was deployed worldwide",
+   "note": "Batteries only"
+  },
+  "additions_bnef_gw": {
+   "value": 112.0,
+   "unit": "GW",
+   "year": 2025,
+   "source": "BloombergNEF via pv magazine",
+   "url": "https://www.pv-magazine.com/2026/05/11/bloombergnef-confirms-energy-storage-has-reached-the-100-gw-era/",
+   "quote": "confirming that 112 GW was installed in 2025",
+   "note": "BNEF counts differently from the IEA"
+  },
+  "us_additions_gw": {
+   "value": 18.9,
+   "unit": "GW",
+   "year": 2025,
+   "source": "ACP and Wood Mackenzie via GCN",
+   "url": "https://gcn.com/battery-installations-worldwide-crossed-108-gigawatts/20027/",
+   "quote": "record 18.9 gigawatts of battery energy storage system installations in 2025",
+   "note": ""
+  },
+  "cumulative_gw": {
+   "value": 250.0,
+   "unit": "GW",
+   "year": 2025,
+   "source": "Rystad Energy via pv magazine",
+   "url": "https://www.pv-magazine.com/2026/02/05/global-bess-capacity-tops-250-gw-overtaking-pumped-hydro-for-first-time/",
+   "quote": "global operational storage capacity surpassed 250 GW",
+   "note": "Lower bound"
+  },
+  "pack_2010": {
+   "value": 1474.0,
+   "unit": "US$/kWh",
+   "year": 2010,
+   "source": "BloombergNEF via Energy-Storage.news",
+   "url": "https://www.energy-storage.news/?p=91801",
+   "quote": "around US$1,474/kWh (adjusted to real 2025 dollars)",
+   "note": "Real 2025 dollars"
+  },
+  "pack_2025": {
+   "value": 108.0,
+   "unit": "US$/kWh",
+   "year": 2025,
+   "source": "BloombergNEF",
+   "url": "https://about.bnef.com/insights/clean-transport/lithium-ion-battery-pack-prices-fall-to-108-per-kilowatt-hour",
+   "quote": "dropped 8% since 2024 to a record low of $108 per kilowatt-hour",
+   "note": "All segments, 2025 dollars"
+  },
+  "pack_stationary": {
+   "value": 70.0,
+   "unit": "US$/kWh",
+   "year": 2025,
+   "source": "BloombergNEF",
+   "url": "https://about.bnef.com/insights/clean-energy/lithium-ion-battery-pack-prices-fall-to-108-per-kilowatt-hour-despite-rising-metal-prices-bloombergnef/",
+   "quote": "Battery pack prices for stationary storage dropped to $70/kWh in 2025",
+   "note": "Packs only, not installed systems"
+  },
+  "pack_lfp": {
+   "value": 81.0,
+   "unit": "US$/kWh",
+   "year": 2025,
+   "source": "BloombergNEF",
+   "url": "https://about.bnef.com/insights/clean-transport/lithium-ion-battery-pack-prices/",
+   "quote": "Average LFP battery pack prices across all segments came in at $81/kWh",
+   "note": ""
+  },
+  "ember_allin": {
+   "value": 125.0,
+   "unit": "US$/kWh",
+   "year": 2025,
+   "source": "Ember",
+   "url": "https://ember-energy.org/?p=17718",
+   "quote": "only $125/KWh as of October 2025",
+   "note": "Long-duration utility projects outside China and the US"
+  },
+  "ember_core": {
+   "value": 75.0,
+   "unit": "US$/kWh",
+   "year": 2025,
+   "source": "Ember",
+   "url": "https://ember-energy.org/app/uploads/2025/12/How-cheap-is-battery-storage.pdf",
+   "quote": "close to 90% of the $75/kWh core equipment cost",
+   "note": "Core equipment of four-hour or longer projects"
+  },
+  "lazard25_lo": {
+   "value": 115.0,
+   "unit": "US$/MWh",
+   "year": 2025,
+   "source": "Lazard LCOS v10 via Energy-Storage.news",
+   "url": "https://www.energy-storage.news/lazard-says-us-energy-storage-cost-reduction-in-2025/",
+   "quote": "a 4-hour duration 100MW project of between US$115 and US$254",
+   "note": "Unsubsidised, US, standalone, 100 MW"
+  },
+  "lazard25_hi": {
+   "value": 254.0,
+   "unit": "US$/MWh",
+   "year": 2025,
+   "source": "Lazard LCOS v10 via Energy-Storage.news",
+   "url": "https://www.energy-storage.news/lazard-says-us-energy-storage-cost-reduction-in-2025/",
+   "quote": "a 4-hour duration 100MW project of between US$115 and US$254",
+   "note": "Unsubsidised, US, standalone, 100 MW"
+  },
+  "lazard24_lo": {
+   "value": 170.0,
+   "unit": "US$/MWh",
+   "year": 2024,
+   "source": "Lazard LCOS v9 via Utility Dive",
+   "url": "https://utilitydive.com/news/higher-renewable-energy-costs-lazard-lcoe-storage-hydrogen/720177",
+   "quote": "$170/MWh to $296/MWh for 4-hour durations",
+   "note": "Unsubsidised, US, standalone"
+  },
+  "lazard24_hi": {
+   "value": 296.0,
+   "unit": "US$/MWh",
+   "year": 2024,
+   "source": "Lazard LCOS v9 via Utility Dive",
+   "url": "https://utilitydive.com/news/higher-renewable-energy-costs-lazard-lcoe-storage-hydrogen/720177",
+   "quote": "$170/MWh to $296/MWh for 4-hour durations",
+   "note": "Unsubsidised, US, standalone"
+  },
+  "lazard26_lo": {
+   "value": 210.0,
+   "unit": "US$/MWh",
+   "year": 2026,
+   "source": "Lazard LCOS v11 via Solar Power World",
+   "url": "https://www.solarpowerworldonline.com/2026/09/op-ed-energy-storage-is-cheap-to-build-expensive-to-run/",
+   "quote": "four-hour standalone system at $210 to $292/MWh",
+   "note": "Unsubsidised, US, 100 MW"
+  },
+  "lazard26_hi": {
+   "value": 292.0,
+   "unit": "US$/MWh",
+   "year": 2026,
+   "source": "Lazard LCOS v11 via Solar Power World",
+   "url": "https://www.solarpowerworldonline.com/2026/09/op-ed-energy-storage-is-cheap-to-build-expensive-to-run/",
+   "quote": "four-hour standalone system at $210 to $292/MWh",
+   "note": "Unsubsidised, US, 100 MW"
+  },
+  "nrel_capex_cons": {
+   "value": 18.0,
+   "unit": "%",
+   "year": 2024,
+   "source": "NREL ATB 2024",
+   "url": "https://atb.nlr.gov/electricity/2024/utility-scale_battery_storage",
+   "quote": "reductions of 18% (Conservative Scenario), 37% (Moderate Scenario), and 52% (Advanced Scenario)",
+   "note": "60 MW, 4 h; the end year is stated on the source page"
+  },
+  "nrel_capex_mod": {
+   "value": 37.0,
+   "unit": "%",
+   "year": 2024,
+   "source": "NREL ATB 2024",
+   "url": "https://atb.nlr.gov/electricity/2024/utility-scale_battery_storage",
+   "quote": "reductions of 18% (Conservative Scenario), 37% (Moderate Scenario), and 52% (Advanced Scenario)",
+   "note": ""
+  },
+  "nrel_capex_adv": {
+   "value": 52.0,
+   "unit": "%",
+   "year": 2024,
+   "source": "NREL ATB 2024",
+   "url": "https://atb.nlr.gov/electricity/2024/utility-scale_battery_storage",
+   "quote": "reductions of 18% (Conservative Scenario), 37% (Moderate Scenario), and 52% (Advanced Scenario)",
+   "note": ""
+  },
+  "epri_inc_2025": {
+   "value": 24.0,
+   "unit": "incidents",
+   "year": 2025,
+   "source": "EPRI via Mercom India",
+   "url": "https://mercomindia.com/global-battery-storage-failure-rate-dropped-98-between-2018-and-2025-report",
+   "quote": "In 2025, 24 incidents were recorded across 634 GWh",
+   "note": "Reported failure incidents worldwide"
+  },
+  "epri_gwh_2025": {
+   "value": 634.0,
+   "unit": "GWh",
+   "year": 2025,
+   "source": "EPRI via Mercom India",
+   "url": "https://mercomindia.com/global-battery-storage-failure-rate-dropped-98-between-2018-and-2025-report",
+   "quote": "In 2025, 24 incidents were recorded across 634 GWh",
+   "note": "Cumulative deployed capacity"
+  },
+  "epri_inc_2024": {
+   "value": 26.0,
+   "unit": "incidents",
+   "year": 2024,
+   "source": "EPRI via Mercom India",
+   "url": "https://mercomindia.com/global-battery-storage-failure-rate-dropped-98-between-2018-and-2025-report",
+   "quote": "compared with 26 incidents across 343 GWh in 2024",
+   "note": ""
+  },
+  "epri_gwh_2024": {
+   "value": 343.0,
+   "unit": "GWh",
+   "year": 2024,
+   "source": "EPRI via Mercom India",
+   "url": "https://mercomindia.com/global-battery-storage-failure-rate-dropped-98-between-2018-and-2025-report",
+   "quote": "compared with 26 incidents across 343 GWh in 2024",
+   "note": "Cumulative deployed capacity"
+  },
+  "epri_decline": {
+   "value": 98.0,
+   "unit": "%",
+   "year": 2025,
+   "source": "EPRI via pv magazine USA",
+   "url": "https://pv-magazine-usa.com/2026/10/14/battery-energy-storage-failures-are-down-98-since-2018-and-continue-to-decline/",
+   "quote": "declined 98% from 2018 to 2025",
+   "note": "Failures per deployed GWh, 2018 to 2025"
+  },
+  "epri_rate_2025": {
+   "value": 0.04,
+   "unit": "failures/GWh",
+   "year": 2025,
+   "source": "EPRI via pv magazine USA",
+   "url": "https://pv-magazine-usa.com/2026/10/14/battery-energy-storage-failures-are-down-98-since-2018-and-continue-to-decline/",
+   "quote": "the 2025 rate at 0.04 failures per GWh deployed",
+   "note": ""
+  },
+  "transformer_rate": {
+   "value": 0.1,
+   "unit": "% per year",
+   "year": 2025,
+   "source": "EPRI via Facilities Dive",
+   "url": "https://www.facilitiesdive.com/news/battery-system-failures-fell-98-in-7-years-but-older-systems-need-special/832966/",
+   "quote": "0.1% annual failure rate for oil-filled electrical transformers",
+   "note": "Comparison EPRI draws"
+  },
+  "na_cost": {
+   "value": 229.0,
+   "unit": "US$/kWh",
+   "year": 2026,
+   "source": "Wood Mackenzie via The Driven",
+   "url": "https://thedriven.io/2026/11/13/sodium-ion-batteries-gain-ground-with-more-than-70-gwh-in-supply-deals/",
+   "quote": "an average of US$229/kWh upfront, compared with US$200/kWh",
+   "note": "Sodium-ion system, upfront"
+  },
+  "lfp_sys_cost": {
+   "value": 200.0,
+   "unit": "US$/kWh",
+   "year": 2026,
+   "source": "Wood Mackenzie via The Driven",
+   "url": "https://thedriven.io/2026/11/13/sodium-ion-batteries-gain-ground-with-more-than-70-gwh-in-supply-deals/",
+   "quote": "an average of US$229/kWh upfront, compared with US$200/kWh",
+   "note": "LFP system, upfront"
+  },
+  "na_tco": {
+   "value": 21.0,
+   "unit": "%",
+   "year": 2026,
+   "source": "Wood Mackenzie via pv magazine",
+   "url": "https://www.pv-magazine.com/2026/11/06/sodium-ion-batteries-approach-cost-parity-with-lfp-with-70-gwh-covered-by-supply-agreements/",
+   "quote": "21% lower total cost of ownership over a 20-year project lifetime",
+   "note": "Wood Mackenzie estimate over 20 years"
+  },
+  "na_supply_gwh": {
+   "value": 70.0,
+   "unit": "GWh",
+   "year": 2026,
+   "source": "Wood Mackenzie via The Driven",
+   "url": "https://thedriven.io/2026/11/13/sodium-ion-batteries-gain-ground-with-more-than-70-gwh-in-supply-deals/",
+   "quote": "more than 70 GWh of supply agreements",
+   "note": "Lower bound"
+  },
+  "ldes_gwh": {
+   "value": 15.0,
+   "unit": "GWh",
+   "year": 2025,
+   "source": "Wood Mackenzie",
+   "url": "https://www.woodmac.com/ja/press-releases/ldes-2025-outlook/",
+   "quote": "installations exceeded 15 GWh in 2025",
+   "note": "Lower bound; all long-duration technologies"
+  },
+  "ldes_growth": {
+   "value": 49.0,
+   "unit": "%",
+   "year": 2025,
+   "source": "Wood Mackenzie",
+   "url": "https://www.woodmac.com/es/press-releases/ldes-2025-outlook/",
+   "quote": "a 49% year-on-year increase",
+   "note": "Year on year"
+  },
+  "ldes_share": {
+   "value": 6.0,
+   "unit": "%",
+   "year": 2025,
+   "source": "Wood Mackenzie",
+   "url": "https://www.woodmac.com/press-releases/ldes-2025-outlook/",
+   "quote": "only 6% of 2025 global energy storage installations",
+   "note": "Share of all storage installations"
+  },
+  "ldes_china": {
+   "value": 93.0,
+   "unit": "%",
+   "year": 2025,
+   "source": "Wood Mackenzie",
+   "url": "https://www.world-energy.org/article/55159.html",
+   "quote": "China accounted for 93% of the global cumulative deployments",
+   "note": "Cumulative long-duration deployments"
+  },
+  "vrfb_mwh": {
+   "value": 1000.0,
+   "unit": "MWh",
+   "year": 2026,
+   "source": "pv magazine",
+   "url": "https://www.pv-magazine.com/2026/01/07/china-connects-worlds-largest-vanadium-flow-battery-project/",
+   "quote": "total installed capacity of 200 MW/ 1,000 MWh",
+   "note": "Jimusar, Xinjiang, five-hour vanadium flow plant"
+  },
+  "vrfb_mw": {
+   "value": 200.0,
+   "unit": "MW",
+   "year": 2026,
+   "source": "pv magazine",
+   "url": "https://www.pv-magazine.com/2026/01/07/china-connects-worlds-largest-vanadium-flow-battery-project/",
+   "quote": "total installed capacity of 200 MW/ 1,000 MWh",
+   "note": "Jimusar, Xinjiang"
+  },
+  "il_tender_gw": {
+   "value": 1.5,
+   "unit": "GW",
+   "year": 2025,
+   "source": "Enerdata",
+   "url": "https://www.enerdata.net/publications/daily-energy-news/israel-awards-15-gw-energy-storage-across-11-projects-latest-tender.html",
+   "quote": "awarded contracts for 1.5 GW of high-voltage battery storage capacity across 11 projects",
+   "note": "Israel Electricity Authority tender, 2025"
+  },
+  "il_need_gwh": {
+   "value": 8.0,
+   "unit": "GWh",
+   "year": 2025,
+   "source": "Energy-Storage.news",
+   "url": "https://www.energy-storage.news/israeli-government-leads-800mw-3200mwh-bess-buildout-with-energy-storage-strategy-on-the-way",
+   "quote": "need around 2GW/8GWh of energy storage",
+   "note": "Regulator modelling of the need"
+  },
+  "il_need_gw": {
+   "value": 2.0,
+   "unit": "GW",
+   "year": 2025,
+   "source": "Energy-Storage.news",
+   "url": "https://www.energy-storage.news/israeli-government-leads-800mw-3200mwh-bess-buildout-with-energy-storage-strategy-on-the-way",
+   "quote": "need around 2GW/8GWh of energy storage",
+   "note": "Regulator modelling of the need"
+  },
+  "il_2020_pv_mw": {
+   "value": 777.0,
+   "unit": "MW",
+   "year": 2020,
+   "source": "Energy-Storage.news",
+   "url": "https://www.energy-storage.news/israel-adds-energy-storage-friendly-tariffs-to-maximise-renewable-energy-potential",
+   "quote": "777MW of PV with 3,072MWh of battery storage",
+   "note": "2020 solar-plus-storage tender"
+  },
+  "il_2020_mwh": {
+   "value": 3072.0,
+   "unit": "MWh",
+   "year": 2020,
+   "source": "Energy-Storage.news",
+   "url": "https://www.energy-storage.news/israel-adds-energy-storage-friendly-tariffs-to-maximise-renewable-energy-potential",
+   "quote": "777MW of PV with 3,072MWh of battery storage",
+   "note": "2020 solar-plus-storage tender"
+  },
+  "il_re_target": {
+   "value": 30.0,
+   "unit": "%",
+   "year": 2030,
+   "source": "IEA PVPS Israel country update",
+   "url": "https://iea-pvps.org/about-iea-pvps/members/israel/",
+   "quote": "national target of achieving 30% renewable electricity generation by 2030",
+   "note": ""
+  },
+  "nz_dur_now": {
+   "value": 2.5,
+   "unit": "hours",
+   "year": 2025,
+   "source": "Wood Mackenzie",
+   "url": "https://www.woodmac.com/press-releases/ldes-2025-outlook/",
+   "quote": "must increase from 2.5 hours to around 20 hours",
+   "note": "Global average storage duration today"
+  },
+  "nz_dur_target": {
+   "value": 20.0,
+   "unit": "hours",
+   "year": 2025,
+   "source": "Wood Mackenzie",
+   "url": "https://www.woodmac.com/press-releases/ldes-2025-outlook/",
+   "quote": "must increase from 2.5 hours to around 20 hours",
+   "note": "Under Wood Mackenzie's net-zero scenarios"
+  },
+  "il_enlight_lo": {
+   "value": 210.0,
+   "unit": "US$ million",
+   "year": 2025,
+   "source": "SMM via Metal.com",
+   "url": "https://www.metal.com/en/newscontent/103190707",
+   "quote": "between USD210 million and USD250 million",
+   "note": "Installed cost of Enlight's two awarded projects"
+  },
+  "il_enlight_hi": {
+   "value": 250.0,
+   "unit": "US$ million",
+   "year": 2025,
+   "source": "SMM via Metal.com",
+   "url": "https://www.metal.com/en/newscontent/103190707",
+   "quote": "between USD210 million and USD250 million",
+   "note": "Depends on final capacity"
+  },
+  "il_enlight_mw": {
+   "value": 300.0,
+   "unit": "MW",
+   "year": 2025,
+   "source": "SMM via Metal.com",
+   "url": "https://news.metal.com/newscontent/103190707/Enlight-secures-300-MW-of-energy-storage-in-Israeli-tender",
+   "quote": "two energy storage projects totalling 300 MW",
+   "note": "Enlight, first availability-rate tender"
+  }
+ },
+ "derived": {
+  "pack_drop": 92.67299864314789,
+  "stat_vs_all": 35.18518518518518,
+  "cycle_ratio": 1.5,
+  "na_premium": 14.500000000000002,
+  "ember_bos": 40.0,
+  "fail24": 0.07580174927113703,
+  "fail25": 0.03785488958990536,
+  "fail_drop": 50.06066488716332,
+  "lazard_lo_chg": 32.35294117647059,
+  "lazard26_lo_chg": 82.6086956521739,
+  "lazard26_hi_chg": 14.960629921259837,
+  "il_need_dur": 4.0,
+  "il_2020_dur": 3.9536679536679538,
+  "il_cover": 75.0,
+  "il_kw_lo": 700.0,
+  "il_kw_hi": 833.3333333333334,
+  "vrfb_dur": 5.0,
+  "na_wh_gap": 14.634146341463417,
+  "lcos_base": 93.10941062646073,
+  "lcos_store": 48.664966182016286,
+  "lcos_charge": 44.44444444444444,
+  "lcos_hi": 176.20014533270268,
+  "lcos_lazard_mid": 251.0,
+  "ldes_vs_nz": 8.0
+ },
+ "assumptions": [
+  {
+   "key": "wacc",
+   "label": "Discount rate (WACC)",
+   "value": 0.08,
+   "unit": "fraction",
+   "why": "Typical for contracted utility assets; varies widely by market"
+  },
+  {
+   "key": "life",
+   "label": "Project life",
+   "value": 20,
+   "unit": "years",
+   "why": "Common financing horizon; matches the Wood Mackenzie 20-year comparison"
+  },
+  {
+   "key": "cycles",
+   "label": "Full cycles per year",
+   "value": 365,
+   "unit": "per year",
+   "why": "One full cycle a day"
+  },
+  {
+   "key": "fade",
+   "label": "Capacity fade",
+   "value": 0.015,
+   "unit": "fraction per year",
+   "why": "Linear fade; average usable energy over life is 1 - fade x (life - 1) / 2"
+  },
+  {
+   "key": "fom",
+   "label": "Fixed O&M",
+   "value": 0.02,
+   "unit": "fraction of capex per year",
+   "why": "Includes augmentation and insurance in one allowance"
+  },
+  {
+   "key": "charge",
+   "label": "Charging electricity price",
+   "value": 40.0,
+   "unit": "US$/MWh",
+   "why": "Illustrative wholesale price"
+  }
+ ],
+ "sens": {
+  "wacc": [
+   0.06,
+   0.08,
+   0.1
+  ],
+  "rows": [
+   {
+    "capex": 100,
+    "cells": [
+     78.7,
+     83.4,
+     88.4
+    ]
+   },
+   {
+    "capex": 125,
+    "cells": [
+     87.3,
+     93.1,
+     99.3
+    ]
+   },
+   {
+    "capex": 200,
+    "cells": [
+     112.9,
+     122.3,
+     132.3
+    ]
+   },
+   {
+    "capex": 300,
+    "cells": [
+     147.2,
+     161.2,
+     176.2
+    ]
+   }
+  ]
+ },
+ "sections": [
+  {
+   "key": "abstract",
+   "head": "Abstract",
+   "paras": [
+    "Battery energy storage systems (BESS) have become the fastest-growing power technology: the IEA counts 108 GW of new battery capacity worldwide in 2025, about 80% of it at utility scale [1]. Lithium iron phosphate (LFP) chemistry now underpins more than 90% of storage applications [2], and the pack price for stationary storage has fallen to 70 US$/kWh [3]. This review sets out what the chemistries can and cannot do, what storage costs and why published costs disagree, how safe the technology has become, where it is deployed, and what the evidence implies for Israel.",
+    "Three findings frame the rest. First, cost: the pack price has fallen 92.7% since 2010 in real terms [4, 5], yet United States levelised costs published by Lazard rose in the latest edition [6, 7], because installed cost, tariffs and financing conditions also matter. Second, safety: the failure rate per deployed GWh fell 98% between 2018 and 2025 [8]. Third, concentration: China makes well over 80% of all batteries [9], so supply security is now the main strategic question.",
+    "Every number in this review is read from a cited page (a sentence copied from it is stored with each figure) or computed from those figures and the stated assumptions. Where sources disagree, the text says so."
+   ]
+  },
+  {
+   "key": "scope",
+   "head": "Scope and definitions",
+   "paras": [
+    "A BESS couples cells, a battery management system, power conversion and a plant controller. This review covers stationary systems from home batteries to grid projects. It concentrates on lithium-ion because that is where almost all deployment sits, and treats sodium-ion and flow batteries as the two alternatives with commercial traction. Pumped hydro, compressed air and thermal storage appear only where a source compares them with batteries.",
+    "<b>Units.</b> Power (GW) is how fast a system can charge or discharge; energy (GWh) is how much it stores; their ratio is the duration in hours. Installed cost is quoted per kWh of nameplate energy unless stated. Round-trip efficiency (RTE) is the energy delivered divided by the energy taken in, over a full cycle."
+   ]
+  },
+  {
+   "key": "chem",
+   "head": "Chemistries compared",
+   "paras": [
+    "<b>LFP versus NMC.</b> Nickel manganese cobalt (NMC) cells store more energy per kilogram, 150 to 250 Wh/kg against 90 to 160 Wh/kg for LFP [10], and advanced LFP cells reach about 205 Wh/kg [11]. For a stationary system, where the space is available, the lower density matters little; what matters is life, safety and price. LFP typically exceeds 6,000 cycles against 4,000 for NMC, a ratio of 1.5 [12], and the less expensive metals make LFP packs more than 40% cheaper on average [13]. Round-trip efficiency is comparable, about 90% to 95% [14]. The sources also report a lower thermal-runaway risk for LFP [12].",
+    "<b>Cycle life is rising.</b> Manufacturers of the newest large-format BESS cells claim at least 12,000 cycles [15]. These are manufacturer figures for new products, not field data; they should be read as design targets until fleets age.",
+    "<b>Sodium-ion.</b> Commercial sodium-ion cells have reached about 175 Wh/kg [11], which is 14.6% below advanced LFP, a gap that matters little for stationary use. The IEA notes that current lithium prices are not yet high enough for sodium-ion to undercut LFP in most applications, though it is already cost-effective in particularly cold climates [16]. Wood Mackenzie puts a sodium-ion system at 229 US$/kWh upfront against 200 US$/kWh for LFP, a premium of 14.5%, but a 21% lower cost of ownership over the project life [17, 18]. Supply agreements already exceed 70 GWh [17]. The two estimates are consistent only if sodium-ion's operating advantages are real in the field, which has yet to be shown at scale.",
+    "<b>Flow batteries.</b> Vanadium redox flow batteries decouple power from energy, which suits long duration. The largest plant, in Xinjiang, is rated 200 MW and 1,000 MWh, a duration of 5 hours [19]. Long-duration technologies as a whole were only 6% of 2025 storage installations, with 93% of cumulative deployment in China [20, 21]."
+   ]
+  },
+  {
+   "key": "cost",
+   "head": "Cost",
+   "paras": [
+    "<b>Pack price.</b> BloombergNEF reports an average pack price of 108 US$/kWh in 2025, against 1,474 US$/kWh in 2010 in 2025 dollars: a fall of 92.7% [4, 5]. Packs for stationary storage are cheaper still, 70 US$/kWh, 35.2% below the all-segment average [3], and LFP packs average 81 US$/kWh [22].",
+    "<b>Installed system cost.</b> The pack is a minority of the installed cost. Ember puts the all-in cost of long-duration utility projects outside China and the United States at 125 US$/kWh in 2025, of which core equipment is 75 US$/kWh [23, 24]. The remaining 40% is installation, grid connection, development and margin. This is why a cell price collapse does not pass through one-for-one.",
+    "<b>Levelised cost of storage in the United States.</b> Lazard's unsubsidised range for a utility-scale, four-hour standalone system was 170 to 296 US$/MWh in 2024 [25], 115 to 254 in 2025 [26] and 210 to 292 in 2026 [6]. The low end therefore fell 32.4% and then rose 82.6%; the high end rose 15% in the latest year. Lazard and trade press attribute the reversal to restrictions on Chinese cells, tariffs and financing conditions [7].",
+    "<b>Why published costs disagree.</b> Ember's 125 US$/kWh and a United States LCOS above 210 US$/MWh describe different markets, different financing and different definitions of what is counted (installed cost against levelised cost including charging energy). The illustrative model below shows how far the assumptions alone move the answer.",
+    "<b>Illustrative model.</b> The model annualises installed cost with a capital recovery factor, adds fixed O&amp;M, divides by the energy discharged over life after capacity fade, and adds the cost of charging energy divided by round-trip efficiency. All inputs are in the assumptions table and in the workbook, where the formulas are live. At the Ember installed cost, a discount rate of 8%, 20 years and one cycle a day, the model gives 93.1 US$/MWh, of which 44.4 is charging energy and 48.7 is the storage asset itself. At 300 US$/kWh and a discount rate of 10% the model gives 176 US$/MWh, below the Lazard range of 210 to 292: installed cost and the discount rate alone do not explain the United States figures. The model is a consistency check, not a forecast, and it ignores revenue."
+   ]
+  },
+  {
+   "key": "deploy",
+   "head": "Deployment",
+   "paras": [
+    "The IEA counts 108 GW of battery additions in 2025 [1]; BloombergNEF counts 112 GW [27], a difference that comes from what is included. Rystad reports more than 250 GW operating worldwide, overtaking pumped hydro [28]. China accounted for about 60% of additions [1], and the United States added 18.9 GW [29]. Storage capacity has grown more than 20-fold in five years [9].",
+    "Wood Mackenzie's net-zero scenarios need the average storage duration to rise from 2.5 to about 20 hours, a factor of 8 [20]. Lithium-ion has captured the economically critical four-to-eight hour market on cost, and long-duration alternatives lack demand and pricing mechanisms [30]. That gap between what decarbonisation requires and what the market pays for is the central open question for long-duration storage."
+   ]
+  },
+  {
+   "key": "safety",
+   "head": "Safety and reliability",
+   "paras": [
+    "EPRI's failure incident database records 24 incidents across 634 GWh of cumulative capacity in 2025, against 26 across 343 GWh in 2024 [31]. That is 0.08 failures per GWh in 2024 and 0.04 in 2025; the rate fell 50.06% in a year, matching EPRI's own figure for the period, and 98% since 2018 [8]. EPRI calls the 2025 rate of 0.04 per GWh comparable to the 0.1% annual failure rate of large oil-filled transformers [8, 32].",
+    "<b>Caveats.</b> The database relies on public reporting and may miss incidents; a per-GWh rate also falls mechanically as deployment grows. EPRI finds failure rates falling with system age and newer vintages [33], which supports a real improvement in design, standards and operation rather than an artefact of the denominator. Older systems still need specific attention."
+   ]
+  },
+  {
+   "key": "supply",
+   "head": "Supply chain and strategy",
+   "paras": [
+    "China makes well over 80% of all batteries [9], and more than 90% of storage systems depend on Chinese LFP cells [2]. The IEA lists this concentration among the supply risks that grow with battery use [2]. Trade measures work in the same direction as the cost: restrictions on Chinese cells are credited with the rise in United States levelised cost [7]. For an importer such as Israel the practical implication is to diversify cell and integrator suppliers and to treat sodium-ion and non-Chinese LFP as options, not forecasts."
+   ]
+  },
+  {
+   "key": "israel",
+   "head": "Relevance to Israel",
+   "paras": [
+    "The Electricity Authority has modelled a need for about 2 GW and 8 GWh of storage, a duration of 4 hours [34]. The 2020 solar-plus-storage tender combined 777 MW of PV with 3,072 MWh of storage, a duration of 4 hours [35], and the high-voltage standalone tender of 2025 awarded 1.5 GW, equal to 75% of the modelled power need [36]. This is a rough comparison, since the need and the tender come from different dates and bases.",
+    "<b>Why storage in Israel.</b> Limited grid connection capacity restricts solar output, and storage lets plants run harder and serve the evening peak [37]. With a target of 30% renewable electricity by 2030 [38], storage is the enabling investment rather than an add-on.",
+    "<b>Cost signal.</b> Enlight reported an installed cost of 210 to 250 million US dollars for 300 MW of awarded storage [39, 40], which is 700 to 833 US$ per kW. This is a power-basis figure; without the energy rating it cannot be converted to US$/kWh, and it should not be compared with the Ember figure. The Joule Intelligence Israel cost reports carry the energy-basis index for storage and for solar-plus-storage."
+   ]
+  },
+  {
+   "key": "limits",
+   "head": "Limits and open questions",
+   "paras": [
+    "<b>Evidence quality.</b> Cost figures come from consultancies and banks that define scope differently; cell life figures for new products are manufacturer claims; failure data are voluntary. The fact table marks lower bounds where a source says 'more than'.",
+    "<b>What the data cannot show.</b> Field degradation of the newest large cells, augmentation cost over a full project life, and the revenue side (price spreads, capacity payments) are outside the sourced set. A levelised cost is not a profit forecast.",
+    "<b>Policy dependence.</b> Tariffs, domestic-content rules and tax credits move the United States numbers more than technology does [7]."
+   ]
+  },
+  {
+   "key": "outlook",
+   "head": "Outlook",
+   "paras": [
+    "NREL's annual technology baseline projects capital cost reductions for a four-hour system of 18%, 37% and 52% in its conservative, moderate and advanced scenarios [41]; the end year is on the cited page. Wood Mackenzie expects the leading sodium-ion makers to reach cell-level cost parity with LFP by the end of 2026, with module and system parity only after 2030 [17]. Lithium-ion is expected to remain the backbone of stationary storage for the foreseeable future [14]."
+   ]
+  }
+ ],
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://www.iea.org/reports/global-energy-review-2026/technology-battery-storage",
+   "text": "IEA Global Energy Review 2026"
+  },
+  {
+   "n": 2,
+   "url": "https://iea.org/commentaries/global-battery-markets-are-growing-strongly-and-so-are-the-supply-risks",
+   "text": "IEA commentary"
+  },
+  {
+   "n": 3,
+   "url": "https://about.bnef.com/insights/clean-energy/lithium-ion-battery-pack-prices-fall-to-108-per-kilowatt-hour-despite-rising-metal-prices-bloombergnef/",
+   "text": "BloombergNEF"
+  },
+  {
+   "n": 4,
+   "url": "https://www.energy-storage.news/?p=91801",
+   "text": "BloombergNEF via Energy-Storage.news"
+  },
+  {
+   "n": 5,
+   "url": "https://about.bnef.com/insights/clean-transport/lithium-ion-battery-pack-prices-fall-to-108-per-kilowatt-hour",
+   "text": "BloombergNEF"
+  },
+  {
+   "n": 6,
+   "url": "https://www.solarpowerworldonline.com/2026/09/op-ed-energy-storage-is-cheap-to-build-expensive-to-run/",
+   "text": "Lazard LCOS v11 via Solar Power World"
+  },
+  {
+   "n": 7,
+   "url": "https://www.energy-storage.news/lazard-us-utility-scale-energy-storage-lcos-has-increased-since-restrictions-on-chinese-cells-came-into-force/",
+   "text": "Energy-Storage.news, Lazard on restrictions on Chinese cells"
+  },
+  {
+   "n": 8,
+   "url": "https://pv-magazine-usa.com/2026/10/14/battery-energy-storage-failures-are-down-98-since-2018-and-continue-to-decline/",
+   "text": "EPRI via pv magazine USA"
+  },
+  {
+   "n": 9,
+   "url": "https://www.iea.org/commentaries/global-battery-markets-are-growing-strongly-and-so-are-the-supply-risks?hl=es-US",
+   "text": "IEA commentary"
+  },
+  {
+   "n": 10,
+   "url": "https://sinovoltaics.com/energy-storage/storage/battery-cell-chemistry-in-bess-lfp-vs-nmc-which-is-better/",
+   "text": "Sinovoltaics"
+  },
+  {
+   "n": 11,
+   "url": "https://www.pv-magazine.com/2026/11/13/sodium-ion-batteries-close-gap-with-lithium-ion-as-utility-scale-storage-opportunities-grow/",
+   "text": "pv magazine"
+  },
+  {
+   "n": 12,
+   "url": "https://www.energy-storage.news/?p=98619",
+   "text": "Energy-Storage.news"
+  },
+  {
+   "n": 13,
+   "url": "https://iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries",
+   "text": "IEA Global EV Outlook 2026"
+  },
+  {
+   "n": 14,
+   "url": "https://pv-magazine-usa.com/2026/07/15/lithium-still-dominates-battery-storage-but-for-how-long/",
+   "text": "pv magazine USA"
+  },
+  {
+   "n": 15,
+   "url": "https://www.energy-storage.news/beyond-314ah-a-comparison-of-large-format-lfp-battery-cells-for-bess/",
+   "text": "Energy-Storage.news"
+  },
+  {
+   "n": 16,
+   "url": "https://www.iea.org/commentaries/sodium-ion-battery-momentum-grows-but-challenges-remain",
+   "text": "IEA, sodium-ion battery momentum grows, but challenges remain"
+  },
+  {
+   "n": 17,
+   "url": "https://thedriven.io/2026/11/13/sodium-ion-batteries-gain-ground-with-more-than-70-gwh-in-supply-deals/",
+   "text": "Wood Mackenzie via The Driven"
+  },
+  {
+   "n": 18,
+   "url": "https://www.pv-magazine.com/2026/11/06/sodium-ion-batteries-approach-cost-parity-with-lfp-with-70-gwh-covered-by-supply-agreements/",
+   "text": "Wood Mackenzie via pv magazine"
+  },
+  {
+   "n": 19,
+   "url": "https://www.pv-magazine.com/2026/01/07/china-connects-worlds-largest-vanadium-flow-battery-project/",
+   "text": "pv magazine"
+  },
+  {
+   "n": 20,
+   "url": "https://www.woodmac.com/press-releases/ldes-2025-outlook/",
+   "text": "Wood Mackenzie"
+  },
+  {
+   "n": 21,
+   "url": "https://www.world-energy.org/article/55159.html",
+   "text": "Wood Mackenzie"
+  },
+  {
+   "n": 22,
+   "url": "https://about.bnef.com/insights/clean-transport/lithium-ion-battery-pack-prices/",
+   "text": "BloombergNEF"
+  },
+  {
+   "n": 23,
+   "url": "https://ember-energy.org/?p=17718",
+   "text": "Ember"
+  },
+  {
+   "n": 24,
+   "url": "https://ember-energy.org/app/uploads/2025/12/How-cheap-is-battery-storage.pdf",
+   "text": "Ember"
+  },
+  {
+   "n": 25,
+   "url": "https://utilitydive.com/news/higher-renewable-energy-costs-lazard-lcoe-storage-hydrogen/720177",
+   "text": "Lazard LCOS v9 via Utility Dive"
+  },
+  {
+   "n": 26,
+   "url": "https://www.energy-storage.news/lazard-says-us-energy-storage-cost-reduction-in-2025/",
+   "text": "Lazard LCOS v10 via Energy-Storage.news"
+  },
+  {
+   "n": 27,
+   "url": "https://www.pv-magazine.com/2026/05/11/bloombergnef-confirms-energy-storage-has-reached-the-100-gw-era/",
+   "text": "BloombergNEF via pv magazine"
+  },
+  {
+   "n": 28,
+   "url": "https://www.pv-magazine.com/2026/02/05/global-bess-capacity-tops-250-gw-overtaking-pumped-hydro-for-first-time/",
+   "text": "Rystad Energy via pv magazine"
+  },
+  {
+   "n": 29,
+   "url": "https://gcn.com/battery-installations-worldwide-crossed-108-gigawatts/20027/",
+   "text": "ACP and Wood Mackenzie via GCN"
+  },
+  {
+   "n": 30,
+   "url": "https://www.woodmac.com/zh/press-releases/ldes-2025-outlook/",
+   "text": "Wood Mackenzie, long-duration storage outlook"
+  },
+  {
+   "n": 31,
+   "url": "https://mercomindia.com/global-battery-storage-failure-rate-dropped-98-between-2018-and-2025-report",
+   "text": "EPRI via Mercom India"
+  },
+  {
+   "n": 32,
+   "url": "https://www.facilitiesdive.com/news/battery-system-failures-fell-98-in-7-years-but-older-systems-need-special/832966/",
+   "text": "EPRI via Facilities Dive"
+  },
+  {
+   "n": 33,
+   "url": "https://www.energy-storage.news/global-bess-failure-rates-declined-99-between-2018-and-2025/",
+   "text": "Energy-Storage.news, EPRI failure rates"
+  },
+  {
+   "n": 34,
+   "url": "https://www.energy-storage.news/israeli-government-leads-800mw-3200mwh-bess-buildout-with-energy-storage-strategy-on-the-way",
+   "text": "Energy-Storage.news"
+  },
+  {
+   "n": 35,
+   "url": "https://www.energy-storage.news/israel-adds-energy-storage-friendly-tariffs-to-maximise-renewable-energy-potential",
+   "text": "Energy-Storage.news"
+  },
+  {
+   "n": 36,
+   "url": "https://www.enerdata.net/publications/daily-energy-news/israel-awards-15-gw-energy-storage-across-11-projects-latest-tender.html",
+   "text": "Enerdata"
+  },
+  {
+   "n": 37,
+   "url": "https://www.energy-storage.news/israel-could-arrive-at-8gwh-of-energy-storage-well-before-2030-goal",
+   "text": "Energy-Storage.news, Israel solar-plus-storage auction"
+  },
+  {
+   "n": 38,
+   "url": "https://iea-pvps.org/about-iea-pvps/members/israel/",
+   "text": "IEA PVPS Israel country update"
+  },
+  {
+   "n": 39,
+   "url": "https://www.metal.com/en/newscontent/103190707",
+   "text": "SMM via Metal.com"
+  },
+  {
+   "n": 40,
+   "url": "https://news.metal.com/newscontent/103190707/Enlight-secures-300-MW-of-energy-storage-in-Israeli-tender",
+   "text": "SMM via Metal.com"
+  },
+  {
+   "n": 41,
+   "url": "https://atb.nlr.gov/electricity/2024/utility-scale_battery_storage",
+   "text": "NREL ATB 2024"
+  }
+ ],
+ "counts": {
+  "facts": 64,
+  "sources": 38
+ }
+}

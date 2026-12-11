@@ -1,0 +1,9 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+22597,Cuamba Solar Power Plant,Solar PV,20.0,"MW, basis not stated",,,,,-14.799913,36.504454,osm
+22599,Mocuba Solar Power Station,Solar PV,40.0,"MW, basis not stated",,,,,-16.82381,37.039584,osm
+22608,Balama,Solar PV,11.25,"MW, basis not stated",,2023.0,,,-13.29923,38.667397,osm
+22609,Metoro Solar Power Station,Solar PV,41.0,"MW, basis not stated",,,,,-13.132551,39.88153,osm
+140463,Cahora Bassa,Hydro,2075.0,"MW, basis not stated",,1974.0,,,-15.5859,32.7047,gppd
+140464,Chicamba,Hydro,44.0,"MW, basis not stated",,1959.0,,,-19.1557,33.145,gppd
+140465,Corumana,Hydro,166.0,"MW, basis not stated",,1988.0,,,-25.2185,32.1342,gppd
+181476,Teja Services,Data center,,,,,,,-25.975504,32.425535,osm_dc

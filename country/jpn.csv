@@ -1,0 +1,788 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11536,Abira A,Solar PV,15.0,"MW, basis not stated",,,,,42.765426,141.802946,"gppd, osm"
+11537,Akasaka A,Solar PV,4.0,"MW, basis not stated",,,,,33.618571,130.730485,"gppd, osm"
+11538,Aoi Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,Softbank Shizuoka Aoi Solar Park,,35.0312,138.3627,gppd
+11539,CS群馬新巻太陽光発電所,Solar PV,19.1,"MW, basis not stated",,2017.0,,カナディアン・ソーラーO&Mジャパン株式会社,36.707647,138.929662,"gppd, osm"
+11540,Asakawa,Solar PV,18.8,"MW, basis not stated",,,,,37.06,140.41,gppd
+11541,Ashigara-Ōi,Solar PV,13.0,"MW, basis not stated",,,,,35.355,139.167,gppd
+11542,芦北町第二太陽光発電所,Solar PV,21.5,"MW, basis not stated",,,OCE Ashikita Mega Solar Corporation,,32.210266,130.476459,"gppd, osm"
+11543,Awaji Kifune Solar Power Plant,Solar PV,34.7,"MW, basis not stated",,,Awaji Kifune Solar Power Plant Corporation,,34.586571,134.976101,"gppd, osm"
+11544,Boyo Kushiro,Solar PV,1.4,"MW, basis not stated",,2014.0,Daiwa PI Partners Co Ltd,,42.9622,144.4266,gppd
+11545,Bungotakada A,Solar PV,4.0,"MW, basis not stated",,,,,33.5787,131.4735,gppd
+11546,Chitose,Solar PV,28.0,"MW, basis not stated",,,,,42.765791,141.621565,"gppd, osm"
+11547,Daibu A,Solar PV,5.0,"MW, basis not stated",,,,,33.581087,130.632422,"gppd, osm"
+11548,伊達ソーラーパーク,Solar PV,10.4,"MW, basis not stated",,,,Date Solar合資会社,42.478182,140.833973,"gppd, osm"
+11549,エコひょうご尼崎発電所,Solar PV,9.863,"MW, basis not stated",,2014.0,,公益財団法人 ひょうご環境創造協会,34.679747,135.380309,"gppd, osm"
+11550,Edosaki A,Solar PV,4.0,"MW, basis not stated",,,,,35.947983,140.340955,"gppd, osm"
+11551,Fujimi-machi Solar Power Plant,Solar PV,8.0,"MW, basis not stated",,,Fujimi Solar Energy,,35.895622,138.259422,"gppd, osm"
+11552,Fukagawa,Solar PV,20.2,"MW, basis not stated",,,,,31.702648,130.987415,"gppd, osm"
+11553,Fukakusa,Solar PV,9.9,"MW, basis not stated",,,,,34.949903,135.795984,"gppd, osm"
+11554,Fukuchi A,Solar PV,5.0,"MW, basis not stated",,,,,33.687386,130.764618,"gppd, osm"
+11555,Fukuroda Solar Power Plant,Solar PV,31.0,"MW, basis not stated",,,Gestamp Asetym Solar Japan,,36.810719,140.435836,"gppd, osm"
+11556,Fukushima NSP,Solar PV,14.6,"MW, basis not stated",,,,,37.17828,140.394262,"gppd, osm"
+11557,SGET富山メガソーラー発電所,Solar PV,7.7,"MW, basis not stated",,,SGET Toyama Mega Solar Power Plant,,36.567309,137.23869,"gppd, osm"
+11558,Funayaotsu,Solar PV,14.0,"MW, basis not stated",,,,,33.942941,133.214735,"gppd, osm"
+11559,Furukawa,Solar PV,40.3,"MW, basis not stated",,,,,38.670899,140.793699,"gppd, osm"
+11560,Fushimi,Solar PV,23.0,"MW, basis not stated",,,,,34.957,135.854,gppd
+11561,グリーンパワー富津太陽光発電所,Solar PV,42.21,"MW, basis not stated",,2016.0,,株式会社グリーンパワーインベストメント,35.244808,139.894607,"gppd, osm"
+11562,富津ソーラー,Solar PV,40.4,"MW, basis not stated",,2014.0,GE Energy Financial Services,株式会社富津ソーラー,35.236735,139.896105,"gppd, osm"
+11563,Goto,Solar PV,5.5,"MW, basis not stated",,,,,32.688891,128.856648,"gppd, osm"
+11564,Gunma Farmdo,Solar PV,13.0,"MW, basis not stated",,,,,36.383229,138.966409,"gppd, osm"
+11565,三井不動産八戸太陽光発電所,Solar PV,8.0,"MW, basis not stated",,,Hachinohe Solar Power Plant,,40.551127,141.42919,"gppd, osm"
+11566,東北電力 八戸太陽光発電所,Solar PV,1.5,"MW, basis not stated",,,Hachinohe Solar Power Station,東北電力株式会社,40.535289,141.511817,"gppd, osm"
+11567,Hagi,Solar PV,21.1,"MW, basis not stated",,,,,34.455,131.445,gppd
+11568,Hagio A,Solar PV,6.0,"MW, basis not stated",,,,,32.649913,130.72166,"gppd, osm"
+11569,Hamada,Solar PV,41.3,"MW, basis not stated",,,,,34.862277,132.048658,"gppd, osm"
+11570,Hanaizumi,Solar PV,10.9,"MW, basis not stated",,,,,38.859529,141.187426,"gppd, osm"
+11571,Hanamizuki,Solar PV,17.0,"MW, basis not stated",,,,,36.999,136.847,gppd
+11572,Hibiki - Eneseed Solar Power Plant,Solar PV,20.5,"MW, basis not stated",,,Eneseed Hibiki Co Ltd,,33.9215,130.7774,gppd
+11573,Hibiki Takataya,Solar PV,42.9,"MW, basis not stated",,,,,33.921,130.771,gppd
+11574,Higashiyama,Solar PV,10.0,"MW, basis not stated",,,,,33.337609,130.382586,"gppd, osm"
+11575,Higashiyama Solar Power Plant,Solar PV,1.8,"MW, basis not stated",,,Renewable Japan Co Ltd,,39.0071,141.2705,gppd
+11576,大阪ひかりの森,Solar PV,10.0,"MW, basis not stated",,2013.0,Sumito Corporation,大阪ひかりの森プロジェクト,34.655441,135.380652,"gppd, osm"
+11577,Himeji II,Solar PV,9.9,"MW, basis not stated",,,,,34.772815,134.762936,"gppd, osm"
+11578,Himeji Solar Power Plant,Solar PV,10.0,"MW, basis not stated",,,Idemitsu Green Power Co Ltd,,34.778743,134.695386,"gppd, osm"
+11579,九州おひさま発電,Solar PV,29.0,"MW, basis not stated",,,,,31.718927,130.40591,"gppd, osm"
+11580,Hiraizumi,Solar PV,13.0,"MW, basis not stated",,,,,38.967,141.103,gppd
+11581,Hirono,Solar PV,27.0,"MW, basis not stated",,,,,40.309,141.741,gppd
+11582,Hiyoshibaru,Solar PV,44.8,"MW, basis not stated",,,,,33.24659,131.759001,"gppd, osm"
+11583,Hofu,Solar PV,12.0,"MW, basis not stated",,,,,34.032474,131.584223,"gppd, osm"
+11584,Hokuto C,Solar PV,5.9,"MW, basis not stated",,,,,35.896862,138.479532,"gppd, osm"
+11585,Honda,Solar PV,15.0,"MW, basis not stated",,,,,36.756,140.014,gppd
+11586,Hosoe,Solar PV,96.2,"MW, basis not stated",,,,,31.902,131.339,gppd
+11587,Ichinoseki GPC,Solar PV,22.0,"MW, basis not stated",,,,,38.87644,141.148522,"gppd, osm"
+11588,Ichinoseki GPSC,Solar PV,20.8,"MW, basis not stated",,,,,38.9361,141.3619,gppd
+11589,Iidaka Solar Power Plant,Solar PV,1.9,"MW, basis not stated",,,Renewable Japan Co Ltd,,34.4436,136.355,gppd
+11590,Iitate,Solar PV,23.4,"MW, basis not stated",,,,,37.68213,140.717962,"gppd, osm"
+11591,Ikawa - Juwi Solar Power Plant,Solar PV,1.5,"MW, basis not stated",,,Juwi Shizen Energy Inc,,39.8866,140.1272,gppd
+11592,Ikushima - Kyocera Solar Power Plant,Solar PV,2.4,"MW, basis not stated",,,Kyocera TCL Solar LLC,,34.3644,133.9672,gppd
+11593,Imizu - Orix Solar Power Plant,Solar PV,2.5,"MW, basis not stated",,,Orix Corporation,,36.7509,137.1264,gppd
+11594,Inami,Solar PV,9.8,"MW, basis not stated",,,,,34.728932,134.905436,"gppd, osm"
+11595,Inashiki Sakura,Solar PV,17.1,"MW, basis not stated",,,,,35.980131,140.316284,"gppd, osm"
+11596,Isatsu,Solar PV,6.1,"MW, basis not stated",,,,,35.912904,140.2998,"gppd, osm"
+11597,Ise Futami Solar Power Plant,Solar PV,7.7,"MW, basis not stated",,,Ise Futami Mega Solar Hikari no Machi,,34.4941,136.7636,gppd
+11598,Ishinomaki,Solar PV,14.0,"MW, basis not stated",,,,,38.455486,141.375941,"gppd, osm"
+11599,Itano Solar Power Plant,Solar PV,2.8,"MW, basis not stated",,,Softbank Tokushima Rinku Solar Park,,34.1365,134.6201,gppd
+11600,いわきゴルフクラブ,Solar PV,22.6,"MW, basis not stated",,,,,36.986951,140.817445,"gppd, osm"
+11601,Iwanuma - Marubeni Solar Power Plant,Solar PV,28.3,"MW, basis not stated",,,Iwanuma Rinku Mega Solar Corporation,,38.1205,140.922,gppd
+11602,岩見沢太陽光発電所,Solar PV,9.0,"MW, basis not stated",,2016.0,Daiwa PI Partners Co Ltd,合同会社北海道再エネ推進プラットフォーム,43.169998,141.700688,"gppd, osm"
+11603,Izumi Solar Power Plant,Solar PV,2.6,"MW, basis not stated",,,Ichigo ECO Energy Co Ltd,,35.422,133.4311,gppd
+11604,Izumiotsu Solar Power Plant,Solar PV,19.6,"MW, basis not stated",,,SoftBank Izumiotsu Solar Park,,34.5179,135.373048,"gppd, osm"
+11605,Izunokuni,Solar PV,11.3,"MW, basis not stated",,,,,35.05833,138.917992,"gppd, osm"
+11606,Izunokuni Solar Power Plant,Solar PV,2.2,"MW, basis not stated",,,Renewable Japan Co Ltd,,35.0356,138.932,gppd
+11607,Jingūji B,Solar PV,4.5,"MW, basis not stated",,,,,35.966436,140.365329,"gppd, osm"
+11608,Jitōgata A,Solar PV,14.0,"MW, basis not stated",,,,,34.631428,138.177044,"gppd, osm"
+11609,Jitōgata B,Solar PV,6.5,"MW, basis not stated",,,,,34.621466,138.190497,"gppd, osm"
+11610,Joetsu Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,Inpex Mega Solar Joetsu,,37.212231,138.312356,"gppd, osm"
+11611,Kagoshima Nanatsujima Mega-Solar Power Plant,Solar PV,70.0,"MW, basis not stated",,,Kagoshima Mega Solar Power Corporation,,31.466865,130.525847,"gppd, osm"
+11612,Kai-shi A,Solar PV,4.3,"MW, basis not stated",,,,,35.707319,138.493121,"gppd, osm"
+11613,Kamatsuchi Mitsukurichō A,Solar PV,20.0,"MW, basis not stated",,,,,35.185,137.225,gppd
+11614,Kamenoko,Solar PV,32.6,"MW, basis not stated",,,,,32.013,131.375,gppd
+11615,Kameyama Solar Power Plant,Solar PV,5.0,"MW, basis not stated",,,Sharp Corporation,,34.8709,136.4078,gppd
+11616,Kamikawai Solar Power Plant,Solar PV,13.5,"MW, basis not stated",,,Nasukarasuyama Kamikawai Solar Corporation,,36.716366,140.074153,"gppd, osm"
+11617,Kamogawa Solar Power Plant,Solar PV,31.2,"MW, basis not stated",,,Kamogawa Mirai Solar,,35.1504,140.2056,gppd
+11618,Kanagi,Solar PV,10.0,"MW, basis not stated",,,,,34.877817,132.207055,"gppd, osm"
+11619,Kansai KIX,Solar PV,11.6,"MW, basis not stated",,,,,34.42919,135.214068,"gppd, osm"
+11620,勝浦串浜太陽光発電所,Solar PV,22.0,"MW, basis not stated",,,,,35.164741,140.293541,"gppd, osm"
+11621,SUGIMOTO―YAMAGATA発電所,Solar PV,25.0,"MW, basis not stated",,,,,37.909083,140.001083,"gppd, osm"
+11622,Kawasaki,Solar PV,19.8,"MW, basis not stated",,,,,33.575334,130.835066,"gppd, osm"
+11623,Kawasaki A,Solar PV,5.0,"MW, basis not stated",,,,,33.617977,130.810798,"gppd, osm"
+11624,タマホーム有明　メガソーラー発電所,Solar PV,16.7,"MW, basis not stated",,,,,33.048048,130.424487,"gppd, osm"
+11625,Kikugawa A,Solar PV,4.5,"MW, basis not stated",,,,,34.749565,138.074314,"gppd, osm"
+11626,Kikugawa B,Solar PV,7.6,"MW, basis not stated",,,,,34.663772,138.101206,"gppd, osm"
+11627,Kikugawa Horinouchiya Solar Power Plant,Solar PV,7.5,"MW, basis not stated",,,Kikugawa Horinouchiya Solar Inc,,34.669021,138.091597,"gppd, osm"
+11628,Kikugawa Ishiyama Solar Power Plant,Solar PV,9.4,"MW, basis not stated",,,Kikugawa Ishiyama Solar Inc,,34.669629,138.09953,"gppd, osm"
+11629,Kinugawa Solar Power Plant,Solar PV,1.2,"MW, basis not stated",,,Solaer,,36.8174,139.7187,gppd
+11630,Kirishima,Solar PV,41.3,"MW, basis not stated",,,,,31.652,130.844,gppd
+11631,メガソーラーパーク霧島隼人発電所,Solar PV,16.7,"MW, basis not stated",,2017.0,,×-Elio10合同会社,31.741789,130.701145,"gppd, osm"
+11632,Kirishima B,Solar PV,4.0,"MW, basis not stated",,,,,31.856618,130.860499,"gppd, osm"
+11633,Kirishima C,Solar PV,22.6,"MW, basis not stated",,,,,31.889617,130.808004,"gppd, osm"
+11634,Kirishima D,Solar PV,5.0,"MW, basis not stated",,,,,31.752669,130.8474,"gppd, osm"
+11635,やまとソーラープラント牧之原,Solar PV,15.5,"MW, basis not stated",,,,,31.691475,130.824411,"gppd, osm"
+11636,Kisozaki Solar Power Plant,Solar PV,49.0,"MW, basis not stated",,,Kisozaki MegaSolar Corporation,,35.040558,136.754481,"gppd, osm"
+11637,Kitaawaji,Solar PV,10.5,"MW, basis not stated",,,,,34.546706,134.940148,"gppd, osm"
+11638,Kitakyushu - FirstSolar Solar Power Plant,Solar PV,1.3,"MW, basis not stated",,,Kitakyushu Solar Power Plant,,33.8862,130.7401,gppd
+11639,Kitakyushu 13 Solar Power Plant,Solar PV,13.0,"MW, basis not stated",,,Kitakyushu 13 Solar Power Station,,33.9263,130.8094,gppd
+11640,Kitsuki Solar Power Plant,Solar PV,24.4,"MW, basis not stated",,,Hanwha Solar Power Kitsuki,,33.4305,131.5514,gppd
+11641,Kizuna Solar Power Plant,Solar PV,3.6,"MW, basis not stated",,,Mitsui & Co Ltd,,38.364,141.1541,gppd
+11642,Kokonoe Solar Power Plant,Solar PV,25.4,"MW, basis not stated",,,G.K. Kokonoe Solar SPC,,33.2263,131.247,gppd
+11643,Komatsu,Solar PV,13.2,"MW, basis not stated",,,,,36.385,136.389,gppd
+11644,Komatsushima - Nippon Paper 1 Solar Power Plant,Solar PV,21.0,"MW, basis not stated",,,Nippon Paper Mega Solar Komatsushima LLC,,33.9887,134.6144,gppd
+11645,Komatsushima - Nippon Paper 2 Solar Power Plant,Solar PV,21.0,"MW, basis not stated",,,Nippon Paper Mega Solar Komatsushima LLC,,33.9845,134.618,gppd
+11647,Komatsushima - Softbank Solar Power Plant,Solar PV,2.8,"MW, basis not stated",,,Softbank Tokushima Komatsushima Solar Park,,33.9878,134.6176,gppd
+11648,Komekurayama Solar Power Plant,Solar PV,10.0,"MW, basis not stated",,2012.0,Tokyo Electric Power Co Inc (TEPCO),,35.582221,138.572667,"gppd, osm"
+11649,Koriyama - Kyocera Solar Power Plant,Solar PV,1.5,"MW, basis not stated",,,Kyocera Chemical Corporation,,37.4482,140.3005,gppd
+11650,Koshimizu Solar Power Plant,Solar PV,9.0,"MW, basis not stated",,,Mirai Power Corporation,,43.868282,144.481558,"gppd, osm"
+11651,Koumi Kogen,Solar PV,10.2,"MW, basis not stated",,,,,36.077,138.423,gppd
+11652,Koyagi Solar Power Plant,Solar PV,2.6,"MW, basis not stated",,,Softbank Nagasaki Koyagi Solar Park,,32.681451,129.802671,"gppd, osm"
+11653,ソフトバンク熊本荒尾ソーラーパーク,Solar PV,22.4,"MW, basis not stated",,,Kumamoto Arao Solar Park,,32.998388,130.42248,"gppd, osm"
+11654,Kumenan,Solar PV,32.0,"MW, basis not stated",,,,,34.941,133.975,gppd
+11655,Kunitomi SF,Solar PV,8.0,"MW, basis not stated",,,,,31.9818,131.2976,gppd
+11656,Kurisu Solar Power Plant,Solar PV,3.5,"MW, basis not stated",,,Juwi Shizen Energy Inc,,34.3694,132.1341,gppd
+11657,Kushira Solar Power Plant,Solar PV,7.8,"MW, basis not stated",,,K Clean Energy,,31.372037,130.958388,"gppd, osm"
+11658,Kushiro - Hoshigaura Solar Power Plant,Solar PV,1.5,"MW, basis not stated",,,Kushiro Hoshigaura Solar Park,,43.0066,144.3175,gppd
+11659,SGET釧路鶴野メガソーラー発電所,Solar PV,21.7,"MW, basis not stated",,2015.0,Kushiro Tsuruno Mega Solar Project,,43.022765,144.29853,"gppd, osm"
+11660,Kyoto - Softbank Solar Power Plant,Solar PV,4.2,"MW, basis not stated",,,Softbank Kyoto Solar Park,,34.921037,135.716583,"gppd, osm"
+11661,枕崎市枕崎空港跡地第一発電所・第二発電所,Solar PV,8.218,"MW, basis not stated",,2014.0,K Clean Energy,Kクリーンエナジー株式会社,31.267256,130.3564,"gppd, osm"
+11662,Mashiki,Solar PV,40.0,"MW, basis not stated",,,,,32.799539,130.866783,"gppd, osm"
+11663,Masuura Kushiro,Solar PV,2.1,"MW, basis not stated",,2014.0,Daiwa PI Partners Co Ltd,,42.9559,144.4354,gppd
+11664,Matogata B,Solar PV,15.0,"MW, basis not stated",,,,,34.77117,134.747292,"gppd, osm"
+11665,Matsukawa Solar Power Plant,Solar PV,1.1,"MW, basis not stated",,,Renewable Japan Co Ltd,,38.9439,141.2542,gppd
+11666,Matsusaki A,Solar PV,9.0,"MW, basis not stated",,,,,33.571876,131.411038,"gppd, osm"
+11667,Meishihama Solar Power Plant,Solar PV,1.7,"MW, basis not stated",,,K Clean Energy,,32.9105,130.4656,gppd
+11668,Meiwa,Solar PV,5.0,"MW, basis not stated",,,,,34.567274,136.654972,"gppd, osm"
+11669,Meshima,Solar PV,6.0,"MW, basis not stated",,,,,32.288697,130.473239,"gppd, osm"
+11670,Midorigahama A,Solar PV,9.0,"MW, basis not stated",,,,,34.695,137.253,gppd
+11671,オリックス白老町メガソーラー発電所,Solar PV,18.85,"MW, basis not stated",,2015.0,,ORソーラー・スリー合同会社,42.562845,141.335333,"gppd, osm"
+11672,Mihama Solar Power Plant,Solar PV,13.0,"MW, basis not stated",,,Mirai Power Corporation,,34.76132,136.924678,"gppd, osm"
+11673,Miho A,Solar PV,4.5,"MW, basis not stated",,,,,36.009332,140.344114,"gppd, osm"
+11674,Mimasaka Musashi,Solar PV,42.0,"MW, basis not stated",,,,,35.0779,134.2653,gppd
+11675,Minabe Solar Power Plant,Solar PV,1.1,"MW, basis not stated",,,Juwi Shizen Energy Inc,,33.8324,135.348,gppd
+11676,Minami Alps Solar Power Plant,Solar PV,2.7,"MW, basis not stated",,,K Clean Energy,,35.6654,138.4526,gppd
+11677,Minamio A,Solar PV,6.0,"MW, basis not stated",,,,,33.616141,130.692652,"gppd, osm"
+11678,Minamisoma,Solar PV,59.9,"MW, basis not stated",,,,,37.694,141.004,gppd
+11679,Minamisoma 2,Solar PV,32.3,"MW, basis not stated",,,,,37.63534,141.018022,"gppd, osm"
+11680,Misaki Solar Power Plant,Solar PV,10.0,"MW, basis not stated",,,Eurus Misaki Solar Park,,34.293235,135.129392,"gppd, osm"
+11681,Misawa,Solar PV,9.5,"MW, basis not stated",,,,,40.77053,141.362554,"gppd, osm"
+11682,Misawa A,Solar PV,10.0,"MW, basis not stated",,,,,40.750603,141.397138,"gppd, osm"
+11683,Mito Equis,Solar PV,36.0,"MW, basis not stated",,,,,36.403,140.353,gppd
+11684,Mito Haru,Solar PV,9.3,"MW, basis not stated",,,,,36.336697,140.397061,"gppd, osm"
+11685,Mito Solar Power Plant,Solar PV,39.2,"MW, basis not stated",,,Mito Newtown Mega Solar Park JV,,36.459299,140.387411,"gppd, osm"
+11686,Mitoyo Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,K Clean Energy,,34.1616,133.7667,gppd
+11687,Kyushu Solar Farm 7 Miyama Power Station,Solar PV,22.3,"MW, basis not stated",,,Kyushu Solar Farm 7 Miyama Joint Power Station,,33.079984,130.415556,"gppd, osm"
+11688,太陽光発電所,Solar PV,25.0,"MW, basis not stated",,,,,34.290578,135.084385,"gppd, osm"
+11689,Miyanourachō A,Solar PV,5.0,"MW, basis not stated",,,,,31.68288,130.593553,"gppd, osm"
+11690,Mukawa,Solar PV,19.0,"MW, basis not stated",,,,,42.634373,141.946893,"gppd, osm"
+11691,Mukawa A,Solar PV,25.0,"MW, basis not stated",,,,,42.629406,141.96004,"gppd, osm"
+11692,Muroran Hatchodaira Solar Power Plant,Solar PV,1.2,"MW, basis not stated",,,Ichigo ECO Energy Co Ltd,,42.3721,141.0188,gppd
+11693,Nagasaki NGS,Solar PV,29.0,"MW, basis not stated",,,,,32.914,129.912,gppd
+11694,Nago Futami Solar Power Plant,Solar PV,8.4,"MW, basis not stated",,,Ichigo ECO Energy Co Ltd,,26.544672,128.030138,"gppd, osm"
+11695,Nakakuma Solar Power Plant,Solar PV,2.5,"MW, basis not stated",,,K Clean Energy,,32.1957,130.878,gppd
+11696,Nakanishi A,Solar PV,20.0,"MW, basis not stated",,,,,34.72341,138.171821,"gppd, osm"
+11697,Nanao,Solar PV,27.0,"MW, basis not stated",,,,,37.064338,136.958846,"gppd, osm"
+11698,Nasu,Solar PV,17.0,"MW, basis not stated",,,,,36.849885,140.142663,"gppd, osm"
+11699,Nasuogawa,Solar PV,15.0,"MW, basis not stated",,,,,36.758,140.091,gppd
+11700,ソフトバンク那須塩原ソーラーパーク,Solar PV,13.9,"MW, basis not stated",,2016.0,SB Energy Corporation,SBエナジー株式会社,36.938627,139.941414,"gppd, osm"
+11701,Nasushiobara A,Solar PV,12.0,"MW, basis not stated",,,,,36.932287,139.912798,"gppd, osm"
+11702,Nasushiobara B,Solar PV,8.0,"MW, basis not stated",,,,,36.932719,140.077859,"gppd, osm"
+11703,Nasushiobara C,Solar PV,6.0,"MW, basis not stated",,,,,36.951021,139.95842,"gppd, osm"
+11704,那須塩原ソーラー,Solar PV,26.2,"MW, basis not stated",,2015.0,,合同会社那須塩原ソーラー,36.937362,139.955553,"gppd, osm"
+11705,Nihonmatsu,Solar PV,29.5,"MW, basis not stated",,,,,37.531,140.536,gppd
+11706,新潟第二メガソーラー発電所,Solar PV,7.0,"MW, basis not stated",,,,,37.947271,139.087893,"gppd, osm"
+11707,Nishiki - Sojitz Solar Power Plant,Solar PV,13.0,"MW, basis not stated",,,Mirai Power Corporation,,32.229595,130.818348,"gppd, osm"
+11708,Nogata,Solar PV,10.5,"MW, basis not stated",,,,,33.719298,130.727818,"gppd, osm"
+11709,Noheji,Solar PV,13.7,"MW, basis not stated",,,,,40.846717,141.085773,"gppd, osm"
+11710,北新潟太陽光発電所,Solar PV,7.6,"MW, basis not stated",,,,,37.952631,139.190307,"gppd, osm"
+11711,Obatake A,Solar PV,4.0,"MW, basis not stated",,,,,36.135489,140.170264,"gppd, osm"
+11712,Obuchi-Okinosu,Solar PV,17.9,"MW, basis not stated",,,,,34.681515,138.008524,"gppd, osm"
+11713,Ofunato Solar Power Plant,Solar PV,19.8,"MW, basis not stated",,2015.0,Daiwa PI Partners Co Ltd,,39.169365,141.718298,"gppd, osm"
+11714,CSDソーラー扇島太陽光発電所,Solar PV,7.571,"MW, basis not stated",,2015.0,,CSDソーラー合同会社,35.481743,139.708126,"gppd, osm"
+11715,扇島太陽光発電所,Solar PV,13.0,"MW, basis not stated",,2011.0,Tokyo Electric Power Co Inc (TEPCO),東京電力リニューアブルパワー,35.488746,139.727277,"gppd, osm"
+11716,Oita - Hoso Solar Power Plant,Solar PV,11.0,"MW, basis not stated",,,Mega Solar Oita Hoso Power Plant,,33.232251,131.775797,"gppd, osm"
+11717,Oita - JGC Solar Power Plant,Solar PV,26.5,"MW, basis not stated",,,JGC Mirai Solar Co Ltd,,33.2558,131.7275,gppd
+11718,Oita - Marubeni Solar Power Plant,Solar PV,82.0,"MW, basis not stated",,,Oita Solar Power Corporation,,33.259285,131.722151,"gppd, osm"
+11719,Oita - Mitsui Fudosan Solar Power Plant,Solar PV,21.0,"MW, basis not stated",,,Mitsui Engineering & Shipbuilding/Mitsui Fudosan Oita Solar Power Plant,,33.2503,131.7604,gppd
+11720,Okayama Itochu,Solar PV,37.0,"MW, basis not stated",,,,,34.7299,133.8508,gppd
+11721,Omuta Miikekou Solar Power Plant,Solar PV,20.0,"MW, basis not stated",,,SoftBank Omuta Miikekou Solar Park,,33.003526,130.399463,"gppd, osm"
+11722,小名浜ソーラー発電所,Solar PV,12.0,"MW, basis not stated",,,Onahama Solar LLC,,36.943563,140.892588,"gppd, osm"
+11723,Onahama 2 Solar Power Plant,Solar PV,6.0,"MW, basis not stated",,,Onahama Izumi Solar LLC,,36.932384,140.855105,"gppd, osm"
+11724,Onbetsu Solar Power Plant,Solar PV,20.0,"MW, basis not stated",,,Eco Power JP Co Ltd,,42.907881,143.968178,"gppd, osm"
+11725,Onoda 4,Solar PV,4.0,"MW, basis not stated",,,,,33.943903,131.192665,"gppd, osm"
+11726,Osakikamijima Solar Power Plant,Solar PV,13.7,"MW, basis not stated",,,Setouchi Natural Power Limited,,34.239511,132.849685,"gppd, osm"
+11727,Oshu,Solar PV,15.0,"MW, basis not stated",,,,,39.052345,141.073134,"gppd, osm"
+11728,大田原寒井第一太陽光発電所,Solar PV,14.0,"MW, basis not stated",,,,,36.906964,140.107015,"gppd, osm"
+11729,Otawara B,Solar PV,5.0,"MW, basis not stated",,,,,36.919218,140.100215,"gppd, osm"
+11730,Oto A,Solar PV,6.0,"MW, basis not stated",,,,,33.596728,130.844708,"gppd, osm"
+11731,Oyama A,Solar PV,6.0,"MW, basis not stated",,,,,36.282877,139.799186,"gppd, osm"
+11732,Ozu,Solar PV,19.0,"MW, basis not stated",,,,,32.931698,130.912354,"gppd, osm"
+11733,Ozu A,Solar PV,45.0,"MW, basis not stated",,,,,32.911477,130.925952,"gppd, osm"
+11734,Ozu B,Solar PV,30.0,"MW, basis not stated",,,,,32.92661,130.957511,"gppd, osm"
+11735,Ozu Solar Power Plant,Solar PV,1.1,"MW, basis not stated",,,Juwi Shizen Energy Inc,,32.872642,130.905659,"gppd, osm"
+11736,Renatosu Soma,Solar PV,52.6,"MW, basis not stated",,,,,37.768462,140.984161,"gppd, osm"
+11737,ユーラス六ヶ所ソーラーパーク 千歳平北,Solar PV,55.0,"MW, basis not stated",,,Eurus Rokkasho Solar Park,ユーラスエナジー,40.8978,141.280964,"gppd, osm"
+11738,ユーラス六ヶ所ソーラーパーク 鷹架,Solar PV,60.0,"MW, basis not stated",,,Eurus Rokkasho Solar Park,ユーラスエナジー,40.926538,141.358391,"gppd, osm"
+11739,Rokunohe A,Solar PV,12.0,"MW, basis not stated",,,,,40.665504,141.335193,"gppd, osm"
+11740,Rokunohe B,Solar PV,4.0,"MW, basis not stated",,,,,40.662619,141.331486,"gppd, osm"
+11741,Saga Ouchi,Solar PV,21.0,"MW, basis not stated",,,,,33.328607,130.021922,"gppd, osm"
+11742,Saijo - Itochu Solar Power Plant,Solar PV,33.8,"MW, basis not stated",,,Saijo Komatsu Solar Power Plant,,33.942879,133.112862,"gppd, osm"
+11743,Saijo - Sumitomo Solar Power Plant,Solar PV,23.0,"MW, basis not stated",,,Saijo Solar Power Station,,33.925034,133.12498,"gppd, osm"
+11744,Saijocho Taguchi Solar Power Plant,Solar PV,2.7,"MW, basis not stated",,,Ichigo ECO Energy Co Ltd,,34.385132,132.732678,"gppd, osm"
+11745,Solar Sakai,Solar PV,28.0,"MW, basis not stated",,,Kansai Electric Power Co Inc,,34.584489,135.40737,"gppd, osm"
+11746,Sakaide - JAG Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,Sakaide SolarWay,,34.3451,133.8846,gppd
+11747,Sanda A,Solar PV,7.0,"MW, basis not stated",,,,,34.915962,135.160833,"gppd, osm"
+11748,Sanda Hyōgo,Solar PV,15.0,"MW, basis not stated",,,,,34.890022,135.17365,"gppd, osm"
+11749,Sano A,Solar PV,8.5,"MW, basis not stated",,,,,34.475978,134.940887,"gppd, osm"
+11750,Sanoniijima,Solar PV,5.0,"MW, basis not stated",,,,,34.455573,134.929689,"gppd, osm"
+11751,Sanyo Onoda Solar Power Plant,Solar PV,21.0,"MW, basis not stated",,,Mitsui Engineering & Shipbuilding/Mitsui Fudosan Oita Solar Power Plant,,33.988748,131.165526,"gppd, osm"
+11752,Sekiyatsu A,Solar PV,5.0,"MW, basis not stated",,,,,35.172359,140.313829,"gppd, osm"
+11753,Sendai Solar Power Station,Solar PV,2.0,"MW, basis not stated",,,Sendai Solar Power Station,東北電力株式会社,38.318017,141.075638,"gppd, osm"
+11754,Sera A,Solar PV,5.0,"MW, basis not stated",,,,,34.60418,132.910752,"gppd, osm"
+11755,Sera Town,Solar PV,5.9,"MW, basis not stated",,,,,34.593679,132.970001,"gppd, osm"
+11756,Setouchi Kirei Solar Farm,Solar PV,235.0,"MW, basis not stated",,,,瀬戸内Kirei未来創り合同会社,34.638743,134.155889,"gppd, osm"
+11757,Sharp - Yaita Solar Power Plant,Solar PV,1.7,"MW, basis not stated",,,Sharp Yaita Solar Park,,36.760612,139.920365,"gppd, osm"
+11758,Shibukawa Solar Power Plant,Solar PV,2.4,"MW, basis not stated",,,K Clean Energy,,36.475054,138.98596,"gppd, osm"
+11759,Shibushi - Solarig Solar Power Plant,Solar PV,1.7,"MW, basis not stated",,,Solarig Holding,,31.4911,131.1142,gppd
+11760,Shichinohe,Solar PV,47.5,"MW, basis not stated",,,,,40.776,141.179,gppd
+11761,Shikamachi,Solar PV,5.9,"MW, basis not stated",,,,,37.074793,136.755911,"gppd, osm"
+11762,新潟海辺の森ソーラーパーク,Solar PV,14.1,"MW, basis not stated",,,,,37.978043,139.202573,"gppd, osm"
+11763,Shin Mine CS,Solar PV,56.3,"MW, basis not stated",,,,,34.253053,131.177774,"gppd, osm"
+11764,Shinji,Solar PV,6.0,"MW, basis not stated",,,,,36.143187,140.16562,"gppd, osm"
+11765,ソーラーパネル発電所,Solar PV,11.7,"MW, basis not stated",,,K Clean Energy,,33.042766,130.423191,"gppd, osm"
+11766,Shinmaiko Solar Power Plant,Solar PV,12.8,"MW, basis not stated",,,C-Tech Corporation,,34.957683,136.818117,"gppd, osm"
+11767,Shinto - Softbank Solar Power Plant,Solar PV,2.4,"MW, basis not stated",,,Softbank Shinto Solar Park,,36.465055,138.922574,"gppd, osm"
+11768,Shirakawa,Solar PV,31.0,"MW, basis not stated",,,,,37.152146,140.235868,"gppd, osm"
+11769,Shirakawa A,Solar PV,10.0,"MW, basis not stated",,,,,37.136121,140.229271,"gppd, osm"
+11770,Shirakawa B,Solar PV,25.0,"MW, basis not stated",,,,,37.16018,140.220888,"gppd, osm"
+11771,白糠太陽光発電所,Solar PV,30.0,"MW, basis not stated",,,Eurus Shiranuka Solar Park,ユーラスエナジー白糠,42.993523,144.18456,"gppd, osm"
+11772,テラスエナジー 白老ソーラーパーク,Solar PV,2.6,"MW, basis not stated",,2014.0,Softbank Shiraoi Solar Park,テラスエナジー,42.54482,141.339735,"gppd, osm"
+11773,Shiroi-Inzai,Solar PV,12.8,"MW, basis not stated",,,,,35.809318,140.070755,"gppd, osm"
+11774,Shizukuishi,Solar PV,24.8,"MW, basis not stated",,,,,39.718,141.007,gppd
+11775,Shizuoka,Solar PV,10.7,"MW, basis not stated",,,,,34.855,137.925,gppd
+11776,Showa,Solar PV,43.0,"MW, basis not stated",,,,,36.642714,139.113356,"gppd, osm"
+11777,Showa C,Solar PV,5.0,"MW, basis not stated",,,,,36.605457,139.06679,"gppd, osm"
+11778,Soma A,Solar PV,15.0,"MW, basis not stated",,,,,37.829266,140.951953,"gppd, osm"
+11779,Spring Water,Solar PV,25.9,"MW, basis not stated",,,,,31.991,130.723,gppd
+11780,Suigo Itako Solar Power Plant,Solar PV,14.0,"MW, basis not stated",,,Suigo Itako Solar Inc,,35.947637,140.586338,"gppd, osm"
+11781,Sukagawa Solar Power Plant,Solar PV,26.3,"MW, basis not stated",,,Sunny Solar Fukushima Central Plant,,37.2982,140.4464,gppd
+11782,Suwa,Solar PV,46.8,"MW, basis not stated",,,,,36.017,138.053,gppd
+11783,Suwa A,Solar PV,5.0,"MW, basis not stated",,,,,36.053273,138.155737,"gppd, osm"
+11784,Tadewara,Solar PV,13.2,"MW, basis not stated",,,,,32.741091,129.921252,"gppd, osm"
+11785,Tahara Daiichi Solar Power Plant,Solar PV,40.2,"MW, basis not stated",,,Tahara Solar Co Ltd,,34.728026,137.28466,"gppd, osm"
+11787,Tahara Wind Solar Power Plant,Solar PV,50.0,"MW, basis not stated",,,The Trans Value Trust Company Ltd,,34.713497,137.26851,"gppd, osm"
+11788,Taiwa,Solar PV,28.0,"MW, basis not stated",,,,,38.374,140.842,gppd
+11789,Takacho,Solar PV,14.5,"MW, basis not stated",,,,,35.060193,134.95377,"gppd, osm"
+11790,Takakuma Solar Power Plant,Solar PV,4.3,"MW, basis not stated",,,Renewable Japan Co Ltd,,31.4727,130.8606,gppd
+11791,Takasago - Softbank Solar Power Plant,Solar PV,3.4,"MW, basis not stated",,,Softbank Takasago Solar Park,,34.7634,134.7657,gppd
+11792,Takasago A,Solar PV,6.5,"MW, basis not stated",,,,,34.77352,134.757484,"gppd, osm"
+11793,Takatoge Solar Power Plant,Solar PV,9.4,"MW, basis not stated",,,Renewable Japan Co Ltd,,31.522936,130.763161,"gppd, osm"
+11794,高山メガソーラー発電所,Solar PV,31.2,"MW, basis not stated",,,,,36.610941,138.971637,"gppd, osm"
+11795,Taketoyo Solar Power Plant,Solar PV,7.5,"MW, basis not stated",,,Taketoyo Mega Solar Power Plant,,34.824728,136.8891,"gppd, osm"
+11796,Takidai Solar Power Plant,Solar PV,4.5,"MW, basis not stated",,,Phono Solar Technology Co Ltd,,35.58627,140.318126,"gppd, osm"
+11797,Tanba,Solar PV,17.7,"MW, basis not stated",,,,,35.104656,135.007636,"gppd, osm"
+11798,Tenmyo Solar Power Plant,Solar PV,14.0,"MW, basis not stated",,,Eurus Tenmyo Solar Park,,37.804032,140.851781,"gppd, osm"
+11799,Tenri I,Solar PV,23.0,"MW, basis not stated",,,,,34.594224,135.911382,"gppd, osm"
+11800,Tenri II,Solar PV,10.5,"MW, basis not stated",,,,,34.599117,135.91481,"gppd, osm"
+11801,Tojo,Solar PV,33.0,"MW, basis not stated",,,,,34.883,133.296,gppd
+11802,Tokushima Higashi-Okinosu Solar Power Plant,Solar PV,2.5,"MW, basis not stated",,,Ichigo ECO Energy Co Ltd,,34.0598,134.6041,gppd
+11803,Tomakomai - Japan Petroleum Solar Power Plant,Solar PV,2.4,"MW, basis not stated",,,Japan Petroleum Exploration Company Limited (JAPEX),,42.659,141.6902,gppd
+11804,とまこまい勇払メガソーラー発電所,Solar PV,29.8,"MW, basis not stated",,2015.0,Tomakomai Yufutsu Mega-Solar Corporation,テラスエナジー,42.661756,141.724552,"gppd, osm"
+11805,三井不動産 苫小牧太陽光発電所,Solar PV,23.0,"MW, basis not stated",,2014.0,Mitsui Fudosan Tomakomai Solar Power Plant,,42.655442,141.674412,"gppd, osm"
+11806,Tomakomai - Sumitomo Solar Power Plant,Solar PV,13.0,"MW, basis not stated",,,Tomakomai Solar Power Station,,42.628466,141.841913,"gppd, osm"
+11807,Tomakomai GP,Solar PV,38.0,"MW, basis not stated",,,,,42.765,141.643,gppd
+11808,Tomatoh Abira Solar Power Plant,Solar PV,111.0,"MW, basis not stated",,,Softbank Tomatoh Abira Solar Park,,42.700996,141.803264,"gppd, osm"
+11809,Tomatoh no Mori Solar Power Plant,Solar PV,45.6,"MW, basis not stated",,,Tomakomai Solar Energy LLC,,42.7014,141.7696,gppd
+11810,Tomioka,Solar PV,28.0,"MW, basis not stated",,,,,37.367603,140.958011,"gppd, osm"
+11811,Tomioka A,Solar PV,30.0,"MW, basis not stated",,,,,37.358187,140.981699,"gppd, osm"
+11812,Tomioka B,Solar PV,25.0,"MW, basis not stated",,,,,37.367271,140.985508,"gppd, osm"
+11813,Tomioka C,Solar PV,30.0,"MW, basis not stated",,,,,37.365385,140.957288,"gppd, osm"
+11814,Tottori Yonago Solar Power Plant,Solar PV,42.9,"MW, basis not stated",,,Tottori-Yonago Solar Park Corporation,,35.4716,133.2511,gppd
+11815,Tottori CS,Solar PV,27.3,"MW, basis not stated",,,,,35.425888,133.533989,"gppd, osm"
+11816,ソフトバンク富山婦中ソーラーパーク,Solar PV,2.8,"MW, basis not stated",,,Softbank Toyama Fuchu Solar Park,,36.634138,137.161347,"gppd, osm"
+11817,Toyokawa Mitocho Solar Power Plant,Solar PV,1.8,"MW, basis not stated",,,Ichigo ECO Energy Co Ltd,,34.7928,137.3094,gppd
+11818,Toyokoro Solar Power Plant,Solar PV,27.4,"MW, basis not stated",,,Eurus Toyokoro Solar Park,,42.797674,143.488728,"gppd, osm"
+11819,Tsuchiura,Solar PV,23.0,"MW, basis not stated",,,,,36.097576,140.263987,"gppd, osm"
+11820,Tsumagoi Solar Power Plant,Solar PV,2.2,"MW, basis not stated",,,SGET Tsumagoi Mega Solar Power Plant,,36.4954,138.5006,gppd
+11821,Tsunahigashi Solar Power Plant,Solar PV,39.3,"MW, basis not stated",,,Eurus Tsunahigashi Solar Park,株式会社ユーラスエナジーホールディングス,34.473814,134.923207,"gppd, osm"
+11822,Tsunaikuho,Solar PV,5.0,"MW, basis not stated",,,,株式会社クリハラント,34.449868,134.926224,"gppd, osm"
+11823,Tsunawaki A,Solar PV,16.0,"MW, basis not stated",,,,,33.620924,130.722346,"gppd, osm"
+11824,Tsunawaki B,Solar PV,16.0,"MW, basis not stated",,,,,33.624646,130.72026,"gppd, osm"
+11825,Tsunemi 1,Solar PV,5.9,"MW, basis not stated",,,,,33.866677,130.989497,"gppd, osm"
+11826,Tsunemi 2,Solar PV,8.5,"MW, basis not stated",,,,,33.862555,130.994608,"gppd, osm"
+11827,Tsutsuno A,Solar PV,15.0,"MW, basis not stated",,,,,33.60681,130.739228,"gppd, osm"
+11828,Ube - Softbank Solar Power Plant,Solar PV,2.4,"MW, basis not stated",,,Softbank Ube Yamaguchi Solar Park,,33.982604,131.27949,"gppd, osm"
+11829,Ube - US Solar Power Plant,Solar PV,21.3,"MW, basis not stated",,,US Power Corporation,,33.952743,131.221244,"gppd, osm"
+11830,Uchida,Solar PV,11.1,"MW, basis not stated",,,,,32.633877,130.718666,"gppd, osm"
+11831,浮島太陽光発電所,Solar PV,7.0,"MW, basis not stated",,2011.0,Tokyo Electric Power Co Inc (TEPCO),東京電力リニューアブルパワー,35.517702,139.786938,"gppd, osm"
+11832,Urakawachi A,Solar PV,4.5,"MW, basis not stated",,,,,32.6381,130.7241,gppd
+11833,Ureshino Solar Power Plant,Solar PV,1.6,"MW, basis not stated",,,Softbank Ureshino Yoshida Solar Park,,33.09062,130.017069,"gppd, osm"
+11834,Uruma,Solar PV,12.0,"MW, basis not stated",,,,,26.346158,127.967311,"gppd, osm"
+11835,Urushio A,Solar PV,6.0,"MW, basis not stated",,,,,33.591505,130.725519,"gppd, osm"
+11836,Usa SGET,Solar PV,40.3,"MW, basis not stated",,,,,33.511,131.369,gppd
+11837,Ushikuma A,Solar PV,6.0,"MW, basis not stated",,,,,33.575431,130.726628,"gppd, osm"
+11838,Ushikuma B,Solar PV,5.0,"MW, basis not stated",,,,,33.573957,130.739256,"gppd, osm"
+11839,Ushiroda Solar Power Plant,Solar PV,1.1,"MW, basis not stated",,,Renewable Japan Co Ltd,,31.3237,130.9254,gppd
+11840,Wakamatsu,Solar PV,7.0,"MW, basis not stated",,,,,33.934,130.754,gppd
+11841,太陽光発電所,Solar PV,24.0,"MW, basis not stated",,,,,34.280679,135.098827,"gppd, osm"
+11842,稚内メガソーラー発電所,Solar PV,5.0,"MW, basis not stated",,,Wakkanai Solar Power Station,,45.397107,141.750039,"gppd, osm"
+11843,矢橋帰帆島メガソーラー発電所,Solar PV,8.5,"MW, basis not stated",,,Kyocera TCL Solar LLC,,35.005659,135.910897,"gppd, osm"
+11844,Yabukinakajima Solar Power Plant,Solar PV,8.0,"MW, basis not stated",,,Eurus Yabukinakajima Solar Park,,37.160379,140.358135,"gppd, osm"
+11845,Yachimata,Solar PV,4.5,"MW, basis not stated",,,,,35.629525,140.303304,"gppd, osm"
+11846,NRE矢板太陽光発電所,Solar PV,41.0,"MW, basis not stated",,2018.0,,日本再生可能エネルギー株式会社,36.779541,139.976563,"gppd, osm"
+11847,Yaita - Softbank Solar Power Plant,Solar PV,4.6,"MW, basis not stated",,,Softbank Yaita Solar Park,,36.762449,139.920802,"gppd, osm"
+11848,Yamada-Cho,Solar PV,32.9,"MW, basis not stated",,,,,39.548879,141.931293,"gppd, osm"
+11849,Yamaguchi A,Solar PV,5.5,"MW, basis not stated",,,,,34.01062,131.455609,"gppd, osm"
+11850,Yamaguchi CS,Solar PV,24.0,"MW, basis not stated",,,,,34.015316,131.410853,"gppd, osm"
+11851,Yamakura Dam Floating Solar Power Plant,Solar PV,13.744,MWdc,,,,,35.492949,140.131216,"gppd, osm"
+11852,Yamamuro,Solar PV,15.0,"MW, basis not stated",,,,,34.535727,136.517017,"gppd, osm"
+11853,Yonago TCL,Solar PV,29.1,"MW, basis not stated",,,,,35.428,133.445,gppd
+11854,Yoshino,Solar PV,30.0,"MW, basis not stated",,,,,34.375465,135.843445,"gppd, osm"
+11855,Yotsugoya,Solar PV,54.6,"MW, basis not stated",,,,,37.842,138.893,gppd
+11856,ソーラーパワー苫小牧 勇払太陽光発電所,Solar PV,13.0,"MW, basis not stated",,2014.0,,ソーラーパワー苫小牧,42.635783,141.695094,"gppd, osm"
+11857,Yusui,Solar PV,32.3,"MW, basis not stated",,,,,31.923134,130.762908,"gppd, osm"
+11858,Yūsui B,Solar PV,4.5,"MW, basis not stated",,,,,31.9555,130.7485,gppd
+11859,大熊エネルギー・メガソーラー発電所,Solar PV,11.7,"MW, basis not stated",,,,大熊エネルギー合同会社,37.38998,140.97134,"gppd, osm"
+108717,鹿児島県霧島市太陽光発電所,Solar PV,20.0,"MW, basis not stated",,2016.0,,株式会社トーエネック,31.652225,130.843564,osm
+108827,DREAM Solar 霧島隼人Ⅰ･Ⅱ,Solar PV,3.1,"MW, basis not stated",,2014.0,,,31.733073,130.722688,osm
+109700,パレストソーラー島原発電所,Solar PV,1.9,"MW, basis not stated",,,,,32.808113,130.315163,osm
+109900,串間ソーラーヒルズ発電所,Solar PV,18.0,"MW, basis not stated",,,,,31.474886,131.193228,osm
+112204,大野太陽光発電所,Solar PV,2.163,"MW, basis not stated",,,,,34.301484,132.234558,osm
+112676,,Solar PV,2.802,"MW, basis not stated",,,,,34.269843,133.991617,osm
+112689,,Solar PV,2.17,MWdc,,,,,34.250994,134.040935,osm
+112692,,Solar PV,2.242,MWdc,,,,,34.256448,134.038296,osm
+112706,,Solar PV,1.52,MWdc,,,,,34.256016,134.208592,osm
+112707,,Solar PV,2.435,MWdc,,,,,34.291712,134.198632,osm
+112731,,Solar PV,2.64,"MW, basis not stated",,,,,34.568849,133.521847,osm
+113071,鳥取空港太陽光発電所,Solar PV,1.99,"MW, basis not stated",,2015.0,,鳥取県,35.528293,134.163528,osm
+113709,,Solar PV,1.426,MWdc,,,,,34.102601,134.244086,osm
+113710,,Solar PV,1.568,MWdc,,,,,34.097911,134.261068,osm
+113812,,Solar PV,1.308,MWdc,,,,,34.271725,134.694069,osm
+113821,,Solar PV,2.29,MWdc,,,,,34.2709,134.767478,osm
+113822,,Solar PV,2.358,MWdc,,,,,34.259518,134.773009,osm
+114061,,Solar PV,6.8,MWdc,,2020.0,,,34.750035,134.943311,osm
+114128,,Solar PV,2.703,"MW, basis not stated",,,,,34.755208,135.006419,osm
+114130,,Solar PV,1.261,MWdc,,,,,34.775176,135.017376,osm
+114133,,Solar PV,1.751,MWdc,,2016.0,,,34.769645,135.025173,osm
+114144,関西電力 有田太陽光発電所,Solar PV,29.7,"MW, basis not stated",,2015.0,,,34.088638,135.099517,osm
+114183,Go-no-ike Floating Solar (郷之池水上 太陽光発電所),Solar PV,1.932,MWdc,,,,,34.374948,135.350701,osm
+114211,大阪メガソーラー発電所,Solar PV,22.919,"MW, basis not stated",,2025.0,,ENEOSリニューアブル・エナジー㈱,34.538109,135.413082,osm
+114296,,Solar PV,2.122,MWdc,,,,,34.50031,135.721316,osm
+114304,,Solar PV,1.229,MWdc,,,,,34.555567,135.831168,osm
+114347,生駒市北田原メガソーラー発電所,Solar PV,6.827,"MW, basis not stated",,,,株式会社生駒エターナルエナジー,34.748232,135.700093,osm
+115071,樋の水太陽発電設備,Solar PV,1.99,"MW, basis not stated",,2020.0,,リニューアブル・ジャパン株式会社,34.333235,136.85939,osm
+115115,リエネRJ鳥羽太陽光発電所,Solar PV,13.3,"MW, basis not stated",,2019.0,,,34.413907,136.881595,osm
+115418,赤穂メガソーラー発電所,Solar PV,102.144,"MW, basis not stated",,,,パシフィコ・エナジー赤穂合同会社,34.886667,134.289351,osm
+115457,,Solar PV,2.297,MWdc,,,,,34.854116,134.846106,osm
+115458,,Solar PV,1.714,MWdc,,2016.0,,,34.906943,134.760443,osm
+115461,,Solar PV,1.078,"MW, basis not stated",,,,,34.932595,134.766972,osm
+115466,,Solar PV,2.156,"MW, basis not stated",,,,,34.934681,134.76943,osm
+115468,,Solar PV,1.992,"MW, basis not stated",,,,,34.950507,134.772513,osm
+115480,,Solar PV,2.313,MWdc,,2015.0,,,34.92515,134.856447,osm
+115488,,Solar PV,1.2,"MW, basis not stated",,,,,34.928927,134.912108,osm
+115500,,Solar PV,1.7,"MW, basis not stated",,,,,34.936701,134.894046,osm
+115665,メガソーラー野村,Solar PV,3.541,"MW, basis not stated",,2013.0,,,34.852331,136.440576,osm
+115874,,Solar PV,1.08,"MW, basis not stated",,,,,35.261661,136.585987,osm
+115878,,Solar PV,2.154,"MW, basis not stated",,,,,35.274389,136.593959,osm
+116009,,Solar PV,2.0,"MW, basis not stated",,2016.0,,,34.950437,136.987822,osm
+116010,電気興業依佐美太陽光発電所,Solar PV,2.0,"MW, basis not stated",,,,,34.973352,137.019051,osm
+116016,Toyoake Nigori-ike Solar (豊明濁池ソ ーラー),Solar PV,1.75,"MW, basis not stated",,,,,35.072967,136.998727,osm
+116310,,Solar PV,1.44,"MW, basis not stated",,,,株式会社三和木,35.446064,137.395042,osm
+116484,,Solar PV,1.991,"MW, basis not stated",,2015.0,,スズキ株式会社,34.680953,137.619018,osm
+116486,,Solar PV,1.98,"MW, basis not stated",,2015.0,,株式会社スズキビジネス,34.680675,137.620652,osm
+116513,,Solar PV,1.5,"MW, basis not stated",,2016.0,,株式会社トーエネック,34.692546,137.611552,osm
+116539,,Solar PV,1.0,"MW, basis not stated",,2015.0,,大和エネルギー株式会社,34.690606,137.616732,osm
+116556,,Solar PV,1.6,"MW, basis not stated",,2013.0,,株式会社アサヒコーポレーション,34.69598,137.625417,osm
+116558,,Solar PV,1.975,"MW, basis not stated",,2015.0,,大和エネルギー株式会社,34.69138,137.615189,osm
+116562,,Solar PV,1.5,"MW, basis not stated",,2013.0,,アサヒハウス工業株式会社,34.696303,137.62432,osm
+116606,,Solar PV,5.0,"MW, basis not stated",,,,株式会社東陽産業,34.686516,137.645416,osm
+116617,,Solar PV,1.25,"MW, basis not stated",,2015.0,,有限会社新日邦,34.677688,137.655825,osm
+116635,,Solar PV,1.5,"MW, basis not stated",,2015.0,,株式会社Eネクスト,34.68803,137.654561,osm
+116639,,Solar PV,10.99,"MW, basis not stated",,2013.0,,株式会社アサヒコーポレーション,34.691172,137.655969,osm
+116664,,Solar PV,1.032,"MW, basis not stated",,2020.0,,株式会社電器堂,34.696241,137.670148,osm
+116927,,Solar PV,1.0,"MW, basis not stated",,2015.0,,株式会社東海コーポレーション,34.739961,137.660362,osm
+117478,TOKAI富士山静岡空港太陽光発電所,Solar PV,1.525,"MW, basis not stated",,2014.0,,TOKAI,34.803411,138.175966,osm
+117762,SGET中井メガソーラー,Solar PV,9.8,"MW, basis not stated",,,,"SPARX Green Energy & Technology Co.,Ltd",35.323802,139.232512,osm
+118281,倉渕発電所,Solar PV,8.0,"MW, basis not stated",,,,,36.41637,138.782424,osm
+118297,DMMソーラー高崎発電所,Solar PV,1.99,"MW, basis not stated",,2016.0,,(株)DMM.com,36.446435,138.808813,osm
+118465,安中市太陽光発電所,Solar PV,63.2,"MW, basis not stated",,,,プロミネットパワー株式会社,36.309428,138.93604,osm
+119161,ノジマメガソーラーパーク,Solar PV,1.88,"MW, basis not stated",,2014.0,,株式会社ノジマ,35.523068,139.392101,osm
+119361,勝浦植野メガソーラー発電所,Solar PV,32.158,"MW, basis not stated",,2019.0,,,35.161299,140.275503,osm
+119642,市原潤井戸太陽光発電所,Solar PV,11.0,"MW, basis not stated",,,,,35.506533,140.166555,osm
+119643,潤井戸発電所,Solar PV,16.3,"MW, basis not stated",,,,クリーンエネルギー研究所合同会社,35.502199,140.173844,osm
+120138,メガソーラー所沢（とことこソーラー北野）,Solar PV,1.053,"MW, basis not stated",,,,,35.784684,139.419617,osm
+120221,,Solar PV,1.153,MWdc,,,,,36.07752,139.324328,osm
+120240,川島太陽と自然のめぐみソーラーパーク,Solar PV,7.55,MWdc,,2015.0,,,36.010078,139.45699,osm
+120336,グリーン・パワーステーション大宮発電所,Solar PV,2.0,"MW, basis not stated",,,,株式会社 グリーン・パワーステーション,35.903741,139.591827,osm
+120337,クローバーエナジー大宮発電所,Solar PV,2.0,"MW, basis not stated",,,,株式会社クローバーエナジー,35.901402,139.593113,osm
+120350,,Solar PV,2.602,MWdc,,,,,36.04191,139.593609,osm
+120639,LIXIL つくば SOLAR POWER,Solar PV,3.75,"MW, basis not stated",,,,,36.056813,139.919559,osm
+121096,東地区,Solar PV,1.999,"MW, basis not stated",,,,,36.226109,139.648863,osm
+121659,パシフィコ・エナジー佐野メガソーラー発電所,Solar PV,53.9,"MW, basis not stated",,2022.0,,パシフィコ・エナジー佐野合同会社,36.380643,139.511405,osm
+121694,協和エネタウン,Solar PV,2.9,"MW, basis not stated",,2013.0,,協和株式会社,36.353908,139.587856,osm
+121695,佐野ソーラーウェイ,Solar PV,16.6,"MW, basis not stated",,,,,36.44148,139.571767,osm
+121762,新古河太陽光発電所,Solar PV,1.5,"MW, basis not stated",,,,株式会社関電工,36.107602,139.830178,osm
+121859,SJソーラーつくば発電所,Solar PV,35.0,"MW, basis not stated",,,,SJソーラーつくば,36.163865,140.064554,osm
+122058,壬生ソーラーウェイ,Solar PV,16.751,"MW, basis not stated",,,,壬生ソーラーウェイ合同会社,36.428036,139.828849,osm
+122222,JRE益子太陽光発電所,Solar PV,8.0,"MW, basis not stated",,,,合同会社JRE益子,36.465852,140.073756,osm
+123351,千葉香取メガソーラー発電所,Solar PV,14.4,"MW, basis not stated",,2020.0,,合同会社千葉香取ソーラーパワー,35.864916,140.519993,osm
+123420,JOTソーラーステーション神栖,Solar PV,2.14,"MW, basis not stated",,,,日本石油輸送株式会社,35.850721,140.7274,osm
+123421,SGET神栖メガソーラー,Solar PV,20.5,"MW, basis not stated",,2017.0,,SGET神栖メガソーラー合同会社,35.851085,140.724291,osm
+123497,株式会社カネカ 鹿島工場西地区 大規模太陽光発電所,Solar PV,12.7,"MW, basis not stated",,2013.0,,株式会社カネカ,35.905439,140.669706,osm
+124308,北浦複合団地太陽光発電所,Solar PV,22.0,"MW, basis not stated",,,,株式会社日昇つくば,36.10944,140.507223,osm
+124944,神通川浄水場太陽光発電所,Solar PV,1.75,"MW, basis not stated",,2014.0,,富山県,36.725149,137.205983,osm
+125194,宮原太陽光発電所,Solar PV,1.0,"MW, basis not stated",,,,フィールド開発株式会社,36.540255,139.867457,osm
+125212,ロイヤルカントリーメガソーラー,Solar PV,13.0,"MW, basis not stated",,2019.0,,アストラ株式会社,36.713093,139.869671,osm
+125218,芳賀ソーラーパワー,Solar PV,13.0,"MW, basis not stated",,2014.0,,JFEソーラーパワー芳賀,36.55716,140.013084,osm
+125225,宇都宮北太陽光発電所,Solar PV,18.8,"MW, basis not stated",,,,宇都宮北太陽光発電合同会社,36.62679,139.897548,osm
+125285,鬼怒川森林太陽光発電事業所,Solar PV,35.098,"MW, basis not stated",,,,合同会社鬼怒川ソーラー,36.778513,139.764145,osm
+125646,那須南エコファーム太陽光発電所,Solar PV,16.0,"MW, basis not stated",,,,株式会社那須南エコファーム,36.724806,140.123328,osm
+125672,那須烏山メガソーラー発電所,Solar PV,47.5,"MW, basis not stated",,,,合同会社SJソーラー那須烏山,36.654345,140.210966,osm
+125674,SGET常陸大宮メガソーラー,Solar PV,21.2,"MW, basis not stated",,2016.0,,スパークス・グリーンエナジー＆テクノロジー株式会社,36.596661,140.334285,osm
+125679,常陸大宮太陽光発電所,Solar PV,41.0,"MW, basis not stated",,2020.0,,ヴィーナ・エナジー・ジャパン,36.605971,140.374957,osm
+125747,大田原寒井第一南太陽光発電所,Solar PV,8.0,"MW, basis not stated",,,,,36.903518,140.115397,osm
+125750,大田原寒井第二太陽光発電所,Solar PV,1.5,"MW, basis not stated",,,,,36.916999,140.101864,osm
+125753,SGET大田原メガソーラー,Solar PV,25.1,"MW, basis not stated",,2021.0,,SGET大田原メガソーラー合同会社,36.920616,140.169694,osm
+125781,KEN里美太陽光発電所,Solar PV,31.2,"MW, basis not stated",,,,株式会社ケン・コーポレーション,36.671928,140.56564,osm
+125782,日立十王太陽光発電所,Solar PV,55.58,"MW, basis not stated",,2017.0,,ソネディックス・ジャパン株式会社,36.680931,140.587665,osm
+125785,高萩安良川太陽光発電所,Solar PV,25.0,"MW, basis not stated",,,,未来創電高萩合同会社,36.703067,140.713485,osm
+125823,株式会社クリーンエネルギー総合研究所　白河発電所,Solar PV,31.4,"MW, basis not stated",,,,株式会社クリーンエネルギー総合研究所,37.130092,140.237438,osm
+125896,ナリ会津太陽光発電所,Solar PV,20.4,"MW, basis not stated",,2018.0,,会津ソーラーエネルギー合同会社,37.537743,140.00997,osm
+126155,入釜太陽光発電所,Solar PV,6.93,"MW, basis not stated",,2015.0,,三菱マテリアル,38.788211,140.896891,osm
+126401,伊達ソーラー発電所,Solar PV,1.0,"MW, basis not stated",,,,北海道電力,42.480299,140.829878,osm
+126441,富岡復興メガソーラー・SAKURA,Solar PV,30.0,"MW, basis not stated",,2017.0,,富岡復興エナジー合同会社,37.363756,140.97086,osm
+126534,,Solar PV,1.0,"MW, basis not stated",,,,ENEOS,38.285771,141.030546,osm
+126733,軽米尊坊ソーラー発電所,Solar PV,40.0,"MW, basis not stated",,2021.0,,,40.283988,141.526686,osm
+126736,Hirono Solar Power Plant,Solar PV,25.0,"MW, basis not stated",,,,,40.22164,141.673829,osm
+126742,,Solar PV,18.0,"MW, basis not stated",,,,,40.646573,141.207588,osm
+126797,,Solar PV,18.4,"MW, basis not stated",,,,,40.744439,141.123596,osm
+126800,,Solar PV,11.3,"MW, basis not stated",,,,,40.739501,141.202265,osm
+126801,,Solar PV,27.4,"MW, basis not stated",,,,,40.775369,141.178187,osm
+126802,七戸町卒古沢太陽光発電所,Solar PV,19.6,"MW, basis not stated",,,,,40.780828,141.185823,osm
+126821,新ひだかソーラーパーク,Solar PV,21.0,"MW, basis not stated",,,,合同会社SSひだかの森,42.322016,142.569842,osm
+126844,日本ハウスホールディングス 白老第一発電所,Solar PV,1.33,"MW, basis not stated",,,,日本ハウスホールディングス,42.54575,141.337334,osm
+126848,テラスエナジー 苫小牧明野北ソーラーパーク,Solar PV,3.1,"MW, basis not stated",,2019.0,,テラスエナジー,42.685318,141.642836,osm
+126856,テラスエナジー苫小牧沼ノ端ソーラーパーク,Solar PV,3.1,"MW, basis not stated",,,,テラスエナジー,42.66644,141.719482,osm
+126899,太陽光発電所,Solar PV,1.0,"MW, basis not stated",,,,海幸マネジメントオフィス,43.152906,141.409326,osm
+127501,F北見太陽光発電所,Solar PV,1.0,"MW, basis not stated",,2015.0,,NTTアノードエナジー株式会社,43.781597,143.867238,osm
+127806,和歌山メガソーラー発電所,Solar PV,111.055,"MW, basis not stated",,,,パシフィコ・エナジー和歌山合同会社,33.731121,135.464808,osm
+127812,三木三津田発電所,Solar PV,2.59,"MW, basis not stated",,,,株式会社コープ環境サービス,34.773286,135.052119,osm
+127834,,Solar PV,1.98,"MW, basis not stated",,2016.0,,須山建設株式会社,34.71097,137.61614,osm
+127841,きらめきの丘おおい,Solar PV,2.116,"MW, basis not stated",,2014.0,,株式会社古川,35.329193,139.176692,osm
+127867,,Solar PV,6.761,"MW, basis not stated",,,,ＯＲソーラー・シックス合同会社,36.566107,139.823176,osm
+127869,サン・ファクトリー関谷 那須塩原,Solar PV,5.7,"MW, basis not stated",,2016.0,,コムシスクリエイト株式会社,36.944803,139.913849,osm
+127878,SoftBank Yakumo Solar Park,Solar PV,102.3,"MW, basis not stated",,2020.0,,Hokkaido Yakumo Solar Park LLC,42.301099,140.268341,osm
+127883,Natori Solarway,Solar PV,26.3,"MW, basis not stated",,2018.0,,,38.157853,140.938073,osm
+127886,,Solar PV,7.2,"MW, basis not stated",,,,,40.635735,141.219881,osm
+127887,軽米東ソーラー発電所,Solar PV,80.8,"MW, basis not stated",,,,(株)レノバ,40.293744,141.425484,osm
+127888,軽米西ソーラー発電所,Solar PV,48.0,"MW, basis not stated",,,,（株）レノバ,40.294995,141.412804,osm
+127891,上北六ヶ所太陽光発電所,Solar PV,51.0,"MW, basis not stated",,,,双日,40.959974,141.293121,osm
+127897,テラスエナジー苫東安平ソーラーパーク2,Solar PV,64.6,"MW, basis not stated",,2020.0,,テラスエナジー,42.704797,141.80802,osm
+139738,Aioi,Oil,1125.0,"MW, basis not stated",,,Kansai,,34.7742,134.4568,gppd
+139739,Akita,Oil,1300.0,"MW, basis not stated",,,Tohoku,,39.7839,140.0487,gppd
+139740,Ako,Oil,1200.0,"MW, basis not stated",,,Kansai,,34.7413,134.3786,gppd
+139741,Anan,Oil,1245.0,"MW, basis not stated",,,Shikoku,,33.8787,134.6534,gppd
+139742,Anegasaki,Oil,3600.0,"MW, basis not stated",,,Tokyo,,35.4845,140.0172,gppd
+139743,Aoyama Kogen,Wind,14.0,"MW, basis not stated",,2003.0,CHUBU ELECTRIC POWER CO INC,,34.7114,136.2925,gppd
+139744,Atsumi,Oil,1900.0,"MW, basis not stated",,,Chubu,,34.6536,137.0665,gppd
+139745,Azumi,Hydro,623.0,"MW, basis not stated",,,Tokyo,,36.1325,137.7182,gppd
+139746,Buzen,Oil,1000.0,"MW, basis not stated",,,Kyushu,,33.6261,131.1202,gppd
+139747,Chiba,Gas,2880.0,"MW, basis not stated",,,Tokyo,,35.5648,140.1053,gppd
+139748,Chiba Kawatetsu,Gas,400.0,"MW, basis not stated",,2002.0,JFE Steel Corporation East Japan Works,,35.5713,140.0879,gppd
+139749,Chita,Oil,3966.0,"MW, basis not stated",,,Chubu,,34.9867,136.8436,gppd
+139750,Chita Daini,Gas,1708.0,"MW, basis not stated",,,Chubu,,35.0067,136.8637,gppd
+139751,Daini Numazawa,Hydro,460.0,"MW, basis not stated",,,Tohoku,,37.453,139.6019,gppd
+139752,Fukushima Daina,Nuclear,4400.0,"MW, basis not stated",,,Tokyo,,37.3164,141.0265,gppd
+139753,Fukuyama Recyling Power,"Other (biomass, waste, geothermal, ...)",21.0,"MW, basis not stated",,2004.0,Fukuyama Recycle Power Co.  Ltd.,,34.4305,133.4344,gppd
+139754,Fukuyama Works power station,Coal,98.0,"MW, basis not stated",,1983.0,JFE Steel Corp,,34.4789,133.4416,gppd
+139755,Futtsu,Gas,5040.0,"MW, basis not stated",,,Tokyo,,35.3421,139.8319,gppd
+139756,Genkai,Nuclear,3478.0,"MW, basis not stated",,,Kyushu,,33.5152,129.836,gppd
+139757,Gobo,Oil,1800.0,"MW, basis not stated",,,Kansai,,33.86,135.1531,gppd
+139758,Goi,Gas,1886.0,"MW, basis not stated",,,Tokyo,,35.547,140.0724,gppd
+139759,Gushikawa power station,Coal,312.0,"MW, basis not stated",,1994.0,Okinawa Electric Power Co,,26.3799,127.8757,gppd
+139760,Hachijojima,"Other (biomass, waste, geothermal, ...)",3.3,"MW, basis not stated",,1999.0,TOKYO ELECTRIC POWER CO,,33.1117,139.778,gppd
+139761,Hachinohe Mill power station,Coal,90.0,"MW, basis not stated",,1992.0,Mitsubishi Paper Mills Ltd,,40.568,141.4785,gppd
+139762,Hachinohe Taiheiyo,Oil,125.2,"MW, basis not stated",,,TAIHEIYO (PACIFIC) METALS,,40.5353,141.5019,gppd
+139763,Hamaoka,Nuclear,3617.0,"MW, basis not stated",,,Chubu,,34.6235,138.1421,gppd
+139764,Haramachi power station,Coal,2000.0,"MW, basis not stated",,1998.0,Tohoku Electric Power Co,,37.666,141.0165,gppd
+139765,Hatanagi No.2,Hydro,87.0,"MW, basis not stated",,,Chubu,,35.3246,138.1796,gppd
+139766,Hatchobaru Otake,"Other (biomass, waste, geothermal, ...)",110.0,"MW, basis not stated",,,KYUSHU ELECTRIC POWER CO,,33.1053,131.1874,gppd
+139767,Hekinan power station,Coal,4100.0,"MW, basis not stated",,1997.0,Chubu Electric Power Co Inc,,34.8352,136.9609,gppd
+139768,Higashi Niigata,Gas,4810.0,"MW, basis not stated",,,Tohoku,,37.9963,139.2373,gppd
+139769,Higashi Ogishima,Gas,2000.0,"MW, basis not stated",,,Tokyo,,35.4954,139.745,gppd
+139770,Higashi-Dori,Nuclear,1100.0,"MW, basis not stated",,,Tohoku,,41.188,141.3903,gppd
+139771,Himeji Daiichi,Gas,1442.0,"MW, basis not stated",,,Kansai,,34.7734,134.694,gppd
+139772,Himeji Daini,Gas,1650.0,"MW, basis not stated",,,Kansai,,34.7734,134.694,gppd
+139773,Hirohata Works power station,Coal,290.0,"MW, basis not stated",,1998.0,Nippon Steel & Sumitomo Metal,,34.7854,134.6214,gppd
+139774,Hirokawa-Hidakagawa,Wind,20.0,"MW, basis not stated",,2014.0,ECOPOWER CO LTD,,33.9874,135.4303,gppd
+139775,Hirono,Oil,4400.0,"MW, basis not stated",,,Tokyo,,37.2351,141.0162,gppd
+139776,Hitachinaka power station,Coal,2000.0,"MW, basis not stated",,2008.0,Tokyo Electric Power Company,,36.4368,140.6138,gppd
+139777,Hitotsuse,Hydro,180.0,"MW, basis not stated",,,Kyushu,,32.195,131.323,gppd
+139778,Hoheiko,Hydro,50.0,"MW, basis not stated",,1972.0,HOKKAIDO ELECTRIC POWER CO INC,,42.9157,141.1537,gppd
+139779,Hongawa,Hydro,615.0,"MW, basis not stated",,,Shikoku,,33.7657,133.3411,gppd
+139780,Ikata,Nuclear,2022.0,"MW, basis not stated",,,Shikoku,,33.4909,132.3088,gppd
+139781,Ikata Wind,Wind,18.0,"MW, basis not stated",,2010.0,ECOPOWER CO LTD,,33.4389,132.2327,gppd
+139782,Ikawa,Hydro,62.0,"MW, basis not stated",,,Chubu,,35.2121,138.2246,gppd
+139783,Ikehara,Hydro,350.0,"MW, basis not stated",,,EPDC,,34.0412,135.9753,gppd
+139784,Imaichi,Hydro,1050.0,"MW, basis not stated",,,Tokyo,,36.8295,139.6632,gppd
+139785,Ishikawa power station,Coal,312.0,"MW, basis not stated",,1986.0,J-POWER,,26.4307,127.8419,gppd
+139786,Isogo power station,Coal,1200.0,"MW, basis not stated",,2006.0,J-POWER,,35.4036,139.6419,gppd
+139787,Itoigawa power station,Coal,149.0,"MW, basis not stated",,2005.0,Summit Myojo Power Co,,37.0151,137.7913,gppd
+139788,Iwaya Ecopower,Wind,27.0,"MW, basis not stated",,2002.0,ECOPOWER CO LTD,,36.1379,136.4313,gppd
+139789,J-POWER Tachibana-wan power station,Coal,2100.0,"MW, basis not stated",,2000.0,J-POWER,,33.8572,134.6514,gppd
+139790,Jozankei,Hydro,120.0,"MW, basis not stated",,1989.0,Hydropower and Dams,,42.9871,141.1562,gppd
+139791,Kainan,Oil,2100.0,"MW, basis not stated",,,Kansai,,34.152,135.1876,gppd
+139792,Kakkonda,"Other (biomass, waste, geothermal, ...)",80.0,"MW, basis not stated",,,KYUSHU ELECTRIC POWER CO,,39.8291,140.8649,gppd
+139793,Kamaishi Works power station,Coal,149.0,"MW, basis not stated",,2000.0,Nippon Steel & Sumitomo Metal,,39.2688,141.8766,gppd
+139794,Kani Mill,Oil,70.0,"MW, basis not stated",,2001.0,Daio Paper Company,,35.4211,137.0224,gppd
+139795,Kannagawa,Hydro,470.0,"MW, basis not stated",,,Tokyo,,36.0335,138.7054,gppd
+139796,Kansai Sendai power station,Coal,112.0,"MW, basis not stated",,2017.0,Kansai Electric Power Co,,38.2681,141.0092,gppd
+139797,Kasadori,Wind,38.0,"MW, basis not stated",,,CHUBU ELECTRIC POWER CO INC,,34.7016,136.2762,gppd
+139798,Kashima,Oil,4400.0,"MW, basis not stated",,,Tokyo,,35.9409,140.6888,gppd
+139799,Kashima Kita,Oil,650.0,"MW, basis not stated",,1981.0,KASHIMA-KITA ELEC POWER CORP,,35.903,140.6878,gppd
+139800,Kashima Kyodo,Gas,1000.0,"MW, basis not stated",,1973.0,KASHIMA KYODO ELEC POWER CO,,35.9414,140.6888,gppd
+139801,Kashiwazaki Kariwa,Nuclear,8212.0,"MW, basis not stated",,,Tokyo,,37.4259,138.5941,gppd
+139802,Kawagoe,Gas,4802.0,"MW, basis not stated",,,Chubu,,35.0076,136.689,gppd
+139803,Kawasaki,Gas,1947.4,"MW, basis not stated",,2008.0,ENEOS,,35.5123,139.7626,gppd
+139804,Kawasaki CCGT,Gas,840.0,"MW, basis not stated",,2008.0,KAWASAKI NATURAL GAS POWER GEN,,35.5121,139.7625,gppd
+139805,Kazunogawa,Hydro,800.0,"MW, basis not stated",,,Tokyo,,35.7175,138.8742,gppd
+139806,Kimitsu,Gas,300.0,"MW, basis not stated",,,KIMITSU COOP THERMAL POWER,,35.3619,139.8651,gppd
+139807,Kin power station,Coal,440.0,"MW, basis not stated",,2002.0,Okinawa Electric Power Co,,26.446,127.9214,gppd
+139808,Kisenyama,Hydro,466.0,"MW, basis not stated",,,Kansai,,34.8806,135.8463,gppd
+139809,Kobe power station,Coal,1400.0,"MW, basis not stated",,2003.0,Kobelco Power Kobe  Inc.,,34.7032,135.24,gppd
+139810,Maizuru power station,Coal,1800.0,"MW, basis not stated",,2007.0,Kansai Electric Power Co,,35.527,135.342,gppd
+139811,Matanogawa,Hydro,1200.0,"MW, basis not stated",,,Chugoku,,35.2624,133.4918,gppd
+139812,Matsukawa Geothermal,"Other (biomass, waste, geothermal, ...)",23.5,"MW, basis not stated",,1966.0,TOHOKU ELECTRIC POWER CO,,39.9271,140.9333,gppd
+139813,Matsushima power station,Coal,1000.0,"MW, basis not stated",,1981.0,J-POWER,,32.9409,129.5969,gppd
+139814,Matsuura Kyushu power station,Coal,700.0,"MW, basis not stated",,1989.0,Kyushu Electric Power Co,,33.3552,129.6925,gppd
+139815,Matsuura power station,Coal,2000.0,"MW, basis not stated",,1994.0,J-POWER,,33.3552,129.6925,gppd
+139816,Mazegawa Daiichi,Hydro,288.0,"MW, basis not stated",,,Chubu,,35.7329,137.1396,gppd
+139817,Mazegawa No.2,Hydro,66.0,"MW, basis not stated",,,Chubu,,35.7329,137.1396,gppd
+139818,Miboro,Hydro,215.0,"MW, basis not stated",,,EPDC,,36.1379,136.9104,gppd
+139819,Midono,Hydro,245.0,"MW, basis not stated",,,Tokyo,,36.1538,137.7463,gppd
+139820,Mihama,Nuclear,826.0,"MW, basis not stated",,,Kansai,,35.7024,135.9634,gppd
+139821,Miike power station,Coal,175.0,"MW, basis not stated",,1975.0,Shiguma Power Ariake,,33.0086,130.4206,gppd
+139822,Minami Yokohama,Gas,1150.0,"MW, basis not stated",,,Tokyo,,35.4042,139.637,gppd
+139823,Mishima Mill (Taio),Oil,500.0,"MW, basis not stated",,,Daio Paper Company,,33.9898,133.5516,gppd
+139824,Misumi power station,Coal,1000.0,"MW, basis not stated",,1998.0,Chugoku Electric Power Co,,34.7797,131.9215,gppd
+139825,Mizushima Energy Center,Coal,112.0,"MW, basis not stated",,2017.0,MZ Power,MZ Power,34.5099,133.7458,gppd
+139826,Mori,"Other (biomass, waste, geothermal, ...)",50.0,"MW, basis not stated",,1982.0,TOHOKU ELECTRIC POWER CO,,42.1331,140.4553,gppd
+139827,Mutsu-Ogawara,Wind,32.0,"MW, basis not stated",,2003.0,ECOPOWER CO LTD,,41.0074,141.3135,gppd
+139828,NSC Muroran Works power station,Coal,195.0,"MW, basis not stated",,1999.0,Nippon Steel & Sumitomo Metal,,42.3507,140.993,gppd
+139829,Nabara,Hydro,620.0,"MW, basis not stated",,,Chugoku,,34.5625,132.5167,gppd
+139830,Nagano,Hydro,220.0,"MW, basis not stated",,,EPDC,,35.8894,136.6881,gppd
+139831,Nagoya Power Plant 2,Coal,110.0,"MW, basis not stated",,2017.0,Nakayama Nagoya Kyodo Hatsuden,,35.0659,136.8778,gppd
+139832,Nagoya power station,Coal,259.0,"MW, basis not stated",,2007.0,Nakayama Nagoya,,35.0659,136.8775,gppd
+139833,Naie power station,Coal,350.0,"MW, basis not stated",,1969.0,Hokkaido Electric Power Co Inc,,43.422,141.8439,gppd
+139834,Nakoso power station,Coal,1700.0,"MW, basis not stated",,1986.0,Joban Kyodo Power Co,,36.9128,140.8128,gppd
+139835,Nanao-Ohta Shinko power station,Coal,1200.0,"MW, basis not stated",,1997.0,Hokuriku Electric Power Co,,37.0664,137.004,gppd
+139836,Nanko,Gas,1800.0,"MW, basis not stated",,,Kansai,,34.6177,135.4048,gppd
+139837,Nanyo Complex power station,Coal,481.0,"MW, basis not stated",,1996.0,Tosoh Corp,,34.0543,131.7578,gppd
+139839,Niihama Nishi power station,Coal,300.0,"MW, basis not stated",,1984.0,Sumitomo Joint Electric Power Co,,33.9545,133.2491,gppd
+139840,Niikappu,Hydro,200.0,"MW, basis not stated",,,Hokkaido,,42.6066,142.5569,gppd
+139841,Nishi Nagoya,Oil,1190.0,"MW, basis not stated",,,Chubu,,35.0326,136.8303,gppd
+139842,Nokanan,Hydro,30.0,"MW, basis not stated",,1971.0,HOKKAIDO ELECTRIC POWER CO INC,,43.4879,142.2196,gppd
+139843,Noshiro power station,Coal,1200.0,"MW, basis not stated",,1994.0,Tohoku Electric Power Co,,40.1912,139.9911,gppd
+139844,Numappara,Hydro,675.0,"MW, basis not stated",,,EPDC,,37.0938,139.9116,gppd
+139845,Nyugawa power station,Coal,250.0,"MW, basis not stated",,2003.0,Sumitomo Joint Electric Power Co,,33.9346,133.1149,gppd
+139846,Ogiri,"Other (biomass, waste, geothermal, ...)",35.0,"MW, basis not stated",,1996.0,KYUSHU ELECTRIC POWER CO,,31.9318,130.7977,gppd
+139847,Ohgishima,Gas,1221.0,"MW, basis not stated",,,OHGISHIMA POWER CO LTD,,35.4954,139.745,gppd
+139848,Ohi,Oil,1050.0,"MW, basis not stated",,,Tokyo,,35.6146,139.7567,gppd
+139849,Ohi,Nuclear,4710.0,"MW, basis not stated",,,Kansai,,35.5424,135.6544,gppd
+139850,Ohira,Hydro,500.0,"MW, basis not stated",,,Kyushu,,32.4206,130.7021,gppd
+139851,Oita IPP power station,Coal,330.0,"MW, basis not stated",,2002.0,NS Energy,,33.2687,131.6494,gppd
+139852,Oita Thermal Power Plant,Gas,657.0,"MW, basis not stated",,,OITA CO-OPERATIVE THERMAL POWE,,33.2672,131.7076,gppd
+139853,Okawachi,Hydro,1280.0,"MW, basis not stated",,,Kansai,,35.1306,134.7108,gppd
+139854,Okukiyotsu,Hydro,1000.0,"MW, basis not stated",,,EPDC,,36.8459,138.7662,gppd
+139855,Okumino,Hydro,1500.0,"MW, basis not stated",,,Chubu,,35.7387,136.6709,gppd
+139856,Okuniikappu,Hydro,44.0,"MW, basis not stated",,1963.0,HOKKAIDO ELECTRIC POWER CO INC,,42.6741,142.6779,gppd
+139857,Okutadami,Hydro,560.0,"MW, basis not stated",,,EPDC,,37.1529,139.2504,gppd
+139858,Okutataragi,Hydro,1932.0,"MW, basis not stated",,,Kansai,,35.2406,134.8617,gppd
+139859,Okuyahagi Daini,Hydro,780.0,"MW, basis not stated",,,Chubu,,35.195,137.4627,gppd
+139860,Okuyoshino,Hydro,1206.0,"MW, basis not stated",,,Kansai,,34.1178,135.8211,gppd
+139861,Omarugawa,Hydro,900.0,"MW, basis not stated",,,Kyusyu,,32.2478,131.3735,gppd
+139862,Onagawa,Nuclear,2174.0,"MW, basis not stated",,,Tohoku,,38.4,141.5,gppd
+139863,Onikobe,"Other (biomass, waste, geothermal, ...)",15.0,"MW, basis not stated",,1975.0,TOHOKU ELECTRIC POWER CO,,38.8098,140.7086,gppd
+139864,Onuma Plant,"Other (biomass, waste, geothermal, ...)",9.5,"MW, basis not stated",,1973.0,HOKKAIDO ELECTRIC POWER CO INC,,39.9813,140.7819,gppd
+139865,Osaki CoolGen Project,Coal,166.0,"MW, basis not stated",,2017.0,Osaki CoolGen Corp.,,34.2591,132.8723,gppd
+139866,Oshirakawa,Hydro,59.0,"MW, basis not stated",,1963.0,,,36.1412,136.8212,gppd
+139867,Otake,"Other (biomass, waste, geothermal, ...)",12.5,"MW, basis not stated",,1967.0,KYUSHU ELECTRIC POWER CO,,33.1217,131.1902,gppd
+139868,Otori,Hydro,182.0,"MW, basis not stated",,,EPDC,,37.2147,139.2139,gppd
+139869,Owase Mita,Oil,875.0,"MW, basis not stated",,,Chubu,,34.067,136.207,gppd
+139870,Reihoku power station,Coal,1400.0,"MW, basis not stated",,1999.0,Kyushu Electric Power Co,,32.4855,130.0429,gppd
+139871,Saijo power station,Coal,406.0,"MW, basis not stated",,1968.0,Shikoku Electric Power Co,,33.9327,133.1677,gppd
+139872,Sakaide,Oil,1500.0,"MW, basis not stated",,,Shikoku,,34.3419,133.8442,gppd
+139873,Sakaiko,Gas,2000.0,"MW, basis not stated",,,Kansai,,34.5704,135.4417,gppd
+139874,Sakata Kyodo power station,Coal,700.0,"MW, basis not stated",,1978.0,Sakata Kyodo Electric Power Co,,38.9686,139.8322,gppd
+139875,Sakuma,Hydro,350.0,"MW, basis not stated",,,EPDC,,35.0908,137.8047,gppd
+139876,Sendai,Oil,1000.0,"MW, basis not stated",,,Kyushu,,31.8579,130.1997,gppd
+139877,Sendai,Nuclear,1780.0,"MW, basis not stated",,,Kyushu,,31.8335,130.1887,gppd
+139878,Shika,Nuclear,1746.0,"MW, basis not stated",,,Hokuriku,,37.0609,136.7265,gppd
+139879,Shikoku Tachibana-wan power station,Coal,700.0,"MW, basis not stated",,2000.0,Shikoku Electric Power Co,,33.856,134.6513,gppd
+139880,Shimane,Nuclear,820.0,"MW, basis not stated",,,Chugoku,,35.5379,132.9991,gppd
+139881,Shimogo,Hydro,1000.0,"MW, basis not stated",,,EPDC,,37.3448,139.9087,gppd
+139882,Shin Kokura,Gas,1800.0,"MW, basis not stated",,,Kyushu,,33.9078,130.8614,gppd
+139883,Shin Nagoya,Gas,3058.0,"MW, basis not stated",,,Chubu,,35.0645,136.8767,gppd
+139884,Shin Nariwagawa,Hydro,303.0,"MW, basis not stated",,,Chugoku,,34.821,133.4028,gppd
+139885,Shin Oita,Gas,2295.0,"MW, basis not stated",,,Kyushu,,33.2672,131.7076,gppd
+139886,Shin Onoda power station,Coal,1000.0,"MW, basis not stated",,1986.0,Chugoku Electric Power Co,,33.969,131.1634,gppd
+139887,Shin Takasegawa,Hydro,1280.0,"MW, basis not stated",,,Tokyo,,36.4739,137.6897,gppd
+139888,Shin Toyone,Hydro,1125.0,"MW, basis not stated",,,EPDC,,35.1258,137.7606,gppd
+139889,Shinagawa,Gas,1140.0,"MW, basis not stated",,,Tokyo,,35.6199,139.7559,gppd
+139890,Shinanogawa,Hydro,177.0,"MW, basis not stated",,,Tokyo,,37.055,138.6828,gppd
+139891,Shinchi power station,Coal,2000.0,"MW, basis not stated",,1994.0,TEPCO,,37.8427,140.9456,gppd
+139892,Shiobara,Hydro,900.0,"MW, basis not stated",,,Tokyo,,36.9937,139.8671,gppd
+139893,Shiohama Chemical New power station,Coal,68.0,"MW, basis not stated",,2008.0,Mc Shiohama Energy Service Co,,34.9411,136.632,gppd
+139894,Sodegaura,Gas,3600.0,"MW, basis not stated",,,Tokyo,,35.4619,139.977,gppd
+139895,Sumikawa Akita,"Other (biomass, waste, geothermal, ...)",50.0,"MW, basis not stated",,1995.0,J-POWER,,39.9813,140.7822,gppd
+139896,Sumitomo Metals Kashima power station,Coal,507.0,"MW, basis not stated",,2007.0,Sumitomo Metal Industries Ltd,,35.9475,140.69,gppd
+139897,Sunagawa Daini power station,Coal,250.0,"MW, basis not stated",,1980.0,Hokkaido Electric Power Co Inc,,43.4639,141.891,gppd
+139898,Tadami,Hydro,65.0,"MW, basis not stated",,1989.0,,,37.3354,139.3004,gppd
+139899,Tagokura,Hydro,395.0,"MW, basis not stated",,,EPDC,,37.3113,139.2837,gppd
+139900,Takahama,Nuclear,3392.0,"MW, basis not stated",,,Kansai,,35.5223,135.5036,gppd
+139901,Takami,Hydro,200.0,"MW, basis not stated",,,Hokkaido,,42.4481,142.6236,gppd
+139902,Takasago power station,Coal,500.0,"MW, basis not stated",,1968.0,J-POWER,,34.7535,134.7663,gppd
+139903,Takehara power station,Coal,1300.0,"MW, basis not stated",,1978.0,J-POWER,,34.3373,132.9572,gppd
+139904,Taketoyo,Oil,1125.0,"MW, basis not stated",,,Chubu,,34.8244,136.9238,gppd
+139905,Takigami,"Other (biomass, waste, geothermal, ...)",25.0,"MW, basis not stated",,1996.0,MITSUBISHI MATERIALS CORP,,33.2115,131.2731,gppd
+139906,Takisato,Hydro,57.0,"MW, basis not stated",,1999.0,HOKKAIDO ELECTRIC POWER CO INC,,43.4437,142.2883,gppd
+139907,Tamahara,Hydro,1200.0,"MW, basis not stated",,,Tokyo,,36.8014,139.0406,gppd
+139908,Tamashima,Oil,1200.0,"MW, basis not stated",,,Chugoku,,34.5144,133.6873,gppd
+139909,Tanagawa Daini,Oil,1200.0,"MW, basis not stated",,,Kansai,,34.3216,135.1281,gppd
+139910,Tedorigawa Daiichi,Hydro,250.0,"MW, basis not stated",,,EPDC,,36.2683,136.6483,gppd
+139911,Tenzan,Hydro,600.0,"MW, basis not stated",,,Kyushu,,33.328,130.1066,gppd
+139912,Tobata,Gas,891.75,"MW, basis not stated",,,TOBATA COOP THERMAL POWER CO,,33.925,130.8468,gppd
+139913,Tokachi,Hydro,40.0,"MW, basis not stated",,1985.0,HOKKAIDO ELECTRIC POWER CO INC,,43.2407,142.9388,gppd
+139914,Tokai Daini,Nuclear,1100.0,"MW, basis not stated",,,Japan Atomic Power Co.,,36.4215,140.6028,gppd
+139915,Tomakomai Mill power station,Coal,73.0,"MW, basis not stated",,1986.0,Oji Paper Co Ltd,,42.6359,141.5886,gppd
+139916,Tomari,Nuclear,2000.0,"MW, basis not stated",,,Hokkaido,,43.0367,140.5125,gppd
+139917,Tomato-atsuma power station,Coal,1650.0,"MW, basis not stated",,1991.0,Hokkaido Electric Power Co Inc,,42.612,141.805,gppd
+139918,Tomura,Hydro,40.0,"MW, basis not stated",,1978.0,HOKKAIDO ELECTRIC POWER CO INC,,43.4331,142.884,gppd
+139919,Tosa power station,Coal,30.0,"MW, basis not stated",,2005.0,Taiheiyo Cement Corp,,33.534,133.5575,gppd
+139920,Toyama Shinko power station,Coal,1500.0,"MW, basis not stated",,1972.0,Hokuriku Electric Power Co,,36.7654,137.1286,gppd
+139921,Tsuruga,Nuclear,1160.0,"MW, basis not stated",,,Japan Atomic Power Co.,,35.7519,136.0189,gppd
+139922,Tsuruga power station,Coal,1200.0,"MW, basis not stated",,1996.0,Hokuriku Electric Power Co,,35.6724,136.0815,gppd
+139923,Uenotai,"Other (biomass, waste, geothermal, ...)",27.5,"MW, basis not stated",,1994.0,KYUSHU ELECTRIC POWER CO,,39.0012,140.6039,gppd
+139924,Uryu,Hydro,51.0,"MW, basis not stated",,1972.0,HOKKAIDO ELECTRIC POWER CO INC,,35.3478,140.3739,gppd
+139925,Wakayama,Gas,147.0,"MW, basis not stated",,2011.0,WAKAYAMA KYODO POWER CO INC,,34.2397,135.128,gppd
+139926,Yagisawa,Hydro,240.0,"MW, basis not stated",,,Tokyo,,36.9114,139.0564,gppd
+139927,Yahagi No.1,Hydro,61.0,"MW, basis not stated",,,Chubu,,35.2404,137.3913,gppd
+139928,Yamagawa,"Other (biomass, waste, geothermal, ...)",30.0,"MW, basis not stated",,1995.0,TOHOKU ELECTRIC POWER CO,,31.1908,130.6142,gppd
+139929,Yanai,Gas,1400.0,"MW, basis not stated",,,Chugoku,,33.953,132.1248,gppd
+139930,Yanaizu-Nishiyama,"Other (biomass, waste, geothermal, ...)",65.0,"MW, basis not stated",,1995.0,KYUSHU ELECTRIC POWER CO,,37.44,139.694,gppd
+139931,Yawata Works power station,Coal,149.0,"MW, basis not stated",,2000.0,Nippon Steel & Sumitomo Metal,,33.8982,130.8891,gppd
+139932,Yokkaichi,Gas,1245.0,"MW, basis not stated",,,Chubu,,34.9734,136.6462,gppd
+139933,Yokohama,Oil,3325.0,"MW, basis not stated",,,Tokyo,,35.4768,139.679,gppd
+139934,Yokosuka,Oil,2274.0,"MW, basis not stated",,,Tokyo,,35.2148,139.7173,gppd
+139935,Yokoyama,Hydro,70.0,"MW, basis not stated",,,Chubu,,35.5954,136.4563,gppd
+153835,豊前蓄電池変電所,Storage (BESS),50.4,"MW, basis not stated",,2016.0,,九州電力,33.628328,131.120516,osm
+153838,Nishi-Sendai Substation (Battery Demonstration Project),Storage (BESS),40.0,"MW, basis not stated",,,,東北電力株式会社,38.256902,140.644127,osm
+172500,アマテラス白石ソーラーファーム,Solar PV,162.0,MWdc,,,,アマテラス・ソーラー合同会社,38.077637,140.58249,osm
+172502,オニコウベ太陽光発電所,Solar PV,146.998,"MW, basis not stated",,2023.0,,JUWI自然電力オペレーション株式会社,38.805917,140.626672,osm
+172893,佐野市多田町太陽光発電所,Solar PV,32.0,"MW, basis not stated",,2022.0,,自然オペレーションズ株式会社,36.37652,139.612063,osm
+173386,鮫川青生野太陽光発電所,Solar PV,40.8,"MW, basis not stated",,,,合同会社鮫川エナジー,36.947028,140.57098,osm
+181303,NTT,Data center,,,,,,NTT,39.717334,141.142402,osm_dc
+175430,Equinix,Data center,,,,,,Equinix,35.617461,139.748147,osm_dc
+181541,NTT,Data center,,,,,,NTT,35.598005,139.345689,osm_dc
+181606,NTT,Data center,,,,,,NTT,34.960452,135.747002,osm_dc
+181608,,Data center,,,,,,,35.63699,139.725341,osm_dc
+181609,NTT,Data center,,,,,,NTT,34.694112,135.199462,osm_dc
+181611,NTT,Data center,,,,,,NTT,35.690531,140.038774,osm_dc
+181612,NTT,Data center,,,,,,NTT,35.63148,139.741996,osm_dc
+181613,NTT,Data center,,,,,,NTT,35.684554,139.703223,osm_dc
+181614,NTT,Data center,,,,,,NTT,34.6445,133.89838,osm_dc
+181649,,Data center,,,,,,KDDI,34.693046,135.534224,osm_dc
+176314,,Data center,,,,,,KDDI,35.687678,139.76445,osm_dc
+175222,KDDI,Data center,,,,,,,35.700241,139.750601,osm_dc
+181652,SoftBank,Data center,,,,,,,35.655191,139.760605,osm_dc
+181653,Rakuten,Data center,,,,,,,35.610534,139.629981,osm_dc
+181654,NTT Docomo,Data center,,,,,,NTT,35.684511,139.702937,osm_dc
+178286,NTT Docomo,Data center,,,,,,NTT,34.680732,135.514874,osm_dc
+181656,KDDI,Data center,,,,,,KDDI,35.16857,136.893702,osm_dc
+181657,NTT Docomo,Data center,,,,,,NTT,35.684562,139.703074,osm_dc
+181659,KDDI,Data center,,,,,,,33.600391,130.416022,osm_dc
+181660,KDDI,Data center,,,,,,,33.592531,130.388336,osm_dc
+181661,,Data center,,,,,,KDDI,34.693021,135.534294,osm_dc
+181662,NTTドコモ,Data center,,,,,,,34.338472,134.046976,osm_dc
+181663,NTT,Data center,,,,,,NTT,34.916869,135.687252,osm_dc
+176242,,Data center,,,,,,,34.675788,135.495496,osm_dc
+179443,NTT,Data center,,,,,,NTT,34.698557,135.503198,osm_dc
+181666,,Data center,,,,,,日立,34.728055,133.879097,osm_dc
+181667,,Data center,,,,,,TOKAIコミュニケーションズ,34.726202,133.878168,osm_dc
+181668,,Data center,,,,,,TIS,34.695597,135.499464,osm_dc
+181669,netXDC,Data center,,,,,,SCSK,34.896221,135.181911,osm_dc
+180975,,Data center,,,,,,,34.675725,135.495725,osm_dc
+181672,,Data center,,,,,,株式会社アット東京,35.652306,139.798142,osm_dc
+181673,,Data center,,,,,,ＳＣＳＫ株式会社,34.811296,135.492697,osm_dc
+181674,,Data center,,,,,,IIJ,35.494395,133.063916,osm_dc
+181675,,Data center,,,,,,エネコム,34.400591,132.475874,osm_dc
+181676,,Data center,,,,,,富士通,38.260112,140.877218,osm_dc
+181677,,Data center,,,,,,STNet,34.335817,134.093687,osm_dc
+181680,,Data center,,,,,,電算,36.644552,138.198986,osm_dc
+181681,NTT,Data center,,,,,,NTT,34.975805,135.747223,osm_dc
+181682,,Data center,,,,,,株式会社ＨＢＡ,43.066055,141.366057,osm_dc
+181683,,Data center,,,,,,株式会社I・TECソリューションズ,42.634793,141.603232,osm_dc
+181684,,Data center,,,,,,ほくでん情報テクノロジー株式会社,43.061758,141.361434,osm_dc
+181685,,Data center,,,,,,STNet,33.821475,132.777538,osm_dc
+181686,Next-MIC DataCenter,Data center,,,,,,南日本情報処理センター,31.534557,130.535608,osm_dc
+181688,,Data center,,,,,,TOKAIコミュニケーションズ,34.97018,138.382063,osm_dc
+181689,,Data center,,,,,,電算,36.653322,138.182037,osm_dc
+181690,,Data center,,,,,,東日本電信電話株式会社,36.645311,138.199335,osm_dc
+175886,NTT Data Osaka Dojima,Data center,,,,,,NTT,34.695515,135.491067,"osm_dc, wikidata_dc"
+181698,KDDI,Data center,,,,,,,33.586315,130.424674,osm_dc
+181704,KDDI,Data center,,,,,,KDDI,34.3432,134.047719,osm_dc
+181724,ドコモ,Data center,,,,,,NTT docomo,34.648198,133.918052,osm_dc
+181734,NTT,Data center,,,,,,NTT,33.42293,130.660037,osm_dc
+181764,Americable Datacenter,Data center,,,,,,,35.457093,139.433293,osm_dc
+181779,NTT,Data center,,,,,,NTT,34.741135,135.764446,osm_dc
+181782,Rakuten,Data center,,,,,,,35.610473,139.630181,osm_dc
+181888,唐木田テクノロジービル,Data center,,,,,,,35.613015,139.40032,osm_dc
+181889,Karakida 1 Building,Data center,,,,,,,35.613659,139.403931,osm_dc
+182389,NTT,Data center,,,,,,NTT,31.587103,130.557668,osm_dc
+176131,TYO3 Tokyo Data Center,Data center,,,,,,Digital Edge,35.69784,139.705759,osm_dc
+182462,京阪奈データセンター,Data center,,,,,,,34.741481,135.766367,osm_dc
+178647,Equinix Tokyo TY11,Data center,,,,,,,35.639741,139.792367,osm_dc
+182538,西東京データセンター 1号棟,Data center,,,,,,,35.717015,139.534838,osm_dc
+182555,,Data center,,,,,,,35.80733,140.11689,osm_dc
+182590,NEC Kobe System Center,Data center,,,,,,,34.724073,135.017334,osm_dc
+182649,野村総合研究所 東京第一DC,Data center,,,,,,,35.628076,139.420154,osm_dc
+175539,TYO2 Tokyo Data Center,Data center,,,,,,Digital Edge,35.687502,139.779566,osm_dc
+182897,西日本電話電信白島ビル,Data center,,,,,,,34.834732,135.495541,osm_dc
+182943,,Data center,,,,,,,35.807749,140.121643,osm_dc
+182944,SCSK netXDC,Data center,,,,,,,35.809335,140.120069,osm_dc
+175640,@Tokyo Chuo Center (CC1 & CC2),Data center,,,,,,,35.648525,139.792698,osm_dc
+183131,,Data center,,,,,,,35.610675,139.403494,osm_dc
+183132,,Data center,,,,,,,35.610123,139.402783,osm_dc
+180688,CTC Kobe,Data center,,,,,,CTC,34.864251,135.214405,osm_dc
+183311,NTT市川中山ビル,Data center,,,,,,NTT東日本,35.716219,139.941984,osm_dc
+175942,Equinix TY3,Data center,,,,,,Equinix,35.656703,139.803404,osm_dc
+183382,高知信用金庫バックアップセンター,Data center,,,,,,高知信用金庫,33.504628,133.487893,osm_dc
+178277,NTT TK2,Data center,,,,,,,35.671517,139.830398,osm_dc
+183462,KDDI Chikura Cable Landing Station,Data center,,,,,,KDDI,34.97059,139.960279,osm_dc
+183475,NTT,Data center,,,,,,NTT,31.523102,130.518041,osm_dc
+178283,NTT TK9,Data center,,,,,,,35.67569,139.829464,osm_dc
+183491,Equinix Tokyo TY5,Data center,,,,,,,35.655656,139.804098,osm_dc
+183492,,Data center,,,,,,,35.610723,139.402597,osm_dc
+183524,NTT,Data center,,,,,,NTT,34.663224,133.92681,osm_dc
+183672,KAGOYA データセンター A棟,Data center,,,,,,カゴヤ・ジャパン株式会社,34.748509,135.784725,osm_dc
+183673,KAGOYA データセンター B棟,Data center,,,,,,カゴヤ・ジャパン株式会社,34.748208,135.784645,osm_dc
+177262,Colt Shiohama,Data center,,,,,,,35.66386,139.812161,osm_dc
+183725,NTT西日本,Data center,,,,,,NTT西日本,33.210964,130.556974,osm_dc
+183745,NTT,Data center,,,,,,NTT,31.586653,130.558278,osm_dc
+183986,情報基盤センター,Data center,,,,,,,39.714155,141.136929,osm_dc
+184281,NTT,Data center,,,,,,NTT,31.562589,130.518502,osm_dc
+184296,NTT,Data center,,,,,,NTT,35.365697,139.388903,osm_dc
+184297,NTT,Data center,,,,,,NTT,31.615414,130.530282,osm_dc
+184311,,Data center,,,,,,,34.452075,133.255737,osm_dc
+184325,西東京データセンター 2号棟,Data center,,,,,,,35.717104,139.534238,osm_dc
+184330,NTT,Data center,,,,,,NTT,26.209124,127.759205,osm_dc
+184355,NTT,Data center,,,,,,NTT,35.529355,139.429177,osm_dc
+184368,NTT武蔵村山電話交換局,Data center,,,,,,NTT,35.755536,139.374504,osm_dc
+184443,NTT東日本 小曽木電話交換局,Data center,,,,,,NTT,35.811465,139.260408,osm_dc
+184510,Colt Osaka Keihanna Data Centre,Data center,,,,,,Colt data centre services,34.74663,135.764651,osm_dc
+184521,NTT,Data center,,,,,,NTT,33.782667,132.255603,osm_dc
+180651,Keppel Tokyo Data Centre 1,Data center,,,,,,,35.613273,139.400399,osm_dc
+184634,Ada Infrastructure TKW1-1,Data center,,,,,,,35.613595,139.404021,osm_dc
+184784,北九州データセンター1号棟,Data center,,,,,,IDCフロンティア,33.873982,130.792819,osm_dc
+184785,北九州データセンター2号棟,Data center,,,,,,IDCフロンティア,33.874259,130.792811,osm_dc
+184786,北九州データセンター3号棟,Data center,,,,,,IDCフロンティア,33.874259,130.791988,osm_dc
+184787,北九州データセンター4号棟,Data center,,,,,,IDCフロンティア,33.873965,130.791993,osm_dc
+184788,北九州データセンター5号棟,Data center,,,,,,IDCフロンティア,33.873618,130.792016,osm_dc
+184789,北九州データセンター6号棟,Data center,,,,,,IDCフロンティア,33.873901,130.791264,osm_dc
+184876,北九州データセンター7号棟,Data center,,,,,,IDCフロンティア,33.874364,130.79121,osm_dc
+184877,北九州データセンター8号棟,Data center,,,,,,IDCフロンティア,33.873791,130.790554,osm_dc
+184887,Equinix,Data center,,,,,,Equinix,35.806956,140.126213,osm_dc
+185035,三菱総研DCS,Data center,,,,,,,35.808687,140.121263,osm_dc
+185036,MCデジタル・リアルティ NRT10,Data center,,,,,,MCデジタル・リアルティ,35.809997,140.121448,osm_dc
+180945,MCデジタル・リアルティ NRT12,Data center,,,,,,MCデジタル・リアルティ,35.807388,140.118684,osm_dc
+185038,,Data center,,,,,,,35.807734,140.116745,osm_dc
+185099,Equinix,Data center,,,,,,,34.860522,135.508083,osm_dc
+180465,Google 印西データセンター,Data center,,,,,,Google,35.818308,140.132743,osm_dc
+185116,2B,Data center,,,,2024.0,,AirTrunk,35.791115,139.318132,osm_dc
+185117,2C,Data center,,,,2027.0,,AirTrunk,35.791988,139.317954,osm_dc
+185123,,Data center,,,,,,,34.452351,133.255707,osm_dc
+178281,東京第6データセンター,Data center,,,,,,NTTドコモビジネス,35.739509,139.766704,osm_dc
+185820,西東京データセンター 1号棟,Data center,,,,,,,35.717015,139.534539,osm_dc
+185831,Ada Infrastructure TKW1-2,Data center,,,,,,,35.609669,139.401857,osm_dc
+186051,さくらインターネット株式会社 石狩データセンター,Data center,,,,,,,43.177476,141.299891,osm_dc
+186126,2A,Data center,,,,2024.0,,AirTrunk,35.791234,139.319553,osm_dc
+186142,西東京データセンター 1号棟,Data center,,,,,,,35.717015,139.534539,osm_dc
+186819,いちごみなかみ新巻ECO発電所,Solar PV,12.02,"MW, basis not stated",,2020.0,,いちごECOエナジー株式会社,36.719627,138.930715,osm

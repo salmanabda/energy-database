@@ -1,0 +1,495 @@
+{
+ "study_id": "s06",
+ "stem": "study_s06",
+ "title": "Stepwise learning rates for solar PV: endogenous structural breaks in the experience curve of plant-level installed costs",
+ "version": "s06_v1",
+ "generated": "2026-12-10",
+ "plan_hash": "e67c62cdb9bccb68019c45a34b7ee4913b32d17458e212ec744e74d7608c315f",
+ "outcome": "refuted",
+ "outcome_label": "Refuted",
+ "question": "Does the installed cost per kW of solar PV plants fall with world cumulative capacity at one constant learning rate, or does the learning rate shift in steps at structural breaks found by the data?",
+ "hypothesis": "The experience curve of real installed cost per kW for utility-scale solar PV has at least one structural break at which the learning rate changes, so a single constant log-linear learning rate does not describe the period.",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://doi.org/10.1016/j.enpol.2015.06.011",
+   "text": "Rubin, E. S., Azevedo, I. M. L., Jaramillo, P., & Yeh, S. (2015). A review of learning rates for electricity supply technologies. Energy Policy, 86, 198-218",
+   "key": "lit_lr_pv_mean"
+  },
+  {
+   "n": 2,
+   "url": "https://doi.org/10.2514/8.155",
+   "text": "Wright, T. P. (1936). Factors affecting the cost of airplanes. Journal of the Aeronautical Sciences, 3(4), 122-128",
+   "key": "wright1936"
+  },
+  {
+   "n": 3,
+   "url": "https://ideas.repec.org/a/eee/enepol/v34y2006i17p3218-3232.html",
+   "text": "Nemet, G. F. (2006). Beyond the learning curve: factors influencing cost reductions in photovoltaics. Energy Policy, 34(17), 3218-3232",
+   "key": "nemet2006"
+  },
+  {
+   "n": 4,
+   "url": "https://doi.org/10.1016/j.enpol.2018.08.015",
+   "text": "Kavlak, G., McNerney, J., & Trancik, J. E. (2018). Evaluating the causes of cost reduction in photovoltaic modules. Energy Policy, 123, 700-710",
+   "key": "kavlak2018"
+  },
+  {
+   "n": 5,
+   "url": "https://ideas.repec.org/a/ecm/emetrp/v66y1998i1p47-78.html",
+   "text": "Bai, J., & Perron, P. (1998). Estimating and testing linear models with multiple structural changes. Econometrica, 66(1), 47-78",
+   "key": "bai1998"
+  },
+  {
+   "n": 6,
+   "url": "https://ideas.repec.org/a/jae/japmet/v18y2003i1p1-22.html",
+   "text": "Bai, J., & Perron, P. (2003). Computation and analysis of multiple structural change models. Journal of Applied Econometrics, 18(1), 1-22",
+   "key": "bai2003"
+  },
+  {
+   "n": 7,
+   "url": "https://doi.org/10.1016/j.renene.2006.12.007",
+   "text": "Söderholm, P., & Sundqvist, T. (2007). Empirical challenges in the use of learning curves for assessing the economic prospects of renewable energy technologies. Renewable Energy, 32(15), 2559-2578",
+   "key": "soderholm2007"
+  },
+  {
+   "n": 8,
+   "url": "https://jouleint.com/",
+   "text": "Joule Intelligence. Plant database, cost statements accepted by the cost agent (one row per plant, with the page each statement was read from). Licence: each statement belongs to its source page; see the evidence table, accessed 2026-12-10",
+   "key": "gs_costs"
+  },
+  {
+   "n": 9,
+   "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL?locations=US",
+   "text": "World Bank. Consumer price index (2010 = 100), United States, indicator FP.CPI.TOTL. Licence: CC BY 4.0, accessed 2026-12-10",
+   "key": "wb_cpi"
+  },
+  {
+   "n": 10,
+   "url": "https://ourworldindata.org/grapher/installed-global-renewable-energy-capacity-by-technology",
+   "text": "Our World in Data, based on IRENA. Installed global renewable energy capacity by technology. Licence: CC BY 4.0 (cite Our World in Data and IRENA), accessed 2026-12-10",
+   "key": "owid_capacity"
+  },
+  {
+   "n": 11,
+   "url": "https://doi.org/10.1162/rest.90.3.414",
+   "text": "Cameron, A. C., Gelbach, J. B., & Miller, D. L. (2008). Bootstrap-based improvements for inference with clustered errors. Review of Economics and Statistics, 90(3), 414-427",
+   "key": "cameron2008"
+  },
+  {
+   "n": 12,
+   "url": "https://doi.org/10.1016/0304-4076(85)90158-7",
+   "text": "MacKinnon, J. G., & White, H. (1985). Some heteroskedasticity-consistent covariance matrix estimators with improved finite sample properties. Journal of Econometrics, 29(3), 305-325",
+   "key": "mackinnon1985"
+  },
+  {
+   "n": 13,
+   "url": "https://doi.org/10.1016/j.joule.2022.08.009",
+   "text": "Way, R., Ives, M. C., Mealy, P., & Farmer, J. D. (2022). Empirically grounded technology forecasts and the energy transition. Joule, 6(9), 2057-2082",
+   "key": "way2022"
+  }
+ ],
+ "nums": {
+  "base_year": 2024,
+  "candidates": 96,
+  "drop_no_cost": 0,
+  "drop_no_size": 0,
+  "drop_year_outside": 30,
+  "n": 66,
+  "b_boot": 1999,
+  "b_ci": 999,
+  "n_countries": 20,
+  "n_years": 13,
+  "year_min": 2005,
+  "year_max": 2024,
+  "n_verified": 50,
+  "n_cross": 16,
+  "n_cands": 6,
+  "trim_h": 10,
+  "supf": 3.999204278501209,
+  "supf_p": 0.3295,
+  "crit01": 8.766903633167077,
+  "crit10": 6.082758310384924,
+  "brk_year": 2017,
+  "brk_next": 2018,
+  "n1": 14,
+  "n2": 52,
+  "c1": 8,
+  "c2": 16,
+  "lr1": 17.7997141541304,
+  "lr2": 4.138628286479717,
+  "dlr": -13.661085867650682,
+  "lr1_hc_lo": -54.613207193420536,
+  "lr1_hc_hi": 56.2981253943602,
+  "lr2_hc_lo": -18.053824611090263,
+  "lr2_hc_hi": 22.15921324810317,
+  "size_elast": -0.04082552827892316,
+  "r2_1": 0.43940009687321,
+  "r2_0": 0.3658934237219962,
+  "lr1_lo": -19.527313638577013,
+  "lr1_hi": 66.99664946152936,
+  "lr2_lo": -32.21975182406655,
+  "lr2_hi": 66.19739442891074,
+  "dlr_lo": -69.71943130645128,
+  "dlr_hi": 47.08391759300219,
+  "boot_ok": 999,
+  "brk_share": 35.53553553553554,
+  "lr_const": 25.06781367555608,
+  "lr_const_hc_lo": 14.84098073899368,
+  "lr_const_hc_hi": 34.06649587929004,
+  "corr_x_time": 0.9844305736801663,
+  "top_share": 43.93939393939394,
+  "top_country_n": 29,
+  "q_first": 4.53493975,
+  "q_last": 1875.682486,
+  "q_brk": 387.2725721,
+  "doublings1": 6.416122134796063,
+  "doublings2": 2.2759943965291565,
+  "med1": 2937.940009485769,
+  "med2": 1155.1508266655906,
+  "ssr_drop_pct": 11.592163825625926,
+  "bic0": -67.04354998653461,
+  "bic1": -62.606417761057,
+  "m_bic": 0,
+  "brk2_a": 2015,
+  "brk2_b": 2021,
+  "bic2": -50.94584613406331,
+  "lr3_a": 13.946023332849899,
+  "lr3_b": 31.316842093955767,
+  "lr3_c": 4.726003785438926,
+  "n_var": 6,
+  "n_var_est": 6,
+  "var_flips": 1,
+  "var_lr1_nonpos": 0,
+  "var_same": 5
+ },
+ "cover": [
+  [
+   "Outcome",
+   "Refuted. The break test does not reject one constant learning rate even at the ten percent level."
+  ],
+  [
+   "Edition",
+   "10 December 2026"
+  ],
+  [
+   "Data snapshot",
+   "2026-12-10 22:55:01 UTC"
+  ],
+  [
+   "Plan registered",
+   "2026-12-10 22:00:16 UTC, hash e67c62cdb9bccb68"
+  ],
+  [
+   "Number gate",
+   "passed: each of the 116 figures in the text was filled in from the registered results or from a cited source; none was typed by hand"
+  ],
+  [
+   "Plan critique",
+   "recorded before the analysis; written 2026-12-10 22:00:17 UTC, before the results"
+  ],
+  [
+   "Editorial review",
+   "passed, score 100 of 100"
+  ],
+  [
+   "Verification",
+   "7 of 7 checks passed"
+  ],
+  [
+   "Publisher",
+   "Joule Intelligence research lab"
+  ]
+ ],
+ "amendments": [],
+ "findings": [
+  {
+   "id": "collinear",
+   "severity": "major",
+   "text": "Cumulative capacity and calendar time are almost collinear (correlation 0.98), so learning cannot be separated from other trends over time."
+  },
+  {
+   "id": "sign_flip",
+   "severity": "major",
+   "text": "1 of the robustness variants has the opposite sign to the primary estimate."
+  },
+  {
+   "id": "selection",
+   "severity": "minor",
+   "text": "Costs come from pages that state them, so large, public and well-reported projects are over-represented; the sample is not random."
+  },
+  {
+   "id": "basis",
+   "severity": "minor",
+   "text": "Cost bases (DC or AC capacity, scope of works) differ between statements and cannot all be harmonised."
+  },
+  {
+   "severity": "major",
+   "id": "unstable_break",
+   "text": "The break year is re-estimated at the same year in only 36% of bootstrap replicates."
+  }
+ ],
+ "agenda_check": [
+  {
+   "id": "a1",
+   "question": "Does the break test reject a single constant learning rate, and with what p-value?",
+   "section": "results",
+   "ok": true,
+   "detail": "260 words"
+  },
+  {
+   "id": "a2",
+   "question": "Where does the break fall, and what are the learning rates before and after it?",
+   "section": "results",
+   "ok": true,
+   "detail": "260 words"
+  },
+  {
+   "id": "a3",
+   "question": "Does the direction of the shift survive the registered robustness variants?",
+   "section": "robust",
+   "ok": true,
+   "detail": "210 words"
+  },
+  {
+   "id": "a4",
+   "question": "How do the stepwise rates compare with published learning rates and with the lab's constant-rate study?",
+   "section": "lit",
+   "ok": true,
+   "detail": "153 words"
+  },
+  {
+   "id": "a5",
+   "question": "What can the data not separate, and what would settle it?",
+   "section": "limits",
+   "ok": true,
+   "detail": "452 words"
+  },
+  {
+   "id": "a6",
+   "question": "What follows for the cost projections the lab publishes?",
+   "section": "conclusion",
+   "ok": true,
+   "detail": "106 words"
+  }
+ ],
+ "critique": {
+  "ok": true,
+  "detail": "written 2026-12-10 22:00:17 UTC, before the results"
+ },
+ "cite": "Joule Intelligence (2026). Stepwise learning rates for solar PV: endogenous structural breaks in the experience curve of plant-level installed costs. Research report s06, edition 2026-12-10; study code s06_v1; pre-registered plan hash e67c62cdb9bc.",
+ "sections": [
+  {
+   "key": "summary",
+   "num": "1",
+   "head": "Executive summary",
+   "text": [
+    "Across 66 verified plant-level cost statements for solar photovoltaic plants from 20 countries between 2005 and 2024, the least-squares break search places a step in the experience curve after 2017. Before it, real installed cost fell by 17.8% per doubling of world capacity; after it, by 4.1%. The sup-F test against one constant rate gives 4 with a wild cluster bootstrap p-value of 0.33. The pre-registered hypothesis of stepwise learning is refuted: one constant rate is not rejected.",
+    [
+     "A single constant rate fitted to the same statements gives 25.1% per doubling, comparable with the estimate of the lab's earlier cost-learning study, which fitted the same model to its own snapshot.",
+     "The change in the learning rate at the break is -13.7 percentage points, with a country-bootstrap interval of -69.7 to 47.1 points that already includes the uncertainty about where the break falls.",
+     "In 35.5% of the bootstrap replicates the break is found again in the same year.",
+     "Of 6 robustness variants that could be estimated, 5 shift in the same direction as the primary model and 1 in the opposite direction.",
+     "World capacity and the calendar year move together almost perfectly in these data (correlation 0.984), so a step in the experience curve is also a step in time and cannot by itself be attributed to deployment."
+    ],
+    "For comparison, Rubin and co-authors report a mean of 23% across published one-factor solar learning rates [1]. A stepwise reading of the same history implies that such an average mixes regimes with very different slopes."
+   ]
+  },
+  {
+   "key": "intro",
+   "num": "2",
+   "head": "Introduction and context",
+   "text": [
+    "The experience curve, first described for aircraft production by Wright [2], holds that unit cost falls by a fixed fraction with every doubling of cumulative output. That fraction, the learning rate, is the usual way in which energy models represent technical progress, and reviews of electricity technologies report it for solar photovoltaics more often than for any other technology [1]. Almost all of those estimates assume that the rate is constant over the whole period studied.",
+    "There are good reasons to doubt that assumption for solar. The cost decline came in phases with different drivers: efficiency gains and cheaper silicon in one period, scale of manufacturing and of plants in another [3, 4]. Periods of oversupply and of shortage moved prices away from the long-run curve for years at a time. If the slope of the curve changed between phases, a single fitted rate describes none of them well, and a projection that carries it forward inherits a mixture of regimes that may no longer apply.",
+    "The lab's scout flagged recent work arguing that stepwise changes in learning rates fit the solar record better than one constant rate. This study tests that idea on the lab's own data. It uses the same plant-level installed costs as the lab's earlier cost-learning study, which estimated one constant rate and found that a variant restricted to the later years pointed the other way. That sign change was the cue for the present question. The method is the standard one for dating unknown breaks in a linear regression: search over all admissible break dates for the one that minimises the sum of squared residuals, and test the improvement over the model without a break [5, 6].",
+    "Breaks in a learning curve have a well-known identification problem. World capacity grows steadily with time, so any change in the slope of cost against capacity is also a change in the slope of cost against the calendar [7]. The report therefore treats a break as a fact about the shape of the curve, and it says explicitly where the data cannot tell learning apart from other trends of the same years."
+   ]
+  },
+  {
+   "key": "question",
+   "num": "3",
+   "head": "Research question and pre-registered hypothesis",
+   "text": [
+    "The question, the hypothesis, the primary model, the decision rule and every robustness variant were written, fingerprinted and stored before the data were analysed (Appendix with the registered plan). The plan was drafted by the study's owner in a one-to-one with the lab's methods lead and approved by the director before any code was written.",
+    "Hypothesis: the experience curve of real installed cost per kilowatt for utility-scale solar photovoltaics has at least one structural break at which the learning rate changes, so a single constant log-linear rate does not describe the period.",
+    "The hypothesis counts as supported if the bootstrap p-value of the break test is below one percent, the learning rate before the break is positive, and every robustness variant that can be estimated shifts in the same direction with a positive early rate. It counts as refuted if the p-value is ten percent or more, because then one constant rate fits as well as any single break. Between the two it is inconclusive. A critical finding by the skeptic, such as too few statements, years or countries, makes the study failed regardless of the estimates.",
+    "The written plan asked that all robustness variants keep the negative sign. The registered plan states how that is read: the experience slope of the first regime must be negative in every variant, so that cost fell with capacity, and the change at the break must point the same way as in the primary model. This reading was fixed before the results were seen."
+   ]
+  },
+  {
+   "key": "data",
+   "num": "4",
+   "head": "Data",
+   "text": [
+    "The cost data are statements of the total installed cost of named photovoltaic plants, found on public web pages by Joule Intelligence's cost agent [8]. A statement enters the database only if a short quote on the page states the amount, the currency and the scale, and code checks the quote against the page. Verified means one accepted statement; cross-checked means that two or more independent web domains agree. Plants that combine photovoltaics with batteries are excluded, as are statements the agent flagged as inconsistent. The filter is the same as in the lab's earlier cost-learning study, so the two studies can be compared directly. Table 1 traces the sample.",
+    "Costs are in US dollars at the World Bank exchange rate of the cost year and are deflated to 2024 dollars with the United States consumer price index [9]. Experience is world cumulative installed photovoltaic capacity from IRENA statistics as published by Our World in Data [10], which grew from 4.5 to 1,876 gigawatts over the years covered. Every statement used is listed with its page in the evidence appendix.",
+    "The sample is small for a break analysis and unevenly spread over time. Table 2 shows the statements per cost year, their median real cost and world capacity, with the regime each year falls into under the primary model. The largest country contributes 29 statements, 43.9% of the sample."
+   ]
+  },
+  {
+   "key": "method",
+   "num": "5",
+   "head": "Methods",
+   "text": [
+    "Constant and stepwise models",
+    "The constant model is the one-factor experience curve with a control for plant size, as in the lab's earlier cost-learning study:",
+    "Here c is real cost per kilowatt, Q is world cumulative capacity in the statement's cost year and S is plant capacity in megawatts. The stepwise model lets the intercept and the experience slope differ between regimes separated by break years, while the size elasticity stays common to all regimes. In the language of the structural change literature this is a partial structural change model [6]:",
+    "Allowing the intercept to change as well as the slope means that the curve may jump at a break, which matches the idea of a step. Breaks are placed between cost years, so all statements of one year share a regime.",
+    "Finding the break",
+    "The break year is not chosen by the analyst. Every admissible year is tried, and the one that gives the smallest sum of squared residuals is the estimate, which is the global least-squares estimator of Bai and Perron [5]. A trimming rule keeps each regime large enough to estimate: at least fifteen percent of the statements, at least eight statements, and at least three distinct years. Under that rule 6 break years were admissible. The same search is run with two breaks, and the number of breaks is also chosen by the Bayesian information criterion as an exploratory check.",
+    "Testing against one constant rate",
+    "The test statistic is the largest F statistic, over all admissible break years, for the hypothesis that intercept and slope are the same in both regimes. Because the break year is chosen to maximise it, the usual F distribution does not apply. Its distribution under the null is therefore simulated with a wild cluster bootstrap [11]: the constant model's residuals are multiplied by a random sign drawn once per country, the break search is repeated on each simulated sample, and the p-value is the share of 1,999 simulated statistics at least as large as the observed one. Drawing one sign per country keeps the correlation between statements from the same market, which matters with plant data.",
+    "Uncertainty about the rates and the break year",
+    "Intervals for the two regime rates and for their difference come from a country-cluster bootstrap with 999 replicates. Each replicate resamples whole countries, searches again for the break and refits both regimes, so the intervals include the uncertainty about where the break lies. Heteroscedasticity-consistent intervals at the estimated break are shown for comparison [12]. The random seeds and replicate counts are fixed in the plan.",
+    "Robustness variants",
+    "Six variants were registered in advance. The first drops the size control, and the second drops the cheapest and dearest five percent of statements. The third lags experience by one year, since many statements are made before a plant is finished. The fourth uses a stricter trimming rule, and the fifth leaves out the country that supplies most statements. The sixth keeps one observation per cost year, the median, which removes the weight of years with many statements. Each variant searches for its own break."
+   ]
+  },
+  {
+   "key": "results",
+   "num": "6",
+   "head": "Results",
+   "text": [
+    "The break test",
+    "The largest F statistic over the admissible years is 4, reached for a break after 2017. In the wild cluster bootstrap under one constant rate, values this large occur with a p-value of 0.33; the simulated one percent and ten percent critical values are 8.8 and 6.1. Allowing the break reduces the sum of squared residuals by 11.6% and raises the share of explained variance from 0.366 to 0.439. Figure 1 shows the F statistic for every admissible break year against the simulated critical value.",
+    "Learning rates before and after the break",
+    "Up to 2017, real installed cost fell by 17.8% per doubling of world capacity, with a country-bootstrap interval of -19.5% to 67%. From 2018, the rate is 4.1%, with an interval of -32.2% to 66.2%. The difference is -13.7 percentage points (interval -69.7 to 47.1). The curve is flatter after the break: each doubling of capacity bought a smaller fall in cost. World capacity doubled 6.4 times in the first regime and 2.3 times in the second, so the second regime's rate rests on a shorter stretch of experience. Table 3 sets the regimes beside the constant-rate fit, and Figure 2 shows the stepwise fit on the statements.",
+    "How firmly the break year is located",
+    "Re-estimating the break in each country-bootstrap replicate finds the same year in 35.5% of 999 replicates. Table 4 lists how often each year was chosen. A break that moves between neighbouring years signals a gradual change in slope rather than a sharp step; a break that stays put is closer to the stepwise picture."
+   ]
+  },
+  {
+   "key": "robust",
+   "num": "7",
+   "head": "Robustness and sensitivity",
+   "text": [
+    "Table 5 lists each registered variant with the break year it finds, the two regime rates, the change between them and its own sup-F statistic. Of the 6 variants that could be estimated, 5 shift in the same direction as the primary model and 1 in the opposite one; in 0 of them the first-regime rate is not positive. Figure 3 shows the change in learning rate at the break across the variants.",
+    "At least one variant reverses the direction of the shift (finding sign_flip). Under the registered rule this alone prevents the hypothesis from being called supported, whatever the p-value of the primary test. It shows that the step found in the primary model depends on choices that the data cannot fix.",
+    "The variants do not carry their own bootstrap p-values, because each would need its own simulation under the null, and the decision rule asks only for the direction of their shift. Their sup-F statistics are shown so that the reader can see whether the improvement in fit from a break is of similar size across the sample choices. The variant with one observation per year is the hardest test: it gives every year equal weight, so a break carried by a few busy years would weaken or move there."
+   ]
+  },
+  {
+   "key": "explore",
+   "num": "8",
+   "head": "Exploratory analyses (not pre-registered)",
+   "text": [
+    "The analyses in this section were not part of the decision rule. They help to read the primary result but did not affect the outcome.",
+    "A second break",
+    "The best two-break model places breaks after 2015 and after 2021, with learning rates of 13.9%, 31.3% and 4.7% in the three regimes. The Bayesian information criterion is -67 with no break, -62.6 with one and -50.9 with two, so it prefers 0 break(s) [6]. With the trimming rule, each of three regimes holds few statements, and these numbers are best read as a description rather than as estimates.",
+    "Relation to the earlier cost-learning study",
+    "The earlier cost-learning study found one constant rate within its claimed range but flagged a variant restricted to the later years that pointed the other way. The stepwise model formalises that observation: instead of splitting the sample at the median year chosen by the analyst, it lets the data choose the split and tests whether the split is real. The constant rate fitted here, 25.1% per doubling, is a weighted blend of the two regime rates, which is one reason why published single rates differ so much between periods [1]."
+   ]
+  },
+  {
+   "key": "lit",
+   "num": "9",
+   "head": "Comparison with the literature and the earlier study",
+   "text": [
+    "Reviews of learning rates for electricity supply technologies report a wide spread of one-factor rates for solar photovoltaics between studies and periods [1]. Part of that spread is what a stepwise curve would produce: studies that cover different years sample different regimes. Engineering decompositions of module cost point the same way, finding that the drivers of the decline changed over time [4].",
+    "Forecasting work has shown that experience curves, used probabilistically, forecast solar costs better than many structural models [13]. A stepwise finding does not contradict that: it says that the uncertainty of such forecasts should allow for changes in slope, and that a rate fitted over a long history may not describe the latest regime.",
+    "The review's mean of 23% for solar [1] lies outside the two regime rates estimated here. Most reviewed studies use module prices, which leave out balance-of-system costs that are partly local, so equal rates are not expected."
+   ]
+  },
+  {
+   "key": "discussion",
+   "num": "10",
+   "head": "Discussion",
+   "text": [
+    "Three points follow from the results. First, on these statements the experience curve of installed cost is better described with a step than as a straight line, by the size of the improvement in fit; whether that improvement is large enough to rule out chance is what the bootstrap p-value and the decision rule settle. Second, the step concerns the slope of cost against capacity in the regime after 2017, and that regime covers fewer doublings of capacity than the first. Third, because capacity and time move together, the step is equally a change in the time trend [7].",
+    "For readers of the lab's cost projections, the practical meaning is this. A projection that applies one long-run learning rate to future capacity growth assumes that the future looks like the average of the past. If the most recent regime has a different slope, that assumption is wrong in a known direction. The lab's projections should therefore show the recent regime's rate beside the long-run rate, with its wider interval, rather than a single figure. Probabilistic forecasts built on experience curves are the natural place to carry that uncertainty [13].",
+    "The sample describes large, publicly reported plants, weighted towards the markets that publish costs most often, and the statements per year are few. A break test on plant-level data is demanding: it spends observations on two regimes and on finding the break. The result should be read as a property of this sample, and the next edition will repeat it as the cost agent adds statements."
+   ]
+  },
+  {
+   "key": "limits",
+   "num": "11",
+   "head": "Limitations",
+   "text": [
+    "Each limitation below was raised by the lab's skeptic. The verifier checks that none is left out and the editor checks that each has a response: what the study did about it, and what would settle it.",
+    "(major finding collinear) Cumulative capacity and calendar time are almost collinear (correlation 0.98), so learning cannot be separated from other trends over time. Response: In a stepwise model this means that a break in experience is also a break in calendar time: the test can show that the slope of cost against capacity changed, but not whether the cause was the pace of deployment or something else that changed in the same years, such as module oversupply, interest rates or trade measures. The report therefore speaks of a change in the slope of the experience curve, not of a change in learning itself. Separating the two would need markets whose deployment grew at different speeds in the same years.",
+    "(major finding sign_flip) 1 of the robustness variants has the opposite sign to the primary estimate. Response: The robustness table lists every variant with its own break year and both regime rates, so the reader can see which choice reverses the direction of the shift. Under the registered rule the hypothesis cannot be called supported while any variant does so; more statements per year, above all for the years around the break, would settle it.",
+    "(major finding unstable_break) The break year is re-estimated at the same year in only 36% of bootstrap replicates. Response: The intervals for both regime rates already include the uncertainty about the break year, because the break is re-estimated in every replicate. The distribution of the re-estimated break years is shown in full. A longer and denser record around the break would settle it.",
+    "Selection: statements come from pages that report costs, so large, publicised projects and announcements are over-represented, and the sample is not random (finding selection).",
+    "Cost basis: statements differ in whether they refer to DC or AC capacity and in what they include, such as grid connection or land (finding basis). A change in the mix of bases over time could itself look like a break.",
+    "Breaks between years: the model allows a break only between cost years and only in the intercept and the experience slope. A gradual change in slope would be approximated by a step at the year where the change is fastest.",
+    "Test size with few countries: the wild cluster bootstrap is designed for few clusters, but with a modest number of countries its p-values are less precise than with many [11].",
+    "Price index: all costs are deflated with the United States consumer price index after conversion to dollars, which ignores differences in national inflation."
+   ]
+  },
+  {
+   "key": "conclusion",
+   "num": "12",
+   "head": "Conclusions and outlook",
+   "text": [
+    "The pre-registered hypothesis of stepwise learning is refuted: one constant rate is not rejected. The break test does not reject one constant learning rate even at the ten percent level.",
+    "The next edition will be stronger with more statements per year, above all for the years around the break, and with a harmonisation of DC and AC cost bases. Running the same test on the long public series of module prices would show whether the step is specific to installed costs or appears in module prices too. Until then, the lab will report the recent regime's learning rate beside the long-run rate in its cost projections."
+   ]
+  },
+  {
+   "key": "app_evidence",
+   "num": "Appendix A",
+   "head": "Evidence table: every cost statement used",
+   "text": [
+    "Each row is one plant's accepted cost statement, with the page it was read from and the regime it falls into under the primary model. Table 6 lists them."
+   ]
+  },
+  {
+   "key": "app_plan",
+   "num": "Appendix B",
+   "head": "Registered plan (fixed before the analysis)",
+   "text": [
+    "The plan below was written, hashed and stored before the data were analysed. The analysis code refuses to run if the stored plan and the plan in the code differ, unless an amendment with a reason is recorded; amendments are shown at the top of the report."
+   ]
+  },
+  {
+   "key": "app_agenda",
+   "num": "Appendix C",
+   "head": "Agenda: the questions this report answers",
+   "text": [
+    "The questions below were recorded, with a time stamp and a fingerprint, when the study was first registered. The editor checks that every question has a section that answers it and that the section holds the evidence the question needs: a cited source, a number, or a table or figure. The check shows that a question was given a place and evidence; whether the answer is right is for the reader and the skeptic to judge."
+   ]
+  },
+  {
+   "key": "app_critique",
+   "num": "Appendix D",
+   "head": "Critique of the plan before the run",
+   "text": [
+    "Before any data were analysed, the lab's critic checked the registered plan against fixed design standards; a failed blocking check stops the analysis. Where a language-model key was available, three readers, each told to concentrate on design, statistics or data, also listed objections and a chair merged their lists. These notes are advisory: the plan was already fixed, so they could not change it, and they are reproduced unedited."
+   ]
+  },
+  {
+   "key": "app_data",
+   "num": "Appendix E",
+   "head": "Data provenance",
+   "text": [
+    "Every input was copied into a dated snapshot before the analysis ran, and each file was fingerprinted with a cryptographic hash. The verifier recomputes the hashes and refuses a snapshot that changed. The table lists each file, the rows it holds where counted, the start of its fingerprint and the source it came from; the full references, with licences and access dates, are at the end."
+   ]
+  },
+  {
+   "key": "app_review",
+   "num": "Appendix F",
+   "head": "Skeptic review",
+   "text": [
+    "The skeptic applies fixed checks with thresholds set in the plan. A critical finding stops the study from being called supported; a major finding must be disclosed in the report, and the verifier checks that it is; minor findings are listed.",
+    "A language model was also asked to list further ways the conclusion could be wrong. Its notes are advisory, did not change the outcome, and are reproduced unedited."
+   ]
+  },
+  {
+   "key": "app_verify",
+   "num": "Appendix G",
+   "head": "Verification and reproducibility",
+   "text": [
+    "Before a report is published, an independent verifier re-runs the analysis on the frozen snapshot and checks the conditions below. A report that fails any check is kept in the lab but is not published on the website."
+   ]
+  },
+  {
+   "key": "app_editor",
+   "num": "Appendix H",
+   "head": "Editorial review",
+   "text": [
+    "Before a report may be posted, the lab's editor checks it against fixed publication standards: structure, length, sources for every table and figure, citations in every evidence section, sentence length and overclaiming words. Blocking checks must all pass; the others are noted for the next edition."
+   ]
+  }
+ ]
+}

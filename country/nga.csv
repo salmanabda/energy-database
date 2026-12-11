@@ -1,0 +1,30 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11979,Ibadan,Solar PV,10.0,"MW, basis not stated",,,,,7.455,3.885,gppd
+24672,FUPRE Solar Farm,Solar PV,1.35,"MW, basis not stated",,,,,5.569062,5.838015,osm
+24704,Eko Atlantica Solar Farm,Solar PV,2.0,"MW, basis not stated",,,,,6.419802,3.409747,osm
+24719,Rite Foods,Solar PV,1.0,"MW, basis not stated",,,,,6.820212,3.848132,osm
+24720,Tulip Cocoa Processing Co,Solar PV,2.35,"MW, basis not stated",,,,,6.787682,4.005083,osm
+24741,Unizik solar farm,Solar PV,2.0,"MW, basis not stated",,,,,6.25387,7.122145,osm
+24742,Alex Ekwueme Federal University,Solar PV,1.115,"MW, basis not stated",,,,,6.127158,8.13834,osm
+24745,Joseph Sarwuan Tarka University Makurdi (Jostum),Solar PV,3.5,"MW, basis not stated",,2020.0,,JOSTUM,7.7844,8.618507,osm
+24770,Modibbo Adama University,Solar PV,1.8,"MW, basis not stated",,,,,9.193447,12.488873,osm
+24782,Usmanu Danfodiyo University,Solar PV,2.0,"MW, basis not stated",,,,,13.134633,5.225053,osm
+24789,Nigerian Defence Academy,Solar PV,2.5,"MW, basis not stated",,,,,10.606093,7.379253,osm
+24793,Kumbotso,Solar PV,10.0,"MW, basis not stated",,2023.0,,Haske Solar Company,11.918073,8.421002,osm
+24807,"Bayero University, Kano (BUK)",Solar PV,7.1,"MW, basis not stated",,,,,11.983101,8.431577,osm
+24824,Federal University Gashua,Solar PV,1.8,"MW, basis not stated",,,,,12.880866,11.013315,osm
+24825,University of Maiduguri,Solar PV,12.0,"MW, basis not stated",,,,,11.794345,13.205051,osm
+140639,Alaoji,Gas,1074.0,"MW, basis not stated",,,Niger Delta Power Holding Limited,Alaoji Generation Company Limited,5.067,7.3216,gppd
+140640,Calabar,Gas,561.0,"MW, basis not stated",,,Niger Delta Power Holding Limited,Calabar Generation Company Limited,5.0702,8.3394,gppd
+140641,Gbarain,Gas,225.0,"MW, basis not stated",,,Niger Delta Power Holding Limited,Gbarain Generation Company Limited,4.798,5.897,gppd
+140642,Ibom Power,Gas,190.0,"MW, basis not stated",,,,,4.5644,7.568,gppd
+140643,Ihovbor,Gas,450.0,"MW, basis not stated",,,Niger Delta Power Holding Limited,Ihovbor Generation Company Limited,6.4065,5.6828,gppd
+140644,Jebba,Hydro,540.0,"MW, basis not stated",,1985.0,Government of Nigeria,,9.138,4.7883,gppd
+140645,Kainji,Hydro,760.0,"MW, basis not stated",,,Government of Nigeria,,9.8641,4.6124,gppd
+140646,Olorunsogo II,Gas,750.0,"MW, basis not stated",,,Niger Delta Power Holding Limited,Olorunsogo Generation Company Limited,6.8982,3.2041,gppd
+140647,Omoku,Gas,150.0,"MW, basis not stated",,,Sahara Power,,5.39,6.6632,gppd
+140648,Omotosho II,Gas,500.0,"MW, basis not stated",,,,,6.7357,4.7106,gppd
+140649,Sapele,Gas,450.0,"MW, basis not stated",,,Niger Delta Power Holding Limited,Sapele Generation Company Limited,5.9254,5.645,gppd
+140650,Shiroro,Hydro,600.0,"MW, basis not stated",,,Government of Nigeria,,9.9724,6.8353,gppd
+181761,College Of Natural & Applied Sciences Laboratory Complex,Data center,,,,,,Lecturers,6.74167,5.403555,osm_dc
+186390,PANTAMI CBT CENTRE,Data center,,,,,,,10.270055,11.167978,wikidata_dc

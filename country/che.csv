@@ -1,0 +1,224 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+12543,Courgenay,Solar PV,15.0,"MW, basis not stated",,,,,47.41,7.13,gppd
+12544,Neuendorf,Solar PV,5.21,"MW, basis not stated",,,,Migros-Verteilbetrieb Neuendorf,47.308581,7.785067,"gppd, osm"
+67950,SIG solar 3,Solar PV,1.0,"MW, basis not stated",,2005.0,,,46.189994,6.027776,osm
+70278,SolarPayerne,Solar PV,6.0,"MW, basis not stated",,,,,46.813191,6.933508,osm
+70424,Madrisa Solar,Solar PV,11.0,MWdc,,2025.0,,"Madrisa Solar AG (Repower, Kloster, EKZ each 1/3)",46.902507,9.877017,osm
+87232,,Solar PV,2.106,"MW, basis not stated",,,,,47.155688,7.281415,osm
+87239,,Solar PV,1.38,"MW, basis not stated",,,,,47.143282,7.536667,osm
+87243,,Solar PV,3.6,"MW, basis not stated",,,,,46.778323,7.599706,osm
+87245,,Solar PV,1.278,"MW, basis not stated",,,,,47.064387,7.601107,osm
+87247,,Solar PV,1.1,"MW, basis not stated",,,,,47.072074,7.567854,osm
+87248,,Solar PV,1.0,"MW, basis not stated",,,,,47.076814,7.568306,osm
+87255,,Solar PV,1.626,"MW, basis not stated",,,,,47.195052,7.60239,osm
+87256,,Solar PV,1.432,"MW, basis not stated",,,,,47.15832,7.559453,osm
+87257,,Solar PV,5.0,"MW, basis not stated",,,,,47.171325,7.562209,osm
+87267,Solaranlage Riverside Zuchwil,Solar PV,5.76,"MW, basis not stated",,2015.0,,Riverside Zuchwil,47.209128,7.555414,osm
+87270,,Solar PV,1.709,"MW, basis not stated",,,,,47.219738,7.575821,osm
+87271,,Solar PV,1.798,"MW, basis not stated",,,,,47.205009,7.580785,osm
+87274,,Solar PV,1.2,"MW, basis not stated",,,,,47.217592,7.623294,osm
+87275,,Solar PV,2.413,"MW, basis not stated",,,,,47.278438,7.70114,osm
+87284,,Solar PV,2.051,"MW, basis not stated",,,,,47.303975,7.77331,osm
+87296,AlpinSolar,Solar PV,2.2,"MW, basis not stated",,2021.0,,,46.860895,9.027452,osm
+87298,,Solar PV,4.3,"MW, basis not stated",,,,,47.564616,9.089991,osm
+143459,Aarau Stadt,Hydro,16.93,"MW, basis not stated",,,,,47.3925,8.0442,gppd
+143460,Aarberg,Hydro,15.2,"MW, basis not stated",,1968.0,,,47.0378,7.272,gppd
+143461,Ackersand 1,Hydro,29.2,"MW, basis not stated",,1909.0,,,46.2389,7.8747,gppd
+143462,Airolo,Hydro,60.0,"MW, basis not stated",,1947.0,,,46.5285,8.6088,gppd
+143463,Albbruck,Hydro,84.9,"MW, basis not stated",,1933.0,,,47.5908,8.1295,gppd
+143465,Altendorf (Buchs),Hydro,3.56,"MW, basis not stated",,1928.0,,,47.1674,9.4779,gppd
+143466,Amsteg,Hydro,120.0,"MW, basis not stated",,1923.0,,,46.7713,8.6696,gppd
+143467,Amsteg-Regulierzentrale,Hydro,1.73,"MW, basis not stated",,1998.0,,,46.7713,8.6696,gppd
+143468,Ardon,Hydro,52.0,"MW, basis not stated",,1960.0,,,46.2106,7.2578,gppd
+143469,Arniberg,Hydro,13.0,"MW, basis not stated",,1910.0,,,46.7713,8.6696,gppd
+143470,Augst,Hydro,35.0,"MW, basis not stated",,1912.0,,,47.5356,7.7147,gppd
+143471,Bannwil,Hydro,28.5,"MW, basis not stated",,1970.0,,,47.234,7.731,gppd
+143472,Bassecourt,Hydro,1.03,"MW, basis not stated",,1920.0,,,47.3383,7.2449,gppd
+143473,Bavona,Hydro,140.0,"MW, basis not stated",,1966.0,,,46.4114,8.6174,gppd
+143474,Beznau,Hydro,19.5,"MW, basis not stated",,1902.0,,,47.5525,8.2286,gppd
+143475,Beznau-Wehrkraftwerk,Hydro,6.2,"MW, basis not stated",,2001.0,,,47.5525,8.2286,gppd
+143476,Biasca,Hydro,324.0,"MW, basis not stated",,1959.0,,,46.3335,8.9798,gppd
+143477,Biaschina,Hydro,141.0,"MW, basis not stated",,1966.0,,,46.372,8.9161,gppd
+143478,Bieudron,Hydro,1285.0,"MW, basis not stated",,1999.0,,,46.1855,7.2512,gppd
+143479,Bitsch (Biel),Hydro,340.0,"MW, basis not stated",,1969.0,,,46.3336,8.0086,gppd
+143480,Bocki 1,Hydro,8.7,"MW, basis not stated",,1931.0,,,46.8188,8.6505,gppd
+143481,Bremgarten-Zufikon,Hydro,20.0,"MW, basis not stated",,1975.0,,,47.3511,8.3421,gppd
+143482,Campo Vallemaggia,Hydro,1.28,"MW, basis not stated",,2002.0,,,46.2885,8.4958,gppd
+143483,Campocologno 1,Hydro,50.0,"MW, basis not stated",,1907.0,,,46.2334,10.1421,gppd
+143484,Campocologno 2,Hydro,1.62,"MW, basis not stated",,1950.0,,,46.2334,10.1421,gppd
+143485,Castasegna,Hydro,100.0,"MW, basis not stated",,1959.0,,,46.3339,9.5179,gppd
+143486,Cavergno,Hydro,114.0,"MW, basis not stated",,1955.0,,,46.3452,8.6062,gppd
+143487,Cerentino,Hydro,1.38,"MW, basis not stated",,2004.0,,,46.3053,8.5539,gppd
+143488,Ceresa 1,Hydro,2.0,"MW, basis not stated",,1950.0,,,46.477,8.8013,gppd
+143489,Champsec,Hydro,8.7,"MW, basis not stated",,1930.0,,,46.0581,7.243,gppd
+143490,Chancy-Pougny,Hydro,54.0,"MW, basis not stated",,1925.0,,,46.1604,5.9766,gppd
+143491,Châtelard-Vallorcine,Hydro,260.5,"MW, basis not stated",,1978.0,,,46.0615,6.9586,gppd
+143492,Croix,Hydro,66.0,"MW, basis not stated",,1957.0,,,46.3087,7.4356,gppd
+143493,Dallenwil,Hydro,18.24,"MW, basis not stated",,1962.0,,,46.9242,8.3879,gppd
+143494,Dietikon,Hydro,2.94,"MW, basis not stated",,1933.0,,,47.4017,8.4001,gppd
+143495,Eglisau,Hydro,46.9,"MW, basis not stated",,1920.0,,,47.5748,8.4733,gppd
+143496,Etzelwerk Altendorf,Hydro,135.0,"MW, basis not stated",,1937.0,,,47.1631,8.7848,gppd
+143497,Felsen,Hydro,1.45,"MW, basis not stated",,,,,47.0906,9.343,gppd
+143498,Felsenau,Hydro,11.5,"MW, basis not stated",,1909.0,,,46.9688,7.4391,gppd
+143499,Fieschertal,Hydro,64.0,"MW, basis not stated",,1975.0,,,46.422,8.1454,gppd
+143500,Filisur,Hydro,65.0,"MW, basis not stated",,1967.0,,,46.6721,9.688,gppd
+143501,Fionnay (Dixence),Hydro,306.0,"MW, basis not stated",,1957.0,,,46.0731,7.4034,gppd
+143502,Fionnay (Mauvoisin),Hydro,140.0,"MW, basis not stated",,1958.0,,,46.1573,7.2092,gppd
+143503,Fuhren (Gental)  Innertkirchen,Hydro,10.3,"MW, basis not stated",,1961.0,,,46.7272,8.3337,gppd
+143504,Gabi,Hydro,11.33,"MW, basis not stated",,1957.0,,,46.1882,8.0702,gppd
+143505,Giessen,Hydro,1.9,"MW, basis not stated",,,,,47.1892,8.9964,gppd
+143506,Giumaglio,Hydro,8.94,"MW, basis not stated",,1967.0,,,46.2743,8.6821,gppd
+143507,Gondo,Hydro,46.0,"MW, basis not stated",,1952.0,,,46.1961,8.1505,gppd
+143508,Gordola,Hydro,132.5,"MW, basis not stated",,1965.0,,,46.1825,8.8573,gppd
+143509,Grimsel 1 (Grimselsee),Hydro,32.5,"MW, basis not stated",,1974.0,,,46.5654,8.3278,gppd
+143511,Grimsel 2,Hydro,348.0,"MW, basis not stated",,1981.0,,,46.5654,8.3278,gppd
+143512,Grono,Hydro,37.5,"MW, basis not stated",,1965.0,,,46.2468,9.1493,gppd
+143513,Gurtnellen,Hydro,6.6,"MW, basis not stated",,1900.0,,,46.7401,8.6247,gppd
+143514,Hackeren,Hydro,1.2,"MW, basis not stated",,2003.0,,,46.8365,8.0423,gppd
+143515,Hagneck 1 (M3 M4 u. M5),Hydro,12.7,"MW, basis not stated",,1900.0,,,47.1324,7.2441,gppd
+143516,Handeck 1,Hydro,100.0,"MW, basis not stated",,1932.0,,,46.6167,8.3077,gppd
+143517,Handeck 3 (Isogyre),Hydro,55.0,"MW, basis not stated",,1976.0,,,46.617,8.3063,gppd
+143518,Hinterthal (Muota),Hydro,8.8,"MW, basis not stated",,1960.0,,,46.9768,8.765,gppd
+143519,Hospental,Hydro,2.0,"MW, basis not stated",,1902.0,,,46.6196,8.5698,gppd
+143520,Ilanz 2,Hydro,49.5,"MW, basis not stated",,1992.0,,,46.7741,9.2046,gppd
+143521,Innertkirchen 2,Hydro,62.0,"MW, basis not stated",,1967.0,,,46.7086,8.226,gppd
+143522,Isenthal (Bolzbach),Hydro,12.0,"MW, basis not stated",,1955.0,,,46.882,8.6161,gppd
+143523,Kallnach,Hydro,8.3,"MW, basis not stated",,1913.0,,,47.0203,7.2355,gppd
+143524,Kandergrund,Hydro,19.0,"MW, basis not stated",,1911.0,,,46.5496,7.6604,gppd
+143525,Kandersteg (Dorf),Hydro,1.03,"MW, basis not stated",,1996.0,,,46.4947,7.6733,gppd
+143526,Kandersteg (Zilfuri),Hydro,1.5,"MW, basis not stated",,1903.0,,,46.4947,7.6733,gppd
+143527,Kernkraftwerk Beznau,Nuclear,760.0,"MW, basis not stated",,,Axpo AG,Axpo AG,47.552,8.2281,gppd
+143528,Kernkraftwerk Gösgen,Nuclear,1010.0,"MW, basis not stated",,1979.0,Kernkraftwerk Gösgen-Däniken AG,Kernkraftwerk Gösgen-Däniken AG,47.3656,7.968,gppd
+143529,Kernkraftwerk Leibstadt,Nuclear,1245.0,"MW, basis not stated",,1984.0,Kernkraftwerk leibstadt AG,Kernkraftwerk Leibstadt AG,47.6012,8.1845,gppd
+143530,Kernkraftwerk Mühleberg,Nuclear,390.0,"MW, basis not stated",,1972.0,BWK FMB Energie AG,BKW FMB Energie AG,46.9689,7.2684,gppd
+143531,Kleintal (Isenthal),Hydro,1.18,"MW, basis not stated",,1959.0,,,46.882,8.6161,gppd
+143532,Klingnau,Hydro,42.6,"MW, basis not stated",,1935.0,,,47.6097,8.2375,gppd
+143533,Klusi,Hydro,1.3,"MW, basis not stated",,1946.0,,,46.6667,7.5333,gppd
+143534,La Dernier,Hydro,28.0,"MW, basis not stated",,1903.0,,,46.7126,6.3789,gppd
+143535,La Goule,Hydro,5.6,"MW, basis not stated",,,,,47.1528,6.9969,gppd
+143536,La Peuffeyre,Hydro,24.0,"MW, basis not stated",,1927.0,,,46.2521,7.0114,gppd
+143537,Ladral,Hydro,5.1,"MW, basis not stated",,1973.0,,,46.7737,9.1085,gppd
+143539,Lavey,Hydro,90.0,"MW, basis not stated",,1950.0,,,46.2213,7.0148,gppd
+143540,Le Chalet,Hydro,2.6,"MW, basis not stated",,,,,46.2364,7.0269,gppd
+143541,Les Moyats,Hydro,1.6,"MW, basis not stated",,,,,46.9559,6.7478,gppd
+143542,Lessoc,Hydro,8.56,"MW, basis not stated",,1973.0,,,46.5048,7.0621,gppd
+143543,Letten,Hydro,5.0,"MW, basis not stated",,,,,47.3667,8.55,gppd
+143544,Leuggelbach,Hydro,1.0,"MW, basis not stated",,1930.0,,,46.9763,9.0459,gppd
+143545,Limmern,Hydro,1000.0,"MW, basis not stated",,2016.0,,,46.8489,9.0118,gppd
+143546,Linthal (Limmern),Hydro,34.4,"MW, basis not stated",,1964.0,,,46.8489,9.0118,gppd
+143547,Linthkraft  Netstal,Hydro,1.42,"MW, basis not stated",,1923.0,,,47.062,9.0553,gppd
+143548,Lostallo,Hydro,25.0,"MW, basis not stated",,1958.0,,,46.313,9.1967,gppd
+143549,Luchsingen,Hydro,3.5,"MW, basis not stated",,1940.0,,,46.9664,9.0371,gppd
+143550,Martigny-Bourg,Hydro,22.0,"MW, basis not stated",,1908.0,,,46.0906,7.0637,gppd
+143551,Martina,Hydro,84.0,"MW, basis not stated",,1994.0,,,46.8842,10.4627,gppd
+143552,Massaboden,Hydro,7.2,"MW, basis not stated",,,,,46.35,7.9667,gppd
+143553,Matte,Hydro,1.16,"MW, basis not stated",,,,,46.9481,7.4474,gppd
+143554,Mels (KW Stoffel),Hydro,3.3,"MW, basis not stated",,1931.0,,,47.0456,9.4232,gppd
+143555,Montbovon,Hydro,31.0,"MW, basis not stated",,,,,46.4882,7.0437,gppd
+143556,Montcherand,Hydro,15.5,"MW, basis not stated",,1908.0,,,46.7336,6.5082,gppd
+143557,Monthey (Tine),Hydro,9.8,"MW, basis not stated",,1963.0,,,46.2555,6.9607,gppd
+143558,Mulin,Hydro,1.6,"MW, basis not stated",,1907.0,,,46.7429,8.9872,gppd
+143559,Nendaz,Hydro,392.0,"MW, basis not stated",,1960.0,,,46.1822,7.248,gppd
+143560,Neuewelt,Hydro,1.07,"MW, basis not stated",,1998.0,,,47.5233,7.6175,gppd
+143561,Niederried,Hydro,15.0,"MW, basis not stated",,1963.0,,,47.0031,7.241,gppd
+143562,Oberems (Argessa),Hydro,8.2,"MW, basis not stated",,1926.0,,,46.2815,7.6953,gppd
+143563,Obermatt,Hydro,31.95,"MW, basis not stated",,1905.0,,,46.8702,8.3744,gppd
+143564,Obermatt-Nebenzentrale,Hydro,1.97,"MW, basis not stated",,1963.0,,,46.8702,8.3744,gppd
+143565,Oberrickenbach,Hydro,8.7,"MW, basis not stated",,1937.0,,,46.8877,8.4173,gppd
+143566,Olivone,Hydro,102.0,"MW, basis not stated",,1962.0,,,46.5296,8.9436,gppd
+143567,Peccia (Sambuco),Hydro,54.0,"MW, basis not stated",,1955.0,,,46.4076,8.6477,gppd
+143568,Perlen 1 (WTA HF),Hydro,1.0,"MW, basis not stated",,,,,47.1094,8.362,gppd
+143569,Perlen 2 (WTA PF),Hydro,1.15,"MW, basis not stated",,,,,47.1094,8.362,gppd
+143570,Pintrun,Hydro,6.48,"MW, basis not stated",,1944.0,,,46.7395,8.8287,gppd
+143571,Piottino,Hydro,72.9,"MW, basis not stated",,1932.0,,,46.4426,8.8395,gppd
+143572,Plons,Hydro,4.5,"MW, basis not stated",,1948.0,,,47.0456,9.4232,gppd
+143573,Pont de la Tine,Hydro,10.6,"MW, basis not stated",,1913.0,,,46.2253,7.3037,gppd
+143574,Ponte Brolla,Hydro,3.1,"MW, basis not stated",,1904.0,,,46.1879,8.7491,gppd
+143575,Pradella,Hydro,300.0,"MW, basis not stated",,1970.0,,,46.805,10.3327,gppd
+143576,Pravizin 1 (Bruggwiti),Hydro,5.0,"MW, basis not stated",,1901.0,,,47.0906,9.343,gppd
+143577,Realta,Hydro,26.0,"MW, basis not stated",,1949.0,,,46.6826,9.3157,gppd
+143578,Reckingen,Hydro,39.5,"MW, basis not stated",,1941.0,,,46.4699,8.2416,gppd
+143579,Reichenau,Hydro,19.06,"MW, basis not stated",,1962.0,,,46.5333,9.2,gppd
+143580,Rempen,Hydro,66.24,"MW, basis not stated",,1926.0,,,47.1385,8.8974,gppd
+143581,Riddes,Hydro,258.0,"MW, basis not stated",,1956.0,,,46.1728,7.2236,gppd
+143582,Risi,Hydro,4.5,"MW, basis not stated",,1925.0,,,47.0998,9.0641,gppd
+143583,Ritom,Hydro,44.0,"MW, basis not stated",,1920.0,,,46.5136,8.6783,gppd
+143584,Safien Platz,Hydro,90.0,"MW, basis not stated",,1957.0,,,46.6826,9.3157,gppd
+143585,Sahli (Glattalp),Hydro,9.3,"MW, basis not stated",,1970.0,,,46.9157,8.8842,gppd
+143586,Sainte - Anne,Hydro,2.9,"MW, basis not stated",,1999.0,,,46.5403,7.0861,gppd
+143587,Sassello,Hydro,20.8,"MW, basis not stated",,1951.0,,,46.2351,9.1262,gppd
+143588,Schaffhausen,Hydro,28.9,"MW, basis not stated",,1964.0,,,47.6973,8.6349,gppd
+143589,Schlappin,Hydro,6.1,"MW, basis not stated",,1928.0,,,46.95,9.75,gppd
+143590,Sedrun 1,Hydro,150.0,"MW, basis not stated",,1968.0,,,46.6816,8.7786,gppd
+143591,Sella,Hydro,1.93,"MW, basis not stated",,1991.0,,,46.5285,8.6088,gppd
+143592,Seujet,Hydro,8.7,"MW, basis not stated",,1994.0,,,46.2042,6.1355,gppd
+143593,Siebnen,Hydro,51.52,"MW, basis not stated",,1926.0,,,47.1745,8.8978,gppd
+143594,Soazza,Hydro,83.0,"MW, basis not stated",,1961.0,,,46.3659,9.2216,gppd
+143595,Spiez,Hydro,18.66,"MW, basis not stated",,,,,46.6847,7.6911,gppd
+143596,Stalden (KWM),Hydro,185.0,"MW, basis not stated",,1965.0,,,46.2403,7.8744,gppd
+143597,Stalden (Kloster),Hydro,1.27,"MW, basis not stated",,1941.0,,,46.2403,7.8744,gppd
+143598,Stalvedro (AET),Hydro,14.0,"MW, basis not stated",,1968.0,,,46.5136,8.6783,gppd
+143599,Stampa,Hydro,5.0,"MW, basis not stated",,1926.0,,,46.0156,8.9453,gppd
+143600,Stechelberg,Hydro,4.3,"MW, basis not stated",,1905.0,,,46.5431,7.9015,gppd
+143601,Strick,Hydro,1.22,"MW, basis not stated",,1912.0,,,47.2605,9.5027,gppd
+143602,Sublin 1,Hydro,10.61,"MW, basis not stated",,,,,46.2521,7.0114,gppd
+143603,Tenero-Centrale di dotazione,Hydro,4.25,"MW, basis not stated",,1972.0,,,46.1814,8.851,gppd
+143604,Thusis,Hydro,4.6,"MW, basis not stated",,1968.0,,,46.6972,9.4394,gppd
+143605,Ticinetto,Hydro,2.9,"MW, basis not stated",,1907.0,,,46.4226,8.8431,gppd
+143606,Tinizong,Hydro,69.5,"MW, basis not stated",,1954.0,,,46.5824,9.6173,gppd
+143607,Trempel,Hydro,1.8,"MW, basis not stated",,1925.0,,,47.2476,9.1705,gppd
+143608,Turgi,Hydro,1.0,"MW, basis not stated",,1902.0,,,47.492,8.2541,gppd
+143609,Turtmann,Hydro,23.9,"MW, basis not stated",,1925.0,,,46.3015,7.702,gppd
+143610,Unteraa (Lungerersee),Hydro,54.0,"MW, basis not stated",,1921.0,,,46.8333,8.1806,gppd
+143612,Valeis,Hydro,1.2,"MW, basis not stated",,1982.0,,,47.0326,9.4341,gppd
+143613,Verbano 1,Hydro,119.0,"MW, basis not stated",,1953.0,,,46.1201,8.7118,gppd
+143614,Verbois,Hydro,102.8,"MW, basis not stated",,1943.0,,,46.1927,6.0281,gppd
+143615,Vernayaz (CFF),Hydro,92.0,"MW, basis not stated",,1927.0,,,46.1367,7.0391,gppd
+143616,Vissoie,Hydro,50.0,"MW, basis not stated",,1958.0,,,46.2163,7.5854,gppd
+143617,Wernisberg,Hydro,20.4,"MW, basis not stated",,1966.0,,,47.011,8.6454,gppd
+143618,Wettingen,Hydro,25.35,"MW, basis not stated",,1933.0,,,47.4705,8.3164,gppd
+143619,Wettingen-Dotierzentrale,Hydro,2.1,"MW, basis not stated",,2007.0,,,47.4705,8.3164,gppd
+143620,Windisch,Hydro,1.59,"MW, basis not stated",,,,,47.479,8.2184,gppd
+143621,Wolfenschiessen,Hydro,6.6,"MW, basis not stated",,1945.0,,,46.9032,8.3942,gppd
+143622,Wynau,Hydro,12.0,"MW, basis not stated",,1996.0,,,47.2557,7.8163,gppd
+143623,Zermeiggern,Hydro,74.0,"MW, basis not stated",,1966.0,,,46.0824,7.9572,gppd
+143624,Zervreila,Hydro,22.0,"MW, basis not stated",,1958.0,,,46.6128,9.1779,gppd
+153398,Ingenbohl Akkuspeicher,Storage (BESS),20.0,"MW, basis not stated",,2020.0,,,47.000079,8.627224,osm
+153399,,Storage (BESS),18.0,"MW, basis not stated",,2018.0,,EKZ,47.376117,8.678189,osm
+153400,,Storage (BESS),2.5,"MW, basis not stated",,,,Baumgarten Solar AG,47.218439,9.001572,osm
+153403,,Storage (BESS),5.0,"MW, basis not stated",,,,St. Gallisch-Appenzellische Kraftwerke AG,47.463477,9.58424,osm
+153901,,Storage (BESS),50.0,"MW, basis not stated",,,,Axpo,46.769391,8.668181,osm
+153902,,Storage (BESS),8.6,"MW, basis not stated",,,,Energie Uri,46.770258,8.667006,osm
+177935,Rechenzentrum Paulstrasse 12,Data center,,,,,,AXA Winterthur,47.500859,8.720685,osm_dc
+181217,OIZ,Data center,,,,,,,47.415257,8.564131,osm_dc
+181342,Colobâle,Data center,,,,,,Colobâle AG,47.522966,7.675072,osm_dc
+176029,GEN01,Data center,,,,,,Stack Infrastructure,46.165376,6.107211,osm_dc
+181467,24 hours fiberwork ag,Data center,,,,2018.0,,,47.064375,8.277522,osm_dc
+178795,Datacenter Thurgau,Data center,,,,,,EKT AG,47.561965,8.887552,osm_dc
+181502,RZ CAMPUS,Data center,,,,,,Bund,47.571275,8.888471,osm_dc
+179943,Rechenzentrum Stollen Luzern,Data center,,,,,,EWL AG,47.04169,8.324619,osm_dc
+175221,Equinix GV1,Data center,,,,,,Equinix,46.20356,6.144226,osm_dc
+175355,colozüri.ch,Data center,,,,,,NTS Colocation AG,47.383252,8.495354,osm_dc
+175429,CERN Computer Centre,Data center,,,,,,CERN,46.232454,6.045958,osm_dc
+182076,Rechenzentrum Albis,Data center,,,,,,Organisation und Informatik der Stadt Zürich,47.377533,8.494883,osm_dc
+175851,GLB2,Data center,,,,,,green.ch,47.432707,8.558677,osm_dc
+175189,Digital Realty ZUR1,Data center,,,,,,Digital Realty,47.432685,8.557284,osm_dc
+175695,Equinix GV2,Data center,,,,,,Equinix,46.207942,6.098156,osm_dc
+177550,Green Datacenter Zurich City (Schlieren),Data center,,,,,,Green Datacenter AG,47.403602,8.437894,osm_dc
+176626,Swisscom Lausanne-Savoie,Data center,,,,,,Swisscom,46.520343,6.623446,osm_dc
+175900,NTT Zurich 1 Data Center,Data center,,,,,,NTT,47.448571,8.540876,osm_dc
+176093,BrainServe,Data center,,,,,,,46.546506,6.573289,osm_dc
+183259,Equinix ZRH5,Data center,,,,,,"Equinix, Inc.",47.405793,8.46069,osm_dc
+177770,RZO - Rechenzentrum Ostschweiz,Data center,,,,,,,47.357463,9.449827,osm_dc
+176092,Equinix ZRH5,Data center,,,,,,"Equinix, Inc.",47.40563,8.461788,osm_dc
+183578,Datacube Biel,Data center,,,,,,Netrics AG,47.15577,7.279132,osm_dc
+179726,NorthC data centers Basel,Data center,,,,,,,47.512524,7.615494,osm_dc
+183970,Digital Realty ZUR2,Data center,,,,2020.0,,Digital Realty,47.433462,8.55673,osm_dc
+184052,ZRH1,Data center,,,,,,Vantage Data Centers,47.500455,8.761453,osm_dc
+179979,STACK Infrastructre - ZUR01A,Data center,,,,,,STACK Infrastructre,47.600957,8.541656,osm_dc
+179727,NorthC Biel data center,Data center,,,,,,,47.155768,7.279149,osm_dc
+184429,Digital Realty ZUR3,Data center,,,,2022.0,,Digital Realty,47.434284,8.557789,osm_dc
+179012,Green Metro-Campus Zürich Datacenter M,Data center,,,,,,Green Datacenter AG,47.481101,8.462368,osm_dc
+185623,Stack Infrastructure ZUR02,Data center,,,,2027.0,,Stack Infrastructure,47.693116,8.584546,osm_dc
+178220,,Data center,,,,,,Vantage Data Centers,47.500212,8.760674,osm_dc
+186324,Swiss Fort Knox,Data center,,,,,,,46.4856,7.25417,wikidata_dc

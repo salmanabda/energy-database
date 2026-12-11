@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel><title>Joule Intelligence Podcast</title><link>https://jouleint.com/podcast.html</link><atom:link href="https://jouleint.com/podcast/feed.xml" rel="self" type="application/rss+xml"/><language>en</language><description>A monthly episode from Joule Intelligence on what the energy data says: solar and storage, grids and flexibility, fuel and power prices, and the research behind them.</description><copyright>© 2026 Joule Intelligence</copyright><lastBuildDate>Mon, 07 Dec 2026 06:00:00 +0000</lastBuildDate><itunes:author>Joule Intelligence</itunes:author><itunes:subtitle>Energy data and research, once a month</itunes:subtitle><itunes:summary>A monthly episode from Joule Intelligence on what the energy data says: solar and storage, grids and flexibility, fuel and power prices, and the research behind them.</itunes:summary><itunes:type>episodic</itunes:type><itunes:explicit>false</itunes:explicit><itunes:image href="https://jouleint.com/podcast/cover.png"/><image><url>https://jouleint.com/podcast/cover.png</url><title>Joule Intelligence Podcast</title><link>https://jouleint.com/podcast.html</link></image><itunes:category text="Technology"></itunes:category><itunes:category text="Science"><itunes:category text="Earth Sciences"/></itunes:category><itunes:owner><itunes:name>Joule Intelligence</itunes:name><itunes:email>info@jouleint.com</itunes:email></itunes:owner>
+<item><title>Joule Intelligence: Deciphering the Energy Transition</title><link>https://jouleint.com/podcast.html#ep001-why-battery-prices-drop-while-gas-spikes</link><guid isPermaLink="false">https://jouleint.com/podcast/ep001-why-battery-prices-drop-while-gas-spikes</guid><pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate><description>Joule Intelligence discusses how green energy costs are misunderstood due to misleading headlines and static market assumptions. The hosts evaluate capital expenditures and localized data across wind, solar, and battery storage to reveal the true economics of the energy transition. They highlight the massive scaling required and why localized insights are vital for navigating future capital allocation.
+
+Chapters:
+(0:00) Introduction to Energy Market Chaos
+(3:32) Analyzing Renewable and Fossil Fuel Costs
+(8:34) Examining Solar and Wind Installation Economics
+(12:34) Battery Storage and Grid Scale Realities
+(17:38) Fossil Fuel Volatility and Natural Gas Insights
+(21:55) The Strategic Implications of Global Data
+
+Show notes and transcript: https://jouleint.com/podcast.html#ep001-why-battery-prices-drop-while-gas-spikes</description><itunes:summary>Joule Intelligence discusses how green energy costs are misunderstood due to misleading headlines and static market assumptions. The hosts evaluate capital expenditures and localized data across wind, solar, and battery storage to reveal the true economics of the energy transition. They highlight the massive scaling required and why localized insights are vital for navigating future capital allocation.
+
+Chapters:
+(0:00) Introduction to Energy Market Chaos
+(3:32) Analyzing Renewable and Fossil Fuel Costs
+(8:34) Examining Solar and Wind Installation Economics
+(12:34) Battery Storage and Grid Scale Realities
+(17:38) Fossil Fuel Volatility and Natural Gas Insights
+(21:55) The Strategic Implications of Global Data
+
+Show notes and transcript: https://jouleint.com/podcast.html#ep001-why-battery-prices-drop-while-gas-spikes</itunes:summary><enclosure url="https://jouleint.com/podcast/audio/ep001-why-battery-prices-drop-while-gas-spikes.m4a" length="17698262" type="audio/x-m4a"/><itunes:duration>1452</itunes:duration><itunes:episode>1</itunes:episode><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit></item>
+</channel></rss>

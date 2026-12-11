@@ -1,0 +1,1 @@
+window.__pvRaw("MLT",{"55269":[["type","way"],["id",961675225],["lat",35.8087215],["lon",14.527253550000001],["area_m2",28474.6],["tag operator","Hili Energy"],["tag plant:method","photovoltaic"],["tag plant:output:electricity","2.4 MW"],["tag plant:source","solar"],["tag power","plant"],["tag start_date","2020-10-1"],["tag website","https://www.hili.company/en/energy"]]});

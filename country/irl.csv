@@ -1,0 +1,212 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+51527,Knockglass Solar Farm,Solar PV,7.0,"MW, basis not stated",,2022.0,,,51.95149,-8.896311,osm
+51528,,Solar PV,8.0,"MW, basis not stated",,,,Amarenco Solar Inniscarra Limited,51.908037,-8.668131,osm
+51529,Dromalour Solar Farm,Solar PV,5.0,"MW, basis not stated",,2024.0,Amarenco Solar Kanturk Limited,Amarenco Solar Energy,52.154172,-8.910261,osm
+51532,Monaraha Solar Farm,Solar PV,21.0,"MW, basis not stated",,,,Statkraft,52.372402,-7.893656,osm
+51536,Cooltubbrid West Solar Farm,Solar PV,4.0,"MW, basis not stated",,,,Elgin Energy,52.191451,-7.434203,osm
+51537,,Solar PV,7.3,"MW, basis not stated",,2022.0,,MSD Ballydine,52.362466,-7.519302,osm
+51538,Curraghmartin Solar Farm,Solar PV,4.0,"MW, basis not stated",,2022.0,,EDF Renewables,52.280191,-7.189075,osm
+51540,Coolroe Solar Farm,Solar PV,5.0,"MW, basis not stated",,2022.0,,EDF Renewables,52.26839,-6.845573,osm
+51541,Arrabawn Co-Op Solar Farm,Solar PV,5.6,"MW, basis not stated",,,,Arrabawn Co-Operative Society Limited,52.855449,-8.197926,osm
+51542,Tirlán Solar Farm,Solar PV,8.0,"MW, basis not stated",,2026.0,Tirlán Limited,Powercomm,52.795629,-7.364746,osm
+51549,Timahoe North Solar Farm,Solar PV,108.0,"MW, basis not stated",,2024.0,,Bord na Móna;ESB,53.359716,-6.85745,osm
+51550,Hortland Solar Farm,Solar PV,25.0,"MW, basis not stated",,,,Neoen,53.377504,-6.793848,osm
+51552,Liffey Meats Solar Farm,Solar PV,4.43,"MW, basis not stated",,,,Liffey Meats,53.850828,-7.204532,osm
+51738,Blusheens Solar Farm,Solar PV,8.0,"MW, basis not stated",,2022.0,,EDF Renewables,52.247193,-6.422638,osm
+51741,Davidstown Solar Farm,Solar PV,5.0,"MW, basis not stated",,,,Davidstown Renewables Ltd,52.471529,-6.628249,osm
+51742,Macallian Solar Farm,Solar PV,15.0,"MW, basis not stated",,,,NTR,52.539844,-6.519648,osm
+51743,Gorey Solar Farm,Solar PV,7.0,"MW, basis not stated",,,,NTR,52.650399,-6.268241,osm
+51744,Millvale Solar Farm,Solar PV,15.0,"MW, basis not stated",,2022.0,,BNRGN Millvale Ltd (Bord Gáis Energy;Neoen),52.994588,-6.110213,osm
+52547,Pickering Forest Solar Farm,Solar PV,25.0,"MW, basis not stated",,,,Elgin Energy Services,53.332013,-6.575165,osm
+52548,Damastown Solar Farm,Solar PV,2.4,"MW, basis not stated",,,,Guerbet,53.414511,-6.427032,osm
+52549,Harlockstown Solar Farm,Solar PV,31.5,"MW, basis not stated",,,,Statkraft,53.493376,-6.41733,osm
+52550,Irishtown Solar Farm,Solar PV,32.0,"MW, basis not stated",,2026.0,,Statkraft,53.441601,-6.363033,osm
+52551,Dublin Airport Solar Farm,Solar PV,9.0,"MW, basis not stated",,2025.0,,,53.420425,-6.302409,osm
+52552,Muckerstown Solar Farm,Solar PV,48.0,"MW, basis not stated",,,,Statkraft,53.473111,-6.386712,osm
+52553,Bullstown Solar Farm,Solar PV,8.42,"MW, basis not stated",,,,ESB Generation and Wholesale Markets,53.48914,-6.367669,osm
+52554,Kilsallaghan Solar Farm,Solar PV,30.0,"MW, basis not stated",,,,Statkraft,53.470819,-6.329156,osm
+52556,Hilltown Solar Farm,Solar PV,18.0,"MW, basis not stated",,,,Neoen,53.57569,-6.424087,osm
+52557,Garballagh Lower Solar Farm,Solar PV,95.0,"MW, basis not stated",,2022.0,,Highfield Energy,53.654686,-6.455604,osm
+52558,Gaskinstown Solar Farm,Solar PV,70.0,"MW, basis not stated",,,,Highfield Solar,53.6443,-6.44722,osm
+53449,Dunderrow Solar Farm,Solar PV,5.6,"MW, basis not stated",,2021.0,,Enerpower,51.725943,-8.571388,osm
+53450,Lysaghtstown Solar Farm,Solar PV,131.0,"MW, basis not stated",,2024.0,,Voltalia,51.935749,-8.230753,osm
+53451,Rathnaskilloge Solar Farm,Solar PV,65.0,"MW, basis not stated",,,,Highfield Solar,52.159075,-7.446188,osm
+53452,Rosspile Solar Farm,Solar PV,95.0,"MW, basis not stated",,2022.0,,Highfield Energy,52.31024,-6.739148,osm
+53453,Clonfad Solar Farm,Solar PV,175.0,"MW, basis not stated",,2024.0,,Statkraft,53.456283,-7.202388,osm
+53499,Tullabeg Solar Farm,Solar PV,83.9,"MW, basis not stated",,2024.0,,Voltalia,52.611664,-6.391197,osm
+53728,South Meath Solar Farm,Solar PV,80.5,"MW, basis not stated",,2023.0,,Greencoat Renewables,53.448794,-6.531675,osm
+53729,Fidorfe Solar Farm,Solar PV,68.0,"MW, basis not stated",,,,Statkraft,53.466439,-6.423704,osm
+53730,Ballymacarney Solar Farm,Solar PV,56.0,"MW, basis not stated",,2022.0,,Statkraft,53.450696,-6.365381,osm
+139475,Aghada,Gas,528.0,"MW, basis not stated",,,ESBPG,,51.8347,-8.2362,gppd
+139477,Altagowlan,Wind,7.6,"MW, basis not stated",,2005.0,,,54.1222,-8.1486,gppd
+139478,Ardnacrusha,Hydro,86.0,"MW, basis not stated",,,ESBPG,,52.7056,-8.6128,gppd
+139479,Ballincollig Hill,Wind,13.3,"MW, basis not stated",,2009.0,,,52.3096,-9.5892,gppd
+139480,Ballinlough/Ikerrin,Wind,2.55,"MW, basis not stated",,2006.0,,,52.8301,-8.0752,gppd
+139481,Ballywater,Wind,42.0,"MW, basis not stated",,2006.0,,,52.5387,-6.2396,gppd
+139482,Barranafaddock,Wind,32.4,"MW, basis not stated",,2015.0,Element Power,,52.179,-8.091,gppd
+139483,Bellacorick,Wind,6.45,"MW, basis not stated",,1992.0,,,54.1126,-9.5875,gppd
+139484,Bindoo,Wind,48.0,"MW, basis not stated",,2007.0,,,54.0108,-7.1142,gppd
+139485,Boggeragh,Wind,57.0,"MW, basis not stated",,2009.0,,,52.0396,-8.9154,gppd
+139486,Boggeragh 2,Wind,66.7,"MW, basis not stated",,2015.0,Craydel Group,,52.0396,-8.9154,gppd
+139487,Bruckana,Wind,39.6,"MW, basis not stated",,2014.0,Bord au Mona,,52.7846,-7.6688,gppd
+139488,Castledockrell,Wind,41.4,"MW, basis not stated",,2011.0,Castledockrell Wind Group Limited,,52.5898,-6.6391,gppd
+139489,Cloghboola,Wind,46.0,"MW, basis not stated",,2015.0,Gaelectric,,52.3454,-9.4513,gppd
+139490,Coomacheo,Wind,41.4,"MW, basis not stated",,2008.0,SSE Renewables,,52.0174,-9.1545,gppd
+139491,Crocane,Wind,1.6,"MW, basis not stated",,2010.0,,,51.844,-8.1557,gppd
+139492,Cuillalea,Wind,3.4,"MW, basis not stated",,2004.0,,,53.8485,-9.0712,gppd
+139493,Cushaling,Oil,116.0,"MW, basis not stated",,,Edenderry,,53.2926,-7.0866,gppd
+139494,Derrybrien,Wind,60.0,"MW, basis not stated",,2006.0,ESBI,,53.0937,-8.6095,gppd
+139495,Derrynadivva,Wind,8.0,"MW, basis not stated",,2009.0,,,53.9104,-9.3408,gppd
+139496,Dublin Bay Power,Gas,415.0,"MW, basis not stated",,,Synergen,,53.34,-6.2049,gppd
+139497,Edenderry,Oil,117.6,"MW, basis not stated",,,Edenderry,,53.2902,-7.0845,gppd
+139498,Garracummer,Wind,42.5,"MW, basis not stated",,2012.0,Bord Gais,,52.642,-8.1479,gppd
+139499,Gavagh Glebe,Wind,26.0,"MW, basis not stated",,,Gaelectric,,54.1603,-8.2221,gppd
+139500,Geevagh,Wind,5.0,"MW, basis not stated",,2006.0,B9,,54.1417,-8.2673,gppd
+139501,Glenough,Wind,32.5,"MW, basis not stated",,2011.0,ABO Wind,,52.6386,-8.0786,gppd
+139502,Great Island,Oil,216.0,"MW, basis not stated",,,Endesa,,52.2793,-6.9935,gppd
+139503,Huntstown,Gas,343.0,"MW, basis not stated",,,Viridian,,53.4119,-6.3261,gppd
+139504,Huntstown Phase II,Gas,404.0,"MW, basis not stated",,,Viridian,,53.4119,-6.3261,gppd
+139505,Kilgarvan,Wind,45.0,"MW, basis not stated",,2006.0,SWS,,51.9342,-9.3269,gppd
+139506,Kill Hill,Wind,36.8,"MW, basis not stated",,2014.0,Brookfield Renewable Energy,,52.5394,-7.7745,gppd
+139507,Knockacummer 1,Wind,87.0,"MW, basis not stated",,2013.0,Brookfield Renewable Energy,,52.2788,-9.0988,gppd
+139508,Knocknagoum,Wind,44.5,"MW, basis not stated",,2013.0,Invis Energy,,52.3412,-9.5676,gppd
+139509,Largan Hill,Wind,5.9,"MW, basis not stated",,2000.0,B9,,53.9475,-8.5596,gppd
+139510,Lee,Hydro,27.0,"MW, basis not stated",,,ESBPG,,51.8833,-8.6333,gppd
+139511,Lenanavea,Wind,4.5,"MW, basis not stated",,2010.0,,,53.9241,-9.3505,gppd
+139512,Lisheen,Wind,54.0,"MW, basis not stated",,2009.0,SWS,,52.7589,-7.7167,gppd
+139513,Mace Upper,Wind,2.4,"MW, basis not stated",,2009.0,,,53.7707,-8.971,gppd
+139514,Marina No ST,Gas,88.0,"MW, basis not stated",,,ESBPG,,51.9,-8.4458,gppd
+139515,Meentycat,Wind,72.0,"MW, basis not stated",,2005.0,SSE Renewables,,54.8702,-7.8562,gppd
+139516,Monaincha Bog (Gate 3),Wind,32.55,"MW, basis not stated",,2014.0,Element Power/Blackrock,,52.9348,-7.7054,gppd
+139517,Moneypoint power station,Coal,915.0,"MW, basis not stated",,1986.0,Electricity Supply Board,,52.6074,-9.4237,gppd
+139518,Mount Lucas,Wind,84.0,"MW, basis not stated",,2014.0,,,53.2811,-7.2207,gppd
+139519,Mountain Lodge,Wind,34.5,"MW, basis not stated",,2008.0,ESBI,,53.9955,-7.119,gppd
+139520,Poolbeg Combined Cycle,Gas,480.0,"MW, basis not stated",,,ESBPG,,53.3396,-6.1867,gppd
+139521,Raheen Barr,Wind,18.7,"MW, basis not stated",,2003.0,,,53.9001,-9.3579,gppd
+139522,Raheenleagh Wind Farm,Wind,36.5,"MW, basis not stated",,2016.0,Coillte and ESB,,52.7973,-6.3164,gppd
+139523,Rhode,Oil,104.0,"MW, basis not stated",,,Endesa,,53.3594,-7.213,gppd
+139524,Sealrock (Aughinish CHP),Gas,166.0,"MW, basis not stated",,,Aughinish,,52.6324,-9.0596,gppd
+139525,Sliabh Bawn,Wind,58.0,"MW, basis not stated",,2016.0,,,53.7356,-8.0679,gppd
+139526,Tarbert,Oil,488.0,"MW, basis not stated",,,Endesa,,52.5893,-9.3632,gppd
+139527,Taurbeg,Wind,25.3,"MW, basis not stated",,2006.0,B9,,52.2563,-9.134,gppd
+139528,Tawnaghmore,Oil,104.0,"MW, basis not stated",,,Endesa,,54.1934,-9.2206,gppd
+139529,Tullynamoyle,Wind,22.0,"MW, basis not stated",,2011.0,Tullynamoyle Wind Farm Limited,,54.1217,-8.1455,gppd
+139530,Turlough Hill,Hydro,292.0,"MW, basis not stated",,,ESBPG,,53.0242,-6.4164,gppd
+139531,Tynagh,Gas,388.5,"MW, basis not stated",,,Tynagh,,53.1658,-8.381,gppd
+139532,West Offaly Power,"Other (biomass, waste, geothermal, ...)",137.0,"MW, basis not stated",,,ESBPG,,53.2735,-8.0403,gppd
+139533,Whitegate,Gas,445.0,"MW, basis not stated",,,Bord Gais,,51.8161,-8.2511,gppd
+153183,Kilathmoy BESS,Storage (BESS),11.0,"MW, basis not stated",,2021.0,,Statkraft,52.490344,-9.342327,osm
+153184,Kelwin-2 BESS,Storage (BESS),26.0,"MW, basis not stated",,2021.0,,Statkraft,52.581391,-9.394212,osm
+153185,Kelwin-1 Compound,Storage (BESS),4.6,"MW, basis not stated",,2021.0,,Statkraft,52.581247,-9.39484,osm
+153186,Aghada BESS 2,Storage (BESS),150.0,"MW, basis not stated",,2024.0,,ESB Generation and Wholesale Markets,51.832479,-8.229869,osm
+153187,Aghada Battery Plant,Storage (BESS),19.0,"MW, basis not stated",,2022.0,,ESB Generation and Wholesale Markets,51.836783,-8.229007,osm
+153188,Shannonbridge 100 MW BESS,Storage (BESS),100.0,"MW, basis not stated",,,,Lumcloon Energy Limited,53.272013,-8.035007,osm
+153189,Shannonbridge B BESS,Storage (BESS),63.2,"MW, basis not stated",,,,Lumcloon Energy Limited,53.272959,-8.031615,osm
+153190,Lumcloon 100MW BESS,Storage (BESS),100.0,"MW, basis not stated",,,,Lumcloon Energy Limited,53.227378,-7.794699,osm
+153191,Killala BESS,Storage (BESS),10.8,"MW, basis not stated",,2022.0,,Greencoat Renewables,54.193872,-9.222748,osm
+153192,Irishtown North Energy Storage Facility,Storage (BESS),26.0,"MW, basis not stated",,,,Highfield Storage Ltd,53.539912,-7.372413,osm
+153194,Cushaling Wind Farm BESS,Storage (BESS),20.0,"MW, basis not stated",,2025.0,,Statkraft,53.289274,-7.088072,osm
+153195,Lisdrumdoagh Energy Storage Facility,Storage (BESS),60.0,"MW, basis not stated",,2022.0,,Highfield Storage Ltd,54.244314,-6.912246,osm
+153202,Avonbeg Battery Storage,Storage (BESS),16.0,"MW, basis not stated",,,,NTR,52.53784,-6.518178,osm
+153203,Gorey BESS,Storage (BESS),9.0,"MW, basis not stated",,,,NTR,52.649167,-6.271862,osm
+153204,Porterstown BESS,Storage (BESS),30.0,"MW, basis not stated",,2022.0,,Gore Street Energy,53.245058,-6.540769,osm
+153272,Kylemore Way BESS,Storage (BESS),30.0,"MW, basis not stated",,2023.0,,ESB Generation and Wholesale Markets,53.334819,-6.339968,osm
+153273,Gorman BESS,Storage (BESS),50.0,"MW, basis not stated",,2022.0,,Iberdrola,53.699349,-6.636258,osm
+153274,Southwall BESS,Storage (BESS),30.0,"MW, basis not stated",,2023.0,,ESB Generation and Wholesale Markets,53.338242,-6.203326,osm
+153275,Poolbeg BESS,Storage (BESS),75.0,"MW, basis not stated",,2023.0,,ESB Generation and Wholesale Markets,53.339467,-6.191264,osm
+153276,Stephenstown BESS,Storage (BESS),8.5,"MW, basis not stated",,2021.0,,RWE,53.601319,-6.188573,osm
+171812,Carriglong Solar Farm,Solar PV,32.7,MWdc,,2026.0,ESB Solar (Ireland) Limited,ESB Solar (Ireland) Limited,52.193761,-7.143875,osm
+181203,ISS Data Centre South (DCS),Data center,,,,,,,53.280694,-9.059757,osm_dc
+181727,Digital Realty DUB11,Data center,,,,,,Digital Realty,53.400144,-6.216441,osm_dc
+175252,Digital Realty DUB10,Data center,,,,,,Digital Realty,53.41227,-6.37054,osm_dc
+181970,,Data center,,,,,,,53.404923,-6.359483,osm_dc
+181974,,Data center,,,,,,,53.405989,-6.361217,osm_dc
+176490,Equinix DB4,Data center,,,,,,Equinix,53.411985,-6.351476,osm_dc
+175842,Equinix DB3,Data center,,,,,,Equinix,53.411131,-6.346532,osm_dc
+181997,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.403929,-6.36259,osm_dc
+182030,Elfordstown Earthstation,Data center,,,,,,National Space Centre Ltd,51.953509,-8.175627,osm_dc
+182049,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.293841,-6.349886,osm_dc
+182050,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.295115,-6.351039,osm_dc
+175241,Equinix Dublin DB1,Data center,,,,,,Equinix,53.29162,-6.415221,osm_dc
+182052,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.295065,-6.366875,osm_dc
+182105,Amazon Web Services DUB10/50/51,Data center,,,,,,Amazon Web Services,53.400432,-6.22049,osm_dc
+182106,,Data center,,,,,,,53.401717,-6.226371,osm_dc
+182107,,Data center,,,,,,,53.401422,-6.22551,osm_dc
+182108,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.402397,-6.219813,osm_dc
+175325,Eir Hosting Services,Data center,,,,,,Eir,53.295354,-6.415998,osm_dc
+177380,Amazon DUB-2,Data center,,,,,Keppel DC REIT,Amazon Web Services,53.291533,-6.416345,osm_dc
+176594,Eir Data Centre,Data center,,,,,,Eir Business,53.400094,-6.216808,osm_dc
+175789,Verizon Data Centre,Data center,,,,,,Verizon,53.407345,-6.222629,osm_dc
+176562,Vodafone Data Centre,Data center,,,,,,Vodafone,53.407881,-6.222544,osm_dc
+182198,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.405982,-6.225916,osm_dc
+175553,Cork Internet Exchange (CIX),Data center,,,,,,Cork Internet Exchange (CIX),51.903627,-8.512474,osm_dc
+175250,Equinix DB2,Data center,,,,,,Equinix,53.318486,-6.440983,osm_dc
+182763,Google,Data center,,,,,,Google,53.313648,-6.447446,osm_dc
+183083,Microsoft DUB03 / DUB04,Data center,,,,,,Microsoft,53.324834,-6.45426,osm_dc
+183084,Microsoft DUB05,Data center,,,,,,Microsoft,53.324157,-6.455481,osm_dc
+183172,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.402989,-6.363407,osm_dc
+183294,Microsoft DUB06,Data center,,,,,,Microsoft,53.322376,-6.439856,osm_dc
+183302,Meta Clonee 1 Data Center,Data center,,,,,,Meta,53.416931,-6.433079,osm_dc
+183328,Digital Realty Dublin DUB3,Data center,,,,,,Digital Realty,53.329628,-6.443032,osm_dc
+183330,Microsoft DUB07,Data center,,,,,,Microsoft,53.323074,-6.443538,osm_dc
+183354,Digital Realty DUB4,Data center,,,,,,Digital Realty,53.313893,-6.442061,osm_dc
+183355,Google,Data center,,,,,,Google,53.314787,-6.451078,osm_dc
+183414,Microsoft DSF,Data center,,,,,,Microsoft,53.320173,-6.43792,osm_dc
+183538,Meta Clonee 3 Data Center,Data center,,,,,,Meta,53.419823,-6.42569,osm_dc
+183540,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.404664,-6.365231,osm_dc
+183544,Digital Realty DUB3,Data center,,,,,,Digital Realty,53.313424,-6.442274,osm_dc
+183569,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.296214,-6.350686,osm_dc
+183571,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.407011,-6.225693,osm_dc
+175460,BT Application Hosting,Data center,,,,,,BT Ireland,53.29204,-6.4155,osm_dc
+183633,Microsoft DUB08,Data center,,,,,,Microsoft,53.322026,-6.443104,osm_dc
+183634,Microsoft DUB09,Data center,,,,,,Microsoft,53.323034,-6.447444,osm_dc
+183635,EdgeConneX,Data center,,,,,,EdgeConneX,53.328881,-6.454208,osm_dc
+179220,,Data center,,,,,,,53.406554,-6.358317,osm_dc
+183650,Digital Realty DUB2,Data center,,,,,,Digital Realty,53.33112,-6.362416,osm_dc
+175249,Digital Realty DUB1,Data center,,,,,,Digital Realty,53.3343,-6.365456,osm_dc
+183707,Microsoft DUB10,Data center,,,,,,Microsoft,53.321991,-6.447127,osm_dc
+183708,Microsoft DUB12,Data center,,,,,,Microsoft,53.320711,-6.446948,osm_dc
+183858,Meta Clonee 5 Data Center,Data center,,,,,,Meta,53.418148,-6.445799,osm_dc
+183878,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.294693,-6.368504,osm_dc
+183988,CyrusOne DUB1,Data center,,,,,,CyrusOne,53.316657,-6.456219,osm_dc
+184086,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.413758,-6.382171,osm_dc
+184229,,Data center,,,,,,,53.317963,-6.45394,osm_dc
+176472,Microsoft DUB13,Data center,,,,,,Microsoft,53.319636,-6.446658,osm_dc
+184231,,Data center,,,,,,,53.405371,-6.371708,osm_dc
+184233,EdgeConneX,Data center,,,,,,EdgeConneX,53.329686,-6.453678,osm_dc
+184324,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.405291,-6.227412,osm_dc
+184472,Microsoft DUB14,Data center,,,,,,Microsoft,53.321912,-6.451194,osm_dc
+184473,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.404919,-6.224993,osm_dc
+184474,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.409145,-6.22246,osm_dc
+184481,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.414536,-6.379257,osm_dc
+184482,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.416261,-6.378056,osm_dc
+184507,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.704178,-6.382679,osm_dc
+184512,,Data center,,,,,,,53.331366,-6.38293,osm_dc
+184513,,Data center,,,,,,,53.33046,-6.38213,osm_dc
+184522,,Data center,,,,,,,53.407675,-6.350694,osm_dc
+184535,,Data center,,,planned,,,,53.410852,-6.320301,osm_dc
+184622,Microsoft DUB15,Data center,,,,,,Microsoft,53.320816,-6.451762,osm_dc
+175671,EXA Infrastructure,Data center,,,,,,EXA Infrastructure,53.400186,-6.217858,osm_dc
+184631,Meta Clonee 2 Data Center,Data center,,,,,,Meta,53.418326,-6.431674,osm_dc
+184632,Meta Clonee 6 Data Center,Data center,,,,,,Meta,53.41952,-6.447494,osm_dc
+184758,EdgeConnex DUB04,Data center,,,,,,EdgeConneX,53.326202,-6.459904,osm_dc
+184759,,Data center,,,,,,,53.318783,-6.453064,osm_dc
+178326,Digital Realty Dublin DUB4,Data center,,,,,,Digital Realty,53.329082,-6.443036,osm_dc
+184992,,Data center,,,,,,,53.398879,-6.217692,osm_dc
+185058,,Data center,,,,,,,53.405242,-6.370744,osm_dc
+185139,,Data center,,,,,,,53.409079,-6.220357,osm_dc
+185150,,Data center,,,,,,,53.328326,-6.461277,osm_dc
+185246,EPARK DC1,Data center,,,,,,,51.899291,-8.36767,osm_dc
+185339,,Data center,,,,,,,53.319342,-6.453746,osm_dc
+185350,,Data center,,,,,,,53.293584,-6.413676,osm_dc
+185396,,Data center,,,,,,,53.316074,-6.444102,osm_dc
+185397,,Data center,,,,,,,53.317195,-6.44428,osm_dc
+185398,,Data center,,,,,,,53.318392,-6.451111,osm_dc
+185617,,Data center,,,,,,,53.705155,-6.384246,osm_dc
+185622,,Data center,,,under construction,,,,53.329703,-6.381093,osm_dc
+185862,Echelon Data Centres,Data center,,,,,,,52.811866,-6.180217,osm_dc
+185863,Echelon Data Centres,Data center,,,,,,,52.811441,-6.178745,osm_dc
+185864,Ericsson,Data center,,,,,,,53.42971,-7.89893,osm_dc
+177068,Edgeconnex Dublin,Data center,,,,,,EdgeConneX,53.327447,-6.45398,osm_dc
+186119,Meta Clonee Data Center,Data center,,,,,,,53.417706,-6.437934,osm_dc
+186348,Irish Centre for High-End Computing,Data center,,,,,,,53.3426,-6.239382,wikidata_dc

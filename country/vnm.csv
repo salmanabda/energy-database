@@ -1,0 +1,292 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+17260,Điện Mặt Trời Bình Nguyên,Solar PV,50.0,"MW, basis not stated",,,,,15.330175,108.708903,"gppd, osm"
+17261,Nhà máy điện Mặt trời EVNCPC,Solar PV,62.5,"MW, basis not stated",,,,,12.005101,109.087082,"gppd, osm"
+17262,Solar Cam Lam,Solar PV,62.8,"MW, basis not stated",,,,,11.991117,109.083735,"gppd, osm"
+17263,Nhà máy ĐIỆN MẶT TRỜI Sông Giang,Solar PV,49.5,"MW, basis not stated",,,,,11.889803,109.090977,"gppd, osm"
+17264,Điện mặt trời Tuấn Ân,Solar PV,8.5,"MW, basis not stated",,,,,11.880281,109.086122,"gppd, osm"
+17265,Nhà máy Điện mặt trời Châu Đức,Solar PV,57.0,"MW, basis not stated",,,,,10.578781,107.185997,"gppd, osm"
+17266,Dau Tieng,Solar PV,600.0,MWdc,,2019.0,Xuan Cau Holdings,,11.335,106.275,gppd
+17267,Duc Minh,Solar PV,19.1,"MW, basis not stated",,,,,14.959571,108.932136,"gppd, osm"
+17268,Ham Kiem solar power plant,Solar PV,49.0,"MW, basis not stated",,,,,10.906095,108.016283,"gppd, osm"
+17269,Krong Pac,Solar PV,30.0,"MW, basis not stated",,,,,12.778777,108.366106,"gppd, osm"
+17270,Long An TTC,Solar PV,49.0,"MW, basis not stated",,,,,10.745,106.085,gppd
+17271,Mai Sơn,Solar PV,10.0,"MW, basis not stated",,,,,21.271,104.065,gppd
+17272,CMX RE Sunseap Solar Power Company,Solar PV,168.0,"MW, basis not stated",,,,,11.704891,108.828351,"gppd, osm"
+17273,Phước Nam,Solar PV,330.0,"MW, basis not stated",,2019.0,,,11.446,108.866,gppd
+17274,Thua Thien Hue TTC,Solar PV,48.0,"MW, basis not stated",,,,,16.44,107.505,gppd
+17275,Nhà máy Điện mặt trời Trung Nam,Solar PV,204.0,"MW, basis not stated",,2019.0,,Trungnam Group,11.696551,109.021696,"gppd, osm"
+32006,Điện Mặt Trời Trung Nam - Trà Vinh,Solar PV,140.0,"MW, basis not stated",,2019.0,,Trungnam Group,9.596944,106.497415,osm
+32137,Nhà máy điện mặt trời Sao Mai,Solar PV,210.0,"MW, basis not stated",,,,Tập đoàn Sao Mai,10.472356,105.011691,osm
+32149,Nhà máy điện mặt trời Vĩnh Long,Solar PV,49.3,"MW, basis not stated",,,,Bamboo Capital Group,10.031878,106.213157,osm
+32160,"Nhà máy điện mặt trời Long An 1,2",Solar PV,141.1,"MW, basis not stated",,,,Bamboo Capital Group,10.602103,106.167998,osm
+32162,Nhà máy Điện mặt trời Solar Park 1,Solar PV,50.0,"MW, basis not stated",,,,,10.757353,106.311606,osm
+32164,Nhà máy điện mặt trời Europlast Long An,Solar PV,50.0,"MW, basis not stated",,,,Europlast Long An,10.923068,106.277647,osm
+32231,Hồ Tầm Bó floating solar power plant,Solar PV,35.0,MWdc,,,,,10.698976,107.268697,osm
+32233,Hồ Gia Hoét floating solar power plant,Solar PV,35.0,MWdc,,,,,10.703497,107.288616,osm
+32290,Nhà máy Điện mặt trời Tân Châu 1,Solar PV,50.0,"MW, basis not stated",,2020.0,,,11.474506,106.264151,osm
+32599,Nhà máy Điện mặt trời Sơn Mỹ 3.1,Solar PV,50.0,"MW, basis not stated",,,,,10.66064,107.668191,osm
+32656,Da Mi Floating Solar Power Plant,Solar PV,47.5,MWdc,,2019.0,,Da Nhim-Ham Thuan-Da Mi Hydropower Joint Stock (DHD),11.249988,107.84527,osm
+32661,Nhà máy điện mặt trời Hồng Phong 4,Solar PV,48.0,"MW, basis not stated",,,,,11.044287,108.322491,osm
+32662,Nhà máy điện mặt trời Hồng Phong 5.2,Solar PV,41.0,"MW, basis not stated",,,,BB Group,11.082143,108.278702,osm
+32679,Nhà máy điện mặt trời Phân Lâm 2,Solar PV,41.0,"MW, basis not stated",,,,BB Group,11.327386,108.355234,osm
+32685,Nhà máy điện mặt trời Bình An,Solar PV,50.0,"MW, basis not stated",,,,Super Energy Corp,11.309727,108.427753,osm
+32688,Điện mặt trời Tuy Phong,Solar PV,30.0,"MW, basis not stated",,,,Power Plus Vietnam LLC.,11.289454,108.723471,osm
+32690,Điện mặt trời Vĩnh Hảo 4,Solar PV,30.0,"MW, basis not stated",,,,,11.294746,108.730338,osm
+32691,Nhà máy điện mặt trời Vĩnh Hảo 6,Solar PV,50.0,"MW, basis not stated",,,,,11.306715,108.754307,osm
+32692,Điện mặt trời Vĩnh Tân 2,Solar PV,42.65,"MW, basis not stated",,,,,11.336229,108.789944,osm
+32750,Nhà máy điện mặt trời Nhị Hà,Solar PV,50.0,"MW, basis not stated",,,,Công ty TNHH MTV Solar Power Ninh Thuận,11.424946,108.803208,osm
+32754,Nhà máy điện mặt trời Thuận Nam 19,Solar PV,61.0,"MW, basis not stated",,,,ROX Energy,11.42116,108.850355,osm
+32775,Nhà máy điện mặt trời Phước Hữu,Solar PV,65.0,"MW, basis not stated",,,,ROX Energy,11.5091,108.847647,osm
+32779,Nhà máy điện mặt trời Sinenergy Ninh Thuận 1,Solar PV,50.0,"MW, basis not stated",,,,Super Energy Corp,11.550083,108.867291,osm
+32790,Nhà máy điện mặt trời Mỹ Sơn 2,Solar PV,50.0,"MW, basis not stated",,,,BB Group,11.664946,108.793289,osm
+32791,Nhà máy điện mặt trời Mỹ Sơn 1,Solar PV,61.0,"MW, basis not stated",,,,BB Group,11.671702,108.784173,osm
+32809,Nhà máy điện mặt trời Hà Đô Ninh Phước,Solar PV,50.0,"MW, basis not stated",,,,,11.584684,108.860511,osm
+32838,Nhà máy Điện Mặt trời Thiên Tân Solar Ninh Thuận,Solar PV,1000.0,"MW, basis not stated",,,,,11.68297,108.96723,osm
+32869,Nhà máy Điện mặt trời Cư Jút,Solar PV,50.0,"MW, basis not stated",,,,,12.598055,107.871639,osm
+32903,Cụm Nhà máy Điện Mặt trời Srêpốk 1 và Quang Minh,Solar PV,100.0,MWdc,,,,,12.81165,107.829017,osm
+33030,Nhà máy điện mặt trời Thịnh Long AAA Phú Yên,Solar PV,50.0,"MW, basis not stated",,,,Super Energy Corp,12.96264,109.098813,osm
+33032,Nhà máy Điện mặt trời Thành Long Phú Yên,Solar PV,50.0,"MW, basis not stated",,,,,13.000728,109.092908,osm
+33033,Nhà máy Điện Mặt trời Long Thành 1,Solar PV,50.0,MWdc,,,,,13.307548,107.670598,osm
+33089,Nhà máy điện mặt trời Krông Pa,Solar PV,49.0,"MW, basis not stated",,,,Bamboo Capital Group,13.227346,108.660347,osm
+33173,Nhà máy Điện mặt trời Hòa Hội,Solar PV,257.0,"MW, basis not stated",,,,,13.060395,109.093578,osm
+33182,Phù Mỹ Solar Farm,Solar PV,330.0,"MW, basis not stated",,,,Bamboo Capital Group,14.301992,109.158025,osm
+33183,Nhà máy điện mặt trời Đầm Trà Ổ,Solar PV,50.0,MWdc,,,,BB Group,14.293932,109.125588,osm
+33426,Nhà máy Điện Mặt trời Lig Quảng Trị,Solar PV,49.5,"MW, basis not stated",,,,,16.915307,107.15434,osm
+36232,"Nhà máy điện mặt trời Văn Giáo 1, 2",Solar PV,100.0,"MW, basis not stated",,,,Super Energy Corp,10.567741,104.967198,osm
+36236,Nhà máy Điện mặt trời Dầu Tiếng,Solar PV,420.0,MWdc,,2019.0,Công ty Cổ phần Năng lượng Dầu Tiếng Tây Ninh,,11.480287,106.2174,osm
+36237,Nhà máy Điện mặt trời Lộc Ninh 1-2-3,Solar PV,550.0,"MW, basis not stated",,,Công ty Cổ phần năng lượng Lộc Ninh 3,Super Energy Corp,11.929085,106.469929,osm
+36238,Nhà máy Điện mặt trời Lộc Ninh 4,Solar PV,200.0,"MW, basis not stated",,,,,11.896293,106.494716,osm
+36239,Nhà máy Điện mặt trời Thác Mơ,Solar PV,50.0,"MW, basis not stated",,,,,11.857833,107.019677,osm
+36246,Mui Ne Solar Power Plant,Solar PV,40.0,"MW, basis not stated",,,,Công ty cổ phần Đức Thành Mũi Né,10.998627,108.319176,osm
+36248,Nhà máy điện mặt trời Phan Lâm 1,Solar PV,36.72,"MW, basis not stated",,,,Super Energy Corp,11.328219,108.361564,osm
+36251,Điện mặt trời Vĩnh Tân 1,Solar PV,6.2,"MW, basis not stated",,,,,11.313939,108.810437,osm
+36253,Nhà máy điện mặt trời Trung Nam Thuận Nam,Solar PV,300.0,MWdc,,2020.0,CTCP Thủy điện Trung Nam,CTCP Thủy điện Trung Nam,11.436985,108.844707,osm
+36261,Nhà máy Điện mặt trời Thuận Bắc,Solar PV,256.0,"MW, basis not stated",,2020.0,,Tập đoàn Xuân Thiện,11.687722,109.009276,osm
+36265,Nhà máy Điện mặt trời Ea Súp,Solar PV,452.0,"MW, basis not stated",,2020.0,,Tập đoàn Xuân Thiện,13.302379,107.732717,osm
+36274,"Nhà máy điện mặt trời Gio Thành 1,2",Solar PV,100.0,"MW, basis not stated",,,,BB Group,16.917148,107.149014,osm
+152211,A Luoi,Hydro,170.0,"MW, basis not stated",,2012.0,Central Hydro Power JSC,,16.2266,107.2728,gppd
+152212,A Vuong,Hydro,210.0,"MW, basis not stated",,2008.0,Công ty Cổ phần Thủy điện A Vương,,15.7998,107.6171,gppd
+152213,Amata,Oil,13.0,"MW, basis not stated",,,,,10.9471,106.9,gppd
+152214,An Khanh I,Coal,120.0,"MW, basis not stated",,2015.0,An Khanh Electricity Jsc,,21.5969,105.767,gppd
+152215,An Khe - Kanak,Hydro,173.0,"MW, basis not stated",,2009.0,An Khe - Ka Nak Hydro Power Company,,14.0148,108.6796,gppd
+152216,Ayun Ha,Hydro,3.0,"MW, basis not stated",,,Gia Lai Electricity JSC.,,13.5809,108.2592,gppd
+152217,Ba Ria,Gas,389.0,"MW, basis not stated",,,Vietnam Electricity (EVN),,10.4891,107.17,gppd
+152218,Ba Thuoc 2,Hydro,80.0,"MW, basis not stated",,2012.0,Hoang Anh Hydropower JSC,,20.321,105.3281,gppd
+152219,Bac Binh,Hydro,33.0,"MW, basis not stated",,2009.0,Viet Nam Hydro Power Development JSC.,,11.3711,108.33,gppd
+152220,Bac Lieu Wind power,Wind,99.0,"MW, basis not stated",,2016.0,Cong Ly Construction-Trade-Tourism,,9.2351,105.8048,gppd
+152221,Ban Chat,Hydro,220.0,"MW, basis not stated",,2013.0,Vietnam Electricity (EVN),,21.8612,103.8286,gppd
+152222,Ban Coc,Hydro,18.0,"MW, basis not stated",,2009.0,Que Phong Hydropower JSC,,19.6053,104.859,gppd
+152223,Ban Ra,Hydro,18.0,"MW, basis not stated",,2012.0,Dong Bac. EL  JSC,,22.859,106.6998,gppd
+152224,Ban Ve,Hydro,320.0,"MW, basis not stated",,2010.0,Vietnam Electricity (EVN),Công ty Thủy điện Bản Vẽ,19.3404,104.4873,gppd
+152225,Binh Dien,Hydro,44.0,"MW, basis not stated",,2009.0,Công ty Cổ phần Thủy điện Bình Điền,,16.3172,107.5028,gppd
+152226,Bourbon,Oil,24.0,"MW, basis not stated",,,,,10.613,106.49,gppd
+152227,Bu Ca Mau,Hydro,3.0,"MW, basis not stated",,2009.0,Cat Nam Trading - Services and Production Company Limited,,11.8713,106.9768,gppd
+152228,Buon Kuop,Hydro,280.0,"MW, basis not stated",,2011.0,Vietnam Electricity (EVN),,12.5305,107.9243,gppd
+152229,Buon Tua Srah,Hydro,86.0,"MW, basis not stated",,2009.0,Vietnam Electricity (EVN),,12.2852,108.0383,gppd
+152230,Ca Du,Hydro,2.6,"MW, basis not stated",,2005.0,Ca Du Hydro Power Constructing JSC.,,15.2714,108.5186,gppd
+152231,Ca Mau 1,Gas,1542.0,"MW, basis not stated",,,Petrovietnam,,9.242,105.06,gppd
+152232,Cai Lan,Oil,39.0,"MW, basis not stated",,,,,20.9861,107.03,gppd
+152233,Cam Pha I,Coal,600.0,"MW, basis not stated",,,Vinacomin,,21.0063,107.36,gppd
+152234,Cam Son,Hydro,4.5,"MW, basis not stated",,1973.0,Cam Son Hydro Power JSC.,,21.5438,106.5105,gppd
+152235,Can Don,Hydro,77.6,"MW, basis not stated",,2004.0,Song Da Group,,11.9689,106.8435,gppd
+152236,Can Tho,Oil,185.0,"MW, basis not stated",,,Vietnam Electricity (EVN),,10.1,105.72,gppd
+152237,Cao Ngan,Coal,115.0,"MW, basis not stated",,,Vinacomin,,21.613,105.82,gppd
+152238,Chieng Cong 1,Hydro,4.0,"MW, basis not stated",,,Lam Son Construction & Trading Co.  Ltd,,21.4707,104.1852,gppd
+152239,Chieng Cong 2,Hydro,8.0,"MW, basis not stated",,,Lam Son Construction & Trading Co.  Ltd,,21.4572,104.2104,gppd
+152240,Coc Ly,Hydro,90.0,"MW, basis not stated",,2012.0,Bac Ha Hydropower Company,,22.2985,103.1613,gppd
+152241,Coc San,Hydro,30.0,"MW, basis not stated",,2016.0,Colben Energy JSC.,,22.4144,103.9066,gppd
+152242,Cua Dat,Hydro,97.0,"MW, basis not stated",,2010.0,Vinaconex P&C JSC.,,19.8782,105.2731,gppd
+152243,Da Dang 2,Hydro,34.0,"MW, basis not stated",,2010.0,Southern Hydropower JSC.,,11.7219,108.2468,gppd
+152244,Da Kai,Hydro,6.0,"MW, basis not stated",,,Nghia Gia Development Company Limited,,12.0838,108.5953,gppd
+152245,Da Nhim,Hydro,160.0,"MW, basis not stated",,1964.0,Da Nhim - Ham Thuan - Da Mi Hydropower JSC.,,11.8529,108.6058,gppd
+152246,Da Nhim Thuong 2,Hydro,7.5,"MW, basis not stated",,2010.0,Thai Bao Production Trading Services and Investment Consultancy JSC.,,12.1161,108.5852,gppd
+152247,Dac Me,Hydro,5.0,"MW, basis not stated",,2011.0,Dak Me Hydro Power JSC.,,12.1333,108.313,gppd
+152248,Dai Nga,Hydro,10.0,"MW, basis not stated",,2015.0,Công ty Cổ phần Xuất Nhập khẩu Đầu tư Tổng hợp và Hợp tác Quốc tế (GELEXIM),,11.4219,107.8754,gppd
+152249,Dai Ninh,Hydro,300.0,"MW, basis not stated",,2008.0,Vietnam Electricity (EVN),,11.6499,108.3202,gppd
+152250,Dak Doa,Hydro,14.0,"MW, basis not stated",,2010.0,Công ty Cổ phần thuỷ điện Đăk Đoa,,14.1847,108.1064,gppd
+152251,Dak Glun,Hydro,18.0,"MW, basis not stated",,2011.0,Sai Gon Accessories JSC,,12.0252,107.1834,gppd
+152252,Dak Lay,Hydro,3.2,"MW, basis not stated",,2015.0,Dak Lay Hydropower Co.  Ltd,,14.7979,108.0074,gppd
+152253,Dak Lo,Hydro,22.0,"MW, basis not stated",,2016.0,Dak Lo- Song Da 3 JSC,,14.7275,108.3694,gppd
+152254,Dak Mi 4,Hydro,190.0,"MW, basis not stated",,2012.0,Viet Nam Urban and Idustrial Zone Investing Developing Corporation,,15.459,107.9124,gppd
+152255,Dak Mi 4C,Hydro,18.0,"MW, basis not stated",,2012.0,Viet Nam Urban and Idustrial Zone Investing Developing Corporation,,15.4642,107.929,gppd
+152256,Dak N'teng,Hydro,13.0,"MW, basis not stated",,2011.0,Me Kong Hydro Power Limited Liability Company,,12.1958,107.9268,gppd
+152257,Dak Ne,Hydro,8.1,"MW, basis not stated",,2010.0,Tan Phat JSC.,,14.5281,108.2191,gppd
+152258,Dak Nong 2,Hydro,16.0,"MW, basis not stated",,2016.0,Viet Nguyen Construction JSC.,,11.9645,107.6675,gppd
+152259,Dak Pia,Hydro,2.2,"MW, basis not stated",,2012.0,Trung Viet Co. Ltd.,,14.6651,108.1593,gppd
+152260,Dak Po Ne,Hydro,15.6,"MW, basis not stated",,2009.0,PC 3 Investment JSC.,,14.5759,108.3049,gppd
+152261,Dak Po ne 2,Hydro,3.6,"MW, basis not stated",,2008.0,Gia Nghi Co.  Ltd,,14.526,108.2992,gppd
+152262,Dak Psi 3,Hydro,15.0,"MW, basis not stated",,2012.0,Dak Psi Hydro Power Investment and Development JSC,,14.6613,107.9367,gppd
+152263,Dak Psi 4,Hydro,30.0,"MW, basis not stated",,2010.0,Dak Psi Hydro Power Investment and Development JSC,,14.7684,108.0027,gppd
+152264,Dak R'Tih,Hydro,144.0,"MW, basis not stated",,2011.0,Construction Corporation No.1 Company Limited,,11.9902,107.6597,gppd
+152265,Dak Ro Sa,Hydro,7.5,"MW, basis not stated",,2007.0,Mien Trung Construction Corporation,,14.7473,107.8358,gppd
+152266,Dak Ro Sa 2,Hydro,2.4,"MW, basis not stated",,2012.0,Dak Ro Sa Hydropower JSC,,14.7135,107.8211,gppd
+152267,Dak Ru,Hydro,7.5,"MW, basis not stated",,2008.0,N&S Limited Liability Company,,11.9522,107.4042,gppd
+152268,Dak Rung 1,Hydro,6.0,"MW, basis not stated",,2010.0,Binh Minh Company Limited,,12.1139,107.6336,gppd
+152269,Dak Sin 1,Hydro,28.0,"MW, basis not stated",,2015.0,VRG Dak Nong JSC. - Vietnam Rubber Group,,11.8186,107.459,gppd
+152270,Dak Srong,Hydro,18.0,"MW, basis not stated",,2010.0,Dak Srong JSC.,,13.7659,108.5236,gppd
+152271,Dak Srong 2,Hydro,24.0,"MW, basis not stated",,2010.0,Hoang Anh Gia Lai JSC.,,13.6786,108.5649,gppd
+152272,Dak Srong 3A,Hydro,10.0,"MW, basis not stated",,2014.0,Hoang Anh Gia Lai JSC.,,13.3473,108.5323,gppd
+152273,Dak Srong 3B,Hydro,20.0,"MW, basis not stated",,2012.0,Hoang Anh Gia Lai JSC.,,13.3381,108.5587,gppd
+152274,DakDrinh,Hydro,125.0,"MW, basis not stated",,2014.0,Dak Drinh Hydro Power JSC. (PV Power),,14.9785,108.3013,gppd
+152275,Dam'Bri,Hydro,75.0,"MW, basis not stated",,2014.0,Southern Hydropower JSC.,,11.5827,107.6726,gppd
+152276,Dinh Binh,Hydro,9.9,"MW, basis not stated",,2008.0,Dinh Binh Hydropower JSC,,14.1565,108.7727,gppd
+152277,Dong Nai 2,Hydro,70.0,"MW, basis not stated",,2015.0,Trung Nam Power,,11.7129,108.0579,gppd
+152278,Dong Nai 3,Hydro,180.0,"MW, basis not stated",,2011.0,Vietnam Electricity (EVN),,11.8722,107.8887,gppd
+152279,Dong Nai 4,Hydro,340.0,"MW, basis not stated",,2012.0,Vietnam Electricity (EVN),,11.8851,107.7286,gppd
+152280,Dong Nai 5,Hydro,150.0,"MW, basis not stated",,2015.0,Tập đoàn Công nghiệp Than - Khoáng sản Việt Nam,,11.7927,107.5534,gppd
+152281,Dray H'Linh 1,Hydro,12.0,"MW, basis not stated",,1990.0,,,12.6712,107.9075,gppd
+152282,Dray H'Linh 2,Hydro,16.0,"MW, basis not stated",,2007.0,Dien Luc 3 Hydro Power JSC.,,12.6757,107.9041,gppd
+152283,Duyen Hai 1,Coal,1244.0,"MW, basis not stated",,,Vietnam Electricity (EVN),,9.583,106.52,gppd
+152284,Duyen Hai 3,Coal,622.0,"MW, basis not stated",,,Vietnam Electricity (EVN),,9.5867,106.53,gppd
+152285,Ea Krong Rou,Hydro,28.0,"MW, basis not stated",,2007.0,Mien Trung Power Investment and Development JSC,,12.5992,108.9397,gppd
+152286,Ea MDoal 3,Hydro,5.0,"MW, basis not stated",,2010.0,Me Kong Construction JSC.,,12.7999,108.9287,gppd
+152287,Formosa Dong Nai,Coal,310.0,"MW, basis not stated",,,Formosa Plastics Group,,10.7151,106.92,gppd
+152288,Formosa Ha Tinh,Coal,150.0,"MW, basis not stated",,,Formosa Plastics Group,,18.0288,106.45,gppd
+152289,Gia Lai sugar-cane,"Other (biomass, waste, geothermal, ...)",12.0,"MW, basis not stated",,,Investment and Trade Consultancy Company Limited,,13.4257,108.42,gppd
+152290,Ha Song Pha 1,Hydro,5.4,"MW, basis not stated",,2013.0,Ha Song Hydropower JSC,,11.8284,108.6906,gppd
+152291,Ha Song Pha 2,Hydro,5.1,"MW, basis not stated",,2015.0,Ha Song Hydropower JSC,,11.8319,108.7073,gppd
+152292,Hai Phong 1,Coal,600.0,"MW, basis not stated",,,Vietnam Electricity (EVN),,20.9419,106.76,gppd
+152294,Ham Thuan - Da Mi,Hydro,475.0,"MW, basis not stated",,2001.0,Công ty cổ phần Thủy điện Đa Nhim - Hàm Thuận - Đa Mi,,11.336,107.935,gppd
+152295,Hang Dong A1,Hydro,8.4,"MW, basis not stated",,2012.0,Xuan Thien Trading Construction Investment and Development Co,,21.2658,104.5407,gppd
+152296,Hat Liu,Hydro,5.0,"MW, basis not stated",,2014.0,Công ty cổ phần Sông Ba,,21.5067,104.3622,gppd
+152297,Hiep Phuoc,Oil,375.0,"MW, basis not stated",,,,,10.642,106.75,gppd
+152298,Ho Bon,Hydro,18.0,"MW, basis not stated",,2012.0,Forth Lake Hydropower JSC,,21.8778,103.942,gppd
+152299,Ho Ho,Hydro,14.0,"MW, basis not stated",,2010.0,Nothern 1 Electricity Investment and Development JSC,,18.0464,105.8334,gppd
+152300,Ho Nui Coc,Hydro,1.89,"MW, basis not stated",,2009.0,Nui Coc Lake Hydropower JSC.,,21.5565,105.73,gppd
+152301,Hoa Binh,Hydro,1920.0,"MW, basis not stated",,1988.0,Vietnam Electricity (EVN),,20.8082,105.3233,gppd
+152302,Hoa Phu,Hydro,29.0,"MW, basis not stated",,2014.0,Tam Long Hydro Power JSC.,,12.6497,107.9091,gppd
+152303,Hua Na,Hydro,180.0,"MW, basis not stated",,2013.0,Hua Na Hydropower JSC,,19.8381,105.0846,gppd
+152304,Huoi Quang,Hydro,520.0,"MW, basis not stated",,2015.0,Vietnam Electricity (EVN),,21.6965,103.8776,gppd
+152305,Huong Dien,Hydro,81.0,"MW, basis not stated",,2010.0,HD Investment JSC,,16.4601,107.4233,gppd
+152306,Huong Son,Hydro,33.0,"MW, basis not stated",,2012.0,Công ty Cổ phần Thủy điện Hương Sơn,,18.446,105.1513,gppd
+152307,Ia Drang 2,Hydro,1.2,"MW, basis not stated",,,Gia Lai Electricity JSC.,,13.7389,107.8508,gppd
+152308,Ia Grai 1,Hydro,10.8,"MW, basis not stated",,2012.0,Quoc Cuong Gia Lai JSC,,13.9757,107.7278,gppd
+152309,Ia Grai 2,Hydro,7.5,"MW, basis not stated",,2014.0,Công ty Cổ phần Quốc Cường Gia Lai,,13.9756,107.7928,gppd
+152310,Ia Grai 3,Hydro,7.5,"MW, basis not stated",,2007.0,Song Da 4 JSC.,,14.0222,107.649,gppd
+152311,Ialy,Hydro,720.0,"MW, basis not stated",,2002.0,Ialy Hydro Power Company (member of EVN),Công ty thủy điện Ialy,14.2274,107.8294,gppd
+152312,Ke Go,Hydro,2.3,"MW, basis not stated",,1988.0,Ke Go Hydropower JSC,,18.1953,105.928,gppd
+152313,Khe Ron,Hydro,6.0,"MW, basis not stated",,2009.0,Truong Thinh Group JSC.,,17.9168,105.9706,gppd
+152314,Kon Dao,Hydro,1.0,"MW, basis not stated",,1984.0,,,14.6967,107.8258,gppd
+152315,Krong Kmar,Hydro,12.0,"MW, basis not stated",,2008.0,Song Da Investment and Development JSC,,12.452,108.3372,gppd
+152316,Krong No 3,Hydro,18.0,"MW, basis not stated",,2016.0,Trung Nam Power,,12.2117,108.2847,gppd
+152317,La Hieng 2,Hydro,18.0,"MW, basis not stated",,2015.0,VRG Phu Yen JSC.,,13.5017,108.85,gppd
+152318,Lai Chau,Hydro,1200.0,"MW, basis not stated",,2015.0,Vietnam Electricity (EVN),,22.1379,102.9839,gppd
+152319,Lao Chai,Hydro,2.4,"MW, basis not stated",,2013.0,Công ty TNHH Hồng Ngọc,,22.31,103.8599,gppd
+152320,Lap Vo Rice Husk Power Plant,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",,,,,10.3492,105.57,gppd
+152321,Mao Khe,Coal,440.0,"MW, basis not stated",,,Vinacomin,,21.0907,105.77,gppd
+152322,Mong Duong 1,Coal,1080.0,"MW, basis not stated",,,Vietnam Electricity (EVN),,21.0728,107.35,gppd
+152324,Muong Hum,Hydro,32.0,"MW, basis not stated",,2011.0,Công ty cổ phần Năng lượng Sơn Vũ,,22.5404,103.7142,gppd
+152325,Muong Kim,Hydro,13.5,"MW, basis not stated",,2010.0,Hanoi Electrical Equipment JSC.,,21.8718,103.9062,gppd
+152326,Na Duong,Coal,110.0,"MW, basis not stated",,,Vinacomin,,21.6981,106.976,gppd
+152327,Na Loa,Hydro,6.0,"MW, basis not stated",,2006.0,Cao Bang Hydropower- Metallurgic Company,,22.6846,106.599,gppd
+152328,Na Loi,Hydro,9.3,"MW, basis not stated",,2003.0,Na Loi Hydropower JSC,,21.4687,103.0584,gppd
+152329,Na Táº©u,Hydro,6.0,"MW, basis not stated",,2014.0,Bac Minh Development Investment JSC.,,22.6722,106.505,gppd
+152330,Nam Cat,Hydro,5.0,"MW, basis not stated",,,Northern Cement Comercial JSC,,22.1379,102.9839,gppd
+152331,Nam Cat,Hydro,3.2,"MW, basis not stated",,2012.0,Bac Kan Hydropower  Petro & Gasoline JSC,,22.2016,105.7776,gppd
+152332,Nam Chien 1,Hydro,200.0,"MW, basis not stated",,2013.0,Nam Chien Hydro Power JSC.,,21.5935,104.1444,gppd
+152333,Nam Chien 2,Hydro,32.0,"MW, basis not stated",,2009.0,Cty CP Đầu tư và Phát triển điện Tây Bắc,,21.5001,104.0908,gppd
+152334,Nam Ho,Hydro,7.5,"MW, basis not stated",,,South East Asia Corporation,,22.5643,103.6805,gppd
+152335,Nam Hoa 1,Hydro,18.0,"MW, basis not stated",,2015.0,Công ty Cổ phần Cơ điện và Xây dựng Việt Nam,,21.3557,103.4076,gppd
+152336,Nam Khot,Hydro,14.0,"MW, basis not stated",,2011.0,Nam Khot Hydropower JSC.,,21.6315,104.1718,gppd
+152337,Nam La,Hydro,32.0,"MW, basis not stated",,2011.0,Noth West VIWASWEEN Hydro Power JSC.,,21.4049,103.9836,gppd
+152338,Nam Luc,Hydro,24.0,"MW, basis not stated",,,South East Asia Corporation,,21.3412,104.3498,gppd
+152339,Nam Mo,Hydro,18.0,"MW, basis not stated",,2013.0,Nghe An Energy Development Corporation JSC,,19.4142,104.1123,gppd
+152340,Nam Mo 3,Hydro,10.0,"MW, basis not stated",,2009.0,Nam Mo Hydro Power JSC,,21.3198,104.3022,gppd
+152341,Nam Mu,Hydro,12.0,"MW, basis not stated",,2004.0,Công ty cổ phần Thủy điện Nậm Mu,,22.5496,104.8767,gppd
+152342,Nam Muc,Hydro,44.0,"MW, basis not stated",,2014.0,Nam Muc Hydro Power JSC,,21.7981,103.2935,gppd
+152343,Nam Na 2,Hydro,66.0,"MW, basis not stated",,2015.0,Hung Hai Lai Chau Construction Co.  Ltd,,22.4932,103.234,gppd
+152344,Nam Na 3,Hydro,84.0,"MW, basis not stated",,2015.0,Hung Hai Lai Chau Construction Co.  Ltd,,22.2985,103.1613,gppd
+152345,Nam Pia,Hydro,15.0,"MW, basis not stated",,2009.0,Lam Son Construction & Commerce Co.  Ltd,,21.4452,104.1691,gppd
+152346,Nam Pong,Hydro,32.0,"MW, basis not stated",,2014.0,Tập đoàn Hà Đô,,19.5184,105.0377,gppd
+152347,Nam Pung,Hydro,9.3,"MW, basis not stated",,2009.0,Intracom,,22.5069,103.6906,gppd
+152348,Nghi Son 1,Coal,600.0,"MW, basis not stated",,,Vietnam Electricity (EVN),,19.3158,105.8,gppd
+152349,Ngoi Hut 1,Hydro,8.4,"MW, basis not stated",,2011.0,Song Hong Joint Stock Corporation,,21.8093,104.4361,gppd
+152350,Ngoi Hut 2,Hydro,48.0,"MW, basis not stated",,2014.0,Truong Thanh Investment Construction and Development JSC,,21.7938,104.3324,gppd
+152351,Ngoi Phat,Hydro,72.0,"MW, basis not stated",,2014.0,Công ty Cổ phần Đầu tư và Phát triển điện Miền Bắc 2,,22.5546,103.7434,gppd
+152352,Ngoi Xan 1,Hydro,10.5,"MW, basis not stated",,2007.0,Nam Tien Lao Cai JSC.,,22.4734,103.8729,gppd
+152353,Ngoi Xan 2,Hydro,8.0,"MW, basis not stated",,2008.0,Công ty Cổ phần OTC Việt Nam,,22.4754,103.8595,gppd
+152354,Nho Que 3,Hydro,110.0,"MW, basis not stated",,2012.0,Nho Que Bitexco JSC.,,23.1433,105.5154,gppd
+152355,Nhon Trach 1,Gas,1215.0,"MW, basis not stated",,,Petrovietnam,,10.6428,106.84,gppd
+152356,Ninh Binh,Coal,100.0,"MW, basis not stated",,,Vietnam Electricity (EVN),,20.2527,105.98,gppd
+152357,Nong Son,Coal,30.0,"MW, basis not stated",,,Vinacomin,,15.7171,108.03,gppd
+152358,Nuoc Trong,Hydro,16.5,"MW, basis not stated",,2012.0,Nuoc Trong Hydropower JSC,,15.0809,108.4118,gppd
+152359,O Mon 1,Gas,660.0,"MW, basis not stated",,,Vietnam Electricity (EVN),,10.1332,105.67,gppd
+152360,Pa Chien,Hydro,22.0,"MW, basis not stated",,2013.0,Pa Chien Hydro Power JSC.,,21.476,104.0403,gppd
+152361,Pha Lai 1,Coal,440.0,"MW, basis not stated",,,Vietnam Electricity (EVN),,21.1146,106.31,gppd
+152363,Phu My 1,Gas,1108.0,"MW, basis not stated",,,Vietnam Electricity (EVN),,10.6056,107.04,gppd
+152364,Phu My 21,Gas,896.0,"MW, basis not stated",,,Vietnam Electricity (EVN),,10.6041,107.04,gppd
+152365,Phu My 22,Gas,733.0,"MW, basis not stated",,,,,10.603,107.04,gppd
+152366,Phu My 3,Gas,733.0,"MW, basis not stated",,,,,10.6014,107.04,gppd
+152367,Phu My 4,Gas,458.0,"MW, basis not stated",,,Vietnam Electricity (EVN),,10.5975,107.03,gppd
+152368,Phu Quy,Wind,6.0,"MW, basis not stated",,,Petrovietnam,,10.5507,108.93,gppd
+152369,Phuong Mai 3,Wind,21.0,"MW, basis not stated",,2017.0,CENTRAL WIND POWER JOINT STOCK COMPANY,,13.9077,109.26,gppd
+152370,PleiKrong,Hydro,100.0,"MW, basis not stated",,2009.0,Ialy Hydro Power Company ( a member of Vietnam Electricity (EVN)),,14.4084,107.863,gppd
+152371,Quang Ninh 1,Coal,1200.0,"MW, basis not stated",,,Vietnam Electricity (EVN),,21.0118,107.13,gppd
+152372,Quang Tin,Hydro,5.0,"MW, basis not stated",,2009.0,N&S Limited Liability Company,,11.9631,107.4493,gppd
+152373,Ry Ninh,Hydro,3.6,"MW, basis not stated",,,Ry Ninh Hydro Power Enterprise,,14.209,107.8141,gppd
+152374,Sao Va,Hydro,3.0,"MW, basis not stated",,2010.0,Que Phong Hydropower JSC,,19.6605,104.9386,gppd
+152375,Sap Viet,Hydro,21.0,"MW, basis not stated",,,Công ty Cổ phần Sông Đà 7,,21.0315,104.2138,gppd
+152376,Se San 3,Hydro,260.0,"MW, basis not stated",,2006.0,Ialy Hydro Power Company (member of EVN),,14.2152,107.7222,gppd
+152377,Se San 3A,Hydro,108.0,"MW, basis not stated",,2007.0,Se San 3A Hydropower JSC.,,14.1063,107.6577,gppd
+152378,Se San 4,Hydro,360.0,"MW, basis not stated",,2009.0,Se San Hydropower Development Company,Công ty Phát triển Thủy điện Sê San,13.9678,107.4953,gppd
+152379,Se san 4A,Hydro,63.0,"MW, basis not stated",,2011.0,Se San 4A Hydropower JSC.,,13.9308,107.4678,gppd
+152380,Seo Chong Ho,Hydro,22.0,"MW, basis not stated",,2013.0,Vietnam-China Electricity Investment Co.  Ltd,,22.2481,103.8963,gppd
+152381,Son Dong,Coal,220.0,"MW, basis not stated",,,Vinacomin,,21.1793,106.78,gppd
+152382,Son La,Hydro,2400.0,"MW, basis not stated",,2012.0,Vietnam Electricity (EVN),,21.4971,103.996,gppd
+152383,Song Ba Ha,Hydro,220.0,"MW, basis not stated",,2008.0,Song Ba Ha JSC.,,13.0226,108.9039,gppd
+152384,Song Bung 4,Hydro,156.0,"MW, basis not stated",,2015.0,Vietnam Electricity (EVN),,15.7258,107.6512,gppd
+152385,Song Bung 4A,Hydro,49.0,"MW, basis not stated",,2012.0,Phu Thanh My JSC.,,15.7646,107.6802,gppd
+152386,Song Bung 5,Hydro,57.0,"MW, basis not stated",,2013.0,Power Engineering Consulting JSC.,,15.8077,107.7472,gppd
+152387,Song Bung 6,Hydro,29.0,"MW, basis not stated",,2012.0,Bung River Hydro Power JSC,,15.8186,107.7787,gppd
+152388,Song Chay 5,Hydro,16.0,"MW, basis not stated",,2012.0,Song Da 5 JSC.,,22.7148,104.535,gppd
+152389,Song Con 2,Hydro,63.0,"MW, basis not stated",,2009.0,Công ty cổ phần thủy điện Geruco Sông Côn,,15.9332,107.8081,gppd
+152390,Song Giang 2,Hydro,37.0,"MW, basis not stated",,2014.0,Song Giang Hydropower Exploitation JSC,,12.3729,108.8374,gppd
+152391,Song Hinh,Hydro,70.0,"MW, basis not stated",,2001.0,Vinh Son- Song Hinh Hydropower JSC,,12.9281,108.9936,gppd
+152392,Song Muc,Hydro,2.0,"MW, basis not stated",,2008.0,Song Muc Co. Ltd,,19.6106,105.5416,gppd
+152393,Song Pha,Hydro,7.5,"MW, basis not stated",,1995.0,Công ty cổ phần thủy điện Đa Nhim - Hàm Thuận - Đa MI,,11.8331,108.6841,gppd
+152394,Song Tranh 2,Hydro,190.0,"MW, basis not stated",,2010.0,Vietnam Electricity (EVN),,15.3312,108.1478,gppd
+152395,Song Tranh 3,Hydro,62.0,"MW, basis not stated",,2013.0,Song Tranh 3 Hydro Power JSC,,15.4443,108.143,gppd
+152396,Sre Pok 4a,Hydro,64.0,"MW, basis not stated",,2014.0,Buon Don Hydro Power JSC.,,12.8935,107.8123,gppd
+152397,SrePok 3,Hydro,220.0,"MW, basis not stated",,2009.0,Vietnam Electricity (EVN),,12.7524,107.8768,gppd
+152398,SrePok 4,Hydro,80.0,"MW, basis not stated",,2010.0,Dai Hai Electricity Investment and Development JSC,,12.8072,107.8551,gppd
+152399,Srok Phu Mieng,Hydro,51.0,"MW, basis not stated",,2006.0,Công ty cổ phần Thủy điện Srok Phu Miêng IDICO,,11.7689,106.7564,gppd
+152400,Su Pan 2,Hydro,34.5,"MW, basis not stated",,2011.0,Song da- Hoang Lien Hydropower JSC.,,22.2647,103.9622,gppd
+152401,Sung Vui,Hydro,18.0,"MW, basis not stated",,,Nam Tien Lao Cai JSC.,,22.4344,103.821,gppd
+152402,Suoi Lum 1,Hydro,20.0,"MW, basis not stated",,2013.0,Nam Lum Hydro Power JSC.,,21.3884,104.231,gppd
+152403,Suoi Sap 3,Hydro,14.0,"MW, basis not stated",,2011.0,Bac Minh Development Investment JSC.,,21.2235,104.4954,gppd
+152404,Suoi Vang (AnKroet),Hydro,3.1,"MW, basis not stated",,1945.0,Vietnam Electricity (EVN),,11.9921,108.3708,gppd
+152405,Ta Loi 3,Hydro,7.5,"MW, basis not stated",,2012.0,Intracom,,22.4875,103.6653,gppd
+152406,Ta Niet,Hydro,3.6,"MW, basis not stated",,2014.0,Ta Niet Hydro Power JSC,,20.8944,104.5229,gppd
+152407,Ta Thang,Hydro,60.0,"MW, basis not stated",,2013.0,Lao Cai Vietracimex Electricity JSC.,,22.2987,104.0221,gppd
+152408,Ta Trach,Hydro,21.0,"MW, basis not stated",,2013.0,Công ty CP thủy điện Bitexco - Tả Trạch,,16.3164,107.6374,gppd
+152409,Ta Vi,Hydro,3.0,"MW, basis not stated",,2011.0,Manh Nam Pressure Mechanical JSC,,15.2624,108.1466,gppd
+152410,Thac Ba,Hydro,120.0,"MW, basis not stated",,1971.0,Thac Ba Hydropower JSC.,,21.7471,105.0233,gppd
+152411,Thac Mo,Hydro,150.0,"MW, basis not stated",,1995.0,Công ty Cổ phần Thủy điện Thác Mơ,,11.8578,107.0193,gppd
+152412,Thac Trang,Hydro,6.0,"MW, basis not stated",,2006.0,Công ty cổ phần Sông Đà 11,,21.458,103.0782,gppd
+152413,Thai Binh Power Center,Coal,600.0,"MW, basis not stated",,2017.0,Electricity of Vietnam,,20.481,106.5605,gppd
+152414,Thoong Cot 2,Hydro,3.5,"MW, basis not stated",,2013.0,Truong Minh Co.  Ltd,,22.8297,106.6189,gppd
+152415,Thu Duc,Oil,279.0,"MW, basis not stated",,,Vietnam Electricity (EVN),,10.8284,106.76,gppd
+152416,Thuan Nhien Phong,Wind,32.0,"MW, basis not stated",,2017.0,Asia Renewable Energy Corporation,,11.0525,108.41,gppd
+152417,Thuong Kon Tum,Hydro,220.0,"MW, basis not stated",,2014.0,Vinh Son- Song Hinh Hydropower JSC,,14.6941,108.2299,gppd
+152418,Thuong an,Hydro,2.4,"MW, basis not stated",,2008.0,Bac Kan Hydropower  Petro & Gasoline JSC.,,22.5041,105.9936,gppd
+152419,Tra Xom,Hydro,20.0,"MW, basis not stated",,2013.0,Tra Xom Hydropower JSC,,14.2875,108.7222,gppd
+152420,Tri An,Hydro,400.0,"MW, basis not stated",,1991.0,Tri An Hydro Power Company,Công ty Thủy điện Trị An,11.1048,106.9848,gppd
+152421,Tuy Phong,Wind,30.0,"MW, basis not stated",,,,,11.2122,108.2,gppd
+152422,Tuyen Quang,Hydro,342.0,"MW, basis not stated",,2008.0,Vietnam Electricity (EVN),,22.36,105.3985,gppd
+152423,Uong Bi,Coal,735.0,"MW, basis not stated",,,Vietnam Electricity (EVN),,21.0398,106.78,gppd
+152424,Vinh Son,Hydro,66.0,"MW, basis not stated",,2001.0,Công ty Cổ phần Thuỷ điện Vĩnh Sơn - Sông Hinh,,14.3656,108.6943,gppd
+152426,Vinh Tan 2,Coal,1244.0,"MW, basis not stated",,,Vietnam Electricity (EVN),,11.317,108.81,gppd
+152427,Vung Ang I,Coal,1245.0,"MW, basis not stated",,,Petrovietnam,,18.0979,106.38,gppd
+152428,Xim Vang 2,Hydro,6.6,"MW, basis not stated",,,Xim Vang Hydro Power JSC,,21.3412,104.3498,gppd
+152429,Yan-Tann-Sien,Hydro,19.5,"MW, basis not stated",,2010.0,Cao Nguyen - Song Da Hydro Power JSC.,,12.1526,108.3787,gppd
+152430,ZaHung,Hydro,30.0,"MW, basis not stated",,2009.0,Za Hungt JSC.,,15.86,107.6538,gppd
+177342,Trung tâm dữ liệu FPT Duy Tân,Data center,,,,,,FPT,21.030751,105.78259,osm_dc
+181843,VNPT IDC Cầu Giấy,Data center,,,,,,VNPT,21.040865,105.791005,osm_dc
+182566,,Data center,,,,,,,10.789227,106.694797,osm_dc
+180403,Trung tâm dữ liệu FPT Fornix,Data center,,,,,,FPT,21.027149,105.78937,osm_dc
+184084,Toà nhà Viettel IDC Pháp Vân,Data center,,,,,,Viettel,20.958966,105.849965,osm_dc
+180710,VNPT IDC Tan Thuan,Data center,,,,,,VNPT,10.773366,106.741012,osm_dc
+185321,Viettel IDC Hòa Lạc,Data center,,,,,,Viettel,20.999707,105.541858,osm_dc
+185597,VNPT IDC Nam Thăng Long,Data center,,,,,,VNPT,21.080569,105.758338,osm_dc
+185598,VNPT IDC Hòa Lạc,Data center,,,,,,VNPT,20.999843,105.532068,osm_dc
+185599,Thang Long Data Center,Data center,,,,,,GDS,21.110151,105.771744,osm_dc

@@ -1,0 +1,141 @@
+{
+ "tech": "pvbess",
+ "title": "Solar PV with storage: how often batteries share the site, and what it costs",
+ "name": "Solar PV + storage",
+ "color": "#e8a317",
+ "scope": "Solar plants built with a battery on the same site. The report follows how large a share of new solar comes with storage, how much hybrid capacity is waiting in queues, and what a hybrid battery system costs.",
+ "generated": "2026-12-11",
+ "headlines": [
+  "In 2026, 16% of new US utility-scale solar capacity was built with a battery on the same site (EIA, through September).",
+  "US developers plan more than 30% co-located in 2027 and 2028; 18% of the operating US utility-scale solar fleet already has a battery.",
+  "Worldwide, 24 GW of utility-scale batteries added in 2025 were co-located with renewables (IEA).",
+  "A hybrid 4-hour utility-scale battery system in China cost 148 US$/kWh in 2025 (Rystad Energy)."
+ ],
+ "facts": [
+  {
+   "key": "colocated_invest_busd",
+   "label": "Investment in co-located renewable projects, first half",
+   "value": 25.0,
+   "unit": "US$ billion",
+   "year": 2026,
+   "source": "BloombergNEF via Canary Media",
+   "url": "https://www.canarymedia.com/articles/solar/solar-plus-storage-global-growth-spurt",
+   "quote": "attracted a record $25 billion of investment in the first half of 2026",
+   "note": "Any mix of solar, wind and storage; mostly solar plus storage",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "colocated_storage_gw",
+   "label": "Utility-scale batteries added co-located with renewables, world",
+   "value": 24.0,
+   "unit": "GW",
+   "year": 2025,
+   "source": "IEA, Battery storage is scaling up (commentary)",
+   "url": "https://www.iea.org/commentaries/battery-storage-is-scaling-up-and-taking-on-a-larger-system-role",
+   "quote": "24 GW of utility-scale battery storage additions in 2025 were co-located directly with renewables",
+   "note": "IEA says 'around 24 GW', on par with the previous year; renewables include wind",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "hybrid_bess_cost",
+   "label": "Turnkey cost of a hybrid 4-hour utility-scale battery system, China",
+   "value": 148.0,
+   "unit": "US$/kWh",
+   "year": 2025,
+   "source": "Rystad Energy via TaiyangNews",
+   "url": "https://taiyangnews.info/storage/rystad-energy-global-bess-capacity-exceeds-250-gw",
+   "quote": "fell by around 15% annually to $148/kWh in 2025",
+   "note": "Total turnkey capital cost; China benchmark",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "planned_share_us",
+   "label": "Planned share of new US solar with a co-located battery",
+   "value": 30.0,
+   "unit": "%",
+   "year": 2027,
+   "source": "US EIA, Today in Energy (30 Oct 2026)",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68384",
+   "quote": "increasing to more than 30% in plans submitted for 2027 and 2028",
+   "note": "A lower bound ('more than'); plans, not installed capacity",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "queue_hybrid_gw",
+   "label": "Hybrid generation capacity in US interconnection queues",
+   "value": 419.0,
+   "unit": "GW",
+   "year": 2025,
+   "source": "Berkeley Lab, Hybrid Power Plants 2026 data update",
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-09/hybrid_plant_tracking_2026.pdf",
+   "quote": "Hybrids represent 419 GW (32%) of active generation capacity in queues",
+   "note": "Projects proposed, not built; hybrids include wind and gas",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "share_new_us",
+   "label": "Share of new US utility-scale solar built with a co-located battery",
+   "value": 2.0,
+   "unit": "%",
+   "year": 2017,
+   "source": "US EIA, Today in Energy (30 Oct 2026)",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68384",
+   "quote": "compared with 2% in 2017",
+   "note": "Share of solar capacity added in the year",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "share_new_us",
+   "label": "Share of new US utility-scale solar built with a co-located battery",
+   "value": 16.0,
+   "unit": "%",
+   "year": 2026,
+   "source": "US EIA, Today in Energy (30 Oct 2026)",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68384",
+   "quote": "16% of new utility-scale solar capacity added this year is co-located",
+   "note": "EIA says 'over 16%'; data through September 2026",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "share_stock_us",
+   "label": "Share of US utility-scale solar capacity co-located with batteries",
+   "value": 18.0,
+   "unit": "%",
+   "year": 2026,
+   "source": "US EIA, Today in Energy (30 Oct 2026)",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68384",
+   "quote": "18% of that is co-located with battery storage",
+   "note": "All operating utility-scale solar, as of September 2026",
+   "basis": "seed",
+   "added": ""
+  }
+ ],
+ "series": {
+  "share_new_us": [
+   {
+    "year": 2017,
+    "value": 2.0,
+    "unit": "%",
+    "label": "Share of new US utility-scale solar built with a co-located battery",
+    "source": "US EIA, Today in Energy (30 Oct 2026)",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68384"
+   },
+   {
+    "year": 2026,
+    "value": 16.0,
+    "unit": "%",
+    "label": "Share of new US utility-scale solar built with a co-located battery",
+    "source": "US EIA, Today in Energy (30 Oct 2026)",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68384"
+   }
+  ]
+ },
+ "agent_added": []
+}

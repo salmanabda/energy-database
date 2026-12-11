@@ -1,0 +1,900 @@
+{
+ "study_id": "s04",
+ "stem": "study_s04",
+ "title": "Old, current and future photovoltaics and the grid: effects on power-system dynamics and the grid services PV can provide",
+ "version": "s04_v2",
+ "generated": "2026-12-07",
+ "plan_hash": "c4e0bae3c1246dd0e472d8de3310a3fe13cb9942eebdc2cf9645eb24e8a36d83",
+ "outcome": "review",
+ "outcome_label": "Evidence review",
+ "question": "How do successive generations of photovoltaic technology, from legacy cells and trip-on-disturbance inverters to today's n-type cells with grid-support inverters and tomorrow's tandem cells with grid-forming controls, change the dynamics of power systems, and which grid services can each generation provide?",
+ "hypothesis": "None: this is an evidence review. Descriptive questions: (a) what share of the world PV fleet in the latest year was installed before 2012, in 2012 to 2018, in 2019 to 2021 and from 2022; (b) how much hot-weather output the cell generations lose.",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://taiyangnews.info/technology/itrpv-expects-topcon-to-lead-as-bc-and-tandem-technologies-expand",
+   "text": "TaiyangNews, reporting ITRPV 17th edition",
+   "key": "topcon_share"
+  },
+  {
+   "n": 2,
+   "url": "https://www.nerc.com/pa/rrm/ea/Documents/1200_MW_Fault_Induced_Solar_Photovoltaic_Resource_Interruption_Final.pdf",
+   "text": "NERC (2017). 1,200 MW fault induced solar photovoltaic resource interruption disturbance report: Southern California event of 16 August 2016. North American Electric Reliability Corporation",
+   "key": "nerc_bluecut2017"
+  },
+  {
+   "n": 3,
+   "url": "https://www.nerc.com/pa/rrm/ea/Documents/Odessa_Disturbance_Report.pdf",
+   "text": "NERC/Texas RE, Odessa Disturbance report (Sept 2021)",
+   "key": "odessa_mw"
+  },
+  {
+   "n": 4,
+   "url": "https://nerc.com/pa/rrm/ea/Documents/900%20MW%20Solar%20Photovoltaic%20Resource%20Interruption%20Disturbance%20Report.pdf",
+   "text": "NERC/WECC, 900 MW ... Disturbance Report (Feb 2018)",
+   "key": "canyon2_mw"
+  },
+  {
+   "n": 5,
+   "url": "https://www.nerc.com/news/Pages/Odessa-Disturbance-Illustrates-Need-for-Immediate-Industry-Action-on-Inverter-Based-Resources.aspx",
+   "text": "NERC and Texas RE (2022). 2022 Odessa disturbance: Texas event of 4 June 2022. Joint staff report",
+   "key": "nerc_odessa2022"
+  },
+  {
+   "n": 6,
+   "url": "https://docs.nlr.gov/docs/fy17osti/67799.pdf",
+   "text": "NREL report TP-5D00-67799 (primary)",
+   "key": "fs_headroom"
+  },
+  {
+   "n": 7,
+   "url": "https://doaj.org/article/2a2a3e9e7f3e4be9b8492fa80def2576",
+   "text": "Energy Reports (DOAJ record)",
+   "key": "qnight_cost"
+  },
+  {
+   "n": 8,
+   "url": "https://nationalgrideso.com/document/103611/download",
+   "text": "National Grid ESO",
+   "key": "ibr_pu"
+  },
+  {
+   "n": 9,
+   "url": "https://www.pv-magazine.com/2025/11/12/europe-to-require-grid-forming-capability-for-new-storage-above-1-mw",
+   "text": "pv magazine (ESS News)",
+   "key": "eu_gfm_mw"
+  },
+  {
+   "n": 10,
+   "url": "https://www.pv-magazine-australia.com/2026/07/20/longi-sets-new-world-record-with-35-5-efficient-perovskite-silicon-tandem-cell/",
+   "text": "pv magazine Australia",
+   "key": "tandem_record"
+  },
+  {
+   "n": 11,
+   "url": "https://dersettings.epri.com/assets/Current_Status_of_Equipment_and_Practices.pdf",
+   "text": "EPRI. DER settings: current status of equipment and practices (IEEE 1547-2003, 1547a-2014 and 1547-2018 compared)",
+   "key": "epri_der"
+  },
+  {
+   "n": 12,
+   "url": "https://www.qualenergia.it/wp-content/uploads/2026/06/ITRPV-17-Edition.pdf",
+   "text": "VDMA (2026). International Technology Roadmap for Photovoltaics (ITRPV), 17th edition",
+   "key": "itrpv2026"
+  },
+  {
+   "n": 13,
+   "url": "https://aemo.com.au/-/media/files/initiatives/primary-frequency-response/2023/gfm-voluntary-spec.pdf?la=en",
+   "text": "AEMO (2023). Voluntary specification for grid-forming inverters. Australian Energy Market Operator",
+   "key": "aemo_gfm2023"
+  },
+  {
+   "n": 14,
+   "url": "https://entsoe.eu/news/2025/11/04/entso-e-publishes-phase-ii-technical-report-on-grid-forming-requirements",
+   "text": "ENTSO-E (2025). Grid forming capability of power park modules: Phase II technical report",
+   "key": "entsoe_gfm2025"
+  },
+  {
+   "n": 15,
+   "url": "https://ourworldindata.org/grapher/installed-global-renewable-energy-capacity-by-technology",
+   "text": "Our World in Data, based on IRENA. Installed global renewable energy capacity by technology. Licence: CC BY 4.0 (cite Our World in Data and IRENA), accessed 2026-12-07",
+   "key": "owid_capacity"
+  },
+  {
+   "n": 16,
+   "url": "https://taiyangnews.info/technology/itrpv-sees-pv-shipments-stabilize-at-706-gw-in-2025",
+   "text": "TaiyangNews, reporting ITRPV 17th edition",
+   "key": "shipments_2025"
+  },
+  {
+   "n": 17,
+   "url": "https://www.pv-tech.org/itrpv-2026-solar-industry-maintains-historic-learning-curve-despite-market-turbulence/",
+   "text": "PV Tech, reporting ITRPV 2026",
+   "key": "eff_perc"
+  },
+  {
+   "n": 18,
+   "url": "https://scorecard.pvel.com/pan-performance",
+   "text": "Kiwa PVEL Scorecard",
+   "key": "tc_topcon"
+  },
+  {
+   "n": 19,
+   "url": "https://www.cleanenergyreviews.info/blog/latest-solar-panel-cell-technology",
+   "text": "Clean Energy Reviews",
+   "key": "tc_poly"
+  },
+  {
+   "n": 20,
+   "url": "https://www.pv-tech.org/industry-updates/longi-sets-new-world-record-for-crystalline-silicon-perovskite-tandem-solar-cell-efficiency/",
+   "text": "PV Tech (LONGi announcement)",
+   "key": "sq_limit"
+  },
+  {
+   "n": 21,
+   "url": "https://www.arxiv.org/pdf/2312.03124",
+   "text": "Juarez-Perez et al., arXiv:2312.03124",
+   "key": "si_mppt_sampling_period_typical"
+  },
+  {
+   "n": 22,
+   "url": "https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/conference-paper/37th-eupvsec-2020/Kohlstaedt_3BO104.pdf",
+   "text": "Norton, Kohlstädt, Hadjipanayi, Paraskeva, Würfel et al.: Experiences of continuous on-sun performance measurements of perovskite mini-modules, 37th EU PVSEC",
+   "key": "cyprus_freiburg_psc_loss_open_circuit"
+  },
+  {
+   "n": 23,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11605806",
+   "text": "Diurnal Changes and Machine Learning Analysis of Perovskite Modules Based on Two Years of Outdoor Monitoring, ACS Energy Letters, doi:10.1021/acsenergylett.4c01943",
+   "key": "cyprus_psc_diurnal_degradation_recovery_range"
+  },
+  {
+   "n": 24,
+   "url": "https://pvpmc.sandia.gov/download/4726",
+   "text": "Deceglie, Silverman, King, Stein, Schelhas (NREL/Sandia): Existing Field Performance Models Cannot Describe Perovskite Modules, PVPMC poster NREL/PO-5K00-83769",
+   "key": "pact_perovskite_mppt_update_interval"
+  },
+  {
+   "n": 25,
+   "url": "https://proceedings.ises.org/conference/swc2025/papers/swc2025-0182-Pires.pdf",
+   "text": "Pires, Braga, Hohmann, Schulte, Schulte, Naspolini, Rüther: Limitations of Commercial IV Curve Tracers for Field Evaluation of Modern Photovoltaic Modules, ISES SWC 2025",
+   "key": "ntype_module_min_sweep_time"
+  },
+  {
+   "n": 26,
+   "url": "https://spectrum.ieee.org/encapsulated-perovskite-field-trial",
+   "text": "IEEE Spectrum (P. Patel), Encapsulated Perovskite Solar Cells Show Resilience; reports Babics et al., Cell Rep. Phys. Sci. 2023",
+   "key": "kaust_tandem_initial_efficiency_outdoor"
+  },
+  {
+   "n": 27,
+   "url": "https://www.eurekalert.org/news-releases/1092343",
+   "text": "HZB press release (EurekAlert), Adv. Energy Mater. 2025",
+   "key": "hzb_psc_summer_peak_power_change_4yr"
+  },
+  {
+   "n": 28,
+   "url": "https://epubl.ktu.edu/object/elaba:62720868/62720868.pdf",
+   "text": "Jošt, Lipovšek, Glažar, Al-Ashouri, Brecl, Topič, Albrecht et al.: Perovskite Solar Cells go Outdoors: Field Testing and Temperature Effects on Energy Yield, Adv. Energy Mater. (KTU repository copy)",
+   "key": "jost_psc_power_temp_coeff"
+  },
+  {
+   "n": 29,
+   "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC145431",
+   "text": "Ellis, Müllejans, Dunlop (EC JRC): Outdoor Measurements of Perovskite Modules, Prog. Photovolt. doi:10.1002/pip.70073",
+   "key": "jrc_psc_module_pmax_temp_coeff"
+  },
+  {
+   "n": 30,
+   "url": "https://firstsolar.com/-/media/First-Solar/Technical-Documents/Series-7/Series-7-TR1-Datasheet.ashx",
+   "text": "First Solar, Series 7 TR1 datasheet",
+   "key": "cdte_firstsolar_s7_pmax_temp_coeff"
+  },
+  {
+   "n": 31,
+   "url": "https://www.perovskite-info.com/utmolight-completes-172-day-perovskite-module-field-test",
+   "text": "Perovskite-Info: UtmoLight completes 172-day perovskite module field test",
+   "key": "utmolight_psc_temp_coeff_claim"
+  },
+  {
+   "n": 32,
+   "url": "https://nanoge.org/proceedings/IPEROP25/66eae64550a44b087a2a53c1",
+   "text": "Dong, Guo, Hou (NUS/SERIS): Thermostable Perovskite Solar Cells Enabling Operational Lifetime over 25 Years, IPEROP25 abstract",
+   "key": "psc_t80_mppt_110c"
+  },
+  {
+   "n": 33,
+   "url": "https://salmanabda.github.io/energy-database/research/index.html",
+   "text": "Gridscope Analytics research lab. Table of sourced figures for this study (each row with its page, publication year and a verbatim quote of fifteen words or fewer containing the number). Licence: each figure belongs to its source page, accessed 2026-12-07",
+   "key": "gs_review_facts"
+  },
+  {
+   "n": 34,
+   "url": "https://www.tib-op.org/ojs/index.php/pv-symposium/article/download/2687/2876/51794",
+   "text": "Lust, Kuntamukkula (Kiwa PI Berlin), Friedrichs, Podlowski (SOLYCO): TOPCon Solar Modules UV Degradation in Lab and Field Conditions, PV-Symposium 2025",
+   "key": "topcon_uvid_lab_loss_range_max"
+  },
+  {
+   "n": 35,
+   "url": "https://www.ise.fraunhofer.de/en/press-media/press-releases/2025/fraunhofer-ise-evaluates-common-uv-tests-for-topcon-modules-for-practical-relevance.html",
+   "text": "Fraunhofer ISE press release #10, Fraunhofer ISE evaluates common UV tests for TOPCon modules for practical relevance (2025-04-10)",
+   "key": "topcon_uvid_post_stabilisation_loss_max"
+  },
+  {
+   "n": 36,
+   "url": "https://www.kiwa.com/en/insights/stories/inside-kiwa-pvels-2025-pv-module-reliability-scorecard/",
+   "text": "Kiwa PVEL: Top Performers, Hidden Risks: Inside Kiwa PVEL's 2025 PV Module Reliability Scorecard",
+   "key": "kiwa_2025_bom_test_failure_share"
+  },
+  {
+   "n": 37,
+   "url": "https://pvpact.sandia.gov/download/1151",
+   "text": "Martinez Escobar, Wheeler, Kurtz, Terry (UC Merced): Field experience with perovskite mini-modules, PACT Workshop",
+   "key": "ucmerced_caelux_psc_retained_120d"
+  },
+  {
+   "n": 38,
+   "url": "https://www.vde.com/resource/blob/824828/e0b227dba34542c12db365dc745af6b1/vde-fnn-studie-50-2hz-pressemitteilung-data.pdf",
+   "text": "VDE FNN press release on 50.2 Hz study (20 Sept 2011)",
+   "key": "de_502_gw"
+  },
+  {
+   "n": 39,
+   "url": "https://www.umwelt-online.de/cgi-bin/parser/Drucksachen/drucknews.cgi?texte=0257_2D12",
+   "text": "Bundesregierung, Entwurf Systemstabilitätsverordnung, BR-Drucksache 257/12 (via umwelt-online)",
+   "key": "de_sysstabv_cost_max_meur"
+  },
+  {
+   "n": 40,
+   "url": "https://www.ofgem.gov.uk/sites/default/files/docs/eso_technical_report_-_final.pdf",
+   "text": "National Grid ESO (2019). Technical report on the events of 9 August 2019. Report to Ofgem",
+   "key": "eso_2019"
+  },
+  {
+   "n": 41,
+   "url": "https://nerc.com/comm/RSTC_Reliability_Guidelines/NERC_2022_Odessa_Disturbance_Report%20(1).pdf",
+   "text": "NERC/Texas RE, 2022 Odessa Disturbance Report (Dec 2022)",
+   "key": "odessa2022_total_loss_mw"
+  },
+  {
+   "n": 42,
+   "url": "https://www.nerc.com/pa/rrm/ea/Documents/NERC_2023_Southwest_UT_Disturbance_Report.pdf",
+   "text": "NERC/WECC, 2023 Southwest Utah Solar Loss Disturbance Report (Aug 2023)",
+   "key": "utah2023_loss_mw"
+  },
+  {
+   "n": 43,
+   "url": "https://www.nerc.com/comm/RSTC_Reliability_Guidelines/NERC_Inverter-Based_Resource_Performance_Issues_Public_Report_2023.pdf",
+   "text": "NERC, Inverter-Based Resource Performance Issues Report: Findings from the Level 2 Alert (Nov 2023)",
+   "key": "nerc_l2_settings_in_notrip_mw"
+  },
+  {
+   "n": 44,
+   "url": "https://www.nysrc.org/wp-content/uploads/2025/06/5.3.1-Level-3-Alert-Essential-Actions-IBR-Performance-and-Modeling-Attachment-5.3.1.pdf",
+   "text": "NERC, Level 3 Alert: Essential Actions, IBR Performance and Modeling (20 May 2025), copy posted by NYSRC",
+   "key": "nerc_l3_unexpected_loss_since2016_mw"
+  },
+  {
+   "n": 45,
+   "url": "https://nerc.com/pa/rrm/ea/Documents/April_May_2018_Solar_PV_Disturbance_Report.pdf",
+   "text": "NERC, April and May 2018 ... Report (Jan 2019)",
+   "key": "nerc_2018_alert_mc_fleet_mw"
+  },
+  {
+   "n": 46,
+   "url": "https://www.ofgem.gov.uk/system/files/docs/2020/01/9_august_2019_power_outage_report.pdf",
+   "text": "Ofgem, 9 August 2019 power outage report (Jan 2020)",
+   "key": "gb_vs_mw"
+  },
+  {
+   "n": 47,
+   "url": "https://www.enwl.co.uk/globalassets/get-connected/network-information/loss-of-mains/stakeholder-information/alomcp---window-five-report.pdf",
+   "text": "ALoMCP (ESO/DNOs/ENA), Window 5 Report (data to 14 Jan 2021)",
+   "key": "alomcp_w5_sites_approved"
+  },
+  {
+   "n": 48,
+   "url": "https://aemo.com.au/-/media/files/initiatives/der/2021/capstone-report.pdf",
+   "text": "AEMO (2021). Behaviour of distributed resources during power system disturbances. Australian Energy Market Operator",
+   "key": "aemo_der2021"
+  },
+  {
+   "n": 49,
+   "url": "https://wa.aemo.com.au/initiatives/major-programs/nem-distributed-energy-resources-der-program/standards-and-connections/compliance-of-der-with-technical-settings",
+   "text": "AEMO",
+   "key": "au_std_year"
+  },
+  {
+   "n": 50,
+   "url": "https://aemo.com.au/-/media/files/initiatives/der/2023/compliance-of-der-with-technical-settings.pdf?la=en",
+   "text": "AEMO, Compliance of DER with Technical Settings (Apr 2023)",
+   "key": "aemo_q1_2022_4777_2020_compliance_pct"
+  },
+  {
+   "n": 51,
+   "url": "https://aemo.com.au/-/media/files/initiatives/der/2023/oem_compliance_report_2023.pdf?la=en",
+   "text": "AEMO, DER compliance: OEM report (Dec 2023)",
+   "key": "aemo_compliance_early2023_low_pct"
+  },
+  {
+   "n": 52,
+   "url": "https://www.aemo.com.au/Newsroom/News-Updates/Negative-electricity-demand-in-South-Australia",
+   "text": "AEMO",
+   "key": "sa_min_mw"
+  },
+  {
+   "n": 53,
+   "url": "https://www.pv-magazine-australia.com/2021/03/18/south-australian-rooftop-solar-switched-off-in-search-for-stability",
+   "text": "pv magazine Australia",
+   "key": "sa_backstop_mw"
+  },
+  {
+   "n": 54,
+   "url": "https://nrel.gov/docs/fy23osti/84981.pdf",
+   "text": "NREL (2023). Island power systems with high levels of inverter-based resources: stability and reliability challenges",
+   "key": "nrel_kauai"
+  },
+  {
+   "n": 55,
+   "url": "https://eepublicdownloads.blob.core.windows.net/public-cdn-container/clean-documents/Publications/2025/iberian-blackout/Final%20Report%20on%20the%20Grid%20Incident%20in%20Spain%20and%20Portugal%20on%2028%20April%202025.pdf",
+   "text": "ENTSO-E Expert Panel, Final Report on the Grid Incident in Spain and Portugal on 28 April 2025 (20 Mar 2026)",
+   "key": "iber_mw"
+  },
+  {
+   "n": 56,
+   "url": "https://docs.nlr.gov/docs/fy23osti/84981.pdf",
+   "text": "NREL (Tan, Dong, Hoke), ISGT 2023 slides, 17 Jan 2023",
+   "key": "kauai_osc_hz"
+  },
+  {
+   "n": 57,
+   "url": "https://www.powermag.com/?p=253764",
+   "text": "POWER Magazine",
+   "key": "iber_secs"
+  },
+  {
+   "n": 58,
+   "url": "https://canalsolar.com.br/ons-divulga-versao-final-do-rap-e-conclui-analise-sobre-o-apagao-do-dia15-de-agosto",
+   "text": "Canal Solar, ONS divulga versão final do RAP ... apagão do dia 15 de agosto",
+   "key": "brazil_2023_load_interrupted_mw"
+  },
+  {
+   "n": 59,
+   "url": "https://www.osti.gov/biblio/1349211",
+   "text": "Loutan, C., Klauer, P., Chowdhury, S., Hall, S., Morjaria, M., Chadliev, V., Milam, N., Milan, C., & Gevorgian, V. (2017). Demonstration of essential reliability services by a 300-MW solar photovoltaic power plant. NREL/TP-5D00-67799",
+   "key": "loutan2017"
+  },
+  {
+   "n": 60,
+   "url": "https://www.osti.gov/servlets/purl/1640910",
+   "text": "Sandia (OSTI)",
+   "key": "gfm_overload"
+  },
+  {
+   "n": 61,
+   "url": "https://www.osti.gov/servlets/purl/1340212",
+   "text": "Neely, Johnson, Delhotal, Gonzalez, Lave (Sandia): Evaluation of PV Frequency-Watt Function for Fast Frequency Reserves, SAND2015-10864C",
+   "key": "sandia_fw_curtailment_35pct_energy_cost"
+  },
+  {
+   "n": 62,
+   "url": "https://www.nyiso.com/documents/20142/12270400/07 NREL First Solar Report.pdf/cf5162d3-1661-6349-40e6-c1f3c6302259",
+   "text": "NREL/CAISO/First Solar, Demonstration of Essential Reliability Services by a 300-MW Solar PV Power Plant (NREL/TP-5D00-67799, 2017)",
+   "key": "caiso_fs_reg_accuracy_sunrise"
+  },
+  {
+   "n": 63,
+   "url": "https://docs.nlr.gov/docs/fy16osti/65368.pdf",
+   "text": "NREL et al., NREL/TP-5D00-65368",
+   "key": "pr_ilumina_ffr_full_deploy"
+  },
+  {
+   "n": 64,
+   "url": "https://docs.nlr.gov/docs/fy26osti/98555.pdf",
+   "text": "National Laboratory of the Rockies (ex-NREL), Field Verification of Grid-Forming Inverter-Based Power Plant Performance for Transmission System Reliability (NLR/TP-5D00-98555, 2026)",
+   "key": "kauai_2021_generation_loss"
+  },
+  {
+   "n": 65,
+   "url": "https://www.aemo.com.au/-/media/files/major-publications/qed/2024/qed-q4-2024.pdf",
+   "text": "AEMO, Quarterly Energy Dynamics Q4 2024",
+   "key": "aemo_fcas_battery_share_q4_2024"
+  },
+  {
+   "n": 66,
+   "url": "https://www.pv-tech.org/german-pv-plant-becomes-first-prequalified-to-provide-secondary-control-power/",
+   "text": "PV Tech, German PV plant becomes first prequalified to provide secondary control power (17 Nov 2025)",
+   "key": "de_schkoelen_afrr_pv"
+  },
+  {
+   "n": 67,
+   "url": "https://www.gov.il/BlobFolder/policy/74301/he/Files_Hachlatot_74301_n.pdf",
+   "text": "Israel Electricity Authority, Decision 74301 (meeting 743, 10.6.2026), tariff for reactive energy from solar plants in hours without active generation",
+   "key": "il_ea_74301_night_q_share"
+  },
+  {
+   "n": 68,
+   "url": "https://cnmc.es/sites/default/files/editor_contenidos/Notas%20de%20prensa/2025/20250619_NP_Servicio_Control_Tensi%C3%B3n.pdf",
+   "text": "CNMC press release 19 Jun 2025, revision of voltage control service (DCOOR/DE/005/24)",
+   "key": "es_async_voltage_obligation_since"
+  },
+  {
+   "n": 69,
+   "url": "https://cnmc.es/prensa/procedimientos-control-tension-20260710",
+   "text": "CNMC news 10 Jul 2026, modification of PO 7.4 and 14.4 (DCOOR/DE/006/26)",
+   "key": "es_fixed_setpoint_min_size"
+  },
+  {
+   "n": 70,
+   "url": "https://www.pv-magazine.com/2026/05/14/grid-forming-tech-on-centre-stage-as-search-for-system-resilience-steps-up/",
+   "text": "pv magazine",
+   "key": "bh_inertia"
+  },
+  {
+   "n": 71,
+   "url": "https://www.pv-magazine.com/?p=341857",
+   "text": "pv magazine",
+   "key": "coal_scl"
+  },
+  {
+   "n": 72,
+   "url": "https://arena.gov.au/assets/2024/02/Neoen-Hornsdale-Power-Reserve-Upgrade-Project-Summary-Report.pdf",
+   "text": "Neoen, Hornsdale Power Reserve Expansion Project Summary Report - Full Inertia Trial (ARENA, 2024)",
+   "key": "hpr_synthetic_inertia"
+  },
+  {
+   "n": 73,
+   "url": "https://aemo.com.au/-/media/files/major-publications/tpss/2025-transition-plan-for-system-security.pdf",
+   "text": "AEMO, 2025 Transition Plan for System Security",
+   "key": "aemo_gfm_operational_assets"
+  },
+  {
+   "n": 74,
+   "url": "https://www.osti.gov/servlets/purl/2003403",
+   "text": "Sandia, SAND2022-7242C",
+   "key": "sandia_gfmi_fault_current_avg"
+  },
+  {
+   "n": 75,
+   "url": "https://arena.gov.au/assets/2024/02/TransGrid-Wallgrove-Battery-Operations-report-3.pdf",
+   "text": "Transgrid/Lumea, Wallgrove Grid Battery Operations Report 3 (ARENA, 2024)",
+   "key": "wallgrove_inertial_energy_event"
+  },
+  {
+   "n": 76,
+   "url": "https://docs.nlr.gov/docs/fy19osti/72298.pdf",
+   "text": "NREL/Hawaiian Electric, NREL/TP-5D00-72298",
+   "key": "hi_voltvar_customers_negligible"
+  },
+  {
+   "n": 77,
+   "url": "https://arena.gov.au/assets/2024/01/SA-Power-Networks-Flexible-Exports-for-Solar-PV-Trial-Final-Report.pdf",
+   "text": "SA Power Networks et al., Flexible Exports for Solar PV Trial Final Report (ARENA)",
+   "key": "sapn_flex_export_10kw_time"
+  },
+  {
+   "n": 78,
+   "url": "https://www.caiso.com/documents/key-statistics-may-2024.pdf",
+   "text": "CAISO key statistics",
+   "key": "caiso_ramp"
+  },
+  {
+   "n": 79,
+   "url": "https://www.eia.gov/TodayinEnergy/detail.php?id=65364",
+   "text": "U.S. EIA",
+   "key": "caiso_curt"
+  },
+  {
+   "n": 80,
+   "url": "https://www.eirgrid.ie/sites/default/files/publications/DS3-System-Services-Tariffs-Consultation-27-March-2024.pdf",
+   "text": "EirGrid/SONI DS3 tariffs consultation, 27 Mar 2024",
+   "key": "ie_snsp_now"
+  },
+  {
+   "n": 81,
+   "url": "https://www.eirgrid.ie/sites/default/files/publications/Operational-Policy-Roadmap-2023-to-2030.pdf",
+   "text": "EirGrid/SONI Operational Policy Roadmap 2023-2030 (primary)",
+   "key": "ie_snsp_goal"
+  },
+  {
+   "n": 82,
+   "url": "https://spectrum.ieee.org/electric-inverter",
+   "text": "IEEE Spectrum, 13 Apr 2024 (Kroposki et al.)",
+   "key": "kauai_re"
+  },
+  {
+   "n": 83,
+   "url": "https://www.noga-iso.co.il/media/xtlfsuzk/technical-requirements-for-a-standalone-bess-managed-by-the-system-operator-v1123.pdf",
+   "text": "Noga",
+   "key": "il_rocof"
+  },
+  {
+   "n": 84,
+   "url": "https://www.pv-magazine.com/2026/05/29/israel-targets-26-gw-of-renewables-by-2035/",
+   "text": "pv magazine",
+   "key": "il_re_gw_2025"
+  },
+  {
+   "n": 85,
+   "url": "https://www.noga-iso.co.il/media/laqhgbjz/דרישות-לבדיקות-ממירי-אגירה-למתקני-מתח-עליון-2026-07.pdf",
+   "text": "Noga, BESS Inverters - Test specification V1.0 (22/07/2026)",
+   "key": "noga_gfm_phase_jump_response"
+  },
+  {
+   "n": 86,
+   "url": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/General_2024_25_Report.pdf",
+   "text": "Israel Electricity Authority, State of the Electricity Sector 2024 / trends 2025 report",
+   "key": "il_storage_2024"
+  },
+  {
+   "n": 87,
+   "url": "https://www.gov.il/BlobFolder/policy/74602/he/Files_Hachlatot_74602.pdf",
+   "text": "Israel Electricity Authority, Decision 74602 (meeting 746, 26.7.2026), management of standalone storage on distribution grid",
+   "key": "il_ea_74602_curtail_hours_free"
+  }
+ ],
+ "nums": {
+  "last_year": 2025,
+  "q_last": 2388.375291,
+  "share_pre2012": 2.9707884212071263,
+  "share_2012_18": 17.211779821582486,
+  "share_2019_21": 15.806533538618833,
+  "share_2022_on": 64.01089821859156,
+  "share_pre2019": 20.182568242789614,
+  "share_pre2022": 35.98910178140844,
+  "q_2011": 70.9535766,
+  "q_2018": 482.03547299999997,
+  "q_2021": 859.5548144,
+  "mean_age": 3.5476490842343082,
+  "add_last": 512.6928049999999,
+  "add_prev": 458.55848459999993,
+  "cell_t": 65.0,
+  "loss_poly": -17.2,
+  "loss_perc": -12.8,
+  "loss_topcon": -11.6,
+  "loss_xbc": -10.8,
+  "loss_hjt": -10.4,
+  "loss_gap_old_new": 6.799999999999999,
+  "loss_gap_perc_topcon": 1.200000000000001,
+  "fault_ratio_lo": 3.3333333333333335,
+  "fault_ratio_hi": 6.363636363636363,
+  "tandem_above_sq": 1.7999999999999972,
+  "odessa_share": 15.444444444444445,
+  "gb_embedded": 500.0,
+  "eff_gain_tbc_perc": 2.400000000000002,
+  "bif_gain_hjt_perc": 16.0,
+  "n_facts": 264,
+  "n_press": 39,
+  "ret15_removed": 1.6840911602782112,
+  "ret15_share_2022": 65.1073656074771,
+  "ret15_share_pre2012": 1.3087375950788762,
+  "ret15_year": 2010,
+  "ret25_removed": 0.033594116260684426,
+  "ret25_share_2022": 64.03240934062997,
+  "ret25_share_pre2012": 2.938181361008809,
+  "ret25_year": 2000
+ },
+ "cover": [
+  [
+   "Outcome",
+   "Evidence review. Sourced evidence with a descriptive fleet analysis; no hypothesis was tested."
+  ],
+  [
+   "Edition",
+   "07 December 2026"
+  ],
+  [
+   "Data snapshot",
+   "2026-12-07 11:56:32 UTC"
+  ],
+  [
+   "Plan registered",
+   "2026-12-04 09:02:17 UTC, hash c4e0bae3c1246dd0"
+  ],
+  [
+   "Number gate",
+   "passed: each of the 371 figures in the text was filled in from the registered results or from a cited source; none was typed by hand"
+  ],
+  [
+   "Plan critique",
+   "recorded before the analysis; written 2026-12-05 14:27:51 UTC, before the results"
+  ],
+  [
+   "Editorial review",
+   "passed, score 95 of 100"
+  ],
+  [
+   "Verification",
+   "7 of 7 checks passed"
+  ],
+  [
+   "Publisher",
+   "Gridscope Analytics research lab"
+  ]
+ ],
+ "amendments": [],
+ "findings": [
+  {
+   "id": "vintage_proxy",
+   "severity": "major",
+   "text": "The fleet shares use world capacity by year without retirements, and the era boundaries follow milestone rules (German 50.2 Hz rule 2012; IEEE 1547-2018 and the EU generator code applying from 2019; the Australian standard from December 2021). National adoption dates and enforcement differ, so the shares are indicative of how young the fleet is, not a count of compliant inverters."
+  },
+  {
+   "id": "secondary_sources",
+   "severity": "major",
+   "text": "Some figures come from trade press or secondary summaries of primary reports (marked in the facts table); the primary documents are cited alongside where they were found, and a few quotes were read from search excerpts of long PDFs."
+  },
+  {
+   "id": "assessment",
+   "severity": "minor",
+   "text": "The capability table is the lab's assessment from the cited evidence, not a sourced figure."
+  }
+ ],
+ "agenda_check": [
+  {
+   "id": "a1",
+   "question": "How do the generations of PV cells differ in ways that matter to the grid?",
+   "section": "cells",
+   "ok": true,
+   "detail": "988 words"
+  },
+  {
+   "id": "a2",
+   "question": "How did PV inverters behave in real disturbances, and what changed in the standards?",
+   "section": "inverters",
+   "ok": true,
+   "detail": "820 words"
+  },
+  {
+   "id": "a3",
+   "question": "How much of the PV fleet in operation today is legacy equipment?",
+   "section": "fleet",
+   "ok": true,
+   "detail": "184 words"
+  },
+  {
+   "id": "a4",
+   "question": "Which grid services can each generation of PV provide?",
+   "section": "services",
+   "ok": true,
+   "detail": "802 words"
+  },
+  {
+   "id": "a5",
+   "question": "What happens at system level in grids with a high share of solar?",
+   "section": "system",
+   "ok": true,
+   "detail": "142 words"
+  },
+  {
+   "id": "a6",
+   "question": "What does all this mean for the Israeli grid?",
+   "section": "israel",
+   "ok": true,
+   "detail": "298 words"
+  },
+  {
+   "id": "a7",
+   "question": "What research is still missing?",
+   "section": "conclusion",
+   "ok": true,
+   "detail": "141 words"
+  }
+ ],
+ "critique": {
+  "ok": true,
+  "detail": "written 2026-12-05 14:27:51 UTC, before the results"
+ },
+ "cite": "Gridscope Analytics (2026). Old, current and future photovoltaics and the grid: effects on power-system dynamics and the grid services PV can provide. Research report s04, edition 2026-12-07; study code s04_v2; pre-registered plan hash c4e0bae3c124.",
+ "sections": [
+  {
+   "key": "summary",
+   "num": "1",
+   "head": "Executive summary",
+   "text": [
+    "A photovoltaic cell decides how much power a plant makes and when; the inverter and plant controller decide how that power behaves when the grid is disturbed. Legacy photovoltaics were built to switch off at the first sign of trouble, and several disturbances showed how that can turn a routine fault into a large loss of generation. Today's plants can ride through faults and provide voltage control, fast frequency response and regulation; tomorrow's grid-forming plants, paired with storage, can also hold up the voltage waveform itself, the role that spinning generators played.",
+    [
+     "The world fleet is young: of 2,388 gigawatts installed by 2025, 3% was built before 2012 and 64% from the start of the year after the Australian ride-through standard became mandatory. The capacity-weighted mean age is 3.5 years. Legacy behaviour is therefore a shrinking share of capacity, though it remains concentrated in early markets such as Germany and in rooftop systems.",
+     "Cells: n-type cells, mainly TOPCon at 75% of production in 2025 [1], lose less power in heat. At a cell temperature of 65 degrees, the output of an older multicrystalline module changes by -17.2% from its rating against -10.4% for heterojunction, so newer fleets deliver more of their capacity on hot afternoons, when demand peaks in hot climates.",
+     "Disturbances: inverters misreading a distorted waveform tripped 1,178 megawatts in California in 2016 [2]; in Texas a single fault removed 1,112 megawatts of solar, 15.4% of the region's solar fleet [3]. The Californian cause was fixed through settings and firmware [4]; in Texas a similar loss recurred the following year because no mitigation had been deployed in between [5].",
+     "Services: a modern plant can follow a regulation signal while holding back 10% of its output as headroom [6], and inverters can supply reactive power at night at a fraction of the cost of a static compensator [7]. What grid-following photovoltaics cannot provide is inertia and large fault current: converters deliver about 1.5 times rated current against 5 to 7 for a synchronous machine [8].",
+     "Future: Europe's draft generator code would make grid-forming capability binding for new storage and renewable plants above 1 megawatt [9]; tandem cells, already above the single-junction efficiency limit in the laboratory [10], change energy yield but not grid behaviour, which will be set by the power electronics."
+    ]
+   ]
+  },
+  {
+   "key": "intro",
+   "num": "2",
+   "head": "Introduction and scope",
+   "text": [
+    "Power systems were built around large synchronous machines. Their spinning mass resists sudden changes in frequency, their magnetic fields push large currents into faults so that protection can find them, and their voltage regulators hold the network voltage. Photovoltaic plants connect through power electronics. They have no rotating mass, and their behaviour during a disturbance is whatever their control software and protection settings make it. As photovoltaics supply a growing share of demand, sometimes most of it, the question is no longer whether solar affects grid dynamics, but which generation of solar does what.",
+    "This review separates two layers that are often confused. The first is the cell and module: its efficiency, its response to heat, its rear-side gain and its ageing. These shape the energy profile, how much power arrives at which hour. The second is the inverter and plant controller: whether the plant stays connected through a fault, how it measures frequency, whether it follows the grid's waveform or forms one. These shape the dynamics. The report follows both through three generations, legacy, current and next, and ends with the grid services each can provide. Table 1 summarises the three generations."
+   ]
+  },
+  {
+   "key": "method",
+   "num": "3",
+   "head": "How the review was done",
+   "text": [
+    "Every number in this report comes from a table of sourced figures. Each row records the source, the year, the address of the page and a verbatim quote of fifteen words or fewer that contains the number; code rejects any number in the text that is not in that table or computed from it. Sources were chosen in this order: system operators' and regulators' event reports and standards; laboratory reports; the industry technology roadmap; and, where the primary document was not readable, trade press reporting it. The facts table marks which is which.",
+    "One analysis was computed for this report. World cumulative photovoltaic capacity by year, published by Our World in Data from IRENA statistics [15], is split into the eras of the grid rules under which it was installed:",
+    "This assumes that nothing installed has been retired, and it uses milestone dates rather than each country's adoption date; the limitations section explains what that means for the result."
+   ]
+  },
+  {
+   "key": "cells",
+   "num": "4",
+   "head": "The cell: what changes between generations, and what does not",
+   "text": [
+    "From PERC to n-type",
+    "The industry has moved from p-type to n-type silicon in a few years. TOPCon took 75% of crystalline cell production in 2025, while PERC fell to 14% [1]. Module shipments were 706 gigawatts and installations 668 gigawatts that year [16]. Mainstream module efficiency rose from 21.7% for PERC to 23.5% for TOPCon and 24.1% for TOPCon-based back contact [17], a gain of 2.4 percentage points. The roadmap expects back-contact cells to reach about 28% of the market within a decade [17] and tandem cells to exceed 17% by 2036 [16].",
+    "Heat",
+    "For a grid, the most consequential cell property is how much power is lost in heat, because the hottest hours are often the hours of highest demand. Independent test data give median power temperature coefficients of -0.32% per degree for PERC, -0.29% for TOPCon, -0.27% for back contact and -0.26% for heterojunction [18]; older multicrystalline p-type cells lie up to -0.43% [19]. At a cell temperature of 65 degrees, common on a summer afternoon, the change in output relative to the rating is -17.2% for the older cells, -12.8% for PERC, -11.6% for TOPCon and -10.4% for heterojunction. The difference between oldest and newest is 6.8 percentage points of capacity, delivered exactly when air-conditioning load is highest. Table 2 gives the sourced figures and Figure 1 the output change.",
+    "Rear side and shape of the day",
+    "Most modules are now bifacial. Median bifaciality is 70.2% for PERC, 76.5% for TOPCon and 86.2% for heterojunction [18]. Combined with single-axis trackers, bifacial plants produce a broader daily curve with more output in the morning and evening shoulders. That softens, but does not remove, the midday peak and the evening ramp that a solar-heavy grid must manage.",
+    "Tandem cells",
+    "A certified perovskite-silicon tandem cell has reached 35.5% efficiency in the laboratory [10], 1.8 percentage points above the 33.7% limit for any single-junction cell [20]. The roadmap expects tandem modules of about 31% by 2036 [1]. For the grid, tandems mean more energy per hectare and per connection point. Their field behaviour in heat and over decades is not yet established, so this review does not assume a temperature advantage.",
+    "How fast does a cell respond? Silicon against perovskite",
+    "A silicon cell settles to a new operating point far faster than any inverter control loop acts, and trackers treat it as well behaved [21]. Perovskite cells add a much slower layer, driven by mobile ions, and their output depends on how they were operated beforehand. In outdoor tests in Cyprus, perovskite mini-modules held at open circuit fell to about 40% of their initial output and jumped back to 60% as soon as they were operated at the maximum power point; modules that looked degraded recovered to as much as 99% after two months in the dark [22]. A two-year record from the same site shows a daily cycle of loss and overnight recovery of up to 25% [23].",
+    "The practical consequence is a slower power tracker. Tracking steps of less than 200 milliseconds suit silicon [21]; a tracker for a strongly hysteretic perovskite cell decided about every 2 seconds [21], and an outdoor test bed sets its perovskite tracker to 1 second [24]. Under the same irradiance ramp, a silicon cell reached a dynamic tracking efficiency of 98.81% and a perovskite cell 95.02% [21]. This is a single laboratory comparison of small cells; no test of commercial inverters on perovskite arrays was found. It does suggest that, after a voltage dip or a pause in output, a perovskite plant may take longer to return to full power than a silicon one. That has not been measured at plant level and is the main open question linking cell technology to grid dynamics.",
+    "High-efficiency silicon has a different, smaller effect. Heterojunction and other n-type modules store more charge, so current-voltage sweeps of less than 500 milliseconds under-read their power by up to -12% [25]. This matters for testing and field diagnostics, not for grid behaviour: it acts well below the time scale of inverter control.",
+    "Perovskite and tandem modules outdoors",
+    "The outdoor record is real but thin, and mostly from small modules. A tandem cell on the Red Sea coast started at 21.6% and kept more than eighty percent of it after a year [26]. In Cyprus the best perovskite mini-module kept 78% of its initial efficiency after a year, after a burn-in loss of about 7% a month over the first 91 days [23]. Four years of rooftop data in Berlin show summer peak power stable within about 2 percentage points but winter efficiency about 30% lower [27]: a perovskite fleet would have a different seasonal profile from silicon. Measured temperature coefficients are low: -0.17% per kelvin for a laboratory cell and -0.054% per degree for one commercial module, against -0.32% for cadmium telluride [28, 29, 30]. A manufacturer's claim of almost no temperature loss [31] has not been independently confirmed. Laboratory lifetimes remain short: 520 hours to eighty percent of initial power under tracking at high temperature [32]. Table 3 lists the tests.",
+    "Reliability",
+    "Newer silicon is not free of problems. TOPCon modules lose up to 13.7% under ultraviolet exposure in the laboratory but up to 2.4% in nine months outdoors, and one institute finds at most 5% after stabilisation and argues the tests overstate field loss [34, 35]. The independent test programme reported failures in 59% of module bills of materials [36]. These change energy and capacity over months and years, not dynamics over seconds.",
+    "The cell changes how much energy arrives and at what hour. For silicon it does not change whether a plant trips on a fault, how fast it responds to frequency or whether it can hold up the voltage; for perovskites, slower tracking may delay the return to full power after a disturbance, which is untested at plant level. Those are set by the inverter and plant controller, which is where the grid-dynamics story lies."
+   ]
+  },
+  {
+   "key": "inverters",
+   "num": "5",
+   "head": "The inverter: how photovoltaics behaved in real disturbances",
+   "text": [
+    "Legacy: designed to disconnect",
+    "Early grid rules for distributed generation were written to protect line workers and equipment from islands of generation, not to support the system. Inverters disconnected at small deviations of voltage or frequency and did not provide reactive power [11]. That was harmless while photovoltaics were small. In Germany it became a system risk: around 9 gigawatts of photovoltaics would have shut down at the same moment at a frequency of fifty point two hertz [38]. A study recommended changing the settings of about 315,000 systems, and an ordinance of 2012 required it [38, 39]. The same pattern appeared in Britain in 2019, when loss-of-mains protection disconnected about 500 megawatts of small embedded generation during a lightning-triggered event in which about 1.15 million customers lost power [40].",
+    "Grid-following with ride-through: better, but sensitive to settings",
+    "The second generation was required to stay connected through faults. The California and Texas events show that the hardware was capable but the settings and measurement algorithms were not ready. In the Blue Cut fire in 2016, inverters read the frequency as below 57 hertz during a distorted waveform while the system frequency was 59.867 hertz, and 1,178 megawatts of photovoltaics dropped [2]. After the operators' recommendations, the next event showed no frequency tripping, but output still paused and recovered slowly [4]. In Texas in 2021, a single cleared fault removed 1,112 megawatts of solar, 15.4% of the 7,200 megawatts then operating [3]; the causes were inverter protection functions and loss of synchronism in the phase-locked loop that grid-following inverters use to track the grid [3]: about 389 megawatts tripped on phase-locked loop loss of synchronism and 269 megawatts on inverter overvoltage [3]. The next Odessa event, in 2022, was larger: 1,711 megawatts of solar and 844 megawatts of synchronous generation, 2,555 megawatts in all, with frequency falling to 59.7 hertz [41]. The leading causes had changed to alternating-current overcurrent (459 megawatts) and phase-jump anti-islanding protection (385 megawatts) [41]. In Utah in 2023, 921 megawatts were lost, more than 57% of the area's solar output at the time [42].",
+    "The North American reliability body has since escalated. Its alert of 2023 found about 5,200 megawatts of inverter-based plant with protection set inside the zone where tripping is not allowed, and only about 73% injecting both active and reactive current during faults [43]. Its highest-level alert, in 2025, counts more than 15,000 megawatts of unexpected inverter-based generation loss since 2016 across 10 major event reports [44]. The pattern in California was the same: of the 1,178 megawatts lost in the Blue Cut fire, about 700 megawatts tripped on the false frequency reading and about 450 megawatts paused in momentary cessation [2]; responses to a later alert showed about 9,700 megawatts of the western fleet still using momentary cessation [45].",
+    "Britain's response to its 2019 event shows what a retrofit programme costs. The event lost about 150 megawatts of distributed generation on vector-shift protection and an estimated 350 to 430 megawatts on rate-of-change-of-frequency protection, set at 0.125 hertz per second; the regulator put the total distributed generation lost at 1,300 megawatts or more [46]. The accelerated loss-of-mains change programme had approved 5,594 sites with 10,700 megawatts for 20.2 million pounds by 2021 [47]. Germany's earlier frequency retrofit was capped at 170 million euros of technical cost [39].",
+    "Distributed systems behave the same way, with less visibility. Australia's market operator found extensive disconnection of rooftop photovoltaics in voltage disturbances [48]; a stricter standard became mandatory for new installations in 2021 [49], yet AEMO's own audit found only about 37% of systems installed in the first quarter of 2022 compliant with it, with the worst manufacturer at 10% [50]; compliance rose to an estimated 75% or more in early 2023, still short of the 90% target [50, 51]. In an earlier Queensland fault, about 16% of sampled rooftop systems disconnected, and about 25% of those near the fault [48]. In South Australia, rooftop photovoltaics have supplied 92% of demand and pushed grid demand down to 104 megawatts [52]; to keep enough synchronous plant online, the operator has had to switch off 67 megawatts of solar, including more than 10,000 rooftop systems [53]. Table 4 lists the disturbances in which photovoltaic behaviour mattered, and Figure 2 shows the output lost in them.",
+    "What the events teach",
+    [
+     "Most failures were in software: protection thresholds, measurement filters and control modes. They can be fixed by settings and firmware once the cause is known, but not automatically: in Texas a similar loss recurred a year later before fixes were deployed [5]. Updating millions of rooftop systems is harder still.",
+     "Standards alone are not enough; compliance at installation and testing of the installed settings matter as much [50].",
+     "Grid-following control relies on a strong grid to follow. Where inverters dominate, as on Kauai or in the Iberian collapse, voltage control and the ability to form the waveform become the binding constraints [54, 55]."
+    ]
+   ]
+  },
+  {
+   "key": "fleet",
+   "num": "6",
+   "head": "How much of today's fleet is legacy?",
+   "text": [
+    "World photovoltaic capacity reached 2,388 gigawatts in 2025 [15]. Because growth has been so fast, most of it is recent. Splitting the fleet by the grid rules in force when it was built gives the shares in Table 5, and Figure 3 shows the yearly additions behind them.",
+    "Only 3% of the fleet predates the German frequency rule of 2012, and 20.2% predates the period in which the EU generator code applied and the revised IEEE interconnection standard began to be adopted, with its certification standard published in 2020. Even with the later boundary of the Australian standard, 64% of the fleet was installed afterwards. The capacity-weighted mean age is 3.5 years, and the latest year alone added 513 gigawatts.",
+    "This is good news with a catch. Globally, the legacy problem is shrinking because new capacity dwarfs the old. Locally it is not: early markets such as Germany, Italy, Japan and Australia hold a large share of the world's early capacity, much of it on rooftops where settings are rarely checked. And a recent installation date is not proof of compliance, as the Australian evidence shows."
+   ]
+  },
+  {
+   "key": "services",
+   "num": "7",
+   "head": "Grid services: what each generation can provide",
+   "text": [
+    "Grid codes and operator reports name a set of services that a power system needs, from frequency response to black start. Table 6 sets out which of them each photovoltaic generation can provide. It is the lab's assessment from the evidence cited above, not a sourced figure.",
+    "Active power and frequency",
+    "A photovoltaic plant can reduce output in milliseconds, so downward frequency response is free. Upward response requires headroom, which means curtailing energy. The clearest demonstration is the test of a 300 megawatt plant in California in 2016 [59]: holding back 10% of rated power, the plant followed the system operator's regulation signal closely and provided frequency droop response [6, 59]. Whether that is worth doing is an economic question: headroom costs energy that could otherwise be sold, which is why storage paired with solar, not curtailed solar, now provides most such services. A laboratory study put the energy cost of holding a large curtailment margin at about 13.4% of annual energy [61].",
+    "The measured results are summarised in Table 7. In the California test, the plant's regulation accuracy was 93.7% at sunrise, 87.1% at midday and 87.4% at sunset, against a typical 63.08% for gas turbines [62]; the comparison is a few hours of test data against fleet averages. In Puerto Rico a 20 megawatt curtailed plant delivered all its reserve within 500 milliseconds of a simulated frequency step [63]. These were responses to injected signals. The strongest evidence from a real event is Kauai in 2021: a trip removed generation equal to 60.6% of load, the photovoltaic-battery plants ramped within about 50 milliseconds and the grid-forming plant reached its new set point in about 20 milliseconds, while synchronous droop needs 500 milliseconds or more to start [64]. In Australia's frequency markets, batteries provided 55% of the volume in late 2024; utility solar is not named as a provider [65]. Germany prequalified its first solar-only plant, of 37.4 megawatts peak, for automatic frequency restoration reserve in 2025 [66].",
+    "Reactive power and voltage",
+    "Inverters can supply or absorb reactive power whenever their rating allows, and with an added option even at night, when the plant produces no active power. One study found this four to fifteen times cheaper than installing a static compensator [7]. In the field test of a 300 megawatt plant, the plant produced and absorbed 100 megavolt-amperes reactive at near-zero active power [62]. Israel's regulator now pays transmission-connected solar plants for night-time reactive power; metered data show reactive energy in hours without generation equal to about 20% of the energy the plants supply [67]. The Iberian collapse is a reminder that voltage control was the weak point there. Renewable plants above a few megawatts ran at fixed power factor, so when their output fell by about 500 megawatts their reactive absorption fell with it [55]. Transmission voltage rose, and plants tripped in waves of 355, 727 and 928 megawatts, some of them at about 432.4 kilovolts, below the limit at which they were required to stay connected [55]. Conventional units met their reactive-power reference in fewer than 75% of samples [55], so the weakness was not confined to solar. Spain has required voltage control from asynchronous plants since 2025 and now pays for it, including a fixed set-point mode for plants of 1 megawatt or more [68, 69].",
+    "Fault current, system strength and inertia",
+    "This is where photovoltaics differ fundamentally. A converter delivers about 1 to 1.5 times its rated current into a fault, while a synchronous machine delivers 5 to 7 times [8]; grid-following inverters inject 1.1 to 1.2 times rated current [60]. Grid-forming inverters with storage can be built to deliver 2 to 3 times rated current for short durations [60]. For the same rating, a synchronous machine therefore supplies roughly 3.3 to 6.4 times the fault current of a converter. Protection schemes, and the system strength that keeps inverters stable, depend on it. Figure 4 shows the ranges.",
+    "Inertia follows the same logic. A grid-following photovoltaic plant offers none. A grid-forming converter behaves like a voltage source and responds to a frequency change at once; a recent battery of this kind in Scotland was contracted for 370 megawatt-seconds of synthetic inertia and 116 megavolt-amperes of short-circuit level [70]. For comparison, a 100 megawatt coal unit might provide 500 megavolt-amperes and an equivalent wind farm 100 [71]. Photovoltaics can deliver such services when paired with storage, or with headroom, behind a grid-forming inverter. Measured values exist only for batteries: Hornsdale provides about 2,070 megawatt-seconds, against 1,625 for South Australia's largest gas turbine and a state need of about 6,000 [72]. Australia counts 10 operating grid-forming assets, all of them batteries, and 94 in the pipeline [73]; a grid-forming inverter tested in the laboratory supplied 2.462 times rated current into a fault [74]. Grid-forming plants built on photovoltaics alone remain proposals."
+   ]
+  },
+  {
+   "key": "system",
+   "num": "8",
+   "head": "System-level dynamics in solar-heavy grids",
+   "text": [
+    "Beyond individual events, high solar shares change the daily rhythm of the system. In California the steepest three-hour rise of net load reached 21,505 megawatts in 2024 [78], and 3.4 million megawatt-hours of wind and solar were curtailed in 2024, 93% of it solar [79]. In South Australia, rooftop solar has pushed grid demand so low that too few synchronous machines remain online to provide strength and inertia [52].",
+    "Operators manage this with limits on instantaneous non-synchronous penetration. Ireland operates at 75% and aims for 95% [80, 81]; Kauai, an island grid, gets 70% of its energy from renewables and sometimes 90% from solar alone [82]. Each step up has needed grid-forming storage, synchronous condensers, or both. Israel, also an island system, now requires storage to ride through a rate of change of frequency of up to 3 hertz per second [83]."
+   ]
+  },
+  {
+   "key": "future",
+   "num": "9",
+   "head": "The next generation",
+   "text": [
+    "Grid-forming capability is moving from pilot to requirement. Australia's market operator published a voluntary specification in 2023 [13]; Europe's transmission operators published technical requirements for grid-forming power park modules [14], and the draft generator code would make the capability binding for new storage and renewable plants above 1 megawatt [9]. On the cell side, tandems and back-contact cells will raise yield per hectare; the n-type transition is already reducing heat losses.",
+    "The likely end state is a photovoltaic plant that is a power station in every sense: it shapes its output with storage, holds headroom when the system needs it, forms the voltage waveform and stays connected through any credible fault. None of that depends on the cell. All of it depends on control software, current ratings and the rules that require them."
+   ]
+  },
+  {
+   "key": "israel",
+   "num": "10",
+   "head": "What this means for Israel",
+   "text": [
+    "Israel is an island grid with about 8 gigawatts of renewables, mostly photovoltaic [84], and no synchronous interconnection to share inertia with neighbours. Three points follow from the evidence above. First, the rooftop fleet built under early rules should be checked for frequency and voltage settings, as Germany and Australia had to do. Second, the system operator's requirement that storage ride through fast frequency changes [83] points to grid-forming storage paired with solar as the main source of fast services. Third, the night-time reactive capability of existing solar inverters is a low-cost voltage resource, and the regulator has started to pay for it [67].",
+    "The system operator already requires grid-forming converters for the storage it manages, with a default droop of 2% and a voltage response within 20 milliseconds [83]. Its type-test specification of 2026 adds a response to phase jumps within 15 milliseconds and stable operation down to a short-circuit ratio of 1.25 [85]. These are laboratory type tests; no field results have been published. Storage stood at under 600 megawatts in 2024, against more than 9,000 megawatts expected by the end of the decade [86], and the regulator now allows up to 100 hours a year of uncompensated curtailment of storage [87].",
+    "None of these points is tested for Israel in this review: they are what the experience of other grids suggests. The world series used here cannot show how much of Israel's own fleet was built before ride-through rules, because it has no country detail. Of the world fleet, 20.2% was installed before the modern ride-through era began, so a national inventory of inverter settings by year of installation is the first thing to obtain: it would show how large the legacy risk is and whether the settings of older systems can be changed remotely."
+   ]
+  },
+  {
+   "key": "limits",
+   "num": "11",
+   "head": "Limitations",
+   "text": [
+    "Each limitation below was raised by the lab's skeptic. The verifier checks that none is left out and the editor checks that each has a response: what the study did about it, and what would settle it.",
+    "(major finding vintage_proxy) The fleet shares use world capacity by year without retirements, and the era boundaries follow milestone rules (German 50.2 Hz rule 2012; IEEE 1547-2018 and the EU generator code applying from 2019; the Australian standard from December 2021). National adoption dates and enforcement differ, so the shares are indicative of how young the fleet is, not a count of compliant inverters. Response: The shares are reported as indicative, by the milestone years of the rules and not as a count of compliant inverters. The registered sensitivity moves the boundary of the modern ride-through era from twenty nineteen to twenty twenty-two, which changes the share installed before the boundary from 20.2% to 36%. Retirements are not in the data; retiring every plant at least fifteen years old would remove 1.7% of the capacity and leave 65.1% of what remains installed from twenty twenty-two, so the era shares are not sensitive to retirements at that age. Inverter-level adoption data from the system operators would settle it.",
+    "(major finding secondary_sources) Some figures come from trade press or secondary summaries of primary reports (marked in the facts table); the primary documents are cited alongside where they were found, and a few quotes were read from search excerpts of long PDFs. Response: 39 of the 264 sourced figures come from trade press, news or vendor pages; the others come from operators, laboratories, regulators and standards bodies. Every figure carries its own source in the facts table, and the primary document is cited next to a press figure where one was found. Reading the primary document for each press-sourced figure would remove the caveat.",
+    "Temperature coefficients are medians of tested products, not fleet averages, and the hot-afternoon illustration uses one cell temperature. Event figures are as reported by the investigating bodies; some were later refined. The perovskite evidence comes from small modules at a few sites; manufacturers' field claims are reported as claims. Several figures could only be read in trade press because the primary pages refused automated access; the facts table marks them."
+   ]
+  },
+  {
+   "key": "conclusion",
+   "num": "12",
+   "head": "Conclusions and research agenda",
+   "text": [
+    "Old photovoltaics harmed grid stability mainly through how their inverters were told to behave, and the remedies were rules, settings and firmware. Current photovoltaics can ride through faults and provide voltage and frequency services, at the cost of headroom for upward response. The next generation, grid-forming and paired with storage, can provide the stabilising services that synchronous machines provide today, within the limits of converter current. Cells matter for how much energy arrives on hot afternoons; inverters matter for whether the grid stays up.",
+    "For the lab, four quantitative studies follow: the installation-era mix of each country's fleet from plant-level commissioning years in the Gridscope database; an inertia and non-synchronous penetration index by hour from operator data; the value of night-time reactive power from Israeli solar plants; and a field comparison of hot-day output by cell technology using measured plant data."
+   ]
+  },
+  {
+   "key": "app_plan",
+   "num": "Appendix A",
+   "head": "Registered plan (fixed before the analysis)",
+   "text": [
+    "The plan below was written, hashed and stored before the data were analysed. The analysis code refuses to run if the stored plan and the plan in the code differ, unless an amendment with a reason is recorded; amendments are shown at the top of the report."
+   ]
+  },
+  {
+   "key": "app_agenda",
+   "num": "Appendix B",
+   "head": "Agenda: the questions this report answers",
+   "text": [
+    "The questions below were recorded, with a time stamp and a fingerprint, when the study was first registered. The editor checks that every question has a section that answers it and that the section holds the evidence the question needs: a cited source, a number, or a table or figure. The check shows that a question was given a place and evidence; whether the answer is right is for the reader and the skeptic to judge."
+   ]
+  },
+  {
+   "key": "app_critique",
+   "num": "Appendix C",
+   "head": "Critique of the plan before the run",
+   "text": [
+    "Before any data were analysed, the lab's critic checked the registered plan against fixed design standards; a failed blocking check stops the analysis. Where a language-model key was available, three readers, each told to concentrate on design, statistics or data, also listed objections and a chair merged their lists. These notes are advisory: the plan was already fixed, so they could not change it, and they are reproduced unedited."
+   ]
+  },
+  {
+   "key": "app_data",
+   "num": "Appendix D",
+   "head": "Data provenance",
+   "text": [
+    "Every input was copied into a dated snapshot before the analysis ran, and each file was fingerprinted with a cryptographic hash. The verifier recomputes the hashes and refuses a snapshot that changed. The table lists each file, the rows it holds where counted, the start of its fingerprint and the source it came from; the full references, with licences and access dates, are at the end."
+   ]
+  },
+  {
+   "key": "app_review",
+   "num": "Appendix E",
+   "head": "Skeptic review",
+   "text": [
+    "The skeptic applies fixed checks with thresholds set in the plan. A critical finding stops the study from being called supported; a major finding must be disclosed in the report, and the verifier checks that it is; minor findings are listed.",
+    "A language model was also asked to list further ways the conclusion could be wrong. Its notes are advisory, did not change the outcome, and are reproduced unedited."
+   ]
+  },
+  {
+   "key": "app_verify",
+   "num": "Appendix F",
+   "head": "Verification and reproducibility",
+   "text": [
+    "Before a report is published, an independent verifier re-runs the analysis on the frozen snapshot and checks the conditions below. A report that fails any check is kept in the lab but is not published on the website."
+   ]
+  },
+  {
+   "key": "app_editor",
+   "num": "Appendix G",
+   "head": "Editorial review",
+   "text": [
+    "Before a report may be posted, the lab's editor checks it against fixed publication standards: structure, length, sources for every table and figure, citations in every evidence section, sentence length and overclaiming words. Blocking checks must all pass; the others are noted for the next edition."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "tech": "gas",
+ "title": "Gas-fired power: combined-cycle efficiency",
+ "name": "Gas power",
+ "color": "#6c757d",
+ "scope": "Gas turbines and combined-cycle plants. The report follows the efficiency records, which show how much fuel energy becomes electricity. Net and gross values are not the same; see the notes column.",
+ "generated": "2026-12-11",
+ "headlines": [
+  "The most efficient combined-cycle plant reached 64.2% in 2024 (Keadby 2, Siemens Energy).",
+  "Annual gas capacity additions peaked near 107 GW in 2002."
+ ],
+ "facts": [
+  {
+   "key": "cc_efficiency",
+   "label": "Most efficient combined-cycle plant",
+   "value": 60.75,
+   "unit": "%",
+   "year": 2011,
+   "source": "Siemens via Phys.org",
+   "url": "https://phys.org/news/2011-05-efficiency-combined-power.pdf",
+   "quote": "The net efficiency of 60.75 percent achieved during the test run",
+   "note": "Net, test run, Irsching",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "cc_efficiency",
+   "label": "Most efficient combined-cycle plant",
+   "value": 61.5,
+   "unit": "%",
+   "year": 2016,
+   "source": "Siemens H-class via Automation World",
+   "url": "https://www.automationworld.com/products/motion/news/13315601/ge-enables-record-power-plant-efficiency",
+   "quote": "Stadtwerke Düsseldorf in Germany achieved power-generating efficiency of 61.5 percent",
+   "note": "Basis not stated in the source",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "cc_efficiency",
+   "label": "Most efficient combined-cycle plant",
+   "value": 62.22,
+   "unit": "%",
+   "year": 2016,
+   "source": "GE Reports (Guinness World Records)",
+   "url": "https://www.ge.com/news/reports/bouchain",
+   "quote": "The exact efficiency we measured was 62.22 percent.",
+   "note": "Bouchain, 50 Hz; Guinness record",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "cc_efficiency",
+   "label": "Most efficient combined-cycle plant",
+   "value": 63.08,
+   "unit": "%",
+   "year": 2018,
+   "source": "GE Vernova (Guinness World Records)",
+   "url": "https://www.ge.com/gas-power/resources/articles/2018/nishi-nagoya-efficiency-record",
+   "quote": "based on achieving 63.08 percent",
+   "note": "Gross efficiency, Nishi-Nagoya, 60 Hz; not directly comparable with net values",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "cc_efficiency",
+   "label": "Most efficient combined-cycle plant",
+   "value": 64.2,
+   "unit": "%",
+   "year": 2024,
+   "source": "Siemens Energy via IFRF",
+   "url": "https://ifrf.net/?p=20932",
+   "quote": "The efficiency record of 64.2% was verified in May 2024",
+   "note": "Keadby 2, UK; Guinness record",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "peak_additions_gw",
+   "label": "Previous peak of annual gas capacity additions",
+   "value": 107.0,
+   "unit": "GW",
+   "year": 2002,
+   "source": "IEA via SolarQuarter",
+   "url": "https://solarquarter.com/2026/06/01/iea-reports-record-108-gw-of-global-battery-storage-additions-in-2025/",
+   "quote": "which reached around 107 GW in 2002",
+   "note": "Context for the 2025 battery record",
+   "basis": "seed",
+   "added": ""
+  }
+ ],
+ "series": {
+  "cc_efficiency": [
+   {
+    "year": 2011,
+    "value": 60.75,
+    "unit": "%",
+    "label": "Most efficient combined-cycle plant",
+    "source": "Siemens via Phys.org",
+    "url": "https://phys.org/news/2011-05-efficiency-combined-power.pdf"
+   },
+   {
+    "year": 2016,
+    "value": 61.5,
+    "unit": "%",
+    "label": "Most efficient combined-cycle plant",
+    "source": "Siemens H-class via Automation World",
+    "url": "https://www.automationworld.com/products/motion/news/13315601/ge-enables-record-power-plant-efficiency"
+   },
+   {
+    "year": 2016,
+    "value": 62.22,
+    "unit": "%",
+    "label": "Most efficient combined-cycle plant",
+    "source": "GE Reports (Guinness World Records)",
+    "url": "https://www.ge.com/news/reports/bouchain"
+   },
+   {
+    "year": 2018,
+    "value": 63.08,
+    "unit": "%",
+    "label": "Most efficient combined-cycle plant",
+    "source": "GE Vernova (Guinness World Records)",
+    "url": "https://www.ge.com/gas-power/resources/articles/2018/nishi-nagoya-efficiency-record"
+   },
+   {
+    "year": 2024,
+    "value": 64.2,
+    "unit": "%",
+    "label": "Most efficient combined-cycle plant",
+    "source": "Siemens Energy via IFRF",
+    "url": "https://ifrf.net/?p=20932"
+   }
+  ]
+ },
+ "agent_added": []
+}

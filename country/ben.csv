@@ -1,0 +1,5 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+24701,Defissol,Solar PV,25.0,"MW, basis not stated",,,,,7.171683,2.67158,osm
+24773,Djougou,Solar PV,10.0,"MW, basis not stated",,,,,9.667538,1.620185,osm
+129163,Akpakpa,Gas,40.5,"MW, basis not stated",,,,,6.3506,2.4295,gppd
+129164,Cotonou,Oil,20.0,"MW, basis not stated",,,,,6.4263,2.3066,gppd

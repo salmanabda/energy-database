@@ -1,0 +1,82 @@
+{
+ "tech": "fuelcell",
+ "title": "Fuel cells: efficiency and market size",
+ "name": "Fuel cells",
+ "color": "#0ca678",
+ "scope": "Solid oxide, PEM and other fuel cells for power. Market-report figures vary widely and are shown with that caution.",
+ "generated": "2026-12-11",
+ "headlines": [
+  "Solid oxide fuel cells reach electrical efficiencies near 60% (DOE).",
+  "Estimates of annual SOFC output differ about three-fold: 406 MW against 1,200 MW (market reports).",
+  "Bloom Energy's revenue was 2.02 US$ billion in 2025."
+ ],
+ "facts": [
+  {
+   "key": "bloom_revenue_busd",
+   "label": "Bloom Energy revenue",
+   "value": 2.02,
+   "unit": "US$ billion",
+   "year": 2025,
+   "source": "Meticulous Research",
+   "url": "https://www.meticulousresearch.com/product/solid-oxide-fuel-cell-market-7329",
+   "quote": "record revenue of USD 2.02 billion for 2025",
+   "note": "Largest SOFC supplier",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "doosan_capacity_mw",
+   "label": "Doosan SOFC mass-production capacity",
+   "value": 50.0,
+   "unit": "MW/yr",
+   "year": 2025,
+   "source": "Meticulous Research",
+   "url": "https://www.meticulousresearch.com/product/solid-oxide-fuel-cell-market-7329",
+   "quote": "at a 50 MW facility in South Korea",
+   "note": "South Korea; Ceres technology",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "sofc_efficiency",
+   "label": "SOFC electrical efficiency (typical, DOE)",
+   "value": 60.0,
+   "unit": "%",
+   "year": 2026,
+   "source": "US DOE via Ken Research",
+   "url": "https://www.kenresearch.com/global-solid-oxide-fuel-cell-market",
+   "quote": "DOE indicates SOFC electrical efficiency near 60%",
+   "note": "Secondary source; a typical figure, not a certified record",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "sofc_production_mw",
+   "label": "SOFC production (market report)",
+   "value": 406.03,
+   "unit": "MW",
+   "year": 2025,
+   "source": "GIR via MarketPublishers",
+   "url": "https://marketpublishers.com/report/energy/alternative_energy/global-solid-oxide-fuel-cell-sofc-supply-gir.html",
+   "quote": "production reached approximately 406.03 MW",
+   "note": "Estimates disagree about three-fold; treat as order of magnitude",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "sofc_shipments_mw",
+   "label": "SOFC shipments (market-report model)",
+   "value": 1200.0,
+   "unit": "MW",
+   "year": 2025,
+   "source": "Ken Research",
+   "url": "https://www.kenresearch.com/global-solid-oxide-fuel-cell-market",
+   "quote": "from approximately 1,200 MW in 2025",
+   "note": "Modelled estimate; other reports give about 400 MW production",
+   "basis": "seed",
+   "added": ""
+  }
+ ],
+ "series": {},
+ "agent_added": []
+}

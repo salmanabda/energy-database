@@ -1,0 +1,1 @@
+window.__pvSmall("VIR",{"24285":[17.71915,-64.80126,0.423,"UVI RTPark Solar Farm & Teaching Array",213,"",24285,4,"MW, basis not stated",3.2,"l",0,null,0,null,null,"",0,null,"",""],"24286":[17.71792,-64.77527,null,"",213,"",24286,4,"",65.4,"m",0,null,0,null,null,"",0,null,"",""]});

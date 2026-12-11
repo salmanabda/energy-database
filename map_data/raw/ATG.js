@@ -1,0 +1,1 @@
+window.__pvRaw("ATG",{"24316":[["type","way"],["id",1218250638],["lat",17.1292744],["lon",-61.80894205],["area_m2",39552.9],["tag name","V.C. Bird International Airport Solar Farm"],["tag operator","PV Energy Limited"],["tag plant:method","photovoltaic"],["tag plant:output:electricity","3 MW"],["tag plant:source","solar"],["tag power","plant"],["tag start_date","2015-12-01"]]});

@@ -1,0 +1,1 @@
+window.__pvRaw("CIV",{"185032":[["type","way"],["id",1318323893],["tag building","yes"],["tag name","Raxio CIV1"],["tag operator","Raxio"],["tag ref","CIV1"],["tag telecom","data_center"],["tag website","https://www.raxiogroup.com/locations/ivory-coast/"]]});

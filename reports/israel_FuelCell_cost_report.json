@@ -1,0 +1,33 @@
+{
+ "tech": "FuelCell",
+ "label": "Fuel cells (natural gas or hydrogen)",
+ "unit": "US$/kW",
+ "period": "2026Q4",
+ "base_year": 2026,
+ "end": 2036,
+ "xlsx": "israel_FuelCell_cost_report.xlsx",
+ "docx": "israel_FuelCell_cost_report.docx",
+ "html": "israel_FuelCell_cost_report.html",
+ "segments": [
+  {
+   "segment": "fuel_cell",
+   "label": "Stationary fuel cell",
+   "basis": "Global reference",
+   "index": 7651,
+   "proj": {
+    "Conservative": {
+     "2030": 7651,
+     "2036": 7651
+    },
+    "Moderate": {
+     "2030": 7202,
+     "2036": 6578
+    },
+    "Advanced": {
+     "2030": 6774,
+     "2036": 5642
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,1785 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+10416,ACME Solar Tower,Solar thermal (CSP),2.5,"MW, basis not stated",,2011.0,ACME Group,ACME Group,28.1839,73.2407,gppd
+10417,Abhijeet,Solar PV,50.0,"MW, basis not stated",,,,,26.8278,70.9197,gppd
+10418,Achampet,Solar PV,5.0,"MW, basis not stated",,,,,16.389631,78.661788,"gppd, osm"
+10420,Achampet Suzlon,Solar PV,15.0,"MW, basis not stated",,,,,16.407218,78.70025,"gppd, osm"
+10421,Agaram A,Solar PV,20.0,"MW, basis not stated",,,,,10.455589,77.924895,"gppd, osm"
+10422,Agucha Mine,Solar PV,22.0,"MW, basis not stated",,,,,25.845734,74.755631,"gppd, osm"
+10423,Aitipamula,Solar PV,15.0,"MW, basis not stated",,,,,17.207593,79.325642,"gppd, osm"
+10424,Akkinepally,Solar PV,10.0,"MW, basis not stated",,,,,17.263892,79.205269,"gppd, osm"
+10425,Alampur Mytrah 1,Solar PV,11.0,"MW, basis not stated",,,,,15.925,78.01,gppd
+10426,Alampur SP,Solar PV,10.0,"MW, basis not stated",,,,,15.901642,78.002811,"gppd, osm"
+10427,Alapur,Solar PV,50.0,"MW, basis not stated",,,,,20.275,75.785,gppd
+10428,Alladurg,Solar PV,11.0,"MW, basis not stated",,,,,17.946893,77.925325,"gppd, osm"
+10429,Allahabad Rattan,Solar PV,50.0,"MW, basis not stated",,,,,25.395,81.79,gppd
+10430,Alland,Solar PV,20.0,"MW, basis not stated",,,,,17.637219,76.391102,"gppd, osm"
+10431,Alote,Solar PV,20.0,"MW, basis not stated",,,,,23.815,75.525,gppd
+10432,Amarpur,Solar PV,30.0,"MW, basis not stated",,,,Solar Power Plant-Jackson Group-30 MW,24.769567,78.444495,"gppd, osm"
+10434,Amarsar,Solar PV,1.0,"MW, basis not stated",,,Nav Bharat Buildcon Private Limited,,28.361949,74.240013,"gppd, osm"
+10435,Amathur,Solar PV,14.0,"MW, basis not stated",,,,,9.553878,77.884541,"gppd, osm"
+10436,Ambosara,Solar PV,80.0,"MW, basis not stated",,,,,20.905,85.925,gppd
+10437,Amla Nankar-Susner,Solar PV,12.9,"MW, basis not stated",,,,,23.929418,76.121038,"gppd, osm"
+10438,Anantapur Tata,Solar PV,200.0,"MW, basis not stated",,,,,14.026,78.434,gppd
+10439,Ananthapur - Meil Solar Power Plant,Solar PV,50.0,"MW, basis not stated",,,MEIL Green Power Limited,,14.9455,77.687,gppd
+10440,Ananthasagar,Solar PV,45.0,"MW, basis not stated",,,,,18.151729,78.293996,"gppd, osm"
+10441,Andora,Solar PV,20.0,"MW, basis not stated",,,,,18.275,76.31,gppd
+10442,Andur,Solar PV,7.0,"MW, basis not stated",,,,,17.800991,76.24626,"gppd, osm"
+10443,Angadi Raichur,Solar PV,7.0,"MW, basis not stated",,,,,17.0742,77.557282,"gppd, osm"
+10444,Apollo Chennai,Solar PV,10.0,"MW, basis not stated",,,,,12.845904,79.955342,"gppd, osm"
+10445,Arasadi,Solar PV,10.0,"MW, basis not stated",,,,,8.888041,78.064915,"gppd, osm"
+10446,Arvapally Mytrah 1,Solar PV,8.0,"MW, basis not stated",,,,,17.354,79.586,gppd
+10447,Arvapally Mytrah,Solar PV,23.0,"MW, basis not stated",,,,,17.354297,79.58835,"gppd, osm"
+10448,DDE Renewable Energy Pvt. Ltd,Solar PV,5.0,"MW, basis not stated",,,DDE Renewable Energy Private Limited (DREPL),,27.34747,71.692168,"gppd, osm"
+10449,Electromech Maritech Pvt. Ltd,Solar PV,5.0,"MW, basis not stated",,,Electromech Maritech Private Limited,,27.360185,71.692076,"gppd, osm"
+10450,Finehope allied Engg. Pvt. Ltd,Solar PV,5.0,"MW, basis not stated",,,Finehope Allied Engineering Private Limited,,27.363368,71.692087,"gppd, osm"
+10451,Khaya Solar Energy Pvt. Ltd,Solar PV,5.0,"MW, basis not stated",,,Khaya Solar Projects Private Limited,,27.366532,71.692106,"gppd, osm"
+10452,Newton Solar Pvt. Ltd,Solar PV,5.0,"MW, basis not stated",,,Newton Solar Private Limited,,27.353844,71.692073,"gppd, osm"
+10453,Saidham Overseas Pvt. Ltd,Solar PV,5.0,"MW, basis not stated",,,Saidham Overseas Private Limited,,27.350656,71.692168,"gppd, osm"
+10454,Vasavi Solar Power Ltd,Solar PV,5.0,"MW, basis not stated",,,Vasavi Solar Power Private Limited,,27.356989,71.692086,"gppd, osm"
+10455,Assan,Solar PV,10.0,"MW, basis not stated",,,,,29.415,76.885,gppd
+10456,Azhagapuri,Solar PV,5.0,"MW, basis not stated",,,,,11.193579,78.458055,"gppd, osm"
+10457,Bableshwar wind-solar,Solar PV,28.8,"MW, basis not stated",,,,,16.968703,76.255428,"gppd, osm"
+10458,Badal,Solar PV,15.0,"MW, basis not stated",,,,,30.065338,74.664746,"gppd, osm"
+10459,Badanpur,Solar PV,50.0,"MW, basis not stated",,,,,25.36463,78.308272,"gppd, osm"
+10460,Bagalkot,Solar PV,10.0,"MW, basis not stated",,,,,16.46,75.25,gppd
+10461,Bahadurgarh,Solar PV,50.0,"MW, basis not stated",,,,,30.15565,74.690098,"gppd, osm"
+10462,Bahadur Khera,Solar PV,25.0,"MW, basis not stated",,,,,30.116083,74.344395,"gppd, osm"
+10463,Bahraich,Solar PV,10.0,"MW, basis not stated",,,,,27.742216,81.519105,"gppd, osm"
+10464,Bakhora Kalan,Solar PV,25.0,"MW, basis not stated",,,,,29.858282,75.806658,"gppd, osm"
+10465,Balanagar,Solar PV,50.0,"MW, basis not stated",,,,,16.941663,78.130358,"gppd, osm"
+10466,Bamani Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Dr Babasaheb Ambedkar SSK Limited,,18.079248,76.180697,"gppd, osm"
+10467,Bamanwali Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,AEW Infratech Private Limited,,28.368489,73.52869,"gppd, osm"
+10468,Bandapalli,Solar PV,10.0,"MW, basis not stated",,,,,13.305,79.12,gppd
+10469,Bandarupalli A,Solar PV,15.0,"MW, basis not stated",,,,,18.027973,78.787556,"gppd, osm"
+10470,Bansakra,Solar PV,50.0,"MW, basis not stated",,,,,21.665,81.735,gppd
+10471,Banwala Anu,Solar PV,25.0,"MW, basis not stated",,,,,30.012679,74.600944,"gppd, osm"
+10472,Bap - GIS 1-2,Solar PV,15.0,"MW, basis not stated",,,Green Infra Solar Farms Private Limited (GIS),,27.384171,72.318441,"gppd, osm"
+10473,Bap - GIS 3,Solar PV,10.0,"MW, basis not stated",,,Green Infra Solar Farms Private Limited (GIS),,27.388816,72.313668,"gppd, osm"
+10474,Bap - OPG,Solar PV,5.0,"MW, basis not stated",,,OPG Energy Private Limited,,27.353056,72.356074,"gppd, osm"
+10475,Bap - Punj Lloyd,Solar PV,5.0,"MW, basis not stated",,,Punj Lloyd Solar Private Limited,,27.386212,72.304386,"gppd, osm"
+10476,Bap PL,Solar PV,5.0,"MW, basis not stated",,,,,27.482705,72.387377,"gppd, osm"
+10477,Hiraco,Solar PV,20.0,"MW, basis not stated",,,Hiraco Renewable Energy Private Limited (HREPL),,21.598401,69.842302,"gppd, osm"
+10478,Moserbear,Solar PV,20.0,"MW, basis not stated",,,Moser Baer Energy & Development Limited (MBEDL),,21.602688,69.847817,"gppd, osm"
+10479,Baran,Solar PV,26.3,"MW, basis not stated",,,,,25.06,76.38,gppd
+10480,Bareta,Solar PV,30.0,"MW, basis not stated",,,,,29.875067,75.669303,"gppd, osm"
+10481,Bari Seer AG,Solar PV,20.0,"MW, basis not stated",,,,,27.497,72.402,gppd
+10482,Bari Seer AM,Solar PV,20.0,"MW, basis not stated",,,,,27.493,72.398,gppd
+10483,Bari Seer AR,Solar PV,20.0,"MW, basis not stated",,,,,27.488,72.401,gppd
+10484,Bari Seer Medha,Solar PV,20.0,"MW, basis not stated",,,,,27.497174,72.418525,"gppd, osm"
+10485,Bari Seer Ranji,Solar PV,20.0,"MW, basis not stated",,,,,27.512295,72.418202,"gppd, osm"
+10486,Baroo A,Solar PV,20.0,"MW, basis not stated",,,,,27.359795,71.962037,"gppd, osm"
+10487,Bareh,Solar PV,10.5,"MW, basis not stated",,,,Rays Power Infra,29.875602,75.477155,"gppd, osm"
+10488,Gadna 1,Solar PV,5.0,"MW, basis not stated",,,,,27.427757,72.388759,"gppd, osm"
+10489,Basavanahalli,Solar PV,10.0,"MW, basis not stated",,,,,14.023499,77.044421,"gppd, osm"
+10490,Basawaipalli,Solar PV,4.4,"MW, basis not stated",,,,,16.622506,77.889961,"gppd, osm"
+10491,Bavadi Barsingha,Solar PV,36.3,"MW, basis not stated",,,Giriraj Enterprises,,27.439151,72.324099,"gppd, osm"
+10492,Bavadi Barsingha - LEPL Solar Power Plant,Solar PV,10.0,"MW, basis not stated",,,LEPL Projects Limited,,27.448155,72.345711,"gppd, osm"
+10493,Beas,Solar PV,7.6,"MW, basis not stated",,,,,31.5462,75.3318,gppd
+10494,Beechiganipalle,Solar PV,10.0,"MW, basis not stated",,,,,13.944472,77.517731,"gppd, osm"
+10495,Beeragondanahalli,Solar PV,50.0,"MW, basis not stated",,,,,14.175,75.725,gppd
+10496,Behbalpur,Solar PV,4.0,"MW, basis not stated",,,,,30.516283,76.250997,"gppd, osm"
+10497,Belakavadi,Solar PV,5.0,"MW, basis not stated",,,,,12.2549,77.1167,gppd
+10498,Bellagurai,Solar PV,40.0,"MW, basis not stated",,,,,15.775,76.85,gppd
+10499,Bellampally,Solar PV,15.0,"MW, basis not stated",,,,,19.02,79.42,gppd
+10500,Bellari,Solar PV,30.0,"MW, basis not stated",,,,,15.025,76.805,gppd
+10501,Bemalkheda,Solar PV,10.0,"MW, basis not stated",,,,,17.641847,77.418222,"gppd, osm"
+10502,Betwasiya,Solar PV,5.0,"MW, basis not stated",,,,,26.788047,72.938193,"gppd, osm"
+10503,BhSP1,Solar PV,420.0,"MW, basis not stated",,,,,27.491,71.961,gppd
+10504,BhSP1} Fortum,Solar PV,70.0,"MW, basis not stated",,,,,27.484,71.957,gppd
+10505,BhSP1} RSE1,Solar PV,70.0,"MW, basis not stated",,,,,27.492,71.948,gppd
+10506,BhSP1} RSE2,Solar PV,70.0,"MW, basis not stated",,,,,27.489,71.958,gppd
+10507,BhSP1} SD1,Solar PV,70.0,"MW, basis not stated",,,,,27.478,71.954,gppd
+10508,BhSP1} SD2,Solar PV,70.0,"MW, basis not stated",,,,,27.467,71.96,gppd
+10509,BhSP1} Yarrow,Solar PV,70.0,"MW, basis not stated",,,,,27.472,71.96,gppd
+10510,BhSP2,Solar PV,260.0,"MW, basis not stated",,,,,27.491,71.961,gppd
+10511,BhSP2} Jakson,Solar PV,65.0,"MW, basis not stated",,,,,27.492,71.904,gppd
+10512,BhSP2} Tata,Solar PV,65.0,"MW, basis not stated",,,,,27.496,71.953,gppd
+10513,BhSP2} Vikram A,Solar PV,65.0,"MW, basis not stated",,,,,27.498,71.92,gppd
+10514,BhSP2} Vikram B,Solar PV,65.0,"MW, basis not stated",,,,,27.498,71.92,gppd
+10515,BhSP3,Solar PV,560.0,"MW, basis not stated",,,,,27.491,71.961,gppd
+10516,BhSP3} Acme,Solar PV,200.0,"MW, basis not stated",,,,,27.517,71.964,gppd
+10517,BhSP3} SBG,Solar PV,360.0,"MW, basis not stated",,,,,27.507,71.974,gppd
+10518,BhSP4,Solar PV,210.0,"MW, basis not stated",,,,,27.491,71.961,gppd
+10519,BhSP4} Avaada,Solar PV,60.0,"MW, basis not stated",,,,,27.486,71.978,gppd
+10520,BhSP4} Phelan,Solar PV,50.0,"MW, basis not stated",,,,,27.467,71.975,gppd
+10521,BhSP4} SBG,Solar PV,100.0,"MW, basis not stated",,,,,27.47,71.988,gppd
+10522,BhSP} Arjun,Solar PV,5.0,"MW, basis not stated",,,,,27.5407,71.9142,gppd
+10523,BhSP} Energo,Solar PV,10.0,"MW, basis not stated",,,,,27.528,71.932,gppd
+10524,BhSP} Essel,Solar PV,20.0,"MW, basis not stated",,,,,27.519,71.931,gppd
+10525,BhSP} Roha,Solar PV,27.6,"MW, basis not stated",,,,,27.541,71.921,gppd
+10526,BhSP} Sidhi,Solar PV,5.5,"MW, basis not stated",,,,,27.541,71.916,gppd
+10527,BhSP} Star,Solar PV,5.0,"MW, basis not stated",,,,,27.526,71.935,gppd
+10528,BhSP} Sungold,Solar PV,5.0,"MW, basis not stated",,,,,27.5409,71.9114,gppd
+10529,Bhadrada,Solar PV,5.0,"MW, basis not stated",,,,,23.678,71.563,gppd
+10530,Bhadrada,Solar PV,5.0,"MW, basis not stated",,,Lanco Solar Energy Private Limited,,23.668599,71.578401,"gppd, osm"
+10531,Bhagavathikere,Solar PV,10.0,"MW, basis not stated",,,,,14.07376,76.718446,"gppd, osm"
+10532,Welspun Solar MP project Bhagwanpura,Solar PV,151.0,"MW, basis not stated",,,,,24.689948,75.129571,"gppd, osm"
+10533,Bhainsa Suzlon,Solar PV,15.0,"MW, basis not stated",,,,,19.021563,77.964123,"gppd, osm"
+10534,Bhalki,Solar PV,20.0,"MW, basis not stated",,,,,18.08237,77.129986,"gppd, osm"
+10535,Bhambuo Ki Dhani,Solar PV,5.0,"MW, basis not stated",,,,,26.74376,72.983346,"gppd, osm"
+10536,Bhatakumarada,Solar PV,40.0,"MW, basis not stated",,,,,19.43,84.895,gppd
+10537,Bhatkota Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,Abellon CleanEnergy Limited,,23.559071,73.284587,"gppd, osm"
+10538,Bhensarwas,Solar PV,51.0,"MW, basis not stated",,,,,24.509319,77.628238,"gppd, osm"
+10539,Bhetanai-Bhejiput,Solar PV,40.0,"MW, basis not stated",,,,,19.665,84.73,gppd
+10540,Bhonigir Acme,Solar PV,50.0,"MW, basis not stated",,,,,17.595,78.82,gppd
+10541,Bibiyapur,Solar PV,10.0,"MW, basis not stated",,,,,27.587095,79.731666,"gppd, osm"
+10542,Bid Madhopur,Solar PV,5.0,"MW, basis not stated",,,,,23.946,76.031,gppd
+10543,Bid Pipalya,Solar PV,5.0,"MW, basis not stated",,,,,23.942,76.039,gppd
+10544,Bidar,Solar PV,15.0,"MW, basis not stated",,,,,17.777556,77.440452,"gppd, osm"
+10545,Bidar D,Solar PV,8.0,"MW, basis not stated",,,,,17.77432,77.463264,"gppd, osm"
+10546,Bidar E,Solar PV,15.0,"MW, basis not stated",,,,,17.925,77.368,gppd
+10547,Bidar Rural,Solar PV,20.0,"MW, basis not stated",,,,,17.918751,77.372806,"gppd, osm"
+10548,Bijapur Essel 3,Solar PV,5.0,"MW, basis not stated",,,,,16.871848,75.71265,"gppd, osm"
+10549,Bindpuri,Solar PV,5.0,"MW, basis not stated",,,,,25.907935,79.913399,"gppd, osm"
+10550,Solar Park Rani/Pali,Solar PV,25.0,"MW, basis not stated",,,,,25.337592,73.220322,"gppd, osm"
+10551,Birmani JBGC,Solar PV,5.0,"MW, basis not stated",,,,,25.27,77.19,gppd
+10552,Birmani RGP,Solar PV,8.0,"MW, basis not stated",,,,,25.275,77.19,gppd
+10553,Birmani SRI,Solar PV,5.0,"MW, basis not stated",,,,,25.28,77.19,gppd
+10554,Bithuja,Solar PV,5.2,"MW, basis not stated",,,,,25.803762,72.288714,"gppd, osm"
+10555,Bitta Solar Power Plant,Solar PV,40.0,"MW, basis not stated",,,Adani Power Limited,Adani Power,23.255664,69.026229,"gppd, osm"
+10556,Bodhare,Solar PV,50.0,"MW, basis not stated",,,,,20.38035,75.032118,"gppd, osm"
+10557,Boha,Solar PV,4.0,"MW, basis not stated",,,Madhav Solar Private Limited,,29.850641,75.490083,"gppd, osm"
+10558,Boinpally,Solar PV,9.0,"MW, basis not stated",,,,,16.747671,78.341519,"gppd, osm"
+10559,Bolangir,Solar PV,25.0,"MW, basis not stated",,,,,20.553376,83.371626,"gppd, osm"
+10560,Bonada,Solar PV,1.0,"MW, basis not stated",,,Rays Power Private Limited,,26.525133,71.521208,"gppd, osm"
+10561,Boram Palli,Solar PV,20.0,"MW, basis not stated",,,,,14.576551,77.185738,"gppd, osm"
+10562,Boya,Solar PV,10.0,"MW, basis not stated",,,,,25.16846,73.251965,"gppd, osm"
+10563,Byadagi,Solar PV,20.0,"MW, basis not stated",,,,,14.672941,75.513748,"gppd, osm"
+10564,ChSP} AES,Solar PV,14.9,"MW, basis not stated",,,,,23.908,71.212,gppd
+10565,ChSP} Alex,Solar PV,25.1,"MW, basis not stated",,,,,23.915,71.217,gppd
+10566,ChSP} Astra Solren I,Solar PV,40.0,"MW, basis not stated",,,,,23.92,71.18,gppd
+10567,ChSP} Astra Solren II,Solar PV,25.0,"MW, basis not stated",,,,,23.926,71.214,gppd
+10568,ChSP} Avtar,Solar PV,5.0,"MW, basis not stated",,,,,23.916,71.1922,gppd
+10569,ChSP} Emami,Solar PV,10.1,"MW, basis not stated",,,,,23.9021,71.2015,gppd
+10570,ChSP} GAC,Solar PV,15.0,"MW, basis not stated",,,,,23.908,71.216,gppd
+10571,ChSP} GIPCL B4a,Solar PV,40.0,"MW, basis not stated",,,,,23.904,71.184,gppd
+10572,ChSP} GIPCL B4b,Solar PV,40.0,"MW, basis not stated",,,,,23.911,71.185,gppd
+10573,ChSP} GMR,Solar PV,25.0,"MW, basis not stated",,,,,23.9027,71.1935,gppd
+10574,ChSP} GPC,Solar PV,5.0,"MW, basis not stated",,,,,23.8892,71.2049,gppd
+10575,ChSP} GSPC,Solar PV,5.0,"MW, basis not stated",,,,,23.8829,71.1915,gppd
+10576,ChSP} Kindle,Solar PV,50.0,"MW, basis not stated",,,,,23.903,71.233,gppd
+10577,ChSP} Kiran,Solar PV,20.1,"MW, basis not stated",,,,,23.901,71.215,gppd
+10578,ChSP} Lanco,Solar PV,15.0,"MW, basis not stated",,,,,23.911,71.194,gppd
+10579,ChSP} MB,Solar PV,25.0,"MW, basis not stated",,,,,23.908,71.222,gppd
+10580,ChSP} NKG,Solar PV,10.0,"MW, basis not stated",,,,,23.8994,71.1935,gppd
+10581,ChSP} NSM_P2B4 GJ-O5/001,Solar PV,50.0,"MW, basis not stated",,,,,23.883,71.195,gppd
+10582,ChSP} NSM_P2B4 GJ-O6/001,Solar PV,50.0,"MW, basis not stated",,,,,23.894,71.188,gppd
+10583,ChSP} NSM_P2B4 GJ-O7/001,Solar PV,50.0,"MW, basis not stated",,,,,23.907,71.199,gppd
+10584,ChSP} Orange B4,Solar PV,40.0,"MW, basis not stated",,,,,23.893,71.197,gppd
+10585,ChSP} Palace,Solar PV,15.0,"MW, basis not stated",,,,,23.9091,71.2107,gppd
+10586,ChSP} Renew B4,Solar PV,40.0,"MW, basis not stated",,,,,23.909,71.205,gppd
+10587,ChSP} Roha,Solar PV,25.0,"MW, basis not stated",,,,,23.9145,71.189,gppd
+10588,ChSP} SJVNL,Solar PV,25.0,"MW, basis not stated",,,,,23.897,71.225,gppd
+10589,ChSP} SJVNL1,Solar PV,5.0,"MW, basis not stated",,,,,23.897,71.22,gppd
+10590,ChSP} SJVNL2,Solar PV,20.0,"MW, basis not stated",,,,,23.897,71.225,gppd
+10591,ChSP} Sun Clean,Solar PV,6.0,"MW, basis not stated",,,,,23.895,71.222,gppd
+10592,ChSP} SunEdison,Solar PV,25.0,"MW, basis not stated",,,,,23.9,71.209,gppd
+10593,ChSP} Surana,Solar PV,5.0,"MW, basis not stated",,,,,23.8896,71.2065,gppd
+10594,ChSP} Tata,Solar PV,25.0,"MW, basis not stated",,,,,23.929,71.206,gppd
+10595,ChSP} Torrent,Solar PV,51.0,"MW, basis not stated",,,,,23.893,71.211,gppd
+10596,ChSP} Yantra,Solar PV,4.9,"MW, basis not stated",,,,,23.8926,71.207265,"gppd, osm"
+10597,ChSP} ZF,Solar PV,5.0,"MW, basis not stated",,,,,23.9033,71.209,gppd
+10598,Chadiyana 10,Solar PV,10.0,"MW, basis not stated",,,,,23.695,71.566,gppd
+10599,Chadiyana 5,Solar PV,5.0,"MW, basis not stated",,,,,23.6924,71.5682,gppd
+10600,Chagi,Solar PV,39.0,"MW, basis not stated",,,,,15.52428,77.266442,"gppd, osm"
+10601,Chahitara,Solar PV,20.0,"MW, basis not stated",,,,,25.559952,80.331587,"gppd, osm"
+10602,Challakere,Solar PV,10.0,"MW, basis not stated",,,,,14.2,76.69,gppd
+10603,Chamrajanagara,Solar PV,20.0,"MW, basis not stated",,,,,11.941525,76.732794,"gppd, osm"
+10604,Jakkanakatti,Solar PV,10.0,"MW, basis not stated",,,,,14.964386,75.18554,"gppd, osm"
+10605,Chandrapur,Solar PV,5.0,"MW, basis not stated",,,Maharashtra State Power Generation Co Ltd (MAHAGENCO),,20.021369,79.271928,"gppd, osm"
+10606,Avverahalli,Solar PV,20.0,"MW, basis not stated",,,,,12.695685,77.104096,"gppd, osm"
+10607,Charanka Solar Power Plant,Solar PV,221.0,"MW, basis not stated",,,Charanka Solar Park,,23.907,71.1881,gppd
+10608,Maharashtra I,Solar PV,67.0,"MW, basis not stated",,,,,18.963547,76.213041,"gppd, osm"
+10609,Chegunta,Solar PV,7.0,"MW, basis not stated",,,,,18.040194,78.453664,"gppd, osm"
+10610,Chengam,Solar PV,36.0,"MW, basis not stated",,,,,12.345124,78.948162,"gppd, osm"
+10611,Othkulapalli,Solar PV,10.0,"MW, basis not stated",,,,,18.782675,79.72692,"gppd, osm"
+10612,Chharrah,Solar PV,10.0,"MW, basis not stated",,,,,23.385,86.385,gppd
+10613,Chikkanayakanahalli,Solar PV,20.0,"MW, basis not stated",,,,,13.42,76.605,gppd
+10614,Chikkodi,Solar PV,20.0,"MW, basis not stated",,,,,16.448323,74.550845,"gppd, osm"
+10615,Chillkepally,Solar PV,8.0,"MW, basis not stated",,,,,17.681392,77.723121,"gppd, osm"
+10616,Chiluah,Solar PV,10.0,"MW, basis not stated",,,,,27.606747,79.690281,"gppd, osm"
+10617,Chilveru,Solar PV,8.0,"MW, basis not stated",,,,,16.758885,78.257597,"gppd, osm"
+10618,Chincholli,Solar PV,20.0,"MW, basis not stated",,,,,17.402182,77.378265,"gppd, osm"
+10619,Chingerbandh Solar Power Plant,Solar PV,5.0,"MW, basis not stated",,,Alex Green Energy Private Limited,,20.674457,83.111317,"gppd, osm"
+10620,Chittapura,Solar PV,20.0,"MW, basis not stated",,,,,17.235,77.055,gppd
+10621,Korianwali,Solar PV,25.0,"MW, basis not stated",,,,,30.401283,74.078454,"gppd, osm"
+10622,Chudiyala Omkar 1,Solar PV,10.0,"MW, basis not stated",,,,,29.868,77.736,gppd
+10623,Chudiyala Omkar 2,Solar PV,10.0,"MW, basis not stated",,,,,29.877,77.733,gppd
+10624,Chudiyala Omkar 3,Solar PV,10.0,"MW, basis not stated",,,,,29.878078,77.754608,"gppd, osm"
+10625,Project Haridwar 3,Solar PV,5.75,"MW, basis not stated",,,,Rays Power Infra,29.917502,77.752199,"gppd, osm"
+10626,Chudiyala Profigate 2,Solar PV,5.0,"MW, basis not stated",,,,,29.90519,77.762906,"gppd, osm"
+10627,Project Haridwar 2,Solar PV,24.0,"MW, basis not stated",,,,Rays Power Infra,29.8742,77.757215,"gppd, osm"
+10628,Chukoda,Solar PV,50.0,"MW, basis not stated",,,,,19.505,75.055,gppd
+10629,Civil Lines,Solar PV,10.0,"MW, basis not stated",,,,,21.22,81.7,gppd
+10630,Cochin COK,Solar PV,12.0,"MW, basis not stated",,,,,10.157,76.384,gppd
+10631,Cochin COK II,Solar PV,10.0,"MW, basis not stated",,,,,10.149,76.3907,gppd
+10632,Coimbatore,Solar PV,10.0,"MW, basis not stated",,,,,11.143,76.95,gppd
+10633,Dadri,Solar PV,5.0,"MW, basis not stated",,,Government of India,,28.578798,77.631717,"gppd, osm"
+10635,Dahej,Solar PV,10.0,"MW, basis not stated",,,,,21.694,72.604,gppd
+10636,Dahri,Solar PV,25.0,"MW, basis not stated",,,,,22.07612,72.634715,"gppd, osm"
+10637,Dahisar,Solar PV,20.0,"MW, basis not stated",,,,,23.925538,71.522084,"gppd, osm"
+10638,Dakor,Solar PV,40.0,"MW, basis not stated",,,,,25.849567,79.430206,"gppd, osm"
+10639,Dammakhedi,Solar PV,45.4,"MW, basis not stated",,,,,23.982,75.327,gppd
+10640,Dammakhedi Fixed,Solar PV,20.0,"MW, basis not stated",,,,,23.98,75.336,gppd
+10641,Dammakhedi Tracker,Solar PV,31.0,"MW, basis not stated",,,,,23.982,75.327,gppd
+10642,Dariba,Solar PV,4.8,"MW, basis not stated",,,,,24.954299,74.13251,"gppd, osm"
+10643,Sawkala Solar Plant,Solar PV,25.0,"MW, basis not stated",,,,,24.59687,84.687269,"gppd, osm"
+10644,Daulat Pura,Solar PV,25.0,"MW, basis not stated",,,,,30.086831,74.039633,"gppd, osm"
+10645,Debari,Solar PV,12.0,"MW, basis not stated",,,,,24.600508,73.820764,"gppd, osm"
+10646,Deh OWM,Solar PV,5.0,"MW, basis not stated",,,,,27.900552,72.961517,"gppd, osm"
+10647,Deh Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,Sanjeev Prakashan,,27.9253,72.8899,gppd
+10648,Deh Welspun,Solar PV,5.0,"MW, basis not stated",,,,,27.907,72.953,gppd
+10649,Dehriya Susner,Solar PV,10.0,"MW, basis not stated",,,,,23.983998,76.022405,"gppd, osm"
+10650,Delhi DEL II,Solar PV,7.84,"MW, basis not stated",,,,,28.54094,77.084319,"gppd, osm"
+10651,Dera Baba Jaimal Singh,Solar PV,12.0,"MW, basis not stated",,,,,31.545,75.33,gppd
+10652,Devadurga,Solar PV,20.0,"MW, basis not stated",,,,,16.406299,77.106758,"gppd, osm"
+10653,Khamkhera,Solar PV,28.0,"MW, basis not stated",,,Ujaas Energy Limited,,23.827516,75.899465,"gppd, osm"
+10654,Dhama,Solar PV,9.3,"MW, basis not stated",,,,,23.382,71.661,gppd
+10655,Dhama Azure,Solar PV,5.0,"MW, basis not stated",,,,,23.3754,71.6593,gppd
+10656,Dhama ESP,Solar PV,5.0,"MW, basis not stated",,,,,23.374,71.651,gppd
+10657,Kudava,Solar PV,6.0,"MW, basis not stated",,,,,22.35676,70.905829,"gppd, osm"
+10658,Dhanera,Solar PV,25.0,"MW, basis not stated",,,Sand Land Real Estates Pvt Ltd,,24.523148,72.202454,"gppd, osm"
+10659,Dhank,Solar PV,5.0,"MW, basis not stated",,,Aravali Infrapower Private Limited (AIPL),,21.776853,70.077171,"gppd, osm"
+10660,Dhank CSTPL,Solar PV,10.0,"MW, basis not stated",,,,,21.748,70.099,gppd
+10661,Dhank GGEPL,Solar PV,25.0,"MW, basis not stated",,,,,21.741,70.102,gppd
+10662,Dhursar,Solar thermal (CSP),125.0,"MW, basis not stated",,2014.0,Reliance Power (100%),,26.7846,72.0083,gppd
+10663,Dichpally,Solar PV,143.0,"MW, basis not stated",,,,,18.635,78.24,gppd
+10664,Digsar A,Solar PV,25.0,"MW, basis not stated",,,,,22.725,71.442,gppd
+10665,Diu,Solar PV,9.0,"MW, basis not stated",,,,,20.707118,70.953388,"gppd, osm"
+10666,Diwakar,Solar thermal (CSP),100.0,"MW, basis not stated",,2013.0,Lanco Infratech,,27.7355,71.6917,gppd
+10667,Domagunda Mytrah,Solar PV,15.0,"MW, basis not stated",,,,,18.276918,78.46859,"gppd, osm"
+10668,Dondlapalle,Solar PV,25.0,"MW, basis not stated",,,,,16.888188,78.083663,"gppd, osm"
+10669,Durga Solar Power plant,Solar PV,1.0,"MW, basis not stated",,,Sovox Renewables Private Limited,Sovox Renewables Private Limited,26.278337,72.651201,"gppd, osm"
+10670,Durg,Solar PV,10.0,"MW, basis not stated",,,,,21.523,81.275,gppd
+10671,Durg II,Solar PV,10.0,"MW, basis not stated",,,,,21.523,81.275,gppd
+10672,Durg III,Solar PV,10.0,"MW, basis not stated",,,,,21.523,81.275,gppd
+10673,Durg,Solar PV,25.0,"MW, basis not stated",,,,,21.521738,81.273446,"gppd, osm"
+10674,Durjani A,Solar PV,20.0,"MW, basis not stated",,,Suryauday Solaire Prakash Private Limited,,27.3491,71.993824,"gppd, osm"
+10675,Eenadu,Solar PV,6.5,"MW, basis not stated",,,,,16.78,78.335,gppd
+10676,Eluvanampatty,Solar PV,30.0,"MW, basis not stated",,,,,10.133296,77.691832,"gppd, osm"
+10677,Ettankulam,Solar PV,20.0,"MW, basis not stated",,,,,8.90507,77.547688,"gppd, osm"
+10678,Fatepur Emco,Solar PV,5.0,"MW, basis not stated",,,,,23.395604,71.638956,"gppd, osm"
+10679,Fatepur MySolar,Solar PV,30.0,"MW, basis not stated",,,,Dreisatz MySolar24,23.418809,71.619652,"gppd, osm"
+10680,GRT 6,Solar PV,5.0,"MW, basis not stated",,,,,9.441278,78.051864,"gppd, osm"
+10681,Gadagi,Solar PV,10.0,"MW, basis not stated",,,,,17.96,77.56,gppd
+10682,Gadarpur Punj 1,Solar PV,10.0,"MW, basis not stated",,,,,29.064718,79.196615,"gppd, osm"
+10683,Gadarpur Punj 2,Solar PV,10.0,"MW, basis not stated",,,,,29.05196,79.187183,"gppd, osm"
+10684,Gadarpur Solar Farm,Solar PV,10.0,"MW, basis not stated",,,,,29.085125,79.282892,"gppd, osm"
+10685,Gadarpur Sugar Mill,Solar PV,12.5,"MW, basis not stated",,,,,29.047612,79.218882,"gppd, osm"
+10686,Gadhna,Solar PV,5.0,"MW, basis not stated",,,,,27.473604,72.38702,"gppd, osm"
+10687,Gadna 1 Solar Power Plant,Solar PV,3.0,"MW, basis not stated",,,SunBorne Energy Gujarat,,27.4269,72.3896,gppd
+10688,Gadna 2,Solar PV,5.0,"MW, basis not stated",,,SunBorne Energy Gujarat,,27.429761,72.396695,"gppd, osm"
+10689,Gadwal Mytrah,Solar PV,15.0,"MW, basis not stated",,,,,16.266772,77.779214,"gppd, osm"
+10690,Telangana II Solar Power Plant,Solar PV,12.0,"MW, basis not stated",,2016.0,,,16.15275,77.762964,"gppd, osm"
+10691,Gajner BMD,Solar PV,5.9,"MW, basis not stated",,,,,27.953,73.052,gppd
+10692,Gajner Solar Park,Solar PV,20.0,"MW, basis not stated",,,,,27.990324,73.034388,"gppd, osm"
+10693,Gajner LEPL 10,Solar PV,10.0,"MW, basis not stated",,,,,27.97,73.065,gppd
+10694,Hakamwala,Solar PV,21.0,"MW, basis not stated",,,,,29.7937,75.520559,"gppd, osm"
+10695,Gami Wala,Solar PV,25.0,"MW, basis not stated",,,,,29.801985,75.520667,"gppd, osm"
+10696,PDPU Solar Park,Solar PV,1.0,"MW, basis not stated",,,Pandit Deendayal Petrolium University (PDPU),,23.153461,72.669338,"gppd, osm"
+10697,Gangakhed,Solar PV,40.0,"MW, basis not stated",,,,,18.975,76.695,gppd
+10698,Gangapura,Solar PV,7.0,"MW, basis not stated",,,,,27.925,72.891,gppd
+10699,Gangavati,Solar PV,20.0,"MW, basis not stated",,,,,15.45,76.58,gppd
+10700,NTPC 5 MW Solar Photo-Voltaic,Solar PV,5.0,"MW, basis not stated",,,National Thermal Power Corporation (NTPC) Limited,NTPC,11.610692,92.710538,"gppd, osm"
+10701,Ghaggar Branch Canal,Solar PV,7.6,"MW, basis not stated",,,,,29.894,75.772,gppd
+10702,Ghaggar Link Canal,Solar PV,7.6,"MW, basis not stated",,,,,30.503,76.34,gppd
+10703,Ghanpur,Solar PV,15.0,"MW, basis not stated",,,,,16.623504,78.046237,"gppd, osm"
+10704,Ghataprabha,Solar PV,40.0,"MW, basis not stated",,,,,16.23,74.77,gppd
+10705,Ghattu,Solar PV,39.0,"MW, basis not stated",,,,,16.132493,77.557085,"gppd, osm"
+10706,Godawari,Solar thermal (CSP),50.0,"MW, basis not stated",,2013.0,Godawari Green Energy Limited,,27.6003,72.2241,gppd
+10707,Godelai,Solar PV,1.0,"MW, basis not stated",,,Zamil New Delhi Infrastructure Private Limited,,26.653349,72.537728,"gppd, osm"
+10708,Gollagudem,Solar PV,5.0,"MW, basis not stated",,,,,16.860953,81.36252,"gppd, osm"
+10709,Gondri Solar Power Plant,Solar PV,5.0,"MW, basis not stated",,,Shree Saibaba Green Power Private Limited,,18.30542,76.655409,"gppd, osm"
+10710,Govindpura A,Solar PV,25.0,"MW, basis not stated",,,,,25.415058,79.437859,"gppd, osm"
+10711,Gowribidanuru,Solar PV,20.0,"MW, basis not stated",,,,,13.551519,77.513207,"gppd, osm"
+10712,Gowriganipalli,Solar PV,4.0,"MW, basis not stated",,,,,13.748303,77.552622,"gppd, osm"
+10713,Gowriganipalli,Solar PV,15.0,"MW, basis not stated",,,,,13.726754,77.562202,"gppd, osm"
+10714,Gowriganipalli MV5,Solar PV,5.0,"MW, basis not stated",,,,,13.726,77.562,gppd
+10715,Goyalkhedi,Solar PV,32.0,"MW, basis not stated",,,,,23.748634,75.639852,"gppd, osm"
+10716,Goyalri,Solar PV,60.0,"MW, basis not stated",,,,,27.95,72.988,gppd
+10717,Khirkianwala,Solar PV,1.8,"MW, basis not stated",,,Solaer,,30.461352,74.618872,"gppd, osm"
+10718,Gulabpura,Solar PV,5.0,"MW, basis not stated",,,Amrit Energy Private Limited,,25.859247,74.656677,"gppd, osm"
+10719,Gundlupet,Solar PV,20.0,"MW, basis not stated",,,,,11.805,76.67,gppd
+10720,Guntipally,Solar PV,15.0,"MW, basis not stated",,,,,16.27,77.835,gppd
+10721,Gurha SM,Solar PV,10.0,"MW, basis not stated",,,,,27.859003,72.840907,"gppd, osm"
+10722,Kolayat Solar Park,Solar PV,10.0,"MW, basis not stated",,,,,27.909005,72.925062,"gppd, osm"
+10723,Gurukul Narsan,Solar PV,5.0,"MW, basis not stated",,,,,29.685,77.845,gppd
+10724,Guttigoli,Solar PV,135.0,"MW, basis not stated",,,,,16.125958,75.270472,"gppd, osm"
+10725,Gwal Pahari Solar Power Plant,Solar PV,3.0,"MW, basis not stated",,,Solar Energy Centre,,28.427859,77.16078,"gppd, osm"
+10726,Hanur,Solar PV,20.0,"MW, basis not stated",,,,,12.166386,77.368573,"gppd, osm"
+10727,Harapanahalli GSC,Solar PV,4.0,"MW, basis not stated",,,,,14.806287,76.126546,"gppd, osm"
+10728,Harapanahalli RBW,Solar PV,14.0,"MW, basis not stated",,,,,14.792756,76.084984,"gppd, osm"
+10729,Hardhani,Solar PV,82.0,"MW, basis not stated",,,,,26.732056,73.197271,"gppd, osm"
+10730,Hardhani 20,Solar PV,20.0,"MW, basis not stated",,,,,26.73,73.199,gppd
+10731,Hardhani 40A,Solar PV,40.0,"MW, basis not stated",,,,,26.73,73.199,gppd
+10732,Hardhani 40B,Solar PV,40.0,"MW, basis not stated",,,,,26.73,73.199,gppd
+10733,Harij,Solar PV,30.0,"MW, basis not stated",,,,,23.714966,71.875493,"gppd, osm"
+10734,Harthikote,Solar PV,10.0,"MW, basis not stated",,,,,14.131,76.695,gppd
+10735,Gollahaḷḷi,Solar PV,100.0,"MW, basis not stated",,,,,14.141125,76.681652,"gppd, osm"
+10736,Helabeli,Solar PV,10.0,"MW, basis not stated",,,,,21.697446,70.020567,"gppd, osm"
+10737,Hindol,Solar PV,40.0,"MW, basis not stated",,,,,20.62,85.185,gppd
+10738,Holalkere,Solar PV,20.0,"MW, basis not stated",,,,,13.989578,76.372034,"gppd, osm"
+10739,Holenarasipura,Solar PV,20.0,"MW, basis not stated",,,,,12.756172,76.201057,"gppd, osm"
+10740,Honnali JK,Solar PV,10.0,"MW, basis not stated",,,,,14.235,75.63,gppd
+10741,Horti,Solar PV,20.0,"MW, basis not stated",,,Essel MP Energy Limited,,17.905188,76.32426,"gppd, osm"
+10742,Jeedigadda Thanda,Solar PV,16.2,"MW, basis not stated",,,,,17.612319,77.570614,"gppd, osm"
+10743,Humnabad,Solar PV,20.0,"MW, basis not stated",,,,,17.73318,77.211288,"gppd, osm"
+10744,Hunagund,Solar PV,15.0,"MW, basis not stated",,,,,16.008389,76.040639,"gppd, osm"
+10745,Hyderabad HYD,Solar PV,5.0,"MW, basis not stated",,,,,17.2465,78.4016,gppd
+10746,Hyderabad II,Solar PV,5.0,"MW, basis not stated",,,,,17.2464,78.4049,gppd
+10747,Icchawar,Solar PV,9.0,"MW, basis not stated",,,,,23.033,77.06,gppd
+10748,Idihalli AF,Solar PV,10.0,"MW, basis not stated",,,,,13.834167,77.340624,"gppd, osm"
+10749,Idihalli CMS,Solar PV,30.0,"MW, basis not stated",,,,,13.8392,77.351595,"gppd, osm"
+10750,Indi Essel,Solar PV,20.0,"MW, basis not stated",,,,,17.024713,75.828215,"gppd, osm"
+10751,Indi Rays,Solar PV,5.0,"MW, basis not stated",,,,,17.17,75.93,gppd
+10752,Indiranagar,Solar PV,7.0,"MW, basis not stated",,,,,14.176853,77.438996,"gppd, osm"
+10753,Isanpur,Solar PV,1.0,"MW, basis not stated",,,Harsha Engineers Limited,Harsha Engineers,22.480862,72.523804,"gppd, osm"
+10754,Islamwadi,Solar PV,50.0,"MW, basis not stated",,,,,19.715,75.94,gppd
+10755,Itnal,Solar PV,3.0,"MW, basis not stated",,,Karnataka Power Corporation Limited,,16.402442,74.66413,"gppd, osm"
+10756,Ittagi Hero,Solar PV,40.0,"MW, basis not stated",,,,,14.96,76.045,gppd
+10757,Ittigi Hartek,Solar PV,50.0,"MW, basis not stated",,,,,14.910134,76.11194,"gppd, osm"
+10758,Iyyermalai,Solar PV,75.0,"MW, basis not stated",,,,,10.881084,78.344938,"gppd, osm"
+10759,Jafrabad,Solar PV,15.0,"MW, basis not stated",,,Sunkon Energy Private Limited,Sunkon Energy,20.878317,71.279669,"gppd, osm"
+10760,Jagtial,Solar PV,30.0,"MW, basis not stated",,,,,18.824373,79.102402,"gppd, osm"
+10761,Jajru,Solar PV,5.0,"MW, basis not stated",,,,,28.283098,77.317678,"gppd, osm"
+10762,Jalaun SD,Solar PV,75.0,"MW, basis not stated",,,,,26.27,79.52,gppd
+10763,Jalgaon Arvi,Solar PV,20.0,"MW, basis not stated",,,,,20.775,78.105,gppd
+10764,Jambalapuram,Solar PV,20.0,"MW, basis not stated",,,,,9.81,77.78,gppd
+10765,Jamuria Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,West Bengal Energy Development Corporation Limited (WBEDCL),,23.716287,87.069526,"gppd, osm"
+10766,Jatisara,Solar PV,5.0,"MW, basis not stated",,,,,27.116627,72.779191,"gppd, osm"
+10767,Jeedimetla,Solar PV,10.0,"MW, basis not stated",,,,,17.572018,78.428273,"gppd, osm"
+10768,Jodhpur SP,Solar PV,50.0,"MW, basis not stated",,,,,26.86,72.715,gppd
+10769,Yerraram,Solar PV,8.4,"MW, basis not stated",,,,,17.866257,78.015921,"gppd, osm"
+10770,KUMSP} Adani,Solar PV,50.0,"MW, basis not stated",,,,,15.658,78.289,gppd
+10771,KUMSP} Azure,Solar PV,100.0,"MW, basis not stated",,,,,15.655,78.277,gppd
+10772,KUMSP} Greenko,Solar PV,500.0,"MW, basis not stated",,2017.0,,,15.679,78.274,gppd
+10773,KUMSP} Greenko 1,Solar PV,50.0,"MW, basis not stated",,,,,15.662,78.257,gppd
+10774,KUMSP} Greenko 10,Solar PV,50.0,"MW, basis not stated",,,,,15.662,78.257,gppd
+10775,KUMSP} Greenko 2,Solar PV,50.0,"MW, basis not stated",,,,,15.662,78.257,gppd
+10776,KUMSP} Greenko 3,Solar PV,50.0,"MW, basis not stated",,,,,15.662,78.257,gppd
+10777,KUMSP} Greenko 4,Solar PV,50.0,"MW, basis not stated",,,,,15.662,78.257,gppd
+10778,KUMSP} Greenko 5,Solar PV,50.0,"MW, basis not stated",,,,,15.662,78.257,gppd
+10779,KUMSP} Greenko 6,Solar PV,50.0,"MW, basis not stated",,,,,15.662,78.257,gppd
+10780,KUMSP} Greenko 7,Solar PV,50.0,"MW, basis not stated",,,,,15.662,78.257,gppd
+10781,KUMSP} Greenko 8,Solar PV,50.0,"MW, basis not stated",,,,,15.662,78.257,gppd
+10782,KUMSP} Greenko 9,Solar PV,50.0,"MW, basis not stated",,,,,15.662,78.257,gppd
+10783,KUMSP} Softbank,Solar PV,350.0,"MW, basis not stated",,,,,15.662,78.257,gppd
+10784,Kachhaliya,Solar PV,40.0,"MW, basis not stated",,,,,23.884786,75.897277,"gppd, osm"
+10785,Kadala,Solar PV,40.0,"MW, basis not stated",,,,,20.76,85.295,gppd
+10786,Kadiri,Solar PV,5.0,"MW, basis not stated",,,,,14.164,78.144,gppd
+10787,Kadivella,Solar PV,30.0,"MW, basis not stated",,,,,15.666651,77.485063,"gppd, osm"
+10788,Kadodiya,Solar PV,10.0,"MW, basis not stated",,,,,23.511505,76.158841,"gppd, osm"
+10789,Kadodiya A,Solar PV,25.0,"MW, basis not stated",,,,,23.537574,76.12479,"gppd, osm"
+10790,Kadodiya HE,Solar PV,5.0,"MW, basis not stated",,,,,23.505735,76.153609,"gppd, osm"
+10791,Kajipuram,Solar PV,30.0,"MW, basis not stated",,,,,16.884608,77.587548,"gppd, osm"
+10792,Kakarani,Solar PV,115.0,"MW, basis not stated",,,,,17.278866,79.18902,"gppd, osm"
+10793,Kakkireni Adani,Solar PV,50.0,"MW, basis not stated",,,,,17.276094,79.204618,"gppd, osm"
+10794,Kalamarahalli,Solar PV,11.0,"MW, basis not stated",,,,,14.108858,76.757349,"gppd, osm"
+10795,Kalhe,Solar PV,5.0,"MW, basis not stated",,,,,18.882,73.1,gppd
+10796,Kalipi,Solar PV,40.0,"MW, basis not stated",,,,,13.981787,77.480006,"gppd, osm"
+10797,Kallurani Aadhavan,Solar PV,50.0,"MW, basis not stated",,,,,9.446108,78.150003,"gppd, osm"
+10798,Kallurani Phoebus,Solar PV,50.0,"MW, basis not stated",,,,,9.454635,78.151613,"gppd, osm"
+10799,Kallurani RT,Solar PV,15.0,"MW, basis not stated",,,,,9.469603,78.153097,"gppd, osm"
+10800,Kalwakurthy Haldiram,Solar PV,10.0,"MW, basis not stated",,,,,16.695978,78.489277,"gppd, osm"
+10801,Kalwakurthy Rays,Solar PV,10.0,"MW, basis not stated",,,,,16.712,78.474,gppd
+10802,Kamalapuram,Solar PV,10.0,"MW, basis not stated",,,,,9.119221,78.103432,"gppd, osm"
+10803,Kamalpur SUTIP,Solar PV,24.1,"MW, basis not stated",,,,,23.049,71.869,gppd
+10804,Kamalpur UPPL,Solar PV,23.0,"MW, basis not stated",,,,,23.049,71.862,gppd
+10805,Kamareddy Mytrah,Solar PV,50.0,"MW, basis not stated",,,,,18.361532,78.212179,"gppd, osm"
+10806,Kamareddy SP,Solar PV,34.0,"MW, basis not stated",,,,,18.381271,78.263694,"gppd, osm"
+10807,Kamareddy Sky,Solar PV,50.0,"MW, basis not stated",,,,,18.388491,78.225644,"gppd, osm"
+10808,Kambadur,Solar PV,11.0,"MW, basis not stated",,,,,14.392134,77.203069,"gppd, osm"
+10809,Kambalahalli A,Solar PV,30.0,"MW, basis not stated",,,,,14.203899,77.380245,"gppd, osm"
+10810,Kambalahalli B,Solar PV,30.0,"MW, basis not stated",,,,,14.19396,77.347461,"gppd, osm"
+10811,Solarpark Kamuthi,Solar PV,648.0,"MW, basis not stated",,,Adani Power Limited,Adani,9.331638,78.393673,"gppd, osm"
+10812,Kanajanahalli,Solar PV,20.0,"MW, basis not stated",,,,,14.126276,76.811152,"gppd, osm"
+10813,Kanakagiri,Solar PV,20.0,"MW, basis not stated",,,,,15.571241,76.463932,"gppd, osm"
+10814,Kanakagiri,Solar PV,15.0,"MW, basis not stated",,,,,15.552015,76.431273,"gppd, osm"
+10815,Kandagatla Keerthi,Solar PV,8.0,"MW, basis not stated",,,,,17.270498,79.5965,"gppd, osm"
+10816,Bheeti Wala,Solar PV,10.0,"MW, basis not stated",,,,,29.958129,74.507062,"gppd, osm"
+10817,Kanheri Bhatyari,Solar PV,20.0,"MW, basis not stated",,,,,22.335042,74.707037,"gppd, osm"
+10818,Kanksha,Solar PV,5.0,"MW, basis not stated",,,,,23.475,87.475,gppd
+10819,Kapeli,Solar PV,10.0,"MW, basis not stated",,,,,23.457561,76.117639,"gppd, osm"
+10820,Karahra Kalan,Solar PV,10.0,"MW, basis not stated",,,,,25.320096,79.811785,"gppd, osm"
+10821,Karajgi,Solar PV,5.0,"MW, basis not stated",,,,,17.446869,76.059334,"gppd, osm"
+10822,Mouje Karmariya,Solar PV,20.0,"MW, basis not stated",,,SunBorne Energy Gujarat One Pvt,Solar Semiconductor Power Company,23.349261,70.387836,"gppd, osm"
+10823,Ghanapur,Solar PV,15.0,"MW, basis not stated",,,,,16.860822,78.092388,"gppd, osm"
+10824,Karur,Solar PV,10.0,"MW, basis not stated",,,,,10.81553,78.186499,"gppd, osm"
+10825,"Kasaragod Solar Park, Karacode",Solar PV,50.0,"MW, basis not stated",,,,KSEB,12.340206,75.150266,"gppd, osm"
+10826,Kathauti 1 Solar Power Plant,Solar PV,5.0,"MW, basis not stated",,,Azure Power (Rajasthan) Private Limited,,27.224576,74.251871,"gppd, osm"
+10827,Kathauti 2 Solar Power Plant,Solar PV,60.0,"MW, basis not stated",,,Azure Power (Rajasthan) Private Limited,,27.21037,74.253224,"gppd, osm"
+10828,Kathauti Azure 20,Solar PV,20.0,"MW, basis not stated",,,,,27.204,74.254,gppd
+10829,Katol,Solar PV,2.0,"MW, basis not stated",,,Citra Real Estate Limited,,21.310698,78.60769,"gppd, osm"
+10830,Katol - Sepset Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,Sepset Construction Limited,,21.3174,78.6001,gppd
+10831,Katol,Solar PV,4.0,"MW, basis not stated",,,,,21.29424,78.610607,"gppd, osm"
+10833,Kauriwara,Solar PV,24.0,"MW, basis not stated",,,,,29.675,75.3,gppd
+10834,Kavithal,Solar PV,28.8,"MW, basis not stated",,,,,16.12,76.75,gppd
+10835,Kayanathar,Solar PV,49.0,"MW, basis not stated",,,,,8.912019,77.744713,"gppd, osm"
+10836,Kesinga,Solar PV,10.0,"MW, basis not stated",,,,,20.113911,83.223528,"gppd, osm"
+10837,Kewal,Solar PV,20.0,"MW, basis not stated",,,,,29.895,75.075,gppd
+10838,Azure,Solar PV,10.0,"MW, basis not stated",,,Gujarat Urja Vikas Nigam Limited,,23.442467,73.200339,"gppd, osm"
+10839,Khaira Khurd,Solar PV,25.0,"MW, basis not stated",,,,,29.658685,75.263933,"gppd, osm"
+10840,Khandala Solar Power Plant,Solar PV,5.2,"MW, basis not stated",,,Firestone Trading Private Limited,,18.605079,75.038158,"gppd, osm"
+10841,Khariya Mishar,Solar PV,80.0,"MW, basis not stated",,,,,24.865,78.665,gppd
+10842,Khera,Solar PV,5.0,"MW, basis not stated",,,,,30.81,76.88,gppd
+10843,Khetusar,Solar PV,30.0,"MW, basis not stated",,,Northern Solaire Prakash Private Limited,,27.323082,71.992996,"gppd, osm"
+10845,Khialli Chahlian Wali,Solar PV,15.0,"MW, basis not stated",,,,,30.026,75.411,gppd
+10846,Khilchipur,Solar PV,25.0,"MW, basis not stated",,,ACME Solar Energy,,24.068359,76.588186,"gppd, osm"
+10847,"Solar Park, Kheenvsar/Nagaur",Solar PV,5.0,"MW, basis not stated",,,,,26.970908,73.392436,"gppd, osm"
+10848,Unity Power,Solar PV,5.0,"MW, basis not stated",,,Unity Power Limited,,23.359326,70.055409,"gppd, osm"
+10849,Khisara,Solar PV,15.0,"MW, basis not stated",,,Welspun Urja India Limited,,23.363436,70.05325,"gppd, osm"
+10850,Khirwa Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Conflux Infratech Private Limited,,27.301,72.3236,gppd
+10851,Khurpia,Solar PV,12.5,"MW, basis not stated",,,,,28.96,79.525,gppd
+10852,Killanur A,Solar PV,4.5,"MW, basis not stated",,,,,10.569765,78.876564,"gppd, osm"
+10853,Killanwali,Solar PV,24.0,"MW, basis not stated",,,,,29.949157,74.675556,"gppd, osm"
+10854,Kisnayat Budhan GT,Solar PV,5.0,"MW, basis not stated",,,,,27.901,72.936,gppd
+10855,Kisnayat Budhan NVR,Solar PV,10.0,"MW, basis not stated",,,,,27.905,72.94,gppd
+10856,Kodaiyur,Solar PV,5.0,"MW, basis not stated",,,,,10.856607,77.977104,"gppd, osm"
+10857,Yenkepalle,Solar PV,15.0,"MW, basis not stated",,,,,17.155386,77.629074,"gppd, osm"
+10858,Kodur,Solar PV,50.0,"MW, basis not stated",,,,,12.98,77.97,gppd
+10859,Kolanpaka,Solar PV,6.0,"MW, basis not stated",,,,,17.669077,79.030508,"gppd, osm"
+10860,Kolihala,Solar PV,5.0,"MW, basis not stated",,,,,15.574856,76.20641,"gppd, osm"
+10861,Project Koppal,Solar PV,5.5,"MW, basis not stated",,,,Rays Power Infra,15.586229,76.190411,"gppd, osm"
+10862,Komal West Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Tata Power Solar Systems Limited (TPREL),,11.0118,79.5898,gppd
+10863,Kombhalne,Solar PV,30.0,"MW, basis not stated",,,,,19.612892,73.925999,"gppd, osm"
+10864,Kombukaranatham,Solar PV,5.0,"MW, basis not stated",,,,,8.767401,77.956493,"gppd, osm"
+10865,Koratagere,Solar PV,20.0,"MW, basis not stated",,,,,13.555569,77.359837,"gppd, osm"
+10866,Kotagulla,Solar PV,5.0,"MW, basis not stated",,,,,14.165,78.143,gppd
+10867,Kothapalli Solar Park,Solar PV,100.0,"MW, basis not stated",,,,,14.525,77.59,gppd
+10868,Kotra,Solar PV,20.0,"MW, basis not stated",,,,,28.022,73.069,gppd
+10869,Kottathur,Solar PV,10.0,"MW, basis not stated",,,,,11.121742,78.68945,"gppd, osm"
+10870,Kovilpatti,Solar PV,15.6,"MW, basis not stated",,,,,9.155,77.82,gppd
+10871,Kudri Kotgi,Solar PV,10.0,"MW, basis not stated",,,,,15.574914,76.017603,"gppd, osm"
+10872,Project Jalaun,Solar PV,55.0,"MW, basis not stated",,2015.0,,Rays Power Infra,26.097376,79.604923,"gppd, osm"
+10873,Kunigal A,Solar PV,5.5,"MW, basis not stated",,,,,13.040287,76.922853,"gppd, osm"
+10874,Kunigal B,Solar PV,6.0,"MW, basis not stated",,,,,12.863975,77.112505,"gppd, osm"
+10875,Kuravapalli,Solar PV,10.0,"MW, basis not stated",,,,,14.102025,78.733776,"gppd, osm"
+10876,Kurdi Hero,Solar PV,50.0,"MW, basis not stated",,,,,16.134379,77.128277,"gppd, osm"
+10877,Kurmapally Gk,Solar PV,48.0,"MW, basis not stated",,,,,16.772345,78.868285,"gppd, osm"
+10878,Kurmapally Mytrah,Solar PV,50.0,"MW, basis not stated",,,,,16.801864,78.886482,"gppd, osm"
+10879,Kurmapally Sky,Solar PV,50.0,"MW, basis not stated",,,,,16.837142,78.955911,"gppd, osm"
+10880,Ladpura,Solar PV,50.0,"MW, basis not stated",,,,,26.055461,77.33053,"gppd, osm"
+10881,Lakhewali,Solar PV,2.1,"MW, basis not stated",,,Atma Powers Private Limited,,30.436857,74.331636,"gppd, osm"
+10882,Lakhmirwala,Solar PV,21.0,"MW, basis not stated",,,Essel Clean Energy Limited,,29.850631,75.401562,"gppd, osm"
+10883,Lallian Kalan,Solar PV,1.0,"MW, basis not stated",,,IK Energy Private Limited,,31.249675,75.482504,"gppd, osm"
+10884,Lalpur,Solar PV,4.1,"MW, basis not stated",,,,,31.32,75.92,gppd
+10885,Lathi,Solar PV,1.0,"MW, basis not stated",,,Lanco Solar Power Limited,,27.032251,71.53224,"gppd, osm"
+10886,Latur,Solar PV,10.0,"MW, basis not stated",,,,,18.385,76.495,gppd
+10887,Lingadalli,Solar PV,40.0,"MW, basis not stated",,,,,17.509389,76.99322,"gppd, osm"
+10888,Lingampalle,Solar PV,10.0,"MW, basis not stated",,,,,17.949496,77.82827,"gppd, osm"
+10889,Lingampet Acme,Solar PV,15.0,"MW, basis not stated",,,,,18.280622,78.105692,"gppd, osm"
+10890,Lingapuram Suzlon,Solar PV,15.0,"MW, basis not stated",,,,,18.315502,78.204239,"gppd, osm"
+10891,Lomada,Solar PV,30.0,"MW, basis not stated",,,,,14.588175,78.21462,"gppd, osm"
+10892,Lumbaniya,Solar PV,13.0,"MW, basis not stated",,,,,27.466879,72.282983,"gppd, osm"
+10893,Rajkot Solar,Solar PV,43.0,"MW, basis not stated",,,,,23.849798,75.8017,"gppd, osm"
+10894,Madaram ISCPL,Solar PV,5.0,"MW, basis not stated",,,,,19.146631,79.425295,"gppd, osm"
+10895,Madhugiri,Solar PV,20.0,"MW, basis not stated",,,,,13.68,77.195,gppd
+10896,Magadi,Solar PV,20.0,"MW, basis not stated",,,,,12.870868,77.294967,"gppd, osm"
+10897,Magania,Solar PV,50.0,"MW, basis not stated",,,,,29.819,75.574,gppd
+10898,Mahoba Acme,Solar PV,20.0,"MW, basis not stated",,,,,25.32,79.58,gppd
+10899,Mahoba Adani,Solar PV,50.0,"MW, basis not stated",,,,,25.305,79.81,gppd
+10900,Mahrauni Khurd,Solar PV,10.0,"MW, basis not stated",,,,,24.792389,78.409416,"gppd, osm"
+10901,Makhtal,Solar PV,10.0,"MW, basis not stated",,,,,16.465965,77.499509,"gppd, osm"
+10902,Manamunda,Solar PV,20.0,"MW, basis not stated",,,,,20.784396,83.891056,"gppd, osm"
+10903,Manapur,Solar PV,50.0,"MW, basis not stated",,,,,20.3,75.79,gppd
+10904,Manarchak,Solar PV,5.0,"MW, basis not stated",,,,,23.465,91.275,gppd
+10905,Manchini ACME,Solar PV,50.0,"MW, basis not stated",,,,,18.691131,79.629292,"gppd, osm"
+10906,Manchitiya Jakson,Solar PV,24.0,"MW, basis not stated",,,,,27.479568,72.311881,"gppd, osm"
+10907,Manchitiya Symphony,Solar PV,10.0,"MW, basis not stated",,,,,27.451093,72.340023,"gppd, osm"
+10908,Mandamarri Renew,Solar PV,48.0,"MW, basis not stated",,,,,18.985311,79.445178,"gppd, osm"
+10909,Mandrup - Giriraj Solar Power Plant,Solar PV,6.6,"MW, basis not stated",,,Giriraj Enterprises,,17.4999,75.781,gppd
+10910,Mandrup,Solar PV,40.0,"MW, basis not stated",,,,,17.499248,75.777044,"gppd, osm"
+10911,Mandrup III,Solar PV,4.0,"MW, basis not stated",,,,,17.5008,75.7876,gppd
+10912,NTPC Mandsaur,Solar PV,50.0,"MW, basis not stated",,,,NTPC Limited,24.087779,75.795482,"gppd, osm"
+10913,Mandsaur 2,Solar PV,50.0,"MW, basis not stated",,,,,24.085,75.795,gppd
+10914,Mandsaur 3,Solar PV,50.0,"MW, basis not stated",,,,,24.085,75.795,gppd
+10915,Mandsaur 4,Solar PV,50.0,"MW, basis not stated",,,,,24.085,75.795,gppd
+10916,Mandsaur 5,Solar PV,50.0,"MW, basis not stated",,,,,24.085,75.795,gppd
+10917,Mangalore Port,Solar PV,4.0,"MW, basis not stated",,,,,12.943949,74.824087,"gppd, osm"
+10918,Mangalwedha,Solar PV,20.0,"MW, basis not stated",,,,,17.537755,75.431853,"gppd, osm"
+10919,Manglore,Solar PV,20.0,"MW, basis not stated",,,,,29.738,77.93,gppd
+10920,Mankhera,Solar PV,25.0,"MW, basis not stated",,,,,29.590252,75.241267,"gppd, osm"
+10921,Manuguru,Solar PV,12.0,"MW, basis not stated",,,,,17.882244,80.860177,"gppd, osm"
+10922,Mahabubnagar Solar Park,Solar PV,20.0,"MW, basis not stated",,,,,16.627497,77.664985,"gppd, osm"
+10923,Mauja,Solar PV,8.0,"MW, basis not stated",,,,,25.317012,79.813416,"gppd, osm"
+10924,Mayakonda,Solar PV,20.0,"MW, basis not stated",,,,,14.275,76.07,gppd
+10925,Project Medak,Solar PV,22.02,"MW, basis not stated",,,,Rays Power Infra,18.143897,78.650764,"gppd, osm"
+10926,Medak Rays,Solar PV,5.0,"MW, basis not stated",,,,,18.055465,78.407404,"gppd, osm"
+10927,Mejia,Solar PV,10.0,"MW, basis not stated",,,,,23.535,87.065,gppd
+10928,Melamudimannar,Solar PV,18.0,"MW, basis not stated",,,,,9.415589,78.247486,"gppd, osm"
+10929,Meravadar GIS,Solar PV,10.0,"MW, basis not stated",,,,,21.736,70.116,gppd
+10930,Dhank,Solar PV,5.0,"MW, basis not stated",,,,,21.736318,70.116134,"gppd, osm"
+10931,Midjil,Solar PV,10.1,"MW, basis not stated",,,,,16.743182,78.35733,"gppd, osm"
+10932,Laxmi Palle,Solar PV,50.0,"MW, basis not stated",,,,,17.998623,78.046302,"gppd, osm"
+10933,Korampalle,Solar PV,100.0,"MW, basis not stated",,,,,17.95958,78.054166,"gppd, osm"
+10934,Minpur Sky,Solar PV,50.0,"MW, basis not stated",,,,,18.05,78.075,gppd
+10935,Mirpur Kalan - Alianz Eco Solar Power Plant,Solar PV,2.1,"MW, basis not stated",,,Alianz Eco Power Private Limited,,29.7303,75.3099,gppd
+10936,Mirpur Kalan - Nexgen Solux Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Nexgen Solux Private Limited,,29.7311,75.308,gppd
+10937,Mehrauni,Solar PV,75.0,"MW, basis not stated",,,,,25.060922,82.292375,"gppd, osm"
+10938,Mithapur Solar Power Plant,Solar PV,25.0,"MW, basis not stated",,,Tata Power Solar Systems Limited (TPREL),,22.408736,68.992485,"gppd, osm"
+10939,Mithi,Solar PV,6.0,"MW, basis not stated",,,,,28.696691,75.581925,"gppd, osm"
+10940,Mograle,Solar PV,50.0,"MW, basis not stated",,,,,17.871215,74.543691,"gppd, osm"
+10941,Mohari,Solar PV,10.0,"MW, basis not stated",,,,,18.670074,75.52205,"gppd, osm"
+10942,Molga,Solar PV,50.0,"MW, basis not stated",,,,,23.039,76.941,gppd
+10943,Monjanur,Solar PV,15.0,"MW, basis not stated",,,,,10.958988,77.773982,"gppd, osm"
+10944,Moolippatti,Solar PV,40.0,"MW, basis not stated",,,,,9.644179,77.85022,"gppd, osm"
+10945,Moovanur GRT 1,Solar PV,5.0,"MW, basis not stated",,,,,11.0027,78.6108,gppd
+10946,Moovanur GRT 2,Solar PV,5.0,"MW, basis not stated",,,,,11.0003,78.6101,gppd
+10947,Moovanur GRT 3,Solar PV,5.0,"MW, basis not stated",,,,,11.0005,78.6129,gppd
+10948,Adhoi (Pasakayara),Solar PV,30.0,"MW, basis not stated",,,,,23.378568,70.558093,"gppd, osm"
+10949,Muddebihal,Solar PV,20.0,"MW, basis not stated",,,,,16.255414,76.16076,"gppd, osm"
+10950,Mudhol-Chikoppa,Solar PV,30.0,"MW, basis not stated",,,,,15.651926,75.985247,"gppd, osm"
+10951,Mugalkhod,Solar PV,50.0,"MW, basis not stated",,,,,16.41,75.195,gppd
+10952,Muktainagar Edge,Solar PV,50.0,"MW, basis not stated",,,,,21.015,76.04,gppd
+10953,Muktainagar Essel,Solar PV,20.0,"MW, basis not stated",,,,,21.06,76.08,gppd
+10954,Muktainagar Sukhbir,Solar PV,20.0,"MW, basis not stated",,,,,21.04,76.025,gppd
+10955,Muktainagar Vijay,Solar PV,10.0,"MW, basis not stated",,,,,21.045,76.05,gppd
+10956,Mukundarayappuram,Solar PV,5.0,"MW, basis not stated",,,,,12.987921,79.294074,"gppd, osm"
+10957,Mulaj,Solar PV,20.0,"MW, basis not stated",,,,,17.849251,76.70865,"gppd, osm"
+10958,Mulbagal,Solar PV,20.0,"MW, basis not stated",,,,,13.165,78.365,gppd
+10959,Mulshi,Solar PV,3.0,"MW, basis not stated",,,Tata Power Solar Systems Limited (TPREL),,18.494237,73.509126,"gppd, osm"
+10960,Munanjipatti,Solar PV,7.7,"MW, basis not stated",,,,,8.533698,77.799009,"gppd, osm"
+10961,Mundra,Solar PV,9.3,"MW, basis not stated",,,,,22.89,69.695,gppd
+10962,Munipalli,Solar PV,5.0,"MW, basis not stated",,,,,17.689302,77.860644,"gppd, osm"
+10963,Mirpur Kalan,Solar PV,30.0,"MW, basis not stated",,,Solairedirect Projects India Private Limited,,29.731971,75.308356,"gppd, osm"
+10964,Muradwala Dal Singh,Solar PV,21.0,"MW, basis not stated",,,,,30.254466,74.252601,"gppd, osm"
+10965,Musri,Solar PV,20.0,"MW, basis not stated",,,,,11.08048,78.505527,"gppd, osm"
+10966,Muthuramalingapuram,Solar PV,8.0,"MW, basis not stated",,,,,9.438088,78.172086,"gppd, osm"
+10967,Muttam,Solar PV,4.0,"MW, basis not stated",,,,,10.824549,79.8144,"gppd, osm"
+10968,NLC Ramanathapuram,Solar PV,100.0,"MW, basis not stated",,,,,9.441539,78.575524,"gppd, osm"
+10969,NPKSP} Acme,Solar PV,150.0,"MW, basis not stated",,,,,14.025,78.415,gppd
+10970,NPKSP} Adani,Solar PV,50.0,"MW, basis not stated",,,,,14.011,78.439,gppd
+10971,NPKSP} Azure D,Solar PV,50.0,"MW, basis not stated",,,,,14.034,78.443,gppd
+10972,NPKSP} Azure O,Solar PV,200.0,"MW, basis not stated",,,,,14.024,78.446,gppd
+10973,NPKSP} FRV,Solar PV,100.0,"MW, basis not stated",,,,,14.02,78.415,gppd
+10974,NPKSP} Greenko,Solar PV,500.0,"MW, basis not stated",,2017.0,,,14.101,78.463,gppd
+10975,NPKSP} Tata I,Solar PV,100.0,"MW, basis not stated",,,,,14.026,78.434,gppd
+10976,NPKSP} Tata NSM-P2B3,Solar PV,100.0,"MW, basis not stated",,,,,14.041,78.43,gppd
+10977,Naga Samudra,Solar PV,7.0,"MW, basis not stated",,,,,14.821237,76.747304,"gppd, osm"
+10978,Naga Samudra extn,Solar PV,11.0,"MW, basis not stated",,,,,14.821,76.748,gppd
+10979,Nagarkurnool Keerthi,Solar PV,10.0,"MW, basis not stated",,,,,16.498939,78.35006,"gppd, osm"
+10980,Nagarkurnool Mytrah,Solar PV,15.0,"MW, basis not stated",,,,,16.499304,78.381576,"gppd, osm"
+10981,Nagla,Solar PV,3.0,"MW, basis not stated",,,,,29.85958,75.19219,"gppd, osm"
+10982,Nagwar,Solar PV,5.0,"MW, basis not stated",,,,,17.872677,77.730385,"gppd, osm"
+10983,Naini Solar Power Plant,Solar PV,5.8,"MW, basis not stated",,,EMC Limited,,25.372296,81.871964,"gppd, osm"
+10984,Nallur,Solar PV,40.0,"MW, basis not stated",,,,,12.84,76.375,gppd
+10985,Nandipet Acme,Solar PV,15.0,"MW, basis not stated",,,,,18.86337,78.181879,"gppd, osm"
+10986,Nandipet SD,Solar PV,20.0,"MW, basis not stated",,,,,18.894603,78.201381,"gppd, osm"
+10987,Nangla,Solar PV,15.0,"MW, basis not stated",,,,,29.859598,75.209961,"gppd, osm"
+10988,Naragund,Solar PV,20.0,"MW, basis not stated",,,,,15.787841,75.494341,"gppd, osm"
+10989,Narayangarh,Solar PV,24.0,"MW, basis not stated",,,,,24.255,75.025,gppd
+10990,Narayankhed,Solar PV,5.0,"MW, basis not stated",,,,,18.001997,77.733407,"gppd, osm"
+10991,Narikudi,Solar PV,60.0,"MW, basis not stated",,,,,9.570055,78.312652,"gppd, osm"
+10992,"Vadodara canal,Sama",Solar PV,10.0,"MW, basis not stated",,,,,22.350603,73.189832,"gppd, osm"
+10993,Nasirpur,Solar PV,50.0,"MW, basis not stated",,,,,26.075254,79.556332,"gppd, osm"
+10994,Nayka,Solar PV,11.0,"MW, basis not stated",,,,,23.650961,71.699105,"gppd, osm"
+10995,Nednoor Cybercity,Solar PV,5.0,"MW, basis not stated",,,,,17.05837,78.465877,"gppd, osm"
+10996,Neemrana,Solar PV,5.0,"MW, basis not stated",,,,,27.945,76.36,gppd
+10997,Neemuch,Solar PV,131.0,"MW, basis not stated",,,,,24.688,75.13,gppd
+10998,Neerdigunta A,Solar PV,7.6,"MW, basis not stated",,,,,17.838505,78.017333,"gppd, osm"
+10999,Nellorepalem,Solar PV,5.0,"MW, basis not stated",,,,,14.68,79.645,gppd
+11000,Neralakunte,Solar PV,10.0,"MW, basis not stated",,,,,13.992511,77.364505,"gppd, osm"
+11001,Neralakunte A,Solar PV,4.5,"MW, basis not stated",,,,,13.9922,77.3618,gppd
+11002,Neyveli,Solar PV,10.0,"MW, basis not stated",,,,,11.611,79.52,gppd
+11003,Neyveli Solar Project,Solar PV,130.0,"MW, basis not stated",,,,,11.604522,79.496526,"gppd, osm"
+11004,Neyveli NLC2,Solar PV,65.0,"MW, basis not stated",,,,,11.63,79.494,gppd
+11005,Nimbal Gulbarga A,Solar PV,5.0,"MW, basis not stated",,,,,17.092188,75.872446,"gppd, osm"
+11006,Nimbal Gulbarga B,Solar PV,5.0,"MW, basis not stated",,,,,17.083804,75.872974,"gppd, osm"
+11007,Nimbera,Solar PV,10.0,"MW, basis not stated",,,,,25.650468,74.869978,"gppd, osm"
+11008,Nirmal Acme,Solar PV,50.0,"MW, basis not stated",,,,,19.133974,78.244704,"gppd, osm"
+11009,Nirmal Mahindra,Solar PV,50.0,"MW, basis not stated",,,,,19.047408,78.288439,"gppd, osm"
+11010,Nokh - GGEL Solar Power Plant,Solar PV,50.0,"MW, basis not stated",,,Godawari Green Energy Limited (GGEL),,27.593498,72.218023,"gppd, osm"
+11011,Nokh - Precision Technik Solar Power Plant,Solar PV,5.0,"MW, basis not stated",,,Precision Technik Private Limited,,27.573521,72.206594,"gppd, osm"
+11012,Nokha Daiya Solar Power Plant,Solar PV,5.0,"MW, basis not stated",,,Alex Spectrum Radiations Private Limited,,28.125261,72.976324,"gppd, osm"
+11013,Nokha-Daiya Trimex,Solar PV,9.0,"MW, basis not stated",,,,,28.137172,72.966718,"gppd, osm"
+11014,BEL Solar Power plant,Solar PV,16.25,"MW, basis not stated",,,,,17.514102,78.140746,"gppd, osm"
+11015,Orai,Solar PV,15.0,"MW, basis not stated",,,,,26.005,79.515,gppd
+11016,PaSP} AR,Solar PV,50.0,"MW, basis not stated",,,,,14.256,77.414,gppd
+11017,PaSP} Acme O1,Solar PV,50.0,"MW, basis not stated",,,,,14.266,77.477,gppd
+11018,PaSP} Acme O2,Solar PV,50.0,"MW, basis not stated",,,,,14.266,77.469,gppd
+11019,PaSP} Adani D1,Solar PV,50.0,"MW, basis not stated",,,,,14.259,77.485,gppd
+11020,PaSP} Adani O1,Solar PV,50.0,"MW, basis not stated",,,,,14.238,77.483,gppd
+11021,PaSP} Adani O2,Solar PV,50.0,"MW, basis not stated",,,,,14.252,77.486,gppd
+11022,PaSP} Fortum O1,Solar PV,50.0,"MW, basis not stated",,,,,14.243,77.467,gppd
+11023,PaSP} Fortum O2,Solar PV,50.0,"MW, basis not stated",,,,,14.237,77.467,gppd
+11024,PaSP} Rattan,Solar PV,50.0,"MW, basis not stated",,,,,14.231,77.461,gppd
+11025,PaSP} Renew 1,Solar PV,50.0,"MW, basis not stated",,,,,14.251,77.457,gppd
+11026,PaSP} Renew 2,Solar PV,300.0,"MW, basis not stated",,,,,14.284,77.4,gppd
+11027,PaSP} Tata D1,Solar PV,50.0,"MW, basis not stated",,,,,14.252,77.475,gppd
+11028,PaSP} Tata O1,Solar PV,50.0,"MW, basis not stated",,,,,14.237,77.45,gppd
+11029,PaSP} Tata O2,Solar PV,50.0,"MW, basis not stated",,,,,14.246,77.453,gppd
+11030,Pachama,Solar PV,10.0,"MW, basis not stated",,,,,23.828291,77.897256,"gppd, osm"
+11031,Padliya,Solar PV,25.0,"MW, basis not stated",,,,,24.787513,75.087858,"gppd, osm"
+11032,Paithan,Solar PV,30.0,"MW, basis not stated",,,,,19.49,75.415,gppd
+11033,Palaswade,Solar PV,25.0,"MW, basis not stated",,,,,17.56,74.835,gppd
+11034,Palaswade 2,Solar PV,30.0,"MW, basis not stated",,,,,17.561,74.827,gppd
+11035,Palavalli,Solar PV,50.0,"MW, basis not stated",,,,,14.140091,77.315437,"gppd, osm"
+11036,Palimarwar,Solar PV,10.0,"MW, basis not stated",,,,,25.735,73.59,gppd
+11037,Palvai-Sheripally,Solar PV,10.0,"MW, basis not stated",,,,,17.965,78.55,gppd
+11038,Pambur GRT 1,Solar PV,5.0,"MW, basis not stated",,,,,9.4511,78.5748,gppd
+11039,Pambur GRT 2,Solar PV,5.0,"MW, basis not stated",,,,,9.4533,78.5758,gppd
+11040,Panandhro,Solar PV,5.0,"MW, basis not stated",,,Gujarat Mineral Development Corporation Limited (GMDC),,23.678897,68.765493,"gppd, osm"
+11041,Panipat,Solar PV,10.0,"MW, basis not stated",,,,,29.387536,76.861628,"gppd, osm"
+11042,Panwari,Solar PV,5.5,"MW, basis not stated",,,,,25.459144,79.464642,"gppd, osm"
+11043,Panyala,Solar PV,5.0,"MW, basis not stated",,,,,17.74178,78.142502,"gppd, osm"
+11044,Parashuramadevara Kote,Solar PV,30.0,"MW, basis not stated",,,,,14.04137,76.905767,"gppd, osm"
+11045,Mallemoniguda,Solar PV,10.0,"MW, basis not stated",,,,,17.214423,77.891693,"gppd, osm"
+11046,Barkathpally,Solar PV,5.0,"MW, basis not stated",,,,,17.231691,77.864713,"gppd, osm"
+11047,Parigi SSJ,Solar PV,5.0,"MW, basis not stated",,,,,17.167487,77.915271,"gppd, osm"
+11048,Parli,Solar PV,50.0,"MW, basis not stated",,,,,18.875,76.515,gppd
+11049,Pathrala,Solar PV,4.0,"MW, basis not stated",,,,,29.986941,74.753053,"gppd, osm"
+11050,Patni,Solar PV,10.0,"MW, basis not stated",,,,,22.125,87.34,gppd
+11051,Patodi,Solar PV,1.0,"MW, basis not stated",,,Vivek Pharmachem (India) Limited,,26.074916,72.267649,"gppd, osm"
+11052,Peddaumenthal,Solar PV,5.0,"MW, basis not stated",,,,,17.227618,77.977095,"gppd, osm"
+11053,Peravali,Solar PV,4.4,"MW, basis not stated",,,,,16.738475,81.763609,"gppd, osm"
+11054,Kalkere,Solar PV,20.0,"MW, basis not stated",,,,,12.39158,76.17631,"gppd, osm"
+11055,Phagi,Solar PV,1.0,"MW, basis not stated",,,Rajasthan Renewable Energy Corporation Limited (RREC),,26.564438,75.562641,"gppd, osm"
+11056,Phalodi LNB,Solar PV,22.6,"MW, basis not stated",,,,,27.11,72.34,gppd
+11057,Pokharapur,Solar PV,11.0,"MW, basis not stated",,,,,17.82,75.58,gppd
+11058,Dhirubhai Ambani Solar Park,Solar PV,40.0,"MW, basis not stated",,,Reliance Power Limited,,26.803502,72.008091,"gppd, osm"
+11059,Pokhran Seamless,Solar PV,5.0,"MW, basis not stated",,,,,26.871616,71.908195,"gppd, osm"
+11060,Pokhran THE Solar Power Plant,Solar PV,100.0,"MW, basis not stated",,,Reliance Power Limited,,26.7874,72.0099,gppd
+11061,Ponnusangampatti,Solar PV,50.0,"MW, basis not stated",,,,,11.066407,78.492985,"gppd, osm"
+11062,Pratapgarh,Solar PV,9.0,"MW, basis not stated",,,Integrated Coal Mining (ICML),Integrated Coal Mining,23.368584,70.743939,"gppd, osm"
+11063,Precious Solar Power Plant,Solar PV,15.2,"MW, basis not stated",,,Precious Energy Services Pvt Ltd,Precious (Moser Baer),23.913352,71.941513,"gppd, osm"
+11064,Puchakayala,Solar PV,20.0,"MW, basis not stated",,,,,15.362391,77.491333,"gppd, osm"
+11065,Pudukottai Aeon,Solar PV,15.0,"MW, basis not stated",,,,,10.563707,77.924424,"gppd, osm"
+11066,Pulivendula,Solar PV,5.0,"MW, basis not stated",,,,,14.463081,78.238546,"gppd, osm"
+11067,Punganur,Solar PV,50.0,"MW, basis not stated",,,,,13.323371,78.673209,"gppd, osm"
+11068,Sikh Wala,Solar PV,19.0,"MW, basis not stated",,,Azure Urja Private Limited,,30.02093,74.546281,"gppd, osm"
+11069,Pura Lakchhan,Solar PV,40.0,"MW, basis not stated",,,,,25.000195,82.176948,"gppd, osm"
+11070,Puraini,Solar PV,40.0,"MW, basis not stated",,,,,25.75,79.78,gppd
+11071,Putluru,Solar PV,10.0,"MW, basis not stated",,,,,13.906,78.179,gppd
+11072,RUMS} Acme,Solar PV,250.0,"MW, basis not stated",,,,,24.471,81.549,gppd
+11073,RUMS} Mahindra,Solar PV,250.0,"MW, basis not stated",,,,,24.484,81.595,gppd
+11074,RUMS} Sprng,Solar PV,250.0,"MW, basis not stated",,,,,24.469,81.581,gppd
+11075,Radhanpur,Solar PV,5.0,"MW, basis not stated",,,,,23.8,71.605,gppd
+11076,Raghawa GAIL,Solar PV,5.0,"MW, basis not stated",,,,,27.384073,70.563184,"gppd, osm"
+11077,Raghawa IOC,Solar PV,5.0,"MW, basis not stated",,,,,27.38501,70.569037,"gppd, osm"
+11078,Raghawa IOC II,Solar PV,9.0,"MW, basis not stated",,,,,27.385,70.569,gppd
+11079,Raibagh,Solar PV,15.0,"MW, basis not stated",,,,,16.373453,74.773707,"gppd, osm"
+11080,Rajapet Cybercity,Solar PV,5.0,"MW, basis not stated",,,,,17.699194,78.94571,"gppd, osm"
+11081,Rajgarh,Solar PV,50.0,"MW, basis not stated",,,National Thermal Power Corporation (NTPC),,23.969666,76.727344,"gppd, osm"
+11082,Rajgarh - Ujaas Solar Power Plant,Solar PV,16.5,"MW, basis not stated",,,Ujaas Energy Limited,,23.9796,76.7329,gppd
+11083,Rajpur,Solar PV,100.0,"MW, basis not stated",,,,,21.43,81.305,gppd
+11084,Raksa Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,Astonfield Management Limited,,25.410461,78.480026,"gppd, osm"
+11085,Ram Tirath Jaga Solar Power Plant,Solar PV,10.0,"MW, basis not stated",,,Welspun Solar Punjab Private Limited,,29.96422,75.153657,"gppd, osm"
+11086,Aditya Birla,Solar PV,20.0,"MW, basis not stated",,,,,16.017812,75.125752,"gppd, osm"
+11087,Ramagundam Solar Power Plant,Solar PV,10.0,"MW, basis not stated",,,Government of India,,18.764174,79.486419,"gppd, osm"
+11088,Ramannapet,Solar PV,15.0,"MW, basis not stated",,,,,17.285847,79.147015,"gppd, osm"
+11089,Ramayampet SD,Solar PV,10.0,"MW, basis not stated",,,,,18.124971,78.488246,"gppd, osm"
+11090,Ramnad Welspun,Solar PV,30.0,"MW, basis not stated",,,,,9.221693,78.34828,"gppd, osm"
+11091,Rangareddy Mytrah,Solar PV,7.0,"MW, basis not stated",,,,,17.349322,78.178137,"gppd, osm"
+11092,Ranna-Belagali,Solar PV,40.0,"MW, basis not stated",,,,,16.4,75.17,gppd
+11093,Rapar Khokhara,Solar PV,5.0,"MW, basis not stated",,,Taxus Infrastructure and Power Projects Pvt Ltd,Taxus Group,23.258611,70.008169,"gppd, osm"
+11094,Rasulpur,Solar PV,1.0,"MW, basis not stated",,,Ganges Enterprises Private Limited,,27.936524,75.678658,"gppd, osm"
+11095,Ravra - IOC Solar Power Plant,Solar PV,5.0,"MW, basis not stated",,,Indian Oil Corporation (IOC),,27.410689,72.216473,"gppd, osm"
+11096,Ravra - NWEPL Solar Power Plant,Solar PV,5.0,"MW, basis not stated",,,Northwest Energy Private Limited (NWEPL),,27.41203,72.212304,"gppd, osm"
+11097,Ravra - SEI Solar Power Plant,Solar PV,5.0,"MW, basis not stated",,,SEI Solar Energy Private Limited,,27.409598,72.219773,"gppd, osm"
+11098,Ravra - Welspun Solar Power Plant,Solar PV,50.0,"MW, basis not stated",,,Welspun Solar AP Private Limited,,27.415467,72.158497,"gppd, osm"
+11099,Rawra 10,Solar PV,10.0,"MW, basis not stated",,,,,27.380421,72.13797,"gppd, osm"
+11100,Rawra 20,Solar PV,20.0,"MW, basis not stated",,,,,27.374361,72.142993,"gppd, osm"
+11101,Rawra A,Solar PV,10.0,"MW, basis not stated",,,,,27.396,72.231,gppd
+11102,Rawra B,Solar PV,25.0,"MW, basis not stated",,,,,27.383472,72.241538,"gppd, osm"
+11103,Rawra Tracker,Solar PV,5.0,"MW, basis not stated",,,,,27.395816,72.153931,"gppd, osm"
+11104,Rawra Viraj Solar Field,Solar PV,5.0,"MW, basis not stated",,,,,27.403733,72.162275,"gppd, osm"
+11105,Rays Lohia,Solar PV,5.5,"MW, basis not stated",,,,,27.898,72.951,gppd
+11106,Rays Saboo,Solar PV,5.0,"MW, basis not stated",,,,,27.898,72.951,gppd
+11107,Regunathamadai,Solar PV,5.0,"MW, basis not stated",,,,,9.505945,78.248721,"gppd, osm"
+11108,Renjal,Solar PV,15.0,"MW, basis not stated",,,,,18.790001,77.916836,"gppd, osm"
+11109,Richa,Solar PV,10.0,"MW, basis not stated",,,,,23.725,75.535,gppd
+11110,Rohukurupalli,Solar PV,20.0,"MW, basis not stated",,,,,14.111537,78.786818,"gppd, osm"
+11111,Rojhani- Agar Malwa,Solar PV,30.5,"MW, basis not stated",,,Ujaas Energy Limited,,23.70261,75.92385,"gppd, osm"
+11112,Antharam,Solar PV,50.0,"MW, basis not stated",,,,,17.70007,77.800246,"gppd, osm"
+11113,Sadashivpet ES,Solar PV,50.0,"MW, basis not stated",,,,,17.583521,77.885637,"gppd, osm"
+11114,Pedda Gopalaram,Solar PV,20.0,"MW, basis not stated",,,,,17.662412,77.864831,"gppd, osm"
+11115,Saidapur,Solar PV,24.0,"MW, basis not stated",,,,,17.543064,77.965788,"gppd, osm"
+11116,Sadeipali - ASPL Solar Power Plant,Solar PV,5.0,"MW, basis not stated",,,Aftaab Solar Private Limited (ASPL),,20.730868,83.453777,"gppd, osm"
+11117,Sadeipali - REHPL Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Raajratna Energy Holdings Private Limited (REHPL),,20.732738,83.463687,"gppd, osm"
+11118,Sadipali IBC,Solar PV,20.0,"MW, basis not stated",,,,,20.75,83.48,gppd
+11119,Sadlapur,Solar PV,50.0,"MW, basis not stated",,,,,17.795131,77.017365,"gppd, osm"
+11120,Sakri 1A Solar,Solar PV,100.0,"MW, basis not stated",,,Maharashtra State Power Generation Co Ltd (MAHAGENCO),,21.087723,74.354487,"gppd, osm"
+11122,Salakpur,Solar PV,11.0,"MW, basis not stated",,,,,17.902971,79.031524,"gppd, osm"
+11123,Salboni OCL,Solar PV,5.5,"MW, basis not stated",,,,,22.605,87.285,gppd
+11124,Salboni WBSEDCL,Solar PV,10.0,"MW, basis not stated",,,,,22.585,87.265,gppd
+11125,Salhebhantha,Solar PV,30.0,"MW, basis not stated",,,,,21.120081,82.483428,"gppd, osm"
+11126,Saltek-Bhamer,Solar PV,70.0,"MW, basis not stated",,,,,21.07,74.32,gppd
+11127,Samudram,Solar PV,39.0,"MW, basis not stated",,,,,11.665,77.89,gppd
+11128,Sangat Pura,Solar PV,10.0,"MW, basis not stated",,,Omega Solar Projects Private Limited,,29.960893,75.775867,"gppd, osm"
+11129,Santaldih,Solar PV,10.0,"MW, basis not stated",,,,,23.56,86.475,gppd
+11130,Santej,Solar PV,16.2,"MW, basis not stated",,,,,23.1394,72.4528,gppd
+11131,Santhpur PCIL,Solar PV,40.0,"MW, basis not stated",,,,,18.181911,77.416306,"gppd, osm"
+11132,Santhpur Sharda,Solar PV,6.0,"MW, basis not stated",,,,,18.14741,77.422694,"gppd, osm"
+11133,Sanwreej,Solar PV,20.0,"MW, basis not stated",,,,,26.98144,72.259041,"gppd, osm"
+11134,Sardargarh,Solar PV,100.0,"MW, basis not stated",,,,,30.214,74.750036,"gppd, osm"
+11135,Sarkari Tala,Solar PV,5.0,"MW, basis not stated",,,,,27.696847,70.943227,"gppd, osm"
+11136,Sattur,Solar PV,50.0,"MW, basis not stated",,,,,9.411531,78.004092,"gppd, osm"
+11137,Satyampet,Solar PV,10.0,"MW, basis not stated",,,,,16.520057,76.811031,"gppd, osm"
+11138,Savda,Solar PV,25.0,"MW, basis not stated",,,,,23.259332,71.780131,"gppd, osm"
+11139,Sayala,Solar PV,20.0,"MW, basis not stated",,,,,19.21,76.77,gppd
+11140,Seegipalle,Solar PV,50.0,"MW, basis not stated",,,,,13.935909,77.490615,"gppd, osm"
+11141,Shahpur KA,Solar PV,20.0,"MW, basis not stated",,,,,16.561975,77.069382,"gppd, osm"
+11142,Shakhapur,Solar PV,100.0,"MW, basis not stated",,,,,16.539425,77.934093,"gppd, osm"
+11143,Shankapur,Solar PV,5.0,"MW, basis not stated",,,,,18.062059,78.41739,"gppd, osm"
+11144,Sharah Bhiyanimani RP,Solar PV,5.0,"MW, basis not stated",,,,,28.0292,73.0562,gppd
+11145,Sharah Bhiyanimani RR,Solar PV,10.0,"MW, basis not stated",,,,,28.023,73.061,gppd
+11146,Sharah Bhiyanimani RSMM,Solar PV,5.0,"MW, basis not stated",,,,,28.029,73.0606,gppd
+11147,Sharah Kishnayat JMIP,Solar PV,5.0,"MW, basis not stated",,,,,27.966,72.995,gppd
+11148,Atas Sirdi Sarkhandi,Solar PV,6.0,"MW, basis not stated",,,,,23.304686,73.308986,"gppd, osm"
+11149,Sherghati,Solar PV,10.0,"MW, basis not stated",,,,,24.57363,84.851811,"gppd, osm"
+11150,Shezhilanallur,Solar PV,100.0,"MW, basis not stated",,,,,8.917354,77.714624,"gppd, osm"
+11151,Shiggaon,Solar PV,20.0,"MW, basis not stated",,,,,15.027726,75.194394,"gppd, osm"
+11152,Mono Steel Kesaria,Solar PV,10.0,"MW, basis not stated",,,Mono Steel (India) Ltd,,20.818512,71.005111,"gppd, osm"
+11153,Shinawad,Solar PV,5.0,"MW, basis not stated",,,,,23.497,73.4235,gppd
+11154,Shirahatti,Solar PV,20.0,"MW, basis not stated",,,,,15.225,75.565,gppd
+11155,Shirsoli Solar Power Plant,Solar PV,8.5,"MW, basis not stated",,,Jain Solar,,17.4999,75.781,gppd
+11156,Shirsuphal,Solar PV,52.0,"MW, basis not stated",,,,,18.315372,74.568513,"gppd, osm"
+11157,Shirur,Solar PV,20.0,"MW, basis not stated",,,,,18.685,77.305,gppd
+11158,Shivaji Nagar,Solar PV,5.0,"MW, basis not stated",,,,,20.93,74.745,gppd
+11159,Shimsha solar plant,Solar PV,5.0,"MW, basis not stated",,,Karnataka Power Corporation Limited,Karnataka Power Corporation Limited,12.303801,77.1612,"gppd, osm"
+11160,Shivlakha - Backbone Solar Power Plant,Solar PV,5.0,"MW, basis not stated",,,Backbone Enterprises Limited,,23.3585,70.6206,gppd
+11161,Shivlakha - CPEC Solar Power Plant,Solar PV,5.0,"MW, basis not stated",,,S J Green Park Energy Private Limited,,23.383,70.6146,gppd
+11162,Shivlakha - Konark Solar Power Plant,Solar PV,5.0,"MW, basis not stated",,,Konark Gujarat Private Limited,,23.3654,70.6268,gppd
+11163,Shivlakha Backbone II,Solar PV,10.0,"MW, basis not stated",,,,,23.356,70.618,gppd
+11164,Siddapur,Solar PV,40.0,"MW, basis not stated",,,,,16.991621,75.604439,"gppd, osm"
+11165,Siddipet Sky,Solar PV,50.0,"MW, basis not stated",,,,,18.22484,78.994419,"gppd, osm"
+11166,Sindagi,Solar PV,15.0,"MW, basis not stated",,,,,16.93,76.225,gppd
+11167,Sindhanur,Solar PV,30.0,"MW, basis not stated",,,,,15.775,76.845,gppd
+11168,Vindhyanagar,Solar PV,15.0,"MW, basis not stated",,,Government of India,,24.119232,82.64153,"gppd, osm"
+11169,Sircilla Acme,Solar PV,30.0,"MW, basis not stated",,,,,18.301171,78.889443,"gppd, osm"
+11170,Siruguppa,Solar PV,20.0,"MW, basis not stated",,,,,15.51,76.911,gppd
+11171,Sivaganga,Solar PV,5.0,"MW, basis not stated",,,Moser Baer Clean Energy Limited (MBCEL),,9.805015,78.448927,"gppd, osm"
+11172,Solitaire Solar Power Plant,Solar PV,10.0,"MW, basis not stated",,,Solitaire Energies Pvt Ltd,,23.912827,71.932879,"gppd, osm"
+11173,Somaram A,Solar PV,20.0,"MW, basis not stated",,,,,17.717759,78.994537,"gppd, osm"
+11174,Somaram B,Solar PV,20.0,"MW, basis not stated",,,,,17.72375,78.978208,"gppd, osm"
+11175,Somaram C,Solar PV,18.0,"MW, basis not stated",,,,,17.712928,79.018561,"gppd, osm"
+11176,Somaram F,Solar PV,20.0,"MW, basis not stated",,,,,18.255656,78.303557,"gppd, osm"
+11177,Srinivasapura,Solar PV,20.0,"MW, basis not stated",,,,,13.368542,78.365528,"gppd, osm"
+11178,Sujangadh,Solar PV,25.0,"MW, basis not stated",,,,,22.7257,71.4364,gppd
+11179,Supa,Solar PV,20.0,"MW, basis not stated",,,,,25.353029,79.770141,"gppd, osm"
+11180,Supe,Solar PV,2.0,"MW, basis not stated",,,Clover Solar Private Limited (CSPL),,18.31945,74.368377,"gppd, osm"
+11181,Surel Visual Solar,Solar PV,25.0,"MW, basis not stated",,,,Visual Percept Solar Projects,23.473937,71.582926,"gppd, osm"
+11182,Suriyakheda 1,Solar PV,20.0,"MW, basis not stated",,,,,24.048,75.347,gppd
+11183,Suriyakheda 2,Solar PV,20.0,"MW, basis not stated",,,,,24.04,75.346,gppd
+11184,Suryalabh,Solar PV,30.0,"MW, basis not stated",,,,,27.443432,72.479632,"gppd, osm"
+11185,Suntholi,Solar PV,25.0,"MW, basis not stated",,,,,24.721352,75.038496,"gppd, osm"
+11186,T.N.Pura,Solar PV,20.0,"MW, basis not stated",,,,,12.053733,76.960832,"gppd, osm"
+11187,Tadwai A,Solar PV,30.0,"MW, basis not stated",,,,,18.278248,78.263206,"gppd, osm"
+11188,Tadwai B,Solar PV,15.0,"MW, basis not stated",,,,,18.246616,78.262216,"gppd, osm"
+11189,Tadwai C,Solar PV,30.0,"MW, basis not stated",,,,,18.255783,78.293021,"gppd, osm"
+11190,Tahliwala Jattan,Solar PV,15.0,"MW, basis not stated",,,,,30.348163,74.190164,"gppd, osm"
+11191,Talaricheruvu,Solar PV,100.0,"MW, basis not stated",,,,,14.987,78.047,gppd
+11192,Talaricheruvu II,Solar PV,100.0,"MW, basis not stated",,,,,14.946,78.059,gppd
+11193,Solar plant NTPC kaniha,Solar PV,10.0,"MW, basis not stated",,,National Thermal Power Corporation (NTPC),,21.087433,85.096994,"gppd, osm"
+11194,Talmadia A,Solar PV,10.0,"MW, basis not stated",,,,,18.231947,78.342577,"gppd, osm"
+11195,Talmadia B,Solar PV,25.0,"MW, basis not stated",,,,,18.219716,78.324194,"gppd, osm"
+11196,Talmadia C,Solar PV,20.0,"MW, basis not stated",,,,,18.219312,78.303341,"gppd, osm"
+11197,Tandur First,Solar PV,50.0,"MW, basis not stated",,,,,17.34377,77.620412,"gppd, osm"
+11198,Tandur Mahindra,Solar PV,30.0,"MW, basis not stated",,,,,17.365164,77.536689,"gppd, osm"
+11199,Tapovan,Solar PV,14.0,"MW, basis not stated",,,,,24.461552,86.755106,"gppd, osm"
+11200,"25 MWP Solar Power Plant , Tarlupadu",Solar PV,21.0,"MW, basis not stated",,,,,15.643683,79.259872,"gppd, osm"
+11201,Tarnikal,Solar PV,11.0,"MW, basis not stated",,,,,16.621012,78.471936,"gppd, osm"
+11202,Tattapalle A,Solar PV,10.0,"MW, basis not stated",,,,,17.445258,77.628909,"gppd, osm"
+11203,Teesta Canal,Solar PV,10.0,"MW, basis not stated",,,,,26.469469,88.324174,"gppd, osm"
+11204,Tenga Bhaat Daar Gaon,Solar PV,5.0,"MW, basis not stated",,,,,21.493253,81.415183,"gppd, osm"
+11205,Teona Pujarian,Solar PV,30.0,"MW, basis not stated",,,,,29.904006,75.077801,"gppd, osm"
+11206,Teona Pujarian Solar Power Plant,Solar PV,22.0,"MW, basis not stated",,,Welspun Solar Punjab Private Limited,,27.418925,72.170713,"gppd, osm"
+11207,Teona Welspun 2,Solar PV,4.1,"MW, basis not stated",,,,,29.9083,75.0704,gppd
+11208,Ahalia Arkha Solar Power Private Limited,Solar PV,10.0,"MW, basis not stated",,,,,13.906437,78.181553,"gppd, osm"
+11209,That,Solar PV,35.0,"MW, basis not stated",,,,,26.835146,71.814181,"gppd, osm"
+11210,Thekkampatty,Solar PV,4.9,"MW, basis not stated",,,,,11.25,76.905,gppd
+11211,Theni-Dundugul,Solar PV,50.0,"MW, basis not stated",,,,,10.104226,77.696119,"gppd, osm"
+11212,Thimmajipet,Solar PV,8.0,"MW, basis not stated",,,,,16.686968,78.173727,"gppd, osm"
+11213,Devasamudra,Solar PV,10.0,"MW, basis not stated",,,,,14.867101,76.814724,"gppd, osm"
+11214,Thungathurthy,Solar PV,15.0,"MW, basis not stated",,,,,16.69,79.225,gppd
+11215,Thunkiballaram,Solar PV,15.0,"MW, basis not stated",,,,,17.750378,78.598365,"gppd, osm"
+11216,S.J. Green Surendranagar,Solar PV,5.0,"MW, basis not stated",,,,,22.707021,71.413112,"gppd, osm"
+11217,Waa Solar Surendranagar,Solar PV,10.0,"MW, basis not stated",,,,,22.708272,71.418265,"gppd, osm"
+11218,Tinwari - MB Solar Power Plant,Solar PV,5.0,"MW, basis not stated",,,Moser Baer Solar Limited (MBSL),,26.519176,72.852848,"gppd, osm"
+11219,Tinwari AES,Solar PV,5.0,"MW, basis not stated",,,,,26.525313,72.861532,"gppd, osm"
+11220,Tinwari Swiss,Solar PV,5.2,"MW, basis not stated",,,,,26.533888,72.856851,"gppd, osm"
+11221,Rudrapura,Solar PV,20.0,"MW, basis not stated",,,,,13.395342,76.406216,"gppd, osm"
+11222,Tiruchi,Solar PV,10.0,"MW, basis not stated",,,,,10.92,78.63,gppd
+11223,Tiruchuli,Solar PV,50.0,"MW, basis not stated",,,,,9.5222,78.227349,"gppd, osm"
+11224,Tirumala Tirupati Devasthanams,Solar PV,10.0,"MW, basis not stated",,,,,13.6344,79.3268,gppd
+11225,Tubagere A,Solar PV,8.5,"MW, basis not stated",,,,,13.374797,77.596322,"gppd, osm"
+11226,Tughlakpur,Solar PV,5.0,"MW, basis not stated",,,,,29.635,78.025,gppd
+11227,Turuvekere,Solar PV,20.0,"MW, basis not stated",,,,,13.269476,76.742031,"gppd, osm"
+11228,Ugaras,Solar PV,20.0,"MW, basis not stated",,,,,26.9718,72.126094,"gppd, osm"
+11229,Unchahar,Solar PV,10.0,"MW, basis not stated",,,,,25.888758,81.314288,"gppd, osm"
+11230,Uppara Hosahalli A,Solar PV,20.0,"MW, basis not stated",,,,,15.514802,76.914572,"gppd, osm"
+11231,Urse,Solar PV,5.5,"MW, basis not stated",,,,,18.712988,73.644302,"gppd, osm"
+11232,Usman Khera,Solar PV,25.0,"MW, basis not stated",,,,,30.036301,73.904927,"gppd, osm"
+11233,Vadekhan,Solar PV,5.0,"MW, basis not stated",,,,,21.8228,70.0684,gppd
+11234,Vajramatti Acme,Solar PV,80.0,"MW, basis not stated",,,,,16.24,75.305,gppd
+11235,Vajramatti Energon,Solar PV,100.0,"MW, basis not stated",,,,,16.32,75.415,gppd
+11236,Valathadippatti,Solar PV,10.0,"MW, basis not stated",,,,,10.578733,78.634837,"gppd, osm"
+11237,Varavoo Kaval Greenko,Solar PV,100.0,"MW, basis not stated",,,,,14.367,76.58,gppd
+11238,Varavoo Kaval Today,Solar PV,70.0,"MW, basis not stated",,,,,14.377,76.595,gppd
+11239,Palaswade,Solar PV,155.0,"MW, basis not stated",,,,,17.556076,74.825315,"gppd, osm"
+11240,Vastan Solar Power Plant,Solar PV,5.0,"MW, basis not stated",,,Gujarat Industries Power Company Limited (GIPCL),,21.423935,73.128146,"gppd, osm"
+11241,Vedachandur,Solar PV,9.0,"MW, basis not stated",,,,,10.537049,77.906823,"gppd, osm"
+11242,Vedasandur,Solar PV,5.0,"MW, basis not stated",,,,,10.524902,77.889561,"gppd, osm"
+11243,Veerapuram,Solar PV,5.0,"MW, basis not stated",,,,,14.761683,76.9514,"gppd, osm"
+11244,Veltoor Renew,Solar PV,100.0,"MW, basis not stated",,,,,16.526527,77.90236,"gppd, osm"
+11245,Veltoor SP,Solar PV,100.0,"MW, basis not stated",,,,,16.468262,77.909176,"gppd, osm"
+11246,Veltoor Suzlon,Solar PV,100.0,"MW, basis not stated",,,,,16.444532,77.867034,"gppd, osm"
+11247,Vemula,Solar PV,10.0,"MW, basis not stated",,,,,16.780285,78.335902,"gppd, osm"
+11248,Vemulapadu,Solar PV,70.0,"MW, basis not stated",,,,,15.232352,78.20159,"gppd, osm"
+11249,Venkatapur,Solar PV,5.0,"MW, basis not stated",,,,,17.441633,78.624022,"gppd, osm"
+11250,Vikarabad,Solar PV,23.0,"MW, basis not stated",,,,,17.34438,77.979348,"gppd, osm"
+11251,Virannapalle,Solar PV,50.0,"MW, basis not stated",,,,,15.023158,77.841766,"gppd, osm"
+11252,10MW Solar Power Plant,Solar PV,10.0,"MW, basis not stated",,,,,17.719511,83.255038,"gppd, osm"
+11253,Waddekothapally,Solar PV,42.0,"MW, basis not stated",,,,,17.505473,79.56014,"gppd, osm"
+11254,Vadgam,Solar PV,15.0,"MW, basis not stated",,,ACME Cleantech Solutions Private Limited,Acme Tele Power,22.319703,72.438812,"gppd, osm"
+11255,Wagdari,Solar PV,50.0,"MW, basis not stated",,,,,17.608551,76.37748,"gppd, osm"
+11256,Walaja,Solar PV,5.0,"MW, basis not stated",,,,,12.955,79.395,gppd
+11257,Wanaparthy Mytrah,Solar PV,50.0,"MW, basis not stated",,,,,16.442455,78.002167,"gppd, osm"
+11258,Wanaparthy Ostro,Solar PV,50.0,"MW, basis not stated",,,,,16.421771,78.069309,"gppd, osm"
+11259,Warora,Solar PV,25.0,"MW, basis not stated",,,Videocon Industries Limited,,20.301082,79.02455,"gppd, osm"
+11260,Yadgiri,Solar PV,20.0,"MW, basis not stated",,,,,16.646609,77.209035,"gppd, osm"
+11261,Yapadinne A,Solar PV,5.0,"MW, basis not stated",,,,,16.00608,77.756522,"gppd, osm"
+11262,Yapaladinni II,Solar PV,5.0,"MW, basis not stated",,,,,16.288766,77.500571,"gppd, osm"
+11263,Yalesandra,Solar PV,3.0,"MW, basis not stated",,,Karnataka Power Corporation Limited,,12.893456,78.16565,"gppd, osm"
+11264,Yellapur,Solar PV,50.0,"MW, basis not stated",,,,,14.975,74.815,gppd
+11265,Zaheerabad,Solar PV,50.0,"MW, basis not stated",,,,,17.658402,77.554529,"gppd, osm"
+11266,Zaheerabad 2,Solar PV,10.0,"MW, basis not stated",,,,,17.649658,77.553535,"gppd, osm"
+26870,Floating Solar Power,Solar PV,50.0,"MW, basis not stated",,,,Apollo Green Energy,9.013821,76.615576,osm
+27194,,Solar PV,50.0,"MW, basis not stated",,,,,9.324858,77.601447,osm
+27287,Pambur,Solar PV,10.0,"MW, basis not stated",,,,,9.453078,78.572129,osm
+27314,,Solar PV,1.0,"MW, basis not stated",,,,,10.149066,76.390365,osm
+27323,KSEB INKEL Solar power plant,Solar PV,3.0,"MW, basis not stated",,,,INKEL,10.789879,76.773418,osm
+27324,,Solar PV,1.0,"MW, basis not stated",,,,Ahalia Group,10.794376,76.830484,osm
+27333,CIAL Solar Power Plant,Solar PV,12.0,"MW, basis not stated",,,,Cochin International Airport Limited,12.215259,75.241634,osm
+27523,Moovanur,Solar PV,15.0,"MW, basis not stated",,,,,11.001337,78.611542,osm
+27623,Mayakonda,Solar PV,20.0,"MW, basis not stated",,,,,14.321773,76.111559,osm
+27656,Varavoo Kaval,Solar PV,170.0,"MW, basis not stated",,,,,14.374884,76.582256,osm
+27755,08MW JSW SOLAR PLANT,Solar PV,8.0,"MW, basis not stated",,,,JSW RECL,15.077384,76.68681,osm
+27760,Devasamudra,Solar PV,10.0,"MW, basis not stated",,,,,14.869166,76.811522,osm
+27872,Kotagulla,Solar PV,10.0,"MW, basis not stated",,,,,14.164505,78.142557,osm
+27930,Kadapa Ultra Mega Solar Park,Solar PV,250.0,"MW, basis not stated",,,,,14.914864,78.276044,osm
+27948,Kurnool Ultra Mega Solar Park,Solar PV,1000.0,MWdc,,2019.0,Andhra Pradesh Solar Power Corporation Private Limited (APSPCL),,15.672404,78.25922,osm
+28601,Mervadar,Solar PV,50.0,"MW, basis not stated",,,,,21.740356,70.100691,osm
+28602,"APCA, Khageshri",Solar PV,5.0,"MW, basis not stated",,,,,21.776547,70.066772,osm
+28671,,Solar PV,34.0,MWdc,,,,,21.165565,72.688966,osm
+28673,,Solar PV,1.0,"MW, basis not stated",,,,,21.172561,72.688628,osm
+28677,GENSU Solar Power Plant,Solar PV,87.0,"MW, basis not stated",,,,Torrent Power,21.34219,72.999548,osm
+28692,,Solar PV,23.0,"MW, basis not stated",,,,,21.511323,71.836415,osm
+28733,Kamlapur,Solar PV,47.0,"MW, basis not stated",,,,Ujjawala Power Private Limited,23.049536,71.865219,osm
+28747,Chidra,Solar PV,44.0,"MW, basis not stated",,,,,22.065502,72.621029,osm
+28749,Dhuvaran Phase 1,Solar PV,75.0,"MW, basis not stated",,,,,22.25243,72.739121,osm
+28750,Dhuvaran Phase 2,Solar PV,75.0,"MW, basis not stated",,,,,22.247126,72.738364,osm
+28796,Project Jamkhandi,Solar PV,56.0,"MW, basis not stated",,,,Rays Power Infra,16.555139,75.230998,osm
+28851,Renew Solar,Solar PV,20.0,"MW, basis not stated",,,,,16.598204,77.018886,osm
+28852,Renew Solar,Solar PV,20.0,"MW, basis not stated",,,,,16.60602,77.019948,osm
+28919,,Solar PV,20.0,"MW, basis not stated",,,,,17.802346,77.152098,osm
+28939,10MW Atnu solar Pvt Ltd( SP group),Solar PV,10.0,"MW, basis not stated",,,,SP group,18.57594,75.278245,osm
+28948,Avaada Solar power plant,Solar PV,100.0,"MW, basis not stated",,,,Avaada,18.115038,75.696047,osm
+28950,Kaudgaon Solar Plant,Solar PV,100.0,"MW, basis not stated",,,,MahaGenco,18.176198,75.952445,osm
+29002,KRRSPL Manwath Solar PV Park,Solar PV,13.5,"MW, basis not stated",,,,Karnataka Resco Rooftop Solar Co Pvt Ltd,19.312042,76.475061,osm
+29057,Project Mahbubnagar,Solar PV,5.75,"MW, basis not stated",,,,Rays Power Infra,16.683058,78.353521,osm
+29068,Project Mahbubnagar,Solar PV,21.5,"MW, basis not stated",,,,Rays Power Infra,16.712036,78.473624,osm
+29150,,Solar PV,1.0,"MW, basis not stated",,,,,17.468926,78.789068,osm
+29157,Project Medak,Solar PV,5.75,"MW, basis not stated",,,,Rays Power Infra,17.828814,78.331763,osm
+29289,Ramagundam,Solar PV,130.0,MWdc,,,,,18.733438,79.463151,osm
+29293,,Solar PV,6.5,MWdc,,,,,18.838689,79.576275,osm
+29359,Chhirbel,Solar PV,50.0,"MW, basis not stated",,,,,21.849255,76.113658,osm
+29360,Chhirbel,Solar PV,190.0,"MW, basis not stated",,,,,22.187737,76.218216,osm
+29361,Chhirbel,Solar PV,90.0,"MW, basis not stated",,,,,22.217928,76.218242,osm
+29395,JP Solars,Solar PV,2.0,"MW, basis not stated",,2026.0,,"Jagdish Prasad Sahu, Ayush Sahu",21.542008,78.022905,osm
+29456,Khavda Renewable Energy Park,Solar PV,1575.85,MWdc,,2022.0,Adani Green Energy Limited,Adani Green,24.112944,69.36602,osm
+29457,NTPC Khavda,Solar PV,243.66,MWdc,,2025.0,NTPC Renewable Energy Ltd.,NTPC,24.138551,69.503503,osm
+30237,RMTL Harij,Solar PV,15.0,"MW, basis not stated",,,,,23.66978,72.002654,osm
+30242,,Solar PV,10.0,"MW, basis not stated",,,,,23.903149,71.925283,osm
+30244,,Solar PV,10.0,"MW, basis not stated",,,,,23.902727,71.942503,osm
+30246,,Solar PV,10.0,"MW, basis not stated",,,,,23.907224,71.933882,osm
+30247,,Solar PV,15.0,"MW, basis not stated",,,,Sand Land Real Estate,23.919716,71.941876,osm
+30249,,Solar PV,20.0,"MW, basis not stated",,,,,24.140999,71.280722,osm
+30265,Gabat,Solar PV,38.0,"MW, basis not stated",,,,,23.223703,73.378319,osm
+30270,,Solar PV,40.0,"MW, basis not stated",,,,,23.504947,73.439654,osm
+30272,Azure,Solar PV,1.5,"MW, basis not stated",,,,,23.559689,73.287282,osm
+30275,,Solar PV,40.0,"MW, basis not stated",,,,,23.516177,73.4416,osm
+30276,,Solar PV,40.0,"MW, basis not stated",,,,,23.511926,73.437616,osm
+30554,,Solar PV,23.0,"MW, basis not stated",,,,,26.620301,71.455175,osm
+30560,,Solar PV,23.0,"MW, basis not stated",,,,,26.451486,71.528127,osm
+30586,,Solar PV,2.0,"MW, basis not stated",,,,,26.495188,71.677712,osm
+30676,,Solar PV,10.0,"MW, basis not stated",,,,,27.348003,72.155678,osm
+30683,,Solar PV,2.0,"MW, basis not stated",,,,,27.30129,72.32353,osm
+30694,,Solar PV,2.0,"MW, basis not stated",,,,,27.426323,72.174278,osm
+30701,,Solar PV,25.0,"MW, basis not stated",,,,,27.395081,72.229459,osm
+30716,Bap SECI (JNNSM),Solar PV,120.0,"MW, basis not stated",,,,Eden Renewables,27.493294,72.399953,osm
+30861,Chhatargarh Solar PV Project,Solar PV,150.0,"MW, basis not stated",,,,NTPC,28.633482,73.173679,osm
+30924,Ghasoi,Solar PV,10.0,"MW, basis not stated",,,,,24.098566,75.70165,osm
+30946,,Solar PV,1.0,"MW, basis not stated",,,,,25.887416,74.636246,osm
+30974,TPDDL-Shivpuri,Solar PV,45.0,"MW, basis not stated",,,,,25.511508,77.662221,osm
+30977,,Solar PV,50.0,"MW, basis not stated",,,,,25.202813,78.437197,osm
+30982,Badanpur,Solar PV,50.0,"MW, basis not stated",,,,,25.410666,78.479993,osm
+31003,Project Uttar Pradesh,Solar PV,5.5,"MW, basis not stated",,,,Rays Power Infra,25.81737,79.692256,osm
+31010,Bindpuri,Solar PV,10.0,"MW, basis not stated",,,,,25.906343,79.918558,osm
+31153,Panipat,Solar PV,5.0,"MW, basis not stated",,,,,29.388568,76.870833,osm
+31167,,Solar PV,85.0,"MW, basis not stated",,,,Uttar Pradesh New and Renewable Energy Development Agency,26.723788,80.050045,osm
+31168,Bilhaur solar farm,Solar PV,140.0,"MW, basis not stated",,,,National Thermal Power Corporation Limited,26.755229,80.067088,osm
+31172,Kheda solar farm,Solar PV,75.0,"MW, basis not stated",,,,,28.105274,79.057675,osm
+31189,,Solar PV,2.0,"MW, basis not stated",,2024.0,,,28.595474,77.259261,osm
+31209,Manglaur,Solar PV,10.0,"MW, basis not stated",,,,,29.737933,77.930588,osm
+31260,Ramtirath Jaga,Solar PV,1.0,"MW, basis not stated",,,,,29.958612,75.162513,osm
+31261,Ramtirath Jaga,Solar PV,6.0,"MW, basis not stated",,,,,29.962466,75.163199,osm
+31263,Jhunir,Solar PV,10.0,"MW, basis not stated",,,,,29.81086,75.372289,osm
+31267,Boha,Solar PV,4.0,"MW, basis not stated",,,,,29.821461,75.532323,osm
+31268,Saspali,Solar PV,25.0,"MW, basis not stated",,,,,29.820524,75.597914,osm
+31269,Gobindpura,Solar PV,25.0,"MW, basis not stated",,,,,29.871925,75.627576,osm
+31274,Project Haridwar,Solar PV,30.0,"MW, basis not stated",,2017.0,,Rays Power Infra,29.87849,77.736506,osm
+31275,Project Haridwar 4,Solar PV,18.0,"MW, basis not stated",,,,Rays Power Infra,29.868487,77.73555,osm
+31297,,Solar PV,3.0,"MW, basis not stated",,,,,17.010012,81.737538,osm
+31311,Simhadri floating solar farm,Solar PV,36.0,MWdc,,,,,17.590335,83.115174,osm
+31320,Floating Solar Plant,Solar PV,3.0,"MW, basis not stated",,,,,17.758769,83.185791,osm
+31330,1.5 MW Grid Interactive Solar Power Project,Solar PV,1.5,"MW, basis not stated",,,,,18.126328,83.175175,osm
+31333,,Solar PV,3.0,"MW, basis not stated",,2016.0,,Eaama Estates Private Limited (EEPL),18.472532,83.346963,osm
+31336,Aurobindo Pharma 30 MW Varisam Solar Plant,Solar PV,30.0,"MW, basis not stated",,,,,18.141019,83.651273,osm
+31395,,Solar PV,40.0,"MW, basis not stated",,,,,20.528395,83.46997,osm
+31402,Singhal Forestry,Solar PV,2.0,"MW, basis not stated",,,,,21.32025,83.038085,osm
+31461,,Solar PV,10.1,MWdc,,,,,20.978793,86.015622,osm
+31462,,Solar PV,7.324,MWdc,,,,,20.963738,86.047158,osm
+31463,,Solar PV,1.0,"MW, basis not stated",,,,,21.502097,83.90604,osm
+31469,,Solar PV,1.0,"MW, basis not stated",,,,Rays Power Infra,22.217525,84.8486,osm
+31470,,Solar PV,3.0,"MW, basis not stated",,,,,22.154618,85.49915,osm
+31554,Dadar Kala,Solar PV,75.0,"MW, basis not stated",,,,Engie Solar,25.100992,82.359917,osm
+31566,,Solar PV,3.6,MWdc,,2023.0,,,24.674534,83.989122,osm
+31574,,Solar PV,7.5,"MW, basis not stated",,,,,23.601941,86.462057,osm
+31625,,Solar PV,5.4,MWdc,,,,,24.361582,88.108967,osm
+31662,Kayamkulam Power Plant Solar Farm,Solar PV,101.6,MWdc,,,,,9.233201,76.4338,osm
+31666,SPIC Thoothukudi Floating Solar PV Park,Solar PV,25.3,MWdc,,,,,8.734882,78.129311,osm
+31699,Gadag Solar Park,Solar PV,175.0,"MW, basis not stated",,,,,15.391629,75.533431,osm
+31713,Pavagada Solar Park,Solar PV,2050.0,"MW, basis not stated",,,Karnataka Solar Power Development Corporation Ltd,,14.267833,77.435224,osm
+31714,Ananthapuramu Ultra Mega Solar Park,Solar PV,1000.0,"MW, basis not stated",,,,,14.013613,78.424932,osm
+31715,Galiveedu Solar Park,Solar PV,250.0,MWdc,,,Hindustan Petroleum Corp. Ltd,,14.071755,78.458349,osm
+31717,Ananthapuramu-II Ultra Mega Solar Park,Solar PV,400.0,"MW, basis not stated",,,,,14.964573,78.055938,osm
+31734,Surendranagar Solar,Solar PV,50.0,"MW, basis not stated",,,,Louroux Bio Energies,22.726104,71.437774,osm
+31739,,Solar PV,615.0,"MW, basis not stated",,,,,22.565116,72.159476,osm
+31740,Vadodara canal 2,Solar PV,10.0,"MW, basis not stated",,,,,22.357655,73.344984,osm
+31742,Malitadi,Solar PV,51.0,"MW, basis not stated",,,,,22.965429,73.21995,osm
+31792,Adani,Solar PV,250.0,"MW, basis not stated",,,,Adani,23.358982,70.074996,osm
+31793,Avaada Rampar Solarproject,Solar PV,300.0,"MW, basis not stated",,,,Avaada Group,23.379104,70.447635,osm
+31794,Konark Solar,Solar PV,20.0,"MW, basis not stated",,,,,23.367901,70.620331,osm
+31795,Charanka solar park,Solar PV,224.0,MWdc,,2012.0,,,23.906226,71.206494,osm
+31796,Dhama,Solar PV,20.0,"MW, basis not stated",,,,,23.37887,71.657962,osm
+31797,Chadiyana,Solar PV,20.0,"MW, basis not stated",,,,Lanco,23.685059,71.564509,osm
+31798,Radhnesada Solar Park,Solar PV,700.0,"MW, basis not stated",,,,,24.52439,71.28228,osm
+31802,Vartol Azure,Solar PV,34.0,"MW, basis not stated",,,,,24.092898,73.070275,osm
+31804,Bhadla Solar Park,Solar PV,2255.0,MWdc,,2015.0,,NTPC,27.495652,71.97108,osm
+31811,ReNew Power Bikaner,Solar PV,250.0,"MW, basis not stated",,,,,28.3026,73.306191,osm
+31812,Avaada Bikaner,Solar PV,282.0,MWdc,,,,,28.237531,73.245091,osm
+31818,Berchha,Solar PV,14.0,"MW, basis not stated",,,,,23.312873,76.34808,osm
+31819,Project Susner,Solar PV,24.33,"MW, basis not stated",,,,Ujjas Energy Limited,23.943317,76.034166,osm
+31824,,Solar PV,15.0,"MW, basis not stated",,,,,28.365307,76.898275,osm
+31827,,Solar PV,2.0,"MW, basis not stated",,2020.0,,,29.317157,76.980312,osm
+31832,Sher Khan Wala,Solar PV,25.0,"MW, basis not stated",,,,,29.819202,75.575522,osm
+31840,,Solar PV,15.0,MWdc,,,,,21.173552,81.359973,osm
+31841,Durg,Solar PV,50.0,"MW, basis not stated",,,,,21.538599,81.249682,osm
+31846,Rewa Ultra Mega Solar,Solar PV,750.0,"MW, basis not stated",,,,,24.472753,81.576889,osm
+33249,Vankal Solar Park,Solar PV,20.0,"MW, basis not stated",,,,Power & Electricity Department,23.604758,93.116056,osm
+94339,Chhina Bidhi Chand,Solar PV,2.0,"MW, basis not stated",,,,,31.447234,74.66241,osm
+95251,Ramdas,Solar PV,1.0,"MW, basis not stated",,,,,31.946301,74.918265,osm
+95252,,Solar PV,1.0,"MW, basis not stated",,,,,31.961903,74.956005,osm
+138432,ADITYA CEMENT WORKS,Coal,98.0,"MW, basis not stated",,,Ultratech Cement ltd,,24.7663,74.609,gppd
+138433,AES Saurashtra Windfarms,Wind,39.2,"MW, basis not stated",,,Tata Power Renewable Energy Limited,,21.9038,69.3732,gppd
+138434,AGARTALA GT,Gas,135.0,"MW, basis not stated",,2004.0,,,23.8712,91.3602,gppd
+138435,AKALTARA TPP,Coal,1800.0,"MW, basis not stated",,2015.0,,,21.9603,82.4091,gppd
+138436,AKRIMOTA LIG,Coal,250.0,"MW, basis not stated",,2005.0,,,23.7689,68.6447,gppd
+138437,ALIYAR,Hydro,60.0,"MW, basis not stated",,1970.0,,,10.4547,77.0078,gppd
+138438,ALLAIN DUHANGAN,Hydro,192.0,"MW, basis not stated",,2010.0,,,32.2258,77.207,gppd
+138439,ALMATTI DAM,Hydro,290.0,"MW, basis not stated",,2004.0,,,16.33,75.8863,gppd
+138440,AMAR KANTAK,Coal,210.0,"MW, basis not stated",,2008.0,,,23.1642,81.6373,gppd
+138441,AMARAVATI TPP,Coal,1350.0,"MW, basis not stated",,2014.0,,,21.0782,77.9009,gppd
+138442,ANANDPUR SAHIB ST-I&II,Hydro,134.0,"MW, basis not stated",,1985.0,,,31.2717,76.4938,gppd
+138443,"ANAPARA ""C""",Coal,1200.0,"MW, basis not stated",,2011.0,,,24.2007,82.8,gppd
+138444,ANDHRA,Hydro,16.95,"MW, basis not stated",,1986.0,,,31.2412,77.8769,gppd
+138445,ANPARA,Coal,2630.0,"MW, basis not stated",,2000.0,,,24.201,82.7891,gppd
+138446,ANTA GT,Gas,419.33,"MW, basis not stated",,1989.0,,,25.1797,76.3188,gppd
+138447,ANUPPUR,Coal,600.0,"MW, basis not stated",,2015.0,Hindustan Pvt lt,,23.0666,81.7841,gppd
+138449,ARVINDNAGAR SUGAR,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",,,Dr Ssk ltd,,18.0845,76.1851,gppd
+138450,ASHOKNAGAR MILL,"Other (biomass, waste, geothermal, ...)",17.0,"MW, basis not stated",,,Ashok Ssk ltd,,19.5867,74.7061,gppd
+138451,ATHANI SUGAR,"Other (biomass, waste, geothermal, ...)",24.0,"MW, basis not stated",,,Shree Sugars ltd,,16.7708,74.9191,gppd
+138452,AURAIYA GT,Gas,652.0,"MW, basis not stated",,1989.0,,,26.6282,79.5286,gppd
+138453,AVANTHA BHANDAR TPP,Coal,600.0,"MW, basis not stated",,2017.0,,,21.7438,83.2741,gppd
+138454,AWARPUR CEMENT PLANT,Coal,46.0,"MW, basis not stated",,,Ultratech Cement ltd,,19.7881,79.1518,gppd
+138455,Anabura Wind Farm,Wind,16.5,"MW, basis not stated",,,,,14.5751,76.3926,gppd
+138456,Andrha Lake Wind Farm,Wind,113.6,"MW, basis not stated",,,,,18.858,73.6396,gppd
+138457,Anikkadavu Wind Farm,Wind,19.8,"MW, basis not stated",,,Madras Cement Limited,,10.7245,77.1893,gppd
+138458,Arasinagundi Wind Farm,Wind,13.2,"MW, basis not stated",,,,,14.4791,76.3482,gppd
+138459,BADARPUR,Coal,705.0,"MW, basis not stated",,1977.0,,,28.506,77.3066,gppd
+138460,BAGALKOT ICP,"Other (biomass, waste, geothermal, ...)",28.0,"MW, basis not stated",,,Indian Power ltd,,16.2804,75.225,gppd
+138461,BAGLIHAR HEP,Hydro,450.0,"MW, basis not stated",,2008.0,,,33.1815,75.3155,gppd
+138462,BAIRA SIUL,Hydro,180.0,"MW, basis not stated",,1980.0,,,32.8063,76.1418,gppd
+138463,BAKRESWAR,Coal,1050.0,"MW, basis not stated",,2003.0,,,23.8285,87.4513,gppd
+138464,BALIMELA,Hydro,510.0,"MW, basis not stated",,1984.0,,,18.1396,82.1221,gppd
+138465,BALLARPUR BILT POWER,Coal,67.5,"MW, basis not stated",,,Ballarpur Industries ltd,,19.8601,79.3421,gppd
+138466,BAMANIA CEMENT,Coal,10.0,"MW, basis not stated",,,Jk Cement ltd,,24.6929,74.689,gppd
+138467,BANDAKHAR TPP,Coal,300.0,"MW, basis not stated",,2015.0,,,22.3421,82.4305,gppd
+138468,BANDEL,Coal,335.0,"MW, basis not stated",,1976.0,,,22.9956,88.4042,gppd
+138469,BANER,Hydro,12.0,"MW, basis not stated",,1996.0,,,32.1686,76.4695,gppd
+138470,BANSAGAR (I),Hydro,315.0,"MW, basis not stated",,1991.0,,,24.1917,81.2875,gppd
+138471,BANSAGAR (II),Hydro,30.0,"MW, basis not stated",,2002.0,,,24.1917,81.2875,gppd
+138472,BANSAGAR (III),Hydro,60.0,"MW, basis not stated",,2001.0,,,24.1917,81.2875,gppd
+138473,BANSAGAR (IV),Hydro,20.0,"MW, basis not stated",,2006.0,,,24.223,81.2747,gppd
+138474,BANSWARA CEMENT,Coal,20.0,"MW, basis not stated",,,India Ltd icl),,23.6026,74.2562,gppd
+138475,BARADARHA TPP,Coal,1200.0,"MW, basis not stated",,2014.0,,,21.9114,83.1889,gppd
+138476,BARAMURA,Gas,42.0,"MW, basis not stated",,2006.0,,,23.807,91.565,gppd
+138477,BARAUNI,Coal,720.0,"MW, basis not stated",,2007.0,,,25.3999,86.0218,gppd
+138478,BARGI,Hydro,90.0,"MW, basis not stated",,1988.0,,,22.9417,79.925,gppd
+138479,BARH STPP II,Coal,1320.0,"MW, basis not stated",,2014.0,,,25.4865,85.7452,gppd
+138480,BARKHERA TPP,Coal,90.0,"MW, basis not stated",,2011.0,,,28.4723,79.8066,gppd
+138481,BARSINGAR LIGNITE,Coal,250.0,"MW, basis not stated",,2010.0,,,27.8453,73.2,gppd
+138482,BASIN BRIDGE GT,Gas,120.0,"MW, basis not stated",,1996.0,,,13.1021,80.2682,gppd
+138483,BASPA,Hydro,300.0,"MW, basis not stated",,2003.0,,,31.4306,78.241,gppd
+138484,BASSI,Hydro,66.0,"MW, basis not stated",,1973.0,,,31.9546,76.7986,gppd
+138485,BEL Chikhalhol Wind Farm,Wind,20.0,"MW, basis not stated",,,Bhilwara Energy Limited,,17.3816,74.5345,gppd
+138486,BELA NAGPUR,Coal,270.0,"MW, basis not stated",,2013.0,Ideal Projects ltd,,20.805,79.0547,gppd
+138487,BELGAUM UGAR,"Other (biomass, waste, geothermal, ...)",22.8,"MW, basis not stated",,,Ugar Works ltd,,16.6505,74.8209,gppd
+138488,BELLAD-BAGEWADI,"Other (biomass, waste, geothermal, ...)",15.0,"MW, basis not stated",,,Vishwanath Sugars ltd,,16.2774,74.7111,gppd
+138489,BELLARY HOTHUR,Coal,10.0,"MW, basis not stated",,,Hothur Pvt ltd,,15.1831,76.7909,gppd
+138490,BELLARY JANKI,Coal,18.0,"MW, basis not stated",,,Janki Corp ltd,,15.1777,77.1036,gppd
+138491,BELLARY TPS,Coal,1700.0,"MW, basis not stated",,2012.0,,,15.1932,76.7195,gppd
+138492,BHADRA,Hydro,26.0,"MW, basis not stated",,1968.0,,,13.7008,75.6373,gppd
+138493,BHADRAVATI MILL,Coal,41.0,"MW, basis not stated",,,Mysore Mills ltd,,13.8274,75.7131,gppd
+138494,BHAKRA,Hydro,1379.0,"MW, basis not stated",,1964.0,,,31.4107,76.4328,gppd
+138495,BHANDARA STEEL MILL,Coal,15.0,"MW, basis not stated",,,Sunflag Co ltd,,21.232,79.6311,gppd
+138496,BHANDARA VARAM,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",,,Varam Pvt ltd,,21.0813,79.7708,gppd
+138497,BHANDARDHARA,Hydro,34.0,"MW, basis not stated",,1996.0,,,19.5555,73.8087,gppd
+138498,BHATGARH,Hydro,16.0,"MW, basis not stated",,1977.0,,,18.1012,73.7252,gppd
+138499,BHATSA,Hydro,15.0,"MW, basis not stated",,1991.0,,,19.5132,73.4173,gppd
+138500,BHAVNAGAR TPP,Coal,500.0,"MW, basis not stated",,2016.0,,,21.5837,72.2222,gppd
+138501,BHAWANI KATTALAI -II,Hydro,30.0,"MW, basis not stated",,2013.0,,,11.331,77.758,gppd
+138502,BHAWANI KATTALAI -III,Hydro,30.0,"MW, basis not stated",,2012.0,,,11.2428,77.8659,gppd
+138503,BHAWANI KATTALAI BARRAGE,Hydro,30.0,"MW, basis not stated",,2006.0,,,11.3842,77.7145,gppd
+138504,BHIGWAN MILL,Coal,30.0,"MW, basis not stated",,,Ballarpur Industries ltd,,18.2416,74.7529,gppd
+138505,BHILAI TPP,Coal,500.0,"MW, basis not stated",,2008.0,,,21.184,81.4237,gppd
+138506,BHIRA,Hydro,300.0,"MW, basis not stated",,1962.0,,,18.455,73.3907,gppd
+138507,BHIRA TAIL RACE,Hydro,80.0,"MW, basis not stated",,1987.0,,,18.4426,73.3498,gppd
+138508,BHIVPURI,Hydro,75.0,"MW, basis not stated",,1998.0,,,18.9368,73.4527,gppd
+138509,BHUSAWAL,Coal,1210.0,"MW, basis not stated",,2007.0,,,21.0483,75.8425,gppd
+138510,BILIYAKALAN PLANT,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",,,Sangam Spinners ltd,,25.2267,74.6216,gppd
+138511,BINA REFINERY,Coal,99.0,"MW, basis not stated",,,Bharat Refinery ltd,,24.2508,78.1606,gppd
+138512,BINA TPP,Coal,500.0,"MW, basis not stated",,2012.0,,,23.3172,78.1336,gppd
+138513,BINANI CEMENT PLANT,Coal,69.6,"MW, basis not stated",,,Binani Industries ltd,,24.8263,73.0901,gppd
+138514,BINJKOTE,Coal,600.0,"MW, basis not stated",,2017.0,,,22.0103,83.2058,gppd
+138515,BINWA,Hydro,6.0,"MW, basis not stated",,1984.0,,,32.1121,76.6537,gppd
+138516,BIRSINGHPUR,Hydro,20.0,"MW, basis not stated",,1991.0,,,23.3256,81.0333,gppd
+138517,BOKARO A ''EXP'',Coal,500.0,"MW, basis not stated",,2016.0,,,23.6783,86.0888,gppd
+138518,BOKARO B,Coal,210.0,"MW, basis not stated",,1993.0,,,23.785,85.88,gppd
+138519,BONGAIGAON TPP,Coal,750.0,"MW, basis not stated",,2017.0,,,26.5145,90.5287,gppd
+138520,BP Brahmanvel Wind Farm,Wind,40.0,"MW, basis not stated",,,,,21.2083,74.1543,gppd
+138521,BRAMHAPURAM DG,Oil,60.0,"MW, basis not stated",,1997.0,,,9.9975,76.3744,gppd
+138522,BSES Kerala CCGT,Gas,165.0,"MW, basis not stated",,1999.0,,,10.074,76.3188,gppd
+138523,BUDGE BUDGE,Coal,750.0,"MW, basis not stated",,2001.0,,,22.4673,88.14,gppd
+138524,BUDHIL,Hydro,70.0,"MW, basis not stated",,2012.0,,,32.4584,76.532,gppd
+138525,BUTIBORI PLANT,Oil,81.5,"MW, basis not stated",,,Indo Synthetics ltd,,20.9225,78.9535,gppd
+138526,BUTIBORI TPP -II,Coal,600.0,"MW, basis not stated",,2013.0,,,20.9286,78.9333,gppd
+138527,Bannari Amman Spinning Mills Wind Power Project,Wind,11.2,"MW, basis not stated",,,Enercon India Ltd.,,10.7389,77.416,gppd
+138528,Belagau Wind Farm,Wind,1.0,"MW, basis not stated",,,,,26.7272,70.8304,gppd
+138529,Belagwi Wind Turbines,Wind,1.7,"MW, basis not stated",,,,,16.4961,74.5417,gppd
+138530,Belgaum Gadag Wind Farm,Wind,24.8,"MW, basis not stated",,,Belgaum Wind Farms Private Ltd.,,15.4038,75.5625,gppd
+138531,Belgaum Wind farm,Wind,50.4,"MW, basis not stated",,,,,15.9349,74.7007,gppd
+138532,Bera Wind Farm,Wind,150.0,"MW, basis not stated",,,,,23.0544,68.8782,gppd
+138533,Bhat Khedi Wind Farm,Wind,98.7,"MW, basis not stated",,,,,23.6756,75.0565,gppd
+138534,CHAKABURA TPP,Coal,60.0,"MW, basis not stated",,2010.0,,,22.3932,82.5532,gppd
+138535,CHAMERA II,Hydro,300.0,"MW, basis not stated",,2003.0,,,32.4734,76.2552,gppd
+138536,CHAMERA-I,Hydro,540.0,"MW, basis not stated",,1994.0,,,32.5966,75.9857,gppd
+138537,CHAMERA-III,Hydro,231.0,"MW, basis not stated",,2012.0,,,32.4733,76.44,gppd
+138538,CHANDA CEMENT WORKS,Coal,40.0,"MW, basis not stated",,,Acc Acc ltd,,19.9213,79.1133,gppd
+138539,CHANDERIA CEMENT WORKS,Coal,35.0,"MW, basis not stated",,,Birla Corp ltd,,24.9293,74.6367,gppd
+138540,CHANDERIA SMELTER,Coal,234.0,"MW, basis not stated",,,Hindustan Zinc ltd,,24.9637,74.6656,gppd
+138541,CHANDRAPUR GUPTA,Coal,120.0,"MW, basis not stated",,,Gupta Ltd gepl),,19.93,79.1346,gppd
+138542,CHANDRAPUR MANIKGHAR,Coal,10.0,"MW, basis not stated",,,Manikghar Cement co,,19.7218,79.1757,gppd
+138543,CHANDRAPURA,Coal,630.0,"MW, basis not stated",,2000.0,,,23.7376,86.1273,gppd
+138544,CHANDRAPUR_Coal,Coal,2920.0,"MW, basis not stated",,1999.0,,,20.0063,79.29,gppd
+138545,CHANJU-I,Hydro,36.0,"MW, basis not stated",,2017.0,,,32.7369,76.2477,gppd
+138546,CHEMBUKADAVU-II,Hydro,3.75,"MW, basis not stated",,2004.0,,,11.4645,76.0376,gppd
+138547,CHENANI I to III,Hydro,32.8,"MW, basis not stated",,1980.0,,,32.9578,75.1705,gppd
+138548,CHHABRA TPS,Coal,2320.0,"MW, basis not stated",,2015.0,,,24.6217,77.0357,gppd
+138549,CHIBRO (YAMUNA),Hydro,240.0,"MW, basis not stated",,1975.0,,,30.5559,77.7915,gppd
+138550,CHILLA,Hydro,144.0,"MW, basis not stated",,1980.0,,,29.976,78.2203,gppd
+138551,CHUTAK,Hydro,44.0,"MW, basis not stated",,2012.0,,,34.4903,76.1137,gppd
+138552,CHUZACHEN,Hydro,110.0,"MW, basis not stated",,2013.0,,,27.2093,88.6659,gppd
+138553,CORE GREEN SUGAR,"Other (biomass, waste, geothermal, ...)",24.0,"MW, basis not stated",,,Core Fuels ltd,,16.5471,77.0825,gppd
+138554,Chhadavada Wind Farm,Wind,21.0,"MW, basis not stated",,,Indian Oil Corporation Limited,Indian Oil Corporation Limited,23.2443,70.4603,gppd
+138555,D.P.L.,Coal,660.0,"MW, basis not stated",,2005.0,,,23.5211,87.3023,gppd
+138556,DADRI (NCTPP),Coal,1820.0,"MW, basis not stated",,2001.0,,,28.603,77.6078,gppd
+138557,DADRI GT,Gas,829.78,"MW, basis not stated",,1992.0,,,28.5932,77.6101,gppd
+138558,DAE RAJASTHAN,Nuclear,100.0,"MW, basis not stated",,1972.0,,,24.8747,75.6189,gppd
+138559,DAHANU FRESNEL,Coal,100.0,"MW, basis not stated",,,Reliance Power ltd,,26.7803,72.0091,gppd
+138560,DAMODARAM SANJEEVAIAH,Coal,1600.0,"MW, basis not stated",,2014.0,,,14.3444,80.1264,gppd
+138561,DANAPUR BMM,Coal,25.0,"MW, basis not stated",,,Bmm Pvt ltd,,15.1707,76.377,gppd
+138562,DAUND SUGAR,"Other (biomass, waste, geothermal, ...)",30.0,"MW, basis not stated",,,Daund Sugar ltd,,18.4271,74.6338,gppd
+138563,DAVANGERE MILL,"Other (biomass, waste, geothermal, ...)",24.0,"MW, basis not stated",,2004.0,Davangere Sugar Company Ltd.,,14.3277,75.8808,gppd
+138564,DEHAR,Hydro,990.0,"MW, basis not stated",,1979.0,,,31.4133,76.8686,gppd
+138565,DERANG,Coal,1200.0,"MW, basis not stated",,2014.0,,,21.1238,84.9843,gppd
+138566,DGEN MEGA CCCP,Gas,1200.0,"MW, basis not stated",,2014.0,,,21.6923,72.6215,gppd
+138567,DHAKRANI,Hydro,33.75,"MW, basis not stated",,1967.0,,,30.4561,77.7368,gppd
+138568,DHALIPUR,Hydro,51.0,"MW, basis not stated",,1967.0,,,30.4354,77.6821,gppd
+138569,DHANU,Coal,500.0,"MW, basis not stated",,1995.0,,,19.9545,72.7478,gppd
+138570,DHARIWAL INF TPP,Coal,600.0,"MW, basis not stated",,2013.0,,,20.0102,79.2033,gppd
+138571,DHAULI GANGA,Hydro,280.0,"MW, basis not stated",,2005.0,,,29.8783,80.5727,gppd
+138572,DHOLPUR,Gas,330.0,"MW, basis not stated",,2007.0,,,26.7024,77.8492,gppd
+138573,DHUVARAN CCPP,Gas,595.2,"MW, basis not stated",,2010.0,,,22.2396,72.752,gppd
+138574,DIGHE WORKS,Oil,22.0,"MW, basis not stated",,,Mukand Mukand ltd,,19.1896,73.004,gppd
+138575,DIKCHU,Hydro,96.0,"MW, basis not stated",,2017.0,,,27.4028,88.5247,gppd
+138576,DLF,Gas,15.5,"MW, basis not stated",,1997.0,,,24.8271,92.9737,gppd
+138577,DNYANESHWAR MILL,"Other (biomass, waste, geothermal, ...)",12.96,"MW, basis not stated",,,Shri Ssk ltd,,19.4496,75.0382,gppd
+138578,DOLVI ISPAT,Oil,67.6,"MW, basis not stated",,,Jsw Steel ltd,,18.69,73.039,gppd
+138579,DONKARAYI,Hydro,25.0,"MW, basis not stated",,1983.0,,,17.8994,81.8296,gppd
+138580,DOYANG,Hydro,75.0,"MW, basis not stated",,2000.0,,,26.2325,94.2612,gppd
+138581,DUDH GANGA,Hydro,24.0,"MW, basis not stated",,2000.0,,,16.3537,74.0095,gppd
+138582,DUGGAVATHI MILL,"Other (biomass, waste, geothermal, ...)",22.0,"MW, basis not stated",,,Shamanur Sugars ltd,,14.6284,75.8448,gppd
+138583,DULHASTI,Hydro,390.0,"MW, basis not stated",,2007.0,,,33.3691,75.7985,gppd
+138584,DURG SPONGE IRON,Coal,12.8,"MW, basis not stated",,,Jai Industries ltd,,21.1878,81.2099,gppd
+138585,DURGAPUR,Coal,210.0,"MW, basis not stated",,1981.0,,,23.531,87.25,gppd
+138586,DURGAPUR STEEL TPS,Coal,1000.0,"MW, basis not stated",,2011.0,,,23.58,87.2043,gppd
+138587,Dandeli Mill,Gas,20.0,"MW, basis not stated",,,West Coast Paper Mills Ltd.,,15.2529,74.6283,gppd
+138588,Devgarh Wind Farm,Wind,37.5,"MW, basis not stated",,,,,23.964,74.6215,gppd
+138589,ELDARI,Hydro,22.5,"MW, basis not stated",,1968.0,,,19.7197,76.733,gppd
+138590,EMCO Sonurle Wind Farm,Wind,9.0,"MW, basis not stated",,2012.0,EMCO Limited,,16.8265,73.9269,gppd
+138591,ESSAR GT IMP.,Gas,515.0,"MW, basis not stated",,1995.0,,,21.111,72.655,gppd
+138592,Enercon Babarzar Wind Farm,Wind,11.2,"MW, basis not stated",,,Enercon India Ltd.,,22.1421,69.8442,gppd
+138593,Enercon Chitradurga Wind Farm,Wind,68.8,"MW, basis not stated",,,,,13.7276,76.5137,gppd
+138594,Enercon Sonoshi Wind Farm,Wind,20.0,"MW, basis not stated",,,Enercon India Ltd.,,19.6274,73.7839,gppd
+138595,FARAKKA STPS,Coal,2100.0,"MW, basis not stated",,1995.0,,,24.772,87.894,gppd
+138596,F_BAD CCGT,Gas,431.586,"MW, basis not stated",,1999.0,,,28.3452,77.3615,gppd
+138597,Frost International Palankottai Wind Farm,Wind,4.25,"MW, basis not stated",,,Frost International Limited,,9.1269,77.6458,gppd
+138598,G.I.P.C.L. GT,Gas,310.0,"MW, basis not stated",,1994.0,,,22.3758,73.1017,gppd
+138599,GACL Kutch Wind Farm,Wind,39.0,"MW, basis not stated",,2012.0,Gujarat Alkalies and Chemicals Limited,,23.0272,69.9494,gppd
+138600,GADARWARA,Coal,800.0,"MW, basis not stated",,2018.0,,,22.8618,78.8648,gppd
+138601,GADEPAN WORKS,Gas,35.0,"MW, basis not stated",,,Chambal & chem,,25.1521,76.182,gppd
+138602,GAJ,Hydro,10.5,"MW, basis not stated",,1996.0,,,32.2417,76.2787,gppd
+138603,GAMA CCPP  Module - 1,Gas,225.0,"MW, basis not stated",,2016.0,,,29.1411,78.9632,gppd
+138604,GANDHAR GT,Gas,648.0,"MW, basis not stated",,1994.0,,,21.8242,73.1136,gppd
+138605,GANDHARBAL,Hydro,15.0,"MW, basis not stated",,1959.0,,,34.2236,74.7781,gppd
+138606,GANDHI NAGAR,Coal,630.0,"MW, basis not stated",,1993.0,,,25.2502,72.6765,gppd
+138607,GANDHI SAGAR,Hydro,115.0,"MW, basis not stated",,1961.0,,,24.6997,75.5529,gppd
+138608,GANGUWAL,Hydro,77.65,"MW, basis not stated",,1957.0,,,31.268,76.492,gppd
+138609,GAUTAMI CCCP,Gas,468.57,"MW, basis not stated",,2008.0,,,17.0386,82.1286,gppd
+138610,GEPL,Coal,120.0,"MW, basis not stated",,2012.0,,,19.9324,79.104,gppd
+138611,GFL Gudhepanchgani,Wind,23.1,"MW, basis not stated",,,GFL,,17.1309,73.9765,gppd
+138612,GHANVI,Hydro,22.5,"MW, basis not stated",,2000.0,,,31.5425,77.7786,gppd
+138613,GHAT PRABHA,Hydro,32.0,"MW, basis not stated",,1992.0,,,16.1424,74.6447,gppd
+138614,GHATGHAR PSS,Hydro,250.0,"MW, basis not stated",,2008.0,,,19.5334,73.6509,gppd
+138615,GHTP (LEH.MOH.),Coal,920.0,"MW, basis not stated",,2003.0,,,30.2666,75.1661,gppd
+138617,GIRI BATA,Hydro,60.0,"MW, basis not stated",,1978.0,,,30.5307,77.4968,gppd
+138618,GIWPP Telagi,Wind,23.1,"MW, basis not stated",,,Bangalore Electricity Supply Company Limited,,14.6534,75.8613,gppd
+138619,GMR WARORA TPP,Coal,600.0,"MW, basis not stated",,2013.0,,,20.2723,78.9793,gppd
+138620,GODAVARI GT,Gas,205.24,"MW, basis not stated",,1997.0,,,17.0587,82.3097,gppd
+138621,GOINDWAL SAHIB TPP,Coal,540.0,"MW, basis not stated",,2016.0,,,31.3841,75.1464,gppd
+138622,GRACE INDUSTRIES,Coal,25.0,"MW, basis not stated",,,Grace Industries ltd,,20.0058,79.1845,gppd
+138623,GREL CCPP (RAJAMUNDRY),Gas,768.0,"MW, basis not stated",,2015.0,,,16.9248,81.8111,gppd
+138624,GULBARGA CEMENT,Coal,55.0,"MW, basis not stated",,,Orient Cement ltd,,17.1084,77.1325,gppd
+138625,GUMTI,Hydro,15.0,"MW, basis not stated",,1979.0,,,23.4263,91.8223,gppd
+138626,Gadag Wind Farm,Wind,25.6,"MW, basis not stated",,,,,15.3418,75.5868,gppd
+138627,Gorsar Wind Farm,Wind,7.5,"MW, basis not stated",,,,,21.3131,69.9187,gppd
+138628,HALDIA,Coal,600.0,"MW, basis not stated",,2015.0,,,22.1042,88.1764,gppd
+138629,HAMPI,Hydro,36.0,"MW, basis not stated",,1961.0,,,15.2615,76.3379,gppd
+138630,HAPURI MILL,"Other (biomass, waste, geothermal, ...)",24.0,"MW, basis not stated",,,Jawahar Ssk ltd,,16.6038,74.4045,gppd
+138631,HASDEOBANGO,Hydro,120.0,"MW, basis not stated",,1994.0,,,22.604,82.5977,gppd
+138632,HAVALGA SUGAR,"Other (biomass, waste, geothermal, ...)",25.5,"MW, basis not stated",,,Shree Sugars ltd,,17.1202,76.4004,gppd
+138633,HAZIRA CCCP,Gas,156.1,"MW, basis not stated",,2001.0,,,22.3256,69.7399,gppd
+138634,HAZIRA-GSECL,Gas,351.43,"MW, basis not stated",,2012.0,,,21.1652,72.6613,gppd
+138635,HINGOLI MILL,"Other (biomass, waste, geothermal, ...)",18.9,"MW, basis not stated",,,Purna Ssk ltd,,19.2829,77.1384,gppd
+138636,HIRAKUD I&II,Hydro,347.5,"MW, basis not stated",,1963.0,,,21.5337,83.8754,gppd
+138637,HIRIYUR BIOMASS,"Other (biomass, waste, geothermal, ...)",25.0,"MW, basis not stated",,,Rk Pvt ltd,,13.9808,76.6279,gppd
+138638,HZL Gadag Wind Farm,Wind,34.4,"MW, basis not stated",,,Hindustan Zinc Ltd.,,15.3654,75.5639,gppd
+138639,HZL Nandurbar Maharashtra,Wind,25.5,"MW, basis not stated",,,HZL,,21.3027,74.3091,gppd
+138640,HZL Palladum Wind Farm,Wind,21.0,"MW, basis not stated",,,HZL,,10.8674,77.4588,gppd
+138641,HZL Parewar Wind Farm,Wind,27.3,"MW, basis not stated",,,,,27.2492,70.6722,gppd
+138642,HZL Samana Wind Farm,Wind,88.8,"MW, basis not stated",,,Hindustan Zinc Ltd.,,22.0335,70.2313,gppd
+138643,H_GANJ B,Coal,605.0,"MW, basis not stated",,2005.0,,,28.0179,78.1326,gppd
+138644,Hirewaddatti Wind Farm,Wind,49.0,"MW, basis not stated",,,,,15.1997,75.762,gppd
+138645,I.B.VALLEY,Coal,420.0,"MW, basis not stated",,1994.0,,,21.6872,83.86,gppd
+138646,I.P.GT,Gas,270.0,"MW, basis not stated",,1989.0,,,28.6194,77.2504,gppd
+138647,IDAMALAYAR,Hydro,75.0,"MW, basis not stated",,1987.0,,,10.207,76.7137,gppd
+138648,IDUKKI,Hydro,780.0,"MW, basis not stated",,1980.0,,,9.8503,77.0555,gppd
+138650,IL&FS Kaladeh Wind Farm,Wind,24.0,"MW, basis not stated",,,IL&FS Wind Power Limited,,22.8396,76.1906,gppd
+138651,IND BARATH TPP,Coal,350.0,"MW, basis not stated",,2016.0,,,21.658,83.92,gppd
+138652,INDIA POWER TPP(HALDIA  HIRANMAYE ),Coal,300.0,"MW, basis not stated",,2017.0,,,22.0774,88.0995,gppd
+138653,INDIRA SAGAR,Hydro,1000.0,"MW, basis not stated",,2004.0,,,22.2791,76.4728,gppd
+138654,INDRA GANDHI STPP,Coal,1500.0,"MW, basis not stated",,2011.0,,,28.4849,76.3754,gppd
+138655,ITPCL TPP,Coal,1200.0,"MW, basis not stated",,2015.0,,,11.5214,79.7515,gppd
+138656,Ingaleshwar Wind Farm,Wind,100.8,"MW, basis not stated",,,Fortune Five Hydel Projects Limited,,16.6208,76.0223,gppd
+138657,J.SAGAR,Hydro,99.0,"MW, basis not stated",,1973.0,,,25.0369,75.6778,gppd
+138658,JAISALMER GODAWARI,"Other (biomass, waste, geothermal, ...)",50.0,"MW, basis not stated",,2013.0,Godawari Energy ltd,,27.601,72.2242,gppd
+138659,JALDHAKA I&II,Hydro,36.0,"MW, basis not stated",,1971.0,,,27.0297,88.8747,gppd
+138660,JALLIPPA KAPURDI TPP,Coal,1080.0,"MW, basis not stated",,2011.0,,,25.8888,71.3236,gppd
+138661,JAYKAYPURAM PLANT,Coal,66.0,"MW, basis not stated",,,Jk Cement ltd,,24.6963,73.0017,gppd
+138662,JAYPEE BELA CEMENT,Coal,63.5,"MW, basis not stated",,,Jaypee Ltd jccl),,24.5286,81.1698,gppd
+138663,JAYPEE REWA CEMENT,Coal,54.5,"MW, basis not stated",,,Jaypee Ltd jccl),,24.565,81.1748,gppd
+138664,JAYPEE SIDHI CEMENT,Coal,155.0,"MW, basis not stated",,,Jaypee Ltd jccl),,24.3272,81.3293,gppd
+138665,JEGURUPADU GT,Gas,445.674,"MW, basis not stated",,2003.0,,,16.9312,81.86,gppd
+138666,JOG,Hydro,139.2,"MW, basis not stated",,1963.0,,,14.2273,74.7994,gppd
+138667,JOJBERA,Coal,427.5,"MW, basis not stated",,2000.0,,,22.7554,86.2491,gppd
+138668,JORETHANG LOOP,Hydro,96.0,"MW, basis not stated",,2015.0,,,27.1598,88.2924,gppd
+138669,JSW RATNAGIRI TPP,Coal,1200.0,"MW, basis not stated",,2010.0,,,17.297,73.212,gppd
+138670,Jangi Wind Farm,Wind,91.8,"MW, basis not stated",,,GP Wind (Jangi) Private Limited,,23.2409,70.509,gppd
+138671,Jangi village wind farm,Wind,10.5,"MW, basis not stated",,,Energy Infratech Private Limited,,23.208,70.5465,gppd
+138672,Jeloo Wind Farm,Wind,29.6,"MW, basis not stated",,,,,26.5255,72.7629,gppd
+138673,Jodiya Wind Farm,Wind,33.0,"MW, basis not stated",,,,,22.7532,70.3961,gppd
+138674,K.N. Ram Kaltek Wind Farm,Wind,10.25,"MW, basis not stated",,,M/s Khatau Narbheram & Co.,,21.2261,74.2393,gppd
+138675,KADAMPARI,Hydro,400.0,"MW, basis not stated",,1988.0,,,10.4104,77.0435,gppd
+138676,KADANA,Hydro,240.0,"MW, basis not stated",,1994.0,,,23.3045,73.8254,gppd
+138677,KADRA,Hydro,150.0,"MW, basis not stated",,1998.0,,,14.8901,74.3916,gppd
+138678,KAHALGAON,Coal,2340.0,"MW, basis not stated",,2003.0,,,25.2349,87.2635,gppd
+138679,KAIGA,Nuclear,880.0,"MW, basis not stated",,2004.0,,,14.865,74.4385,gppd
+138680,KAKATIYA TPP,Coal,1100.0,"MW, basis not stated",,2012.0,,,18.3835,79.8265,gppd
+138681,KAKKAD,Hydro,50.0,"MW, basis not stated",,1999.0,,,9.3275,76.9717,gppd
+138682,KAKRAPARA,Nuclear,440.0,"MW, basis not stated",,1993.0,,,21.2384,73.3489,gppd
+138683,KALINADI,Hydro,855.0,"MW, basis not stated",,1981.0,,,15.2761,74.5268,gppd
+138684,KALINADI SUPA,Hydro,100.0,"MW, basis not stated",,1985.0,,,15.2761,74.5268,gppd
+138685,KALISINDH,Coal,1200.0,"MW, basis not stated",,2014.0,,,24.5295,76.0986,gppd
+138686,KALLADA,Hydro,15.0,"MW, basis not stated",,1994.0,,,8.9553,77.0697,gppd
+138687,KALLUR GRINDING,Coal,30.0,"MW, basis not stated",,,Chettinad Corp ltd,,17.3821,77.4389,gppd
+138688,KAMAL SPONGE,Coal,12.0,"MW, basis not stated",,,Kjs Ahluwalia group,,24.6266,80.831,gppd
+138689,KAMALANGA,Coal,1050.0,"MW, basis not stated",,2013.0,,,20.87,85.2671,gppd
+138690,KANHER,Hydro,4.0,"MW, basis not stated",,1991.0,,,17.7384,73.917,gppd
+138691,KARAD MILL,"Other (biomass, waste, geothermal, ...)",16.0,"MW, basis not stated",,,Ym Ssk ltd,,17.1657,74.2459,gppd
+138692,KARAIKAL,Gas,32.5,"MW, basis not stated",,2000.0,,,10.9325,79.8216,gppd
+138693,KARBI LANGPI,Hydro,100.0,"MW, basis not stated",,2007.0,,,25.9552,92.5171,gppd
+138694,KARCHAM WANGTOO,Hydro,1000.0,"MW, basis not stated",,2011.0,,,31.5156,78.1073,gppd
+138695,KARGIL,Hydro,3.75,"MW, basis not stated",,1995.0,,,34.5605,76.1299,gppd
+138696,KARUPPUR GT,Gas,119.8,"MW, basis not stated",,2005.0,,,11.1208,79.5287,gppd
+138697,KASAIPALLI,Coal,270.0,"MW, basis not stated",,2011.0,,,22.389,82.5549,gppd
+138698,KASARGODE DG,Oil,21.84,"MW, basis not stated",,1998.0,,,12.4837,74.9929,gppd
+138699,KASRAWAD FACTORY,Coal,10.0,"MW, basis not stated",,,Maral Overseas ltd,,22.1335,75.4568,gppd
+138700,KATHALGURI GT,Gas,291.0,"MW, basis not stated",,1996.0,,,27.341,95.408,gppd
+138701,KAWAI TPP,Coal,1320.0,"MW, basis not stated",,2013.0,,,24.7773,76.737,gppd
+138702,KAWAS GT,Gas,645.0,"MW, basis not stated",,1992.0,,,21.175,72.6879,gppd
+138703,KAYAM KULAM GT,Gas,350.0,"MW, basis not stated",,1998.0,,,9.2404,76.4283,gppd
+138704,KCSF SANGUR,"Other (biomass, waste, geothermal, ...)",18.0,"MW, basis not stated",,,Gm Energy ltd,,14.7753,75.3131,gppd
+138705,KHADAVASLA I&II,Hydro,16.0,"MW, basis not stated",,1991.0,,,18.3803,73.6116,gppd
+138706,KHAMBERKHERA IPP,Coal,90.0,"MW, basis not stated",,2011.0,,,28.017,80.8307,gppd
+138707,KHANDONG,Hydro,50.0,"MW, basis not stated",,1984.0,,,25.5177,92.6679,gppd
+138708,KHARA,Hydro,72.0,"MW, basis not stated",,1992.0,,,30.3508,77.6017,gppd
+138709,KHATIMA,Hydro,41.4,"MW, basis not stated",,1955.0,,,28.9232,80.0243,gppd
+138710,KHODRI,Hydro,120.0,"MW, basis not stated",,1984.0,,,30.5085,77.8001,gppd
+138711,KHOPOLI,Hydro,72.0,"MW, basis not stated",,2002.0,,,18.7817,73.3558,gppd
+138712,KHOPOLI WORKS,Coal,60.0,"MW, basis not stated",,,Uttam Steels ltd,,18.7712,73.259,gppd
+138713,KISHENGANGA,Hydro,330.0,"MW, basis not stated",,2018.0,,,34.649,74.7514,gppd
+138714,KM DODDI SUGAR,"Other (biomass, waste, geothermal, ...)",26.0,"MW, basis not stated",,,Sri Sugars ltd,,12.4806,77.0411,gppd
+138715,KODASALI,Hydro,120.0,"MW, basis not stated",,1998.0,,,14.955,74.5904,gppd
+138716,KODAYAR-I&II,Hydro,100.0,"MW, basis not stated",,1970.0,,,8.5319,77.3125,gppd
+138717,KODERMA,Coal,1000.0,"MW, basis not stated",,2012.0,,,24.3858,85.5517,gppd
+138718,KOJIKODE DG,Oil,96.0,"MW, basis not stated",,1999.0,,,11.2054,75.8067,gppd
+138719,KOLAGHAT,Coal,1260.0,"MW, basis not stated",,1989.0,,,22.4157,87.8713,gppd
+138720,KOLDAM,Hydro,800.0,"MW, basis not stated",,2015.0,,,31.382,76.8761,gppd
+138721,KOLHAPUR HEMARUS,"Other (biomass, waste, geothermal, ...)",20.0,"MW, basis not stated",,,Hemarus Technologies ltd,,16.0327,74.4583,gppd
+138722,KOLHAPUR KAGAL,"Other (biomass, waste, geothermal, ...)",20.0,"MW, basis not stated",,,Shri Vedganga ssk,,16.589,74.2993,gppd
+138723,KOLHAPUR KUMBHI,"Other (biomass, waste, geothermal, ...)",17.5,"MW, basis not stated",,,Kumbhi Ssk ltd,,16.689,74.1201,gppd
+138724,KOLLEGAL SUGAR,"Other (biomass, waste, geothermal, ...)",20.0,"MW, basis not stated",,,Bannari Sugars ltd,,12.1056,76.7606,gppd
+138725,KONASEEMA CCCP,Gas,445.0,"MW, basis not stated",,2009.0,,,16.7346,81.8622,gppd
+138726,KONDAPALLI GT,Gas,1458.0,"MW, basis not stated",,2009.0,,,16.64,80.5504,gppd
+138727,KOPILI,Hydro,200.0,"MW, basis not stated",,1993.0,,,25.5177,92.6679,gppd
+138728,KOPPA SUGAR,"Other (biomass, waste, geothermal, ...)",26.0,"MW, basis not stated",,,Nsl Sugars ltd,,12.702,76.9787,gppd
+138729,KOPPAL HKMP,Coal,12.0,"MW, basis not stated",,,Hare Pvt ltd,,15.316,76.2507,gppd
+138730,KORADI,Coal,2400.0,"MW, basis not stated",,2009.0,,,21.2414,79.096,gppd
+138731,KORBA STPS,Coal,2600.0,"MW, basis not stated",,1991.0,,,22.3881,82.6858,gppd
+138732,KORBA-EAST,Coal,890.0,"MW, basis not stated",,1991.0,,,22.3828,82.7188,gppd
+138733,KORBA-WEST,Coal,1340.0,"MW, basis not stated",,1995.0,,,22.4118,82.6888,gppd
+138734,KOSI,Hydro,20.0,"MW, basis not stated",,1973.0,,,26.497,86.9549,gppd
+138735,KOTA,Coal,1240.0,"MW, basis not stated",,1993.0,,,25.1712,75.8171,gppd
+138736,KOTA COMPLEX,Coal,125.0,"MW, basis not stated",,,Dcm & chem,,25.1386,75.8883,gppd
+138737,KOTESHWAR,Hydro,400.0,"MW, basis not stated",,2011.0,,,30.2594,78.4971,gppd
+138738,KOTLA,Hydro,77.65,"MW, basis not stated",,1957.0,,,31.268,76.492,gppd
+138739,KOVILKALAPPAL,Gas,107.88,"MW, basis not stated",,2001.0,,,10.5415,79.4507,gppd
+138740,KOYNA COMPLEX,Hydro,1956.0,"MW, basis not stated",,1984.0,,,17.4599,73.684,gppd
+138741,KS Oils Chinnakuyili Wind Farm,Wind,12.0,"MW, basis not stated",,,KS Oils,,10.9328,77.0912,gppd
+138742,KUDGI,Coal,2400.0,"MW, basis not stated",,2017.0,,,16.4994,75.8349,gppd
+138743,KULHAL,Hydro,30.0,"MW, basis not stated",,1975.0,,,30.4289,77.6296,gppd
+138744,KUNDAH I-V,Hydro,555.0,"MW, basis not stated",,1966.0,,,11.2861,76.6511,gppd
+138745,KUNDANKULAM,Nuclear,2000.0,"MW, basis not stated",,2015.0,,,8.1691,77.1327,gppd
+138746,KUNDARGI MILL,"Other (biomass, waste, geothermal, ...)",16.5,"MW, basis not stated",,,Gem Sugars ltd,,16.2651,75.5302,gppd
+138747,KUNDARKI TPP,Coal,90.0,"MW, basis not stated",,2012.0,,,27.0786,82.0841,gppd
+138748,KUTCH LIG.,Coal,290.0,"MW, basis not stated",,1996.0,,,23.6626,68.7843,gppd
+138749,KUTHUNGAL,Hydro,21.0,"MW, basis not stated",,2001.0,,,9.9356,77.1068,gppd
+138750,KUTTALAM GT,Gas,101.0,"MW, basis not stated",,2003.0,,,11.076,79.57,gppd
+138751,KUTTIADI,Hydro,125.0,"MW, basis not stated",,1983.0,,,11.5484,75.8988,gppd
+138753,KYMORE,Coal,50.0,"MW, basis not stated",,,Acc Acc ltd,,24.0529,80.6144,gppd
+138754,KYREDEMKULAI,Hydro,60.0,"MW, basis not stated",,1979.0,,,25.7848,91.7895,gppd
+138755,K_GUDEM,Coal,720.0,"MW, basis not stated",,1972.0,,,17.6219,80.6936,gppd
+138756,K_GUDEM NEW,Coal,1800.0,"MW, basis not stated",,2010.0,,,17.6219,80.6936,gppd
+138757,K_KHEDA II,Coal,1340.0,"MW, basis not stated",,2000.0,,,21.2818,79.116,gppd
+138758,Kaladonger Wind Farm,Wind,75.6,"MW, basis not stated",,,Bindu Vau Urja Private Limited,,27.0931,70.9996,gppd
+138759,Karur Textile Park Wind Farm,Wind,6.0,"MW, basis not stated",,,Karur Textile Park limited,,8.3091,77.6191,gppd
+138760,Khori Wind Farm,Wind,20.8,"MW, basis not stated",,,REI Agro Limited,,21.167,74.3272,gppd
+138761,Kohinoor Wind Farm,Wind,24.0,"MW, basis not stated",,,Kohinoor Planet Construction Pvt. Ltd,,26.6797,71.026,gppd
+138762,Kosa Wind Farm,Wind,33.0,"MW, basis not stated",,,,,23.3183,68.6988,gppd
+138763,Kottamangalam Wind Farm,Wind,56.25,"MW, basis not stated",,,,,10.6558,77.2471,gppd
+138764,Kottathara Village Wind Farm,Wind,3.0,"MW, basis not stated",,,,,11.0951,76.6709,gppd
+138765,Kudankulam,Nuclear,917.0,"MW, basis not stated",,2002.0,Nuclear Power Corporation Of India Ltd.,Nuclear Power Corporation Of India Ltd.,8.1689,77.7126,gppd
+138766,LAKHERI CEMENT PLANT,Coal,25.0,"MW, basis not stated",,,Acc Acc ltd,,25.6732,76.1901,gppd
+138767,LAKWA GT,Gas,211.955,"MW, basis not stated",,2002.0,,,27.0221,94.8833,gppd
+138768,LALITPUR TPP,Coal,1980.0,"MW, basis not stated",,2015.0,,,24.7971,78.6463,gppd
+138769,LARA,Coal,800.0,"MW, basis not stated",,2018.0,,,21.757,83.4573,gppd
+138770,LARGI,Hydro,126.0,"MW, basis not stated",,2006.0,,,31.7196,77.212,gppd
+138771,LIGANAMAKKI,Hydro,55.0,"MW, basis not stated",,1979.0,,,14.1704,74.8388,gppd
+138772,LITL Uthumalai,Wind,10.0,"MW, basis not stated",,,Loyal Textile Mills Limited,,8.9969,77.537,gppd
+138773,LNJP Bahla Basti Wind Farm,Wind,20.0,"MW, basis not stated",,,LNJ Power Ventures Limited,,26.5114,71.4974,gppd
+138774,LODHIVALI,Oil,40.0,"MW, basis not stated",,,Tata Co ltd,,18.9002,73.2032,gppd
+138775,LOKMANGAL SUGAR ETHANOL,"Other (biomass, waste, geothermal, ...)",31.5,"MW, basis not stated",,1999.0,Lokmangal Lokmangal group,,17.4462,75.7161,gppd
+138776,LOKTAK,Hydro,105.0,"MW, basis not stated",,1983.0,,,24.587,93.6696,gppd
+138777,LOWER JHELUM,Hydro,105.0,"MW, basis not stated",,1978.0,,,34.2189,74.5281,gppd
+138778,LOWER JURALA,Hydro,240.0,"MW, basis not stated",,2015.0,,,16.3125,77.7773,gppd
+138779,LOWER METTUR,Hydro,120.0,"MW, basis not stated",,1988.0,,,11.6425,77.7583,gppd
+138780,LOWER PERIYAR,Hydro,180.0,"MW, basis not stated",,1997.0,,,9.9624,76.957,gppd
+138781,LOWER SILERU,Hydro,460.0,"MW, basis not stated",,1976.0,,,17.8608,81.6814,gppd
+138782,LTML Wind Energy Project in Tamil Nadu,Wind,9.7,"MW, basis not stated",,,Loyal Textile Mills Limited,,9.087,77.6055,gppd
+138783,Lalpur Wind Farm,Wind,50.4,"MW, basis not stated",,,,,22.1694,69.827,gppd
+138784,Liberty Oil Satara Wind Farm,Wind,2.4,"MW, basis not stated",,,Liberty Oil Mills Limited,,17.8613,74.0733,gppd
+138785,M.A.P.P.,Nuclear,440.0,"MW, basis not stated",,1984.0,,,12.5571,80.1754,gppd
+138786,MACHKUND,Hydro,114.75,"MW, basis not stated",,1957.0,,,18.5323,82.4645,gppd
+138787,MADHAVAMANTRI,Hydro,4.5,"MW, basis not stated",,2003.0,,,12.2135,77.0225,gppd
+138788,MADHIKHEDA,Hydro,60.0,"MW, basis not stated",,2006.0,,,25.5623,77.8348,gppd
+138789,MAHADEV PRASAD STPP,Coal,540.0,"MW, basis not stated",,2012.0,,,22.8395,86.0613,gppd
+138790,MAHAN TPP,Coal,1200.0,"MW, basis not stated",,2015.0,,,24.0077,82.4172,gppd
+138791,MAHATMA GANDHI TPP,Coal,1320.0,"MW, basis not stated",,2012.0,,,28.49,76.351,gppd
+138792,MAHATMA SUGAR,"Other (biomass, waste, geothermal, ...)",15.0,"MW, basis not stated",,,Mahatma Power ltd,,20.8558,78.5814,gppd
+138793,MAHI BAJAJ I&II,Hydro,140.0,"MW, basis not stated",,1987.0,,,23.5443,74.5062,gppd
+138794,MAHUL REFINERY,Oil,22.0,"MW, basis not stated",,,Bharat Corp ltd,,19.0162,72.8963,gppd
+138795,MAIHAR CEMENT PLANT,Coal,31.4,"MW, basis not stated",,,Maihar Cement ltd,,24.2021,80.7997,gppd
+138796,MAITHON,Hydro,63.2,"MW, basis not stated",,1957.0,,,23.7872,86.8284,gppd
+138797,MAITHON RB TPP,Coal,1050.0,"MW, basis not stated",,2011.0,,,23.8209,86.76,gppd
+138798,MALANA,Hydro,186.0,"MW, basis not stated",,2006.0,,,32.0041,77.2494,gppd
+138799,MALLARPUR,Hydro,9.0,"MW, basis not stated",,1993.0,,,15.3773,76.4591,gppd
+138800,MANERI BHALI,Hydro,394.0,"MW, basis not stated",,2002.0,,,30.7294,78.4238,gppd
+138801,MANGALORE REFINERY,Gas,166.5,"MW, basis not stated",,,Mangalore & petrochem,,12.9821,74.8496,gppd
+138802,MANGAON CCPP,Gas,388.0,"MW, basis not stated",,2016.0,,,18.3879,73.3529,gppd
+138803,MANGLAM CEMENT,Coal,25.0,"MW, basis not stated",,,Manglam Cement ltd,,24.7176,75.9522,gppd
+138804,MANI DPH,Hydro,9.0,"MW, basis not stated",,1993.0,,,13.6763,75.0462,gppd
+138805,MANIKDOH,Hydro,6.0,"MW, basis not stated",,1996.0,,,19.2345,73.8144,gppd
+138806,MANIKGARH CEMENT,Coal,50.0,"MW, basis not stated",,,Manikgarh Manikgarh cement,,19.7235,79.1761,gppd
+138807,MANIYAR,Hydro,12.0,"MW, basis not stated",,1994.0,,,9.3294,76.8798,gppd
+138808,MARATHA CEMENT PLANT,Coal,45.0,"MW, basis not stated",,,Ambuja Cements ltd,,19.703,79.2206,gppd
+138809,MARWA TPP,Coal,1000.0,"MW, basis not stated",,2015.0,,,22.0708,82.6022,gppd
+138810,MATATILLA,Hydro,30.6,"MW, basis not stated",,1965.0,,,25.1001,78.3717,gppd
+138811,MEJA STPP,Coal,660.0,"MW, basis not stated",,2018.0,,,25.1447,81.9415,gppd
+138812,MEJIA,Coal,1340.0,"MW, basis not stated",,2001.0,,,23.4639,87.1311,gppd
+138814,MELAMARUTHUR (MUTHIARA),Coal,1200.0,"MW, basis not stated",,2015.0,,,8.9159,78.1374,gppd
+138815,METTUR,Coal,840.0,"MW, basis not stated",,1988.0,,,11.7696,77.8138,gppd
+138816,METTUR DAM,Hydro,250.0,"MW, basis not stated",,1960.0,,,11.8014,77.8085,gppd
+138818,MIHAN TPP,Coal,246.0,"MW, basis not stated",,2010.0,,,21.0377,78.9334,gppd
+138819,MONARCHAK CCPP,Gas,101.0,"MW, basis not stated",,2015.0,,,23.438,91.274,gppd
+138820,MORDI PLANT,Coal,46.0,"MW, basis not stated",,,Rswm Rswm ltd,,23.5496,74.4072,gppd
+138821,MOUDA STPS,Coal,2320.0,"MW, basis not stated",,2014.0,,,21.1797,79.3978,gppd
+138822,MOYAR,Hydro,36.0,"MW, basis not stated",,1952.0,,,11.6137,76.6919,gppd
+138823,MRMPL Mudari Wind Farm,Wind,20.0,"MW, basis not stated",,,Jodhpur Vidyut Vitran Nigam Limited,,26.8051,70.7381,gppd
+138824,MSPL Wind Farm,Wind,78.9,"MW, basis not stated",,,MSPL,,15.1579,75.7965,gppd
+138825,MUDHOL CEMENT,Coal,50.0,"MW, basis not stated",,,Jk Cement ltd,,16.2017,75.3005,gppd
+138826,MUKERIAN I -IV,Hydro,207.0,"MW, basis not stated",,1987.0,,,31.9553,75.836,gppd
+138827,MUL GRETA,Coal,15.0,"MW, basis not stated",,,Greta Energy ltd,,20.0805,79.7148,gppd
+138828,MUMBAI BPCL,Gas,31.2,"MW, basis not stated",,,Bharat Corp ltd,,19.016,72.8948,gppd
+138829,MUMBAI JINDAL,Oil,25.2,"MW, basis not stated",,,Jsw Steel ltd,,18.5309,72.9465,gppd
+138830,MUMBAI ONGC,Gas,75.0,"MW, basis not stated",,,Ongc Gas corp,,18.9988,72.8997,gppd
+138831,MUNDRA TPP,Coal,4620.0,"MW, basis not stated",,2010.0,,,22.823,69.5532,gppd
+138832,MUNDRA UMPP,Coal,4000.0,"MW, basis not stated",,2012.0,,,22.8158,69.5281,gppd
+138833,MUNIRABAD,Hydro,28.3,"MW, basis not stated",,1963.0,,,15.2666,76.3288,gppd
+138834,MUNOLI DISTILLERY,"Other (biomass, waste, geothermal, ...)",11.2,"MW, basis not stated",,,Shree Sugars ltd,,15.8555,75.1002,gppd
+138835,MURBAD PLANT,Coal,15.0,"MW, basis not stated",,,Technocraft Technocraft group,,19.261,73.3638,gppd
+138836,MUZAFFARPUR,Coal,610.0,"MW, basis not stated",,2005.0,,,26.1953,85.3017,gppd
+138837,MYNTDU,Hydro,126.0,"MW, basis not stated",,2012.0,,,25.2354,92.2279,gppd
+138838,Maloshi Wind Farm,Wind,14.65,"MW, basis not stated",,,,,17.5727,73.9032,gppd
+138839,Mokal Wind Farm,Wind,31.5,"MW, basis not stated",,,,,27.1657,70.7455,gppd
+138840,Mokla Wind farm,Wind,52.5,"MW, basis not stated",,,,,27.1611,70.681,gppd
+138841,N.A.P.S,Nuclear,440.0,"MW, basis not stated",,1990.0,,,28.156,78.4089,gppd
+138842,NABI NAGAR TPP,Coal,750.0,"MW, basis not stated",,2017.0,,,24.7754,84.1588,gppd
+138843,NAGARJUNA SAGAR,Hydro,815.6,"MW, basis not stated",,1982.0,,,16.5678,79.3442,gppd
+138844,NAGARJUNA SAGAR   TPD,Hydro,50.0,"MW, basis not stated",,2017.0,,,16.626,79.4909,gppd
+138845,NAGDA GRASIM,Coal,45.5,"MW, basis not stated",,,Grasim Industries ltd,,23.4469,75.408,gppd
+138846,NAGOTHANE COMPLEX,Oil,78.9,"MW, basis not stated",,,Reliance Reliance petrochemicals,,18.8829,73.1862,gppd
+138847,NAGPUR GMT,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",,,Gmt Pvt ltd,,21.0582,79.485,gppd
+138848,NAGPUR MILL,"Other (biomass, waste, geothermal, ...)",18.9,"MW, basis not stated",,,Purti Sugar ltd,,20.8062,79.0548,gppd
+138849,NAGPUR SPONGE IRON,Coal,65.0,"MW, basis not stated",,,Topworth Metals ltd,,20.9276,79.2455,gppd
+138850,NAMRUP GT,Gas,161.75,"MW, basis not stated",,1990.0,,,27.1858,95.376,gppd
+138851,NARASINGPUR,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",,,Orient Power ltd,,22.9649,78.8132,gppd
+138852,NARAYANPUR,Hydro,11.6,"MW, basis not stated",,1998.0,,,16.2365,76.3369,gppd
+138853,NARIMANGLAM,Hydro,45.0,"MW, basis not stated",,1961.0,,,9.9533,76.9792,gppd
+138854,NASIK,Coal,630.0,"MW, basis not stated",,1980.0,,,19.9817,73.8896,gppd
+138855,NASIK SINNAR,Coal,270.0,"MW, basis not stated",,,Rattanindia Power ltd,,19.8658,74.0835,gppd
+138856,NASIK TPP  PH 1,Coal,1350.0,"MW, basis not stated",,2016.0,,,19.9817,73.8896,gppd
+138857,NATHPA JHAKRI,Hydro,1500.0,"MW, basis not stated",,2003.0,,,31.564,77.98,gppd
+138858,NAWAPARA,Coal,600.0,"MW, basis not stated",,2016.0,,,21.92,83.2788,gppd
+138859,NEPANAGAR MILL,Coal,12.27,"MW, basis not stated",,,National And paper,,21.4504,76.4014,gppd
+138860,NEW UMTRU,Hydro,40.0,"MW, basis not stated",,2017.0,,,26.0132,91.8239,gppd
+138861,NEYVELI FST EXT,Coal,420.0,"MW, basis not stated",,2002.0,,,11.5887,79.4611,gppd
+138862,NEYVELI ST I,Coal,600.0,"MW, basis not stated",,1966.0,,,11.5893,79.4704,gppd
+138864,NEYVELI TPS EXP -II,Coal,500.0,"MW, basis not stated",,2013.0,,,11.5534,79.4408,gppd
+138865,NEYVELI TPS(Z),Coal,250.0,"MW, basis not stated",,2002.0,,,11.5401,79.4159,gppd
+138866,NIGRI,Coal,1320.0,"MW, basis not stated",,2014.0,,,24.15,81.9045,gppd
+138867,NIMBAHERA JK CEMENT,Coal,33.2,"MW, basis not stated",,,Jk Cement ltd,,24.6428,74.6843,gppd
+138868,NIMOO BAZGO,Hydro,45.0,"MW, basis not stated",,2013.0,,,34.2154,77.1842,gppd
+138869,NITIN PLANT,Coal,10.5,"MW, basis not stated",,,Nitin Spinners ltd,,25.2042,74.6092,gppd
+138870,NIZAM SAGAR,Hydro,10.0,"MW, basis not stated",,1956.0,,,18.2172,77.9576,gppd
+138871,NMDC Anehalu Wind Farm,Wind,10.5,"MW, basis not stated",,,NMDC,,14.098,76.3154,gppd
+138872,NORTH CHENNAI,Coal,630.0,"MW, basis not stated",,1994.0,Tamil Nadu Power Distribution Corp Ltd,NTPC Tamil Nadu Energy Company Limited,13.245,80.3257,gppd
+138874,NURANANG,Hydro,6.0,"MW, basis not stated",,1997.0,,,27.5882,91.981,gppd
+138875,N_SAGAR LBC,Hydro,60.0,"MW, basis not stated",,1992.0,,,16.5697,79.3389,gppd
+138876,N_SAGAR RBC,Hydro,90.0,"MW, basis not stated",,1985.0,,,16.5697,79.3389,gppd
+138877,Nagda Hills Wind Energy project,Wind,6.25,"MW, basis not stated",,,,,22.8985,76.0718,gppd
+138878,Nagercoli Wind Farm,Wind,37.6,"MW, basis not stated",,,,,8.1784,77.6873,gppd
+138879,Nallakonda Wind Farm,Wind,50.4,"MW, basis not stated",,,Tadas Wind Energy,,14.1651,77.5713,gppd
+138880,Nargund Wind Farm,Wind,7.2,"MW, basis not stated",,,M/s Bhoruka Power Corporation Limited,,15.7319,75.3789,gppd
+138881,NuPower Tirunelveli Wind Farm,Wind,150.0,"MW, basis not stated",,,NuPower,,9.0737,77.4753,gppd
+138882,OBRA,Hydro,99.0,"MW, basis not stated",,1970.0,,,24.4375,82.9655,gppd
+138883,OBRA-A,Coal,1094.0,"MW, basis not stated",,1979.0,,,24.4448,82.9803,gppd
+138884,OMKARESHWAR,Hydro,520.0,"MW, basis not stated",,2007.0,,,22.2418,76.1619,gppd
+138885,ONGC Jerat Wind Farm,Wind,102.0,"MW, basis not stated",,,,,26.818,71.0643,gppd
+138886,ONGC Kutch Wind Farm,Wind,51.0,"MW, basis not stated",,,,,23.1689,68.6975,gppd
+138887,P.NALLUR CCGT,Gas,330.5,"MW, basis not stated",,2001.0,,,11.0749,79.834,gppd
+138888,PAGUTHAN,Gas,655.0,"MW, basis not stated",,1997.0,,,21.78,72.979,gppd
+138889,PAINAMPURAM,Coal,1320.0,"MW, basis not stated",,2015.0,,,14.3512,80.1431,gppd
+138890,PAITHON,Hydro,12.0,"MW, basis not stated",,1984.0,,,19.4834,75.3696,gppd
+138891,PALATANA CCPP,Gas,726.6,"MW, basis not stated",,2013.0,,,23.4987,91.4385,gppd
+138892,PALLIVASAL,Hydro,37.5,"MW, basis not stated",,1970.0,,,10.0314,77.0548,gppd
+138893,PAMPORE GT,Oil,175.0,"MW, basis not stated",,1992.0,,,34.004,74.9175,gppd
+138894,PANCHET,Hydro,80.0,"MW, basis not stated",,1975.0,,,23.6815,86.7473,gppd
+138895,PANIPAT,Coal,920.0,"MW, basis not stated",,2000.0,,,29.3975,76.8763,gppd
+138896,PANNIAR,Hydro,30.0,"MW, basis not stated",,1982.0,,,9.9731,77.0281,gppd
+138897,PAPANASAM,Hydro,32.0,"MW, basis not stated",,1946.0,,,8.7065,77.3627,gppd
+138898,PARAS,Coal,500.0,"MW, basis not stated",,2009.0,,,20.7147,76.7948,gppd
+138899,PARBATI-III,Hydro,520.0,"MW, basis not stated",,2014.0,,,31.7398,77.2576,gppd
+138900,PARBHANI GANGAKHED,"Other (biomass, waste, geothermal, ...)",30.0,"MW, basis not stated",,,Gangakhed Energy ltd,,18.9057,76.7282,gppd
+138901,PARE,Hydro,110.0,"MW, basis not stated",,2018.0,,,27.2387,93.8107,gppd
+138902,PARICHA,Coal,1140.0,"MW, basis not stated",,2004.0,,,25.5124,78.7588,gppd
+138903,PARLI,Coal,1170.0,"MW, basis not stated",,2002.0,,,18.8685,76.5254,gppd
+138904,PARSEN_S VALLE,Hydro,30.0,"MW, basis not stated",,2000.0,,,11.3646,76.6045,gppd
+138905,PATALGANGA,Gas,66.0,"MW, basis not stated",,,Reliance Ltd ril),,18.8834,73.1814,gppd
+138906,PATHADI TPS PH -I,Coal,600.0,"MW, basis not stated",,2009.0,,,22.2454,82.7246,gppd
+138907,PATHRI,Hydro,20.4,"MW, basis not stated",,1955.0,,,29.9274,78.0415,gppd
+138908,PAWANA,Hydro,10.0,"MW, basis not stated",,1988.0,,,18.6814,73.4948,gppd
+138909,PEDDAPURAM CCGT(Samalkot),Gas,220.0,"MW, basis not stated",,2002.0,,,17.0853,82.1283,gppd
+138910,PENCH,Hydro,160.0,"MW, basis not stated",,1986.0,,,21.4813,79.2086,gppd
+138911,PENNA AHOBELAM,Hydro,20.0,"MW, basis not stated",,1994.0,,,14.6859,77.7147,gppd
+138912,PERIYAR,Hydro,161.0,"MW, basis not stated",,1960.0,,,9.6266,77.1905,gppd
+138913,PIPAVAV CCCP,Gas,702.86,"MW, basis not stated",,2013.0,,,20.8986,71.4693,gppd
+138914,POCHAMPAD,Hydro,36.0,"MW, basis not stated",,1987.0,,,18.9766,78.2563,gppd
+138915,PONG,Hydro,396.0,"MW, basis not stated",,1979.0,,,31.9667,75.9469,gppd
+138916,PORINGALKUTTU,Hydro,32.0,"MW, basis not stated",,1958.0,,,10.3118,76.617,gppd
+138918,PRAGATI CCCP -III,Gas,1371.2,"MW, basis not stated",,2012.0,,,28.7962,77.0706,gppd
+138919,PRAGATI CCGT,Gas,330.0,"MW, basis not stated",,2002.0,,,28.6146,77.2528,gppd
+138920,PRIYADARSHNI JURALA,Hydro,234.0,"MW, basis not stated",,2009.0,,,16.3328,77.7036,gppd
+138921,PRYAGRAJ (BARA) TPP,Coal,1980.0,"MW, basis not stated",,2016.0,,,25.196,81.6594,gppd
+138922,PULICHINTALA,Hydro,120.0,"MW, basis not stated",,2017.0,,,16.7739,80.0525,gppd
+138924,PURULIA PSS,Hydro,900.0,"MW, basis not stated",,2007.0,,,23.1975,86.097,gppd
+138925,PYKARA,Hydro,59.2,"MW, basis not stated",,1943.0,,,11.5336,76.6011,gppd
+138926,PYKARA ALIMATE,Hydro,150.0,"MW, basis not stated",,2005.0,,,11.5336,76.6011,gppd
+138927,Patan Taluka Wind Farm,Wind,65.6,"MW, basis not stated",,,Tratnagiri Wind Power Projects Private Limited,,17.2684,73.8368,gppd
+138928,Patnaik Hatti Wind Farm,Wind,15.0,"MW, basis not stated",,,Patnaik Minerals Pvt. Ltd,,21.1902,74.3795,gppd
+138929,Patnaik Jamnagar Wind Farm,Wind,35.2,"MW, basis not stated",,,Patnaik Minerals Pvt. Ltd,,22.0983,70.2729,gppd
+138930,Powerica Jangi Vandjiya,Wind,21.8,"MW, basis not stated",,,Powerica Limited,,23.2478,70.5948,gppd
+138931,Powerica Kutch Wind Farm,Wind,14.85,"MW, basis not stated",,,Powerica Limited,,23.1897,70.6216,gppd
+138932,Powerica Theni Wind Farm,Wind,9.9,"MW, basis not stated",,,Powerica Limited,,9.9855,77.5777,gppd
+138933,Powerica Tirunelveli Wind Farm,Wind,16.5,"MW, basis not stated",,,Powerica Limited,,9.0198,77.4501,gppd
+138934,R.A.P.S.,Nuclear,1080.0,"MW, basis not stated",,2000.0,,,24.8747,75.6189,gppd
+138935,R.P.SAGAR,Hydro,172.0,"MW, basis not stated",,1968.0,,,24.9174,75.5794,gppd
+138936,RABRIYAWAS CEMENT,Coal,18.7,"MW, basis not stated",,,Ambuja Cements ltd,,26.2984,74.1234,gppd
+138937,RADHANAGRI,Hydro,4.8,"MW, basis not stated",,1952.0,,,16.4072,73.9616,gppd
+138938,RAGHUNATHPUR TPP PH-I,Coal,1200.0,"MW, basis not stated",,2015.0,,,23.622,86.661,gppd
+138939,RAICHUR,Coal,1720.0,"MW, basis not stated",,1996.0,,,16.3532,77.3422,gppd
+138940,RAICHUR STEEL,Coal,35.0,"MW, basis not stated",,,Surana Industries ltd,,16.3027,77.3608,gppd
+138941,RAIGARH TPP,Coal,1000.0,"MW, basis not stated",,2007.0,,,21.9846,83.2331,gppd
+138942,RAIKHEDA,Coal,1370.0,"MW, basis not stated",,2015.0,,,21.4499,81.8525,gppd
+138943,RAJASHREE CEMENT,Coal,38.5,"MW, basis not stated",,,Grasim Cement ltd,,17.1427,77.1749,gppd
+138944,RAJGHAT,Coal,135.0,"MW, basis not stated",,1990.0,,,28.6361,77.2542,gppd
+138945,RAJGHAT (MP),Hydro,45.0,"MW, basis not stated",,1999.0,,,24.7635,78.2322,gppd
+138946,RAJIV GANDHI  TPS HISAR,Coal,1200.0,"MW, basis not stated",,2010.0,,,29.356,75.869,gppd
+138947,RAJPURA DARIBA MINE,Coal,160.0,"MW, basis not stated",,,Hindustan Zinc ltd,,24.9643,74.1197,gppd
+138948,RAJPURA TPP,Coal,1400.0,"MW, basis not stated",,2014.0,,,30.557,76.577,gppd
+138949,RAMANAGARAM MILL,"Other (biomass, waste, geothermal, ...)",11.0,"MW, basis not stated",,,Spr Pvt ltd,,12.7145,77.4524,gppd
+138950,RAMGANGA,Hydro,198.0,"MW, basis not stated",,1976.0,,,29.5169,78.7574,gppd
+138951,RAMGARH GT,Gas,270.5,"MW, basis not stated",,2008.0,,,27.336,70.538,gppd
+138952,RAMMAM,Hydro,50.0,"MW, basis not stated",,1995.0,,,27.114,88.1376,gppd
+138953,RAMPUR,Hydro,412.02,"MW, basis not stated",,2013.0,,,31.4,77.5927,gppd
+138954,RANGANADI,Hydro,405.0,"MW, basis not stated",,2002.0,,,27.3426,93.8168,gppd
+138955,RANGIT-III,Hydro,60.0,"MW, basis not stated",,2000.0,,,27.2949,88.2921,gppd
+138956,RANJANI MILL,"Other (biomass, waste, geothermal, ...)",12.5,"MW, basis not stated",,,Natural Alliend indust,,18.5354,76.245,gppd
+138957,RANJIT SAGAR,Hydro,600.0,"MW, basis not stated",,2000.0,,,32.4404,75.7305,gppd
+138958,RAS CEMENT PLANT,Coal,36.0,"MW, basis not stated",,,Shree Cement ltd,,26.263,74.1878,gppd
+138959,RATIJA TPP,Coal,100.0,"MW, basis not stated",,2014.0,,,22.3404,82.493,gppd
+138960,RATNAGIRI GAS,Gas,1967.08,"MW, basis not stated",,2003.0,,,17.5587,73.167,gppd
+138961,RAYAL SEEMA,Coal,1650.0,"MW, basis not stated",,2008.0,,,14.704,78.4577,gppd
+138962,RELIANCE ENERGY,Gas,48.0,"MW, basis not stated",,1999.0,,,15.3771,73.877,gppd
+138963,RENGALI,Hydro,250.0,"MW, basis not stated",,1988.0,,,21.2759,85.0355,gppd
+138964,RIHAND,Coal,3000.0,"MW, basis not stated",,2002.0,,,24.027,82.7915,gppd
+138965,RIHAND_Hydro,Hydro,300.0,"MW, basis not stated",,1962.0,,,24.1778,83.0361,gppd
+138966,RITHALA CCCP,Gas,94.8,"MW, basis not stated",,2010.0,,,28.7327,77.1016,gppd
+138967,RMC MANGROL,Hydro,6.0,"MW, basis not stated",,1992.0,,,25.1732,75.832,gppd
+138968,ROKHIA GT,Gas,63.0,"MW, basis not stated",,2007.0,,,23.626,91.1948,gppd
+138969,ROPAR,Coal,840.0,"MW, basis not stated",,1990.0,,,31.0417,76.5847,gppd
+138970,ROSA TPP PH - 1,Coal,1200.0,"MW, basis not stated",,2010.0,,,27.818,79.936,gppd
+138971,R_GUNDEM - B,Coal,62.5,"MW, basis not stated",,1970.0,,,18.7695,79.4494,gppd
+138972,R_GUNDEM STPS,Coal,2600.0,"MW, basis not stated",,1990.0,,,18.7572,79.456,gppd
+138973,Ratedi Mondri Wind Farm,Wind,26.4,"MW, basis not stated",,,Ratedi Wind Power Private Limited,,26.8026,70.7736,gppd
+138974,Relaxo Footwear Kui Inda Wind Farm,Wind,6.0,"MW, basis not stated",,,Relaxo Footwears Limited,,26.4586,72.4706,gppd
+138975,Roaring 40s Wind Farms (Khandke) Private Limited - Phase II,Wind,50.4,"MW, basis not stated",,,Roaring 40's Wind Farms Private Limited,,19.1474,74.8763,gppd
+138976,Rucha Soya Wind Farm,Wind,35.1,"MW, basis not stated",,,,,23.0562,70.6004,gppd
+138977,S.SAROVAR CHPH,Hydro,250.0,"MW, basis not stated",,2004.0,,,21.8376,73.7559,gppd
+138978,S.SAROVAR RBPH,Hydro,1200.0,"MW, basis not stated",,2005.0,,,21.8301,73.7501,gppd
+138979,SABARIGIRI,Hydro,300.0,"MW, basis not stated",,1966.0,,,9.3098,77.0727,gppd
+138980,SAGARDIGHI TPP,Coal,1600.0,"MW, basis not stated",,2012.0,,,24.3696,88.1046,gppd
+138981,SAHAKAR SHIROMANI,"Other (biomass, waste, geothermal, ...)",18.0,"MW, basis not stated",,,Sahakar Shiromani vasantrao,,17.708,75.1361,gppd
+138982,SALAL I & II,Hydro,690.0,"MW, basis not stated",,1990.0,,,33.142,74.8097,gppd
+138983,SALAYA TPP,Coal,1200.0,"MW, basis not stated",,2012.0,,,22.3049,69.7101,gppd
+138984,SALORA,Coal,135.0,"MW, basis not stated",,2014.0,,,22.49,82.6062,gppd
+138985,SAMALPATTI DG,Oil,105.7,"MW, basis not stated",,2001.0,,,12.2995,78.4038,gppd
+138986,SAMAYANALLUR DG,Oil,106.0,"MW, basis not stated",,2001.0,,,9.9751,78.0445,gppd
+138987,SAMEERWADI MILL,"Other (biomass, waste, geothermal, ...)",24.0,"MW, basis not stated",,,Godavari Mills ltd,,16.3918,75.0411,gppd
+138988,SANGLI KRANTI,"Other (biomass, waste, geothermal, ...)",19.7,"MW, basis not stated",,,Kranti Sahakari Sakhar Karkhana,,17.1354,74.4272,gppd
+138989,SANGLI MIRAJ BIOMASS,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",,,Sinewave Pvt ltd,,16.9171,74.4821,gppd
+138990,SANGLI VASANTDADA,"Other (biomass, waste, geothermal, ...)",12.5,"MW, basis not stated",,,Vasantdada Ssk ltd,,16.881,74.5898,gppd
+138991,SANJAY BHABA,Hydro,120.0,"MW, basis not stated",,1989.0,,,31.2642,78.4835,gppd
+138992,SANJAY GANDHI,Coal,1340.0,"MW, basis not stated",,2000.0,,,23.3026,81.0668,gppd
+138993,SANKESHWAR MILL,"Other (biomass, waste, geothermal, ...)",26.0,"MW, basis not stated",,,Shri Hiranyakeshi ssk,,16.2478,74.5003,gppd
+138994,SANTALDIH,Coal,500.0,"MW, basis not stated",,2009.0,,,23.6013,86.4666,gppd
+138995,SARKARPATHY,Hydro,30.0,"MW, basis not stated",,1966.0,,,10.4558,76.8302,gppd
+138996,SASAN UMPP,Coal,3960.0,"MW, basis not stated",,2013.0,,,23.9784,82.6275,gppd
+138997,SATNA CEMENT PLANT,Coal,29.0,"MW, basis not stated",,,Birla Corp ltd,,24.5959,80.858,gppd
+138998,SATPURA,Coal,1330.0,"MW, basis not stated",,1993.0,,,22.11,78.173,gppd
+138999,SBT SUGAR,"Other (biomass, waste, geothermal, ...)",16.0,"MW, basis not stated",,,Sahakarmaharshi Bhausaheb thor,,19.6125,74.1924,gppd
+139000,SEIONI TPP,Coal,600.0,"MW, basis not stated",,2016.0,,,22.7355,79.9123,gppd
+139001,SEMBCORP GAYATRI,Coal,1320.0,"MW, basis not stated",,2016.0,,,14.351,80.1443,gppd
+139002,SENGULAM,Hydro,48.0,"MW, basis not stated",,1977.0,,,9.976,77.0309,gppd
+139003,SERVALAR,Hydro,20.0,"MW, basis not stated",,1986.0,,,8.6895,77.3048,gppd
+139004,SEWA-II,Hydro,120.0,"MW, basis not stated",,2010.0,,,32.6762,75.8215,gppd
+139005,SEWA-III,Hydro,9.0,"MW, basis not stated",,2002.0,,,32.6029,75.9006,gppd
+139006,SHANAN,Hydro,110.0,"MW, basis not stated",,1954.0,,,31.9894,76.8072,gppd
+139007,SHARAVATHY,Hydro,1035.0,"MW, basis not stated",,1969.0,,,14.2352,74.7673,gppd
+139009,SHIMSAPURA,Hydro,17.2,"MW, basis not stated",,1939.0,,,12.3409,77.1906,gppd
+139010,SHIROL MILL,"Other (biomass, waste, geothermal, ...)",36.0,"MW, basis not stated",,,Datta Ssk ltd,,16.7493,74.5854,gppd
+139011,SHOLAYAR,Hydro,54.0,"MW, basis not stated",,1964.0,,,10.3046,76.7305,gppd
+139012,SHOLAYAR I&II,Hydro,70.0,"MW, basis not stated",,1971.0,,,10.3575,76.879,gppd
+139013,SHREE MEGA POWER,Coal,300.0,"MW, basis not stated",,,Shree Cement ltd,,26.0743,74.3858,gppd
+139014,SHRI MALAPRABHA,"Other (biomass, waste, geothermal, ...)",22.0,"MW, basis not stated",,,Shri Malaprabha ssk,,15.6933,74.7162,gppd
+139015,SHRI SHANKAR,"Other (biomass, waste, geothermal, ...)",20.0,"MW, basis not stated",,,Shri Ssk ltd,,17.8676,74.8405,gppd
+139016,SHRIRAM RAYONS PLANT,Coal,40.0,"MW, basis not stated",,,Dcm Industries ltd,,25.1296,75.8832,gppd
+139017,SIIL Jaibhim Wind Farm,Wind,33.6,"MW, basis not stated",,,Serum Institute of India Limited,,21.127,74.2673,gppd
+139018,SIKKA REP.,Coal,500.0,"MW, basis not stated",,2015.0,,,22.4208,69.8276,gppd
+139019,SIMHADRI,Coal,2000.0,"MW, basis not stated",,2006.0,,,17.591,83.0917,gppd
+139020,SIMHAPURI TPP,Coal,600.0,"MW, basis not stated",,2013.0,,,14.2133,80.0838,gppd
+139021,SINGARENI TPP,Coal,1200.0,"MW, basis not stated",,2016.0,,,18.8372,79.5748,gppd
+139022,SINGRAULI STPS,Coal,2000.0,"MW, basis not stated",,1984.0,,,24.1033,82.7068,gppd
+139023,SINGUR,Hydro,15.0,"MW, basis not stated",,1999.0,,,18.6609,78.0876,gppd
+139024,SIPAT STPS,Coal,2980.0,"MW, basis not stated",,2010.0,,,22.13,82.293,gppd
+139025,SITAPURAM POWER LIMITED,Coal,43.0,"MW, basis not stated",,2016.0,,,16.8301,80.0407,gppd
+139026,SIVASAMUNDRUM,Hydro,42.0,"MW, basis not stated",,1927.0,,,12.3082,77.165,gppd
+139027,SOLAPUR STPP,Coal,1320.0,"MW, basis not stated",,2018.0,,,31.7537,77.246,gppd
+139028,SONAI MILL,"Other (biomass, waste, geothermal, ...)",16.0,"MW, basis not stated",,,Mula Ssk ltd,,19.3804,74.8397,gppd
+139029,SOUTHERN REPL.,Coal,135.0,"MW, basis not stated",,1990.0,,,22.5488,88.2926,gppd
+139030,SRINAGAR,Hydro,330.0,"MW, basis not stated",,2015.0,,,30.2313,78.7924,gppd
+139031,SRISAILAM,Hydro,770.0,"MW, basis not stated",,1984.0,,,16.0869,78.9007,gppd
+139032,SRISAILAM LBPH,Hydro,900.0,"MW, basis not stated",,2001.0,,,16.0929,78.9118,gppd
+139033,STAKNA,Hydro,4.0,"MW, basis not stated",,1986.0,,,33.9594,77.7142,gppd
+139034,STERLITE TPP,Coal,600.0,"MW, basis not stated",,2010.0,,,21.8144,84.0404,gppd
+139035,SUBERNREKHA I&II,Hydro,130.0,"MW, basis not stated",,1978.0,,,23.457,85.555,gppd
+139036,SUGEN CCCP,Gas,1147.5,"MW, basis not stated",,2008.0,,,21.3395,72.9889,gppd
+139037,SURAT LIG.,Coal,500.0,"MW, basis not stated",,2004.0,,,21.397,73.106,gppd
+139038,SURATGARH,Coal,1500.0,"MW, basis not stated",,2002.0,,,29.179,74.0202,gppd
+139039,SURULIYAR,Hydro,35.0,"MW, basis not stated",,1978.0,,,9.62,77.2726,gppd
+139040,SURYA,Hydro,6.0,"MW, basis not stated",,1998.0,,,19.9214,73.0575,gppd
+139041,SVPL,Coal,63.0,"MW, basis not stated",,2011.0,,,22.2915,82.5257,gppd
+139042,SWASTIK KORBA,Coal,25.0,"MW, basis not stated",,2015.0,,,22.3005,82.7047,gppd
+139043,SWPPL Madhavakurichi,Wind,10.5,"MW, basis not stated",,,SWPPL,,8.823,77.6271,gppd
+139044,SWPPL Manurpalayam,Wind,21.0,"MW, basis not stated",,,SWPPL,,10.8166,77.3199,gppd
+139045,SWPPL Vadakkupanavadali,Wind,10.5,"MW, basis not stated",,,SWPPL,,9.0782,77.591,gppd
+139046,Sai Sulphonates Wind Mill,Wind,1.5,"MW, basis not stated",,,Sai Sulphonates,,10.9262,77.3841,gppd
+139047,Satara Wind Farm,Wind,100.0,"MW, basis not stated",,,,,17.2387,73.9096,gppd
+139048,Shree Nashik Wind Farm,Wind,10.5,"MW, basis not stated",,,Shree Naman Developers Ltd.,,19.845,73.9074,gppd
+139049,Shree Sangli Wind Farm,Wind,16.5,"MW, basis not stated",,,Shree Naman Developers Ltd.,,17.3031,74.631,gppd
+139050,Shree Southern Wind Farm,Wind,2.25,"MW, basis not stated",,,Shree Naman Developers Ltd.,,17.5724,74.3386,gppd
+139051,Shri Singaji MALWA TPP,Coal,2520.0,"MW, basis not stated",,2016.0,,,22.0971,76.5317,gppd
+139052,Sonu Wind Farm,Wind,8.4,"MW, basis not stated",,,Centaur Mercantile Pvt. Ltd.,,27.2081,70.6958,gppd
+139053,Sumilon Shikarpur Wind Farm,Wind,3.6,"MW, basis not stated",,,Sumilon Industries Limited,,23.2414,70.7262,gppd
+139054,Sumilon Vershamedi Wind Farm,Wind,3.6,"MW, basis not stated",,,M/s Sumilon Industries Limited,,22.972,70.5443,gppd
+139055,Surajbari Creek Wind Farm,Wind,30.0,"MW, basis not stated",,,,,23.3232,70.6417,gppd
+139056,T.B. DAM,Hydro,36.0,"MW, basis not stated",,1960.0,,,15.2615,76.3379,gppd
+139057,TADALI,Coal,600.0,"MW, basis not stated",,,Dhariwal Pvt ltd,,20.0116,79.2036,gppd
+139058,TADALI SPONGE IRON,Coal,33.0,"MW, basis not stated",,,Mukesh Gupta group,,20.0123,79.1863,gppd
+139059,TALCHER,Coal,460.0,"MW, basis not stated",,1974.0,,,20.9099,85.2072,gppd
+139060,TALCHER STPS,Coal,3000.0,"MW, basis not stated",,2001.0,,,21.0966,85.074,gppd
+139061,TALWANDI SABO,Coal,1980.0,"MW, basis not stated",,2015.0,,,29.924,75.2372,gppd
+139062,TAMNAR TPP,Coal,2400.0,"MW, basis not stated",,2014.0,,,22.0987,83.4513,gppd
+139063,TANAKPUR,Hydro,94.2,"MW, basis not stated",,1992.0,,,29.0057,80.0946,gppd
+139064,TANDA,Coal,440.0,"MW, basis not stated",,1991.0,,,26.586,82.602,gppd
+139065,TANIR BAVI,Gas,220.0,"MW, basis not stated",,2001.0,,,12.9019,74.816,gppd
+139066,TARAPUR,Nuclear,1400.0,"MW, basis not stated",,1996.0,,,19.8294,72.6617,gppd
+139067,TASHIDING,Hydro,97.0,"MW, basis not stated",,2017.0,,,27.3403,88.2332,gppd
+139068,TAWA,Hydro,13.5,"MW, basis not stated",,2002.0,,,22.5616,77.9635,gppd
+139069,TEESTA  I-III,Hydro,67.5,"MW, basis not stated",,1998.0,,,26.4875,88.3155,gppd
+139070,TEESTA -V,Hydro,510.0,"MW, basis not stated",,2008.0,,,27.2517,88.4604,gppd
+139071,TEESTA LOW DAM -IV,Hydro,160.0,"MW, basis not stated",,2016.0,,,26.9279,88.4562,gppd
+139072,TEESTA LOW DAM-III,Hydro,132.0,"MW, basis not stated",,2013.0,,,27.0017,88.443,gppd
+139073,TEESTA-III,Hydro,1200.0,"MW, basis not stated",,2017.0,,,27.5981,88.6505,gppd
+139074,TEHRI ST -1,Hydro,1000.0,"MW, basis not stated",,2006.0,,,30.3787,78.4795,gppd
+139075,TENUGHAT,Coal,420.0,"MW, basis not stated",,1995.0,,,23.7573,85.8936,gppd
+139076,THAL WORKS,Gas,30.0,"MW, basis not stated",,,Rashtriya & fert,,18.7026,72.8709,gppd
+139078,THANE PLANT,Oil,22.5,"MW, basis not stated",,,Nocil Nocil rubber,,19.0875,73.0258,gppd
+139079,THIROT,Hydro,4.5,"MW, basis not stated",,1995.0,,,32.659,76.7817,gppd
+139080,TILLARI,Hydro,60.0,"MW, basis not stated",,1986.0,,,15.8094,74.1588,gppd
+139081,TILLAYA,Hydro,4.0,"MW, basis not stated",,1953.0,,,24.3249,85.5198,gppd
+139082,TIRORA TPP,Coal,3300.0,"MW, basis not stated",,2013.0,,,21.4129,79.9671,gppd
+139083,TITAGARH,Coal,240.0,"MW, basis not stated",,1983.0,,,22.7318,88.371,gppd
+139084,TORANGALLU EXT,Coal,600.0,"MW, basis not stated",,2009.0,,,15.1839,76.6622,gppd
+139086,TORR POWER SAB.,Coal,422.0,"MW, basis not stated",,1985.0,,,23.0701,72.5933,gppd
+139087,TROMBAY,Oil,500.0,"MW, basis not stated",,1990.0,,,19.0004,72.8983,gppd
+139088,TROMBAY GT,Gas,180.0,"MW, basis not stated",,1993.0,,,19.0018,72.8967,gppd
+139089,TROMBAY WORKS,Gas,18.0,"MW, basis not stated",,,Rashtriya & fert,,19.0366,72.8892,gppd
+139090,TROMBAY_Coal,Coal,750.0,"MW, basis not stated",,1992.0,,,19.0004,72.8983,gppd
+139091,TROMBAY_Oil,Oil,150.0,"MW, basis not stated",,1965.0,,,19.0004,72.8983,gppd
+139092,TUIRIAL,Hydro,60.0,"MW, basis not stated",,2017.0,,,24.3588,92.8837,gppd
+139093,TUNGABHADRA SUGAR,"Other (biomass, waste, geothermal, ...)",28.0,"MW, basis not stated",,,Nsl Sugars ltd,,15.6609,76.8756,gppd
+139094,TUTICORIN,Coal,1050.0,"MW, basis not stated",,1984.0,,,8.7635,78.1753,gppd
+139095,TUTICORIN JV,Coal,1000.0,"MW, basis not stated",,2015.0,,,8.7603,78.1699,gppd
+139096,TUTICORIN- IND BARATH,Coal,300.0,"MW, basis not stated",,2013.0,,,8.7635,78.1753,gppd
+139097,TVS Kunnur Wind Farm,Wind,9.35,"MW, basis not stated",,,TVS Energy limited,,9.9438,77.5077,gppd
+139098,TVS Tirunelveli Wind Farm,Wind,14.4,"MW, basis not stated",,,TVS Energy Limited,,8.9165,77.659,gppd
+139099,TVS Virali Wind Farm,Wind,25.5,"MW, basis not stated",,,TVS Energy Limited,,17.501,74.7001,gppd
+139100,Tadas wind farm,Wind,100.0,"MW, basis not stated",,,Tadas Wind Energy Private Limited,,15.1069,75.1661,gppd
+139101,Tata Power Gadag Plains Wind Farm,Wind,50.4,"MW, basis not stated",,,M/s The Tata Power Company Limited,,15.3302,75.5767,gppd
+139102,Tata Wind Farm,Wind,50.4,"MW, basis not stated",,,,,19.1757,74.8441,gppd
+139103,Theni Wind Farm,Wind,24.0,"MW, basis not stated",,2013.0,Green Infra Wind Power Projects Limited,,9.9621,77.3709,gppd
+139104,Thimmapuram Wind Farm,Wind,200.0,"MW, basis not stated",,,Rayala Wind Power Company Private Limited,,14.7053,77.3355,gppd
+139105,Tiruppur,Wind,1.5,"MW, basis not stated",,,,,10.8139,77.3785,gppd
+139106,Tiruppur 2,Wind,1.5,"MW, basis not stated",,,,,10.79,77.33,gppd
+139107,Torrent Gujurat Wind Farm,Wind,49.6,"MW, basis not stated",,,Torrent Power Limited,,22.104,69.8323,gppd
+139108,U.B.D.C. ST.-I& II,Hydro,91.35,"MW, basis not stated",,1981.0,,,32.3367,75.5819,gppd
+139109,U.ROGNICHU,Hydro,8.0,"MW, basis not stated",,1993.0,,,27.2614,88.5572,gppd
+139110,UCHPINDA TPP,Coal,1440.0,"MW, basis not stated",,2016.0,,,21.8858,83.1215,gppd
+139111,UDUPI TPP,Coal,1200.0,"MW, basis not stated",,2010.0,,,13.1596,74.8002,gppd
+139112,UJJAINI,Hydro,12.0,"MW, basis not stated",,1994.0,,,18.0723,75.1197,gppd
+139113,UKAI LBC,Hydro,5.0,"MW, basis not stated",,1987.0,,,21.2323,73.5917,gppd
+139114,UKAI_Coal,Coal,1110.0,"MW, basis not stated",,1995.0,,,21.2093,73.5574,gppd
+139115,UKAI_Hydro,Hydro,300.0,"MW, basis not stated",,1974.0,,,21.2478,73.5866,gppd
+139116,UMIAM I II &IV,Hydro,96.0,"MW, basis not stated",,1980.0,,,25.6593,91.9003,gppd
+139118,UNCHAHAR,Coal,1550.0,"MW, basis not stated",,2002.0,,,25.9131,81.3274,gppd
+139119,UNO SUGEN,Gas,382.5,"MW, basis not stated",,2012.0,,,21.3411,72.9895,gppd
+139120,UPL Dharapuram Wind Farm,Wind,1.7,"MW, basis not stated",,,Ultramarine & Pigments Limited,,10.838,77.5123,gppd
+139121,UPPAR INDRAVATI,Hydro,600.0,"MW, basis not stated",,1999.0,,,19.4269,82.8594,gppd
+139122,UPPER KOLAB,Hydro,320.0,"MW, basis not stated",,1990.0,,,18.8315,82.5934,gppd
+139123,UPPER SILERU I&II,Hydro,240.0,"MW, basis not stated",,1981.0,,,18.0313,82.0179,gppd
+139124,UPPER SINDH I& II,Hydro,105.0,"MW, basis not stated",,1996.0,,,34.198,75.1245,gppd
+139125,URAN GT,Gas,672.0,"MW, basis not stated",,1988.0,,,18.88,72.9715,gppd
+139126,URAN ONGC,Gas,62.6,"MW, basis not stated",,,Ongc Gas corp,,18.8681,72.9293,gppd
+139127,URI,Hydro,480.0,"MW, basis not stated",,1996.0,,,34.1442,74.1857,gppd
+139128,URI -II,Hydro,240.0,"MW, basis not stated",,2013.0,,,34.0921,74.0318,gppd
+139129,URUMI,Hydro,3.75,"MW, basis not stated",,2004.0,,,11.3727,76.0584,gppd
+139130,UTRAN CCCP EXT,Gas,374.571,"MW, basis not stated",,2009.0,,,21.2285,72.8705,gppd
+139131,UTRAULA TPP,Coal,90.0,"MW, basis not stated",,2012.0,,,27.3455,82.3166,gppd
+139132,Udumalpet Wind Farm,Wind,25.7,"MW, basis not stated",,,,,10.6143,77.237,gppd
+139133,VAIGAI DAM,Hydro,13.5,"MW, basis not stated",,1995.0,,,10.0537,77.5905,gppd
+139134,VAITARNA,Hydro,60.0,"MW, basis not stated",,1976.0,,,19.7674,73.502,gppd
+139135,VALANTHARVI GT,Gas,52.8,"MW, basis not stated",,2005.0,,,9.3279,78.9215,gppd
+139136,VALLUR ntpc/ntecl,Coal,1500.0,"MW, basis not stated",,2013.0,,,13.2371,80.3023,gppd
+139137,VALUTHUR GT,Gas,187.2,"MW, basis not stated",,2005.0,,,9.3484,78.9235,gppd
+139138,VARAHI,Hydro,460.0,"MW, basis not stated",,1999.0,,,13.6576,74.9484,gppd
+139139,VARDHAM BUDNI,Coal,25.8,"MW, basis not stated",,,Vardham Vardham group,,22.7808,77.6515,gppd
+139140,VARDHAM SATLAPUR,Coal,30.75,"MW, basis not stated",,,Vardham Vardham group,,23.0752,77.5526,gppd
+139141,VASAVADATTA CEMENT,Coal,50.7,"MW, basis not stated",,,Kesoram Industries ltd,,17.1605,77.293,gppd
+139142,VEMAGIRI CCCP,Gas,388.5,"MW, basis not stated",,2006.0,,,16.9238,81.8141,gppd
+139143,VENUNAGAR SUGAR,"Other (biomass, waste, geothermal, ...)",19.8,"MW, basis not stated",,,Shri Ssk ltd,,17.7382,75.3218,gppd
+139144,VIJAIPUR WORKS,Gas,75.0,"MW, basis not stated",,,National Ltd nfl),,24.4978,77.1513,gppd
+139145,VIJAYWADA,Coal,1260.0,"MW, basis not stated",,1987.0,,,16.5984,80.537,gppd
+139146,VIJAYWADA TPP-IV,Coal,500.0,"MW, basis not stated",,2009.0,,,16.5973,80.5382,gppd
+139147,VIJESWARAM GT,Gas,272.3,"MW, basis not stated",,1995.0,,,16.9345,81.7245,gppd
+139148,VIKRAM CEMENT,Coal,46.0,"MW, basis not stated",,,Vikram Vikram cement,,24.5753,74.8012,gppd
+139149,VINDH_CHAL STPS,Coal,4760.0,"MW, basis not stated",,2002.0,,,24.0983,82.6719,gppd
+139150,VIR,Hydro,9.0,"MW, basis not stated",,1975.0,,,18.121,74.0968,gppd
+139151,VISHNU PRAYAG,Hydro,400.0,"MW, basis not stated",,2006.0,,,30.5669,79.5468,gppd
+139152,VIZAG TPP,Coal,1040.0,"MW, basis not stated",,2015.0,,,17.5635,83.1382,gppd
+139153,Vaayu Ashti Wind Farm,Wind,50.4,"MW, basis not stated",,,Vaayu Renew,,19.108,74.9885,gppd
+139154,WADI CEMENT PLANT,Coal,75.0,"MW, basis not stated",,,Acc Acc ltd,,17.0552,76.9775,gppd
+139155,WANAKBORI,Coal,1470.0,"MW, basis not stated",,1986.0,,,22.8725,73.3588,gppd
+139156,WARDHA WARORA(Sai Wardha Power),Coal,540.0,"MW, basis not stated",,2010.0,,,20.2727,78.9792,gppd
+139157,WARDHA WORKS,Coal,80.0,"MW, basis not stated",,,Lloyds Industries ltd,,20.6964,78.6385,gppd
+139158,WARNA,Hydro,16.0,"MW, basis not stated",,1998.0,,,17.1401,73.866,gppd
+139159,WY.CANAL A -D,Hydro,62.4,"MW, basis not stated",,1991.0,,,30.3033,77.5684,gppd
+139160,Weizzmann Forex Idukki Wind Farm,Wind,3.6,"MW, basis not stated",,,Weizzmann Forex Limited,,9.8881,77.2216,gppd
+139161,Wind power project by Riddhi Siddhi Gluco Biols Limited (RSGBL),Wind,34.65,"MW, basis not stated",,,Riddhi Siddhi Gluco Biols Limited,,8.8709,77.4466,gppd
+139162,Wind power project in Rajasthan,Wind,42.0,"MW, basis not stated",,,Mytrah Energy (India) Limited,,27.1715,70.6877,gppd
+139163,YAMUNANAGAR TPP,Coal,600.0,"MW, basis not stated",,2007.0,,,30.1081,77.3257,gppd
+139164,YASHWANTRAO MOHITE,"Other (biomass, waste, geothermal, ...)",16.0,"MW, basis not stated",,,Yashwantrao Krishna ssk,,17.1653,74.2456,gppd
+139165,YELHANKA (DG),Oil,106.6,"MW, basis not stated",,1993.0,,,13.1156,77.5838,gppd
+139166,YERMARUS TPP,Coal,1600.0,"MW, basis not stated",,2016.0,,,16.2949,77.3568,gppd
+139167,Yelisirur wind power project,Wind,25.5,"MW, basis not stated",,,,,15.2758,75.5811,gppd
+139168,ZAWAR MINES,Coal,80.0,"MW, basis not stated",,,Hindustan Zinc ltd,,24.35,73.7477,gppd
+139169,iEnergy Theni Wind Farm,Wind,16.5,"MW, basis not stated",,,iEnergy Wind Farms,,9.9344,77.4768,gppd
+173954,,Solar PV,100.0,"MW, basis not stated",,,,Solar Energy Corporation of India Limited (SECI),23.45743,85.542547,osm
+181115,Sree Chithra Computer Centre,Data center,,,,,,,8.545778,76.906174,osm_dc
+181206,"Akshaya Center , Maikavu",Data center,,,,,,,11.402835,75.977199,osm_dc
+181239,G-Tech,Data center,,,,,,,10.580782,76.026312,osm_dc
+181246,st marys press,Data center,,,,,,,9.386972,76.842161,osm_dc
+181247,adharam writing center,Data center,,,,,,,9.387181,76.843182,osm_dc
+181250,Akshaya,Data center,,,,,,,9.562434,76.576921,osm_dc
+181251,"Akshaya Centre, Thottuva, Kuravilangad",Data center,,,,,,,9.755112,76.544135,osm_dc
+181256,Common dervice centre,Data center,,,,,,,9.244999,76.671007,osm_dc
+181257,"Akshaya Centre, Thripperumthura",Data center,,,,,,,9.287596,76.524649,osm_dc
+181258,asianet cable,Data center,,,,,,,9.252605,76.521714,osm_dc
+181259,,Data center,,,,,,,9.360079,76.588045,osm_dc
+181260,Gtec,Data center,,,,,,,11.312194,75.82772,osm_dc
+181261,Nortech Infonet Pvt,Data center,,,,,,,10.020168,76.30983,osm_dc
+181262,Zion Communication,Data center,,,,,,,9.330997,76.926391,osm_dc
+181263,computer center,Data center,,,,,,,9.569896,76.639761,osm_dc
+181274,Akshaya Centre,Data center,,,,,,,10.94632,76.138408,osm_dc
+181293,,Data center,,,,,,,11.245898,75.953947,osm_dc
+181337,,Data center,,,,,,,8.839418,76.639694,osm_dc
+181346,,Data center,,,,,,,9.283679,76.428153,osm_dc
+181349,akshaya centre,Data center,,,,,,,9.121738,76.657247,osm_dc
+181364,,Data center,,,,,,,9.461484,76.546943,osm_dc
+181365,computer cafe,Data center,,,,,,,24.268224,87.251208,osm_dc
+181367,Kuzhivilakonam Resident Welfare Society,Data center,,,,,,,8.375687,77.033342,osm_dc
+181375,Adhaar Seva Kendra,Data center,,,,,,,28.673117,77.170424,osm_dc
+181390,Akshaya E Center,Data center,,,,,,,10.42963,76.299786,osm_dc
+181436,Central Computer Lab,Data center,,,,,,Malda College,25.000615,88.136038,osm_dc
+181518,Netizens Digital Zone,Data center,,,,,,,18.408392,76.545962,osm_dc
+181547,MilkyUpizise,Data center,,,,,,MilkyUpizise,12.779408,80.041788,osm_dc
+181548,eShare.ai,Data center,,,,,,,17.422919,78.462401,osm_dc
+181553,DIGITAL COMPUTER CENTRE (DCC),Data center,,,,,,,25.595957,85.128276,osm_dc
+181564,Spatioworld Tracker GPS,Data center,,,,,,,23.86575,78.803177,osm_dc
+181599,Manoj Data Recovery services,Data center,,,,,,,17.50557,78.380666,osm_dc
+181607,Alliance Broadband Fibre Optic Connection,Data center,,,,,,Alliance Broadband,26.531567,89.030977,osm_dc
+181642,,Data center,,,,,,,12.870095,80.217165,osm_dc
+181705,royal computer and training centre,Data center,,,,,,,25.223842,84.264835,osm_dc
+181707,INSURENCE SURVICE CENTRE,Data center,,,,,,,29.135258,76.700456,osm_dc
+181711,Chayya computers works,Data center,,,,,,,25.625832,83.760227,osm_dc
+181733,csc computer classes,Data center,,,,,,,25.247678,86.949515,osm_dc
+181770,NTT,Data center,,,,,,NTT,13.193044,77.641615,osm_dc
+181785,Yotta Datacenter,Data center,,,,,,Yotta Datacenter Pvt Lmt,18.911859,73.200871,osm_dc
+181786,mee computer education,Data center,,,,,,,26.18353,91.781003,osm_dc
+181876,"Estamp office , Stamp Paper Office",Data center,,,,,,myself,10.445008,76.213338,osm_dc
+179930,Nxtra Data Chennai,Data center,,,,,,,12.83061,80.221016,osm_dc
+183689,NIO Datacenter,Data center,,,,,,,15.455904,73.801607,osm_dc
+183694,Reliance Communications Internet Data Center,Data center,,,,,,Reliance Communications,13.041385,77.532628,osm_dc
+183803,"Akshaya Centre, Palluruthy",Data center,,,,,,,9.92364,76.271238,osm_dc
+183805,RMS Dish Service Center,Data center,,,,,,RMS,9.330096,76.925621,osm_dc
+179996,,Data center,,,,,,,8.498102,76.946954,osm_dc
+183807,Computer Center,Data center,,,,,,,9.244685,76.519857,osm_dc
+183850,ISSDC,Data center,,,,,,,12.901692,77.369881,osm_dc
+184054,Mudra Computer Center,Data center,,,,,,Venu,9.977521,77.028034,osm_dc
+184109,PabPro Studio,Data center,,,,,,Peddler Media Network,30.754636,76.673232,osm_dc
+184186,Akshaya E Center,Data center,,,,,,,10.429623,76.299776,osm_dc
+184531,Government Data Centre,Data center,,,,,,,13.017761,80.239962,osm_dc
+184562,STTelemedia Global Data Centeres,Data center,,,,,,,12.981233,77.719978,osm_dc
+175945,CtrlS Mumbai,Data center,,,,,,,19.10828,73.023812,osm_dc
+177130,NTT Mumbai 7 Data Center,Data center,,,,,,,19.11453,72.891032,osm_dc
+178096,Pi Datacenters Amaravati,Data center,,,,,,,16.421101,80.558418,osm_dc
+185112,"naibe- numerology, tarot and reiki",Data center,,,,,,,21.103459,79.064372,osm_dc
+185407,,Data center,,,,,,,18.596243,73.689599,osm_dc
+176690,AdaniConneX Chennai 1,Data center,,,,,,,12.821585,80.22611,osm_dc
+185525,,Data center,,,,,,,18.353066,79.161795,osm_dc
+178374,NTT DC3,Data center,,,,,,NTT,13.038656,77.757839,osm_dc
+180444,NTT,Data center,,,,,,NTT,13.099009,80.166779,osm_dc
+185711,NTT DC building 1,Data center,,,,,,NTT,13.099255,80.166782,osm_dc
+185712,NTT DC building 2,Data center,,,,,,NTT,13.09857,80.166757,osm_dc
+180168,Digital Connexion DC,Data center,,,,,,Reliance,13.100325,80.164415,osm_dc
+180254,CtrlS Data Center Chennai,Data center,,,,,,CtrlS,13.107883,80.162616,osm_dc
+185715,Iron Mountain Data Center,Data center,,,,,,Iron Mountain,13.100481,80.168223,osm_dc
+185716,CHN-1 DC,Data center,,,,,,,13.100441,80.168756,osm_dc
+185717,CHN-2 DC,Data center,,,,,,,13.100533,80.16797,osm_dc
+185718,Colt Data Center,Data center,,,,,,Colt,13.091439,80.163305,osm_dc
+185929,CapitaLand Data Center,Data center,,,,,,,13.111397,80.160619,osm_dc
+185930,CapitaLand Data Center,Data center,,,,,,CapitaLand Group,13.111453,80.160339,osm_dc
+185938,Data Centre 03,Data center,,,under construction,,,,13.210223,77.764921,osm_dc
+185939,Data Centre 02,Data center,,,under construction,,,,13.21087,77.765095,osm_dc
+185940,Data Centre 01,Data center,,,under construction,,,,13.211519,77.76527,osm_dc

@@ -1,0 +1,332 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+12689,Güneş Enerji Santrali,Solar PV,9.1,"MW, basis not stated",,,,,37.587132,34.141995,"gppd, osm"
+12690,Adiyaman Hive,Solar PV,10.0,"MW, basis not stated",,,,,37.925,38.62,gppd
+12691,Akhisar Durasıl Güneş Enerji Santrali,Solar PV,19.75,"MW, basis not stated",,,,,38.930784,27.970186,"gppd, osm"
+12692,Güneş Enerji Santrali,Solar PV,7.0,"MW, basis not stated",,,,,38.728716,29.264954,"gppd, osm"
+12693,Akçaköy,Solar PV,8.5,"MW, basis not stated",,,,,38.823921,27.262809,"gppd, osm"
+12694,Güneş Enerji Santrali,Solar PV,8.4,"MW, basis not stated",,,,,38.282065,32.882865,"gppd, osm"
+12695,Araban,Solar PV,6.6,"MW, basis not stated",,,,,37.445873,37.995982,"gppd, osm"
+12696,Askale,Solar PV,5.9,"MW, basis not stated",,,,,39.938006,40.685561,"gppd, osm"
+12697,Astor,Solar PV,9.0,"MW, basis not stated",,2015.0,,,37.3743,38.5128,gppd
+12698,Güneş Enerji Santrali,Solar PV,10.0,"MW, basis not stated",,,,,37.183409,35.586686,"gppd, osm"
+12699,Burdur 18,Solar PV,8.3,"MW, basis not stated",,,,,37.507,30.012,gppd
+12700,Burdur 5,Solar PV,4.8,"MW, basis not stated",,,,,37.44,30.0,gppd
+12701,Güneş Enerji Santrali,Solar PV,15.0,"MW, basis not stated",,,,,38.674269,36.011594,"gppd, osm"
+12702,Güneş Enerji Santrali,Solar PV,7.0,"MW, basis not stated",,,,,38.2274,35.041084,"gppd, osm"
+12703,Güneş Enerji Santrali,Solar PV,12.0,"MW, basis not stated",,,,,38.657229,32.807306,"gppd, osm"
+12704,Cine,Solar PV,12.3,"MW, basis not stated",,,,,37.7,28.003,gppd
+12705,Corum,Solar PV,9.4,"MW, basis not stated",,,,,40.4887,34.8344,gppd
+12706,Cumra Koyuncu,Solar PV,18.5,"MW, basis not stated",,,,,37.46,32.705,gppd
+12707,Dayıcık Güneş Enerji Santrali,Solar PV,6.6,"MW, basis not stated",,,,BorusanEnBW Enerji,36.422781,33.323376,"gppd, osm"
+12708,Demercit,Solar PV,9.0,"MW, basis not stated",,,,,37.1994,36.4873,gppd
+12709,Denizli Karine,Solar PV,7.4,"MW, basis not stated",,,,,37.845,29.311,gppd
+12710,ReNOE Güneş Enerji Santrali,Solar PV,14.0,"MW, basis not stated",,,,Erikoğlu Sun Systems,37.868305,29.077431,"gppd, osm"
+12711,Derinkuyu Güneş Enerjisi Santrali,Solar PV,17.0,"MW, basis not stated",,,Derinkuyu TM,,38.419713,34.688184,"gppd, osm"
+12712,Güneş Enerji Santrali,Solar PV,10.0,"MW, basis not stated",,,,,38.78916,39.86526,"gppd, osm"
+12713,Erdemli,Solar PV,35.0,"MW, basis not stated",,,,,36.5465,34.1375,gppd
+12714,Enerjisa Karabük Güneş Enerji Santrali,Solar PV,7.0,"MW, basis not stated",,2017.0,,Enerjisa Elektrik,40.923071,32.709971,"gppd, osm"
+12715,Eğribayat,Solar PV,11.0,"MW, basis not stated",,,,,38.114,32.7823,gppd
+12716,Fadilli,Solar PV,4.8,"MW, basis not stated",,,,,38.94,33.665,gppd
+12717,Gaziantep,Solar PV,25.0,"MW, basis not stated",,,,,37.059,37.113,gppd
+12718,Güneş Enerji Santrali,Solar PV,7.0,"MW, basis not stated",,,,,38.393736,34.976085,"gppd, osm"
+12719,Gölmarmara Güneş Enerji Santrali,Solar PV,12.0,"MW, basis not stated",,,,Kamil Öz ve Mustafa Öz,38.729154,27.944205,"gppd, osm"
+12720,Imamoglu,Solar PV,5.2,"MW, basis not stated",,,,,37.326985,35.68401,"gppd, osm"
+12721,Incesu Asunim,Solar PV,3.7,"MW, basis not stated",,,,,38.7427,35.1301,gppd
+12722,Güneş Enerji Santrali,Solar PV,15.0,"MW, basis not stated",,,,,38.563563,35.174695,"gppd, osm"
+12723,Kahramanmaraş,Solar PV,19.0,"MW, basis not stated",,,,,37.24,36.8,gppd
+12724,Kaman,Solar PV,4.6,"MW, basis not stated",,,,,39.337432,33.544975,"gppd, osm"
+12725,Güneş Enerji Santrali,Solar PV,4.0,"MW, basis not stated",,,,,37.742474,33.486512,"gppd, osm"
+12726,Güneş Enerji Santrali,Solar PV,7.0,"MW, basis not stated",,,,,38.811829,35.215579,"gppd, osm"
+12727,Kayseri OSB,Solar PV,6.0,"MW, basis not stated",,,,,38.709,35.334,gppd
+12728,Kayseri OSB Güneş Enerjisi Santrali,Solar PV,55.0,"MW, basis not stated",,,,Kayseri OSB,38.710001,35.341043,"gppd, osm"
+12729,Korkuteli,Solar PV,4.5,"MW, basis not stated",,,,,37.122,30.2424,gppd
+12730,Kula Manisa,Solar PV,20.6,"MW, basis not stated",,,,,38.601,28.653,gppd
+12731,Kulu,Solar PV,4.0,"MW, basis not stated",,,,,38.93,33.065,gppd
+12732,Karatay Kızören Güneş Enerjisi Santrali,Solar PV,18.0,"MW, basis not stated",,,,,38.164173,33.209892,"gppd, osm"
+12733,Makascı Mühendislik Güneş Enerji Santrali,Solar PV,10.35,"MW, basis not stated",,2015.0,,Makascı Mühendislik,38.558196,31.611786,"gppd, osm"
+12734,Güneş Enerji Santrali,Solar PV,4.0,"MW, basis not stated",,,,,38.160424,33.178663,"gppd, osm"
+12735,Güneş Enerji Santrali,Solar PV,5.0,"MW, basis not stated",,,,,37.828381,29.225367,"gppd, osm"
+12736,Sarıoğlan,Solar PV,6.3,"MW, basis not stated",,,,,39.064,36.0549,gppd
+12737,Savcıllı,Solar PV,11.7,"MW, basis not stated",,,,,37.9678,28.7803,gppd
+12738,Sivas,Solar PV,19.1,"MW, basis not stated",,,,,39.773,36.927,gppd
+12739,Sizir,Solar PV,4.8,"MW, basis not stated",,,,,39.2845,35.8487,gppd
+12740,Güneş Enerji Santrali,Solar PV,5.2,"MW, basis not stated",,,,,38.644906,27.198972,"gppd, osm"
+12741,Güneş Enerji Santrali,Solar PV,4.6,"MW, basis not stated",,,,,38.653911,35.758932,"gppd, osm"
+12742,Tarsus,Solar PV,4.6,"MW, basis not stated",,,,,37.037,35.036,gppd
+12743,Turhal,Solar PV,4.8,"MW, basis not stated",,,,,40.3353,36.2349,gppd
+12744,Güneş Enerji Santrali,Solar PV,10.0,"MW, basis not stated",,,,,37.429226,36.922683,"gppd, osm"
+12745,Güneş Enerji Santrali,Solar PV,4.3,"MW, basis not stated",,,,,39.937679,41.398721,"gppd, osm"
+12746,Aktoprak Güneş Enerji Santrali,Solar PV,5.1,"MW, basis not stated",,,,,40.064197,41.20544,"gppd, osm"
+12747,Yalnız A,Solar PV,8.0,"MW, basis not stated",,,,,38.5966,39.1689,gppd
+12748,Yalnız B,Solar PV,30.0,"MW, basis not stated",,,,,38.614,39.173,gppd
+12749,Elazığ Güneş Enerji Santrali,Solar PV,7.41,"MW, basis not stated",,,,Tekno Ray Solar,38.613831,39.210597,"gppd, osm"
+12750,YeniFoca,Solar PV,6.6,"MW, basis not stated",,,,,38.712367,26.807048,"gppd, osm"
+12751,Yeniba,Solar PV,5.9,"MW, basis not stated",,,,,38.644366,26.836216,"gppd, osm"
+12752,T Dinamik Niğde Gölcük Güneş Enerji Santrali,Solar PV,5.0,"MW, basis not stated",,,,T Dinamik Enerji,38.251115,34.784547,"gppd, osm"
+12753,Güneş Enerji Santrali,Solar PV,6.2,"MW, basis not stated",,,,,37.488458,30.0182,"gppd, osm"
+12754,Güneş Enerji Santrali,Solar PV,5.0,"MW, basis not stated",,,,,38.672316,35.069345,"gppd, osm"
+12755,Solentegre Güneş Enerji Santrali,Solar PV,8.0,"MW, basis not stated",,,,Akfen Enerji,38.714702,39.126113,"gppd, osm"
+12756,Şeyhömer,Solar PV,5.5,"MW, basis not stated",,,,,36.3362,33.3224,gppd
+63561,Yeni Foça Güneş Enerji Santrali,Solar PV,6.0,"MW, basis not stated",,,,,38.658502,26.776931,osm
+63591,Sevinçler 1 Güneş Enerjisi Santrali,Solar PV,3.0,"MW, basis not stated",,,,,39.706395,26.25335,osm
+67057,Aydın Çine Güneş Enerjisi Santrali,Solar PV,5.5,"MW, basis not stated",,,,,37.615407,27.951174,osm
+67067,Güneş Enerji Santrali,Solar PV,35.0,"MW, basis not stated",,,,Fergün Enerji,37.109385,29.722521,osm
+67069,Diana Hotel Güneş Enerjisi Santrali,Solar PV,5.6,"MW, basis not stated",,,,Diana Hotel,37.171754,29.589446,osm
+67081,Fina Enerji Acıpayam Güneş Enerji Santrali,Solar PV,4.0,"MW, basis not stated",,,,Fina Enerji,37.361874,29.463663,osm
+67082,Yeşilvadi Güneş Enerjisi Santrali,Solar PV,6.61,"MW, basis not stated",,,,Akfen Enerji,37.411593,29.437013,osm
+67126,Manisa Maski Güneş Enerji Santrali,Solar PV,1.11,"MW, basis not stated",,,,Manisa Büyükşehir Belediyesi,38.644982,27.417287,osm
+67131,Fer Sa Salihli Dombaylı Güneş Enerjisi Santrali,Solar PV,6.99,"MW, basis not stated",,,,Fer Sa,38.582436,28.316779,osm
+67149,Özkoyuncu Madencilik Balıkesir Güneş Enerji Santrali,Solar PV,40.0,"MW, basis not stated",,,,Özkoyuncu Madencilik,39.691978,27.797194,osm
+67155,Karakuyu 1 Güneş Enerji Santrali,Solar PV,1.12,"MW, basis not stated",,,,,38.751278,29.109397,osm
+67159,Göğem Güneş Enerji Santrali,Solar PV,4.17,"MW, basis not stated",,,,,38.711181,29.541541,osm
+67161,Tepepınar 1-3 Güneş Enerji Santrali,Solar PV,1.96,"MW, basis not stated",,,,Zigana Enerji,39.013025,29.386556,osm
+67163,Uşak Rüzgar Santrali Hibrit GES,Solar PV,82.15,"MW, basis not stated",,2023.0,,Aydem Yenilenebilir Enerji,38.807851,29.941682,osm
+67179,Muratlı Karton Güneş Enerjisi Santrali,Solar PV,9.864,"MW, basis not stated",,2025.0,,Muratlı Karton Kağıt San.ve Tic. A.Ş.,41.188336,27.501719,osm
+67180,Tekirdağ Büyükşehir Belediyesi Günerş Enerjisi Santrali,Solar PV,2.2,"MW, basis not stated",,,,Tekirdağ Büyükşehir Belediyesi,41.299005,27.677421,osm
+67181,Soğuksu Güneş Enerji Santrali,Solar PV,8.3,"MW, basis not stated",,,,,40.215942,29.430404,osm
+86605,Kocadere Güneş Enerji Santrali,Solar PV,10.0,"MW, basis not stated",,,,Balres Elektrik Üretim A.Ş.,37.822694,29.239773,osm
+86606,Yarışlı Güneş Enerji Santrali,Solar PV,8.0,"MW, basis not stated",,,,Zen Enerji,37.639196,29.954649,osm
+88942,Mersin Gülnar KA Güneş Enerjisi Santrali,Solar PV,5.75,"MW, basis not stated",,,,Güner Enerji,36.387277,33.270024,osm
+89499,Işıkyuvar Enerji Güneş Enerjisi Santrali,Solar PV,2.3,"MW, basis not stated",,2015.0,,Işıkyuvar ve Işıkküre Enerji Elektronik İnş. San. ve Tic. Ltd. Şti.,36.968367,30.134235,osm
+89500,Taşkesiği Güneş Enerji Santrali,Solar PV,10.39,"MW, basis not stated",,,,Baltech Enerji,37.197851,30.070092,osm
+89508,Seydiköy Güneş Enerji Santrali,Solar PV,9.58,"MW, basis not stated",,2017.0,,,39.534582,30.097583,osm
+89512,Küçükköy Güneş Enerji Santrali,Solar PV,31.15,"MW, basis not stated",,,,Artıbir Enerji,37.078226,30.243034,osm
+89513,Ambassador Antalya Güneş Enerji Santrali,Solar PV,2.0,"MW, basis not stated",,,,Aşiyan İnş. Tic. Trz. Taş. A.Ş,37.099128,30.400103,osm
+89515,Akseki Büyükalan 1 Güneş Enerji Santrali,Solar PV,33.0,"MW, basis not stated",,2021.0,,,37.017363,31.738009,osm
+89519,Aksu Enerji Kayı Köyü Güneş Enerji Santrali,Solar PV,1.88,"MW, basis not stated",,,,Aksu Enerji,37.837272,30.488554,osm
+89520,Gönen Güneş Enerji Santrali,Solar PV,1.0,"MW, basis not stated",,,,Aksu Enerji,37.936322,30.537786,osm
+89526,Seydişehir Alüminyum Güneş Enerji Santrali,Solar PV,37.8,"MW, basis not stated",,,,Seydişehir Alüminyum,37.435093,31.84746,osm
+89537,Konar Enerji Konya Hadım Güneş Enerji Santrali,Solar PV,5.9,"MW, basis not stated",,,,Konar Enerji,36.923777,32.690776,osm
+89540,Kıvanç II - Güneş Enerji Santrali,Solar PV,52.5,"MW, basis not stated",,2020.0,,,36.533407,33.260163,osm
+89545,Teksin Enerji Güneş Enerji Santrali,Solar PV,33.12,"MW, basis not stated",,,,Teksin Enerji,37.182308,33.318706,osm
+89549,Halis Cem Enerji,Solar PV,2.0,"MW, basis not stated",,,,,37.295728,33.543498,osm
+89550,Dora Otomotiv Güneş Enerji Santrali,Solar PV,15.0,"MW, basis not stated",,,,Dora Otomotiv Cam San ve Tic. A.Ş.,37.298935,33.50025,osm
+89551,,Solar PV,2.0,"MW, basis not stated",,,,,37.302457,33.510134,osm
+89553,Konya Apa Güneş Enerjisi Santrali,Solar PV,15.7,"MW, basis not stated",,,,Limak Enerji,37.375045,32.545035,osm
+89555,Konya Çumra Güneş Enerji Santrali,Solar PV,5.91,"MW, basis not stated",,,,,37.437084,32.715947,osm
+89561,Güneş Enerji Santrali,Solar PV,6.0,"MW, basis not stated",,,,,37.919762,32.713189,osm
+89570,Mcn Elektrik Üretim LTD Şti Güneş Enerji Santral Proje Alanı,Solar PV,2.0,"MW, basis not stated",,,,,37.909125,32.745789,osm
+89571,Karatay Gamages Güneş Enerji Santrali,Solar PV,1.1,"MW, basis not stated",,,,Gamages,37.935625,32.728987,osm
+89572,Omega Güneş Enerji Santrali,Solar PV,5.72,"MW, basis not stated",,2015.0,,Omega Enerji,37.957781,32.771562,osm
+89573,Karadona Güneş Enerji Santrali,Solar PV,5.9,"MW, basis not stated",,,,,38.051011,33.020442,osm
+89577,Haydarlı Güneş Enerji Santrali,Solar PV,1.65,"MW, basis not stated",,2017.0,,,38.25945,30.399736,osm
+89614,,Solar PV,5.86,"MW, basis not stated",,,,Çavuşoğlu Enerji Güneş Enerji Santrali,39.405771,31.041945,osm
+89625,EkoRE Konya Kulu Güneş Enerji Santrali,Solar PV,5.0,"MW, basis not stated",,,,EkoRE Enerji,39.011818,33.002095,osm
+89627,Ekonova Güneş Enerji Santrali,Solar PV,5.0,"MW, basis not stated",,,,,39.374769,32.095778,osm
+89628,Kıranharman Güneş Enerji Santrali,Solar PV,6.2,"MW, basis not stated",,,,,39.698169,31.968092,osm
+89634,Besa Grup Haymana Güneş Enerji Santrali,Solar PV,4.0,"MW, basis not stated",,,,Besa İnşaat,39.267644,32.746154,osm
+89651,,Solar PV,3.14,"MW, basis not stated",,,,,39.986476,32.256204,osm
+89661,Ankara Büyükşehir Belediyesi Çatı Uygulamalı  10 MW Güneş Enerji Santrali,Solar PV,10.0,"MW, basis not stated",,,,Ankara Büyükşehir Belediyesi,39.944843,32.779055,osm
+89667,Hasanoğlan Güneş Enerji Santrali,Solar PV,5.9,"MW, basis not stated",,2016.0,,YBT Enerji,39.977497,33.210002,osm
+89669,Kalecik Güneş Enerjisi Santrali,Solar PV,2.02,"MW, basis not stated",,,,Mehmet Dora,40.125839,33.424652,osm
+89670,Gelal Çorap GES,Solar PV,5.03,"MW, basis not stated",,,,,40.483535,33.270606,osm
+89677,Şişecam 6MW Güneş Enerjisi Santrali,Solar PV,6.0,"MW, basis not stated",,,,,36.89606,34.804292,osm
+89685,Karapınar Güneş Enerji Santrali,Solar PV,1350.0,MWdc,,2020.0,Kalyon Group,Kalyon Enerji,37.80037,33.594137,osm
+89687,GİTAŞ-1 Güneş Enerji Santrali,Solar PV,14.0,"MW, basis not stated",,,,Masfen,37.733041,33.557405,osm
+89692,Yaysun Güneş Enerji Santrali,Solar PV,12.7,"MW, basis not stated",,2018.0,,Akfen Enerji,37.818101,34.187229,osm
+89693,Cıngıllı Güneş Enerji Santrali,Solar PV,26.0,"MW, basis not stated",,,,Cıngıllı Organik Tarım,37.770854,34.35739,osm
+89695,Bor-3 GES,Solar PV,100.0,"MW, basis not stated",,,,Kalyon Enerji,37.787137,34.452982,osm
+89703,Adana Çimento Güneş Enerjisi Santrali,Solar PV,1.48,"MW, basis not stated",,,,Adana Çimento,36.959394,35.44737,osm
+89704,Adana Yeniyayla GES,Solar PV,3.0,"MW, basis not stated",,2015.0,,T Dinamik Enerji,37.095965,35.573163,osm
+89715,T Dinamik Osmaniye Bahçe GES,Solar PV,3.2,"MW, basis not stated",,,,T Dinamik Enerji,37.19939,36.48776,osm
+89716,Güneş Enerji Santrali,Solar PV,25.0,"MW, basis not stated",,,,,37.071167,36.683864,osm
+89723,Safteks Çatı Üstü GES,Solar PV,4.65,"MW, basis not stated",,,,,37.443977,36.888788,osm
+89726,Aksaray İncesu Köyü Güneş Enerji Santrali,Solar PV,2.0,"MW, basis not stated",,2016.0,,Sancak Enerji,38.205241,33.783817,osm
+89736,Halk Enerji Güneş Enerjisi Santrali,Solar PV,5.3,"MW, basis not stated",,,,Halk Enerji,38.844879,33.761246,osm
+89738,Ceges Elektrik Üretim Güneş Enerjisi Santrali,Solar PV,1.0,"MW, basis not stated",,,,Ceges Elektrik Üretim,39.013025,33.590192,osm
+89742,Edikli Güneş Enerji Santrali,Solar PV,10.0,"MW, basis not stated",,,,Edikli GES Enerji A.Ş.,38.285605,34.962757,osm
+89744,Özkoyuncu Madencilik Güneş Enerji Santrali,Solar PV,6.4,"MW, basis not stated",,,,Özkoyuncu Madencilik,38.287305,35.10068,osm
+89756,Kırşehir Petlas GES,Solar PV,17.0,"MW, basis not stated",,,,Petlas,39.120786,34.224702,osm
+89758,Çemaş Döküm  GES,Solar PV,13.18,"MW, basis not stated",,,,Çemaş Döküm Sanayi A.Ş.,39.2494,34.121717,osm
+89769,Metal Matris Çatı Üzeri GES,Solar PV,1.15,"MW, basis not stated",,,,Metal Matris,38.704381,35.36897,osm
+89771,Has Çelik Güneş Enerji Santrali,Solar PV,4.43,"MW, basis not stated",,,,Has Çelik,38.667268,35.468144,osm
+89781,Entar Enerji Güneş Enerjisi Santrali,Solar PV,8.0,"MW, basis not stated",,,,Entar Enerji,38.68463,36.27614,osm
+89783,Sarıoğlan Güneş Enerji Santrali,Solar PV,6.5,"MW, basis not stated",,,,Asumin Türkiye,39.086732,35.9452,osm
+89793,Karamelik Köyü Çolak Güneş Enerjisi Santrali,Solar PV,4.5,"MW, basis not stated",,,,,36.797458,37.235173,osm
+89794,Erkan HATABAY Güneş Enerji Santrali,Solar PV,1.03,"MW, basis not stated",,,,Erkan HATABAY,36.792545,37.239843,osm
+89797,Lidersan Güneş Enerji Santrali,Solar PV,34.4,"MW, basis not stated",,,,Lidersan Sağlık ve Gıda Ürünleri A.Ş.,36.886649,37.459466,osm
+89800,Asude Enerji Güneş Enerji Santrali,Solar PV,9.57,"MW, basis not stated",,2017.0,,Asude Enerji,37.058773,37.113028,osm
+89801,Gaziantep-1-1/2-1/3-1 GES,Solar PV,65.0,"MW, basis not stated",,,,Kalyon Enerji,36.953257,37.177978,osm
+89803,GASKİ Güneş Enerji Santrali,Solar PV,1.0,"MW, basis not stated",,,,Gaziantep Büyükşehir Belediyesi ( GASKİ ),37.217982,37.301292,osm
+89805,Sasa Gaziantep Arıl GES,Solar PV,45.0,"MW, basis not stated",,,,SASA Polyester Sanayi A.Ş.,37.134334,37.574517,osm
+89808,Gürteks GES-1 -2,Solar PV,16.0,"MW, basis not stated",,,,Gürteks İplik San. ve Tic. A.Ş.,37.141515,37.625104,osm
+89809,Hancağız Barajı GES,Solar PV,5.0,"MW, basis not stated",,2024.0,,,36.962718,37.894869,osm
+89810,Güneş Enerji Santrali,Solar PV,1.0,"MW, basis not stated",,,,,37.087066,37.817736,osm
+89811,Pirim Gıda Güneş Enerji Santrali,Solar PV,11.0,"MW, basis not stated",,2017.0,,Pirim Gıda A.Ş.,37.048899,38.129294,osm
+89812,,Solar PV,8.4,"MW, basis not stated",,,,Tiryaki Tahıl ve Yem Tic. A.Ş.,37.189399,38.059545,osm
+89826,Besni Güneş Enerji Santrali,Solar PV,6.0,"MW, basis not stated",,,,MEES Solar Enerji,37.701691,37.871555,osm
+89829,Adıyaman Çamgazi Barajı Güneş Enerji Santrali,Solar PV,2.0,"MW, basis not stated",,,,,37.694489,38.145792,osm
+89832,Doğanşehir Güneş Enerji Santrali,Solar PV,4.72,"MW, basis not stated",,,,,38.050774,37.806669,osm
+89834,TPAO GES,Solar PV,4.0,"MW, basis not stated",,,,TPAO,37.867764,38.549186,osm
+89844,Harran Üniversitesi Güneş Enerji Santrali,Solar PV,5.0,"MW, basis not stated",,,,Harran Üniversitesi,37.185162,38.998253,osm
+89845,Güneş Enerji Santrali,Solar PV,8.1,"MW, basis not stated",,,,Karacadağ Solar Elektrik Ürt. A. Ş.,37.218066,39.010403,osm
+89848,Yeşilyurt Demir Çelik GES,Solar PV,80.0,"MW, basis not stated",,,,Yeşilyurt Demir Çelik,37.159969,39.520869,osm
+89849,Hitit Enerji Güneş Enerji,Solar PV,20.0,"MW, basis not stated",,,,,37.208001,39.447559,osm
+89852,Viranşehir Güneş Enerji Santrali,Solar PV,191.4,"MW, basis not stated",,,,Eksim Enerji,37.168384,39.551032,osm
+89854,Gapsan Tekstil'in Güneş Enerji Santrali,Solar PV,10.0,"MW, basis not stated",,,,,37.428887,38.799977,osm
+89857,Hilvan Güneş Enerji Santrali,Solar PV,37.0,"MW, basis not stated",,,,,37.505638,38.906557,osm
+89858,Karpay GES,Solar PV,2.3,"MW, basis not stated",,,,,37.508245,38.891877,osm
+89860,Yeşilyurt Demir Çelik GES,Solar PV,50.0,"MW, basis not stated",,,,Yeşilyurt Demir Çelik,37.531385,38.947612,osm
+89872,Başarı Enerji Siverek GES,Solar PV,32.0,"MW, basis not stated",,,,Başarı Enerji,37.679444,39.399149,osm
+89873,Siverek GES,Solar PV,24.0,"MW, basis not stated",,2025.0,,Altek Döküm,37.685666,39.407995,osm
+89878,Sincik GES,Solar PV,9.84,"MW, basis not stated",,,,Tektuğ Elektrik,38.023013,38.628531,osm
+89882,Güneş Enerji Santrali,Solar PV,9.1,"MW, basis not stated",,,,,37.521507,39.494614,osm
+89883,Eyüpnebi Güneş Enerji Santrali,Solar PV,21.71,"MW, basis not stated",,,,Aldo Enerji,37.394277,39.672574,osm
+89885,Viranşehir 5-7-8 GES,Solar PV,195.0,"MW, basis not stated",,,,Kalyon Enerji,37.406409,39.934687,osm
+89890,Diyarbakır Kayapınar Güneş Enerji Santrali,Solar PV,2.0,"MW, basis not stated",,,,,37.936978,40.021402,osm
+89894,Dimer Mermer Güneş Enerji Santrali,Solar PV,1.0,"MW, basis not stated",,,,,38.043993,40.08267,osm
+89911,İota Güneş Enerji Santrali,Solar PV,12.97,"MW, basis not stated",,,,Akfen Enerji,38.308749,38.45401,osm
+89912,Malatya İnönü Üniversitesi Güneş Enerji Santrali,Solar PV,5.3,"MW, basis not stated",,,,Malatya İnönü Üniversitesi,38.320531,38.438724,osm
+89919,Kangal Rüzgar Santrali Hibrit GES,Solar PV,40.0,"MW, basis not stated",,,,Ece Tur İnşaat,39.054658,37.226204,osm
+89920,Hamal Güneş Enerji Santrali,Solar PV,11.0,"MW, basis not stated",,2018.0,,YBT Enerji,39.093827,37.332661,osm
+89928,Keban Barajı Yüzer GES,Solar PV,1.0,"MW, basis not stated",,,,,38.860626,38.905142,osm
+89934,Ergani Limak Çimento GES,Solar PV,3.9,"MW, basis not stated",,,,,38.276311,39.741118,osm
+89944,Güneş Enerji Santrali,Solar PV,1.22,"MW, basis not stated",,,,,39.718937,39.528119,osm
+89946,Eldivan Güneş Enerji Santrali,Solar PV,7.77,"MW, basis not stated",,2018.0,,,40.52033,33.577267,osm
+89974,Kuşoturağı Güneş Enerji Santrali,Solar PV,5.5,"MW, basis not stated",,2017.0,,Akfen Enerji,40.296767,36.045281,osm
+89975,Boyalı Güneş Enerji Santrali,Solar PV,11.28,"MW, basis not stated",,,,Akfen Yenilenebilir Enerji,40.513918,35.660618,osm
+89977,Tokat Gaziosmanpaşa Üniversitesi GES,Solar PV,2.0,"MW, basis not stated",,2026.0,,,40.322621,36.480194,osm
+89978,Altınbaşak GES,Solar PV,2.8,"MW, basis not stated",,,,,40.903483,35.514242,osm
+89979,Akören Güneş Enerji Santrali,Solar PV,5.5,"MW, basis not stated",,,,Ümitli Enerji A.Ş.,41.171922,35.484905,osm
+90026,Mardin Güneş Enerjisi Santrali,Solar PV,9.0,"MW, basis not stated",,,,RA Güneş Enerjisi Üretim Sanayi ve Ticaret A.Ş.,37.269874,40.751863,osm
+90027,Mardin Çimento Güneş Enerji Santrali,Solar PV,9.77,"MW, basis not stated",,,,Mardin Çimento,37.340721,40.804902,osm
+90028,Nusaybin Güneş Enerji Santrali,Solar PV,18.0,"MW, basis not stated",,,,Eda Solar Enerji Üretim Depolama A.Ş.,37.118674,41.26556,osm
+90030,Güneş Enerji Santrali,Solar PV,5.0,"MW, basis not stated",,,,,37.296883,41.381955,osm
+90032,Eti Bakır 2 GES,Solar PV,52.0,"MW, basis not stated",,,,Eti Bakır,37.501798,40.324826,osm
+90033,Dicle Üniversitesi Güneş Enerji Santrali,Solar PV,12.9,"MW, basis not stated",,,,Dicle Üniversitesi,37.915049,40.269318,osm
+90038,Güneş Enerji Santrali,Solar PV,2.0,"MW, basis not stated",,,,ER-KE Enerji,37.596976,41.387622,osm
+90040,Güneş Enerji Santrali,Solar PV,4.5,"MW, basis not stated",,,,Üçyol Dayanıklı Tüketim Malları Tekstil ve Dış Ticaret A.Ş,37.70642,41.496251,osm
+90042,Modern Tuana ve Taykar Güneş Enerji Santrali,Solar PV,6.0,"MW, basis not stated",,,,Modern Tuana ve Taykar Güneş Enerji Santrali,37.820469,41.270691,osm
+90043,Tüpraş Batman Rafineri GES,Solar PV,7.75,"MW, basis not stated",,,,,37.878588,41.139687,osm
+90046,Medipol GES 2,Solar PV,18.0,"MW, basis not stated",,,,Medipol Üniversitesi,37.931334,41.730851,osm
+90047,Siirt Çimento GES 1,Solar PV,10.0,"MW, basis not stated",,,,Siirt Çimento,37.963779,41.708091,osm
+90048,Siirt Çimento GES 2,Solar PV,6.0,"MW, basis not stated",,,,Siirt Çimento,37.956609,41.707892,osm
+90049,Işık Kurtalan GES,Solar PV,10.0,"MW, basis not stated",,2024.0,,Işık Plastik Sanayi ve Dış Ticaret Pazarlama AŞ,37.945034,41.74192,osm
+90050,Akçalı Güneş Enerji Santrali,Solar PV,17.5,"MW, basis not stated",,,,Medipolitan Sağlık ve Eğitim Hizmetleri A.Ş,37.927734,41.773433,osm
+90051,Kozluk Yazpınar GES,Solar PV,1.0,"MW, basis not stated",,,,,38.171357,41.616148,osm
+90052,,Solar PV,2.0,"MW, basis not stated",,,,,37.514897,42.430192,osm
+90057,Güneş Enerji Santrali,Solar PV,80.0,"MW, basis not stated",,,,Cengiz Enerji,38.828051,40.689191,osm
+90058,Güneş Enerji Santrali,Solar PV,80.0,"MW, basis not stated",,,,Cengiz Enerji,38.822272,40.686923,osm
+90062,Güneş Eneji Santrali,Solar PV,4.0,"MW, basis not stated",,,,Tatvan Belediyesi,38.588151,42.323818,osm
+90065,Alages Adilcevaz solar farm,Solar PV,24.0,"MW, basis not stated",,2020.0,,Gülbahar Elektrik Üretim AS,38.91523,42.616,osm
+90066,Bağlama Güneş Enerji Santrali,Solar PV,50.0,"MW, basis not stated",,,,Ares Elektrik,38.309,42.908536,osm
+90069,TRT Van Güneş Enerji Santrali,Solar PV,3.4,"MW, basis not stated",,,,TRT,38.588901,43.269112,osm
+90071,Arısu Güneş Enerji Santrali,Solar PV,45.0,"MW, basis not stated",,,,Erciyes Anadolu Holding,38.620622,43.209388,osm
+90099,Aktoprak Güneş Enerji Santrali,Solar PV,5.1,"MW, basis not stated",,,,Çalık Enerji,40.063871,41.205206,osm
+90531,Medcem Çimento GES,Solar PV,9.95,"MW, basis not stated",,,,Medcem Çimento,36.263798,33.7271,osm
+90536,Karaman Ayrancı G24 YEKA Solar Power Plant,Solar PV,350.0,"MW, basis not stated",,2026.0,,Temmuz Güneş Enerji Üretim Sanayi ve Ticaret A.Ş.,37.309581,33.807536,osm
+90543,Astor Enerji Bozova Güneş Enerji Santrali,Solar PV,9.97,"MW, basis not stated",,,,Astor Enerji,37.427045,38.210266,osm
+90548,İdil Güneş Enerji Santrali,Solar PV,10.0,"MW, basis not stated",,,,MZ Solar Müh. Dan. İnş. San. ve Tic. Ltd. Şti.,37.325914,41.775637,osm
+90549,Güneş Enerji Santrali,Solar PV,37.0,"MW, basis not stated",,,,Akfen Holding,38.379453,43.207787,osm
+143791,Afşin Elbistan Termik Santrali,Coal,2795.0,"MW, basis not stated",,,EÜAŞ,EÜAŞ,38.3537,36.981,gppd
+143792,Aksa Antalya Doğalgaz Santrali,Gas,900.0,"MW, basis not stated",,2008.0,Aksa Enerji,Aksa Enerji,37.1203,30.6016,gppd
+143793,Alaşehir,"Other (biomass, waste, geothermal, ...)",45.0,"MW, basis not stated",,2015.0,Zorlu Enerji,Zorlu Enerji,38.4002,28.4311,gppd
+143794,Altınkaya Dam,Hydro,700.0,"MW, basis not stated",,,,,41.3668,35.7244,gppd
+143795,Ambarlı A Doğalgaz Santrali,Gas,816.0,"MW, basis not stated",,,EÜAŞ,,40.9793,28.6994,gppd
+143796,Ambarlı B Doğalgaz Santrali,Gas,1351.0,"MW, basis not stated",,,EÜAŞ,,40.9834,28.6921,gppd
+143797,Aslantaş Dam,Hydro,138.0,"MW, basis not stated",,,,,40.9368,36.6491,gppd
+143798,Atatürk Dam,Hydro,2400.0,"MW, basis not stated",,,,,37.4825,38.3186,gppd
+143799,Balabani,Wind,50.0,"MW, basis not stated",,2011.0,,,41.071,27.6465,gppd
+143800,Bandirma 2 Doğalgaz Santrali,Gas,607.0,"MW, basis not stated",,,Enerjisa Elektrik,Enerjisa Elektrik,40.3083,27.7687,gppd
+143802,Bandırma Kurşunlu,Wind,87.0,"MW, basis not stated",,,,Borusan EnBW Enerji,39.7434,28.0744,gppd
+143803,Batman Dam,Hydro,198.0,"MW, basis not stated",,,,,38.1602,41.2026,gppd
+143804,Baymina Ankara Doğalgaz Santrali,Gas,798.0,"MW, basis not stated",,,Baymina Enerji,Baymina Enerji,39.7773,32.4022,gppd
+143805,Berke Dam,Hydro,510.0,"MW, basis not stated",,,,,37.3731,36.4615,gppd
+143806,Birecik Dam,Hydro,672.0,"MW, basis not stated",,,,,37.0542,37.8901,gppd
+143807,Bolu Göynük power station,Coal,270.0,"MW, basis not stated",,2015.0,Aksa Enerji,,40.2514,30.8129,gppd
+143808,Borçka Dam,Hydro,300.0,"MW, basis not stated",,,,,41.3507,41.6834,gppd
+143809,Bosen Bursa Doğalgaz Santrali,Gas,264.0,"MW, basis not stated",,,Bosen Enerji,,40.2377,28.9534,gppd
+143810,Boyabat Dam,Hydro,513.0,"MW, basis not stated",,,,,41.3391,35.0033,gppd
+143811,Bozcaada,Wind,10.0,"MW, basis not stated",,2000.0,,,39.8311,25.9721,gppd
+143812,Bozyaka,Wind,13.0,"MW, basis not stated",,2012.0,,,38.7463,26.9403,gppd
+143813,Bursa Doğalgaz Santrali,Gas,1432.0,"MW, basis not stated",,1993.0,EÜAŞ,EÜAŞ,40.2952,29.0736,gppd
+143815,Cenal power station,Coal,1320.0,"MW, basis not stated",,2017.0,Cenal Elektrik,,40.4167,27.3183,gppd
+143816,Cengiz Enerji Samsun,Gas,849.0,"MW, basis not stated",,,Cengiz Enerji,Cengiz Enerji,41.2393,36.4799,gppd
+143817,Deniz,"Other (biomass, waste, geothermal, ...)",24.0,"MW, basis not stated",,2012.0,Kipaş Holding Enerji Grubu,Kipaş Holding Enerji Grubu,37.8592,27.6145,gppd
+143818,Deriner Dam,Hydro,670.0,"MW, basis not stated",,,,,41.1696,41.8697,gppd
+143819,Devecikonağı Dam,Hydro,29.0,"MW, basis not stated",,,,,39.8756,28.5754,gppd
+143820,Dicle Dam,Hydro,110.0,"MW, basis not stated",,,,,38.348,40.0197,gppd
+143821,Dora 3,"Other (biomass, waste, geothermal, ...)",34.0,"MW, basis not stated",,2013.0,MB Holding,MB Holding,37.857,28.0716,gppd
+143823,Efeler,"Other (biomass, waste, geothermal, ...)",114.0,"MW, basis not stated",,2014.0,Mogan Enerji,Gürmat Elektrik Üretim A.Ş.,37.8656,27.6474,gppd
+143824,Enka Adapazarı Doğalgaz Santrali,Gas,770.0,"MW, basis not stated",,,Enka Elektrik,,40.866,30.3873,gppd
+143825,Enka Gebze Doğalgaz Santrali,Gas,1595.0,"MW, basis not stated",,2002.0,Enka Elektrik,Enka Enerji,40.7638,30.393,gppd
+143826,Enka İzmir Doğalgaz Santrali,Gas,1520.0,"MW, basis not stated",,2003.0,Enka Elektrik,Enka Enerji,38.7467,26.9563,gppd
+143827,Erzin Doğalgaz Santrali,Gas,904.0,"MW, basis not stated",,,Akenerji,Akenerji,36.9271,36.0534,gppd
+143828,EÜAS Ambarlı FO Sant. Istanbul,Oil,630.0,"MW, basis not stated",,,,,40.9787,28.6993,gppd
+143829,EÜAS Hopa Termik Sant. Artvin,Oil,50.0,"MW, basis not stated",,,,,41.4193,41.4393,gppd
+143830,GERES,Wind,27.5,"MW, basis not stated",,2014.0,,,39.2092,27.8989,gppd
+143831,Galip Hoca Germencik,"Other (biomass, waste, geothermal, ...)",47.0,"MW, basis not stated",,2009.0,Güriş Holding,Mogan Enerji,37.8845,27.6304,gppd
+143832,Gezende Dam,Hydro,159.0,"MW, basis not stated",,,,,36.5285,33.1943,gppd
+143833,Gökçekaya Dam,Hydro,278.0,"MW, basis not stated",,,,,40.0332,31.016,gppd
+143834,Gümüşköy,"Other (biomass, waste, geothermal, ...)",13.0,"MW, basis not stated",,,Zorlu Enerji,BM Holding Enerji Grubu,37.8534,27.4658,gppd
+143835,Hamitabat Termik Santrali,Gas,1156.0,"MW, basis not stated",,,Limak Enerji,,41.4827,27.3366,gppd
+143836,Hasan Uğurlu Dam,Hydro,500.0,"MW, basis not stated",,,,,40.9367,36.6493,gppd
+143837,Hirfanlı Dam,Hydro,128.0,"MW, basis not stated",,,,,39.2731,33.5184,gppd
+143838,Ilısu Dam,Hydro,1200.0,"MW, basis not stated",,,,,37.5302,41.8529,gppd
+143839,Kangal power station,Coal,537.0,"MW, basis not stated",,1993.0,Konya Şeker Enerji,,39.0774,37.2958,gppd
+143840,Kapidag,Wind,28.0,"MW, basis not stated",,,,,40.489,27.6896,gppd
+143841,Karakaya Dam,Hydro,1800.0,"MW, basis not stated",,,,,38.2264,39.1353,gppd
+143842,Karkamış Dam,Hydro,192.0,"MW, basis not stated",,2000.0,,,36.8697,38.0307,gppd
+143843,Keban Dam,Hydro,1330.0,"MW, basis not stated",,,,,38.8055,38.7591,gppd
+143844,Kemerköy power station,Coal,630.0,"MW, basis not stated",,1994.0,Limak Enerji,,37.0354,27.9011,gppd
+143845,Kizildere 2,"Other (biomass, waste, geothermal, ...)",80.0,"MW, basis not stated",,2013.0,Zorlu Enerji,,37.9499,28.8354,gppd
+143846,Kütahya,Coal,50.0,"MW, basis not stated",,,Kardemir A.Ş.,,41.51,31.9,gppd
+143847,Kılıçkaya Dam,Hydro,124.0,"MW, basis not stated",,,,,40.242,38.1859,gppd
+143848,Kızıldere (Zorlu),"Other (biomass, waste, geothermal, ...)",15.0,"MW, basis not stated",,,MB Holding,Zorlu Enerji,37.9499,28.8354,gppd
+143849,Menzelet Dam,Hydro,248.0,"MW, basis not stated",,,,,37.6766,36.8505,gppd
+143850,Muratlı Dam,Hydro,115.0,"MW, basis not stated",,,,,41.4683,41.7137,gppd
+143851,OMV Samsun Doğalgaz Santrali,Gas,887.0,"MW, basis not stated",,2013.0,OMV Samsun Elektrik,Bilgin Enerji,41.24,36.4767,gppd
+143852,Obruk Dam,Hydro,202.0,"MW, basis not stated",,,,,40.7702,34.7913,gppd
+143853,Orhaneli power station,Coal,210.0,"MW, basis not stated",,1992.0,EÜAŞ,,39.9502,28.8709,gppd
+143854,Osmaniye,Wind,135.0,"MW, basis not stated",,,,Zorlu Enerji,37.1741,36.6137,gppd
+143855,Oymapinar Dam,Hydro,540.0,"MW, basis not stated",,,,,36.9086,31.5316,gppd
+143856,Pamukören,"Other (biomass, waste, geothermal, ...)",68.0,"MW, basis not stated",,2014.0,Çelikler Enerji,Çelikler Enerji,37.9171,28.5297,gppd
+143857,Pamukören 2,"Other (biomass, waste, geothermal, ...)",23.0,"MW, basis not stated",,,Çelikler Enerji,Çelikler Enerji,37.9171,28.5297,gppd
+143858,Polat power station,Coal,51.0,"MW, basis not stated",,2013.0,Polat Elektrik Üretim,,39.616,29.4429,gppd
+143859,Samsun1-2,Oil,162.6,"MW, basis not stated",,,,,41.2408,36.457,gppd
+143860,Sarıyar Dam,Hydro,160.0,"MW, basis not stated",,,,,40.04,31.4144,gppd
+143861,Seyitömer power station,Coal,600.0,"MW, basis not stated",,1978.0,Çelikler Elektrik,,39.5736,29.8822,gppd
+143862,Sir,Hydro,284.0,"MW, basis not stated",,,,,37.5009,36.5967,gppd
+143863,Soma power station,Coal,990.0,"MW, basis not stated",,1986.0,EÜAŞ,,39.1953,27.6357,gppd
+143864,Tokat,Wind,40.0,"MW, basis not stated",,2011.0,,,40.1824,27.6896,gppd
+143865,Tunçbilek Kütahya power station,Coal,365.0,"MW, basis not stated",,1975.0,EÜAŞ,,39.6285,29.4623,gppd
+143866,Turcas Denizli Doğalgaz S.,Gas,775.0,"MW, basis not stated",,2013.0,Turcas Elektrik,RWE Turcas Güney Elektrik Üretim A.Ş.,37.8504,29.4152,gppd
+143867,Unimar Marmara Ereğlisi Doğalgaz Kombine Çevrim Santrali,Gas,478.0,"MW, basis not stated",,,Uni-Mar Enerji,EÜAŞ,41.0072,27.9736,gppd
+143868,Yatağan power station,Coal,630.0,"MW, basis not stated",,,Bereket Enerji,,37.3317,28.1017,gppd
+143869,Yeniköy power station,Coal,420.0,"MW, basis not stated",,1986.0,IC İçtaş Enerji,,37.1405,27.8719,gppd
+143870,Yunus Emre Termik Santrali,Coal,145.0,"MW, basis not stated",,,Naskan Energy,Doruk Madencilik,39.9839,31.6349,gppd
+143871,Zonguldak Eren (ZETES),Coal,2090.0,"MW, basis not stated",,,Eren Enerji,Eren Enerji,41.5035,31.8875,gppd
+143872,Çan-1 power station,Coal,320.0,"MW, basis not stated",,2003.0,EÜAŞ,,40.0232,26.9768,gppd
+143873,Çatalan Dam,Hydro,169.0,"MW, basis not stated",,,,,37.0368,35.3414,gppd
+143874,Çatalağzı-B power station,Coal,314.0,"MW, basis not stated",,,Bereket Enerji,,41.5174,31.9002,gppd
+143875,Çayırhan power station,Coal,620.0,"MW, basis not stated",,,Ciner Enerji,,40.097,31.6954,gppd
+143876,Çolakoğlu Termik Santrali,Coal,190.0,"MW, basis not stated",,,Çolakoğlu Metalurji,Çolakoğlu Metalurji,39.6289,29.4629,gppd
+143877,Özlüce Dam,Hydro,170.0,"MW, basis not stated",,,,,39.1278,40.0855,gppd
+143878,İsken Sugözü power station,Coal,1210.0,"MW, basis not stated",,,OYAK,,36.8346,35.8801,gppd
+143879,İskenderun Atlas Termik Santrali,Coal,1200.0,"MW, basis not stated",,,Diler Holding Enerji Grubu,Diler Holding,36.6904,36.2084,gppd
+143880,İzdemir Enerji power station,Coal,350.0,"MW, basis not stated",,,İzmir Demir Çelik,,38.7417,26.9294,gppd
+143881,İzmit İpekkağıt Termik Santrali,Gas,16.0,"MW, basis not stated",,,Zorlu Enerji,,40.7882,30.026,gppd
+143882,İÇDAŞ Bekirli-2 power station,Coal,1200.0,"MW, basis not stated",,,İÇDAŞ Elektrik,,40.3991,27.05,gppd
+143883,İÇDAŞ Biga Termik Santrali,Coal,1200.0,"MW, basis not stated",,2005.0,İÇDAŞ ÇELİK ENERJİ TERSANE VE ULAŞIM SANAYİ ANONİM ŞİRKETİ,,40.0224,26.9777,gppd
+143884,İç Anadolu Doğalgaz Kombine Çevrim Santrali,Gas,560.0,"MW, basis not stated",,,Gama Enerji,Gama Enerji,39.7575,33.448,gppd
+143885,Şanlıurfa OSB Enerji Santrali,Gas,146.0,"MW, basis not stated",,,Aksa Enerji,,37.1103,38.652,gppd
+181096,,Data center,,,,,,,37.962845,32.524971,osm_dc
+178601,Turkcell Superonline Yenibosna Veri Merkezi,Data center,,,,,,,40.993451,28.827026,osm_dc
+175597,Verizon İstanbul Veri Merkezi,Data center,,,,,,,40.993447,28.827091,osm_dc
+181520,Medyabim Datacenter,Data center,,,,,,,40.209534,29.022141,osm_dc
+181743,Hedef Hosting,Data center,,,,,,Hedef Global Bilişim Teknolojileri Sanayi Ticaret Limited Şirketi,39.978248,32.617975,osm_dc
+181958,NetDC,Data center,,,,,,NetDC,41.056486,28.82402,osm_dc
+183059,Turkcell Gebze Veri Merkezi,Data center,,,,,,Turkcell Superonline,40.823404,29.44526,osm_dc
+176705,Mediterranean Nautilus Telekomunikasyon Hizmetleri Ticaret A.Ş. Veri Merkezi,Data center,,,,,,,40.993559,28.827106,osm_dc
+183316,Turkcell Edirne NDC Data Center,Data center,,,,,Turkcell Gayrimenk .Hiz. A.Ş.,Turkcell,41.681717,26.584413,osm_dc
+183502,Turkcell Kartal Veri Merkezi,Data center,,,,,,Turkcell,40.899383,29.210617,osm_dc
+183706,Turkcell Ankara Veri Merkezi,Data center,,,,,,Turkcell,39.79809,32.419443,osm_dc
+183829,Turkcell Avrupa Veri Merkezi,Data center,,,,2021.0,,Turkcell,41.263256,27.926944,osm_dc
+184448,PenDC Data Center Solutions,Data center,,,,,,PenDC Data Center Solutions,40.308973,29.063966,osm_dc
+179703,Vodafone İstanbul Data Center,Data center,,,,,,Vodafone Türkiye,41.049207,28.670971,osm_dc
+184878,Kaynarca Santrali,Data center,,,,,,,40.878351,29.27067,osm_dc
+185149,Türk Telekom Esenyurt Veri Merkezi,Data center,,,,,,Türk Telekom,41.071954,28.657328,osm_dc
+179751,Mars Datacenter,Data center,,,,,,Mars Datacenter,41.102842,29.025001,osm_dc
+186099,Star of Bosphorus Veri Merkezi,Data center,,,,,,NGN,40.891307,29.403063,osm_dc
+186154,OVA Hybrid Solar Power Plant Project,Solar PV,2.0,"MW, basis not stated",,,,,40.476725,30.190632,osm
+180716,Alastyr Datacenter,Data center,,,,2018.0,,Alastyr,38.421333,27.1859,wikidata_dc

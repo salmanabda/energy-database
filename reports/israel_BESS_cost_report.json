@@ -1,0 +1,53 @@
+{
+ "tech": "BESS",
+ "label": "Battery storage (Li-ion, standalone)",
+ "unit": "US$/kWh",
+ "period": "2026Q4",
+ "base_year": 2026,
+ "end": 2036,
+ "xlsx": "israel_BESS_cost_report.xlsx",
+ "docx": "israel_BESS_cost_report.docx",
+ "html": "israel_BESS_cost_report.html",
+ "segments": [
+  {
+   "segment": "storage_hv",
+   "label": "Standalone storage, HV (\u05de\u05ea\u05d7 \u05e2\u05dc\u05d9\u05d5\u05df)",
+   "basis": "Israel",
+   "index": 136,
+   "proj": {
+    "Conservative": {
+     "2030": 137,
+     "2036": 131
+    },
+    "Moderate": {
+     "2030": 122,
+     "2036": 104
+    },
+    "Advanced": {
+     "2030": 102,
+     "2036": 71
+    }
+   }
+  },
+  {
+   "segment": "storage_mv",
+   "label": "Standalone storage, MV (\u05de\u05ea\u05d7 \u05d2\u05d1\u05d5\u05d4)",
+   "basis": "Israel",
+   "index": 157,
+   "proj": {
+    "Conservative": {
+     "2030": 159,
+     "2036": 152
+    },
+    "Moderate": {
+     "2030": 141,
+     "2036": 120
+    },
+    "Advanced": {
+     "2030": 118,
+     "2036": 82
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+window.__pvRaw("PNG",{"184418":[["type","way"],["id",1078137564],["tag building","yes"],["tag height","5"],["tag operator","Post PNG"],["tag telecom","data_center"]],"185136":[["type","way"],["id",1372715027],["tag building","yes"],["tag name","Vodafone Data Centre"],["tag telecom","data_center"]]});

@@ -1,0 +1,1 @@
+window.__pvRaw("MDG",{"181908":[["type","node"],["id",14184532513],["tag name","Yas Data Centre Ivandry"],["tag telecom","data_center"]],"182546":[["type","way"],["id",182749973],["tag building","yes"],["tag telecom","data_center"]]});

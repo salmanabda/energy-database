@@ -1,0 +1,32 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+17259,Sazag'on QES 100MW,Solar PV,100.0,"MW, basis not stated",,,,,39.546891,66.686992,"gppd, osm"
+90632,Sherobod QES 457 MW,Solar PV,457.0,"MW, basis not stated",,,,,37.523097,66.867138,osm
+90634,Buxoro QES 500MW,Solar PV,500.0,"MW, basis not stated",,,,,39.572713,64.859906,osm
+90635,Nishon 500 MWh Solar farm,Solar PV,500.0,"MW, basis not stated",,2024.0,,,38.378055,65.680098,osm
+90641,Nurabad solar power plant,Solar PV,100.0,"MW, basis not stated",,2022.0,,Tutly Solar,39.691839,65.520251,osm
+90648,Samarqand QES 100MW,Solar PV,100.0,"MW, basis not stated",,,,,39.866144,66.447839,osm
+90651,"""Chupanata"" solar power plant",Solar PV,30.0,"MW, basis not stated",,,,,39.679031,67.038349,osm
+90657,Nur Navoi Solar Farm,Solar PV,100.0,"MW, basis not stated",,2021.0,,Masdar Clean Energy,40.111635,64.987482,osm
+90659,Nawai Hybrid Solar Power Plant 300MW,Solar PV,300.0,"MW, basis not stated",,,,,40.065657,65.143475,osm
+95459,G'allaorol QES 220 MW,Solar PV,220.0,"MW, basis not stated",,,,,40.126674,67.525622,osm
+95461,Bog'don QES 500 MW,Solar PV,500.0,"MW, basis not stated",,,,,40.322177,67.552989,osm
+95463,Bo'ka QES 260 MW,Solar PV,260.0,"MW, basis not stated",,,,,40.635228,69.121353,osm
+95487,Chirchiq QES 200MW,Solar PV,200.0,"MW, basis not stated",,,,,41.347084,69.493258,osm
+95504,Pap solar power plant 500 MW,Solar PV,500.0,"MW, basis not stated",,,,,40.836288,70.735695,osm
+152153,Akkavak,Hydro,39.0,"MW, basis not stated",,,Uzbekenergo,,41.4471,69.5578,gppd
+152154,Angren power station,Coal,422.0,"MW, basis not stated",,1973.0,Uzbekenergo,,41.0047,70.1235,gppd
+152155,Charvak,Hydro,620.0,"MW, basis not stated",,1972.0,Uzbekenergo,,41.627,69.969,gppd
+152156,Farkhad,Hydro,126.0,"MW, basis not stated",,1949.0,Uzbekenergo,,40.1924,69.3048,gppd
+152157,Fergana,Oil,300.0,"MW, basis not stated",,1956.0,Uzbekenergo,,40.449,71.782,gppd
+152158,Gazalkent,Hydro,120.0,"MW, basis not stated",,1980.0,Uzbekenergo,,41.5581,69.7708,gppd
+152159,Khodjikent,Hydro,165.0,"MW, basis not stated",,1976.0,Uzbekenergo,,41.599,69.8644,gppd
+152160,Mubarek,Gas,60.0,"MW, basis not stated",,1985.0,Uzbekenergo,,39.2553,65.1528,gppd
+152161,Navoi,Gas,1250.0,"MW, basis not stated",,1981.0,Uzbekenergo,Mitsubishi Power,40.1569,65.3104,gppd
+152162,Novo-Angren power station,Coal,2100.0,"MW, basis not stated",,1989.0,Uzbekenergo,,40.9233,69.8174,gppd
+152163,Syrdarya,Gas,3000.0,"MW, basis not stated",,1972.0,Uzbekenergo,,40.2287,69.1005,gppd
+152164,Takhiatash,Gas,730.0,"MW, basis not stated",,1963.0,Uzbekenergo,,42.3175,59.5553,gppd
+152165,Talimardjan,Gas,800.0,"MW, basis not stated",,2014.0,Uzbekenergo,,38.4809,65.6315,gppd
+152166,Tashkent,Gas,2230.0,"MW, basis not stated",,2008.0,Uzbekenergo,,41.3822,69.3677,gppd
+152167,Tavak,Hydro,70.0,"MW, basis not stated",,,Uzbekenergo,,41.5542,69.6811,gppd
+172489,Sarimay Solar Farm,Solar PV,126.0,"MW, basis not stated",,,,,41.071425,61.988329,osm
+181534,Digital Realty,Data center,,,,,,Digital Realty,40.179185,67.833691,osm_dc

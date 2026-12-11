@@ -1,0 +1,1 @@
+window.__pvRaw("NCL",{"184057":[["type","way"],["id",909192653],["tag addr:city","Noum\u00e9a"],["tag addr:housenumber","5"],["tag addr:postcode","98800"],["tag addr:street","Rue F\u00e9lix Broche"],["tag building","yes"],["tag name","Felix Datacenter"],["tag operator","Nautile"],["tag ref","FLX"],["tag start_date","2021-01-01"],["tag telecom","data_center"]]});

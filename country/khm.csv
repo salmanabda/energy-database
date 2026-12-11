@@ -1,0 +1,33 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+6783,Sunseap Asset,Solar PV,10.0,"MW, basis not stated",,,,"Sunseap Asset (Cambodia) Co., Ltd",11.075675,106.061096,"gppd, osm"
+6784,Bavet solar project II,Solar PV,4.7,"MW, basis not stated",,,,,11.06916,106.114465,"gppd, osm"
+6785,CMIP,Solar PV,9.8,"MW, basis not stated",,,,,10.6347,104.5243,gppd
+32127,Rotonak Mondol District solar project,Solar PV,10.0,"MW, basis not stated",,,,,12.864321,103.006992,osm
+32139,,Solar PV,2.835,MWdc,,,,,10.634763,104.524123,osm
+32179,Green Sustainable Ventures Solar Power Plant,Solar PV,20.0,"MW, basis not stated",,,,"Green Sustainable Ventures (Cambodia) Co., Ltd.",11.09224,106.045613,osm
+32271,Samraong Tong solar project,Solar PV,2.6,"MW, basis not stated",,,,,11.50967,104.639543,osm
+32272,Phnom Penh solar project,Solar PV,1.5,"MW, basis not stated",,,,,11.477397,104.785304,osm
+32273,Trina Solar,Solar PV,40.0,"MW, basis not stated",,,,,11.81225,104.38256,osm
+32274,SchneiTec Sustainable Solar Park,Solar PV,60.0,"MW, basis not stated",,,,"Schneitec Sustainable Co., Ltd.",12.087813,104.516637,osm
+32275,Krong Ta Khmau solar project,Solar PV,1.5,"MW, basis not stated",,,,,11.451949,104.957041,osm
+32276,Kampong Cham solar project,Solar PV,3.6,"MW, basis not stated",,,,,12.06672,105.33058,osm
+32278,SchneiTec Sustainable Solar Park,Solar PV,60.0,"MW, basis not stated",,,,"Schneitec Sustainable Co., Ltd.",12.489878,104.154962,osm
+32279,SchneiTec Infinite Solar Park,Solar PV,30.0,"MW, basis not stated",,,,"Schneitec Infinite Co., Ltd",12.484238,104.15405,osm
+32471,Risen Energy Solar Park,Solar PV,60.0,"MW, basis not stated",,,,"Risen Energy(Cambodia) Battambang Co., Ltd",13.15877,102.975181,osm
+32474,B Grimm Solar Park,Solar PV,30.0,"MW, basis not stated",,,,"Ray Power Supply Co., Ltd",13.63324,103.069339,osm
+32537,Ratanakiri,Solar PV,2.4,"MW, basis not stated",,,,,13.435242,106.676109,osm
+36234,SchneiTec Renewable Solar Park,Solar PV,80.0,"MW, basis not stated",,,,"Schneitec Renewable Co.,Ltd",11.640727,104.674642,osm
+36235,Prime Road Power,Solar PV,60.0,"MW, basis not stated",,,,"Prime Road Alternative (Cambodia) Co.,Ltd.",11.792565,104.394492,osm
+131583,Angkor Biomass,"Other (biomass, waste, geothermal, ...)",2.0,"MW, basis not stated",,2014.0,,,11.5123,104.7165,gppd
+131584,Kamchay,Hydro,193.0,"MW, basis not stated",,2011.0,,,10.7041,104.1175,gppd
+131585,Khmer Electric Power Diesel Power Plant,Oil,30.0,"MW, basis not stated",,2005.0,Khmer Electrical Power Co Ltd,,11.5238,104.873,gppd
+131586,Kirirom I,Hydro,12.0,"MW, basis not stated",,2002.0,,,11.2377,104.0343,gppd
+131587,Lower Russei Chrum,Hydro,338.0,"MW, basis not stated",,2014.0,,,11.7818,103.0854,gppd
+131588,MH Bio-Ethanol Distillery,"Other (biomass, waste, geothermal, ...)",23.2,"MW, basis not stated",,2014.0,,,11.7594,104.8242,gppd
+131589,Phnom Penh Diesel,Oil,18.6,"MW, basis not stated",,1996.0,Electricité du Cambodge,,11.5904,104.9153,gppd
+131590,Siang Phong,"Other (biomass, waste, geothermal, ...)",2.0,"MW, basis not stated",,2014.0,Siang Phong Agriculture Development Co,,11.7946,105.8926,gppd
+131591,Sihanoukville CEL power station,Coal,100.0,"MW, basis not stated",,2014.0,Cambodian Energy Limited,,10.7402,103.5808,gppd
+131592,Sihanoukville CIIDG power station,Coal,405.0,"MW, basis not stated",,2015.0,CIIDG Erdos Hongjun Electric Power Co.,,10.7326,103.5835,gppd
+131593,Sihanoukville Diesel,Oil,5.0,"MW, basis not stated",,1998.0,Electricité du Cambodge,,10.6124,103.6287,gppd
+131594,Stung Atai,Hydro,120.0,"MW, basis not stated",,2013.0,,,12.0752,103.1899,gppd
+131595,Stung Tatai,Hydro,246.0,"MW, basis not stated",,2014.0,,,11.6346,103.2612,gppd

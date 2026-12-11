@@ -1,0 +1,53 @@
+{
+ "tech": "PV_BESS",
+ "label": "Solar PV + storage",
+ "unit": "US$/kWac",
+ "period": "2026Q4",
+ "base_year": 2026,
+ "end": 2036,
+ "xlsx": "israel_PV_BESS_cost_report.xlsx",
+ "docx": "israel_PV_BESS_cost_report.docx",
+ "html": "israel_PV_BESS_cost_report.html",
+ "segments": [
+  {
+   "segment": "hv_utility",
+   "label": "HV utility over 16 MW, with storage",
+   "basis": "Israel",
+   "index": 1750,
+   "proj": {
+    "Conservative": {
+     "2030": 1696,
+     "2036": 1611
+    },
+    "Moderate": {
+     "2030": 1555,
+     "2036": 1345
+    },
+    "Advanced": {
+     "2030": 1373,
+     "2036": 1048
+    }
+   }
+  },
+  {
+   "segment": "mv_ground",
+   "label": "MV utility up to 16 MW, with storage",
+   "basis": "Israel",
+   "index": 2003,
+   "proj": {
+    "Conservative": {
+     "2030": 1948,
+     "2036": 1852
+    },
+    "Moderate": {
+     "2030": 1783,
+     "2036": 1542
+    },
+    "Advanced": {
+     "2030": 1569,
+     "2036": 1193
+    }
+   }
+  }
+ ]
+}

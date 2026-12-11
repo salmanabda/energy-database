@@ -1,0 +1,33 @@
+{
+ "tech": "Other",
+ "label": "Biogas, biomass and waste-to-energy",
+ "unit": "US$/kW",
+ "period": "2026Q4",
+ "base_year": 2026,
+ "end": 2036,
+ "xlsx": "israel_Other_cost_report.xlsx",
+ "docx": "israel_Other_cost_report.docx",
+ "html": "israel_Other_cost_report.html",
+ "segments": [
+  {
+   "segment": "bio_waste",
+   "label": "Biogas, biomass or waste-to-energy",
+   "basis": "Global reference",
+   "index": 4964,
+   "proj": {
+    "Conservative": {
+     "2030": 4964,
+     "2036": 4964
+    },
+    "Moderate": {
+     "2030": 4964,
+     "2036": 4964
+    },
+    "Advanced": {
+     "2030": 4964,
+     "2036": 4964
+    }
+   }
+  }
+ ]
+}

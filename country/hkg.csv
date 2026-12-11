@@ -1,0 +1,11 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+182988,South Lantau Submarine Cable Station,Data center,,,,,,,22.225197,113.929423,osm_dc
+183420,Government Data Centre Complex,Data center,,,,,,,22.339872,114.148115,osm_dc
+178720,Digital Realty Kin Tak HKG11,Data center,,,,,,Digital Realty,22.370381,114.129042,osm_dc
+180425,Mega IDC,Data center,,,under construction,,,,22.293967,114.274406,osm_dc
+177287,Mega Plus,Data center,,,,,,,22.293365,114.274437,osm_dc
+183975,,Data center,,,,,,,22.294907,114.274446,osm_dc
+183976,,Data center,,,,,,,22.294112,114.274374,osm_dc
+184670,Hospital Authority Supporting Services Centre,Data center,,,,,醫院管理局 Hospital Authority,,22.28336,113.94089,osm_dc
+175246,MEGA Gateway,Data center,,,,,,,22.365128,114.11904,osm_dc
+175285,Mega IDC,Data center,,,,,,,22.29487,114.274519,osm_dc

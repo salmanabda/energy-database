@@ -1,0 +1,36 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+8772,Condor,Solar PV,30.0,"MW, basis not stated",,,,,0.032,-78.237,gppd
+8773,Solar Connection,Solar PV,20.0,"MW, basis not stated",,,,,0.015,-78.234,gppd
+18638,,Solar PV,1.5,"MW, basis not stated",,2014.0,,Elecgalapagos S.A.,-0.744501,-90.320679,osm
+18825,Parque Solar San Antonio,Solar PV,3.0,"MW, basis not stated",,,,Solsantonio S.A; Solchacras S.A; Solhuaqui S.A,-3.532303,-80.020064,osm
+18826,,Solar PV,2.0,"MW, basis not stated",,,,Genrenotec; Altgenotec,-2.343384,-80.249258,osm
+18830,Sansau,Solar PV,1.0,"MW, basis not stated",,,,Sansau,-1.908206,-79.712124,osm
+23603,Fotovoltaica Paragachi,Solar PV,1.0,"MW, basis not stated",,2013.0,,Emelnorte,0.416487,-77.94161,osm
+23604,Salinas y Tren de Salinas,Solar PV,3.0,"MW, basis not stated",,2014.0,,Gran Solar,0.483772,-78.173601,osm
+135982,Alao,Hydro,10.0,"MW, basis not stated",,,E.E. Riobamba,,-1.9,-78.4833,gppd
+135983,Alvaro Tinajero,Gas,95.0,"MW, basis not stated",,,Electrica de Guayaquil,,-2.1667,-79.9,gppd
+135984,Calope,Hydro,18.0,"MW, basis not stated",,,Enermax,,-1.7167,-78.7667,gppd
+135985,Catamayo,Oil,19.74,"MW, basis not stated",,,Regional Sur,,-3.9833,-79.35,gppd
+135986,Central Termica Trinitaria,Oil,133.0,"MW, basis not stated",,1994.0,Electroguayas,,-2.2519,-79.91,gppd
+135987,Coca Coda Sinclair,Hydro,1500.0,"MW, basis not stated",,2016.0,Cocasinclair EP,,-0.1443,-77.617,gppd
+135988,Electroquil,Gas,181.0,"MW, basis not stated",,,Electroquil,,-2.2333,-80.0667,gppd
+135989,Esmeraldas,Oil,132.5,"MW, basis not stated",,,Termoesmeraldas,,0.9266,-79.6878,gppd
+135990,Esmeraldas II,Oil,96.0,"MW, basis not stated",,2014.0,CELEC EP,,0.9349,-79.6914,gppd
+135991,Gonzalo Zevallos,Gas,146.0,"MW, basis not stated",,1978.0,Electroguayas,,-2.1957,-79.9539,gppd
+135992,Gualberto Hernandez,Oil,34.32,"MW, basis not stated",,,EEQ SA,,-0.2299,-78.525,gppd
+135993,Guangopolo,Hydro,20.92,"MW, basis not stated",,,E.E. Quito,,-0.25,-78.45,gppd
+135994,Manduriacu,Hydro,65.0,"MW, basis not stated",,2015.0,,,0.2147,-78.9122,gppd
+135995,Miraflores,Oil,52.3,"MW, basis not stated",,,Termoesmeraldas,,0.0333,-78.15,gppd
+135996,Paute,Hydro,1100.0,"MW, basis not stated",,,CELEC EP,,-2.595,-78.2274,gppd
+135997,Santa Rosa,Gas,51.3,"MW, basis not stated",,,Termopichincha,,-0.3667,-78.55,gppd
+135998,Saucay,Hydro,24.0,"MW, basis not stated",,,Elecaustro,,-2.7833,-79.0,gppd
+135999,Saymirin,Hydro,14.4,"MW, basis not stated",,,Elecaustro,,-2.8167,-79.0,gppd
+136000,Sibimbe,Hydro,15.0,"MW, basis not stated",,,Hidrosibimbe,,-1.5833,-79.4333,gppd
+136001,Sopladora II,Hydro,487.0,"MW, basis not stated",,2016.0,CELEC EP,,-2.5938,-78.5666,gppd
+181119,DEL PRADO .com.ec,Data center,,,,,,DEL PRADO .com.ec,-0.244032,-78.502256,osm_dc
+181191,DEVESOFFT S.A.,Data center,,,,,,,-0.197352,-78.427668,osm_dc
+181266,Wayratechs,Data center,,,,,,,-1.656163,-78.667525,osm_dc
+181641,Servidor,Data center,,,,,,UNL,-4.030041,-79.199552,osm_dc
+181918,CENTRO DE INFO,Data center,,,,,,,-0.900701,-89.618822,osm_dc
+185329,CNT - Nodo Bastión CTG,Data center,,,,,,,-2.106194,-79.929997,osm_dc
+185359,Centro de Datos - CNT,Data center,,,,,,,-2.199305,-80.085405,osm_dc

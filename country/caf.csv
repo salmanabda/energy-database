@@ -1,0 +1,5 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+24829,Centrale Photovoltaique de Sakaï,Solar PV,15.0,"MW, basis not stated",,,,,4.379139,18.489754,osm
+24830,Centrale Solaire de Danzi,Solar PV,25.0,"MW, basis not stated",,2020.0,,,4.496453,18.477018,osm
+132623,Bangui Enerca,Oil,14.364,"MW, basis not stated",,,,,4.3833,18.6167,gppd
+132624,Boali,Hydro,19.3,"MW, basis not stated",,,,,4.8811,18.0341,gppd

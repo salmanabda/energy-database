@@ -1,0 +1,67 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+6614,Centrale Solaire Zaouia Kounta,Solar PV,20.0,"MW, basis not stated",,,,,27.907633,-0.317364,"gppd, osm"
+6615,Ain Azel,Solar PV,20.0,"MW, basis not stated",,,,,35.88,5.475,gppd
+6616,Centrale solaire photovoltaïque de Ain Skhouna,Solar PV,30.0,"MW, basis not stated",,2016.0,,SKTM,34.53225,0.804835,"gppd, osm"
+6617,Centrale solaire photovoltaïque Aïn El Ibel,Solar PV,53.0,"MW, basis not stated",,2016.0,,SKTM,34.342782,3.167542,"gppd, osm"
+6619,Centrale solaire photovoltaïque Aïn El Melh,Solar PV,20.0,"MW, basis not stated",,2017.0,,SKTM,34.861091,4.204071,"gppd, osm"
+6621,Centrale solaire photovoltaïque de Aoulef,Solar PV,5.0,"MW, basis not stated",,2016.0,,,26.99893,1.33513,"gppd, osm"
+6622,Bir Rebaa,Solar PV,10.0,"MW, basis not stated",,,,,31.21955,8.57484,"gppd, osm"
+6623,Chelghoum El Aïd,Solar PV,15.0,"MW, basis not stated",,,,,36.225,6.11,gppd
+6624,Centrale solaire photovoltaïque El Kheneg,Solar PV,60.0,"MW, basis not stated",,2016.0,,SKTM,33.727727,2.81059,"gppd, osm"
+6625,Centrale solaire photovoltaïque de El Hdjira,Solar PV,30.0,"MW, basis not stated",,2017.0,,SKTM,32.601752,5.834327,"gppd, osm"
+6626,Hassi R'mel ISCC,Solar PV,20.0,"MW, basis not stated",,,,,33.123,3.356,gppd
+6627,Hauts Plateaux Centre,Solar PV,106.6,"MW, basis not stated",,,,,34.342,3.169,gppd
+6628,Hauts Plateaux Est,Solar PV,73.8,"MW, basis not stated",,,,,35.68,5.9861,gppd
+6629,Centrale solaire photovoltaïque d'In Salah,Solar PV,5.0,"MW, basis not stated",,2016.0,,,27.183284,2.504647,"gppd, osm"
+6630,Centrale solaire photovoltaïque de Biodh Sidi Chikh,Solar PV,23.0,"MW, basis not stated",,2016.0,,SKTM,32.945113,0.55485,"gppd, osm"
+6631,Centrale solaire photovoltaïque de Nâama,Solar PV,20.0,"MW, basis not stated",,2016.0,,SKTM,33.273722,-0.371958,"gppd, osm"
+6632,Centrale solaire photovoltaïque de Oued El Keberit,Solar PV,15.0,"MW, basis not stated",,2016.0,,SKTM,35.919007,7.870643,"gppd, osm"
+6633,Oued el Ma,Solar PV,20.0,"MW, basis not stated",,,,,35.68,5.9861,gppd
+6634,Ras el Oued,Solar PV,20.0,"MW, basis not stated",,,,,36.01,5.035,gppd
+6635,Reggane,Solar PV,5.0,"MW, basis not stated",,,,,26.768,0.137,gppd
+6636,محطة الطاقة الشمسية الضوئية المركزية,Solar PV,13.0,"MW, basis not stated",,2018.0,,شركة الكهرباء والطاقات المتجددة,22.84935,5.450433,"gppd, osm"
+6637,Timimoun,Solar PV,9.0,"MW, basis not stated",,,,,29.22,0.223,gppd
+6638,Centrale solaire photovoltaïque de Tindouf,Solar PV,9.0,"MW, basis not stated",,2015.0,,,27.751838,-8.154302,"gppd, osm"
+6639,Centrale solaire photovoltaïque de Telagh,Solar PV,12.0,"MW, basis not stated",,2016.0,,,34.692564,-0.601202,"gppd, osm"
+6640,Centrale solaire photovoltaïque de Zaouiet Kounta,Solar PV,6.0,"MW, basis not stated",,2016.0,,,27.240466,-0.173807,"gppd, osm"
+24665,Centrale solaire photovoltaïque Kabertène,Solar PV,3.0,"MW, basis not stated",,2015.0,,SKTM,28.451381,-0.046756,osm
+24851,In Guezzam District solar project,Solar PV,5.0,"MW, basis not stated",,,,,19.619704,5.775416,osm
+24853,Bordj Badji Mokhtar District solar project,Solar PV,2.5,"MW, basis not stated",,,,,20.448485,1.818154,osm
+24875,Centrale solaire photovoltaïque de Timimoun,Solar PV,9.0,"MW, basis not stated",,2016.0,,SKTM (Sharikat Kahraba wa Takat Moutadjadida),29.169714,0.246782,osm
+24876,Centrale solaire photovoltaïque de Djanet,Solar PV,3.0,"MW, basis not stated",,2015.0,,Sonelgaz,24.489056,9.460329,osm
+53829,محطة الطاقة الشمسية الضوئية وادي نشو,Solar PV,1.1,"MW, basis not stated",,,,شركة كهرباء وطاقات متجددة,32.600546,3.700392,osm
+53835,Station Photovoltaïque Oued El Ma,Solar PV,2.0,"MW, basis not stated",,2018.0,,SKTM,35.680074,5.986201,osm
+128199,Ain Djasser,Gas,520.0,"MW, basis not stated",,,SociÃ©te AlgÃ©rienne de Production de l\'ElectricitÃ©,,35.8665,6.0262,gppd
+128200,Annaba,Gas,71.0,"MW, basis not stated",,2010.0,SociÃ©tÃ© AlgÃ©rienne de Production de lâ€™ElectricitÃ© (SPE),,36.8924,7.7634,gppd
+128201,Arbaa,Gas,560.0,"MW, basis not stated",,2010.0,Sonelgaz,,36.5988,3.1375,gppd
+128202,Boufarik 1,Gas,100.0,"MW, basis not stated",,1980.0,,,36.5914,2.9223,gppd
+128203,Boufarik 2,Gas,450.0,"MW, basis not stated",,2016.0,,,36.596,2.878,gppd
+128204,Boutelilis,Gas,450.0,"MW, basis not stated",,2016.0,,,35.5658,-0.9386,gppd
+128205,F'Krina,Gas,292.0,"MW, basis not stated",,,Sonelgaz Production de lâ€™Electricite,,35.7666,7.3619,gppd
+128206,Hadjret Ennous,Gas,1200.0,"MW, basis not stated",,2009.0,Sharikat Kahraba Hadjret En-Nouss,,36.5767,2.0797,gppd
+128207,Hamma 2,Gas,418.0,"MW, basis not stated",,,Sonelgaz Production de lâ€™Electricite,,36.7489,3.0823,gppd
+128208,Hassi Messaoud Mobile,Gas,72.0,"MW, basis not stated",,2013.0,Sonelgaz Production de l'Electricite,,31.6703,6.0531,gppd
+128209,Hassi Messoud,Gas,600.0,"MW, basis not stated",,2015.0,Sonelgaz Production de l'Electricite,,31.6703,6.0531,gppd
+128210,Hassi Messoud Nord 2,Gas,200.0,"MW, basis not stated",,1988.0,Sonelgaz Production de l'Electricite,,31.7877,6.0517,gppd
+128211,Hassi Messoud Ouest,Gas,492.0,"MW, basis not stated",,,Sonelgaz Production de l'Electricite,,31.8065,5.9924,gppd
+128212,Ighil Emda,Hydro,24.0,"MW, basis not stated",,1952.0,SAFEAGE,,36.4739,5.2719,gppd
+128213,Jijel,Gas,588.0,"MW, basis not stated",,,,,36.8139,5.876,gppd
+128214,Kahrama IPP,Gas,345.0,"MW, basis not stated",,,,,35.8064,-0.2476,gppd
+128215,Koudiet Eddraouch,Gas,1200.0,"MW, basis not stated",,2013.0,Shariket Karhaba Koudiet Eddraouch SpA (SKD),,36.885,8.0778,gppd
+128216,Labreg,Gas,396.0,"MW, basis not stated",,2015.0,,,34.5056,6.9848,gppd
+128217,Marsat,Gas,840.0,"MW, basis not stated",,,,,35.8,-0.1924,gppd
+128218,Marsat TG,Gas,184.0,"MW, basis not stated",,,Sonelgaz Production de lâ€™Electricite,,35.8,-0.1924,gppd
+128219,Msila 1,Gas,980.0,"MW, basis not stated",,,Sonelgaz Production de lâ€™Electricite,,35.7071,4.4804,gppd
+128220,Ras Djinet,Gas,672.0,"MW, basis not stated",,,,,36.8509,3.6983,gppd
+128221,Ravin Blanc,Gas,73.0,"MW, basis not stated",,1974.0,,,35.7095,-0.6319,gppd
+128222,Relizane,Gas,465.0,"MW, basis not stated",,2010.0,SociÃ©tÃ© AlgÃ©rienne de Production de lâ€™ElectricitÃ© (SPE),,35.7835,0.5407,gppd
+128223,SKB IPP,Gas,484.0,"MW, basis not stated",,2007.0,Sonelgaz Production de l'Electricite,,36.1399,2.9296,gppd
+128224,SKS IPP SNC Lavalin,Gas,815.0,"MW, basis not stated",,2006.0,Sharikat Kahraba Skikda (SKS - Skikda Power Co.)  SNC-Lavalin,,36.8789,6.9366,gppd
+128225,SPP1 Thermal,Gas,150.0,"MW, basis not stated",,2011.0,Developed by SPP1  an Abener and New Energy Algeria (NEAL) a joint venture (between Sonatrach Sonelgaz and SIM),,32.9475,3.238,gppd
+128226,Skikda,Gas,262.0,"MW, basis not stated",,1975.0,,,36.88,6.935,gppd
+128227,Terga,Gas,1200.0,"MW, basis not stated",,2013.0,Shariket Kahraba Terga JSC,,35.4608,-1.2295,gppd
+128228,Tiaret,Gas,300.0,"MW, basis not stated",,,,,35.3396,1.3562,gppd
+128229,Tilghemt 1,Gas,200.0,"MW, basis not stated",,1980.0,SociÃ©tÃ© AlgÃ©rienne de Production de lâ€™ElectricitÃ© (SPE),,33.1319,3.348,gppd
+128230,Tilghemt 2,Gas,600.0,"MW, basis not stated",,2016.0,,,33.1377,3.3678,gppd
+172735,Parc Photovoltaïque d’El Foulia,Solar PV,300.0,"MW, basis not stated",,2026.0,,,33.706292,6.698433,osm
+181925,OneCloud,Data center,,,,,,,36.46174,4.544258,osm_dc

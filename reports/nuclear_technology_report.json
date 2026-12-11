@@ -1,0 +1,132 @@
+{
+ "tech": "nuclear",
+ "title": "Nuclear power: fleet and construction",
+ "name": "Nuclear",
+ "color": "#d6336c",
+ "scope": "Operating reactors and new build. The report follows operable capacity, the capacity under construction and the age of the fleet.",
+ "generated": "2026-12-11",
+ "headlines": [
+  "Operable capacity was 400 GWe at the end of 2025.",
+  "82 GWe was under construction.",
+  "444 reactors are operable; the mean age is 33 years."
+ ],
+ "facts": [
+  {
+   "key": "construction_gwe",
+   "label": "Capacity under construction",
+   "value": 76.0,
+   "unit": "GWe",
+   "year": 2024,
+   "source": "World Nuclear Association Outlook 2026",
+   "url": "https://world-nuclear.org/our-association/publications/world-nuclear-outlook-report/executive-summary-world-nuclear-outlook-report-2026",
+   "quote": "capacity under construction has risen from 76 to 82 GWe",
+   "note": "Previous edition",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "construction_gwe",
+   "label": "Capacity under construction",
+   "value": 82.0,
+   "unit": "GWe",
+   "year": 2025,
+   "source": "World Nuclear Association Outlook 2026",
+   "url": "https://world-nuclear.org/our-association/publications/world-nuclear-outlook-report/executive-summary-world-nuclear-outlook-report-2026",
+   "quote": "capacity under construction has risen from 76 to 82 GWe",
+   "note": "",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "mean_age_years",
+   "label": "Mean age of operable reactors",
+   "value": 33.0,
+   "unit": "years",
+   "year": 2026,
+   "source": "World Nuclear Association Outlook 2026",
+   "url": "https://world-nuclear.org/our-association/publications/world-nuclear-outlook-report/global-highlights-for-2025-world-nuclear-outlook-report-2026",
+   "quote": "mean age of the world’s operable nuclear power reactors was 33 years",
+   "note": "August 2026",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "operable_gwe",
+   "label": "Operable capacity (net)",
+   "value": 398.0,
+   "unit": "GWe",
+   "year": 2024,
+   "source": "World Nuclear Association Outlook 2026",
+   "url": "https://world-nuclear.org/our-association/publications/world-nuclear-outlook-report/global-highlights-for-2025-world-nuclear-outlook-report-2026",
+   "quote": "up from 398 GWe in 2024",
+   "note": "",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "operable_gwe",
+   "label": "Operable capacity (net)",
+   "value": 400.0,
+   "unit": "GWe",
+   "year": 2025,
+   "source": "World Nuclear Association Outlook 2026",
+   "url": "https://world-nuclear.org/our-association/publications/world-nuclear-outlook-report/global-highlights-for-2025-world-nuclear-outlook-report-2026",
+   "quote": "global net operable capacity was 400 GWe",
+   "note": "",
+   "basis": "seed",
+   "added": ""
+  },
+  {
+   "key": "reactors_operable",
+   "label": "Operable reactors",
+   "value": 444.0,
+   "unit": "reactors",
+   "year": 2026,
+   "source": "World Nuclear Association Reactor Database",
+   "url": "https://www.world-nuclear.org/nuclear-reactor-database/summary",
+   "quote": "444 Operable Reactors",
+   "note": "Live database; value at the time the page was read",
+   "basis": "seed",
+   "added": ""
+  }
+ ],
+ "series": {
+  "construction_gwe": [
+   {
+    "year": 2024,
+    "value": 76.0,
+    "unit": "GWe",
+    "label": "Capacity under construction",
+    "source": "World Nuclear Association Outlook 2026",
+    "url": "https://world-nuclear.org/our-association/publications/world-nuclear-outlook-report/executive-summary-world-nuclear-outlook-report-2026"
+   },
+   {
+    "year": 2025,
+    "value": 82.0,
+    "unit": "GWe",
+    "label": "Capacity under construction",
+    "source": "World Nuclear Association Outlook 2026",
+    "url": "https://world-nuclear.org/our-association/publications/world-nuclear-outlook-report/executive-summary-world-nuclear-outlook-report-2026"
+   }
+  ],
+  "operable_gwe": [
+   {
+    "year": 2024,
+    "value": 398.0,
+    "unit": "GWe",
+    "label": "Operable capacity (net)",
+    "source": "World Nuclear Association Outlook 2026",
+    "url": "https://world-nuclear.org/our-association/publications/world-nuclear-outlook-report/global-highlights-for-2025-world-nuclear-outlook-report-2026"
+   },
+   {
+    "year": 2025,
+    "value": 400.0,
+    "unit": "GWe",
+    "label": "Operable capacity (net)",
+    "source": "World Nuclear Association Outlook 2026",
+    "url": "https://world-nuclear.org/our-association/publications/world-nuclear-outlook-report/global-highlights-for-2025-world-nuclear-outlook-report-2026"
+   }
+  ]
+ },
+ "agent_added": []
+}

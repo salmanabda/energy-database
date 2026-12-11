@@ -1,0 +1,1 @@
+window.__pvRaw("COM",{"128165":[["type","way"],["id",1569482016],["lat",-11.86331525],["lon",43.48709155],["area_m2",39794.8],["tag name","Parc Solaire du Dahu"],["tag name:fr","Parc Solaire du Dahu"],["tag plant:method","photovoltaic"],["tag plant:output:electricity","3 MW"],["tag plant:source","solar"],["tag power","plant"]]});

@@ -1,0 +1,4 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+24504,Jambur Solar Power Plant,Solar PV,23.0,"MW, basis not stated",,2024.0,,,13.303772,-16.691972,osm
+137634,Banjul,Oil,29.0,"MW, basis not stated",,,,,13.4689,-16.6241,gppd
+137635,Kotu,Oil,41.4,"MW, basis not stated",,,,,13.4542,-16.6961,gppd

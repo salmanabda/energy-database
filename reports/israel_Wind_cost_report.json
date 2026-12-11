@@ -1,0 +1,33 @@
+{
+ "tech": "Wind",
+ "label": "Wind, onshore",
+ "unit": "US$/kW",
+ "period": "2026Q4",
+ "base_year": 2026,
+ "end": 2036,
+ "xlsx": "israel_Wind_cost_report.xlsx",
+ "docx": "israel_Wind_cost_report.docx",
+ "html": "israel_Wind_cost_report.html",
+ "segments": [
+  {
+   "segment": "onshore",
+   "label": "Onshore wind",
+   "basis": "Israel",
+   "index": 1535,
+   "proj": {
+    "Conservative": {
+     "2030": 1471,
+     "2036": 1391
+    },
+    "Moderate": {
+     "2030": 1373,
+     "2036": 1170
+    },
+    "Advanced": {
+     "2030": 1353,
+     "2036": 1126
+    }
+   }
+  }
+ ]
+}

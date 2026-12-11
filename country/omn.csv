@@ -1,0 +1,17 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11980,Mina Al Fahal,Solar PV,4.4,"MW, basis not stated",,,,,23.6294,58.5158,gppd
+11981,Miraah CSP,Solar thermal (CSP),1000.0,"MW, basis not stated",,2018.0,,,18.35,55.71,gppd
+11982,Miraah CSP1,Solar PV,113.4,"MW, basis not stated",,,,,18.35,55.71,gppd
+26752,Amin Solar Power Plant,Solar PV,100.0,"MW, basis not stated",,2020.0,,Amin Renewable Energy Company SAOC,18.495759,55.807946,osm
+26754,Sharqiyah Desalination solar farm,Solar PV,17.0,"MW, basis not stated",,,,Total Energies,21.931072,59.632119,osm
+26774,Ibri II Solar Park,Solar PV,500.0,MWdc,,2022.0,Shams Ad Dhahirah Generating Co.,,23.3691,56.23774,osm
+26792,Sohar Solar Qabas,Solar PV,25.0,"MW, basis not stated",,2021.0,,Oman Shell,24.445551,56.530486,osm
+140988,ACWA Barka,Gas,471.0,"MW, basis not stated",,2003.0,,,23.7073,57.9845,gppd
+140989,AL GHUBRAH,Gas,480.0,"MW, basis not stated",,1976.0,,,23.6031,58.4164,gppd
+140990,Al Kamil,Gas,285.0,"MW, basis not stated",,2003.0,,,22.3903,59.0695,gppd
+140991,Manah,Gas,279.0,"MW, basis not stated",,1997.0,,,22.7067,57.5779,gppd
+140992,Rusail,Gas,684.0,"MW, basis not stated",,1984.0,,,23.5542,58.1993,gppd
+140993,SMN Barka,Gas,716.0,"MW, basis not stated",,2008.0,,,23.707,57.9816,gppd
+140994,Sohar,Gas,632.0,"MW, basis not stated",,2006.0,,,24.4885,56.6135,gppd
+140995,Sohar Alumnium,Gas,1000.0,"MW, basis not stated",,2008.0,,,24.4722,56.6331,gppd
+140996,Wadi Jizzi,Gas,325.0,"MW, basis not stated",,1985.0,,,24.308,56.4235,gppd

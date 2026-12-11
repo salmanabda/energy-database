@@ -1,0 +1,15 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+68218,Differdange Floating Solar Power Plant,Solar PV,3.05,"MW, basis not stated",,2021.0,,Enovos,49.535036,5.901761,osm
+68230,Junglinster solar project,Solar PV,5.0,"MW, basis not stated",,,,BCE & Enovos,49.71723,6.260586,osm
+87067,Beidweiler solar project,Solar PV,4.9,"MW, basis not stated",,,,Enovos,49.73372,6.323474,osm
+140065,Esch-sur-Alzette CCGT Power Plant Luxembourg,Gas,385.0,"MW, basis not stated",,,,,49.5119,5.9646,gppd
+181147,European Business Reliance Centre (EBRC),Data center,,,,,,,49.584323,6.113533,osm_dc
+182035,Verizon Luxembourg,Data center,,,,,,Verizon,49.595278,6.217416,osm_dc
+176503,Visual Online,Data center,,,,,,,49.595066,6.223383,osm_dc
+175845,EBRC Resilience Centre Luxembourg West,Data center,,,,,,,49.648655,5.957928,osm_dc
+175829,ICT Campus Bettembourg DC 1.2,Data center,,,,,,LuxConnect,49.505141,6.113408,osm_dc
+177001,ICT Campus Bettembourg DC 1.1,Data center,,,,,,LuxConnect,49.505006,6.112273,osm_dc
+175853,EBRC Resilience Centre Luxembourg South,Data center,,,,,,,49.497567,6.052177,osm_dc
+177961,EBRC Resilience Centre Luxembourg East,Data center,,,,,,,49.694009,6.324653,osm_dc
+175830,ICT Campus Bettembourg DC 1.3,Data center,,,,,,LuxConnect,49.505813,6.11234,osm_dc
+175935,,Data center,,,,,,,49.787458,6.089505,osm_dc

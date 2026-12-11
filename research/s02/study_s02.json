@@ -1,0 +1,575 @@
+{
+ "study_id": "s02",
+ "stem": "study_s02",
+ "title": "What a battery adds to a PV plant in Israeli cities: net annual value against sourced storage cost",
+ "version": "s02_v3",
+ "generated": "2026-12-07",
+ "plan_hash": "29812544421f8249bf24673c501c9ca1f60eb757090bb9dbb6426d378ae0b960",
+ "outcome": "refuted",
+ "outcome_label": "Refuted",
+ "question": "At the sourced system cost of lithium iron phosphate storage, does adding a four-hour battery to a DC-coupled PV plant have a positive net annual value in most Israeli cities, under a sourced Israeli price shape?",
+ "hypothesis": "Net value (revenue gain minus annualised battery cost) is positive in more than half of the cities in the base case and stays positive in more than half when the price spread is cut to 70%.",
+ "refs": [
+  {
+   "n": 1,
+   "url": "https://www.gov.il/BlobFolder/generalpage/tarriffbook/he/sefer_tariff_07_2026.pdf",
+   "text": "Israel Electricity Authority (2026). Tariff book (ספר התעריפים), edition effective 1 July 2026",
+   "key": "ea_tariff2026"
+  },
+  {
+   "n": 2,
+   "url": "https://www.pv-magazine.com/2026/05/29/israel-targets-26-gw-of-renewables-by-2035/",
+   "text": "pv magazine",
+   "key": "re_gw_2025"
+  },
+  {
+   "n": 3,
+   "url": "https://www.gov.il/BlobFolder/generalpage/dochmeshek/he/General_2024_25_Report.pdf",
+   "text": "Israel Electricity Authority, Report on the State of the Electricity Sector (September 2025)",
+   "key": "peak_2025"
+  },
+  {
+   "n": 4,
+   "url": "https://doi.org/10.1016/j.eneco.2008.10.005",
+   "text": "Sioshansi, R., Denholm, P., Jenkin, T., & Weiss, J. (2009). Estimating the value of electricity storage in PJM: arbitrage and some welfare effects. Energy Economics, 31(2), 269-277",
+   "key": "sioshansi2009"
+  },
+  {
+   "n": 5,
+   "url": "https://doi.org/10.1016/j.joule.2018.12.008",
+   "text": "Schmidt, O., Melchior, S., Hawkes, A., & Staffell, I. (2019). Projecting the future levelized cost of electricity storage technologies. Joule, 3(1), 81-100",
+   "key": "schmidt2019"
+  },
+  {
+   "n": 6,
+   "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2024/2024.11-75A-PartB/EN/2024.11-75A-PartB-202-Electricity-2030-Taktzir-EN.pdf",
+   "text": "State Comptroller of Israel, Development of the Electricity Sector Towards 2030 (November 2024)",
+   "key": "short_2027"
+  },
+  {
+   "n": 7,
+   "url": "https://www.energy-storage.news/israeli-government-leads-800mw-3200mwh-bess-buildout-with-energy-storage-strategy-on-the-way",
+   "text": "Energy-Storage.news",
+   "key": "il_need_gw"
+  },
+  {
+   "n": 8,
+   "url": "https://www.enerdata.net/publications/daily-energy-news/israel-awards-15-gw-energy-storage-across-11-projects-latest-tender.html",
+   "text": "Enerdata",
+   "key": "il_tender_gw"
+  },
+  {
+   "n": 9,
+   "url": "https://news.metal.com/newscontent/103190707/Enlight-secures-300-MW-of-energy-storage-in-Israeli-tender",
+   "text": "SMM via Metal.com",
+   "key": "il_enlight_mw"
+  },
+  {
+   "n": 10,
+   "url": "https://www.noga-iso.co.il/media/psxjtngk/noga-market-clearing-price-analysis_public_290824.pdf",
+   "text": "Compass Lexecon and N-SIDE for Noga (2024). Noga market clearing price analysis: improvements of the MCP approach (public version, August 2024)",
+   "key": "noga_mcp2024"
+  },
+  {
+   "n": 11,
+   "url": "https://www.noga-iso.co.il/trade/",
+   "text": "Noga - Israel Independent System Operator. System marginal price, day-ahead, including constraints, half-hourly, 1 January 2025 to 3 December 2026 (file Smp_01_01_2025-04_12_2026_he-IL.xlsx). Licence: published by Noga for public information; no licence stated, accessed 2026-12-07",
+   "key": "noga_smp"
+  },
+  {
+   "n": 12,
+   "url": "https://www.boi.org.il/en/economic-roles/financial-markets/exchange-rates/",
+   "text": "Bank of Israel. Representative exchange rate, US dollar in shekels. Licence: published for information; no legal status, accessed 2026-12-07",
+   "key": "boi_fx"
+  },
+  {
+   "n": 13,
+   "url": "https://re.jrc.ec.europa.eu/pvg_tools/en/",
+   "text": "European Commission, Joint Research Centre. PVGIS 5.3 web API (PVcalc and hourly series), fixed-angle crystalline-silicon PV with default system loss. Licence: free use with citation of the PVGIS references, accessed 2026-12-07",
+   "key": "pvgis"
+  },
+  {
+   "n": 14,
+   "url": "https://doi.org/10.1016/j.solener.2012.03.006",
+   "text": "Huld, T., Müller, R., & Gambardella, A. (2012). A new solar radiation database for estimating PV performance in Europe and Africa. Solar Energy, 86(6), 1803-1815",
+   "key": "huld2012"
+  },
+  {
+   "n": 15,
+   "url": "https://thedriven.io/2026/11/13/sodium-ion-batteries-gain-ground-with-more-than-70-gwh-in-supply-deals/",
+   "text": "Wood Mackenzie via The Driven",
+   "key": "lfp_sys_cost"
+  },
+  {
+   "n": 16,
+   "url": "https://about.bnef.com/insights/clean-transport/lithium-ion-battery-pack-prices-fall-to-108-per-kilowatt-hour",
+   "text": "BloombergNEF",
+   "key": "pack_2025"
+  },
+  {
+   "n": 17,
+   "url": "https://www.energy-storage.news/?p=91801",
+   "text": "BloombergNEF via Energy-Storage.news",
+   "key": "pack_2010"
+  },
+  {
+   "n": 18,
+   "url": "https://about.bnef.com/insights/clean-transport/lithium-ion-battery-pack-prices/",
+   "text": "BloombergNEF",
+   "key": "pack_lfp"
+  },
+  {
+   "n": 19,
+   "url": "https://ember-energy.org/?p=17718",
+   "text": "Ember",
+   "key": "ember_allin"
+  },
+  {
+   "n": 20,
+   "url": "https://www.energy-storage.news/lazard-says-us-energy-storage-cost-reduction-in-2025/",
+   "text": "Lazard LCOS v10 via Energy-Storage.news",
+   "key": "lazard25_lo"
+  },
+  {
+   "n": 21,
+   "url": "https://www.solarpowerworldonline.com/2026/09/op-ed-energy-storage-is-cheap-to-build-expensive-to-run/",
+   "text": "Lazard LCOS v11 via Solar Power World",
+   "key": "lazard26_lo"
+  },
+  {
+   "n": 22,
+   "url": "https://pv-magazine-usa.com/2026/07/15/lithium-still-dominates-battery-storage-but-for-how-long/",
+   "text": "pv magazine USA",
+   "key": "rte_lo"
+  },
+  {
+   "n": 23,
+   "url": "https://www.energy-storage.news/?p=98619",
+   "text": "Energy-Storage.news",
+   "key": "lfp_cycles"
+  },
+  {
+   "n": 24,
+   "url": "https://atb.nrel.gov/electricity/2024/utility-scale_battery_storage",
+   "text": "NREL ATB 2024",
+   "key": "nrel_capex_cons"
+  },
+  {
+   "n": 25,
+   "url": "https://salmanabda.github.io/energy-database/",
+   "text": "Gridscope Analytics. Battery storage technology review, table of sourced figures (each row with its page and a verbatim quote of fifteen words or fewer). Licence: each figure belongs to its source page, accessed 2026-12-07",
+   "key": "gs_bess_facts"
+  }
+ ],
+ "nums": {
+  "gain_il-bsh": 1.8177271457942688,
+  "cost_il-bsh": 5.1917849880402605,
+  "gain_il-eil": 1.792870486097552,
+  "cost_il-eil": 5.1917849880402605,
+  "gain_il-hfa": 1.8255196188672689,
+  "cost_il-hfa": 5.1917849880402605,
+  "gain_il-jer": 1.8184099178022706,
+  "cost_il-jer": 5.1917849880402605,
+  "gain_il-tlv": 1.827336510541154,
+  "cost_il-tlv": 5.1917849880402605,
+  "price_window_mean": 63.7976875,
+  "price_trough_mean": 34.02704166666666,
+  "price_spread": 29.77064583333334,
+  "trough_start": 9,
+  "price_max_hour": 65.91091666666667,
+  "price_min_hour": 32.276666666666664,
+  "breakeven_min": 69.06566778969426,
+  "breakeven_max": 70.39338165007167,
+  "gain_min": 1.792870486097552,
+  "gain_max": 1.827336510541154,
+  "cost_annual": 5.1917849880402605,
+  "cycles_min": 350.0957012018285,
+  "cycles_max": 350.0957012018285,
+  "clip_max": 0.0,
+  "yield_min": 1675.0593000000001,
+  "yield_max": 1840.936,
+  "battery_mw": 50.0,
+  "battery_hours": 4,
+  "battery_mwh": 200.0,
+  "pv_poi": 100.0,
+  "ilr": 1.3,
+  "rte_pct": 92.0,
+  "rate_pct": 7.000000000000001,
+  "life_years": 15,
+  "om_pct": 2.0,
+  "breakeven_vs_cost": 34.53283389484713,
+  "gain_cover_min": 34.53283389484714,
+  "gain_cover_max": 35.19669082503583,
+  "fx_ils_per_usd": 3.38,
+  "price_year": 2025,
+  "price_rows": 17520,
+  "spread_mult_min": 2.5873437229570357,
+  "spread_mult_max": 2.6301120777539495,
+  "scn_lfp_sys_cost": 200.0,
+  "scn_ember_allin": 125.0,
+  "scn_nrel_capex_cons": 164.0,
+  "scn_nrel_capex_mod": 126.0,
+  "scn_nrel_capex_adv": 96.0,
+  "mult_lfp_sys_cost": 2.5982865583092267,
+  "mult_ember_allin": 1.6758468665418331,
+  "mult_nrel_capex_cons": 2.155515506260878,
+  "mult_nrel_capex_mod": 1.6881460624320648,
+  "mult_nrel_capex_adv": 1.3191701857251072,
+  "have_daily": 1,
+  "ex_days_a": 363,
+  "ex_typ_a": 1.9981506093018484,
+  "ex_rule_a": 2.0124950123544236,
+  "ex_perf_a": 2.3675196361248765,
+  "ex_perf_cover_a": 45.601265105906144,
+  "ex_typ_cover_a": 38.48677504759474,
+  "ex_uplift_pct": 18.48554483848868,
+  "ex_rule_loss_pct": 14.995635869426295,
+  "ex_be_perf_a": 91.20253021181227,
+  "ex_be_typ_a": 76.97355009518948,
+  "ex_day_p10": 2.988452024714914,
+  "ex_day_p50": 6.247708751700425,
+  "ex_day_p90": 9.949357185809342,
+  "ex_day_max": 60.82801919429324,
+  "ex_top5_share": 12.637692707222964,
+  "ex_top5_days": 18,
+  "price_mean_a": 47.97327973114687,
+  "ex_days_b": 335,
+  "ex_typ_b": 1.496129036752997,
+  "ex_rule_b": 1.5006705185342326,
+  "ex_perf_b": 1.656387659877549,
+  "ex_perf_cover_b": 31.904011119358483,
+  "ex_be_perf_b": 63.808022238716966,
+  "price_mean_b": 39.64324862374518,
+  "price_ratio_b": 82.63610252606227,
+  "ex_perf_ratio_b": 69.96299564335195,
+  "ex_year_b": 2026,
+  "ex_last_b_month": 12,
+  "n_cities": 5,
+  "storage_cost": 200.0,
+  "mean_price": 47.992767361111106,
+  "window_start": 18,
+  "window_end": 22,
+  "share_pos_base": 0.0,
+  "share_pos_spread70": 0.0,
+  "share_pos_spread130": 0.0,
+  "share_pos_ac": 0.0,
+  "share_pos_cost_up": 0.0,
+  "share_pos_cost_down": 0.0,
+  "cap_kwh_mwh": 200.0,
+  "crf": 0.1097946247010065,
+  "pack_lfp": 81.0,
+  "sys_to_pack": 2.4691358024691357,
+  "cost_per_mwh": 74.14808251311862,
+  "life_cycles": 5251.435518027427,
+  "gap_kw_base": 67.28896954998211,
+  "gap_kw_perf": 56.485307038307674
+ },
+ "cover": [
+  [
+   "Outcome",
+   "Refuted. No city is positive even at 130% price spread."
+  ],
+  [
+   "Edition",
+   "07 December 2026"
+  ],
+  [
+   "Data snapshot",
+   "2026-12-07 11:55:05 UTC"
+  ],
+  [
+   "Plan registered",
+   "2026-12-03 22:02:03 UTC, hash 29812544421f8249"
+  ],
+  [
+   "Number gate",
+   "passed: each of the 198 figures in the text was filled in from the registered results or from a cited source; none was typed by hand"
+  ],
+  [
+   "Plan critique",
+   "recorded before the analysis; written 2026-12-05 14:25:48 UTC, before the results"
+  ],
+  [
+   "Editorial review",
+   "passed, score 100 of 100"
+  ],
+  [
+   "Verification",
+   "7 of 7 checks passed"
+  ],
+  [
+   "Publisher",
+   "Gridscope Analytics research lab"
+  ]
+ ],
+ "amendments": [],
+ "findings": [
+  {
+   "id": "price_shape",
+   "severity": "major",
+   "text": "The price shape is one year of a published wholesale price, held fixed for the battery's life; the tariff book bases storage charging on the real-time price, so a day-ahead or other price is a proxy, and real prices move with fuel, demand and the entry of storage itself."
+  },
+  {
+   "id": "typical_day",
+   "severity": "major",
+   "text": "Each month is one typical day, so day-to-day variation, forecast error and extreme days are not represented."
+  }
+ ],
+ "agenda_check": [
+  {
+   "id": "a1",
+   "question": "Which price shape, battery cost and plant model does the analysis use, and where does each come from?",
+   "section": "data",
+   "ok": true,
+   "detail": "248 words"
+  },
+  {
+   "id": "a2",
+   "question": "Does adding a four-hour battery to a DC-coupled PV plant have a positive net annual value in each Israeli city in the base case?",
+   "section": "results",
+   "ok": true,
+   "detail": "279 words"
+  },
+  {
+   "id": "a3",
+   "question": "How does the answer change with the battery cost, now and later?",
+   "section": "cost",
+   "ok": true,
+   "detail": "424 words"
+  },
+  {
+   "id": "a4",
+   "question": "What follows for developers and for the regulator?",
+   "section": "implications",
+   "ok": true,
+   "detail": "213 words"
+  },
+  {
+   "id": "a5",
+   "question": "What does the study not show, and what would settle each limitation?",
+   "section": "limits",
+   "ok": true,
+   "detail": "396 words"
+  }
+ ],
+ "critique": {
+  "ok": true,
+  "detail": "written 2026-12-05 14:25:48 UTC, before the results"
+ },
+ "cite": "Gridscope Analytics (2026). What a battery adds to a PV plant in Israeli cities: net annual value against sourced storage cost. Research report s02, edition 2026-12-07; study code s02_v3; pre-registered plan hash 29812544421f.",
+ "sections": [
+  {
+   "key": "summary",
+   "num": "1",
+   "head": "Executive summary",
+   "text": [
+    "A four-hour lithium iron phosphate battery added to a photovoltaic plant in 5 Israeli cities earns about 1.8 million dollars a year from moving solar energy into the evening price peak, against an annualised cost of 5.2 million dollars at a system cost of 200 dollars per kilowatt-hour. The hypothesis is refuted: in no city does the battery pay for itself from energy price differences, even with a wider price spread.",
+    [
+     "The battery would break even on energy price differences alone at a system cost of 69.1 to 70.4 dollars per kilowatt-hour, 34.5% of the cost used.",
+     "Wholesale prices in the data year peak in the evening and dip at midday: the best four evening hours average 63.8 dollars per megawatt-hour, the cheapest four hours 34, a spread of 29.8.",
+     "An exploratory check on every actual day of the data year, with grid charging and perfect foresight of each day's prices, gives an energy revenue of 2.4 million dollars a year, 45.6% of the annualised cost; the outcome does not change.",
+     "The price spread would have to be about 2.6 times its size in the data year for the base-case battery to break even at today's cost.",
+     "The result does not include payments for availability or ancillary services, which Israeli tariffs provide for storage [1]; it measures the energy-shifting value only.",
+     "Results are almost identical across cities, because the battery's value is set by the price shape, which is national, more than by local sunshine."
+    ]
+   ]
+  },
+  {
+   "key": "intro",
+   "num": "2",
+   "head": "Introduction and context",
+   "text": [
+    "Israel's electricity demand peaks in the evening, after solar output has fallen, and its photovoltaic fleet is growing quickly: about 8 gigawatts of renewable capacity had been installed by the end of 2025 [2], against a record peak demand of 17.3 gigawatts in 2025 [3]. Adding batteries to solar plants moves midday energy into the evening. Whether that pays depends on the gap between midday and evening prices, on how much energy the battery can move, on its efficiency and on its cost.",
+    "Studies of storage in wholesale markets find that arbitrage value depends on price volatility, efficiency, fuel prices and the size of the store, and that storage itself narrows the spreads it earns from [4]. Levelised-cost analyses show lithium-ion batteries becoming the cheapest store for most power-system applications as their investment cost falls [5]. This study combines Israel's published wholesale prices with typical solar profiles for Israeli cities to measure the energy value of a battery at a photovoltaic plant.",
+    "The question is narrow by design. It does not ask whether storage is valuable to the Israeli system, which is a different question: the regulator expects more than 9,000 megawatts of storage by 2030, from less than 600 megawatts in 2024 [3]. It asks only whether one revenue stream, the shifting of energy from cheap hours to dear hours, covers the cost of a battery. If it does, a developer needs no other income; if it does not, the size of the shortfall tells the regulator and the developer how much other income is needed. The study first answers the registered question and then, in an exploratory section, tests the answer against the two simplifications that most favour a negative result.",
+    "The report is organised as follows. It first describes storage in Israel and how it is paid, then gives the registered question, the data, the model and the registered results. It then places the result against the cost of batteries and its projected fall, reports an exploratory check, and discusses what follows for developers and the regulator. Limitations and conclusions close the report."
+   ]
+  },
+  {
+   "key": "background",
+   "num": "3",
+   "head": "Storage in Israel: need, tenders and payment",
+   "text": [
+    "The case for storage in Israel rests on the shape of demand and on a system with little interconnection. The system operator's simulations show that, if development is delayed, the installed capacity shortfall is expected to total 1,180 megawatts in 2027, with 6.5 hours of unmet demand in 2027 and 9.9 hours in 2028 [6]. The regulator's modelling of the need points to around 2 gigawatts and 8 gigawatt-hours of storage [7]. Expected demand growth adds to the pressure: peak demand is forecast to reach 19.4 gigawatts by 2030 [6].",
+    "The regulator has procured storage by tender. The first central tender awarded 1.5 gigawatts of high-voltage battery storage [8] against bids of 4 gigawatts [8]. In the first availability-rate tender, one winning developer announced two storage projects of 300 megawatts in total at an installed cost of 210 to 250 million dollars [9]. As its name suggests, an availability-rate tender sets a payment for making capacity available, so a project's income does not rest on price differences alone.",
+    "Price differences are nevertheless the revenue that a storage owner can earn without a contract, and the one this study measures. The day-ahead price used here is calculated by the system operator from the dispatch of the system, and follows declared and recognised costs rather than free bids; it therefore moves with fuel prices, the exchange rate and dispatch, not with scarcity alone [10]. The Electricity Authority's tariff book sets charging and discharging of storage at the real-time price [1], which the day-ahead price approximates.",
+    "One further fact frames the result. The build-out the regulator expects, from less than 600 to more than 9,000 megawatts [3], means that spreads in the data year describe a system with little storage; they may narrow as storage is added [4]."
+   ]
+  },
+  {
+   "key": "question",
+   "num": "4",
+   "head": "Research question and pre-registered hypothesis",
+   "text": [
+    "Hypothesis: the net annual value of a four-hour battery added to a DC-coupled photovoltaic plant, revenue gain minus annualised cost, is positive in more than half of the cities in the base case and stays positive in more than half when the price spread is cut to seventy percent.",
+    "Refuted if no city is positive even with the price spread raised to one hundred and thirty percent; inconclusive otherwise. The plan was registered before the price data were available, and the study waited until a sourced Israeli price shape existed.",
+    "The registered plan fixes the model, the sensitivity cases and the decision rule. Anything done beyond the plan is labelled exploratory in this report, is reported in its own section, and does not enter the decision."
+   ]
+  },
+  {
+   "key": "data",
+   "num": "5",
+   "head": "Data",
+   "text": [
+    "Wholesale prices",
+    "Prices are the day-ahead system marginal price including constraints, published every half hour by Noga, Israel's system operator [11]. The downloaded file covers the whole data year and the months since; the registered analysis uses the 17,520 half-hourly prices of 2025, the latest complete calendar year, averaged for each month and hour, and converted to dollars at 3.4 shekels per dollar, the Bank of Israel representative rate [12]. The same file has columns for the real-time price, which were empty, so the day-ahead price is used. The Electricity Authority's tariff book sets storage charging and discharging at the real-time price [1], which makes the day-ahead price a proxy. Figure 1 shows the monthly and hourly pattern and Table 1 summarises it by month.",
+    "Solar profiles and battery cost",
+    "Each city's typical day for each month comes from PVGIS hourly output for a fixed-angle crystalline-silicon system [13, 14]. Annual yields range from 1,675 to 1,841 kilowatt-hours per kilowatt-peak. The storage system cost of 200 dollars per kilowatt-hour is an upfront cost for lithium iron phosphate systems reported by Wood Mackenzie [15].",
+    "Day-by-day prices (exploratory section only)",
+    "For the exploratory check the study also uses the same file day by day: 363 complete days of 2025 and 335 complete days of 2026, each reduced to twenty-four hourly prices. Days on which the clocks change, which have fewer or more than forty-eight half-hours, are left out. The calculation uses the same exchange rate and the same battery as the registered analysis."
+   ]
+  },
+  {
+   "key": "method",
+   "num": "6",
+   "head": "Methods",
+   "text": [
+    "The plant has 100 megawatts of grid connection and a DC to AC ratio of 1.3. The battery has 50 megawatts and 4 hours, 200 megawatt-hours, with a round-trip efficiency of 92%. For each city and month, Gridscope's dispatch model runs the typical day with and without the battery. The battery charges from solar energy that would exceed the grid connection and from exportable solar energy outside the discharge window, and discharges in the four consecutive hours with the highest mean price, which start at hour 18. It does not charge from the grid.",
+    "E is the battery's energy, C its system cost per kilowatt-hour, r the discount rate of 7%, n the life of 15 years, giving a capital recovery factor of 0.11, and om the yearly operation and maintenance cost of 2% of capital. Sensitivity cases change coupling, cost by thirty percent either way and the price spread around its mean to seventy and one hundred and thirty percent.",
+    "Because the price is the mean price plus the chosen multiple of its deviation from the mean, the gain is a straight line in the spread multiple. Two evaluations, at a multiple of zero and one, therefore fix the multiple at which net value is zero, and the same two numbers give net value for any combination of cost and spread without a new simulation.",
+    "Exploratory day-by-day model",
+    "The registered model uses a typical day, forbids charging from the grid and gives the battery no knowledge of the day it is in. The exploratory model relaxes all three, to bound how much they matter. A battery with the same energy and efficiency is cycled once a day on the actual hourly prices of each day, charging in four consecutive hours and discharging in four later consecutive hours, from the grid. The value of a cycle is set by the two windows, and the battery idles on a day on which no pair of windows earns money.",
+    "Here p_c and p_d are the mean prices of the charging and discharging windows. Three rules are compared on the same prices. The typical-day rule applies the best windows of each month's mean daily profile to that mean profile, which is the typical-day idea of the registered method with grid charging added and the windows chosen month by month. The monthly-window rule uses those same windows on every actual day, so it needs no forecast. The perfect-foresight rule chooses the best windows of each day after the fact, which no operator can do, so it is an upper bound on the energy revenue of a once-a-day battery."
+   ]
+  },
+  {
+   "key": "results",
+   "num": "7",
+   "head": "Results",
+   "text": [
+    "The battery's revenue gain covers 34.5% to 35.2% of its annual cost. The gain lies between 1.8 and 1.8 million dollars a year, against 5.2 million dollars of annualised cost. The battery completes 350 to 350 full equivalent cycles a year. Table 2 gives the results by city, Figure 2 shows the net value and Table 3 gives the sensitivity cases.",
+    "Net value is negative in every city and every case, including the case with the price spread raised by thirty percent and the case with the battery cost lowered by thirty percent. Figure 3 shows the mechanism on a typical July day: the battery moves some midday energy into the evening hours, and the price difference it earns on that energy is set against the cost of the battery that carries it.",
+    "The AC-coupled case gives the same result as the DC-coupled one. A DC-coupled battery can store solar energy that would exceed the grid connection, but on a typical day, which averages clear and cloudy days, the plant almost never reaches its connection limit: the largest clipped share in any city is 0% of output. Clipping happens on clear days, so the typical-day method understates the advantage of DC coupling.",
+    "The cost side is simple to restate. At 200 dollars per kilowatt-hour, each megawatt-hour the battery delivers must earn about 74.1 dollars to cover its annualised cost, before the energy it charges with is paid for. The spread between the best and the cheapest four hours of the data year was 29.8 dollars per megawatt-hour. The two differ by a factor of about 2.6, which is the break-even multiple of the price spread found from the straight-line relation in the methods."
+   ]
+  },
+  {
+   "key": "cost",
+   "num": "8",
+   "head": "Battery cost: where it stands and where it may fall",
+   "text": [
+    "Battery prices have fallen steeply. Average pack prices were 108 dollars per kilowatt-hour in 2025, against about 1,474 dollars in 2010 in real terms [16, 17], and lithium iron phosphate packs averaged 81 dollars [18]. A pack is only part of a system. The system cost used here, 200 dollars per kilowatt-hour [15], is about 2.5 times the lithium iron phosphate pack price; the remainder pays for the parts of a system other than the pack. Lower figures exist for large projects outside China and the United States, where an all-in cost of 125 dollars per kilowatt-hour was reported [19].",
+    "Levelised-cost analyses give a sense of what a storage owner must earn. Lazard's analysis of a four-hour, hundred-megawatt standalone project in the United States found a levelised cost of storage of 115 to 254 dollars per megawatt-hour in 2025 [20] and 210 to 292 in 2026 [21]. Levelised costs of storage are usually stated per megawatt-hour discharged and include the energy used for charging, so they are not comparable one to one with the annualised capital cost of 74.1 dollars per megawatt-hour delivered found here, which leaves charging energy out. Both are large against the spread of 29.8 dollars per megawatt-hour between the best and the cheapest four hours of the data year.",
+    "The round-trip efficiency of 92% lies within the 90% to 95% range quoted for current systems [22]. Over its life of 15 years the battery completes about 5,251 full cycles, within the 6,000 cycles that most lithium iron phosphate batteries are quoted to exceed [23]. The model includes no capacity fade, which would lower the revenue further.",
+    "Projections of future cost suggest how far the result could move. A national laboratory's scenarios reduce the capital cost of a four-hour battery by 18% (conservative), 37% (moderate) and 52% (advanced) [24]. Applied to the system cost used here, they give the cost cases in Table 4. Under the advanced projection the system cost falls to 96 dollars per kilowatt-hour, which is above the break-even cost of 91.2 dollars under the most favourable revenue view of this study; the price spread that would then be needed is 1.3 times the spread of the data year in the registered model.",
+    "Figure 4 shows net value at the reference city for combinations of system cost and price spread. The zero line runs diagonally: the battery pays only where a low cost meets a wide spread. At the system cost used, the multiple of the spread needed is about 2.6, and at the advanced projected cost it is 1.3."
+   ]
+  },
+  {
+   "key": "explore",
+   "num": "9",
+   "head": "Exploratory check: actual days, grid charging and a second year",
+   "text": [
+    "This section is exploratory. It was not in the registered plan and does not enter the decision. Its purpose is to test the registered answer against the simplifications that most favour a negative result: the typical day, the ban on grid charging and a single price year. The method is described in the methods section.",
+    "Revenue on actual days",
+    "Table 5 gives the annual energy revenue of a once-a-day battery on the 363 complete days of 2025, scaled to a full year. With grid charging and the typical day, revenue is 2 million dollars, 38.5% of the annualised cost. Knowing each day's prices raises it to 2.4 million dollars, 45.6% of the cost. Day-to-day variation is therefore worth 18.5% on top of the typical-day figure, and an operator who set windows each month and had to live with the actual prices would lose 15% of the perfect-foresight revenue.",
+    "Figure 5 gives the monthly pattern. Perfect foresight is at or above the typical-day line in every month; the gap is widest in Feb. The median day under perfect foresight earns 6.2 thousand dollars, the central eighty per cent of days lie between 3 and 9.9 thousand, and the best day earns 60.8 thousand. The best 18 days, five per cent of the year, supply 12.6% of the annual revenue, so the volatile days that the typical-day method averages away carry real value but not the bulk of it.",
+    "At the system cost used, even perfect foresight leaves the battery short: it would break even at 91.2 dollars per kilowatt-hour, against 200. The break-even cost is higher than the 70.4 dollars of the registered analysis, because grid charging at the cheapest hours and knowledge of each day add revenue, but not by enough to close the gap.",
+    "A second price year",
+    "The price file continues into 2026. Over its 335 complete days the mean day-ahead price was 39.6 dollars per megawatt-hour, 82.6% of the 48 dollars of 2025. The perfect-foresight revenue, scaled to a full year, was 1.7 million dollars, 70% of the 2025 figure and 31.9% of the annualised cost; the break-even cost was 63.8 dollars per kilowatt-hour. The year is incomplete, so the scaling assumes that its missing days resemble the others. Figure 6 compares the distributions of daily revenue in the two years.",
+    "Revenue fell with the price level. The study cannot identify the reason. The result shows that one price year can move the answer, and that the conclusion does not depend on choosing a poor year."
+   ]
+  },
+  {
+   "key": "discussion",
+   "num": "10",
+   "head": "Discussion",
+   "text": [
+    "On energy value alone, the battery does not pay at today's cost: it would need a system cost of 69.1 to 70.4 dollars per kilowatt-hour in the registered analysis, or 91.2 dollars with grid charging and perfect foresight of every day. Three things in the registered analysis push the value down and should be read as such. First, it counts no payments for availability, reserves or other services, which in Israel are paid to storage through the tariff book [1] and can be a large part of revenue. Second, a typical day per month removes the price spikes and volatile days that give storage much of its arbitrage value [4]. Third, the battery charges only from the plant's own solar output and not from the grid at the cheapest hours.",
+    "The exploratory check relaxes the second and third of these. Its result is informative because it is one-sided: it gives the battery every advantage that day-by-day prices and grid charging can give, and the battery still covers less than the share of its cost shown in Table 5. The registered conclusion therefore does not depend on the typical-day simplification or the ban on grid charging. What the study cannot say is how far availability payments close the gap, because they are set by tender and by tariff rules that are outside the price data.",
+    "One thing pushes the other way. As more storage is built, the evening premium it earns shrinks [4], so a battery added in a system with several gigawatts of storage may earn less than the data year suggests. The result is therefore a bound on the energy value in a system with little storage, not a verdict on storage in Israel. The registered model also ignores capacity fade, which would lower the revenue in later years, and forecast error, which the perfect-foresight figure ignores by design.",
+    "The finding agrees with the direction of the wider literature, in which storage value rests on a stack of revenues and arbitrage alone is seldom sufficient [5]. It also agrees with the structure of the Israeli tenders, which pay for availability [9]. The contribution of this study is to put a number on the shortfall for the Israeli price shape, and to show that it survives the simplifications most likely to hide a positive result."
+   ]
+  },
+  {
+   "key": "implications",
+   "num": "11",
+   "head": "What follows for developers and the regulator",
+   "text": [
+    "For a developer, the result means that a business case for a four-hour battery at a solar plant cannot rest on price differences at current costs. The income that must come from elsewhere is, in the registered analysis, about 67.3 dollars per kilowatt of battery power per year and about 56.5 dollars in the most favourable revenue view of the exploratory check. Those are the payments that availability tenders and service markets would have to supply, per unit of battery power, for the battery to cover its cost at the system cost used here.",
+    "For the regulator, the price spread would have to be about about 2.6 times its data-year size for energy shifting to pay on its own at today's cost, which is well outside the range observed. This is consistent with the structure of the first tenders, which reward availability [9], more than with payment through the wholesale price alone.",
+    "For researchers, the study identifies the inputs that matter most: the price spread, the system cost and the revenue beyond energy. The next study should use a half-hourly price series with grid charging and the availability tariff, a range of battery costs from the projections above and, if the data can be obtained, the real-time price that the tariff book uses."
+   ]
+  },
+  {
+   "key": "limits",
+   "num": "12",
+   "head": "Limitations",
+   "text": [
+    "Each limitation below was raised by the lab's skeptic. The verifier checks that none is left out and the editor checks that each has a response: what the study did about it, and what would settle it.",
+    "(major finding price_shape) The price shape is one year of a published wholesale price, held fixed for the battery's life; the tariff book bases storage charging on the real-time price, so a day-ahead or other price is a proxy, and real prices move with fuel, demand and the entry of storage itself. Response: The only public Israeli price series that covers a whole year at half-hourly resolution is the day-ahead price, so the study uses it and says that it is a proxy for the real-time price in the tariff book. The exploratory check repeats the calculation on a second price year, in which prices were lower, and shows that the result moves with the price level but not in a direction that would change the outcome. A study on the real-time price, once that series can be obtained, would settle it.",
+    "(major finding typical_day) Each month is one typical day, so day-to-day variation, forecast error and extreme days are not represented. Response: The exploratory check replaces the typical day by every actual day of the data year, with and without knowledge of the next day's prices; day-to-day variation raises the energy revenue by 18.5%, which does not change the outcome. Forecast error is not modelled, so the perfect-foresight figure is an upper bound.",
+    "The exchange rate is a single recent rate; the shekel moved strongly against the dollar during the data period, so dollar figures depend on that choice. Prices in the latest months were lower than in the data year.",
+    "The exploratory check is not pre-registered and uses a simpler dispatch than the registered model: one cycle a day, windows of four consecutive hours, no solar input and no capacity fade. It is meant to bound the effect of the registered simplifications, not to replace the registered model.",
+    "The model does not include grid-connection charges, land, insurance or degradation of the plant itself, which would lower net value. It also does not include the capital cost of the photovoltaic plant, which is common to the cases with and without a battery. The battery is assumed to be installed at a plant that exists, which favours the battery."
+   ]
+  },
+  {
+   "key": "conclusion",
+   "num": "13",
+   "head": "Conclusions and outlook",
+   "text": [
+    "The hypothesis is refuted: in no city does the battery pay for itself from energy price differences, even with a wider price spread.",
+    "The finding is that energy shifting alone does not cover the cost of a four-hour battery at a photovoltaic plant in Israel under the data year's prices; the break-even cost is far below the cost used. The exploratory check shows that this holds when the battery charges from the grid and knows each day's prices in advance.",
+    "Any case for such a battery would have to rest on availability and system-service payments, on a price spread several times wider than the one observed, or on a cost near the lowest of the published projections. A follow-up study should use the full half-hourly series, the availability tariff and a range of battery costs, and should consider whether the price spread narrows as storage is added."
+   ]
+  },
+  {
+   "key": "app_plan",
+   "num": "Appendix A",
+   "head": "Registered plan (fixed before the analysis)",
+   "text": [
+    "The plan below was written, hashed and stored before the data were analysed. The analysis code refuses to run if the stored plan and the plan in the code differ, unless an amendment with a reason is recorded; amendments are shown at the top of the report."
+   ]
+  },
+  {
+   "key": "app_agenda",
+   "num": "Appendix B",
+   "head": "Agenda: the questions this report answers",
+   "text": [
+    "The questions below were recorded, with a time stamp and a fingerprint, when the study was first registered. The editor checks that every question has a section that answers it and that the section holds the evidence the question needs: a cited source, a number, or a table or figure. The check shows that a question was given a place and evidence; whether the answer is right is for the reader and the skeptic to judge."
+   ]
+  },
+  {
+   "key": "app_critique",
+   "num": "Appendix C",
+   "head": "Critique of the plan before the run",
+   "text": [
+    "Before any data were analysed, the lab's critic checked the registered plan against fixed design standards; a failed blocking check stops the analysis. Where a language-model key was available, three readers, each told to concentrate on design, statistics or data, also listed objections and a chair merged their lists. These notes are advisory: the plan was already fixed, so they could not change it, and they are reproduced unedited."
+   ]
+  },
+  {
+   "key": "app_data",
+   "num": "Appendix D",
+   "head": "Data provenance",
+   "text": [
+    "Every input was copied into a dated snapshot before the analysis ran, and each file was fingerprinted with a cryptographic hash. The verifier recomputes the hashes and refuses a snapshot that changed. The table lists each file, the rows it holds where counted, the start of its fingerprint and the source it came from; the full references, with licences and access dates, are at the end."
+   ]
+  },
+  {
+   "key": "app_review",
+   "num": "Appendix E",
+   "head": "Skeptic review",
+   "text": [
+    "The skeptic applies fixed checks with thresholds set in the plan. A critical finding stops the study from being called supported; a major finding must be disclosed in the report, and the verifier checks that it is; minor findings are listed.",
+    "A language model was also asked to list further ways the conclusion could be wrong. Its notes are advisory, did not change the outcome, and are reproduced unedited."
+   ]
+  },
+  {
+   "key": "app_verify",
+   "num": "Appendix F",
+   "head": "Verification and reproducibility",
+   "text": [
+    "Before a report is published, an independent verifier re-runs the analysis on the frozen snapshot and checks the conditions below. A report that fails any check is kept in the lab but is not published on the website."
+   ]
+  },
+  {
+   "key": "app_editor",
+   "num": "Appendix G",
+   "head": "Editorial review",
+   "text": [
+    "Before a report may be posted, the lab's editor checks it against fixed publication standards: structure, length, sources for every table and figure, citations in every evidence section, sentence length and overclaiming words. Blocking checks must all pass; the others are noted for the next edition."
+   ]
+  }
+ ]
+}

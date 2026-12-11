@@ -1,0 +1,105 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11983,Adhi Kot,Solar PV,12.0,"MW, basis not stated",,,,,32.12,71.83,gppd
+11984,Din Garh,Solar PV,50.0,"MW, basis not stated",,,,,29.115,72.265,gppd
+11985,Pakistan Parliament,Solar PV,1.0,"MW, basis not stated",,2016.0,,,33.730197,73.097036,"gppd, osm"
+11986,Quaid-e-Azam Solar Power,Solar PV,400.0,MWdc,,2015.0,Government of Punjab,Quaid-e-Azam Solar Power (Pvt.) Limited,29.318685,71.823989,"gppd, osm"
+11987,QeA} Zorlu,Solar PV,117.4,"MW, basis not stated",,,,,29.274,71.799,gppd
+28470,Hub Hub District solar project,Solar PV,3.7,"MW, basis not stated",,,,,25.052861,66.869694,osm
+30348,"Helios Power (Pvt.) Limited (Phase 3), Meridian Energy (Pvt.) Ltd (Phase 1), HND Energy (Pvt.) Limited (Phase 2), Scatec Sukkur solar farm",Solar PV,50.0,"MW, basis not stated",,,,,27.407357,69.014063,osm
+30791,Crest Energy,Solar PV,100.0,"MW, basis not stated",,,,Crest Energy Pakistan Limited,29.301497,71.820948,osm
+30792,Best Green Energy,Solar PV,100.0,"MW, basis not stated",,,,Best Green Energy Pakistan Limited,29.30103,71.83579,osm
+30794,Appolo Solar Development,Solar PV,100.0,"MW, basis not stated",,,,Appolo Solar Development Pakistan Limited,29.312581,71.839133,osm
+30810,Bahawalpur City Tehsil Bahawalpur District solar project,Solar PV,2.2,"MW, basis not stated",,,,,29.378926,71.778107,osm
+31789,Gharo Solar Power Plant,Solar PV,50.0,"MW, basis not stated",,,,,24.714022,67.558493,osm
+31790,Oursun Pakistan,Solar PV,50.0,"MW, basis not stated",,,,,24.71595,67.535679,osm
+90620,Quetta City Tehsil Quetta District solar project,Solar PV,3.3,"MW, basis not stated",,,,,30.20146,67.048437,osm
+90705,Muzaffargarh solar project II,Solar PV,1.4,"MW, basis not stated",,,,,30.082357,71.17501,osm
+90721,Muzaffargarh solar project I,Solar PV,2.2,"MW, basis not stated",,,,,30.080658,71.252933,osm
+91075,Multan District solar project,Solar PV,1.1,"MW, basis not stated",,,,,30.253939,71.614391,osm
+91116,Pakistan Punjab solar project XII,Solar PV,1.4,"MW, basis not stated",,,,,30.376781,71.882429,osm
+91168,Chaubara Solar Farm,Solar PV,100.0,"MW, basis not stated",,2022.0,,Zhenfa Pakistan New Energy Company (Pvt.) Ltd,30.894127,71.563547,osm
+91240,Harappa Solar,Solar PV,18.0,"MW, basis not stated",,,,,30.580019,72.897427,osm
+92133,Pakistan Punjab solar project III,Solar PV,12.7,"MW, basis not stated",,,,,32.900705,71.602219,osm
+92426,Pakistan Punjab solar project XIII,Solar PV,1.4,"MW, basis not stated",,,,,31.58436,73.167331,osm
+92579,Pakistan Punjab solar project VI,Solar PV,3.6,"MW, basis not stated",,,,,31.879348,73.37679,osm
+92641,Pakistan Punjab solar project VIII,Solar PV,3.4,"MW, basis not stated",,,,,32.7281,72.818075,osm
+92643,Pakistan Punjab solar project IV,Solar PV,12.1,"MW, basis not stated",,,,,32.720577,72.918019,osm
+92652,Pakistan Punjab solar project XI,Solar PV,1.5,"MW, basis not stated",,,,,33.014886,72.931045,osm
+92685,Kohat Kohat District solar project,Solar PV,1.6,"MW, basis not stated",,,,,33.552125,71.440047,osm
+92691,Kohat District solar project,Solar PV,5.4,"MW, basis not stated",,,,,33.541625,71.539487,osm
+92851,Rawalpindi Rawalpindi District solar project I,Solar PV,6.6,"MW, basis not stated",,,,,33.614499,72.977881,osm
+92884,Haripur District solar project I,Solar PV,13.3,"MW, basis not stated",,,,,33.83396,72.83008,osm
+92887,Haripur District solar project II,Solar PV,9.7,"MW, basis not stated",,,,,33.853074,72.874407,osm
+92927,Gujar Khan Rawalpindi District solar project,Solar PV,6.6,"MW, basis not stated",,,,,33.216489,73.284755,osm
+92933,Attock House Solar,Solar PV,1.0,"MW, basis not stated",,,,,33.558652,73.083601,osm
+92934,POL Office Solar,Solar PV,1.0,"MW, basis not stated",,,,,33.560035,73.082725,osm
+93258,Kasur District solar project,Solar PV,3.5,"MW, basis not stated",,,,,31.256576,74.011816,osm
+94697,Pakistan Punjab solar project XIV,Solar PV,1.14,"MW, basis not stated",,,,,31.685742,74.088562,osm
+95385,Pakistan Punjab solar project X,Solar PV,1.7,"MW, basis not stated",,,,,32.533868,74.564703,osm
+96050,AJ Power,Solar PV,12.0,"MW, basis not stated",,,,,32.094545,71.815972,osm
+96055,Sialkot International Airport Limited,Solar PV,1.8,"MW, basis not stated",,2023.0,,,32.532363,74.37037,osm
+140997,AES Lalpir Ltd. Mahmood Kot Muzaffargarh,Oil,362.0,"MW, basis not stated",,1997.0,IPP,,30.1725,70.993,gppd
+140998,Atlas Power Sheikhupura,Gas,225.0,"MW, basis not stated",,2009.0,IPP,,31.6786,74.0839,gppd
+140999,Bin Qasim,Oil,1260.0,"MW, basis not stated",,,Karachi Electric Supply Company (KESC),,24.7844,67.3604,gppd
+141000,Chashma,Hydro,184.0,"MW, basis not stated",,2001.0,Water and Power Development Authority (WAPDA),,32.4348,71.3706,gppd
+141001,Chasnupp,Nuclear,1330.0,"MW, basis not stated",,,Pakistan Atomic Energy Commission,,32.392,71.4616,gppd
+141002,Chichoki,Hydro,13.0,"MW, basis not stated",,,Water and Power Development Authority (WAPDA),,31.7131,73.9783,gppd
+141003,Daral Khwar,Hydro,36.6,"MW, basis not stated",,2016.0,Pakhtunkhwa Energy Development Organization (PEDO),,35.2101,72.5459,gppd
+141004,Dargai,Hydro,20.0,"MW, basis not stated",,,Water and Power Development Authority (WAPDA),,34.8617,72.0359,gppd
+141005,Dawood Wind Power project,Wind,50.0,"MW, basis not stated",,2016.0,HydroChina,,24.6721,67.4959,gppd
+141006,Engro Energy Ltd. Karachi,Gas,217.0,"MW, basis not stated",,2010.0,IPP,,28.027,69.3631,gppd
+141007,Faisalabad Sitara Chemical power plant,Coal,40.0,"MW, basis not stated",,2016.0,Sitara Chemical Industries Ltd,,31.5233,73.3886,gppd
+141008,Fauji Fertilizer Power Plant,Coal,118.0,"MW, basis not stated",,2017.0,Fauji Fertilizer Bin Qasim Limited,,24.8339,67.4179,gppd
+141009,Fauji KabirWala Khanela,Gas,157.0,"MW, basis not stated",,1999.0,IPP,,30.5237,71.9555,gppd
+141010,Foundation Power Company (Daharki),Gas,185.0,"MW, basis not stated",,2011.0,IPP,,27.988,69.671,gppd
+141011,Foundation Wind Energy Farm,Wind,100.0,"MW, basis not stated",,2016.0,Foundation Wind Energy Limited,,24.5757,67.4626,gppd
+141012,Ghazi Barotha,Hydro,1450.0,"MW, basis not stated",,2003.0,Water and Power Development Authority (WAPDA),,33.7793,72.259,gppd
+141013,Guddu,Gas,110.0,"MW, basis not stated",,,Government RPP,,28.4272,69.697,gppd
+141014,Gul Ahmed Energy Ltd. (GAEL),Oil,136.0,"MW, basis not stated",,1997.0,IPP,,24.8496,67.1471,gppd
+141015,Habibullah Coastal Power ltd. Lahore,Gas,140.0,"MW, basis not stated",,1999.0,IPP,,30.2773,66.974,gppd
+141016,Hub Power Project,Oil,1292.0,"MW, basis not stated",,1977.0,Hub Power Company,,24.9057,66.6946,gppd
+141017,Hub Power Project- Narowal,Oil,220.0,"MW, basis not stated",,2011.0,IPP,,24.9057,66.6946,gppd
+141018,Japan Power Company Lahore,Oil,120.0,"MW, basis not stated",,2000.0,IPP,,31.3255,74.2617,gppd
+141019,Jhimpir,Wind,56.4,"MW, basis not stated",,2009.0,Zorlu Enerji,,25.0573,67.985,gppd
+141020,Kanupp,Nuclear,137.0,"MW, basis not stated",,1971.0,Pakistan Atomic Energy Commission,,24.845,66.7888,gppd
+141021,Kohinoor Energy Limited,Oil,131.0,"MW, basis not stated",,1997.0,IPP,,31.2629,74.1871,gppd
+141022,Korangi (gas turbine),Gas,80.0,"MW, basis not stated",,,Karachi Electric Supply Company (KESC),,24.8483,67.1453,gppd
+141023,Korangi (thermal),Gas,316.0,"MW, basis not stated",,,Karachi Electric Supply Company (KESC),,24.7857,67.1386,gppd
+141024,Kot Addu Power Company ltd.,Hydro,1368.0,"MW, basis not stated",,,Water and Power Development Authority (WAPDA),,30.4451,70.9811,gppd
+141025,Lakhra,Coal,150.0,"MW, basis not stated",,1995.0,Lakhra Power Generation Co Ltd,,25.7041,68.2861,gppd
+141026,Liberty Power Project,Gas,232.0,"MW, basis not stated",,2001.0,IPP,,28.0318,69.6357,gppd
+141027,Mangla,Hydro,1000.0,"MW, basis not stated",,,Water and Power Development Authority (WAPDA),,33.1373,73.6416,gppd
+141028,Maple Leaf power station,Coal,40.0,"MW, basis not stated",,2017.0,Maple Leaf Power,,32.9052,71.6119,gppd
+141029,Metro Wind Farm,Wind,50.0,"MW, basis not stated",,2016.0,Metro Wind Power Company,,25.1715,67.969,gppd
+141030,Muzaffargarh Sugar Mill,Coal,120.0,"MW, basis not stated",,2017.0,Fatima Group,,30.2934,70.9672,gppd
+141031,Naltar V,Hydro,14.0,"MW, basis not stated",,,,,36.166,74.1755,gppd
+141032,Nishat Chunian Limited,Oil,200.0,"MW, basis not stated",,2010.0,IPP,,31.1389,73.9125,gppd
+141033,Nishat Power Limited,Oil,200.0,"MW, basis not stated",,2010.0,IPP,,31.1389,73.9125,gppd
+141034,Pak Gen (Pvt) Limited,Oil,365.0,"MW, basis not stated",,1998.0,IPP,,30.1721,70.9929,gppd
+141035,Patrind,Hydro,147.0,"MW, basis not stated",,2006.0,Star Hydro Power Limited,,34.3421,73.4286,gppd
+141036,Piranghaib  Multan,Oil,192.0,"MW, basis not stated",,,Government RPP,,30.215,71.5492,gppd
+141037,Port Qasim EPC power station,Coal,1320.0,"MW, basis not stated",,2018.0,Port Qasim Electric Power Company,,24.7845,67.3694,gppd
+141038,Rasul,Hydro,22.0,"MW, basis not stated",,,Water and Power Development Authority (WAPDA),,32.5834,73.4843,gppd
+141039,SITE,Gas,100.0,"MW, basis not stated",,2009.0,Karachi Electric Supply Company (KESC),,24.913,66.9902,gppd
+141040,Saba Power Company Sheikhupura,Oil,114.0,"MW, basis not stated",,1999.0,IPP,,31.7322,73.8752,gppd
+141041,Sahiwal,Coal,1320.0,"MW, basis not stated",,2017.0,"Huaneng Shandong Rui Group, China",,30.7135,73.2432,gppd
+141042,Shadiwal,Hydro,14.0,"MW, basis not stated",,,Water and Power Development Authority (WAPDA),,31.4498,74.2783,gppd
+141043,Southern Electric Power Company,Oil,135.0,"MW, basis not stated",,1999.0,IPP,,31.2911,74.2489,gppd
+141044,Tapal Energy Limited Karachi,Oil,126.0,"MW, basis not stated",,1977.0,IPP,,24.9997,66.9072,gppd
+141045,Tarbela,Hydro,3478.0,"MW, basis not stated",,,Water and Power Development Authority (WAPDA),,34.0889,72.6861,gppd
+141046,Tenaga Generasi,Wind,50.0,"MW, basis not stated",,2017.0,Dawood Lawrencepur Limited (DLL),,24.6129,67.43,gppd
+141047,Three Gorges First Wind Farm,Wind,50.0,"MW, basis not stated",,2014.0,Three Gorges Corporation,,25.0804,67.9431,gppd
+141048,Uch Power Limited,Gas,586.0,"MW, basis not stated",,2000.0,IPP,,28.5828,68.1782,gppd
+141050,Walter Power Interenational Naudero-I,Gas,101.0,"MW, basis not stated",,,Government RPP,,27.6648,68.3622,gppd
+141051,Warsak,Hydro,243.0,"MW, basis not stated",,,Water and Power Development Authority (WAPDA),,34.1642,71.3582,gppd
+141052,Yunus Wind Farm,Wind,50.0,"MW, basis not stated",,2015.0,Nordex FCEL,,25.0645,67.9946,gppd
+181294,GIS Data-Center,Data center,,,,,,,31.575169,74.427397,osm_dc
+181595,Translation Zone,Data center,,,,,,,24.864242,67.074546,osm_dc
+181596,SSS & Company,Data center,,,,,,,24.874727,67.027159,osm_dc
+181602,M.A.F Co.,Data center,,,,,,,24.836313,67.075616,osm_dc
+181604,karachi massage center & Spa,Data center,,,,,,,24.830675,67.072266,osm_dc
+181621,Disk Masters pakistan Karachi,Data center,,,,,,,24.860943,67.024582,osm_dc
+179020,Sajjad Serves,Data center,,,,,,,24.887328,67.046661,osm_dc
+181623,Al-Ayesha Chambers,Data center,,,,,,,24.858193,67.02412,osm_dc
+181693,KIU Data Center,Data center,,,,,,,35.924872,74.365264,osm_dc
+184860,SLRC KMC,Data center,,,,,,Khyber Medical College,33.999218,71.485055,osm_dc

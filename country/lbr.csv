@@ -1,0 +1,4 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+24517,Mount Coffee,Solar PV,20.0,"MW, basis not stated",,,,,6.496527,-10.654011,osm
+140045,Luke Lec,Oil,13.3,"MW, basis not stated",,,,,6.35,-10.7833,gppd
+140046,Mount Coffee,Hydro,60.0,"MW, basis not stated",,,,,6.5119,-10.6767,gppd
