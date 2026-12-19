@@ -1,0 +1,46 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11993,Planta Fotovaltica de Majes,Solar PV,20.0,"MW, basis not stated",,,GTS Majes S.A.C.,,-16.435213,-72.222301,"gppd, osm"
+11994,Central Solar Moquegua F.V.,Solar PV,16.0,"MW, basis not stated",,,,,-17.543099,-71.022588,"gppd, osm"
+11995,Central Panamericana Solar,Solar PV,20.0,"MW, basis not stated",,2012.0,Panamericana Solar S.A.C.,,-17.545312,-71.03487,"gppd, osm"
+11996,Central Eléctrica Fotovoltaica Repartición,Solar PV,22.0,"MW, basis not stated",,,GTS Repartición S.A.C.,,-16.57639,-71.818441,"gppd, osm"
+11997,Central Solar Rubí,Solar PV,144.48,"MW, basis not stated",,,,Enel Green Power Perú S.A.,-17.250642,-71.186666,"gppd, osm"
+11998,Planta Solar Fotovoltaica Tacna,Solar PV,20.0,"MW, basis not stated",,2013.0,Tacna Solar S.A.C,,-17.994567,-70.335489,"gppd, osm"
+18765,Central Solar Intipampa,Solar PV,44.541,"MW, basis not stated",,,,ENGIE EnergÍa Perú S.A.,-17.230285,-70.860903,osm
+18796,Central Solar San Martín,Solar PV,252.4,"MW, basis not stated",,,,Zelestra Energy,-16.704793,-71.803324,osm
+18821,Planta Solar Fotovoltaica Requena,Solar PV,10.0,"MW, basis not stated",,2024.0,,,-5.087116,-73.850861,osm
+141085,AguaytÍa,Gas,203.0,"MW, basis not stated",,,Termoselva S.R.L.,,-9.0288,-75.4926,gppd
+141086,Antunez de Mayolo (Mantaro),Hydro,798.0,"MW, basis not stated",,1978.0,Electroperú S. A.,,-12.4644,-74.7865,gppd
+141087,CaÑon del Pato,Hydro,247.0,"MW, basis not stated",,1958.0,Duke Energy Egenor S en C por A.,,-8.813,-77.8526,gppd
+141088,Charcani V,Hydro,145.0,"MW, basis not stated",,1989.0,Emp. de Generación Eléctrica de Arequipa S. A.,,-16.2457,-71.3472,gppd
+141089,Chilca 1,Gas,734.1,"MW, basis not stated",,,Energía del Sur S.A.,,-12.497,-76.7292,gppd
+141090,Chimay,Hydro,143.0,"MW, basis not stated",,2000.0,Chinango S.A.C,,-11.3248,-75.3006,gppd
+141091,El Platanal,Hydro,220.0,"MW, basis not stated",,2010.0,Compañia Eléctrica El Platanal S.A,,-12.8374,-75.9774,gppd
+141092,Fenix,Gas,578.8,"MW, basis not stated",,,Fénix Power Perú S.A.,,-12.544,-76.7357,gppd
+141093,Huanchor,Hydro,20.0,"MW, basis not stated",,2002.0,Hidroeléctrica Huanchor S.A.C.,,-11.7812,-76.308,gppd
+141094,Huinco,Hydro,258.0,"MW, basis not stated",,,Edegel S.A.A.,,-11.8113,-76.6248,gppd
+141095,Ilo 1,Coal,132.0,"MW, basis not stated",,,Energía del Sur S.A.,,-17.7762,-71.1896,gppd
+141096,Ilo 2,Gas,135.0,"MW, basis not stated",,,Energía del Sur S.A.,,-17.778,-71.1859,gppd
+141097,Kallpa,Gas,952.3,"MW, basis not stated",,,Kallpa Generación S.A,,-12.4976,-76.7295,gppd
+141098,Macchu Picchu,Hydro,189.0,"MW, basis not stated",,1964.0,Emp. de Generación Eléctrica Machu Picchu S. A.,,-13.1739,-72.564,gppd
+141099,Marcona,Wind,32.0,"MW, basis not stated",,,Parque Eólico Tres Hermanas S.A.C.,,-15.409,-75.0804,gppd
+141100,Matucana,Hydro,120.0,"MW, basis not stated",,,Edegel S.A.A.,,-11.8865,-76.4556,gppd
+141101,Pisco,Gas,75.0,"MW, basis not stated",,2010.0,Emp. de Generación Eléctrica de Arequipa S. A.,,-13.7159,-75.9695,gppd
+141102,Poechos,Hydro,26.4,"MW, basis not stated",,1975.0,Sindicato Energético S.A.,,-4.6796,-80.5204,gppd
+141103,Quitaracsa,Hydro,115.0,"MW, basis not stated",,,Energía del Sur S.A.,,-8.4438,-77.5425,gppd
+141104,Reserva Fria Ilo,Gas,569.0,"MW, basis not stated",,2013.0,Energía del Sur S.A.,,-17.7772,-71.1871,gppd
+141105,Restitucion,Hydro,210.0,"MW, basis not stated",,1973.0,Electroperú S. A.,,-12.3477,-74.6431,gppd
+141106,San Gaban II,Hydro,114.0,"MW, basis not stated",,1999.0,Empresa de Generación Eléctrica San Gabán S. A.,,-13.7219,-70.4532,gppd
+141107,Santa Rosa,Gas,491.0,"MW, basis not stated",,,Edegel S.A.A.,,-12.0401,-77.0119,gppd
+141108,Talara,Wind,30.0,"MW, basis not stated",,,Energía Eólica S.A.,,-4.5655,-81.2028,gppd
+141109,Ventanilla,Gas,524.0,"MW, basis not stated",,,Edegel S.A.A.,,-11.9358,-77.118,gppd
+141110,YuncÁn,Hydro,130.0,"MW, basis not stated",,,Energía del Sur S.A.,,-10.723,-75.6455,gppd
+178497,Monterrico Data Center,Data center,,,,,,NextStream,-12.084978,-76.97233,osm_dc
+177896,Centro de Datos Cirion LIM1,Data center,,,,,,Cirion Technologies,-12.089115,-76.973078,osm_dc
+181808,Fibrandes Nodo AQP,Data center,,,,,,Fibrandes,-16.402366,-71.58186,osm_dc
+181809,Nodo Moquegua,Data center,,,,,,Fibrandes,-17.205268,-70.917884,osm_dc
+178397,Centro de Datos GTD Surco,Data center,,,,,,GTD Chile,-12.125554,-76.977465,osm_dc
+178600,Centro de Datos Win Santa Catalina,Data center,,,,,,Win,-12.087681,-77.018558,osm_dc
+184202,,Data center,,,,,,,-17.988645,-70.237923,osm_dc
+185050,Centro de Entrenamiento Tecnológico,Data center,,,,,,UNMSM - Huawei,-12.052971,-77.085474,osm_dc
+185225,GTD Data Center Lurín,Data center,,,,,,,-12.257812,-76.824351,osm_dc
+185226,Cirion Centro de Datos LIM2,Data center,,,,,,,-12.258067,-76.825837,osm_dc

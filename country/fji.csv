@@ -1,0 +1,13 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+136088,Butoni,Wind,10.1,"MW, basis not stated",,2008.0,Fiji Electricity Authority,,-18.1129,177.5057,gppd
+136089,Kinoya,Oil,48.0,"MW, basis not stated",,2015.0,Fiji Electricity Authority,,-18.1127,178.4799,gppd
+136090,Labasa Sugar Mill,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",,2015.0,Fiji Sugar Corporation,,-16.4299,179.3887,gppd
+136091,Levuka Power Station,Oil,2.98,"MW, basis not stated",,,Fiji Electricity Authority,,-17.6845,178.8359,gppd
+136092,Nadarivatu,Hydro,40.0,"MW, basis not stated",,2012.0,Fiji Electricity Authority,,-17.6671,177.9413,gppd
+136093,Rarawai Mill,"Other (biomass, waste, geothermal, ...)",5.0,"MW, basis not stated",,,Fiji Sugar Corporation,,-17.5442,177.682,gppd
+136094,Tropik Woods IPP (Viti Levu),"Other (biomass, waste, geothermal, ...)",9.3,"MW, basis not stated",,,Tropik  Woods,,-17.5893,177.5355,gppd
+136095,Vaturu,Hydro,3.0,"MW, basis not stated",,2005.0,Fiji Electricity Authority,,-17.7401,177.5469,gppd
+136096,Vuda,Oil,20.0,"MW, basis not stated",,1999.0,Fiji Electricity Authority,,-17.6806,177.4304,gppd
+136097,Wailoa,Hydro,160.0,"MW, basis not stated",,1983.0,Fiji Electricity Authority,,-17.7569,178.0498,gppd
+136098,Wainikasaou,Hydro,6.0,"MW, basis not stated",,2004.0,Fiji Electricity Authority,,-17.8331,178.027,gppd
+136099,Waiyevo,Oil,3.0,"MW, basis not stated",,,Fiji Electricity Authority,,-16.7844,-179.9777,gppd

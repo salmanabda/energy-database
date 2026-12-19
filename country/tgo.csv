@@ -1,0 +1,5 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+24702,Centrale Solaire Photovoltaïque de Blitta,Solar PV,50.0,"MW, basis not stated",,2021.0,,AMEA Power,8.364702,1.018683,osm
+143755,Lome,Oil,101.214,"MW, basis not stated",,,,,6.17,1.35,gppd
+143756,Nangbeto,Hydro,65.6,"MW, basis not stated",,,,,7.424,1.435,gppd
+143757,Tag-Lpo,Gas,28.3,"MW, basis not stated",,,,,6.1699,1.3496,gppd

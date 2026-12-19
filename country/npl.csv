@@ -1,0 +1,26 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11962,Devighat,Solar PV,25.0,"MW, basis not stated",,,,,27.86,85.115,gppd
+11963,Panauti,Solar PV,5.0,"MW, basis not stated",,,,,27.564,85.534,gppd
+31594,Butwal Solar Power Project,Solar PV,8.5,"MW, basis not stated",,,,,27.632631,83.45225,osm
+31595,Nawalpara,Solar PV,5.0,"MW, basis not stated",,,,,27.414238,83.813277,osm
+31598,Banke,Solar PV,10.0,"MW, basis not stated",,,,,28.16135,81.583051,osm
+31604,Simara,Solar PV,1.0,"MW, basis not stated",,,,,27.151375,85.011968,osm
+31605,Chandranigahpur solar project,Solar PV,4.0,"MW, basis not stated",,,,,27.107054,85.369198,osm
+31606,Bel Chautara Solar,Solar PV,5.0,"MW, basis not stated",,,,,28.033194,84.079557,osm
+31610,Dhalkebar solar project I,Solar PV,5.0,"MW, basis not stated",,,,,26.936762,85.942952,osm
+31611,Dhalkebar solar project II,Solar PV,3.0,"MW, basis not stated",,,,,26.937884,85.981088,osm
+31634,Morang Solar,Solar PV,6.8,"MW, basis not stated",,,,,26.553042,87.292796,osm
+140505,Bhote Koshi Hydroelectric Power Plant Nepal,Hydro,45.0,"MW, basis not stated",,,,,27.9388,85.945,gppd
+140506,Devighat Hydroelectric Power Plant Nepal,Hydro,14.1,"MW, basis not stated",,,,,27.9212,85.1462,gppd
+140507,Gandak Hydroelectric Power Plant Nepal,Hydro,15.0,"MW, basis not stated",,,,,27.4268,83.7918,gppd
+140508,Kali Gandaki Hydroelectric Power Plant Nepal,Hydro,144.0,"MW, basis not stated",,,,,27.976,83.568,gppd
+140509,Khimti Hydroelectric Power Plant Nepal,Hydro,60.0,"MW, basis not stated",,,,,27.55,86.169,gppd
+140510,Kulekhani-I Hydroelectric Power Plant Nepal,Hydro,60.0,"MW, basis not stated",,,,,27.59,85.155,gppd
+140511,Kulekhani-II Hydroelectric Power Plant Nepal,Hydro,32.0,"MW, basis not stated",,,,,27.509,85.0519,gppd
+140512,Marsyangdi Hydroelectric Power Plant Nepal,Hydro,69.0,"MW, basis not stated",,,,,27.9262,84.4965,gppd
+140513,Middle Marsyangdi Hydroelectric Power Plant Nepal,Hydro,70.0,"MW, basis not stated",,,,,28.189,84.4195,gppd
+140514,Modi Khola Hydroelectric Power Plant Nepal,Hydro,14.8,"MW, basis not stated",,,,,28.272,83.7411,gppd
+140515,Sunkosi Hydroelectric Power Plant Nepal,Hydro,10.05,"MW, basis not stated",,,,,27.7806,85.917,gppd
+140516,Trishuli Hydroelectric Power Plant Nepal,Hydro,24.0,"MW, basis not stated",,,,,27.9629,85.1707,gppd
+181755,"Statistics Coordination Office, Jumla",Data center,,,,,,,29.271748,82.182035,osm_dc
+181767,computer lab,Data center,,,,,,training,28.954004,80.182525,osm_dc

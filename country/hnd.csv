@@ -1,0 +1,43 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+10396,Aura Solar Project,Solar PV,61.0,MWdc,,2015.0,Guass Energia,Isolux Corsán,13.236906,-87.251465,"gppd, osm"
+10397,Choluteca Solar Plant,Solar PV,70.0,"MW, basis not stated",,2015.0,,,13.227716,-87.207712,"gppd, osm"
+10398,Del Sur,Solar PV,25.0,"MW, basis not stated",,2015.0,First Solar,,13.259,-87.2299,gppd
+10399,El Pacifico,Solar PV,50.0,"MW, basis not stated",,2015.0,EM-Power Corporation,,13.263495,-87.229475,"gppd, osm"
+10400,Agua Fría Solar Power Plant,Solar PV,60.0,"MW, basis not stated",,2015.0,Scatec Solar,Scatec ASA,13.483193,-87.549724,"gppd, osm"
+10401,Planta Fotovoltaica Llanos del Sur,Solar PV,16.22,"MW, basis not stated",,2015.0,,,13.389039,-87.3205,"gppd, osm"
+10402,Los Prados,Solar PV,53.0,"MW, basis not stated",,2018.0,,,13.121371,-87.138534,"gppd, osm"
+10403,Marcovia Solar Power Plant,Solar PV,42.0,"MW, basis not stated",,2015.0,,Gestamp Solar,13.27927,-87.264001,"gppd, osm"
+10404,Marcovia A,Solar PV,6.0,"MW, basis not stated",,,,,13.265797,-87.272028,"gppd, osm"
+10405,Valle Solar Park,Solar PV,50.0,"MW, basis not stated",,,,Compañía Hondureña de Energía Solar (Cohessa),13.517809,-87.560232,"gppd, osm"
+10409,Pavana Solar,Solar PV,24.156,"MW, basis not stated",,2015.0,Sybac Solar,Enerbasa,13.403871,-87.332633,"gppd, osm"
+10410,Valle Solar Park,Solar PV,100.0,"MW, basis not stated",,2015.0,,,13.5158,-87.5564,gppd
+23554,Aura Solar,Solar PV,61.0,"MW, basis not stated",,,,,13.236024,-87.250423,osm
+23555,Aura Solar,Solar PV,61.0,"MW, basis not stated",,,,,13.240196,-87.258951,osm
+23564,Los Pollitos Solar Farm,Solar PV,20.0,"MW, basis not stated",,2015.0,,,15.384274,-88.201295,osm
+23599,North Solar Plant,Solar PV,5.0,"MW, basis not stated",,,,Roatán Electric Company,16.346103,-86.521125,osm
+23600,South Shore Solar Park,Solar PV,7.0,"MW, basis not stated",,,,Roatán Electric Company,16.356871,-86.453095,osm
+138374,Azulosa,"Other (biomass, waste, geothermal, ...)",4.0,"MW, basis not stated",,,Empresa Nacional De Energia Electrica,,15.2834,-87.8882,gppd
+138375,Canaveral,Hydro,29.0,"MW, basis not stated",,,Empresa Nacional De Energia Electrica,,14.9816,-88.0232,gppd
+138376,Cerra de Hula,Wind,126.0,"MW, basis not stated",,,,,13.9321,-87.2324,gppd
+138377,Cerveceria,"Other (biomass, waste, geothermal, ...)",2.45,"MW, basis not stated",,,,,15.5317,-88.023,gppd
+138378,Compania Azucarera Hondurena,"Other (biomass, waste, geothermal, ...)",26.0,"MW, basis not stated",,,Empresa Nacional De Energia Electrica,,15.4065,-88.0008,gppd
+138379,Coronado,Hydro,6.1,"MW, basis not stated",,,,,15.1891,-85.7507,gppd
+138380,Cuyamapa,Hydro,12.8,"MW, basis not stated",,,,,15.2517,-87.5725,gppd
+138381,Cuyamel,Hydro,8.0,"MW, basis not stated",,,,,15.6056,-88.1572,gppd
+138382,ELCOSA,Oil,80.0,"MW, basis not stated",,,Empresa Nacional De Energia Electrica,,15.8557,-87.9558,gppd
+138383,EMCE,Oil,26.6,"MW, basis not stated",,,Empresa Nacional De Energia Electrica,,15.5998,-87.9368,gppd
+138384,ENERSA Choloma,Oil,371.0,"MW, basis not stated",,,Empresa Nacional De Energia Electrica,,15.5971,-87.9369,gppd
+138385,El Nispero,Hydro,22.5,"MW, basis not stated",,,Empresa Nacional De Energia Electrica,,14.7792,-88.3486,gppd
+138386,Fransisco Morazan (el Cajon),Hydro,300.0,"MW, basis not stated",,,Empresa Nacional De Energia Electrica,,15.0293,-87.7455,gppd
+138387,La Esperanza,Hydro,12.8,"MW, basis not stated",,,Empresa Nacional De Energia Electrica,,14.2247,-88.1607,gppd
+138388,La Gloria,Hydro,6.0,"MW, basis not stated",,,,,15.7544,-86.3632,gppd
+138389,La Grecia,"Other (biomass, waste, geothermal, ...)",12.0,"MW, basis not stated",,,Empresa Nacional De Energia Electrica,,13.2432,-87.3529,gppd
+138390,Los Laureles,Hydro,5.2,"MW, basis not stated",,,,,15.5598,-87.2165,gppd
+138391,Lufussa,Gas,39.2,"MW, basis not stated",,,Empresa Nacional De Energia Electrica,,13.4068,-87.3218,gppd
+138392,Lufussa II,Oil,80.0,"MW, basis not stated",,,Empresa Nacional De Energia Electrica,,13.4043,-87.3205,gppd
+138393,Lufussa III,Oil,231.0,"MW, basis not stated",,,Empresa Nacional De Energia Electrica,,13.4047,-87.3269,gppd
+138394,Nacaome,Hydro,30.0,"MW, basis not stated",,,Empresa Nacional De Energia Electrica,,13.6869,-87.3605,gppd
+138395,Platanares,"Other (biomass, waste, geothermal, ...)",39.0,"MW, basis not stated",,2017.0,,,14.7471,-88.9518,gppd
+138396,Rio Lindo,Hydro,80.0,"MW, basis not stated",,,Empresa Nacional De Energia Electrica,,15.0404,-87.982,gppd
+138397,San Martin,Hydro,2.77,"MW, basis not stated",,,,,15.0615,-85.8342,gppd
+138398,Tres Valles,"Other (biomass, waste, geothermal, ...)",8.0,"MW, basis not stated",,,Empresa Nacional De Energia Electrica,,14.248,-86.9936,gppd

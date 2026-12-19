@@ -1,0 +1,106 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+8328,Pinar del Rio,Solar PV,4.0,"MW, basis not stated",,,,,22.495,-83.275,gppd
+8329,Parque Solar Fotovoltaico Yaguaramas,Solar PV,5.0,"MW, basis not stated",,,,UNE – EMFRE,22.253879,-80.713414,"gppd, osm"
+23483,Parque Solar Fotovoltaico El Peral,Solar PV,21.875,"MW, basis not stated",,,,UNE – EMFRE,20.114187,-75.185433,osm
+23484,Parque Solar Fotovoltaico San Pedro,Solar PV,21.875,"MW, basis not stated",,,,UNE – EMFRE,20.154485,-75.231437,osm
+23812,Parque Solar Fotovoltaico Universidad La Isla,Solar PV,8.0,"MW, basis not stated",,,,UIJ,21.867504,-82.790023,osm
+23815,Parque Fotovoltaico La Lucila,Solar PV,21.875,"MW, basis not stated",,,,UNE – EMFRE,22.339185,-83.703868,osm
+23817,Parque Solar Fotovoltaico Cayo Cana,Solar PV,2.3,"MW, basis not stated",,,,UNE – EMFRE,22.403988,-83.633638,osm
+23818,Parque Solar Fotovoltaico Cayo Cana 2,Solar PV,5.0,"MW, basis not stated",,,,,22.398724,-83.631181,osm
+23820,Parque Fotovoltaico Puerta de Golpe,Solar PV,21.875,"MW, basis not stated",,,,UNE – EMFRE,22.454237,-83.579779,osm
+23821,Parque Solar Fotovoltaico La Barbarita,Solar PV,21.875,"MW, basis not stated",,,,UNE – EMFRE,22.526011,-83.322619,osm
+23823,Parque Fotovoltaico Mango Dulce,Solar PV,21.875,"MW, basis not stated",,,,UNE – EMFRE,22.739551,-82.870436,osm
+23824,Parque Solar Fotovoltaico La Herradura,Solar PV,15.0,"MW, basis not stated",,,,Mariel Solar S.A.,23.005193,-82.881519,osm
+23825,Parque Solar Fotovoltaico Varela,Solar PV,15.0,"MW, basis not stated",,,,Mariel Solar S.A.,23.00546,-82.871305,osm
+23826,Parque Solar Fotovoltaico Mártires de Barbados 2,Solar PV,5.0,"MW, basis not stated",,2025.0,,UNE – EMFRE,22.939748,-82.715627,osm
+23827,Parque Solar Fotovoltaico Trébol,Solar PV,12.6,"MW, basis not stated",,,,Mariel Solar S.A.,22.945323,-82.72409,osm
+23830,Parque Fotovoltaico Fajardo,Solar PV,21.875,"MW, basis not stated",,,,UNE – EMFRE,22.825305,-82.422156,osm
+23833,Parque Solar Fotovoltaico El Santuario,Solar PV,21.875,"MW, basis not stated",,2025.0,,UNE – EMFRE,22.94634,-82.419951,osm
+23834,Parque Solar Fotovoltaico Habana Libre,Solar PV,10.0,"MW, basis not stated",,,,Mariel Solar S.A.,23.019031,-82.606165,osm
+23843,Parque Solar Fotovoltaico Cuatro Caminos,Solar PV,21.875,"MW, basis not stated",,2025.0,,UNE – EMFRE,23.009698,-82.240622,osm
+23844,Parque Solar Fotovoltaico La Yuca,Solar PV,21.875,"MW, basis not stated",,,,UNE – EMFRE,22.163375,-80.597441,osm
+23845,Parque Fotovoltaico El Capricho,Solar PV,21.875,"MW, basis not stated",,,,UNE – EMFRE,22.811008,-82.178335,osm
+23846,Parque Solar Fotovoltaico La Sabana,Solar PV,21.875,"MW, basis not stated",,,,UNE – EMFRE,22.846275,-82.112441,osm
+23850,Parque Solar Fotovoltaico Alcalde Mayor,Solar PV,21.875,"MW, basis not stated",,2025.0,,UNE – EMFRE,22.257835,-80.69546,osm
+23851,Parque Solar Fotovoltaico Rodas,Solar PV,2.4,"MW, basis not stated",,,,UNE – EMFRE,22.330559,-80.535842,osm
+23852,Parque Solar Fotovoltaico Jovellanos,Solar PV,21.875,"MW, basis not stated",,,,,22.81099,-81.238146,osm
+23853,Parque Solar Fotovoltaico Cárdenas,Solar PV,3.75,"MW, basis not stated",,,,UNE – EMFRE,23.049284,-81.237193,osm
+23855,Parque Solar Fotovoltaico Colón,Solar PV,21.875,"MW, basis not stated",,,,,22.742232,-80.944347,osm
+23856,Parque Solar Fotovoltaico Hoyo Colorado,Solar PV,21.875,"MW, basis not stated",,,,,22.984591,-80.786625,osm
+23951,Parque Solar Fotovoltaico Juan Pérez ll,Solar PV,21.875,"MW, basis not stated",,2025.0,,UNE – EMFRE,20.00567,-77.58067,osm
+23952,Parque Solar Fotovoltaico Luaces,Solar PV,21.875,"MW, basis not stated",,,,UNE – EMFRE,21.281127,-78.157259,osm
+23953,Parque Solar Fotovoltaico de Punta Brava,Solar PV,5.0,"MW, basis not stated",,,,UNE – EMFRE,20.831691,-77.555804,osm
+23954,Parque Solar Fotovoltaico Guáimaro,Solar PV,1.6,"MW, basis not stated",,,,UNE – EMFRE,21.071558,-77.366565,osm
+23956,Parque Solar Fotovoltaico Pepe Rivas,Solar PV,21.875,"MW, basis not stated",,,,UNE – EMFRE,22.191925,-80.4129,osm
+23957,Parque Solar Fotovoltaico Palmira,Solar PV,3.6,"MW, basis not stated",,,,UNE – EMFRE,22.242054,-80.410079,osm
+23958,Parque Solar Fotovoltaico La Moza,Solar PV,21.875,"MW, basis not stated",,2026.0,,UNE – EMFRE,22.172321,-80.03417,osm
+23961,Parque Solar Fotovoltaico La Sierpe Vieja,Solar PV,1.0,"MW, basis not stated",,,,UNE – EMFRE,21.762685,-79.249468,osm
+23962,Parque Solar Fotovoltaico Cabaiguán (Arroyo Laja),Solar PV,21.875,"MW, basis not stated",,,,UNE – EMFRE,22.060868,-79.492704,osm
+23963,Parque Solar Fotovoltaico Cabaiguán,Solar PV,4.4,"MW, basis not stated",,,,UNE – EMFRE,22.087331,-79.476643,osm
+23964,Parque Solar Fotovoltaico Tuinicú,Solar PV,21.875,"MW, basis not stated",,,,UNE – EMFRE,22.0521,-79.391128,osm
+23965,Parque Solar Fotovoltaico El Meso,Solar PV,21.875,"MW, basis not stated",,,,UNE – EMFRE,21.965634,-79.180028,osm
+23966,Parque Solar Fotovoltaico Majagua,Solar PV,5.0,"MW, basis not stated",,,,UNE – EMFRE,21.911468,-79.008015,osm
+23967,Parque Solar Fotovoltaico Venegas,Solar PV,1.25,"MW, basis not stated",,,,UNE – EMFRE,22.161394,-79.132823,osm
+23968,Parque Solar Fotovoltaico Chambas,Solar PV,5.0,"MW, basis not stated",,,,UNE – EMFRE,22.207704,-78.89365,osm
+23970,Parque Solar Fotovoltaico Mal Tiempo,Solar PV,21.875,"MW, basis not stated",,,,UNE – EMFRE,22.313034,-80.237596,osm
+23971,Parque Solar Fotovoltaico Bermejal,Solar PV,21.875,"MW, basis not stated",,2025.0,,UNE – EMFRE,22.638276,-80.284752,osm
+23972,Parque Solar Fotovoltaico Batalla de Santa Clara,Solar PV,21.875,"MW, basis not stated",,,,UNE – EMFRE,22.426225,-80.035711,osm
+23974,Parque Solar Fotovoltaico Frigorífico,Solar PV,1.0,"MW, basis not stated",,,,UNE – EMFRE,22.386123,-79.941384,osm
+23975,Parque Solar Fotovoltaico Universidad Central,Solar PV,1.0,"MW, basis not stated",,,,UCLV,22.433199,-79.901377,osm
+23976,Parque Solar Fotovoltaico Marrero,Solar PV,2.2,"MW, basis not stated",,,,UNE – EMFRE,22.487651,-79.988384,osm
+23978,Parque Solar Fotovoltaico Calabazar de Sagua,Solar PV,21.875,"MW, basis not stated",,2025.0,,UNE – EMFRE,22.632198,-79.900898,osm
+23979,Parque Solar Fotovoltaico Caguagua,Solar PV,2.2,"MW, basis not stated",,,,UNE – EMFRE,22.836751,-80.217184,osm
+23980,Parque Solar Fotovoltaico Cumbre,Solar PV,21.875,"MW, basis not stated",,2026.0,,UNE - EMFRE,22.288938,-79.664376,osm
+23981,Parque Solar Fotovoltaico Remedios,Solar PV,21.875,"MW, basis not stated",,2025.0,,UNE – EMFRE,22.48798,-79.526229,osm
+23982,Parque Solar Fotovoltaico Yaguajay,Solar PV,8.4,"MW, basis not stated",,,,UNE – EMFRE,22.329528,-79.259468,osm
+23983,Parque Solar Fotovoltaico Venezuela,Solar PV,2.2,"MW, basis not stated",,,,UNE – EMFRE,21.744332,-78.788992,osm
+23984,Parque Solar Fotovoltaico Ortigal,Solar PV,21.875,"MW, basis not stated",,,,UNE – EMFRE,21.567971,-78.224899,osm
+23985,Parque Solar Fotovoltaico Cruce de la Trocha,Solar PV,21.875,"MW, basis not stated",,2025.0,,UNE – EMFRE,21.894307,-78.770868,osm
+23986,Parque Solar Fotovoltaico Ceballos,Solar PV,4.4,"MW, basis not stated",,,,UNE – EMFRE,21.943312,-78.711421,osm
+23987,Parque Solar Fotovoltaico La Cuba,Solar PV,21.875,"MW, basis not stated",,,,UNE – EMFRE,21.853836,-78.545315,osm
+23988,Parque Solar Fotovoltaico Antonio Pías Gómez,Solar PV,5.0,"MW, basis not stated",,,,UNE – EMFRE,21.415976,-77.953105,osm
+23989,Parque Solar Fotovoltaico 13 de Agosto,Solar PV,1.2,"MW, basis not stated",,,,UNE – EMFRE,21.410503,-77.895359,osm
+23990,Parque Solar Fotovoltaico La Cívica,Solar PV,21.875,"MW, basis not stated",,,,UNE – EMFRE,21.432966,-77.882472,osm
+23992,Parque Solar Fotovoltaico Cubitas,Solar PV,2.2,"MW, basis not stated",,,,UNE – EMFRE,21.703149,-77.756768,osm
+23993,Parque Solar Fotovoltaico Lugareño,Solar PV,2.2,"MW, basis not stated",,,,UNE – EMFRE,21.532646,-77.471778,osm
+23994,Parque Solar Fotovoltaico Las Tapias,Solar PV,21.875,"MW, basis not stated",,,,UNE – EMFRE,20.321127,-77.136803,osm
+23995,Parque Solar Fotovoltaico Yara,Solar PV,5.0,"MW, basis not stated",,2025.0,,UNE – EMFRE,20.283903,-76.95028,osm
+23996,Parque Solar Fotovoltaico Camilo Cienfuegos,Solar PV,21.875,"MW, basis not stated",,2025.0,,Empresa de Fuentes Renovables de Energía,20.569008,-76.812999,osm
+23997,Parque Solar Fotovoltaico La Villega,Solar PV,5.0,"MW, basis not stated",,2026.0,,UNE – EMFRE,20.292118,-76.561415,osm
+23998,Parque Solar Fotovoltaico Payares,Solar PV,4.4,"MW, basis not stated",,,,UNE – EMFRE,20.346908,-76.603498,osm
+23999,Parque Solar Fotovoltaico Jiguaní Desarrollo,Solar PV,4.4,"MW, basis not stated",,,,UNE – EMFRE,20.359181,-76.438395,osm
+24001,Parque Solar Fotovoltaico La Sabana,Solar PV,21.875,"MW, basis not stated",,2025.0,,UNE – EMFRE,20.392183,-76.612425,osm
+24002,Parque Solar Fotovoltaico Yarey I,Solar PV,2.2,"MW, basis not stated",,,,UNE – EMFRE,20.381044,-76.374506,osm
+24003,Parque Solar Fotovoltaico Yarey II,Solar PV,2.2,"MW, basis not stated",,,,UNE – EMFRE,20.382261,-76.374489,osm
+24004,Parque Solar Fotovoltaico Mártires de Artemisa,Solar PV,4.4,"MW, basis not stated",,,,UNE – EMFRE,20.541974,-76.479507,osm
+24006,Parque Solar Fotovoltaico Las Guásimas,Solar PV,21.875,"MW, basis not stated",,2025.0,,UNE – EMFRE,20.318594,-76.206866,osm
+24008,Parque Solar Fotovoltaico Rafael Reyes,Solar PV,21.875,"MW, basis not stated",,,,UNE – EMFRE,20.199747,-75.814419,osm
+24011,Parque Solar Fotovoltaico Tunas 220 KV,Solar PV,21.875,"MW, basis not stated",,,,UNE – EMFRE,21.012304,-76.944868,osm
+24014,Parque Solar Fotovoltaico Nueva Línea,Solar PV,21.875,"MW, basis not stated",,,,UNE – EMFRE,21.17983,-76.573071,osm
+24015,Parque Solar Cueto,Solar PV,20.0,"MW, basis not stated",,,,,20.649648,-75.91649,osm
+24017,Parque Solar Fotovoltaico Providencia,Solar PV,21.875,"MW, basis not stated",,,,UNE – EMFRE,20.79159,-76.289073,osm
+24018,Parque Solar Fotovoltaico Corúa Cinco,Solar PV,21.875,"MW, basis not stated",,2025.0,,UNE – EMFRE,20.692601,-75.591523,osm
+24019,Parque Solar Fotovoltaico Antilla,Solar PV,21.875,"MW, basis not stated",,2025.0,,UNE – PSFV,20.870938,-75.782755,osm
+24020,Parque Solar Fotovoltaico La Caridad,Solar PV,21.875,"MW, basis not stated",,,,UNE – EMFRE,21.054325,-76.100203,osm
+24032,Parque Solar Fotovoltaico Subestación,Solar PV,21.875,"MW, basis not stated",,,,UNE – EMFRE,20.137448,-75.24917,osm
+24035,Parque Solar Fotovoltaico El Algarrobo,Solar PV,21.875,"MW, basis not stated",,,,UNE – EMFRE,20.109715,-75.146796,osm
+24350,Parque Solar Fotovoltaico Las Cañas,Solar PV,21.875,"MW, basis not stated",,2025.0,,UNE – EMFRE,22.831735,-82.682253,osm
+24394,Parque Solar Fotovoltaico Carolina,Solar PV,21.875,"MW, basis not stated",,,,UNE – EMFRE,21.779038,-78.802491,osm
+135869,10 De Octubre (nuevitas) Powerplant,Oil,280.0,"MW, basis not stated",,,Unión Eléctrica,,21.5656,-77.2711,gppd
+135870,Antonio Guiteras Powerplant,Oil,330.0,"MW, basis not stated",,,Unión Eléctrica,,23.0687,-81.5379,gppd
+135871,Antonio Maceo (rente) Powerplant,Oil,450.0,"MW, basis not stated",,,Unión Eléctrica,,19.9945,-75.8706,gppd
+135872,Boca de Jaruco,Gas,238.0,"MW, basis not stated",,,Unión Eléctrica,,23.1822,-82.0171,gppd
+135873,Carlos De Cespedes Powerplant,Oil,382.0,"MW, basis not stated",,,Unión Eléctrica,,22.1589,-80.4552,gppd
+135874,Eg Punta Gorda Powerplant,Oil,174.6,"MW, basis not stated",,,Grupo Electrogeno,,20.6377,-74.8811,gppd
+135875,Gibara,Wind,10.2,"MW, basis not stated",,,Unión Eléctrica,,21.1194,-76.1374,gppd
+135876,Havana TPP,Oil,500.0,"MW, basis not stated",,,,,23.1235,-82.412,gppd
+135877,Lidio Perez (felton) Powerplant,Oil,500.0,"MW, basis not stated",,,Unión Eléctrica,,20.7408,-75.655,gppd
+135878,Máximo Gómez (Mariel),Oil,450.0,"MW, basis not stated",,,Unión Eléctrica,,23.02,-82.7502,gppd
+135879,Santa Cruz,Oil,300.0,"MW, basis not stated",,,Unión Eléctrica,,23.1592,-81.9538,gppd
+135880,Varadero Powerplant,Gas,173.0,"MW, basis not stated",,,Unión Eléctrica,,23.0879,-81.2695,gppd
+171611,Parque Solar Fotovoltaico Blanca Rosa,Solar PV,5.0,"MW, basis not stated",,,,UNE – EMFRE,20.917816,-76.840605,osm
+171612,Parque Solar Fotovoltaico Serones II,Solar PV,5.0,"MW, basis not stated",,,,UNE – EMFRE,20.670989,-75.745577,osm
+171613,Parque Solar Fotovoltaico Serones I,Solar PV,5.0,"MW, basis not stated",,,,UNE – EMFRE,20.674297,-75.751559,osm
+171744,Parque Solar Fotovoltaico El Cocal,Solar PV,5.0,"MW, basis not stated",,,,UNE – EMFRE,20.626926,-76.155163,osm
+172916,Parque Fotovoltaico Tabaco Rubio,Solar PV,5.0,"MW, basis not stated",,,,UNE – EMFRE,22.747864,-82.972811,osm
+184796,ATI UEB Aplicaciones de Redes,Data center,,,,,,,21.933531,-79.428332,osm_dc

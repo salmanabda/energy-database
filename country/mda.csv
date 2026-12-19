@@ -1,0 +1,10 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+86166,Parcul fotovoltaic „GS Blue Electric” din satul Rădeni,Solar PV,50.0,"MW, basis not stated",,,,,47.18756,28.646747,osm
+140410,CHP CET-1   Chisinau,Gas,66.0,"MW, basis not stated",,,,,47.0261,28.8672,gppd
+140411,CHP CET-2  Chisinau,Gas,240.0,"MW, basis not stated",,,,,47.029,28.893,gppd
+140412,CHP CET-Nord  Balti,Gas,24.0,"MW, basis not stated",,,,,47.7492,27.8938,gppd
+140413,Hydropower Plant CHE-Costesti,Hydro,16.0,"MW, basis not stated",,1978.0,,,47.8381,27.2246,gppd
+140414,Hydropower Plant Dubasari,Hydro,48.0,"MW, basis not stated",,,,,47.2778,29.123,gppd
+140415,Moldavskaya GRES,Coal,2520.0,"MW, basis not stated",,,,,46.6292,29.9407,gppd
+176044,Trabia-Network,Data center,,,,,,,47.023129,28.837317,osm_dc
+181011,IPHOST Datacenter,Data center,,,,,,,47.007945,28.8834,osm_dc

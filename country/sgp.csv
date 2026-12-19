@@ -1,0 +1,93 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+31875,Tengeh Floating Solar Farm,Solar PV,60.0,MWdc,,2021.0,PUB,Sembcorp Solar,1.349159,103.645232,osm
+31876,Floating Solar PV Testbed,Solar PV,1.0,MWdc,,2016.0,,SERIS,1.349787,103.639624,osm
+31878,SolarLand Phase 1,Solar PV,5.3,"MW, basis not stated",,2019.0,JTC Corporation,JTC Corporation,1.287672,103.724281,osm
+31887,Sunseap offshore floating solar farm,Solar PV,5.0,MWdc,,,,,1.460772,103.787716,osm
+31888,,Solar PV,7.2,MWdc,,2023.0,,EDPR APAC,1.313827,103.864212,osm
+31889,,Solar PV,1.5,MWdc,,,,,1.416629,103.858447,osm
+36219,SolarLand 2,Solar PV,19.2,"MW, basis not stated",,,,Terrenus Energy,1.340098,103.968234,osm
+36220,Bedok Floating Solar System,Solar PV,1.5,MWdc,,,,,1.343421,103.921142,osm
+142410,Jurong Island - PLP CCGT Power Plant Singapore,Gas,800.0,"MW, basis not stated",,,,,1.2843,103.725,gppd
+142411,Keppel Merlimau Cogen Power Plant Singapore,Gas,1300.0,"MW, basis not stated",,,,,1.2824,103.675,gppd
+142412,Keppel Seghers Tuas WTE Plant Singapore,"Other (biomass, waste, geothermal, ...)",22.0,"MW, basis not stated",,,,,1.2987,103.6215,gppd
+142413,Pasir Panjang Gas Turbine Power Station Singapore,Gas,210.0,"MW, basis not stated",,,,,1.2715,103.7989,gppd
+142414,PowerSeraya OCGT Power Plant Singapore,Gas,210.0,"MW, basis not stated",,,,,1.2813,103.7239,gppd
+142415,PowerSeraya Pulau Seraya CCGT Cogen Power Plant Singapore,Gas,1540.0,"MW, basis not stated",,,,,1.2765,103.7266,gppd
+142416,PowerSeraya Pulau Seraya Oil Power Station Singapore,Oil,2250.0,"MW, basis not stated",,,,,1.28,103.727,gppd
+142417,SembCorp Pulau Sakra CCGT Cogen Power Station Singapore,Gas,1215.0,"MW, basis not stated",,,,,1.254,103.7026,gppd
+142418,Senoko I-VII CCGT Power Plants Singapore,Gas,2807.0,"MW, basis not stated",,,,,1.4655,103.7996,gppd
+142419,Senoko Thermal Power Station Singapore,Oil,500.0,"MW, basis not stated",,,,,1.464,103.7976,gppd
+142420,Senoko WTE Incineration Plant Singapore,"Other (biomass, waste, geothermal, ...)",56.0,"MW, basis not stated",,,,,1.4624,103.795,gppd
+142421,Tuas CCGT Power Station Singapore,Gas,1470.0,"MW, basis not stated",,,,,1.2888,103.6414,gppd
+142422,Tuas Oil Power Station Singapore,Oil,1200.0,"MW, basis not stated",,,,,1.2896,103.6397,gppd
+142423,Tuas South WTE Incineration Plant Singapore,"Other (biomass, waste, geothermal, ...)",80.0,"MW, basis not stated",,,,,1.2959,103.6205,gppd
+152614,Woodlands Utility-Scale Energy Storage System Test-bed,Storage (BESS),2.4,"MW, basis not stated",,2020.0,Sunseap,Sunseap,1.446046,103.771943,osm
+181305,Singtel Bedok Data Center,Data center,,,,,,,1.319675,103.9298,osm_dc
+175327,Inap Data Center,Data center,,,,,,,1.295405,103.78983,osm_dc
+175741,Inap Data Center,Data center,,,,,,,1.322665,103.921051,osm_dc
+181308,Starhub Data Center @ Kaki Bukit,Data center,,,,,,,1.321531,103.889512,osm_dc
+176087,Ascenix,Data center,,,,,,,1.310656,103.865952,osm_dc
+181310,Amazon SIN4,Data center,,,,,,,1.335397,103.890335,osm_dc
+178954,China Mobile International Singapore Data Center,Data center,,,,,,,1.337178,103.894425,osm_dc
+181312,STT Tai Seng 2,Data center,,,,,,,1.336574,103.894016,osm_dc
+178004,Starhub Data Center @ Ang Mo Kio,Data center,,,,,,,1.37569,103.869832,osm_dc
+181314,Starhub Data Center @ One North,Data center,,,,,,,1.292171,103.791736,osm_dc
+181315,Starhub Data Center @ Loyang,Data center,,,,,,,1.374594,103.965275,osm_dc
+178644,Starhub Data Center @ Tai Seng,Data center,,,,,,,1.337823,103.893829,osm_dc
+178090,M1 Next-Gen Data Center,Data center,,,,,,,1.32522,103.748797,osm_dc
+181318,Amazon SIN3,Data center,,,,,,,1.34053,103.944283,osm_dc
+181319,PrincetonDG SG1 Singapore,Data center,,,,,,,1.378165,103.872854,osm_dc
+181320,AIMS,Data center,,,,,,,1.336875,103.893269,osm_dc
+177309,Amazon SIN5,Data center,,,,,,,1.336682,103.893767,osm_dc
+177014,Digital Realty Data Center,Data center,,,,,,,1.370768,103.968471,osm_dc
+180976,Telin-2 Data Centre,Data center,,,,,,Telin Singapore,1.336605,103.893943,osm_dc
+175385,Global Switch,Data center,,,,,,,1.336636,103.893873,osm_dc
+177552,Epsilon Telecommunications Singapore Data Center,Data center,,,,,,,1.351451,103.86155,osm_dc
+181327,Singtel Kim Chuan Telecommunications Centre,Data center,,,,,,,1.339393,103.889998,osm_dc
+181328,Singtel Kim Chuan Telecommunications Centre,Data center,,,,,,,1.340278,103.888952,osm_dc
+177088,Cyxtera Singapore Data Center Campus SIN1,Data center,,,,,,,1.338553,103.893651,osm_dc
+181330,Equinix Data Center SG4,Data center,,,,,,Equinix,1.338923,103.893166,osm_dc
+175612,Equinix Data Center SG2,Data center,,,,,,,1.321341,103.695816,osm_dc
+181735,,Data center,,,,,,,1.345729,103.688374,osm_dc
+177314,Keppel DC Singapore 1,Data center,,,,,Keppel DC REIT,Keppel Data Centres,1.375541,103.874957,osm_dc
+182377,Nxera DC Tuas,Data center,,,,2026.0,Singtel,Nxera,1.320608,103.656212,osm_dc
+178043,STT Defu 2,Data center,,,,2018.0,,ST Telemedia Global Data Centres,1.349963,103.891366,osm_dc
+182391,Digital Loyang 1,Data center,,,,,,Digital Realty,1.37097,103.968269,osm_dc
+177313,Keppel DC Singapore 4,Data center,,,,,Keppel DC REIT,Keppel Data Centres,1.342064,103.943851,osm_dc
+178860,Keppel DC Singapore 3,Data center,,,,,Keppel DC REIT,Keppel Data Centres,1.340176,103.944103,osm_dc
+178859,Keppel DC Singapore 2,Data center,,,,,Keppel DC REIT,Keppel Data Centres,1.34038,103.944461,osm_dc
+182526,STT Defu 1,Data center,,,,2016.0,,ST Telemedia Global Data Centres,1.349434,103.891265,osm_dc
+179734,STT Defu 3,Data center,,,,2022.0,,ST Telemedia Global Data Centres,1.350293,103.8915,osm_dc
+177925,Iron Mountain Data Centers SIN-1,Data center,,,,,,,1.375868,103.871236,osm_dc
+176609,Jurong Data Center,Data center,,,,,,Digital Realty,1.327713,103.746033,osm_dc
+182729,,Data center,,,,,,CapitaLand,1.340179,103.888813,osm_dc
+177089,STT MediaHub,Data center,,,,,,ST Telemedia Global Data Centres,1.292241,103.791888,osm_dc
+176544,Equinix Data Center SG3,Data center,,,,,,Equinix,1.296087,103.790779,osm_dc
+178861,Keppel DC Singapore 5,Data center,,,,,Keppel DC REIT,Keppel Data Centres,1.31958,103.700204,osm_dc
+183098,STT Tai Seng 1,Data center,,,,,,ST Telemedia Global Data Centres,1.33547,103.890489,osm_dc
+178732,NeutraDC SNG-1,Data center,,,,,,NeutraDC,1.352989,103.974845,osm_dc
+178507,Equinix Data Center SG4,Data center,,,,,,Equinix,1.338987,103.8932,osm_dc
+183118,,Data center,,,,,,CapitaLand,1.3387,103.893869,osm_dc
+177228,Racks Central SGP,Data center,,,,,AIMS APAC REIT,Racks Central,1.33695,103.893294,osm_dc
+183120,,Data center,,,,,,Global Switch,1.336782,103.894016,osm_dc
+183121,,Data center,,,,2019.0,,China Mobile International,1.337103,103.894567,osm_dc
+178222,Nxera DC West,Data center,,,,,Singtel,Nxera,1.325044,103.721615,osm_dc
+183312,,Data center,,,,,,Google,1.351287,103.709602,osm_dc
+183341,,Data center,,,,2017.0,,OCBC,1.370235,103.967067,osm_dc
+178626,Big Data Exchange Singapore Data Center SIN1,Data center,,,,,,BDx,1.32394,103.891674,osm_dc
+183570,Global Switch Singapore Woodlands,Data center,,,,,,,1.429174,103.798408,osm_dc
+177478,NeutraDC SNG-3,Data center,,,,,,NeutraDC,1.316697,103.701477,osm_dc
+179032,Equinix Singapore SG5,Data center,,,,2021.0,,Equinix,1.317264,103.701516,osm_dc
+184013,,Data center,,,,,,,1.377221,103.96851,osm_dc
+184014,,Data center,,,,,,,1.377607,103.968154,osm_dc
+184016,Digital Loyang 2,Data center,,,,,,Digital Realty,1.370777,103.966324,osm_dc
+184017,Google Jurong West Data Center,Data center,,,,,,Google,1.351646,103.710016,osm_dc
+184105,Meta Singapore Data Center,Data center,,,,,,Meta,1.317162,103.702963,osm_dc
+180163,STT Loyang,Data center,,,,,,ST Telemedia Global Data Centres,1.372286,103.964755,osm_dc
+184628,Keppel DC Singapore 7,Data center,,,,,Keppel DC REIT,Keppel Data Centres,1.325177,103.877023,osm_dc
+185418,Google Data Centre,Data center,,,,,,Google,1.323744,103.6951,osm_dc
+185548,Equinix Data Center SG6,Data center,,,,,,Equinix,1.325843,103.713174,osm_dc
+185549,,Data center,,,,,,Amazon Web Services,1.3757,103.969862,osm_dc
+185561,Keppel DC Singapore 8,Data center,,,,2024.0,Keppel DC REIT,Keppel Data Centres,1.325027,103.876453,osm_dc
+185883,,Data center,,,,,,Google,1.351988,103.71058,osm_dc
+178886,AirTrunk Singapore SGP1,Data center,,,,,,AirTrunk,1.377411,103.968331,osm_dc

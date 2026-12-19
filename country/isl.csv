@@ -1,0 +1,47 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+138412,Andakíl,Hydro,8.0,"MW, basis not stated",,1947.0,Orkuveita Reykjavíkur,,64.5386,-21.695,gppd
+138413,Bjarnarflag,"Other (biomass, waste, geothermal, ...)",3.0,"MW, basis not stated",,1969.0,Landsvirkjun,,65.6408,-16.8565,gppd
+138414,Blanda,Hydro,150.0,"MW, basis not stated",,1991.0,Landsvirkjun,,65.4158,-19.8198,gppd
+138415,Búrfell,Hydro,270.0,"MW, basis not stated",,1969.0,Landsvirkjun,,64.1052,-19.8335,gppd
+138416,Búðarháls,Hydro,95.0,"MW, basis not stated",,,Landsvirkjun,,64.2355,-19.3707,gppd
+138417,Fljótsdalsvirkjun (Kárahnjúkar ),Hydro,690.0,"MW, basis not stated",,2008.0,Landsvirkjun,,64.9471,-15.7931,gppd
+138418,Hellisheiði,"Other (biomass, waste, geothermal, ...)",213.0,"MW, basis not stated",,2006.0,Orkuveita Reykjavíkur,,64.0373,-21.4007,gppd
+138419,Hrauneyjafoss,Hydro,210.0,"MW, basis not stated",,1981.0,Landsvirkjun,,64.2009,-19.2406,gppd
+138420,Krafla,"Other (biomass, waste, geothermal, ...)",60.0,"MW, basis not stated",,1977.0,Landsvirkjun,,65.7035,-16.7735,gppd
+138421,Lagarfoss,Hydro,27.0,"MW, basis not stated",,1975.0,Rafmagnsveitur ríkisins  NA,,65.5069,-14.3656,gppd
+138422,Laxárvirkjun 3,Hydro,14.0,"MW, basis not stated",,1973.0,Landsvirkjun,,65.8182,-17.314,gppd
+138423,Ljósafossvirkjun,Hydro,14.6,"MW, basis not stated",,1937.0,Landsvirkjun,,64.0944,-21.0107,gppd
+138424,Nesjavellir,"Other (biomass, waste, geothermal, ...)",120.0,"MW, basis not stated",,1998.0,Orkuveita Reykjavíkur,,64.1081,-21.2567,gppd
+138425,Reykjanes,"Other (biomass, waste, geothermal, ...)",100.0,"MW, basis not stated",,1977.0,HS Orka,,63.8251,-22.6848,gppd
+138426,Sigalda,Hydro,150.0,"MW, basis not stated",,1977.0,Sigölduvirkjun,,64.1733,-19.1272,gppd
+138427,Steingrímsstöð,Hydro,26.0,"MW, basis not stated",,1959.0,Landsvirkjun,,64.129,-21.0266,gppd
+138428,Sultartangi,Hydro,120.0,"MW, basis not stated",,1999.0,Landsvirkjun,,64.1672,-19.6212,gppd
+138429,Svartsengi,"Other (biomass, waste, geothermal, ...)",76.0,"MW, basis not stated",,1977.0,HS Orka,,63.8788,-22.4332,gppd
+138430,Vatnsfell,Hydro,90.0,"MW, basis not stated",,2001.0,Landsvirkjun,,64.1966,-19.0341,gppd
+138431,Írafoss,Hydro,48.0,"MW, basis not stated",,,Landsvirkjun,,64.0875,-21.0077,gppd
+180863,atNorth ICE01,Data center,,,,,,atNorth,64.049465,-21.993466,osm_dc
+176109,Verne Global Datacenter,Data center,5.11,MW IT load (data center),,1955.0,Nscale,Verne Global,63.976989,-22.575477,"epoch_dc, osm_dc"
+182042,Verne Global Datacenter,Data center,,,,1954.0,,Verne Global,63.977851,-22.575815,osm_dc
+182043,Þjóðbraut 838,Data center,,,,1954.0,,,63.976224,-22.583667,osm_dc
+183406,M03,Data center,,,,2015.0,,atNorth,63.963714,-22.535861,osm_dc
+183407,M02,Data center,,,,2015.0,,atNorth,63.963437,-22.535823,osm_dc
+183408,M01,Data center,,,,2015.0,,atNorth,63.963162,-22.53585,osm_dc
+178526,Reykjavík DC,Data center,,,,2021.0,,Borealis,64.145538,-21.753463,osm_dc
+183811,M11,Data center,,,,2018.0,,atNorth,63.963279,-22.538785,osm_dc
+183812,M12,Data center,,,,2018.0,,atNorth,63.963536,-22.538774,osm_dc
+183813,M13,Data center,,,,2018.0,,atNorth,63.963781,-22.538726,osm_dc
+183814,M14,Data center,,,,2018.0,,atNorth,63.964035,-22.538742,osm_dc
+183815,M15,Data center,,,,2018.0,,atNorth,63.964293,-22.538696,osm_dc
+183816,M05,Data center,,,,2019.0,,atNorth,63.964253,-22.5358,osm_dc
+183817,M04,Data center,,,,2018.0,,atNorth,63.963998,-22.535764,osm_dc
+180871,,Data center,,,,2019.0,,,63.96162,-22.534867,osm_dc
+184717,M16,Data center,,,,2022.0,,atNorth,63.964542,-22.538669,osm_dc
+180870,Blönduós,Data center,,,,,,Borealis,65.64728,-20.243004,osm_dc
+185424,M06,Data center,,,,2024.0,,atNorth,63.964545,-22.535768,osm_dc
+185425,M21,Data center,,,,2025.0,,atNorth,63.963291,-22.541361,osm_dc
+185426,M22,Data center,,,,2025.0,,atNorth,63.963605,-22.541326,osm_dc
+185427,M24,Data center,,,under construction,,,atNorth,63.964195,-22.541257,osm_dc
+185777,M25,Data center,,,under construction,,,atNorth,63.964504,-22.541239,osm_dc
+176590,Verne Global Campus,Data center,,,,,,,63.976848,-22.576784,osm_dc
+186140,M23,Data center,,,under construction,,,atNorth,63.963893,-22.541301,osm_dc
+180752,ICE02 Campus,Data center,,,,,,atNorth,63.963626,-22.538532,osm_dc

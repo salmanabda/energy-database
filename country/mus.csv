@@ -1,0 +1,32 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11909,Sarako,Solar PV,15.0,"MW, basis not stated",,,Sarako Energy,,-20.262423,57.432438,"gppd, osm"
+11910,Beau Champ,Solar PV,14.2,"MW, basis not stated",,,,,-20.261551,57.771098,"gppd, osm"
+11911,Henrietta Solar Farm,Solar PV,17.0,"MW, basis not stated",,2019.0,,Akuo Energy;Medine Group,-20.333238,57.463432,"gppd, osm"
+11912,Green Rock Solar Farm,Solar PV,10.0,"MW, basis not stated",,,,Corexsolar,-20.141887,57.69631,"gppd, osm"
+11913,Queen Victoria,Solar PV,13.8,"MW, basis not stated",,,,,-20.23142,57.704019,"gppd, osm"
+11914,Solitude,Solar PV,28.3,"MW, basis not stated",,,,,-20.074555,57.540469,"gppd, osm"
+22876,Sarako,Solar PV,15.0,"MW, basis not stated",,,,,-20.261531,57.42432,osm
+22878,Landscope Solar Farm,Solar PV,10.0,"MW, basis not stated",,2025.0,,Landscope / Solon,-20.235227,57.413816,osm
+22880,CEB Henrietta Photovoltaic Farm,Solar PV,2.0,"MW, basis not stated",,,,,-20.355119,57.468482,osm
+22882,CEB Henrietta Photovoltaic Farm,Solar PV,8.0,"MW, basis not stated",,,,,-20.359415,57.469983,osm
+22883,,Solar PV,5.0,"MW, basis not stated",,,,,-20.233154,57.521154,osm
+22900,,Solar PV,5.0,"MW, basis not stated",,,,,-20.065632,57.679439,osm
+22901,omnicane,Solar PV,50.0,"MW, basis not stated",,,,,-20.061553,57.677685,osm
+140145,Belle Vue power station,Coal,70.0,"MW, basis not stated",,2000.0,Comp Therm Belle Vue (Ctvb),,-20.0667,57.5982,gppd
+140146,Champagne Mauritius,Hydro,30.0,"MW, basis not stated",,,,,-20.3655,57.6782,gppd
+140147,Ctds power station,Coal,35.0,"MW, basis not stated",,2005.0,Compagnie Thermique Sud (Ctds),,-20.48,57.55,gppd
+140148,Deep River,"Other (biomass, waste, geothermal, ...)",24.65,"MW, basis not stated",,,,,-20.2753,57.7567,gppd
+140149,Ferney,Hydro,10.0,"MW, basis not stated",,,,,-20.3611,57.6978,gppd
+140150,Fort George,Oil,137.424,"MW, basis not stated",,,,,-20.1457,57.4928,gppd
+140151,Fort Victoria,Oil,50.38,"MW, basis not stated",,,,,-20.1634,57.477,gppd
+140152,Fort William Ceb,Oil,150.0,"MW, basis not stated",,,,,-20.1522,57.4783,gppd
+140153,Fuel,"Other (biomass, waste, geothermal, ...)",39.7,"MW, basis not stated",,,,,-20.212,57.6917,gppd
+140154,Medine Mill,"Other (biomass, waste, geothermal, ...)",13.0,"MW, basis not stated",,,,,-20.2613,57.3936,gppd
+140155,Mon Loisir,"Other (biomass, waste, geothermal, ...)",12.0,"MW, basis not stated",,,,,-20.0328,57.6192,gppd
+140156,Mon Tresor,"Other (biomass, waste, geothermal, ...)",12.5,"MW, basis not stated",,,,,-20.4467,57.6717,gppd
+140157,Nicolay,Oil,84.64,"MW, basis not stated",,,,,-20.1667,57.525,gppd
+140158,Savannah Estate Sidec power station,Coal,105.0,"MW, basis not stated",,2007.0,Compagnie Thermique Savannah,,-20.4728,57.6274,gppd
+140159,St Louis,Oil,76.992,"MW, basis not stated",,,,,-20.17,57.5,gppd
+140160,Tamarin Falls,Hydro,11.383,"MW, basis not stated",,,,,-20.3425,57.4614,gppd
+140161,Union St Aubin,Coal,14.7,"MW, basis not stated",,,,,-20.5079,57.5426,gppd
+183714,Emtel Data Center Arsenal,Data center,,,,,,Emtel,-20.103651,57.543271,osm_dc

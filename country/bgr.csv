@@ -1,0 +1,66 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+6757,Bezmer,Solar PV,10.0,"MW, basis not stated",,,,,42.462424,26.408523,"gppd, osm"
+6758,Cherganovo Solar Farm,Solar PV,30.0,"MW, basis not stated",,2012.0,,ABB,42.587913,25.485235,"gppd, osm"
+6759,Chervenako,Solar PV,4.0,"MW, basis not stated",,,,,42.632,26.037,gppd
+6760,Фотоволтаична централа Соларпро АД,Solar PV,4.8,"MW, basis not stated",,,,,43.207056,27.604304,"gppd, osm"
+6761,ФЕЦ Копривлен,Solar PV,11.0,"MW, basis not stated",,,,,41.509335,23.7964,"gppd, osm"
+6762,Hanovo,Solar PV,4.5,"MW, basis not stated",,,,,42.395043,26.52566,"gppd, osm"
+6763,Kalipetrovo,Solar PV,3.9,"MW, basis not stated",,,,,44.059055,27.256411,"gppd, osm"
+6764,Karadzhalovo Solar Park,Solar PV,60.4,"MW, basis not stated",,2012.0,,,42.104789,25.324583,"gppd, osm"
+6765,Karlovo,Solar PV,4.9,"MW, basis not stated",,,,,42.57996,24.803591,"gppd, osm"
+6766,Kolarovo,Solar PV,5.9,"MW, basis not stated",,,,,44.034507,26.907371,"gppd, osm"
+6767,Letnitsa,Solar PV,11.0,"MW, basis not stated",,,,,43.308744,25.034125,"gppd, osm"
+6768,Mokresh,Solar PV,4.1,"MW, basis not stated",,,,,43.749049,23.385738,"gppd, osm"
+6769,Montan-Renar,Solar PV,7.0,"MW, basis not stated",,,,,44.106701,27.173326,"gppd, osm"
+6770,Palauzovo,Solar PV,5.0,"MW, basis not stated",,,,,42.516373,26.75483,"gppd, osm"
+6771,Pobeda Solar Park,Solar PV,51.0,"MW, basis not stated",,2012.0,,ABB,43.51991,24.545382,"gppd, osm"
+6772,Skobelevo,Solar PV,5.0,"MW, basis not stated",,,,,42.4673,26.361,gppd
+6773,Solsbor,Solar PV,10.0,"MW, basis not stated",,,,,42.320653,24.301063,"gppd, osm"
+6774,Vilo,Solar PV,3.9,"MW, basis not stated",,,,,44.043005,27.016868,"gppd, osm"
+6775,Vratsa,Solar PV,18.0,"MW, basis not stated",,,,,43.241653,23.544674,"gppd, osm"
+6776,Vratsa N,Solar PV,5.0,"MW, basis not stated",,,,,43.246648,23.539462,"gppd, osm"
+6777,Yambol,Solar PV,10.0,"MW, basis not stated",,,,,42.472941,26.453002,"gppd, osm"
+6778,"Соларен парк ""България"" АД",Solar PV,5.0,"MW, basis not stated",,,,"""Greenteh ingenering solutions"" AD",41.864799,26.095214,"gppd, osm"
+6779,Фотоволтаична централа,Solar PV,16.2,"MW, basis not stated",,,,,42.124895,25.635091,"gppd, osm"
+65577,ФЕЦ Верила,Solar PV,123.0,"MW, basis not stated",,2023.0,,,42.345615,23.249987,osm
+66442,Apriltsi Solar Park,Solar PV,400.0,MWdc,,2022.0,Solar Green Energy,,42.336448,24.264324,osm
+66465,,Solar PV,3.0,"MW, basis not stated",,,,Philicon,42.224043,24.722855,osm
+66494,,Solar PV,3.0,"MW, basis not stated",,,,,42.22385,25.006787,osm
+66516,,Solar PV,4.0,"MW, basis not stated",,,,"""Greentech Engineering Solutions"" AD",42.432986,24.775621,osm
+66530,,Solar PV,106.2,"MW, basis not stated",,,,,43.163633,24.712502,osm
+66696,,Solar PV,37.0,"MW, basis not stated",,,,,42.345816,26.099677,osm
+66698,,Solar PV,2.0,"MW, basis not stated",,,,Greentech Engineering Solutions,42.362702,26.0841,osm
+66705,Соларен парк Ботево I,Solar PV,2.0,"MW, basis not stated",,2009.0,,Ботево 1 Солар ЕООД,42.340688,26.349578,osm
+66730,,Solar PV,3.0,"MW, basis not stated",,2024.0,,United Group Solar,42.394207,25.706408,osm
+66783,"Соларен парк ""Зелена светлина""",Solar PV,1.8,"MW, basis not stated",,,,"""Гриинтех Инженеринг Солюшънс"" АД",42.620459,26.235212,osm
+67264,Фотоволтаичният парк Равна гора,Solar PV,5.0,"MW, basis not stated",,2011.0,,"""Интерсервиз Узунови"" АД",43.054687,27.803532,osm
+79514,Parc fotovoltaic Giurgiu,Solar PV,52.0,"MW, basis not stated",,,,Simtel,43.875585,25.945662,osm
+86050,,Solar PV,225.0,"MW, basis not stated",,,,,44.054971,27.178617,osm
+86602,Kazanlak Solar Farm,Solar PV,25.0,"MW, basis not stated",,2012.0,,BCI JSC,42.675961,25.235031,osm
+131555,AES Galabovo,Coal,670.0,"MW, basis not stated",,2011.0,AES,,42.1573,25.9084,gppd
+131556,Bobov Dol power station,Coal,630.0,"MW, basis not stated",,1974.0,Energia MK,,42.2855,23.0342,gppd
+131557,Brikel power station,Coal,240.0,"MW, basis not stated",,1961.0,Brikel EAD,,42.1551,25.9072,gppd
+131558,Deven power station,Coal,174.0,"MW, basis not stated",,2009.0,Deven AD,,43.1964,27.6327,gppd
+131559,IVAILOVGRAD,Hydro,114.0,"MW, basis not stated",,,,,41.5839,26.1075,gppd
+131560,KARDZHALI,Hydro,110.0,"MW, basis not stated",,,,,41.6334,25.3381,gppd
+131561,KOZLODUY,Nuclear,2000.0,"MW, basis not stated",,,,,43.7438,23.7723,gppd
+131562,MOMINA KLISU,Hydro,120.0,"MW, basis not stated",,,,,42.232,23.9494,gppd
+131563,Maritsa 3 power station,Coal,120.0,"MW, basis not stated",,1971.0,TEC Maritsa 3 AD,,42.0519,25.6231,gppd
+131564,Maritsa Itzok-2 power station,Coal,1602.0,"MW, basis not stated",,1979.0,TEC Maritsa Iztok 2 EAD,,42.2541,26.134,gppd
+131565,Maritsa Itzok-3 power station,Coal,908.0,"MW, basis not stated",,1980.0,Contour Global Maritsa Iztok 3 AD,,42.145,26.0025,gppd
+131566,PESHTERA,Hydro,135.0,"MW, basis not stated",,,,,42.0132,24.2574,gppd
+131567,PSBELMEKEN,Hydro,375.0,"MW, basis not stated",,,,,42.1996,23.8586,gppd
+131568,PSCHAIRA GEN,Hydro,864.0,"MW, basis not stated",,,,,42.1603,23.8612,gppd
+131569,RUSE,Coal,180.0,"MW, basis not stated",,,,,43.8662,26.0093,gppd
+131570,Republika power station,Coal,105.0,"MW, basis not stated",,1951.0,Toplofikacia Pernik Ead,,42.6064,23.0784,gppd
+131571,SESTRIMO,Hydro,240.0,"MW, basis not stated",,,,,42.2083,23.9158,gppd
+131572,SVETI NIKOLA,Wind,156.0,"MW, basis not stated",,,,,43.4229,28.376,gppd
+131573,TOPLO RUSE,Coal,110.0,"MW, basis not stated",,,,,42.2569,26.136,gppd
+131574,Vidin Works power station,Coal,120.0,"MW, basis not stated",,1970.0,Vidachim,,43.9484,22.8509,gppd
+175579,Crypt Logic,Data center,,,,,,Crypt Logic LTD,42.694243,23.316823,osm_dc
+176340,Equinix SO1,Data center,,,,,,Equinix,42.66852,23.395401,osm_dc
+181359,ORANGE STORE,Data center,,,,,,,43.775246,24.5045,osm_dc
+177813,Телепоинт София Изток,Data center,,,,,,Digital Realty,42.672898,23.383653,osm_dc
+176975,Evolink,Data center,,,,,,,42.677282,23.260007,osm_dc
+179603,SDC - София,Data center,,,,,,Neterra,42.656309,23.369301,osm_dc
+184505,Discover,Data center,,,,,,,42.668224,23.375701,osm_dc

@@ -1,0 +1,40 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+6720,Blizhnyaya Rechitsa,Solar PV,55.0,"MW, basis not stated",,,,,53.64,31.55,gppd
+6721,Blizhnyaya Rechitsa 2,Solar PV,109.0,"MW, basis not stated",,,,,53.625,31.6,gppd
+6722,Фотаэлектрычная станцыя «Солар I»,Solar PV,4.2,"MW, basis not stated",,,,ТАА «Саляр Інвест»,51.783831,30.255874,"gppd, osm"
+6723,Сонечная электрастанцыя «Солар II»,Solar PV,18.0,"MW, basis not stated",,2016.0,,ООО «Солар Инвест»,51.798366,30.20611,"gppd, osm"
+6724,Chechevicy,Solar PV,11.3,"MW, basis not stated",,,,,52.92,30.85,gppd
+6725,Elsk,Solar PV,16.3,"MW, basis not stated",,,,,51.77,29.155,gppd
+6726,Smorgon,Solar PV,18.7,"MW, basis not stated",,,,,54.41,26.48,gppd
+84958,,Solar PV,1.25,"MW, basis not stated",,2016.0,,ООО «Озерысвет»,53.674553,24.293022,osm
+84959,Hrodna Solar Farm,Solar PV,1.0,"MW, basis not stated",,2016.0,,ООО «Агрохимсвет»,53.555737,24.793344,osm
+84961,Shchuchyn II solar farm,Solar PV,1.0,"MW, basis not stated",,2016.0,,,53.545379,25.023215,osm
+85014,Smarhoń SES,Solar PV,18.63,"MW, basis not stated",,2017.0,,,54.466162,26.41806,osm
+85077,Myadzel solar farm,Solar PV,5.8,"MW, basis not stated",,2016.0,,Modus Energija,54.965549,26.635468,osm
+86271,"Гелиоэнергетическая установка ""Пламя""",Solar PV,1.0,"MW, basis not stated",,2020.0,,,54.675342,29.5802,osm
+88479,Yelsk solar farm,Solar PV,14.0,"MW, basis not stated",,2017.0,,,51.77363,29.040546,osm
+90374,Фотаэлектрычная станцыя на Галаўных збудаваннях РУП «Вытворчае абʼяднанне «Беларуснафта»,Solar PV,59.0,"MW, basis not stated",,,,,52.342216,30.370404,osm
+90375,Сонечная электрастанцыя,Solar PV,2.5,"MW, basis not stated",,,,ООО «Тайкун»,53.511106,30.211375,osm
+90376,Сонечная электрастанцыя,Solar PV,2.0,"MW, basis not stated",,2014.0,,ИП Жаринов Виталий Евгеньевич,53.850024,30.362386,osm
+90377,Cherikov Solar Farm,Solar PV,3.0,"MW, basis not stated",,2016.0,,,53.555625,31.376665,osm
+90378,Сонечная электрастанцыя,Solar PV,1.59,"MW, basis not stated",,2020.0,,"ЗАО ""РЕАГ Могилёв""",54.030043,31.45276,osm
+129080,Bereza SDPP Thermal Power Plant Belarus,Gas,1130.0,"MW, basis not stated",,,,,52.4538,25.1926,gppd
+129081,Bobruisk CHP-2 Power Plant Belarus,Gas,180.0,"MW, basis not stated",,,,,53.1895,29.2055,gppd
+129082,Gomel-1 CHP Power Plant Belarus,Gas,6.0,"MW, basis not stated",,,,,52.4141,31.0031,gppd
+129083,Gomel-2 CHP Power Plant Belarus,Gas,544.0,"MW, basis not stated",,,,,52.4492,30.8167,gppd
+129084,Grodno CHP-2 Power Plant Belarus,Gas,180.0,"MW, basis not stated",,,,,53.6675,23.9272,gppd
+129085,Lida Power Plant Belarus,Gas,43.0,"MW, basis not stated",,,,,53.9011,25.291,gppd
+129086,Lukoml Thermal Power Plant Belarus,Gas,2460.0,"MW, basis not stated",,,,,54.6803,29.1341,gppd
+129087,Minsk-3 CHP CCGT Power Plant,Gas,542.0,"MW, basis not stated",,,,,53.8799,27.6476,gppd
+129088,Minsk-4 CHP CCGT Power Plant,Gas,1035.0,"MW, basis not stated",,,,,53.872,27.4022,gppd
+129089,Minsk-5 CHP CCGT Power Plant,Gas,780.0,"MW, basis not stated",,,,,53.612,27.954,gppd
+129090,Mogilev CHP-2 Thermal Power Plant Ukraine,Gas,345.0,"MW, basis not stated",,,,,53.8128,30.3421,gppd
+129091,Mozyr Thermal Power Plant Belarus,Gas,195.0,"MW, basis not stated",,,,,51.9049,29.3136,gppd
+129092,Novopolotsk Thermal Power Plant Belarus,Gas,505.0,"MW, basis not stated",,,,,55.5265,28.549,gppd
+129093,Orsha Cogeneration CCGT Power Plant Belarus,Gas,73.0,"MW, basis not stated",,,,,54.4809,30.3926,gppd
+129094,Svetlogorsk CHP Power Plant Belarus,Gas,155.0,"MW, basis not stated",,,,,52.6274,29.7708,gppd
+129095,Vitebsk Thermal Power Plant Belarus,Gas,75.0,"MW, basis not stated",,,,,55.1689,30.1355,gppd
+129096,Zhodino CHP CCGT Power Plant,Gas,54.0,"MW, basis not stated",,,,,54.0941,28.3505,gppd
+182004,,Data center,,,,,,,53.683403,23.882164,osm_dc
+183200,A1 Data Center,Data center,,,,,,ТАА «А1 IКТ сэрвiсы»,53.916561,27.736317,osm_dc
+183575,beCloud Republican Data Center,Data center,,,,,,ТАА Беларускія воблачныя тэхналогіі,53.962105,27.784557,osm_dc

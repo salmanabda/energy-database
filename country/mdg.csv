@@ -1,0 +1,22 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11892,Centrale Solaire de Ambatolampy,Solar PV + battery storage,40.0,"MW, basis not stated",,,,,-19.488441,47.444981,"gppd, osm"
+22517,Molo Graphite,Solar PV,2.6,"MW, basis not stated",,,,NextSource,-23.999982,45.120928,osm
+22519,Ehoala Solar Park,Solar PV,8.0,"MW, basis not stated",,2024.0,,CrossBoundary Energy,-25.054591,46.947664,osm
+22612,,Solar PV,2.9,"MW, basis not stated",,,,Jirama,-23.3615,43.715866,osm
+22614,,Solar PV,1.4,"MW, basis not stated",,,,,-20.275853,44.316377,osm
+22618,Tanambao Verrerie,Solar PV,2.0,"MW, basis not stated",,,,,-18.169352,49.387615,osm
+22620,,Solar PV,12.0,"MW, basis not stated",,,,Green Power,-15.703282,46.421878,osm
+22624,Diego (Ramena),Solar PV,1.7,"MW, basis not stated",,2020.0,,,-12.316292,49.285383,osm
+140079,Ambatovy,Coal,120.0,"MW, basis not stated",,,,,-18.8356,48.3125,gppd
+140080,Ambohimanambola,Oil,19.71,"MW, basis not stated",,,,,-19.8,46.6167,gppd
+140081,Andekaleka,Hydro,58.0,"MW, basis not stated",,,,,-18.7942,48.6193,gppd
+140082,Antelomita,Hydro,8.9,"MW, basis not stated",,,,,-19.0119,47.7033,gppd
+140083,La Mandraka,Hydro,24.0,"MW, basis not stated",,,,,-18.9213,47.9295,gppd
+140084,Majunga,Oil,13.0,"MW, basis not stated",,,,,-15.702,46.4027,gppd
+140085,Mandroseza,Oil,40.0,"MW, basis not stated",,,,,-18.8491,47.4807,gppd
+140086,Sahanivotry,Hydro,16.5,"MW, basis not stated",,,HYDELEC Madagascar SA,,-20.2003,47.1328,gppd
+140087,Tamatave,Gas,16.59,"MW, basis not stated",,,,,-18.1667,49.3833,gppd
+140088,Toliary (Tulear),Gas,12.98,"MW, basis not stated",,,,,-23.35,43.6667,gppd
+140089,Tsiazompaniry,Hydro,5.25,"MW, basis not stated",,,HENRI FRAISE FILS & CIE,,-19.2478,47.8339,gppd
+181908,Yas Data Centre Ivandry,Data center,,,,,,,-18.868942,47.528731,osm_dc
+182546,,Data center,,,,,,,-18.153881,49.41359,osm_dc

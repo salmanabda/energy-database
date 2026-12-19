@@ -1,0 +1,8 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+88778,,Solar PV,1.9,"MW, basis not stated",,,,Bioland Energy,34.848273,33.503158,osm
+88824,,Solar PV,3.0,"MW, basis not stated",,,,Cyfield EPC,35.085388,33.195415,osm
+88925,Apollon,Solar PV,5.0,"MW, basis not stated",,,,Πανεπιστήμιο Κύπρου,35.142724,33.420688,osm
+88926,Apollon,Solar PV,5.0,"MW, basis not stated",,,,Πανεπιστήμιο Κύπρου,35.140493,33.420358,osm
+135881,Dhekelia Power Plant Cyprus,Oil,460.0,"MW, basis not stated",,,,,34.9809,33.7439,gppd
+135882,Moni Power Station Cyprus,Oil,140.0,"MW, basis not stated",,,,,34.7106,33.1825,gppd
+135883,Vasilikos Power Plant Cyprus,Gas,868.0,"MW, basis not stated",,,,,34.7286,33.29,gppd

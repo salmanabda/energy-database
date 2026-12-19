@@ -1,0 +1,781 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+6930,Aguas Blancas 1,Solar PV,8.8,"MW, basis not stated",,,,,-24.155,-69.825,gppd
+6931,Arica I,Solar PV,18.0,"MW, basis not stated",,,,,-18.495,-70.12,gppd
+6932,Arica I p2,Solar PV,8.0,"MW, basis not stated",,,,,-18.495,-70.12,gppd
+6933,Arica I p3,Solar PV,14.0,"MW, basis not stated",,,,,-18.495,-70.12,gppd
+6934,Parque Fotovoltaico Crucero Este,Solar PV,128.0,"MW, basis not stated",,,,Enel Green Power Chile Ltda.,-22.339068,-69.50897,"gppd, osm"
+6935,Parque Fotovoltáico Bolero,Solar PV,138.2,"MW, basis not stated",,2016.0,,Helio Atacama Tres,-23.482331,-69.413246,"gppd, osm"
+6936,Boléro East,Solar PV,76.7,"MW, basis not stated",,,,,-23.48,-69.419,gppd
+6937,Boléro West,Solar PV,69.8,"MW, basis not stated",,,,,-23.48,-69.419,gppd
+6938,PFV Chañares,Solar PV,36.0,"MW, basis not stated",,2015.0,Electrica Panguipulli,Enel Green Power,-26.37409,-70.080173,"gppd, osm"
+6939,Cachiyuyo,Solar PV,50.0,"MW, basis not stated",,,,,-26.41,-69.37,gppd
+6940,PMGD PFV Calama Solar,Solar PV,9.0,"MW, basis not stated",,2017.0,Calama Solar I,Calama Solar 1 SpA,-22.444206,-68.870042,"gppd, osm"
+6941,Calama Sur,Solar PV,30.0,"MW, basis not stated",,,,,-22.45,-68.868,gppd
+6942,Cardones I,Solar PV,29.2,"MW, basis not stated",,,,,-27.35,-70.395,gppd
+6943,PFV Carrera Pinto,Solar PV,91.0,"MW, basis not stated",,2016.0,,Arcadia Generación Solar S.A.,-27.004681,-69.867356,"gppd, osm"
+6946,Cerro Dominador CSP,Solar thermal (CSP),110.0,"MW, basis not stated",,,,,-22.782,-69.485,gppd
+6947,Cerro Dominador PV,Solar PV,100.0,"MW, basis not stated",,,,,-22.788,-69.472,gppd
+6948,Parque Fotovoltaico Conejo Solar,Solar PV,104.0,"MW, basis not stated",,2016.0,,Conejo Solar,-25.512639,-70.166317,"gppd, osm"
+6949,PFV Antay,Solar PV,9.0,"MW, basis not stated",,2017.0,,Generadora del Pacífico SpA,-27.494173,-70.381508,"gppd, osm"
+6950,PFV María Elena,Solar PV,68.0,"MW, basis not stated",,2015.0,,Generación Solar SpA,-22.220404,-69.576746,"gppd, osm"
+6951,Diego de Almagro Emelda,Solar PV,21.0,"MW, basis not stated",,,,,-26.371,-70.067,gppd
+6952,Parque Fotovoltaico Doña Carmen Solar,Solar PV,34.617,"MW, basis not stated",,2017.0,,Energía Cerro el Morado S.A.,-32.481846,-71.250563,"gppd, osm"
+6953,PFV El Pelícano,Solar PV,105.032,"MW, basis not stated",,2018.0,,El Pelícano Solar Company SpA,-29.14539,-70.867641,"gppd, osm"
+6954,Parque Fotovoltaico El Romero Solar,Solar PV,196.0,"MW, basis not stated",,2017.0,,Acciona Energía Chile,-29.119301,-70.902933,"gppd, osm"
+6955,Parque Fotovoltaico Finis Terrae,Solar PV,138.0,"MW, basis not stated",,2016.0,,Enel Green Power,-22.341831,-69.521537,"gppd, osm"
+6957,Flor del Desierto,Solar PV,50.0,"MW, basis not stated",,,,,-23.5,-69.75,gppd
+6958,PFV Jama,Solar PV,51.0,"MW, basis not stated",,2016.0,,Planta Solar San Pedro III SpA,-22.577021,-68.694659,"gppd, osm"
+6960,Parque Fotovoltáico Lalackama,Solar PV,71.5,"MW, basis not stated",,2015.0,Electrica Panguipulli,Enel Green Power,-25.120393,-70.304579,"gppd, osm"
+6961,PFV Llano de Llampos,Solar PV,101.02,"MW, basis not stated",,2014.0,,Amanecer Solar SpA,-27.11833,-70.171465,"gppd, osm"
+6962,La Huayca II,Solar PV,7.6,"MW, basis not stated",,,,,-20.4532,-69.5376,gppd
+6963,PFV La Huayca II,Solar PV,21.0,"MW, basis not stated",,2018.0,,SPS La Huayca S.A.,-20.454699,-69.533085,"gppd, osm"
+6964,La Tirana,Solar PV,30.2,"MW, basis not stated",,,,,-20.274,-69.754,gppd
+6966,Lascar I,Solar PV,32.1,"MW, basis not stated",,,,,-22.555,-68.58,gppd
+6967,Lascar II,Solar PV,30.0,"MW, basis not stated",,,,,-22.555,-68.58,gppd
+6968,PFV Andes Solar,Solar PV,22.0,"MW, basis not stated",,2016.0,,AES Andes,-24.010753,-68.584921,"gppd, osm"
+6970,PFV Los Loros,Solar PV,46.0,"MW, basis not stated",,2016.0,Parque Solar Los Loros,Solar Los Loros SpA,-27.85618,-70.173261,"gppd, osm"
+6971,PFV Luz del Norte,Solar PV,141.0,"MW, basis not stated",,2016.0,,Parque Solar Fotovoltaico Luz del Norte SpA,-27.027306,-69.891127,"gppd, osm"
+6974,MARIA ELENA,Solar PV,68.0,"MW, basis not stated",,,,,-40.7719,-72.4875,gppd
+6975,Planta Fotovoltaica La Esperanza 2,Solar PV,9.0,"MW, basis not stated",,2016.0,,GR Araucania,-34.335953,-71.538082,"gppd, osm"
+6976,Parque Fotovoltaico Marchigüe 2,Solar PV,9.0,"MW, basis not stated",,2017.0,,GR Canelo,-34.406576,-71.665942,"gppd, osm"
+6977,Minera El Tesoro CSP,Solar thermal (CSP),8.0,"MW, basis not stated",,,,,-22.9296,-69.0955,gppd
+6978,Parque Fotovoltaico Pozo Almonte Solar 2,Solar PV,7.516,"MW, basis not stated",,2014.0,,Pozo Almonte Solar 2,-20.273988,-69.752245,"gppd, osm"
+6979,Parque Fotovoltaico Pozo Almonte Solar 3,Solar PV,16.0,"MW, basis not stated",,2014.0,,Pozo Almonte Solar 3,-20.248772,-69.75019,"gppd, osm"
+6980,PFV Salvador,Solar PV,68.0,"MW, basis not stated",,2015.0,,PV Salvador S.A.,-26.310937,-69.867233,"gppd, osm"
+6981,Parque Fotovoltaico Pampa Camarones,Solar PV,6.34,"MW, basis not stated",,2016.0,,Engie,-18.886061,-70.112571,"gppd, osm"
+6982,Pampa Norte,Solar PV,85.3,"MW, basis not stated",,,,,-25.511,-70.166,gppd
+6983,Parque Fotovoltaico Pampa Solar Norte,Solar PV,69.39,"MW, basis not stated",,2016.0,,Enel Green Power Chile Ltda.,-25.535364,-70.177478,"gppd, osm"
+6984,Paruma,Solar PV,21.4,"MW, basis not stated",,,,,-22.555,-68.755,gppd
+6985,PFV Esperanza,Solar PV,2.88,"MW, basis not stated",,2013.0,,RTS Energía S.A.,-26.293482,-69.627591,"gppd, osm"
+6986,Parque Fotovoltaico Pozo Almonte Solar 1,Solar PV,9.0,"MW, basis not stated",,2015.0,,Pozo Almonte Solar 1,-20.268567,-69.752208,"gppd, osm"
+6988,Pular,Solar PV,28.9,"MW, basis not stated",,,,,-22.554971,-68.760382,"gppd, osm"
+6989,Parque Fotovoltaico Quilapilún,Solar PV,112.385,"MW, basis not stated",,2017.0,,Chungungo S.A.,-33.102427,-70.660317,"gppd, osm"
+6990,PMGD PFV Santa Cecilia,Solar PV,2.9,"MW, basis not stated",,2013.0,,Commonplace Energy SpA,-29.117279,-70.913222,"gppd, osm"
+6991,Parque Fotovoltáico SDGx01,Solar PV,1.28,"MW, basis not stated",,2013.0,SDGx01,Engie Energía Chile S.A.,-30.227135,-71.092494,"gppd, osm"
+6992,PFV Diego de Almagro,Solar PV,32.0,"MW, basis not stated",,2014.0,,Arcadia Generación Solar S.A.,-26.381799,-70.021598,"gppd, osm"
+6993,PFV Javiera,Solar PV,63.3,"MW, basis not stated",,2015.0,,Javiera SpA,-26.303142,-70.219319,"gppd, osm"
+6994,PMGD PFV Las Terrazas,Solar PV,3.0,"MW, basis not stated",,2014.0,,Energía Atacama S.A.,-27.628476,-70.340772,"gppd, osm"
+6995,PMGD PFV Pama,Solar PV,2.0,"MW, basis not stated",,2014.0,,PSF Pama S.A.,-31.194911,-71.031136,"gppd, osm"
+6996,PMGD Parque Fotovoltaico Lomas Coloradas,Solar PV,2.0,"MW, basis not stated",,2014.0,,PSF Lomas Coloradas S.A.,-31.186154,-71.022838,"gppd, osm"
+6997,PFV San Andrés,Solar PV,50.6,"MW, basis not stated",,2014.0,,San Andrés SpA,-27.252637,-70.111187,"gppd, osm"
+6998,Salar de Huasco,Solar PV,30.0,"MW, basis not stated",,,,,-20.268,-69.425,gppd
+6999,Salvador,Solar PV,68.0,"MW, basis not stated",,,,,-26.27,-69.63,gppd
+7000,San Andrés,Solar PV,48.2,"MW, basis not stated",,,,,-26.88,-69.505,gppd
+7001,Sol de los Andes,Solar PV,100.0,"MW, basis not stated",,,,,-26.235,-69.85,gppd
+7002,PMGD PFV Tambo Real,Solar PV,2.94,"MW, basis not stated",,2012.0,,Generadora Eléctrica Kaltemp Limitada,-30.047119,-70.770523,"gppd, osm"
+7003,PFV Santiago Solar,Solar PV,90.83,"MW, basis not stated",,2018.0,,Santiago Solar S.A.,-33.093,-70.862289,"gppd, osm"
+7004,PFV Uribe Solar,Solar PV,53.0,"MW, basis not stated",,2017.0,,Fotovoltaica Norte Grande 5 SpA,-23.562471,-70.21641,"gppd, osm"
+7005,Parque Fotovoltaico Usya,Solar PV,51.0,"MW, basis not stated",,2020.0,,Acciona,-22.486478,-68.847016,"gppd, osm"
+7006,Valleland II+III,Solar PV,60.0,"MW, basis not stated",,,,,-28.155,-70.685,gppd
+17280,Central de generación El Blanco,Solar PV,2.96,"MW, basis not stated",,,,Edelaysen,-45.785175,-71.937139,osm
+17293,Parque Fotovoltaico Sauce 7 Soles,Solar PV,3.0,"MW, basis not stated",,,,Parque Solar el Dorado,-37.963017,-72.855807,osm
+17300,Parque Fotovoltaico Sol de Santa Inés,Solar PV,3.0,"MW, basis not stated",,,,Sanbar Solar,-37.536066,-72.30577,osm
+17322,Parque Fotovoltaico Cabrero Solar,Solar PV,9.0,"MW, basis not stated",,,,BN America,-37.041134,-72.418701,osm
+17329,PMGD Parque Fotovoltaico Las Palomas,Solar PV,3.0,"MW, basis not stated",,2018.0,,Las Palomas,-36.780743,-72.206414,osm
+17335,,Solar PV,18.0,"MW, basis not stated",,,,,-36.671386,-72.140201,osm
+17338,PMGD PFV La Palma Solar,Solar PV,9.0,"MW, basis not stated",,,,,-36.596345,-72.14487,osm
+17339,PMGD PFV El Cernícalo,Solar PV,3.0,"MW, basis not stated",,2017.0,,Sybac Solar Project Company II,-36.430925,-72.374325,osm
+17340,PMGD PFV Alcaldesa,Solar PV,6.0,"MW, basis not stated",,,,Parque Fotovoltaico Alcaldesa,-36.244655,-72.55095,osm
+17344,PMGD Playero,Solar PV,3.0,"MW, basis not stated",,,,Playero,-35.876072,-72.449696,osm
+17357,PMGD Parque Fotovoltaico Meco Chillán,Solar PV,6.0,"MW, basis not stated",,2021.0,,Parque Solar Meco Chillan,-36.749277,-72.136,osm
+17367,PMGD PFV Cocharcas,Solar PV,3.0,"MW, basis not stated",,,,,-36.52672,-72.094574,osm
+17368,PMGD PFV Dadinco,Solar PV,3.0,"MW, basis not stated",,,,,-36.526466,-72.090994,osm
+17370,PMGD PFV Las Lechuzas,Solar PV,3.0,"MW, basis not stated",,2019.0,,Las Lechuzas,-36.496691,-72.057114,osm
+17371,PMGD PFV Santa Ester,Solar PV,3.0,"MW, basis not stated",,,,,-36.487982,-71.985497,osm
+17373,PMGD Parque Fotovoltaico Santa Rita,Solar PV,3.0,"MW, basis not stated",,,,,-36.545639,-71.908645,osm
+17374,PMGD PFV Las Codornices,Solar PV,3.0,"MW, basis not stated",,,,PFV Las Codornices,-36.452223,-72.018162,osm
+17379,PMGD PFV Parque Fotovoltaico El Chincol,Solar PV,3.0,"MW, basis not stated",,2018.0,,Sybac Solar Project Company x,-36.284477,-71.860624,osm
+17380,PMGD PFV Ñiquén,Solar PV,3.0,"MW, basis not stated",,,,,-36.304135,-71.782371,osm
+17381,PMGD PFV Bicentenario,Solar PV,3.0,"MW, basis not stated",,,,,-36.140338,-71.847998,osm
+17383,PMGD PFV Chucao,Solar PV,2.7,"MW, basis not stated",,,,,-36.016536,-71.927335,osm
+17385,Parque Fotovoltaico Los Gorriones,Solar PV,3.0,"MW, basis not stated",,2018.0,,Sybac Solar Project Company I,-36.033747,-71.761209,osm
+17388,PMGD Parque Fotovoltaico Villa Seca,Solar PV,3.0,"MW, basis not stated",,2019.0,,Parque Solar Villa Seca,-35.86538,-71.819748,osm
+17390,Parque Fotovoltaico El Pitio,Solar PV,3.0,"MW, basis not stated",,2018.0,,Sybac Solar Project Company VII,-35.976181,-71.695369,osm
+17395,Parque Fotovoltaico Granada,Solar PV,9.0,"MW, basis not stated",,,,Granada,-35.810126,-71.634146,osm
+17396,PMGD Parque Fotovoltaico Cipres,Solar PV,9.0,"MW, basis not stated",,,,Cipres,-35.814406,-71.630925,osm
+17403,Parque Fotovoltaico Machicura,Solar PV,9.0,"MW, basis not stated",,,,Colbún,-35.731008,-71.40527,osm
+17406,Parque Fotovoltaico Villa Cruz 7,Solar PV,3.0,"MW, basis not stated",,,,Villa Cruz,-35.591807,-71.883016,osm
+17407,PMGD Parque Fotovoltaico Lemu,Solar PV,5.0,"MW, basis not stated",,2020.0,,GR Alerce,-35.61599,-71.793572,osm
+17410,Parque Fotovoltaico Santa Fé,Solar PV,9.0,"MW, basis not stated",,,,Parque Solar Santa Fé,-35.623132,-71.711256,osm
+17419,Parque Fotovoltaico Quinantu Solar,Solar PV,9.0,"MW, basis not stated",,2021.0,,Taltal Solar,-35.499443,-71.580382,osm
+17421,Parque Fotovoltaico Talca,Solar PV,9.0,"MW, basis not stated",,,,Santa Catalina Solar,-35.46123,-71.555539,osm
+17424,Parque Fotovoltaico Las Perdices,Solar PV,3.0,"MW, basis not stated",,2019.0,,PFV Las Perdices,-35.357498,-71.587645,osm
+17425,Planta Solar Los Patos,Solar PV,3.0,"MW, basis not stated",,2018.0,,PV Los Patos,-35.333076,-71.612458,osm
+17430,PMGD PFV La Foresta,Solar PV,2.75,"MW, basis not stated",,2021.0,,Sociedad de Energías Renovables Los Lirios SpA.,-34.959505,-71.795118,osm
+17431,PMGD PFV La Frontera,Solar PV,4.8,"MW, basis not stated",,2017.0,,PV La Frontera,-34.82634,-71.767239,osm
+17432,PMGD PFV Ranguil,Solar PV,2.95,"MW, basis not stated",,2019.0,,Ranguil Sur,-34.806775,-71.764185,osm
+17433,Parque Fotovoltaico Villa Prat,Solar PV,2.96,"MW, basis not stated",,2018.0,,Villa Prat Energy,-35.113083,-71.626538,osm
+17436,Parque Fotoltaico Peralillo,Solar PV,2.96,"MW, basis not stated",,2018.0,,Parronal Energy,-35.036811,-71.709564,osm
+17437,PMGD Itahue Solar,Solar PV,5.0,"MW, basis not stated",,2022.0,,,-35.159109,-71.359451,osm
+17438,PMGD Parque Fotovoltaico Paraguay,Solar PV,9.0,"MW, basis not stated",,,,SPV P4,-35.113628,-71.327513,osm
+17439,Proyecto Solar San Camilo,Solar PV,3.0,"MW, basis not stated",,,,Enel Green Power Chile,-35.121132,-71.32586,osm
+17443,Parque Fotovoltaico Cordillera Solar,Solar PV,1.33,"MW, basis not stated",,2017.0,,Teatinos Energia Solar,-35.162662,-71.132682,osm
+17450,PMGD Parque Fotovoltaico Rauquén,Solar PV,9.0,"MW, basis not stated",,,,GR Palma,-34.91455,-71.144425,osm
+17462,Parque Fotovoltaico Gran Teno,Solar PV,240.0,"MW, basis not stated",,2024.0,,Grenergy,-34.806495,-71.140624,osm
+17463,PMGD Planta Fotovoltaica Teno Uno,Solar PV,9.0,"MW, basis not stated",,2021.0,,GR Pitao SpA,-34.82471,-71.139304,osm
+17468,Parque Fotovoltaica El Picurio,Solar PV,3.0,"MW, basis not stated",,2018.0,,PV El Picurio,-34.799667,-71.061929,osm
+17469,Parque Fotovoltaica Chimbarongo,Solar PV,3.0,"MW, basis not stated",,2017.0,,GR Tineo,-34.823315,-70.968297,osm
+17470,PMGD PFV Rinconada Alcones,Solar PV,9.0,"MW, basis not stated",,2023.0,,Enel Green Power Chile,-34.381638,-71.739588,osm
+17472,PMGD PFV Condor Chépica,Solar PV,3.0,"MW, basis not stated",,2022.0,,Parque Fotovoltaico Chépica,-34.727273,-71.316161,osm
+17473,PMGD PFV La Lajuela,Solar PV,6.9,"MW, basis not stated",,2019.0,,Rigel,-34.64951,-71.389136,osm
+17474,PMGD PFV Parque Santa Cruz,Solar PV,9.0,"MW, basis not stated",,2022.0,,Parque Solar Lo Chacón,-34.596024,-71.343966,osm
+17476,Planta Fotovoltaica Marchigue VII,Solar PV,2.9,"MW, basis not stated",,2019.0,,Marchihue VII,-34.407304,-71.616386,osm
+17477,PMGD PFV Población,Solar PV,2.95,"MW, basis not stated",,2019.0,,Población Solar,-34.457394,-71.556546,osm
+17478,PMGD PFV Santa Margarita,Solar PV,3.0,"MW, basis not stated",,2021.0,,Fotovoltaica Peumo,-34.459511,-71.522593,osm
+17479,PMGD PFV Don Jorge,Solar PV,3.0,"MW, basis not stated",,2020.0,,Betel,-34.485247,-71.492064,osm
+17480,PMGD PFV Colchagua,Solar PV,2.7,"MW, basis not stated",,2023.0,,Parque Solar Lo Prado,-34.518074,-71.438734,osm
+17481,PMGD PFV Newentun,Solar PV,6.0,"MW, basis not stated",,2023.0,,Newentun,-34.493335,-71.450461,osm
+17482,PMGD PFV Crucero,Solar PV,2.95,"MW, basis not stated",,2019.0,,Crucero,-34.474436,-71.501447,osm
+17483,PMGD Parque Solar Fotovoltaico Santa Amelia,Solar PV,3.0,"MW, basis not stated",,2020.0,,Orion Power,-34.424132,-71.30874,osm
+17485,PMGD Parque Fotovoltaico Pilpilén,Solar PV,2.75,"MW, basis not stated",,2019.0,,Pilpilén,-34.153006,-71.755022,osm
+17486,PMGD PFV Las Torcazas,Solar PV,3.0,"MW, basis not stated",,2021.0,,PFV Las Torcazas,-34.345755,-71.616456,osm
+17487,Parque Fotovoltaico Vituco 2B,Solar PV,2.95,"MW, basis not stated",,2019.0,,Vituco 2B,-34.291087,-71.624607,osm
+17488,Planta Fotovoltaica Vituco 2B,Solar PV,3.0,"MW, basis not stated",,2019.0,,,-34.275903,-71.621246,osm
+17489,PMGD PFV Trinidad,Solar PV,2.99,"MW, basis not stated",,2021.0,,SPV P4,-34.337765,-71.56551,osm
+17491,PMGD PFV Portezuelo,Solar PV,3.0,"MW, basis not stated",,2018.0,,PV Portezuelo,-34.269213,-71.580943,osm
+17492,Fotovoltaica Araucaria,Solar PV,3.0,"MW, basis not stated",,,,,-34.280539,-71.519873,osm
+17493,PMGD Parque Solar Guadalao,Solar PV,3.0,"MW, basis not stated",,2020.0,,Fotovoltaica Mañio,-34.253157,-71.571996,osm
+17494,PMGD PMV El Castaño,Solar PV,8.6,"MW, basis not stated",,2021.0,,El Castaño,-34.348921,-71.320692,osm
+17495,PMGD PFV Luna,Solar PV,2.94,"MW, basis not stated",,2019.0,,Luna Energy,-34.214826,-71.408797,osm
+17496,Parque Fotovoltaico Don Eugenio,Solar PV,3.0,"MW, basis not stated",,2017.0,,GR Tiaca SpA,-34.264876,-71.385894,osm
+17497,PMGD PFV Los Lagos,Solar PV,2.2,"MW, basis not stated",,2021.0,,Los Lagos,-34.255139,-71.377039,osm
+17498,PMGD PFV El Queule,Solar PV,7.0,"MW, basis not stated",,2019.0,,El Queule,-34.221765,-71.396884,osm
+17499,PMGD Parque Fotovoltaico El Estero,Solar PV,2.7,"MW, basis not stated",,2019.0,,Fotovoltaica El Manzano,-34.2203,-71.401435,osm
+17500,PMGD PFV Guaraná,Solar PV,1.1,"MW, basis not stated",,2022.0,,Solar TI Dieciseis,-34.073137,-71.630913,osm
+17501,PMGD PFV Nihue,Solar PV,2.9,"MW, basis not stated",,2022.0,,NIhue Solar SpA,-33.962351,-71.565012,osm
+17503,Parque Fotovoltaico El Sauce,Solar PV,3.0,"MW, basis not stated",,2018.0,,Chester Solar V,-34.080323,-71.372972,osm
+17504,PMGD PFV El Sharon,Solar PV,3.0,"MW, basis not stated",,2023.0,,Enel Green Power Chile,-34.070224,-71.331936,osm
+17505,PMGD Parque Fotovoltaico El Roble,Solar PV,8.88,"MW, basis not stated",,2017.0,,Chester Solar IV SpA,-34.035534,-71.388714,osm
+17506,Planta Fotovoltaica San Ramiro,Solar PV,9.0,"MW, basis not stated",,2021.0,,Pelequen Sur SpA,-34.006992,-71.400522,osm
+17507,PMGD PFV Palermo Solar,Solar PV,9.0,"MW, basis not stated",,2024.0,,Palermo Solar SpA,-33.996339,-71.399586,osm
+17508,PMGD Parque Fotovoltaico Lo Sierra,Solar PV,2.97,"MW, basis not stated",,2019.0,,Parque Solar H6 SpA,-33.984321,-71.328713,osm
+17509,PMGD PFV Don Andrónico,Solar PV,2.703,"MW, basis not stated",,2021.0,,Parque Solar Cancha SpA,-33.990809,-71.322715,osm
+17510,PMGD PFV Lo Chacón,Solar PV,2.99,"MW, basis not stated",,2022.0,,PFV Lo Chacón SpA,-33.985725,-71.315295,osm
+17512,PMGD PFV Parque Solar Nancagua,Solar PV,6.0,"MW, basis not stated",,2023.0,,Parque Solar La Muralla II,-34.664269,-71.229879,osm
+17513,Parque Fotovoltaico Rovian,Solar PV,7.0,"MW, basis not stated",,2019.0,,GR Molle,-34.64977,-71.224551,osm
+17514,PMGD PFV Placilla Solar,Solar PV,9.0,"MW, basis not stated",,2019.0,,GR Lilen,-34.60626,-71.094349,osm
+17515,PMGD PFV Parque Solar Membrillo,Solar PV,2.99,"MW, basis not stated",,2021.0,,Fotovoltaica Avellano,-34.784803,-70.992089,osm
+17516,PMGD PFV Ventisquero Solar,Solar PV,9.0,"MW, basis not stated",,2022.0,,Chimbarongo Solar,-34.745699,-71.029366,osm
+17517,PMGD PFV El Romeral,Solar PV,8.0,"MW, basis not stated",,2020.0,,GR Ulmo,-34.731153,-71.032775,osm
+17519,PMGD PFV Santa Carolina,Solar PV,3.0,"MW, basis not stated",,2020.0,,GR Roble,-34.683524,-70.89886,osm
+17526,PMGD PFV Parque Solar La Muralla,Solar PV,2.99,"MW, basis not stated",,2021.0,,Parque Solar La Muralla,-34.450287,-71.111954,osm
+17527,PMGD PMF GR Peumo,Solar PV,8.0,"MW, basis not stated",,2021.0,,GR Ciprés,-34.416043,-71.12712,osm
+17528,PMGD Parque Fotovoltaico Las Tencas,Solar PV,9.0,"MW, basis not stated",,2021.0,,,-34.42004,-71.092977,osm
+17529,PMGD PFV La Acacia,Solar PV,8.45,"MW, basis not stated",,2018.0,,La Acacia,-34.485374,-71.083678,osm
+17530,PMGD PFV Las Cachañas,Solar PV,9.0,"MW, basis not stated",,2022.0,,PFV Las Cachañas,-34.583708,-70.963164,osm
+17531,PMGD PFV Aldebarán,Solar PV,1.3,"MW, basis not stated",,2024.0,,Solar TI Treinta y Siete,-34.581364,-70.960255,osm
+17532,PMGD PFV Roma,Solar PV,2.8,"MW, basis not stated",,2024.0,,Parque Solar Roma,-34.577949,-70.919337,osm
+17534,PMGD PFV El Cardenal,Solar PV,3.0,"MW, basis not stated",,2023.0,,El Cardenal,-34.424044,-71.089375,osm
+17535,PMGD PFV Solarpark Malloa,Solar PV,2.6,"MW, basis not stated",,2023.0,,Chronos Solar,-34.475204,-70.958319,osm
+17536,PMGD Parque Fotovoltaico Santa Inés,Solar PV,9.39,"MW, basis not stated",,2025.0,,,-34.459342,-70.942354,osm
+17537,PMGD PFV Antonia Solar,Solar PV,2.98,"MW, basis not stated",,2020.0,,Fotovoltaica Delta,-34.395533,-70.955227,osm
+17538,PMGD PFV Pitotoy,Solar PV,2.985,"MW, basis not stated",,2020.0,,Fotovoltaica El Alerce SpA,-34.387366,-70.95321,osm
+17539,PMGD PFV Queltehue Solar,Solar PV,2.987,"MW, basis not stated",,2020.0,,Fotovoltaica El Manzanar SpA,-34.386933,-70.956758,osm
+17540,PMGD PFV Don Matías,Solar PV,2.7,"MW, basis not stated",,2023.0,,Parque Fotovoltaico Don Matías,-34.698527,-70.866178,osm
+17541,PMGD PFV Don Mariano,Solar PV,2.98,"MW, basis not stated",,2020.0,,Don Mariano Energy,-34.493913,-70.82268,osm
+17542,PMGD PFV El Mirlo,Solar PV,6.22,"MW, basis not stated",,2023.0,,PFV El Mirlo,-34.450716,-70.862197,osm
+17544,PMGD Parque Fotovoltaico Rinconada,Solar PV,8.0,"MW, basis not stated",,2019.0,,GR Tamarugo,-34.407046,-70.816252,osm
+17545,PMGD PFV Lo Miguel,Solar PV,3.25,"MW, basis not stated",,2023.0,,Planta Solar Lo Miguel II,-34.390407,-70.824892,osm
+17546,PMGD Parque Solar Fotovoltaico El Castaño,Solar PV,8.6,"MW, basis not stated",,2021.0,,Matrix Renewables Chile Spa,-34.296667,-71.29241,osm
+17548,PMGD PFV Idahue del Verano Solar,Solar PV,3.0,"MW, basis not stated",,2022.0,,Palpana de Verano,-34.309026,-71.116057,osm
+17550,PMGD PFV Argomedo,Solar PV,8.0,"MW, basis not stated",,2020.0,,GR Guindo,-34.3572,-71.005219,osm
+17551,PMGD PFV Cara de Gallo,Solar PV,2.7,"MW, basis not stated",,2023.0,,Parque Fotovoltaico El Loreto,-34.275997,-71.009913,osm
+17553,PMGD PFV Doñihue,Solar PV,7.5,"MW, basis not stated",,2019.0,,PV Doñihue,-34.283109,-70.955041,osm
+17554,PMGD PFV Santa Elizabeth,Solar PV,9.0,"MW, basis not stated",,2023.0,,PSF Santa Isabel SpA,-34.313149,-70.907314,osm
+17555,PMGD PFV Coltauco Almendro,Solar PV,2.9,"MW, basis not stated",,2023.0,,Acuario Solar SpA,-34.269996,-71.046401,osm
+17556,PMGD Parque Fotovoltaico Loreto Solar,Solar PV,3.0,"MW, basis not stated",,2019.0,,Fotovoltaica Acacia,-34.243174,-71.063509,osm
+17559,Planta Solar Flotante Quilamuta,Solar PV,1.099,MWdc,,2023.0,,Verfrut & Solarity,-34.069725,-71.297291,osm
+17560,PMGD PFV GR Santa Rosa,Solar PV,8.88,"MW, basis not stated",,2019.0,,GR Chaquihue SpA,-34.001366,-71.290842,osm
+17561,PMGD PFV Parque Alhué,Solar PV,6.0,"MW, basis not stated",,2021.0,,Membrillo Solar SpA,-34.002226,-71.28033,osm
+17562,PMGD PFV Faramalla,Solar PV,3.0,"MW, basis not stated",,2022.0,,Parque Fotovoltaico Faramalla SpA,-34.043619,-71.069863,osm
+17564,PMGD PFV La Estancia,Solar PV,3.0,"MW, basis not stated",,2020.0,,GR Meli SpA,-34.029166,-71.076732,osm
+17565,PMGD PFV Ahe Buenas Yerbas,Solar PV,9.0,"MW, basis not stated",,2024.0,,SETF Energías Renovables SpA,-34.027272,-71.074674,osm
+17566,PMGD PFV Pueblo Hundido,Solar PV,2.8,"MW, basis not stated",,2024.0,,Fotovoltaica Pueblo Hundido,-34.370771,-70.872919,osm
+17567,Parque Fotovoltaico Tricahue 2,Solar PV,9.0,"MW, basis not stated",,2019.0,,Tricahue Solar,-34.357655,-70.823223,osm
+17569,PMGD PFV San Isidro,Solar PV,2.73,"MW, basis not stated",,2019.0,,Fotovoltaica San Isidro,-34.280338,-70.798565,osm
+17570,PMGD PFV Las Mercedes,Solar PV,3.0,"MW, basis not stated",,2019.0,,Fotovoltaica Algarrobo,-34.279421,-70.80127,osm
+17572,PMGD PFV Encino,Solar PV,1.9,"MW, basis not stated",,2022.0,,Energía Renovable Encino,-34.28115,-70.744336,osm
+17574,PMGD PFV Aromo del Verano Solar,Solar PV,3.0,"MW, basis not stated",,2022.0,,Miscanti de Verano,-34.210221,-70.873134,osm
+17575,PMGD PFV Lo Miranda,Solar PV,6.0,"MW, basis not stated",,2019.0,,SPV P4,-34.200542,-70.879986,osm
+17576,PMGD PFV Don Simón,Solar PV,7.0,"MW, basis not stated",,2024.0,,Solar TI Treinta y Seis,-34.206231,-70.67724,osm
+17580,PMGD PFV Chancón,Solar PV,3.0,"MW, basis not stated",,2018.0,,PV Chancón,-34.090676,-70.822102,osm
+17581,Parque Fotovoltaico Los Libertadores,Solar PV,8.0,"MW, basis not stated",,2018.0,,PV Libertadores,-34.090816,-70.782819,osm
+17582,PMGD PFV Ayla Solar,Solar PV,9.0,"MW, basis not stated",,2023.0,,PFV Ayla Solar,-34.125083,-70.745999,osm
+17583,PMGD PFV PSF La Gamboína,Solar PV,5.0,"MW, basis not stated",,2023.0,,PSF La Gamboína,-34.152994,-70.688406,osm
+17584,PMGD PFV Quemados,Solar PV,7.0,"MW, basis not stated",,2023.0,,PSF Quemados,-34.139859,-70.694885,osm
+17587,PMGD PFV Meli,Solar PV,9.0,"MW, basis not stated",,2022.0,,Meli,-34.051502,-70.765229,osm
+17588,PMGD Planta Fotovoltaica NAN,Solar PV,6.7,"MW, basis not stated",,2022.0,,GR Hornopirén,-34.050003,-70.741849,osm
+17590,PMGD PFV Picunche,Solar PV,9.0,"MW, basis not stated",,2022.0,,GR Tolhuaca,-34.000648,-70.676462,osm
+17591,Parque Fotovoltaico Mostazal,Solar PV,9.0,"MW, basis not stated",,2018.0,,GR Litre,-33.983684,-70.672937,osm
+17593,Parque Fotovoltaico La Blanquina,Solar PV,9.0,"MW, basis not stated",,2019.0,,Solar La Blanquina,-34.064696,-70.649485,osm
+17594,PMGD PFV Candelaria Solar,Solar PV,2.75,"MW, basis not stated",,2020.0,,Candelaria Solar,-34.019778,-70.628692,osm
+17595,Parque Fotovoltaico Francisco,Solar PV,3.0,"MW, basis not stated",,2017.0,,GR Boldo,-33.999989,-70.631153,osm
+17596,Parque Fotovoltaico Luders,Solar PV,3.0,"MW, basis not stated",,2018.0,,GR Laurel,-33.994628,-70.63185,osm
+17597,PMGD PFV Homero Solar,Solar PV,3.0,"MW, basis not stated",,2017.0,,GR Espino,-33.964418,-70.640057,osm
+17598,PMGD Parque Fotovoltaico Luce Solar,Solar PV,2.7,"MW, basis not stated",,2019.0,,Luce Solar SpA,-33.912649,-71.587909,osm
+17599,PMGD Parque Fotovoltaico La Manga,Solar PV,2.96,"MW, basis not stated",,2017.0,,La Manga Energy SpA,-33.913151,-71.573059,osm
+17600,PMGD Parque Fotovoltaico Alto Solar,Solar PV,2.96,"MW, basis not stated",,2018.0,,Altos de la Manga Energy SpA,-33.899884,-71.602632,osm
+17601,PMGD PFV Maitenlahue,Solar PV,2.9,"MW, basis not stated",,2023.0,,Fotovoltaica Santa Rosario SpA,-33.891299,-71.591371,osm
+17602,PMGD PFV Cantera,Solar PV,2.9,"MW, basis not stated",,2022.0,,GPG Generación Distribuida SpA,-33.903711,-71.519053,osm
+17603,PMGD PFV Avilés,Solar PV,8.3,"MW, basis not stated",,2022.0,,Avilés SpA,-33.926804,-71.472643,osm
+17604,PMGD Parque Fotovoltaico Eclipse Solar,Solar PV,9.0,"MW, basis not stated",,2020.0,,Eclipse Solar SpA,-33.906255,-71.426588,osm
+17606,PMGD Parque Fotovoltaico San Pedro,Solar PV,3.0,"MW, basis not stated",,2016.0,,GR Coigüe SpA,-33.901823,-71.441308,osm
+17607,PMGD PFV Salerno Solar,Solar PV,2.8,"MW, basis not stated",,2022.0,,PMGD Salerno SpA,-33.901411,-71.431946,osm
+17608,PMGD Parque Fotovoltaico RLA Solar,Solar PV,2.7,"MW, basis not stated",,2019.0,,RLA Solar SpA,-33.900957,-71.425672,osm
+17619,PMGD PFV Litoral Sunlight,Solar PV,9.0,"MW, basis not stated",,2022.0,,Litoral Solar SpA,-33.418002,-71.602775,osm
+17620,PMGD PFV Fardela Negra,Solar PV,3.0,"MW, basis not stated",,2022.0,,Fardela Negra SpA,-33.362064,-71.607747,osm
+17621,PMGD PFV Pitra,Solar PV,3.0,"MW, basis not stated",,2020.0,,Pitra SpA,-33.36631,-71.591011,osm
+17622,PMGD PFV Los Magnolios Solar,Solar PV,2.99,"MW, basis not stated",,2021.0,,Litre SpA,-33.3918,-71.442906,osm
+17623,PMGD PFV Taranto,Solar PV,9.0,"MW, basis not stated",,2022.0,,Sonnedix Taranto SpA,-33.376154,-71.418998,osm
+17624,PMGD PFV Lingue,Solar PV,3.0,"MW, basis not stated",,2021.0,,Lingue SpA,-33.382971,-71.392616,osm
+17625,PMGD PFV Viñas del Sol,Solar PV,6.0,"MW, basis not stated",,2024.0,,Andina Solar 1 SpA,-33.307239,-71.438867,osm
+17627,PMGD PFV Piquero,Solar PV,9.0,"MW, basis not stated",,2018.0,,Piquero SpA,-33.297292,-71.446668,osm
+17628,PMGD PFV Olivillo,Solar PV,9.0,"MW, basis not stated",,2018.0,,Solar E SpA,-33.289587,-71.392106,osm
+17629,PMGD Parque Fotovoltaico Las Turcas,Solar PV,3.0,"MW, basis not stated",,2017.0,,PV Las Turcas SPA,-33.803159,-71.28059,osm
+17630,PMGD PFV Mandinga,Solar PV,9.0,"MW, basis not stated",,2022.0,,Mandinga Solar SpA,-33.801971,-71.267129,osm
+17632,PMGD PFV Parque Solar Marambio,Solar PV,2.7,"MW, basis not stated",,2021.0,,Parque Solar Colina SpA,-33.768073,-71.235221,osm
+17633,PMGD PFV Nahuen,Solar PV,9.0,"MW, basis not stated",,2021.0,,GR Pilo SpA,-33.750194,-71.187324,osm
+17634,PMGD PFV Patagua,Solar PV,9.0,"MW, basis not stated",,2024.0,,Enel Green Power Chile S.A.,-33.658564,-71.27382,osm
+17635,PMGD PFV Quillay,Solar PV,2.997,"MW, basis not stated",,2020.0,,Quillay Solar SpA,-33.640942,-71.166082,osm
+17637,PMGD PFV Doña Igna,Solar PV,2.2,"MW, basis not stated",,2023.0,,Parque Fotovoltaico Doña Igna SpA,-33.59017,-71.213636,osm
+17638,PMGD PFV Los Molinos,Solar PV,9.0,"MW, basis not stated",,2021.0,,Los Molinos SpA,-33.572059,-71.264848,osm
+17639,Parque Fotovoltaico El Pilpén,Solar PV,3.0,"MW, basis not stated",,2017.0,,PV El Pilpén SpA,-33.558812,-71.242653,osm
+17640,PMGD PFV Los Cisnes,Solar PV,6.0,"MW, basis not stated",,2023.0,,PFV Los Cisnes,-33.556728,-71.245467,osm
+17641,PMGD Parque Fotovoltaico El Queltehue,Solar PV,3.0,"MW, basis not stated",,2017.0,,PV El Queltehue,-33.560766,-71.214594,osm
+17642,PMGD PFV Lirio del Campo,Solar PV,2.779,"MW, basis not stated",,2020.0,,Lirio del Campo Solar SpA,-33.595576,-71.162887,osm
+17643,PMGD Parque Fotovoltaico Altos del Paico,Solar PV,2.05,"MW, basis not stated",,2017.0,,SunEnergreen S.A.,-33.652492,-71.053993,osm
+17644,PMGD Parque Fotovoltaico Laurel,Solar PV,7.31,"MW, basis not stated",,2019.0,,Laurel SpA,-33.67727,-71.021647,osm
+17645,PMGD PFV El Monte,Solar PV,3.0,"MW, basis not stated",,2022.0,,Callaqui de Verano SpA,-33.670582,-71.012426,osm
+17646,PMGD PFV San Antonio del Monte Sunlight,Solar PV,9.0,"MW, basis not stated",,,,San Antonio SpA,-33.668905,-70.985402,osm
+17647,PMGD PFV Patricia del Verano,Solar PV,9.0,"MW, basis not stated",,2023.0,,Pomerape SpA,-33.702652,-70.951323,osm
+17648,PMGD Parque Fotovoltaico Liebre del Verano,Solar PV,9.0,"MW, basis not stated",,2024.0,,Guallatiri SpA,-33.733219,-70.901381,osm
+17649,PMGD PFV Macao,Solar PV,9.0,"MW, basis not stated",,2024.0,,Macao Solar SpA,-33.696301,-70.886566,osm
+17650,PMGD PFV Santa Adriana,Solar PV,3.0,"MW, basis not stated",,2019.0,,Parque Fotovoltaico Santa Adriana SpA,-33.69294,-70.971411,osm
+17651,PMGD PFV Condor Pelvin,Solar PV,3.0,"MW, basis not stated",,2022.0,,Parque Fotovoltaico Peñaflor SpA,-33.621236,-70.927348,osm
+17652,PMGD PFV Malloco,Solar PV,2.5,"MW, basis not stated",,2023.0,,Planta Solar Peñaflor II SpA,-33.625294,-70.892494,osm
+17654,PMGD PFV Peñaflor Solar,Solar PV,9.0,"MW, basis not stated",,2022.0,,Peteroa Energy SpA,-33.566193,-70.907267,osm
+17655,PMGD PFV Citrino,Solar PV,2.8,"MW, basis not stated",,2019.0,,Solar Ti Once SpA,-33.562382,-70.901301,osm
+17658,PMGD PFV Violeta,Solar PV,7.3,"MW, basis not stated",,2023.0,,GR Queulat SpA,-33.545079,-70.883087,osm
+17659,PMGD PFV Parque Solar Río Peuco,Solar PV,2.75,"MW, basis not stated",,2022.0,,Nueva Esperanza Solar SpA,-33.940209,-70.701308,osm
+17660,PMGD PFV Parque Solar Cantillana,Solar PV,9.0,"MW, basis not stated",,2023.0,,Parque Solar Cantillana SpA,-33.833139,-70.824515,osm
+17661,PMGD PFV PSF Champa,Solar PV,1.75,"MW, basis not stated",,2023.0,,Energía Renovable Champa SpA,-33.830134,-70.784598,osm
+17662,PMGD PFV La Colonia,Solar PV,9.0,"MW, basis not stated",,2022.0,,Enel Green Power Chile S.A.,-33.820546,-70.782435,osm
+17663,PMGD Parque Fotovoltaico Darlin Solar,Solar PV,9.0,"MW, basis not stated",,2020.0,,PMGD Darlin SpA,-33.752838,-70.849277,osm
+17664,PMGD PFV Pepa Solar,Solar PV,9.0,"MW, basis not stated",,2020.0,,PMGD Pepa SpA,-33.754453,-70.830293,osm
+17665,PMGD PFV PSF Horizonte,Solar PV,6.0,"MW, basis not stated",,2022.0,,PSF Paine SpA,-33.841804,-70.734238,osm
+17666,Parque Fotovoltaico Fotovolt Solar 1,Solar PV,1.5,"MW, basis not stated",,2019.0,,Fotovolt Energia,-33.78093,-70.740034,osm
+17667,PMGD Planta Fotovoltaica Javiera Carrera,Solar PV,9.0,"MW, basis not stated",,2022.0,,GR Torres del Paine SpA,-33.751635,-70.72806,osm
+17668,PMGD PFV PSF El Peral,Solar PV,9.0,"MW, basis not stated",,2023.0,,PSF El Peral SpA,-33.748418,-70.694869,osm
+17669,PMGD PFV Gabardo del Verano Solar,Solar PV,3.0,"MW, basis not stated",,2022.0,,Salado Energy SpA,-33.822978,-70.605273,osm
+17670,PMGD PFV Talagante,Solar PV,2.56,"MW, basis not stated",,2024.0,,Tedlar Júpiter S.A.,-33.635974,-70.868402,osm
+17671,PMGD PFV Huingán,Solar PV,9.0,"MW, basis not stated",,2024.0,,Malloco Solar SpA,-33.58555,-70.857058,osm
+17672,PMGD Parque Fotovoltaico Guanaco del Verano,Solar PV,9.0,"MW, basis not stated",,2022.0,,Incahuasi Energy SpA,-33.561806,-70.859022,osm
+17673,PMGD Parque Fovoltaico Puente Solar,Solar PV,3.0,"MW, basis not stated",,2020.0,,PMGD Puente SpA,-33.549364,-70.839627,osm
+17677,PMGD PFV Pirque,Solar PV,2.74,"MW, basis not stated",,2019.0,,Solar TI Cuatro SpA,-33.681352,-70.621856,osm
+17679,PMGD PFV Vicente Solar,Solar PV,2.7,"MW, basis not stated",,2021.0,,Solar Ti Dos SpA,-33.67917,-70.61816,osm
+17680,PMGD PFV María Pinto,Solar PV,2.99,"MW, basis not stated",,2020.0,,PFV María Pinto SpA,-33.512013,-71.202262,osm
+17681,PMGD PFV Curacaví,Solar PV,2.7,"MW, basis not stated",,2021.0,,Parque Fotovoltaico Curacaví SpA,-33.339062,-71.14085,osm
+17682,PMGD PFV Casabermeja,Solar PV,6.87,"MW, basis not stated",,2021.0,,Casa Bermeja SpA,-33.515967,-70.96849,osm
+17684,PMGD PFV Girasoles,Solar PV,2.6,"MW, basis not stated",,2020.0,,Solar E SpA,-33.426782,-71.08236,osm
+17685,PMGD Parque Fotovoltaico Lipangue,Solar PV,3.0,"MW, basis not stated",,2019.0,,Espinos S.A.,-33.338683,-70.917091,osm
+17686,Parque Fotovoltaico Los Perales,Solar PV,3.0,"MW, basis not stated",,2020.0,,PMGD Solar Los Perales I SpA,-33.146427,-71.30106,osm
+17687,PMGD PFV Fuster del Verano,Solar PV,9.0,"MW, basis not stated",,2023.0,,Láscar Energy SpA,-33.262901,-70.920173,osm
+17688,PMGD PFV Independencia Solar,Solar PV,2.7,"MW, basis not stated",,2023.0,,La Independencia Solar SpA,-33.145989,-70.889147,osm
+17689,PMGD PFV Trebal Solar,Solar PV,3.0,"MW, basis not stated",,2020.0,,El Roble Solar SpA,-33.509724,-70.857978,osm
+17690,PMGD PFV Plomo del Verano,Solar PV,2.4,"MW, basis not stated",,,,Linzor del Verano SpA,-33.509479,-70.851106,osm
+17695,PMGD PFV La Paz,Solar PV,9.0,"MW, basis not stated",,2023.0,,Planta Solar La Paz SpA,-33.365446,-70.790492,osm
+17698,PMGD PFV Sol de Septiembre,Solar PV,8.97,"MW, basis not stated",,2020.0,,Sol de Septiembre SpA,-33.300591,-70.863706,osm
+17699,PMGD Parque Fotovoltaico Valle de la Luna 2,Solar PV,3.0,"MW, basis not stated",,2017.0,,Valle de La Luna II SpA,-33.28569,-70.845187,osm
+17700,PMGD PFV Chequen Solar,Solar PV,9.0,"MW, basis not stated",,2024.0,,Chequen Solar SpA,-33.281496,-70.824178,osm
+17701,PMGD PFV Santa Teresita,Solar PV,9.0,"MW, basis not stated",,2024.0,,Planta Solar Santa Teresita II SpA,-33.268102,-70.786165,osm
+17703,PMGD PFV Santa Inés Solar,Solar PV,2.95,"MW, basis not stated",,2020.0,,CVE Proyecto Seis SpA,-33.125479,-70.865335,osm
+17704,Clementina Solar,Solar PV,6.0,"MW, basis not stated",,2023.0,,CVE Proyecto Veintiuno SpA,-33.121262,-70.8639,osm
+17705,,Solar PV,80.0,"MW, basis not stated",,,,Enel Green Power,-33.113655,-70.832904,osm
+17707,PMGD PFV Belenos Til Til,Solar PV,9.0,"MW, basis not stated",,2024.0,,Parsosy Belenos SspA,-33.120503,-70.811546,osm
+17708,PMGD PFV El Litre Solar,Solar PV,9.0,"MW, basis not stated",,2020.0,,Cedars Solar SpA,-33.12828,-70.782263,osm
+17710,PMGD PFV Villa Moscoso,Solar PV,3.0,"MW, basis not stated",,2022.0,,CFT Villa Alemana SpA,-33.091607,-71.364899,osm
+17712,,Solar PV,9.0,"MW, basis not stated",,,,,-32.92238,-71.381189,osm
+17715,PMGD PFV Central Lliu Lliu,Solar PV,3.0,"MW, basis not stated",,2022.0,,Andina Solar 6 SpA,-32.88726,-71.396093,osm
+17716,PMGD PFV Loncura,Solar PV,9.0,"MW, basis not stated",,2024.0,,Tedlar Diemos SpA,-32.788246,-71.496758,osm
+17717,PMGD PFV SGT Catapilco,Solar PV,9.0,"MW, basis not stated",,2024.0,,San Marino Solar SpA,-32.591406,-71.36263,osm
+17722,PMGD PFV Pelumpen Solar,Solar PV,2.9,"MW, basis not stated",,2023.0,,CVE Proyecto Dieciocho SpA,-33.035172,-71.153086,osm
+17723,PMGD PFV Palto Sunlight,Solar PV,9.0,"MW, basis not stated",,2022.0,,Palto Sunlight SpA,-32.960437,-71.22943,osm
+17724,Parque Fotovoltaico Altos de Tiltil,Solar PV,3.0,"MW, basis not stated",,2019.0,,Electrica Altos del Tiltil,-33.096318,-70.889051,osm
+17725,PMGD Parque Fotovoltaico El Bosco,Solar PV,7.67,"MW, basis not stated",,2017.0,,Sociedad Boco Solar SpA,-32.852522,-71.244389,osm
+17726,PMGD PFV Cañones Sunlight,Solar PV,9.0,"MW, basis not stated",,2022.0,,Los Cañones Sunlight SpA,-32.76242,-71.178508,osm
+17727,PMGD PFV Tranque del Sol,Solar PV,9.0,"MW, basis not stated",,2023.0,,Andina Solar 13 SpA,-32.722172,-71.187359,osm
+17730,PMGD PFV Parque Valparaíso,Solar PV,6.01,"MW, basis not stated",,2022.0,,Parque Solar La Rosa SpA,-32.838223,-70.995849,osm
+17731,PMGD PFV Helios,Solar PV,3.01,"MW, basis not stated",,2022.0,,Parsosy Helios SpA,-32.843544,-70.97343,osm
+17732,PMGD Parque Solar Fotovoltaico Llay-Llay,Solar PV,9.0,"MW, basis not stated",,2021.0,,Xue Solar SpA,-32.852386,-70.958587,osm
+17733,Parque Fotovoltaico Ocoa,Solar PV,3.0,"MW, basis not stated",,2018.0,,Parque Fotovoltaico Ocoa,-32.796263,-71.058927,osm
+17734,Parque Fotovoltaico Ocoa 2,Solar PV,3.5,"MW, basis not stated",,2020.0,,Parque Fotovoltaico Ocoa II SpA,-32.794285,-71.06077,osm
+17735,Parque Fotovoltaico Tucuquere,Solar PV,3.0,"MW, basis not stated",,2019.0,,Tucuquere SpA,-32.78432,-70.970838,osm
+17736,PMGD PFV El Huaso,Solar PV,2.7,"MW, basis not stated",,2022.0,,Parque Solar Salamanca SpA,-32.764433,-70.980395,osm
+17737,PMGD Parque Fotovoltaico Rodeo,Solar PV,3.0,"MW, basis not stated",,2018.0,,PV Rodeo SpA,-32.770149,-70.962029,osm
+17738,PMGD PFV Enami Solar,Solar PV,5.375,"MW, basis not stated",,2024.0,,Enami Solar SpA,-32.764707,-70.962488,osm
+17739,PMGD Parque Fotovoltaico Pedreros Solar,Solar PV,3.0,"MW, basis not stated",,2019.0,,Isabel Solar SpA,-32.802366,-70.910523,osm
+17740,PMGD PFV Catemu,Solar PV,1.99,"MW, basis not stated",,2020.0,,Parque Solar Catemu SpA,-32.733905,-70.964531,osm
+17741,PMGD Parque Fotovoltaico Ñilhue,Solar PV,1.1,"MW, basis not stated",,2016.0,,Gestel Ingeniería Limitada,-32.710638,-70.926215,osm
+17744,PFV Manzano,Solar PV,91.74,"MW, basis not stated",,2024.0,,ENEL Green Power Chile S.A.,-33.101073,-70.789544,osm
+17745,PMGD PFV Doña Rubena,Solar PV,2.97,"MW, basis not stated",,,,Enel Green Power Chile S.A.,-33.028467,-70.881723,osm
+17746,Parque Fotovoltaico Ovejería,Solar PV,9.0,"MW, basis not stated",,2018.0,,Colbún,-33.094937,-70.768889,osm
+17748,PMGD Parque Fotovoltaico San Francisco Solar,Solar PV,3.0,"MW, basis not stated",,2017.0,,San Francisco Solar SpA,-33.040568,-70.703806,osm
+17749,PMGD PFV Colina,Solar PV,9.0,"MW, basis not stated",,2023.0,,Chacabuco Solar SpA,-33.032669,-70.713284,osm
+17750,Planta Fotovoltaico Quinta Solar,Solar PV,3.0,"MW, basis not stated",,2017.0,,Quinta Solar SpA,-33.029165,-70.711378,osm
+17751,PMGD PFV Los Tauretes,Solar PV,2.9,"MW, basis not stated",,2023.0,,CVE Proyecto Dieciocho SpA,-33.027657,-70.698691,osm
+17752,PFV Rucasol,Solar PV,9.0,"MW, basis not stated",,2025.0,,Rucasol SpA,-32.959618,-70.810174,osm
+17753,Parque Fotovoltaico Til Til,Solar PV,3.0,"MW, basis not stated",,2016.0,,Hanwha Q Cells Tiltil Uno SPA,-32.95777,-70.820062,osm
+17754,Parque Fovoltaico Solar Loma Los Colarados,Solar PV,1.07,"MW, basis not stated",,,,KDM,-32.951809,-70.799376,osm
+17755,PMGD PFV Chacabuco,Solar PV,9.0,"MW, basis not stated",,2020.0,,Inversiones Chacabuco SpA,-32.9535,-70.710102,osm
+17756,PFV Meseta de Los Andes,Solar PV,149.0,"MW, basis not stated",,2023.0,,Tercera Región Solar SpA,-32.906953,-70.537568,osm
+17757,PMGD Parque Fotovoltaico Santuario Solar,Solar PV,3.0,"MW, basis not stated",,2017.0,,Solar E SpA,-32.891897,-70.68824,osm
+17758,PMGD Parque Fotovoltaico Casuto,Solar PV,2.8,"MW, basis not stated",,2019.0,,Solar TI Diez SpA,-32.8516,-70.711767,osm
+17759,PMGD Parque Fotovoltaico Cruz Solar,Solar PV,3.0,"MW, basis not stated",,2019.0,,PMGD Cruz SpA,-32.793937,-70.865886,osm
+17760,PMGD Parque Fotovoltaico Panquehue 2,Solar PV,6.0,"MW, basis not stated",,2017.0,,GR Lingue SpA,-32.777509,-70.812738,osm
+17761,PMGD PFV Escorial del Verano,Solar PV,3.0,"MW, basis not stated",,2021.0,,Corcovado de Verano SpA,-32.740242,-70.778638,osm
+17762,PMGD Parque Fotovoltaico Marín,Solar PV,3.0,"MW, basis not stated",,2019.0,,PMGD Mauco SpA,-32.787858,-70.734669,osm
+17763,PMGD PFV Añañuca del Verano,Solar PV,3.0,"MW, basis not stated",,2023.0,,Pacana del Verano SpA,-32.751087,-70.774453,osm
+17764,PMGD PFV Konda,Solar PV,2.995,"MW, basis not stated",,2020.0,,Konda Solar SpA,-32.783224,-70.714878,osm
+17765,PMGD Parque Fotovoltaico Encon Solar,Solar PV,8.64,"MW, basis not stated",,2019.0,,Loa Solar SpA,-32.729513,-70.747689,osm
+17766,PMGD Parque Fotovoltaico Hormiga Solar,Solar PV,2.541,"MW, basis not stated",,2016.0,,Hormiga Solar SpA,-32.715936,-70.720276,osm
+17767,PMGD Parque Fotovoltaico Calle Larga,Solar PV,3.0,"MW, basis not stated",,2019.0,,PMGD Calle Larga SpA.,-32.883798,-70.61162,osm
+17768,PMGD PFV Las Tórtolas del Verano,Solar PV,3.0,"MW, basis not stated",,2022.0,,Calbuco de Verano SpA,-32.881682,-70.526784,osm
+17774,PMGD PFV Liquidambar,Solar PV,9.0,"MW, basis not stated",,2022.0,,CVE Proyecto Siete SpA,-32.824206,-70.537147,osm
+17779,PMGD Parque Fotovoltaico Catán Solar,Solar PV,3.0,"MW, basis not stated",,2018.0,,Planeta Investment SpA,-32.7286,-70.603838,osm
+17783,PMGD Parque Fotovoltaico Pullalli Solar,Solar PV,3.0,"MW, basis not stated",,2020.0,,Fotovoltaica La Ligua SpA,-32.454187,-71.276741,osm
+17784,PMGD Parque Fotovoltaico Jaururo Solar,Solar PV,2.73,"MW, basis not stated",,2019.0,,Fotovoltaica Jaururo SpA,-32.453837,-71.271277,osm
+17785,PMGD Parque Fotovoltaico La Ligua,Solar PV,3.0,"MW, basis not stated",,2019.0,,Illalolén S.A.,-32.429519,-71.231495,osm
+17786,PMGD Parque Fotovoltaico Cabilsol,Solar PV,3.0,"MW, basis not stated",,2017.0,,GR Guayacan SpA,-32.467395,-71.103101,osm
+17787,PMGD PFV Los Jotes,Solar PV,3.0,"MW, basis not stated",,2023.0,,PFV Los Jotes SpA,-32.460664,-71.095684,osm
+17788,PMGD PFV Cabildo Sunlight,Solar PV,9.0,"MW, basis not stated",,2022.0,,Cabildo Sunlight SpA,-32.452329,-71.099922,osm
+17789,PMGD Fotovoltaica Ariztía,Solar PV,2.9,"MW, basis not stated",,2019.0,,Fotovoltaica Ariztía SpA,-32.318714,-71.273041,osm
+17790,Parque Fotovoltaico Santa Julia,Solar PV,3.0,"MW, basis not stated",,2016.0,,SPV P4,-32.302136,-71.103632,osm
+17791,PMGD Parque Fotovoltaico El Quemado,Solar PV,3.0,"MW, basis not stated",,2018.0,,Reden Cabildo Solar SpA,-32.436409,-71.017922,osm
+17792,PMGD Parque Fotovoltaico Los Paltos,Solar PV,2.7,"MW, basis not stated",,2020.0,,Parque Solar Los Paltos SpA,-32.398535,-71.031161,osm
+17793,PMGD Parque Fotovoltaico Santa Laura,Solar PV,3.0,"MW, basis not stated",,2018.0,,Parque Solar Santa Laura SpA,-32.399798,-71.032135,osm
+17794,PMGD Parque Fotovoltaico Alicahue,Solar PV,3.0,"MW, basis not stated",,2019.0,,Parque Fotovoltaico Alicahue Solar SpA,-32.417157,-70.898909,osm
+17796,Parque Fotovoltaico Montt Solar,Solar PV,3.0,"MW, basis not stated",,,,Canencia Energia,-32.324287,-71.06904,osm
+17797,PMGD PFV SLK CB Nueve,Solar PV,3.0,"MW, basis not stated",,2022.0,,SLK CB Nueve SpA,-32.662023,-70.68722,osm
+17798,PMGD PFV Rinconada Norte,Solar PV,2.97,"MW, basis not stated",,2021.0,,FV Rinconada SpA,-32.658192,-70.689672,osm
+17799,PMGD PFV Jahuel,Solar PV,5.6,"MW, basis not stated",,2020.0,,Chester Solar I SpA,-32.682601,-70.61983,osm
+17800,PMGD PFV Maimalican,Solar PV,9.0,"MW, basis not stated",,2023.0,,PS Maimalican SpA,-32.142797,-71.351871,osm
+17801,PFV Caracas II,Solar PV,9.0,"MW, basis not stated",,2023.0,,Generadora Sol Soliv SpA,-31.877517,-71.4311,osm
+17802,PMGD PFV Florencia Solar,Solar PV,9.0,"MW, basis not stated",,2022.0,,Generadora Sol Soliv SpA,-31.880113,-71.438113,osm
+17804,Parque Fotovoltáico Norte Chico,Solar PV,1.95,"MW, basis not stated",,2019.0,,Acotango de Verano,-32.099019,-71.165257,osm
+17806,PMGD PV Esfena,Solar PV,6.0,"MW, basis not stated",,2021.0,,CVE,-32.236486,-70.810291,osm
+17807,PMGD PFV Canelillo,Solar PV,3.0,"MW, basis not stated",,2020.0,,Agrosolar V SpA,-31.702575,-71.267764,osm
+17808,Parque Fotovoltaico Cuz Cuz,Solar PV,3.0,"MW, basis not stated",,2017.0,,Parque Solar Cuz Cuz SpA,-31.663233,-71.215333,osm
+17809,PMGD Parque Fotovoltaico Bellavista,Solar PV,3.0,"MW, basis not stated",,2016.0,,Parque Solar Bellavista SpA,-31.665528,-71.221781,osm
+17810,PMGD Parque Fotovoltaico Canesa Solar,Solar PV,3.0,"MW, basis not stated",,2019.0,,Ángela Solar SpA,-31.7204,-71.129155,osm
+17811,PMGD Parque Fotovoltaico Chalinga Solar,Solar PV,3.0,"MW, basis not stated",,2019.0,,Joaquín Solar SpA,-31.761006,-70.972701,osm
+17812,PMGD Parque Fotovoltaico Chuchiñi,Solar PV,2.88,"MW, basis not stated",,2016.0,,SPV P4 SpA,-31.74685,-71.077808,osm
+17813,PMGD PFV Siete Colores,Solar PV,9.0,"MW, basis not stated",,2023.0,,Siete Colores SpA,-31.627386,-71.181514,osm
+17814,PMGD Parque Fotovoltaico Cocinillas,Solar PV,2.784,"MW, basis not stated",,2020.0,,AgroSolar IV SpA,-31.630605,-71.133292,osm
+17815,PMGD Parque Fotovoltaico Illapel 5x,Solar PV,3.0,"MW, basis not stated",,2019.0,,Parsosy Illapel 5 S.A.,-31.612867,-71.142838,osm
+17817,PMGD PFV Los Nogales,Solar PV,2.0,"MW, basis not stated",,2023.0,,GPG Generación Distribuida SpA,-30.741424,-71.343869,osm
+17818,PMGD PFV Santa Clara,Solar PV,2.75,"MW, basis not stated",,2019.0,,Impulso Solar las Lloysas SpA,-30.608727,-71.416132,osm
+17819,PMGD PFV Pretty Field,Solar PV,2.78,"MW, basis not stated",,2021.0,,Campo Lindo SpA,-30.696515,-71.307209,osm
+17820,PMGD PFV Amparo del Sol,Solar PV,3.0,"MW, basis not stated",,2018.0,,Parque Solar Amparo del Sol SpA,-30.612363,-71.328763,osm
+17821,PMGD PFV El Salitral,Solar PV,3.0,"MW, basis not stated",,2020.0,,PSF El Salitral S.A.,-31.202399,-71.029323,osm
+17824,PFV Emilia Solar,Solar PV,3.77,"MW, basis not stated",,2024.0,,Fontus Prime Solar SpA,-31.141758,-71.086059,osm
+17825,PMGD PFV Don Enrique,Solar PV,9.0,"MW, basis not stated",,2022.0,,Don Enrique SpA,-30.809004,-71.288509,osm
+17826,PMGD PFV Huaquelon,Solar PV,9.0,"MW, basis not stated",,2022.0,,Nueva Gales SpA,-30.82809,-71.240634,osm
+17827,PMGD PFV El Divisadero,Solar PV,3.0,"MW, basis not stated",,2016.0,,Divisadero S.A.,-30.845782,-71.128305,osm
+17829,PMGD PFV Las Mollacas,Solar PV,2.928,"MW, basis not stated",,2016.0,,Las Mollacas SpA,-30.676219,-71.225411,osm
+17830,PMGD PFV La Chimba Bis,Solar PV,2.8,"MW, basis not stated",,2020.0,,La Chimba Bis SpA,-30.652754,-71.234919,osm
+17831,PMGD PFV Pastrán,Solar PV,9.0,"MW, basis not stated",,2022.0,,Pastrán SPA,-30.638528,-71.143238,osm
+17832,PMGD PFV Santa Lucía Solar,Solar PV,9.0,"MW, basis not stated",,2023.0,,Santa Luisa Energy SpA,-30.633552,-71.145423,osm
+17833,PMGD PFV Anakena,Solar PV,9.0,"MW, basis not stated",,2022.0,,Anakena SPA,-30.622112,-71.147523,osm
+17853,PMGD PFV Granate,Solar PV,9.0,"MW, basis not stated",,2022.0,,Granate SpA,-30.589398,-71.262604,osm
+17854,PMGD PFV Talhuén,Solar PV,3.0,"MW, basis not stated",,2018.0,,Reden Talhuen Solar SpA,-30.560472,-71.252322,osm
+17855,PMGD Parque Fotovoltaico Ovalle Norte,Solar PV,9.0,"MW, basis not stated",,2021.0,,Parque Solar Ovalle Norte SpA,-30.569364,-71.239335,osm
+17856,PMGD PFV Alturas de Ovalle,Solar PV,3.0,"MW, basis not stated",,2016.0,,GR Huingan SpA,-30.551944,-71.243792,osm
+17857,PMGD PFV Alturas de Ovalle,Solar PV,3.0,"MW, basis not stated",,2016.0,,GR Huingan SpA,-30.55462,-71.238961,osm
+17858,PMGD PFV Orquídea Solar,Solar PV,3.0,"MW, basis not stated",,2023.0,,CVE Proyecto Quince SpA,-30.546593,-71.215399,osm
+17859,Parque Fotovoltaico Sunhunter,Solar PV,9.0,"MW, basis not stated",,2022.0,,SunHunter SpA,-30.542062,-71.218292,osm
+17860,PMGD PFV Samo Bajo,Solar PV,2.78,"MW, basis not stated",,2023.0,,Samo Bajo SpA,-30.553109,-71.148019,osm
+17861,Parque Solar Recoleta,Solar PV,9.0,"MW, basis not stated",,2022.0,,Diego Almagro Solar 3 S.A,-30.512778,-71.133269,osm
+17862,Parque Solar Recoleta,Solar PV,9.0,"MW, basis not stated",,2022.0,,Diego Almagro Solar 3 S.A,-30.509494,-71.130069,osm
+17863,Parque Fotovoltaico La Chapeana,Solar PV,2.928,"MW, basis not stated",,2016.0,,La Chapeana SpA,-30.516425,-71.11221,osm
+17864,Parque Fotovoltaico Lagunillas,Solar PV,3.0,"MW, basis not stated",,2016.0,,GR Pacific Pan de Azúcar SpA,-30.507105,-71.111706,osm
+17865,Planta Solar Fotovoltaica Doña Antonia,Solar PV,85.6,"MW, basis not stated",,,,Metka,-30.472035,-71.17855,osm
+17866,Planta Solar Fotovoltaica Doña Antonia,Solar PV,85.6,"MW, basis not stated",,,,Metka,-30.476012,-71.176961,osm
+17868,PMGD PFV Soy Solar,Solar PV,3.0,"MW, basis not stated",,2023.0,,GPG Generación Distribuida SpA,-30.219118,-71.287409,osm
+17871,PFV Lucas Solar,Solar PV,9.0,"MW, basis not stated",,2024.0,,Don Arturo SpA.,-30.147893,-71.225708,osm
+17872,PFV Chercan Solar,Solar PV,9.0,"MW, basis not stated",,2023.0,,Enlasa Generación Chile S.A.,-30.139213,-71.233642,osm
+17873,PMGD PFV Axel Solar,Solar PV,2.7,"MW, basis not stated",,2024.0,,Quebrada del Sol SpA,-30.148005,-71.218306,osm
+17875,PMGD PFV Olivia,Solar PV,3.0,"MW, basis not stated",,2023.0,,GPG Generación Distribuida SPA,-30.052795,-70.712733,osm
+17876,PMGD PFV Sofia,Solar PV,3.0,"MW, basis not stated",,2024.0,,GPG Generación Distribuida SpA,-30.054074,-70.716605,osm
+17877,PMGD PFV Luna del Norte,Solar PV,2.96,"MW, basis not stated",,2015.0,,Parque Solar Luna del Norte SPA.,-30.040078,-70.68019,osm
+17878,PMGD PFV Sol del Norte,Solar PV,2.96,"MW, basis not stated",,2015.0,,Parque Solar Sol del Norte SPA.,-30.04044,-70.683799,osm
+17879,PMGD PFV Olivier,Solar PV,2.4,"MW, basis not stated",,2023.0,,GPG Generación Distribuida SPA,-30.035155,-70.688624,osm
+17880,PMGD PFV Santa Francisca,Solar PV,6.0,"MW, basis not stated",,2023.0,,CVE Proyecto Diecisiete SpA,-30.017791,-70.613792,osm
+17906,PMGD PFV Piquero,Solar PV,9.0,"MW, basis not stated",,2018.0,,Piquero SpA,-33.297292,-71.446668,osm
+17907,PMGD PFV Nazarino del Verano Solar,Solar PV,3.0,"MW, basis not stated",,2021.0,,Socompa de Verano SpA,-33.714236,-71.06161,osm
+17908,PMGD PFV Chicauma del Verano,Solar PV,9.0,"MW, basis not stated",,2024.0,,Puntiagudo Energy SpA,-33.266866,-70.922844,osm
+17910,PFV Don Humberto,Solar PV,80.0,"MW, basis not stated",,2024.0,,Enel Green Power Chile S.A.,-33.11586,-70.817823,osm
+17911,PMGD PFV Solarpark Villa Alemana,Solar PV,2.7,"MW, basis not stated",,2021.0,,Anumar Energía del Sol 1 SpA,-33.047586,-71.294794,osm
+17912,PMGD PFV RDCL San Alfonso Solar,Solar PV,7.5,"MW, basis not stated",,2022.0,,San Alfonso Solar SpA,-33.034779,-71.271947,osm
+17913,PMGD PFV Yahutela,Solar PV,6.0,"MW, basis not stated",,2023.0,,Catemu Solar SpA,-32.786859,-70.971981,osm
+17914,PMGD PFV Rexner,Solar PV,3.0,"MW, basis not stated",,2021.0,,Energía First SpA,-32.888756,-70.518877,osm
+17915,PMGD PFV Guadalupe,Solar PV,5.6,"MW, basis not stated",,2021.0,,Guadalupe Solar SpA,-32.850119,-70.53123,osm
+17916,PMGD PFV Filomena Solar,Solar PV,3.0,"MW, basis not stated",,2020.0,,Cedars Solar SpA,-32.708142,-70.615104,osm
+17918,PMGD PFV Las Majadas,Solar PV,9.0,"MW, basis not stated",,2021.0,,Don Pedro SpA,-30.670199,-70.937712,osm
+17920,PMGD PFV Quebrada de Talca,Solar PV,1.0,"MW, basis not stated",,2024.0,,Quebrada de Talca Solar SpA,-30.027125,-71.031594,osm
+18641,PMGD PFV El Rayador,Solar PV,9.0,"MW, basis not stated",,2023.0,,PFV El Rayador SpA,-29.856377,-71.226349,osm
+18642,PMGD PFV El Gaviotin,Solar PV,9.0,"MW, basis not stated",,2023.0,,PFV El Gaviotin SpA,-29.843336,-71.232094,osm
+18643,PMGD PFV Las Taguas,Solar PV,9.0,"MW, basis not stated",,2023.0,,PFV Las Taguas SpA,-29.834755,-71.235699,osm
+18644,PMGD Parque Fotovoltaico Las Rojas,Solar PV,3.0,"MW, basis not stated",,2019.0,,Marquesa Solar SpA,-29.84308,-71.108318,osm
+18645,PMGD PFV Gabriela,Solar PV,9.0,"MW, basis not stated",,2022.0,,Bronte SpA,-29.982171,-70.694891,osm
+18646,PMGD PFV Punta Baja Solar,Solar PV,2.0,"MW, basis not stated",,2019.0,,Parque Solar,-29.358021,-71.047316,osm
+18647,PFV La Huella,Solar PV,84.0,"MW, basis not stated",,2021.0,,AustrianSolar Chile Seis SpA,-29.144237,-70.897398,osm
+18648,Planta Fotovoltaica North West,Solar PV,9.0,"MW, basis not stated",,2023.0,,Generadora North West SpA,-29.123932,-70.917416,osm
+18651,PFV La Silla,Solar PV,1.53,"MW, basis not stated",,2016.0,Parque Eólico Renaico,Enel Green Power Chile S.A.,-29.211579,-70.743846,osm
+18652,PMGD PFV Astillas,Solar PV,9.0,"MW, basis not stated",,2022.0,,GR Carza SpA,-28.559223,-70.888671,osm
+18653,Parque Fotovoltaico Tamarama,Solar PV,9.0,"MW, basis not stated",,2023.0,,Tamarama SpA,-28.603997,-70.790907,osm
+18654,PMGD PFV Marañón,Solar PV,9.0,"MW, basis not stated",,2023.0,,PSF Santa Isabel SpA,-28.583237,-70.711988,osm
+18655,Parque Solar Fotovoltaico Tamarico,Solar PV,144.7,"MW, basis not stated",,,,Tamarico Solar Dos SpA,-28.435376,-70.775779,osm
+18656,PFV Castilla,Solar PV,2.7,"MW, basis not stated",,2022.0,,Santa Ester Solar SpA,-27.897522,-70.545052,osm
+18658,PFV Río Escondido,Solar PV,157.96,"MW, basis not stated",,2021.0,,AR Escondido SpA,-27.87896,-70.195917,osm
+18659,PMGD PFV Cachiyuyo Solar II,Solar PV,9.0,"MW, basis not stated",,2019.0,,Nuovosol SpA,-27.838013,-70.214742,osm
+18661,PMGD PFV Malaquita Solar II,Solar PV,9.0,"MW, basis not stated",,2019.0,,Apolo del Norte SpA,-27.839584,-70.18179,osm
+18667,Planta Fotovoltaica Tierra,Solar PV,3.9,"MW, basis not stated",,2022.0,,GR Alerce Andino SpA,-27.529419,-70.265964,osm
+18668,Parque Solar Planta San José,Solar PV,3.0,"MW, basis not stated",,2022.0,,Sociedad Punta del Cobre S.A.,-27.481408,-70.287182,osm
+18669,PMGD PFV Parque Solar Jotabeche,Solar PV,3.61,"MW, basis not stated",,2022.0,,Parque Solar Jotabeche SpA,-27.598989,-70.252031,osm
+18670,PMGD PFV Parque La Travesía,Solar PV,1.4,"MW, basis not stated",,2022.0,,Parque Solar Tabolango SpA,-27.445533,-70.36021,osm
+18671,PMGD PFV Valle Solar Oeste 2,Solar PV,9.0,"MW, basis not stated",,2019.0,,Solar Brothers,-27.353468,-70.39797,osm
+18672,PMGD PFV Valle Solar Este 2,Solar PV,9.0,"MW, basis not stated",,2019.0,,Sinergia Solar SpA,-27.353912,-70.389167,osm
+18673,PMGD PFV Corso,Solar PV,9.0,"MW, basis not stated",,2023.0,,Corso Solar SpA,-27.30062,-70.382624,osm
+18674,Parque Fotovoltaico Toledo,Solar PV,12.5,"MW, basis not stated",,,,Toledo Solar SpA,-27.284187,-70.404226,osm
+18678,PMGD PFV Ce Caldera,Solar PV,7.8,"MW, basis not stated",,2024.0,,Caldera Solar SpA,-27.090553,-70.736686,osm
+18682,PMGD PFV Covadonga,Solar PV,9.0,"MW, basis not stated",,2020.0,,Chungungo Solar SpA,-26.433547,-70.307608,osm
+18683,Parque Fotovoltaico Guanchoi,Solar PV,184.8,"MW, basis not stated",,2023.0,,Enel,-26.699023,-69.939157,osm
+18684,Parque Fotovoltaico Guanchoi,Solar PV,184.0,"MW, basis not stated",,2023.0,,Enel,-26.653616,-69.959743,osm
+18685,PFV Diego de Almagro Sur,Solar PV,208.0,"MW, basis not stated",,2022.0,,Colbún,-26.585759,-69.97201,osm
+18687,PMGD PFV Diego de Almagro Solar,Solar PV,8.0,"MW, basis not stated",,2018.0,Diego de Almagro Solar S.A.,Diego de Almagro Solar SpA,-26.370876,-70.066782,osm
+18688,PFV Almeyda,Solar PV,56.0,"MW, basis not stated",,2020.0,,Almeyda SpA,-26.19116,-70.097765,osm
+18689,PFV Sol de Los Andes,Solar PV,81.34,"MW, basis not stated",,2022.0,,AustrianSolar Chile Uno SpA,-26.314632,-69.929887,osm
+18691,PFV Malgarida,Solar PV,200.0,"MW, basis not stated",,2021.0,,Acciona Energía Chile Holdings S.A.,-26.27833,-69.955292,osm
+18692,PFV Pilar Los Amarillos,Solar PV,3.0,"MW, basis not stated",,2021.0,,RTS Energía S.A.,-26.316251,-69.748262,osm
+18700,Plantas Fotovoltaicas Armazones y Paranal,Solar PV,10.0,"MW, basis not stated",,,,SAGESA S.A,-24.63767,-70.294935,osm
+18702,PFV Andes Solar II B,Solar PV,139.18,"MW, basis not stated",,2023.0,,AES Andes,-24.000723,-68.575145,osm
+18703,PFV Andes Solar IV,Solar PV,263.0,"MW, basis not stated",,,,Andes Solar SpA,-24.021944,-68.57346,osm
+18704,Proyecto Fotovoltaico Sol de Lila,Solar PV,163.0,"MW, basis not stated",,2021.0,,Enel Green Power,-24.033277,-68.574979,osm
+18705,PFV De Los Andes,Solar PV,9.0,"MW, basis not stated",,2021.0,,Fotovoltaica de Los Andes SpA,-24.023428,-68.597865,osm
+18706,PFV Del Desierto,Solar PV,9.0,"MW, basis not stated",,2021.0,,Fotovoltaica del Desierto SpA,-24.018267,-68.598165,osm
+18707,PFV Sol del Norte,Solar PV,8.6,"MW, basis not stated",,2021.0,,Fotovoltaica Sol del Norte SpA,-24.017816,-68.594557,osm
+18722,PMGD PFV Ckilir,Solar PV,9.0,"MW, basis not stated",,2022.0,,CE Uribe de Antofagasta Solar SpA,-23.607888,-70.275142,osm
+18723,PMGD PFV Lockma,Solar PV,9.0,"MW, basis not stated",,2023.0,,CE Centinela Solar SpA,-23.601296,-70.25849,osm
+18726,PFV Pampa Tigre,Solar PV,102.0,"MW, basis not stated",,2022.0,,AR Pampa SpA,-23.853986,-69.801797,osm
+18727,Parque Fotovoltaico Capricornio,Solar PV,89.0,"MW, basis not stated",,2022.0,,Engie Energía Chile S.A.,-23.418553,-70.178927,osm
+18728,PMGD PFV Parque Farol Solar,Solar PV,3.55,"MW, basis not stated",,2024.0,,Farol Solar SpA,-23.174201,-70.411876,osm
+18729,PMGD PFV Tallado,Solar PV,9.0,"MW, basis not stated",,2023.0,,Angamos Solar SpA,-23.141733,-70.424864,osm
+18730,PMGD PFV Mitchi,Solar PV,9.0,"MW, basis not stated",,2022.0,,Gr Ruil SpA,-23.44028,-70.005558,osm
+18731,Complejo Solar Cerro Dominador,Solar PV,210.0,"MW, basis not stated",,,,Atacama Generación Chile,-22.776554,-69.479191,osm
+18732,Planta Solar CEME1,Solar PV,480.0,MWdc,,2024.0,,Generadora Metropolitana,-22.364097,-69.593449,osm
+18733,PFV Valle del Sol,Solar PV,149.55,"MW, basis not stated",,2023.0,,Enel Green Power Chile Ltda.,-22.333635,-69.578562,osm
+18736,PFV Taira,Solar PV,200.23,"MW, basis not stated",,2024.0,,Siemens Energy SpA,-22.259087,-69.535452,osm
+18737,PFV Coya,Solar PV,181.0,"MW, basis not stated",,2023.0,,Engie Energía Chile S.A.,-22.26112,-69.4761,osm
+18739,PMGD PFV Victoria,Solar PV,9.0,"MW, basis not stated",,2020.0,,Victoria Solar SPA,-22.479056,-68.975267,osm
+18740,PMGD PFV Paine,Solar PV,9.0,"MW, basis not stated",,2021.0,,Paine Energy SpA,-22.480862,-68.972438,osm
+18741,PMGD PFV Chañar del Verano,Solar PV,3.0,"MW, basis not stated",,2024.0,,Isluga de Verano SpA,-22.482746,-68.980226,osm
+18742,Calama 1,Solar PV,1.0,"MW, basis not stated",,2015.0,,Tratacal S.A.,-22.456866,-68.959651,osm
+18743,PMGD PFV Quetena,Solar PV,9.0,"MW, basis not stated",,2021.0,,Parque Solar Quetena S.A.,-22.455545,-68.961604,osm
+18745,PFV Puerto Seco Solar,Solar PV,9.0,"MW, basis not stated",,2017.0,Puerto Seco Solar,Calama Solar 2 SpA,-22.451214,-68.869353,osm
+18748,Planta Fotovoltaica CESPA,Solar PV,2.0,"MW, basis not stated",,,,Cespa,-22.976258,-68.161665,osm
+18752,Parque Fotovoltaico Tamaya Solar,Solar PV,122.0,"MW, basis not stated",,2022.0,,Engie,-22.172832,-70.090556,osm
+18753,PFV Sol del Desierto,Solar PV,225.51,"MW, basis not stated",,2022.0,,Parque Solar Fotovoltaico Sol del Desierto SpA,-22.177628,-69.566371,osm
+18754,PFV Elena,Solar PV,66.44,"MW, basis not stated",,2023.0,,Solar Elena SpA,-22.162146,-69.490621,osm
+18758,PFV Nuevo Quillagua,Solar PV,95.0,"MW, basis not stated",,2021.0,,Parque Fotovoltaico Nueva Quillagua SpA,-21.655559,-69.48468,osm
+18759,PMGD Parque Fotovoltaico Bellavista 1,Solar PV,9.0,"MW, basis not stated",,2019.0,,Tamarugal Solar 1 SpA,-20.797833,-69.692405,osm
+18760,Parque Fotovoltaico Huatacondo,Solar PV,103.169,"MW, basis not stated",,2018.0,,Austrian Solar Chile Cuatro,-21.134524,-69.465587,osm
+18761,Parque Fotovoltaico Granja Solar,Solar PV,105.0,"MW, basis not stated",,2020.0,,María Elena Solar S.A.,-20.808946,-69.484513,osm
+18767,Parque Fotovoltaico Andrómeda,Solar PV,9.0,"MW, basis not stated",,,,Andrómeda Solar SpA.,-20.168376,-70.053673,osm
+18769,PMGD PFV Tamarugo,Solar PV,3.0,"MW, basis not stated",,2021.0,,Baobab Energías Renovables SpA,-20.368005,-69.643217,osm
+18775,PMGD PFV Los Puquios,Solar PV,3.0,"MW, basis not stated",,2015.0,,Parque Solar Los Puquios SpA,-20.437209,-69.545568,osm
+18776,PFV La Huayca II,Solar PV,25.05,"MW, basis not stated",,2018.0,,SPS La Huayca S.A.,-20.452995,-69.538054,osm
+18777,Parque Fotovoltaico Atacama Solar II,Solar PV,150.0,"MW, basis not stated",,2021.0,,Atacama Solar S.A.,-20.507554,-69.457451,osm
+18779,Parque Fotovoltaico Celda Solar,Solar PV,228.0,"MW, basis not stated",,2026.0,,Colbún,-18.882163,-70.161332,osm
+18781,Parque Solar Fotovoltaico San Marcos,Solar PV,9.0,"MW, basis not stated",,,,Solarpack Chile Ltda,-18.479007,-70.255431,osm
+18782,Parque Fotovoltaico Willka,Solar PV,98.0,"MW, basis not stated",,2023.0,,Metka-EGN,-18.498251,-70.098237,osm
+18783,Central Solar El Águila I,Solar PV,2.045,"MW, basis not stated",,2013.0,,Engie,-18.445193,-69.886353,osm
+18785,PMGD PFV Arica,Solar PV,3.85,"MW, basis not stated",,2023.0,,Chapiquiña Solar SpA,-18.351009,-70.25356,osm
+18786,PMGD PFV Lluta Solar,Solar PV,2.7,"MW, basis not stated",,,,El Peral SpA,-18.409415,-70.245469,osm
+18848,PMGD PFV Llanos de Potroso,Solar PV,9.0,"MW, basis not stated",,2020.0,,Llanos de Potroso SpA,-29.754682,-70.861076,osm
+18850,PFV Valle Escondido,Solar PV,106.23,"MW, basis not stated",,2022.0,,AR Valle Escondido SpA,-27.810192,-70.274829,osm
+18852,PFV Campos del Sol,Solar PV,381.0,"MW, basis not stated",,2023.0,,Enel Green Power Chile S.A.,-27.068432,-69.909642,osm
+18855,PFV Domeyko,Solar PV,202.0,"MW, basis not stated",,2022.0,,Arcadia Generación Solar SpA,-24.060587,-69.577477,osm
+18857,Planta Fotovoltaica Las Salinas,Solar PV,205.0,MWdc,,,,Enel Green Power,-22.850124,-68.943746,osm
+18858,PFV La Cruz Solar,Solar PV,52.0,"MW, basis not stated",,2022.0,,Fotovoltaica Norte Grande 1 SpA,-22.257241,-69.611601,osm
+132625,ABANICO,Hydro,136.0,"MW, basis not stated",,,ENDESA,,-37.3646,-71.4894,gppd
+132626,AGUAS BLANCAS,Oil,2.0,"MW, basis not stated",,,INGENOVA,,-24.1355,-69.8649,gppd
+132627,ALFALFAL,Hydro,178.0,"MW, basis not stated",,,AES GENER S.A.,,-33.5012,-70.1927,gppd
+132628,ALLIPEN,Hydro,3.0,"MW, basis not stated",,,HIDROELECTRICA ALLIPEN S.A.,,-38.9987,-72.223,gppd
+132629,ALTO BAGUALES,Wind,1.98,"MW, basis not stated",,,EMPRESA ELECTRICA DE AYSEN S.A.,,-45.526,-72.1046,gppd
+132630,ANGOL (LOS SAUCES),Oil,1.5,"MW, basis not stated",,,SAGESA,,-37.9658,-72.8269,gppd
+132631,ANGOSTURA,Hydro,324.0,"MW, basis not stated",,,COLBUN S.A.,,-37.7103,-71.8169,gppd
+132632,ANTILHUE,Oil,101.3,"MW, basis not stated",,,COLBUN S.A.,,-39.8009,-73.1852,gppd
+132633,ANTUCO,Hydro,320.0,"MW, basis not stated",,,ENDESA,,-37.3103,-71.6264,gppd
+132634,ATACAMA (CC1-CC2),Gas,767.8,"MW, basis not stated",,,GASATACAMA,,-23.0898,-70.4168,gppd
+132635,AUXILIAR DEL MAIPO (CAEMSA),Hydro,5.0,"MW, basis not stated",,,CARBOMET ENERGIA S.A.,,-33.6427,-70.6331,gppd
+132636,Arauco,"Other (biomass, waste, geothermal, ...)",24.0,"MW, basis not stated",,,ARAUCO BIOENERGIA S.A.,,-37.2092,-73.2222,gppd
+132637,BIO CRUZ,Gas,2.8,"MW, basis not stated",,,BIO CRUZ GENERACION,,-32.8489,-71.2267,gppd
+132638,BIOMAR,Oil,2.4,"MW, basis not stated",,,SAGESA,,-41.782,-73.4319,gppd
+132639,BLANCO,Hydro,53.0,"MW, basis not stated",,,COLBUN S.A.,,-32.917,-70.3289,gppd
+132640,BOCAMINA (I-II),Coal,478.0,"MW, basis not stated",,,ENDESA,,-37.0215,-73.1673,gppd
+132641,BOQUIAMARGO,Hydro,1.0,"MW, basis not stated",,,ELECTRICA SAN MIGUEL,,-37.8676,-71.6138,gppd
+132642,CALLAO,Hydro,3.0,"MW, basis not stated",,,HIDROCALLAO S.A.,,-40.8878,-72.3382,gppd
+132643,CALLE CALLE,Oil,13.0,"MW, basis not stated",,,SAGESA,,-39.7999,-73.1891,gppd
+132644,CAMPICHE,Coal,248.989,"MW, basis not stated",,,EMPRESA ELECTRICA CAMPICHE S.A.,,-32.7483,-71.4833,gppd
+132645,CANDELARIA,Gas,253.9,"MW, basis not stated",,,COLBUN S.A.,,-34.0339,-70.6138,gppd
+132646,CANELA,Wind,18.15,"MW, basis not stated",,,ENDESAECO S.A.,,-31.2883,-71.6023,gppd
+132648,CANETE,Oil,4.0,"MW, basis not stated",,,SAGESA,,-37.7308,-73.3828,gppd
+132649,CANUTILLAR,Hydro,172.0,"MW, basis not stated",,,COLBUN S.A.,,-41.5281,-72.3417,gppd
+132650,CAPULLO,Hydro,12.0,"MW, basis not stated",,,EMPRESA ELECTRICA CAPULLO S.A.,,-40.8192,-72.3999,gppd
+132651,CARDONES,Oil,152.275,"MW, basis not stated",,,IC POWER,,-27.4876,-70.3864,gppd
+132652,CARENA,Hydro,10.0,"MW, basis not stated",,,EMPRESA ELECTRICA INDUSTRIAL S.A.,,-33.5286,-70.9528,gppd
+132653,CASABLANCA,Oil,2.5,"MW, basis not stated",,,TECNORED,,-33.3263,-71.3923,gppd
+132654,CBB-CENTRO,Oil,13.532,"MW, basis not stated",,,EQUIPOS GENERACION S.A.,,-34.8666,-71.1432,gppd
+132655,CENIZAS,Oil,13.9,"MW, basis not stated",,,ELECTRICA CENIZAS S.A.,,-27.4809,-70.3897,gppd
+132656,CHACABUQUITO,Hydro,26.0,"MW, basis not stated",,,COLBUN S.A.,,-32.8535,-70.5061,gppd
+132657,CHACAYES,Hydro,112.0,"MW, basis not stated",,,PACIFICHYDRO,,-34.2756,-70.4523,gppd
+132658,CHAPIQUINA,Hydro,10.0,"MW, basis not stated",,,E-CL S.A.,,-18.3695,-69.5469,gppd
+132659,CHIBURGO,Hydro,19.0,"MW, basis not stated",,,COLBUN S.A.,,-35.6615,-71.3551,gppd
+132660,CHILOE,Oil,9.0,"MW, basis not stated",,,ELEKTRAGEN,,-43.0914,-73.6155,gppd
+132661,CHUFKEN (TRAIGUEN),Oil,1.6,"MW, basis not stated",,,SAGESA,,-38.2624,-72.6165,gppd
+132662,CHUYACA,Oil,11.3,"MW, basis not stated",,,SAGESA,,-40.5786,-73.0884,gppd
+132663,CIPRESES,Hydro,106.0,"MW, basis not stated",,,ENDESA,,-35.7872,-70.8084,gppd
+132664,CMPC Pacífico,"Other (biomass, waste, geothermal, ...)",33.0,"MW, basis not stated",,,CMPC CELULOSA S.A.,,-37.7917,-72.4842,gppd
+132665,CMPC Santa Fe,"Other (biomass, waste, geothermal, ...)",5.0,"MW, basis not stated",,,CMPC CELULOSA S.A.,,-37.5151,-72.6565,gppd
+132666,CMPC_Laja,"Other (biomass, waste, geothermal, ...)",25.0,"MW, basis not stated",,,CMPC CELULOSA S.A.,,-37.2895,-72.7114,gppd
+132667,COLBUN,Hydro,474.0,"MW, basis not stated",,,COLBUN S.A.,,-35.6853,-71.3699,gppd
+132668,COLIHUES,Oil,21.2,"MW, basis not stated",,,MVC GENERACION,,-34.2425,-70.6744,gppd
+132669,COLLIL,Hydro,7.0,"MW, basis not stated",,,ENERGIA COLLIL S.A.,,-42.5976,-73.958,gppd
+132670,COLMITO,Oil,57.71,"MW, basis not stated",,,TERMOELECTRICA COLMITO,,-32.9304,-71.474,gppd
+132671,CONCON,Oil,2.3,"MW, basis not stated",,,TECNORED,,-32.9331,-71.4742,gppd
+132672,CONSTITUCION,Oil,9.0,"MW, basis not stated",,,ELEKTRAGEN,,-35.3604,-72.4069,gppd
+132673,CORONEL,Gas,46.81,"MW, basis not stated",,,SAGESA,,-36.9676,-73.1686,gppd
+132674,COYA,Hydro,12.0,"MW, basis not stated",,,PACIFIC HYDRO,,-34.2049,-70.5257,gppd
+132675,CURACAUTIN,Oil,2.4,"MW, basis not stated",,,SAGESA,,-38.4528,-71.8194,gppd
+132676,CURAUMA,Oil,2.5,"MW, basis not stated",,,TECNORED,,-33.1291,-71.557,gppd
+132677,CURILLINQUE,Hydro,92.0,"MW, basis not stated",,,EMPRESA ELECTRICA PEHUENCHE S.A.,,-35.8051,-70.9411,gppd
+132678,Celco,"Other (biomass, waste, geothermal, ...)",8.0,"MW, basis not stated",,,ARAUCO BIOENERGIA S.A.,,-35.3262,-72.4163,gppd
+132679,Cholguín,"Other (biomass, waste, geothermal, ...)",13.0,"MW, basis not stated",,,PANELES ARAUCO S.A.,,-37.1649,-72.0674,gppd
+132680,Coelemu,"Other (biomass, waste, geothermal, ...)",7.1,"MW, basis not stated",,,ENERGIA LEON S.A.,,-36.5108,-72.7369,gppd
+132681,DEGAN,Oil,36.0,"MW, basis not stated",,,GENERACION DE ENERGIA NUEVA DEGAN S.A.,,-42.1482,-73.7155,gppd
+132682,DIEGO DE ALMAGRO (U1-U2),Oil,46.8,"MW, basis not stated",,,ENDESA,,-26.3984,-70.0387,gppd
+132683,DIESEL ARICA(GMAR_M1AR),Oil,14.2,"MW, basis not stated",,,E-CL,,-18.5287,-70.2989,gppd
+132684,DIESEL ENAEX (CUMMINS-DEUTZ),Oil,2.7,"MW, basis not stated",,,ENAEX,,-23.097,-70.4319,gppd
+132685,DIESEL IQUIQUE(MSIQ_TGIQ),Coal,43.0,"MW, basis not stated",,,E-CL,,-20.258,-70.1273,gppd
+132686,DIESEL TAMAYA (SUTA),Oil,99.0,"MW, basis not stated",,,E-CL,,-22.1591,-70.0894,gppd
+132687,DIESEL ZOFRI (ZOFRI 1-6_ZOFRI 1-5),Oil,6.06,"MW, basis not stated",,,ENORCHILE,,-20.2062,-70.1294,gppd
+132688,DON WALTERIO,Hydro,3.0,"MW, basis not stated",,,GENERADORA ELECTRICA RHOM LTDA.,,-40.5568,-72.5159,gppd
+132689,DONGO,Hydro,6.0,"MW, basis not stated",,,HIDROELECTRICA DONGO SPA,,-42.5678,-73.8945,gppd
+132690,EAGON,Oil,2.4,"MW, basis not stated",,,SAGESA,,-38.5377,-72.4608,gppd
+132691,EL ARRAYAN,Wind,115.0,"MW, basis not stated",,,PARQUE EOLICO EL ARRAYAN SPA,,-30.5793,-71.6981,gppd
+132692,EL CANELO,Hydro,6.0,"MW, basis not stated",,,HIDROCANELO,,-33.6031,-70.3597,gppd
+132693,EL DIUTO,Hydro,3.0,"MW, basis not stated",,,HIDROELECTRICA DIUTO,,-37.4229,-72.0818,gppd
+132694,EL LLANO,Hydro,2.0,"MW, basis not stated",,,ELECTRICA PUNTILLA S.A.,,-33.6212,-70.5351,gppd
+132695,EL MANZANO,Hydro,5.0,"MW, basis not stated",,,HIDROELECTRICA EL MANZANO S.A.,,-38.8392,-71.7633,gppd
+132696,EL PENON,Oil,80.838,"MW, basis not stated",,,ENLASA,,-30.1418,-71.2296,gppd
+132697,EL SALVADOR,Oil,23.669,"MW, basis not stated",,,SWC,,-26.3923,-70.0396,gppd
+132698,EL TORO,Hydro,450.0,"MW, basis not stated",,,ENDESA,,-37.2934,-71.4924,gppd
+132699,EL TOTORAL,Oil,3.0,"MW, basis not stated",,,TECNORED,,-33.4274,-71.6369,gppd
+132700,EMELDA,Oil,68.7,"MW, basis not stated",,,EMELDA S.A.,,-26.3803,-70.0222,gppd
+132701,ENSENADA RIO BLANCO,Hydro,1.0,"MW, basis not stated",,,HIDROELECTRICA ENSENADA S.A.,,-41.2719,-72.5408,gppd
+132702,EOLICA CUEL,Wind,33.0,"MW, basis not stated",,,AELA EOLICA NEGRETE SPA,,-37.5107,-72.4937,gppd
+132703,EOLICA SAN PEDRO,Wind,36.0,"MW, basis not stated",,,BOSQUES DE CHILOE S.A.,,-42.2704,-73.9401,gppd
+132704,ESPERANZA 1 2 Y 3,Oil,22.2,"MW, basis not stated",,,ENORCHILE S.A.,,-34.2421,-70.6741,gppd
+132705,ESTANCILLA,Oil,3.0,"MW, basis not stated",,,GENERADORA ESTANCILLA SPA,,-33.6598,-70.7125,gppd
+132706,ESTANDARTES (ZOFRI_7-12_ZOFRI 13),Oil,6.4,"MW, basis not stated",,,ENORCHILE,,-20.2065,-70.1293,gppd
+132707,EYZAGUIRRE,Hydro,2.0,"MW, basis not stated",,,ASOC. DE CANAL. SOCIEDAD CANALISTAS DEL MAIPO,,-33.6079,-70.5106,gppd
+132708,Energía BíoBío,"Other (biomass, waste, geothermal, ...)",7.2,"MW, basis not stated",,,ENERGIA BIOBIO LTDA.,,-36.8348,-73.0961,gppd
+132709,Energía Pacífico,"Other (biomass, waste, geothermal, ...)",15.6,"MW, basis not stated",,,ENERGIA PACIFICO S.A.,,-33.9817,-70.6976,gppd
+132710,Escuadrín,"Other (biomass, waste, geothermal, ...)",14.0,"MW, basis not stated",,,ELECTRICA NUEVA ENERGIA S.A.,,-36.935,-73.1556,gppd
+132711,FLORIDA,Hydro,28.0,"MW, basis not stated",,,ASOC. DE CANAL. SOCIEDAD CANALISTAS DEL MAIPO,,-33.5476,-70.5454,gppd
+132712,GUACOLDA,Coal,760.0,"MW, basis not stated",,,AES GENER S.A.,,-28.4673,-71.2573,gppd
+132713,GUAYACAN,Hydro,12.0,"MW, basis not stated",,,ENERGIA COYANCO S.A.,,-33.6027,-70.3597,gppd
+132714,HBS,"Other (biomass, waste, geothermal, ...)",2.2,"MW, basis not stated",,,HBS ENERGIA S.A.,,-37.2864,-72.351,gppd
+132715,HIDROBONITO MC1,Hydro,9.0,"MW, basis not stated",,,HIDROBONITO S.A.,,-40.9178,-72.4036,gppd
+132716,HIDROBONITO MC2,Hydro,3.0,"MW, basis not stated",,,HIDROBONITO S.A.,,-40.9178,-72.4036,gppd
+132717,HORCONES TG,Oil,24.3,"MW, basis not stated",,,ARAUCO BIOENERGIA,,-37.2118,-73.2167,gppd
+132718,HUASCO,Oil,57.7,"MW, basis not stated",,,EMPRESA NACIONAL DE ELECTRICIDAD S.A.,,-28.4707,-71.2526,gppd
+132719,INACAL,Oil,6.6,"MW, basis not stated",,,EQUIPOS DE GENERACION S.A.,,-23.7819,-70.3202,gppd
+132720,ISLA,Hydro,70.0,"MW, basis not stated",,,ENDESA,,-35.8104,-70.8357,gppd
+132721,JUNCAL,Hydro,29.0,"MW, basis not stated",,,COLBUN S.A.,,-32.9011,-70.2697,gppd
+132722,JUNCALITO,Hydro,1.0,"MW, basis not stated",,,COLBUN S.A.,,-32.9011,-70.2697,gppd
+132723,LA ARENA,Hydro,7.0,"MW, basis not stated",,,EMPRESA ELECTRICA LA ARENA SPA,,-41.6813,-72.6455,gppd
+132724,LA CONFLUENCIA,Hydro,163.0,"MW, basis not stated",,,HIDROELECTRICA LA CONFLUENCIA S.A.,,-34.8335,-70.5537,gppd
+132725,LA HIGUERA,Hydro,155.0,"MW, basis not stated",,,HIDROELECTRICA LA HIGUERA S.A.,,-34.7515,-70.7143,gppd
+132726,LA PALOMA,Hydro,5.0,"MW, basis not stated",,,HIDROPALOMA S.A.,,-30.7004,-71.0373,gppd
+132727,LAGUNA VERDE (U1  U2  TG),Oil,65.0,"MW, basis not stated",,,AES GENER S.A.,,-33.1032,-71.6772,gppd
+132728,LAJA 1,Hydro,34.0,"MW, basis not stated",,,EOLICA MONTE REDONDO S.A.,,-37.2441,-72.5302,gppd
+132729,LAS FLORES,Hydro,2.0,"MW, basis not stated",,,HIDROELECTRICA LAS FLORES S.A.,,-40.1363,-72.3961,gppd
+132730,LAS VEGAS,Oil,2.099,"MW, basis not stated",,,TECNORED,,-32.8428,-71.0115,gppd
+132731,LAS VERTIENTES,Hydro,2.0,"MW, basis not stated",,,ELECTRICA PUNTILLA S.A.,,-33.5927,-70.4696,gppd
+132732,LEBU,Wind,6.54,"MW, basis not stated",,,PARQUE EOLICO LEBU-TORO SPA,,-37.6861,-73.6491,gppd
+132733,LEBU,Oil,2.4,"MW, basis not stated",,,SAGESA,,-37.6154,-73.6694,gppd
+132734,LICAN,Hydro,18.0,"MW, basis not stated",,,EMPRESA ELECTRICA LICAN S.A.,,-40.618,-72.4014,gppd
+132735,LIRCAY,Hydro,19.0,"MW, basis not stated",,,HIDROMAULE S.A.,,-35.5373,-71.2614,gppd
+132736,LLEUQUEREO,Hydro,2.0,"MW, basis not stated",,,HIDROELECTRICA LLEUQUEREO S.A.,,-37.5667,-71.5241,gppd
+132737,LOMA ALTA,Hydro,40.0,"MW, basis not stated",,,EMPRESA ELECTRICA PEHUENCHE S.A.,,-35.7909,-70.9822,gppd
+132738,LONQUIMAY,Oil,1.2,"MW, basis not stated",,,SAGESA,,-38.5528,-71.4293,gppd
+132739,LOS BAJOS,Hydro,6.0,"MW, basis not stated",,,CARBOMET ENERGIA S.A.,,-33.6352,-70.5947,gppd
+132740,LOS COLONOS,Hydro,1.0,"MW, basis not stated",,,EMPRESA ELECTRICA RIO PUMA SPA.,,-40.9849,-72.8861,gppd
+132741,LOS CORRALES,Hydro,1.0,"MW, basis not stated",,,AGRICOLA ALEJANDRO PONCE,,-40.6472,-72.3148,gppd
+132742,LOS CORRALES 2,Hydro,1.0,"MW, basis not stated",,,AGRICOLA ALEJANDRO PONCE,,-40.6412,-72.3144,gppd
+132743,LOS CURUROS,Wind,109.6,"MW, basis not stated",,,PARQUE EOLICO LOS CURUROS LTDA.,,-31.0299,-71.6571,gppd
+132744,LOS ESPINOS,Oil,124.0,"MW, basis not stated",,,TERMOELECTRICA LOS ESPINOS S.A.,,-31.883,-71.4503,gppd
+132745,LOS HIERROS,Hydro,25.0,"MW, basis not stated",,,EMPRESA ELECTRICAS AGUAS DEL MELADO S.A.,,-35.8578,-71.0639,gppd
+132746,LOS HIERROS 2,Hydro,6.0,"MW, basis not stated",,,EMPRESA ELECTRICA PORTEZUELO SPA.,,-35.8398,-71.0789,gppd
+132747,LOS MOLLES,Hydro,18.0,"MW, basis not stated",,,ENDESA,,-30.7447,-70.5875,gppd
+132748,LOS MORROS,Hydro,3.0,"MW, basis not stated",,,CIA. EMPRESA LOS MORROS S.A.,,-33.6482,-70.6566,gppd
+132749,LOS PADRES,Hydro,2.0,"MW, basis not stated",,,LOS PADRES HIDRO S.A.,,-37.5283,-71.7059,gppd
+132750,LOS PINOS,Oil,102.839,"MW, basis not stated",,,COLBUN S.A.,,-37.0854,-72.3247,gppd
+132751,LOS QUILOS,Hydro,40.0,"MW, basis not stated",,,COLBUN S.A.,,-32.8665,-70.408,gppd
+132752,LOS SAUCES II,Oil,1.5,"MW, basis not stated",,,SAGESA,,-37.9658,-72.8269,gppd
+132753,LOS VIENTOS,Oil,131.34,"MW, basis not stated",,,AES GENER S.A.,,-32.8439,-71.0128,gppd
+132754,LOUSIANA PACIFIC,Oil,2.9,"MW, basis not stated",,,SAGESA,,-39.561,-72.4743,gppd
+132755,LOUSIANA PACIFIC II,Oil,3.2,"MW, basis not stated",,,SAGESA,,-38.5418,-72.4699,gppd
+132756,Laja,"Other (biomass, waste, geothermal, ...)",12.6,"MW, basis not stated",,,AES GENER,,-37.169,-72.4087,gppd
+132757,Lautaro,"Other (biomass, waste, geothermal, ...)",26.0,"MW, basis not stated",,,COMASA S.A.,,-38.5419,-72.4674,gppd
+132759,Licanten,"Other (biomass, waste, geothermal, ...)",6.0,"MW, basis not stated",,,ARAUCO BIOENERGIA S.A.,,-34.9882,-72.0199,gppd
+132760,Loma Los Colorados (KDM),"Other (biomass, waste, geothermal, ...)",2.0,"MW, basis not stated",,,KDM ENERGIA S.A.,,-32.9557,-70.8043,gppd
+132761,Loma Los Colorados II,"Other (biomass, waste, geothermal, ...)",18.2,"MW, basis not stated",,,KDM ENERGIA S.A.,,-32.9567,-70.8046,gppd
+132762,MACHICURA,Hydro,95.0,"MW, basis not stated",,,COLBUN S.A.,,-35.7324,-71.3979,gppd
+132763,MAISAN,Hydro,1.0,"MW, basis not stated",,,HIDROELECTRICA MAISAN SPA.,,-38.974,-72.647,gppd
+132764,MAITENES,Hydro,31.0,"MW, basis not stated",,,AES GENER S.A.,,-33.5307,-70.2617,gppd
+132765,MALLARAUCO,Hydro,3.0,"MW, basis not stated",,,HIDROELECTRICA MALLARAUCO S.A.,,-33.5874,-71.0044,gppd
+132766,MAMPIL,Hydro,55.0,"MW, basis not stated",,,DUKE ENERGY,,-37.5404,-71.7098,gppd
+132767,MANTOS BLANCOS,Oil,27.9,"MW, basis not stated",,,MINERA MANTOS BLANCOS,,-23.445,-70.0758,gppd
+132768,MARIPOSAS,Hydro,6.0,"MW, basis not stated",,,HIDROLIRCAY,,-35.5961,-71.2642,gppd
+132769,MAULE,Oil,6.0,"MW, basis not stated",,,ELEKTRAGEN,,-35.3602,-72.4066,gppd
+132770,MONTE PATRIA,Oil,9.0,"MW, basis not stated",,,ELEKTRAGEN,,-30.6968,-70.9491,gppd
+132771,MONTE REDONDO,Wind,48.0,"MW, basis not stated",,,EOLICA MONTE REDONDO S.A.,,-31.0773,-71.6578,gppd
+132772,MUCHI,Hydro,1.0,"MW, basis not stated",,,HIDROMUCHI S.A.,,-40.3168,-72.2273,gppd
+132773,MULTIEXPORT (I-II),Oil,3.0,"MW, basis not stated",,,SAGESA,,-41.4678,-72.9738,gppd
+132774,Masisa,"Other (biomass, waste, geothermal, ...)",11.0,"MW, basis not stated",,,MASISA ECOENERGIA S.A.,,-37.0455,-72.4001,gppd
+132775,NALCAS,Hydro,7.0,"MW, basis not stated",,,HIDRONALCAS S.A.,,-40.8952,-72.3401,gppd
+132776,NEHUENCO,Gas,874.7,"MW, basis not stated",,,COLBUN S.A.,,-32.9366,-71.3231,gppd
+132777,NEWEN,Gas,14.348,"MW, basis not stated",,,GAS SUR S.A.,,-36.7755,-73.1127,gppd
+132778,NUEVA ALDEA II,Oil,10.0,"MW, basis not stated",,,ARAUCO BIOENERGIAS,,-36.6598,-72.4794,gppd
+132779,NUEVA RENCA,Oil,369.904,"MW, basis not stated",,,SOC. ELECTRICA SANTIAGO S.A.,,-33.4184,-70.687,gppd
+132780,NUEVA VENTANAS,Coal,248.989,"MW, basis not stated",,,ELECTRICA VENTANAS,,-32.7498,-71.4832,gppd
+132781,Nueva Aldea I (ex Itata),"Other (biomass, waste, geothermal, ...)",14.0,"MW, basis not stated",,,PANELES ARAUCO S.A.,,-36.6597,-72.4731,gppd
+132782,Nueva Aldea III,"Other (biomass, waste, geothermal, ...)",37.0,"MW, basis not stated",,,ARAUCO BIOENERGIA S.A.,,-36.662,-72.4822,gppd
+132783,OJOS DE AGUA,Hydro,9.0,"MW, basis not stated",,,ENDESAECO S.A.,,-35.7859,-70.8076,gppd
+132784,OLIVOS,Oil,115.2,"MW, basis not stated",,,POTENCIA S.A.,,-31.9353,-71.4769,gppd
+132785,PALMUCHO,Hydro,32.0,"MW, basis not stated",,,ENDESA,,-38.0452,-71.4713,gppd
+132786,PANGUE,Hydro,467.0,"MW, basis not stated",,,ENDESA,,-37.9099,-71.6087,gppd
+132787,PEHUENCHE,Hydro,570.0,"MW, basis not stated",,,EMPRESA ELECTRICA PEHUENCHE S.A.,,-35.7338,-71.1555,gppd
+132788,PEHUI,Hydro,1.0,"MW, basis not stated",,,GENERADORA ELECTRICA RHOM LTDA,,-40.5567,-72.5161,gppd
+132789,PETROPOWER,"Other (biomass, waste, geothermal, ...)",62.977,"MW, basis not stated",,,PETROPOWER S.A.,,-36.7873,-73.1217,gppd
+132790,PEUCHEN,Hydro,85.0,"MW, basis not stated",,,DUKE ENERGY,,-37.5404,-71.5965,gppd
+132791,PICHILONCO,Hydro,1.0,"MW, basis not stated",,,HIDROELECTRICA PICHILONCO S.A.,,-40.329,-72.3226,gppd
+132792,PILMAIQUEN,Hydro,41.0,"MW, basis not stated",,,EMPRESA ELECTRICA PUYEHUE S.A.,,-40.6381,-72.6497,gppd
+132793,PLACILLA,Oil,3.0,"MW, basis not stated",,,TECNORED,,-33.1085,-71.5591,gppd
+132794,PLANTA CURICO,Coal,2.0,"MW, basis not stated",,,CGI IANSA,,-35.0207,-71.2436,gppd
+132795,PROVIDENCIA,Hydro,14.0,"MW, basis not stated",,,HIDROELECTRICA PROVIDENCIA S.A.,,-35.4697,-71.2729,gppd
+132796,PUCLARO,Hydro,6.0,"MW, basis not stated",,,HIDROELECTRICA PUCLARO S.A.,,-29.9961,-70.8638,gppd
+132797,PULLINQUE,Hydro,51.0,"MW, basis not stated",,,EMPRESA ELECTRICA PANGUIPULLI S.A.,,-39.5957,-72.2175,gppd
+132798,PUNITAQUI,Oil,9.0,"MW, basis not stated",,,ELEKTRAGEN,,-30.858,-71.2406,gppd
+132799,PUNTA COLORADA,Wind,20.0,"MW, basis not stated",,,BARRICK CHILE GENERACION S.A.,,-29.3662,-71.0585,gppd
+132800,PUNTA COLORADA,Oil,16.609,"MW, basis not stated",,,CIA. BARRICK CHILE GENERACION LTDA,,-29.3668,-71.0429,gppd
+132801,PUNTA PALMERAS,Wind,45.0,"MW, basis not stated",,,PUNTA PALMERAS S.A.,,-31.2345,-71.6404,gppd
+132802,PUNTILLA,Hydro,22.0,"MW, basis not stated",,,ELECTRICA PUNTILLA S.A.,,-33.6187,-70.5352,gppd
+132803,QUELLON II,Oil,7.0,"MW, basis not stated",,,SAGESA,,-43.0913,-73.6143,gppd
+132804,QUELTEHUES,Hydro,49.0,"MW, basis not stated",,,AES GENER S.A.,,-33.8128,-70.2193,gppd
+132805,QUILLAILEO,Hydro,1.0,"MW, basis not stated",,,EBCO ENERGIA,,-37.693,-71.8082,gppd
+132806,QUILLECO,Hydro,71.0,"MW, basis not stated",,,COLBUN S.A.,,-37.336,-71.9567,gppd
+132807,QUINTAY,Oil,3.0,"MW, basis not stated",,,TECNORED,,-33.2007,-71.6592,gppd
+132808,QUINTERO,Oil,255.2,"MW, basis not stated",,,ENDESA,,-32.7871,-71.4855,gppd
+132809,RALCO,Hydro,690.0,"MW, basis not stated",,,ENDESA,,-37.9969,-71.5199,gppd
+132810,RAPEL,Hydro,378.0,"MW, basis not stated",,,ENDESA,,-34.0409,-71.5902,gppd
+132811,RECA,Hydro,2.0,"MW, basis not stated",,,ENERBOSCH S.A.,,-39.7834,-72.1159,gppd
+132812,RENAICO,Hydro,6.0,"MW, basis not stated",,,MAINCO S.A.,,-37.8138,-72.4155,gppd
+132813,RENCA,Oil,92.0,"MW, basis not stated",,,SOC. ELECTRICA SANTIAGO S.A.,,-33.4173,-70.6886,gppd
+132814,RIO HUASCO,Hydro,5.0,"MW, basis not stated",,,HIDROELECTRICA RIO HUASCO S.A.,,-28.6762,-70.6451,gppd
+132815,RIO PICOIQUEN,Hydro,20.0,"MW, basis not stated",,,HIDROANGOL S.A.,,-37.8096,-72.8336,gppd
+132816,RIO TRUENO,Hydro,6.0,"MW, basis not stated",,,HIDROELECTRICA TRUENO S.A.,,-38.6009,-72.0473,gppd
+132817,ROBLERIA,Hydro,4.0,"MW, basis not stated",,,GENERADORA ELECTRICA ROBLERIA LTDA.,,-35.8503,-71.2806,gppd
+132818,RUCATAYO,Hydro,60.0,"MW, basis not stated",,,EMPRESA ELECTRICA RUCATAYO S.A.,,-40.6191,-72.7038,gppd
+132819,RUCUE,Hydro,178.0,"MW, basis not stated",,,COLBUN S.A.,,-37.3603,-71.8657,gppd
+132820,SALMOFOOD I,Oil,1.6,"MW, basis not stated",,,SAGESA,,-42.4804,-73.7721,gppd
+132821,SALMOFOOD II,Oil,1.6,"MW, basis not stated",,,SAGESA,,-42.4804,-73.7721,gppd
+132822,SAN ANDRES,Hydro,40.0,"MW, basis not stated",,,HIDROELECTRICA SAN ANDRES LTDA.,,-34.7347,-70.3825,gppd
+132823,SAN CLEMENTE,Hydro,6.0,"MW, basis not stated",,,COLBUN S.A.,,-35.5982,-71.3556,gppd
+132824,SAN IGNACIO,Hydro,37.0,"MW, basis not stated",,,COLBUN S.A.,,-35.6146,-71.5413,gppd
+132825,SAN ISIDRO I,Gas,379.0,"MW, basis not stated",,,ENDESA,,-32.946,-71.3388,gppd
+132827,SAN LORENZO DE DIEGO DE ALMAGRO (U1-U2-U3),Oil,62.2,"MW, basis not stated",,,ENLASA,,-26.4004,-70.038,gppd
+132828,SANTA LIDIA,Oil,137.61,"MW, basis not stated",,,AES GENER S.A.,,-37.093,-72.3164,gppd
+132829,SANTA MARIA,Coal,341.991,"MW, basis not stated",,,COLBUN S.A.,,-37.042,-73.13,gppd
+132830,SAUCE ANDES,Hydro,1.0,"MW, basis not stated",,,GENERADORA ELECTRICA SAUCE LOS ANDES S.A.,,-32.8323,-70.539,gppd
+132831,SAUZAL,Hydro,77.0,"MW, basis not stated",,,ENDESA,,-34.2367,-70.5474,gppd
+132832,SAUZALITO,Hydro,12.0,"MW, basis not stated",,,ENDESA,,-34.2367,-70.5474,gppd
+132833,SKRETTING,Oil,2.7,"MW, basis not stated",,,NUTRECO,,-40.5875,-73.0989,gppd
+132834,SKRETTING OSORNO,Oil,3.0,"MW, basis not stated",,,SAGESA,,-40.5875,-73.0989,gppd
+132835,Santa Fe,"Other (biomass, waste, geothermal, ...)",67.2,"MW, basis not stated",,,BIOENERGIA FORESTAL S.A.,,-37.5144,-72.6519,gppd
+132836,Santa Marta,"Other (biomass, waste, geothermal, ...)",13.8,"MW, basis not stated",,,CONSORCIO SANTA MARTA S.A.,,-33.7004,-70.7978,gppd
+132837,TALINAY ORIENTE,Wind,90.0,"MW, basis not stated",,,ENEL GREEN POWER CHILE Y P.A.,,-30.8734,-71.5915,gppd
+132838,TALINAY PONIENTE,Wind,60.6,"MW, basis not stated",,,EMPRESA ELECTRICA PANGUIPULLI S.A.,,-30.8631,-71.5984,gppd
+132839,TALTAL,Wind,99.0,"MW, basis not stated",,,PARQUE EOLICO TAL TAL S.A.,,-25.0595,-69.8485,gppd
+132840,TALTAL,Gas,244.4,"MW, basis not stated",,,ENDESA,,-24.9888,-70.466,gppd
+132841,TAPIHUE,Gas,6.4,"MW, basis not stated",,,TECNORED,,-33.3327,-71.3899,gppd
+132842,TENO,Oil,58.882,"MW, basis not stated",,,ENLASA,,-34.8686,-71.1419,gppd
+132843,TERMOELECTRICA ANGAMOS 1(ANG1)_ 2(ANG2),Coal,488.3,"MW, basis not stated",,,ANGAMOS,,-23.0677,-70.369,gppd
+132844,TERMOELECTRICA HORNITOS (CTH),Coal,153.9,"MW, basis not stated",,,HORNITOS,,-32.9006,-70.2633,gppd
+132845,TERMOELECTRICA MEJILLONES (CTM1),Coal,318.9,"MW, basis not stated",,,E-CL,,-23.0854,-70.41,gppd
+132846,TERMOELECTRICA NORGENER (NTO2),Coal,259.3,"MW, basis not stated",,,AES GENER,,-22.097,-70.2109,gppd
+132847,TERMOELECTRICA TARAPACA,Coal,172.2,"MW, basis not stated",,,CELTA,,-20.8057,-70.1928,gppd
+132848,TERMOELECTRICA TOCOPILLA (U12),Coal,1001.7,"MW, basis not stated",,,E-CL,,-22.091,-70.2126,gppd
+132849,TERMOPACIFICO,Oil,86.058,"MW, basis not stated",,,GENERADORA DEL PACIFICO S.A.,,-27.492,-70.3818,gppd
+132850,TOMAVAL 1,Oil,1.0,"MW, basis not stated",,,TOMAVAL GENERACION,,-32.8489,-71.2267,gppd
+132851,TOMAVAL 2,Gas,1.6,"MW, basis not stated",,,TOMAVAL GENERACION,,-32.8489,-71.2267,gppd
+132852,TOTORAL,Wind,46.0,"MW, basis not stated",,,NORVIND S.A.,,-31.3256,-71.611,gppd
+132853,TRAPEN,Oil,81.0,"MW, basis not stated",,,ENLASA,,-41.5177,-73.0768,gppd
+132854,TRONGOL-CURANILAHUE,Oil,2.8,"MW, basis not stated",,,SAGESA,,-37.4914,-73.3208,gppd
+132855,TRUFULTRUFUL,Hydro,1.0,"MW, basis not stated",,,HIDROELEC S.A.,,-38.8403,-71.6608,gppd
+132856,UCUQUER,Wind,7.2,"MW, basis not stated",,,ENERGIAS UCUQUER S.A.,,-34.0448,-71.6108,gppd
+132858,VALLE DE LOS VIENTOS,Wind,90.0,"MW, basis not stated",,,PARQUE EOLICO VALLE DE LOS VIENTOS S.A.,,-22.4803,-68.8236,gppd
+132860,VOLCAN,Hydro,13.0,"MW, basis not stated",,,AES GENER S.A.,,-33.8206,-70.2148,gppd
+132861,WATT (1-2),Oil,3.0,"MW, basis not stated",,,SAGESA,,-40.591,-73.0973,gppd
+132862,YUNGAY,Oil,199.1,"MW, basis not stated",,,DUKE ENERGY,,-37.1055,-72.2933,gppd
+152455,BESS Don Humberto,Storage (BESS),67.0,"MW, basis not stated",,,,Enel Greeen Power Chile S.A.,-33.116608,-70.830047,osm
+153890,BESS Diego de Almagro Sur,Storage (BESS),8.0,"MW, basis not stated",,,,Colbún,-26.585817,-69.960548,osm
+153891,BESS Los Andes,Storage (BESS),12.0,"MW, basis not stated",,2009.0,,Aes Andes,-24.01596,-68.585296,osm
+153892,BESS Angamos,Storage (BESS),20.0,"MW, basis not stated",,2012.0,,,-23.068404,-70.368681,osm
+153893,BESS Cochrane,Storage (BESS),20.0,"MW, basis not stated",,,,AES Andes,-23.066031,-70.364017,osm
+181138,Servicio Televisión por Cable,Data center,,,,,,,-32.996325,-71.507912,osm_dc
+179706,Equinix Data Center - ST3,Data center,,,,,,Equinix,-33.444186,-70.656155,osm_dc
+177660,Data Center IFX Networks,Data center,,,,,,IFX Networks,-33.418763,-70.600067,osm_dc
+181738,Datacenter Conavicoop,Data center,,,,,,,-33.445183,-70.648169,osm_dc
+181834,Amazon Web Services,Data center,,,,,,Amazon Web Services,-33.417081,-70.606626,osm_dc
+177680,Nextstream Data Center,Data center,,,,,,,-33.443781,-70.657966,osm_dc
+182317,NextStream Data Center,Data center,,,,,,Actis,-33.812057,-70.748865,osm_dc
+182698,Google Data Center,Data center,,,,,,Google,-33.35838,-70.694855,osm_dc
+182778,Central de Transmisiones,Data center,,,,,,,-33.424622,-70.63259,osm_dc
+177641,ST2,Data center,,,,,,,-33.448134,-70.851132,osm_dc
+183470,Nextstream Data Center,Data center,,,,,,,-33.408095,-70.557131,osm_dc
+183508,Datacenter Claro - Liray,Data center,,,,,,,-33.242721,-70.737515,osm_dc
+183610,Equinix data center - ST4,Data center,,,,,,Equinix,-33.95616,-71.399708,osm_dc
+179022,,Data center,,,,,,,-33.358279,-70.69711,osm_dc
+183749,,Data center,,,,,,,-33.448249,-70.851817,osm_dc
+183750,ST1,Data center,,,,,,,-33.44759,-70.851593,osm_dc
+183967,,Data center,,,,,,,-33.358589,-70.694378,osm_dc
+179772,Data Center GTD,Data center,,,,,,GTD,-33.397402,-70.683791,osm_dc
+184454,Odata Data Center,Data center,,,,,,,-33.307455,-70.728697,osm_dc
+176442,Cirion,Data center,,,,,,,-33.358235,-70.675881,osm_dc
+184605,AWS,Data center,,,,,,Amazon Web Services,-52.942157,-70.850087,osm_dc
+184621,Amazon Web Services,Data center,,,,,,Amazon Web Services,-52.941619,-70.848613,osm_dc
+179021,Sonda data center,Data center,,,,,,,-33.356219,-70.699393,osm_dc
+179300,SCL02,Data center,,,,,,,-33.336765,-70.706307,osm_dc
+184953,SCL03,Data center,,,,,,,-33.336119,-70.706676,osm_dc
+178269,SCL01,Data center,,,,,,,-33.334474,-70.706648,osm_dc
+180242,Scala Data Center,Data center,,,,,,,-33.137963,-71.559661,osm_dc
+184956,COLO 2,Data center,,,,,,Microsoft,-33.338091,-70.698608,osm_dc
+184957,COLO 1,Data center,,,,,,Microsoft,-33.337779,-70.697781,osm_dc
+184958,DC STO2,Data center,,,,,,,-33.531801,-70.709126,osm_dc
+184959,IBM data center / Centro Tecnológico San Bernardo,Data center,,,,,,,-33.553486,-70.711743,osm_dc
+184963,Amazon Web Services,Data center,,,,,,Amazon Web Services,-33.556565,-70.81282,osm_dc
+185170,DC STO1,Data center,,,,,,,-33.531195,-70.710386,osm_dc
+185258,Data Center L7,Data center,,,,,,,-33.41024,-70.75238,osm_dc

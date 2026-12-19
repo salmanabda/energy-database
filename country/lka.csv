@@ -1,0 +1,55 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+12539,Hambantota,Solar PV,20.0,"MW, basis not stated",,,LAUGFS Holdings,,6.2312,81.0853,gppd
+12540,Hambantota I,Solar PV,14.4,"MW, basis not stated",,,,,6.229572,81.082071,"gppd, osm"
+12541,Sagasolar,Solar PV,10.0,"MW, basis not stated",,,,,6.232,81.087,gppd
+26866,Mathugama Solar Power Projects 1&2,Solar PV,2.0,"MW, basis not stated",,2021.0,,EGHL Solar,6.072881,80.305149,osm
+26893,Vidul 2 MW Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,,Vidul Solar Power (Pvt) Ltd,6.733845,80.080983,osm
+26894,Horana 2 MW Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,,Horana Solar Power (Pvt) Ltd,6.735925,80.080563,osm
+26994,Vidul Madampe 6 MW Solar Plant,Solar PV,6.0,"MW, basis not stated",,,,Vidul Madampe Solar Power (Pvt) Ltd,7.61951,79.808333,osm
+27961,Vidul Matara 3 MW Solar Plant,Solar PV,3.0,"MW, basis not stated",,,,Vidul Matara Solar Power (Pvt) Ltd,6.091089,80.556478,osm
+27967,,Solar PV,1.0,"MW, basis not stated",,,,,6.294861,80.862024,osm
+27968,,Solar PV,1.0,"MW, basis not stated",,,,,6.380616,80.964507,osm
+143221,Ambewela Aitken Spence,Wind,3.0,"MW, basis not stated",,,Ace Wind Power,,6.8432,80.813,gppd
+143222,Asia Power Sapugaskanda,Oil,51.0,"MW, basis not stated",,1984.0,Ceylon Electricity Board,,6.9561,79.9483,gppd
+143223,Bowatenna,Hydro,40.0,"MW, basis not stated",,,Ceylon Electricity Board,,7.6642,80.6772,gppd
+143224,Broadlands,Hydro,35.0,"MW, basis not stated",,2017.0,Ceylon Electricity Board,,6.9788,80.4546,gppd
+143225,CEB Kelantitissa,Oil,382.0,"MW, basis not stated",,1982.0,Ceylon Electricity Board,,6.9522,79.8789,gppd
+143226,Canyon,Hydro,60.0,"MW, basis not stated",,,Ceylon Electricity Board,,6.8691,80.5277,gppd
+143227,Colombo Port,Oil,60.0,"MW, basis not stated",,,Ceylon Electricity Board,,6.9533,79.8558,gppd
+143228,Deduru Oya,Hydro,1.5,"MW, basis not stated",,,Ceylon Electricity Board,,7.7183,80.2744,gppd
+143229,Hambantota,Wind,3.0,"MW, basis not stated",,,CEB,,6.1461,81.1131,gppd
+143230,Inginiyagala,Hydro,11.0,"MW, basis not stated",,1951.0,Ceylon Electricity Board,,7.6674,80.6668,gppd
+143231,Kotmale,Hydro,201.0,"MW, basis not stated",,,Ceylon Electricity Board,,7.0611,80.5971,gppd
+143232,Kukule Ganga,Hydro,80.0,"MW, basis not stated",,,Ceylon Electricity Board,,6.617,80.2757,gppd
+143233,Lakdhanavi,Oil,24.0,"MW, basis not stated",,,Ceylon Electricity Board,,6.9573,79.9526,gppd
+143234,Lakvijaya,Coal,900.0,"MW, basis not stated",,2013.0,Ceylon Electricity Board,,8.0178,79.7232,gppd
+143235,Madurankuliya,Wind,12.0,"MW, basis not stated",,,Daily Life Renewable Energy,,8.0128,79.7269,gppd
+143236,Mampuri-I,Wind,10.0,"MW, basis not stated",,,Senok Wind Power,,8.0074,79.7243,gppd
+143239,Maskelioya,Hydro,2.0,"MW, basis not stated",,,Renewgen,,6.9768,80.4553,gppd
+143240,Moragahakanda,Hydro,25.0,"MW, basis not stated",,,Ceylon Electricity Board,,7.6994,80.7699,gppd
+143241,Nala Danavi,Wind,4.8,"MW, basis not stated",,,Nala Danavi,,8.0897,79.7092,gppd
+143242,New Laxapana,Hydro,100.0,"MW, basis not stated",,,Ceylon Electricity Board,,6.9181,80.4949,gppd
+143243,Nilambe,Hydro,3.2,"MW, basis not stated",,,Ceylon Electricity Board,,7.1966,80.6121,gppd
+143244,Nirmalapura,Wind,10.5,"MW, basis not stated",,,Nirmalapura Wind Power,,7.9544,79.7411,gppd
+143245,Northern Power,Oil,36.0,"MW, basis not stated",,,Ceylon Electricity Board,,9.7387,80.0346,gppd
+143246,Old Laxapana,Hydro,50.0,"MW, basis not stated",,,Ceylon Electricity Board,,9.919,80.4894,gppd
+143247,Pawan Danavi,Wind,10.2,"MW, basis not stated",,,Pawan Danavi,,8.049,79.719,gppd
+143248,Pollupalai,Wind,12.0,"MW, basis not stated",,,Joule Power,,9.5778,80.32,gppd
+143249,Polpitiya,Hydro,75.0,"MW, basis not stated",,,Ceylon Electricity Board,,6.5842,80.8081,gppd
+143250,Randenigala,Hydro,126.0,"MW, basis not stated",,,Ceylon Electricity Board,,7.2024,80.9259,gppd
+143251,Rantembe,Hydro,52.0,"MW, basis not stated",,,Ceylon Electricity Board,,7.2013,80.9506,gppd
+143252,Samanala,Hydro,124.0,"MW, basis not stated",,,Ceylon Electricity Board,,6.9778,80.4567,gppd
+143255,Sojitz Kelanitissa,Oil,168.0,"MW, basis not stated",,2005.0,Sojitz Corporation,,6.9523,79.8789,gppd
+143256,Udawalawe,Hydro,6.0,"MW, basis not stated",,,Ceylon Electricity Board,,6.4319,80.8506,gppd
+143257,Ukuwela,Hydro,40.0,"MW, basis not stated",,,Ceylon Electricity Board,,7.3989,80.6522,gppd
+143258,Upper Kotmale,Hydro,150.0,"MW, basis not stated",,,Ceylon Electricity Board,,7.0433,80.658,gppd
+143259,Uppudaluwa,Wind,10.5,"MW, basis not stated",,,PowerGen Lanka,,7.9811,79.7758,gppd
+143260,Uthuru Janani,Oil,24.0,"MW, basis not stated",,,Ceylon Electricity Board,,9.7411,80.0333,gppd
+143261,Vallimunai,Wind,12.0,"MW, basis not stated",,,Beta Power,,9.5675,80.3367,gppd
+143262,Victoria,Hydro,210.0,"MW, basis not stated",,,Ceylon Electricity Board,,7.1999,80.8069,gppd
+143263,Vidatamunai,Wind,10.4,"MW, basis not stated",,,Vidatamunai Wind Power,,8.0667,79.7939,gppd
+143264,Wimalasurendra,Hydro,50.0,"MW, basis not stated",,,Ceylon Electricity Board,,6.9083,80.5247,gppd
+143265,Yugadanavi,Oil,300.0,"MW, basis not stated",,2007.0,Ceylon Electricity Board,,7.0122,79.874,gppd
+173518,Diyajanani,Solar PV,6.5,MWdc,,,,,7.866076,80.621268,osm
+181523,Information Technology Center,Data center,,,,,,,8.653883,81.212246,osm_dc
+183913,SLT IDC - National Data Center - Pitipana,Data center,,,,,,Sri Lanka Telecom PLC,6.824551,80.036631,osm_dc

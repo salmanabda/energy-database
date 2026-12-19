@@ -1,0 +1,14 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11944,Нар НЦС,Solar PV,10.0,"MW, basis not stated",,,,,49.400454,105.940899,"gppd, osm"
+11945,Хөшигийн хөндий нарны цахилгаан станц,Solar PV,16.5,"MW, basis not stated",,,,,47.619948,106.726834,"gppd, osm"
+11946,Sumber solar power plant,Solar PV,10.0,"MW, basis not stated",,2018.0,,,46.318131,108.352578,"gppd, osm"
+11947,Gegeen solar power plant,Solar PV,15.0,"MW, basis not stated",,,,SolarTech,43.724999,111.827523,"gppd, osm"
+97909,Ховд нар,Solar PV,10.0,"MW, basis not stated",,2022.0,,,48.251778,91.928492,osm
+97927,Хөвсгөл нарны цахилгаан станц,Solar PV,10.0,"MW, basis not stated",,,,,49.615817,100.205382,osm
+97928,Monnaran solar power plant,Solar PV,10.0,"MW, basis not stated",,,,,48.031973,106.514646,osm
+104649,Говь нарны цахилгаан станц,Solar PV,30.0,"MW, basis not stated",,,,Сайншандын нарны цахилгаан станц,44.909866,110.197055,osm
+140416,Dornod power station,Coal,36.0,"MW, basis not stated",,1982.0,Central Energy System,,48.0793,114.555,gppd
+140417,Salkhit,Wind,50.0,"MW, basis not stated",,2013.0,,,47.163,108.0391,gppd
+140418,Ulaanbaatar-3 Thermal Power Plant,Coal,198.0,"MW, basis not stated",,2014.0,Thermal Power Plant-3 SSH Co,,47.8956,106.8651,gppd
+140419,Ulaanbaatar-4 Thermal Power Plant,Coal,570.0,"MW, basis not stated",,1984.0,Thermal Power Plant-4 SSH Co,,47.8938,106.8036,gppd
+153793,Songino Battery Storage Power Station,Storage (BESS),80.0,"MW, basis not stated",,2023.0,,,47.864798,106.603698,osm

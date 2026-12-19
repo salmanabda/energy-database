@@ -1,0 +1,625 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+12056,About the Future,Solar PV,2.29,"MW, basis not stated",,2016.0,,The Navigator Company,38.498276,-8.804945,"gppd, osm"
+12057,Central Fotovoltaica Canha ACIL 2,Solar PV,2.2,"MW, basis not stated",,2013.0,,"Finerge;Sol Cativante II, S.A.",38.701681,-8.621801,"gppd, osm"
+12058,Central Fotovoltaica Canha ACIL 1,Solar PV,2.2,"MW, basis not stated",,2013.0,,"Finerge;Sol Cativante IV, Lda.",38.728402,-8.595251,"gppd, osm"
+12059,Central Fotovoltaica de Alfouvar,Solar PV,2.0,"MW, basis not stated",,2013.0,,Comenta em Relevo,38.860883,-9.272384,"gppd, osm"
+12060,Central Fotovoltaica de Almodôvar,Solar PV,1.1,"MW, basis not stated",,,,"Geef - Gestão De Energia Fotovoltaica, Lda.",37.524606,-8.058749,"gppd, osm"
+12061,Central Solar Fotovoltaica de Amareleja (Acciona),Solar PV,62.0,"MW, basis not stated",,2008.0,,Acciona,38.188386,-7.212135,"gppd, osm"
+12062,Central FotoVoltaica de Avalades Tunes,Solar PV,14.0,"MW, basis not stated",,2012.0,,"Glennmont;CEF Energia Iberica, S.A",37.160652,-8.271188,"gppd, osm"
+12063,Capwatt Évora,Solar PV,1.26,"MW, basis not stated",,2014.0,,Capwatt,38.533936,-7.915735,"gppd, osm"
+12064,Central Solar de Cabrela,Solar PV,13.2,"MW, basis not stated",,2014.0,,Neoen,38.617947,-8.461924,"gppd, osm"
+12065,Central Solar de Santa Vitória do Ameixial,Solar PV,5.0,"MW, basis not stated",,2016.0,,,38.884152,-7.655306,"gppd, osm"
+12066,Central Fotovoltaica de Canha/Alpenduradas,Solar PV,12.0,"MW, basis not stated",,2014.0,,"Santander;C.S.N.S.P. 451, SA",38.726981,-8.619755,"gppd, osm"
+12067,Parque Fotovoltaico do Caniçal (Primeira Fase),Solar PV,6.6,"MW, basis not stated",,2010.0,,Nutroton,32.746896,-16.736351,"gppd, osm"
+12068,Casal dos Cabeços,Solar PV,2.3,"MW, basis not stated",,2014.0,,Infraventus;Reflexos Púrpura,39.571254,-8.408542,"gppd, osm"
+12069,Castanhos,Solar PV,1.3,"MW, basis not stated",,2010.0,,,37.5801,-7.8393,gppd
+12070,Central Solar de Condeixa,Solar PV,2.4,"MW, basis not stated",,,,"Anadia Green, SA",40.116997,-8.539506,"gppd, osm"
+12071,Coruche 1A,Solar PV,2.0,"MW, basis not stated",,2014.0,,,38.9188,-8.6193,gppd
+12072,Coruche 1B,Solar PV,2.0,"MW, basis not stated",,2014.0,,,38.9188,-8.6193,gppd
+12073,Coruche 1C,Solar PV,2.0,"MW, basis not stated",,2014.0,,,38.9188,-8.6193,gppd
+12074,Coruche 2,Solar PV,2.0,"MW, basis not stated",,2014.0,,,38.9188,-8.6193,gppd
+12075,Coruche 3,Solar PV,8.0,"MW, basis not stated",,2014.0,,,38.9277,-8.5202,gppd
+12076,Parque Fotovoltaico Eresolar,Solar PV,5.0,"MW, basis not stated",,2015.0,,Infraventus,38.551291,-7.849814,"gppd, osm"
+12077,Central Fotovoltaica Estarreja,Solar PV,2.48,"MW, basis not stated",,2014.0,,EDP Renováveis,40.82472,-8.555336,"gppd, osm"
+12078,Estoi 1,Solar PV,1.0,"MW, basis not stated",,2013.0,,,37.0764,-7.8545,gppd
+12079,Estoi 2,Solar PV,1.0,"MW, basis not stated",,,,,37.0772,-7.8597,gppd
+12080,Estoi 3,Solar PV,1.0,"MW, basis not stated",,2014.0,,,37.0773,-7.8572,gppd
+12081,Fanhões,Solar PV,2.0,"MW, basis not stated",,2014.0,,,38.8747,-9.1097,gppd
+12082,Ferreira do Alentejo Solar Plant,Solar PV,12.0,"MW, basis not stated",,2009.0,,"Generg Sol do Alentejo - Energias Renováveis, Sociedade Unipessoal Lda.",38.0343,-8.124007,"gppd, osm"
+12084,Central Fotovoltaica de Ferreiras,Solar PV,6.0,"MW, basis not stated",,2012.0,,"Glennmont - CEF Energia Iberica, S.A",37.12308,-8.263373,"gppd, osm"
+12085,Central Solar da Flamenguinha,Solar PV,2.2,"MW, basis not stated",,2013.0,,"Finerge;Sol Cativante III, S.A.",38.616343,-8.446769,"gppd, osm"
+12086,Tejo Rei,Solar PV,2.2,"MW, basis not stated",,2013.0,,"Finerge;Sol Cativante III, S.A.",38.882366,-9.141472,"gppd, osm"
+12087,Central Solar Fotovoltaica de Alcamises,Solar PV,5.0,"MW, basis not stated",,2015.0,,,38.512706,-7.902139,"gppd, osm"
+12088,Parque Solar do Interior Alentejano,Solar PV,2.2,"MW, basis not stated",,2008.0,,"GOSOLAR, Lda.",37.607018,-8.087732,"gppd, osm"
+12089,Central Fotovoltaica de Lagos,Solar PV,2.3,"MW, basis not stated",,2015.0,,"Solpramim - Energias Renováveis Unipessoal, Lda",37.110534,-8.695278,"gppd, osm"
+12090,Parque Fotovoltaico do Loiral,Solar PV,7.2,"MW, basis not stated",,2012.0,,PV Loiral - Produção de Energia;Paúl Solar,32.742287,-17.112545,"gppd, osm"
+12091,Loures,Solar PV,5.9,"MW, basis not stated",,,,,38.872,-9.1088,gppd
+12092,Luz-On,Solar PV,1.2,"MW, basis not stated",,2014.0,,,37.4428,-7.7474,gppd
+12093,Central Fotovoltaica do MARL,Solar PV,5.9,"MW, basis not stated",,2009.0,,"MARL Energia - Central Fotovoltaica, S. A.",38.867974,-9.106763,"gppd, osm"
+12094,Central Fotovoltaica da Malhada Velha,Solar PV,1.0,"MW, basis not stated",,2010.0,,"PV Feira - Produção de Energia, Lda.",38.086074,-8.225278,"gppd, osm"
+12095,Central Fotovoltaica da Malhada Velha 2,Solar PV,9.0,"MW, basis not stated",,2012.0,,PV Feira,38.084502,-8.222426,"gppd, osm"
+12096,Central Fotovoltaica de Malhapão,Solar PV,2.2,"MW, basis not stated",,2013.0,,Finerge,38.858444,-9.178107,"gppd, osm"
+12097,Parque Solar da Marinha,Solar PV,2.2,"MW, basis not stated",,2014.0,,Grupo Salvador Caetano,40.855497,-8.640498,"gppd, osm"
+12098,Central Fotovoltaica Martim Longo 2,Solar PV,1.102,"MW, basis not stated",,2014.0,,Capwatt,37.441534,-7.74966,"gppd, osm"
+12099,Martim Longo 2,Solar PV,1.102,"MW, basis not stated",,2014.0,,,37.441,-7.753,gppd
+12100,Central Fotovoltaica Martim Longo 1,Solar PV,1.102,"MW, basis not stated",,2014.0,,Capwatt,37.44244,-7.747115,"gppd, osm"
+12101,Central Fotovoltaica do Monte do Mira,Solar PV,1.8,"MW, basis not stated",,2009.0,,CYCLOID – Produção de Energias Renováveis Lda.,38.03787,-8.132851,"gppd, osm"
+12102,Montijo,Solar PV,13.3,"MW, basis not stated",,,,,38.727,-8.62,gppd
+12103,Central Fotovoltaica Sol Poente,Solar PV,2.378,"MW, basis not stated",,2008.0,,"Central Fotovoltaica Sol Poente, Unipessoal Lda.",37.5816,-7.833418,"gppd, osm"
+12104,Central Solar da Herdade do Quintal,Solar PV,50.0,"MW, basis not stated",,2019.0,,Energi Innovation,37.656002,-8.198995,"gppd, osm"
+12105,Central Fotovoltaica de Palmela,Solar PV,1.6,"MW, basis not stated",,2011.0,,Joaquim Cunha Duarte - Energias Lda.,38.571244,-8.955523,"gppd, osm"
+12106,Paul Solar,Solar PV,2.0,"MW, basis not stated",,2012.0,,,32.732697,-17.102737,"gppd, osm"
+12107,Central Fotovoltaica de Porteirinhos,Solar PV,6.2,"MW, basis not stated",,2010.0,,"Generg Sol do Alentejo 2 - Energias Renováveis, Sociedade Unipessoal Lda.",37.563759,-8.069066,"gppd, osm"
+12108,Parque Fotovoltaico do Porto Santo,Solar PV,2.0,"MW, basis not stated",,2010.0,,"Eneratlântica Energias, S.A",33.071669,-16.363827,"gppd, osm"
+12109,Central Solar da Quinta do Louseiro,Solar PV,1.1,"MW, basis not stated",,2012.0,,CYCLOID – Produção de Energias Renováveis Lda.,38.50962,-7.778621,"gppd, osm"
+12110,Resun,Solar PV,5.0,"MW, basis not stated",,2015.0,,,38.5074,-7.8998,gppd
+12111,Central Fotovoltaica de Riba d'Ave,Solar PV,2.4,"MW, basis not stated",,2014.0,,DST Renováveis,41.411321,-8.416028,"gppd, osm"
+12112,Sacavém,Solar PV,2.0,"MW, basis not stated",,2014.0,,,38.874007,-9.108402,"gppd, osm"
+12113,Central Solar da Salgueirinha,Solar PV,4.0,"MW, basis not stated",,2014.0,,"SUN4EVERYBODY-Unipessoal, LDA",38.647442,-8.892086,"gppd, osm"
+12114,Central Solar Santo Varão,Solar PV,2.0,"MW, basis not stated",,2014.0,,Hypesolar Fotovoltaica,40.169784,-8.595451,"gppd, osm"
+12115,Central Fotovoltaica do Seixal 1,Solar PV,2.0,"MW, basis not stated",,2014.0,,Glennmont,38.592124,-9.162551,"gppd, osm"
+12116,Central Fotovoltaica do Seixal 2,Solar PV,8.8,"MW, basis not stated",,2014.0,,Neoen,38.596667,-9.162699,"gppd, osm"
+12117,Central Fotovoltaica do Seixal 3,Solar PV,8.8,"MW, basis not stated",,2014.0,,Finerge,38.596968,-9.169454,"gppd, osm"
+12118,Parque Solar Fotovoltaico Hércules,Solar PV,11.0,"MW, basis not stated",,2007.0,GE Energy Financial Services,Catavento - Produção de Energia Eólica S.A.,38.028846,-7.620028,"gppd, osm"
+12119,Central Fotovoltaica de Apra,Solar PV,6.0,"MW, basis not stated",,2014.0,,Glenmont Sol Cativante VII,37.152376,-7.955975,"gppd, osm"
+12120,Central Fotovoltaica de Apra A,Solar PV,4.5,"MW, basis not stated",,2014.0,,Finerge;Sol Cativante VII,37.150586,-7.957583,"gppd, osm"
+12121,Central Fotovoltaica Ricardo Totta,Solar PV,220.0,"MW, basis not stated",,2021.0,,WElink Energy/Solara4,37.394703,-7.704267,"gppd, osm"
+12122,Tagus cluster (bal),Solar PV,11.1,"MW, basis not stated",,,,,38.729,-8.595,gppd
+12123,Tejo Rei,Solar PV,2.2,"MW, basis not stated",,2013.0,,Finerge,38.875064,-9.106668,"gppd, osm"
+12124,Trajouce 1,Solar PV,2.0,"MW, basis not stated",,2014.0,,,38.737,-9.3339,gppd
+12125,Trajouce 2,Solar PV,2.0,"MW, basis not stated",,2014.0,,,38.737,-9.3339,gppd
+12126,Vale Matancas,Solar PV,7.2,"MW, basis not stated",,,,,38.41,-8.42,gppd
+12127,Vale de Moura,Solar PV,28.8,"MW, basis not stated",,,,,38.13,-7.255,gppd
+47700,Central Fotovoltaica Graciólica,Solar PV,1.0,"MW, basis not stated",,2016.0,,Graciólica,39.07452,-27.9867,osm
+47805,Central Fotovoltaica da Mexilhoeira Grande,Solar PV,2.35,"MW, basis not stated",,2015.0,,Savana Quente,37.23837,-8.629013,osm
+47809,Central Fotovoltaica de Morgado do Arge - Cotovio,Solar PV,48.92,"MW, basis not stated",,2021.0,,Goldiport Solar Lda,37.194885,-8.516723,osm
+47813,Central Fotovoltaica de São Teotónio,Solar PV,7.2,"MW, basis not stated",,2022.0,,Exus Management Partners,37.494884,-8.673681,osm
+47824,Central Solar de Morgavel,Solar PV,44.0,"MW, basis not stated",,2023.0,,RWE Renewables Iberia,37.911879,-8.769325,osm
+47826,Central Fotovoltaica Casa Nova,Solar PV,12.0,"MW, basis not stated",,2019.0,,Corporacion Masaveu,37.91526,-8.467681,osm
+47828,Central Fotovoltaica de Ermidas do Sado,Solar PV,7.2,"MW, basis not stated",,2024.0,,Hyperion Renewables,38.020007,-8.413553,osm
+47829,Central Fotovoltaica de Barros,Solar PV,6.63,"MW, basis not stated",,2019.0,,Aquila Capital,38.076044,-8.450916,osm
+47832,,Solar PV,2.9,"MW, basis not stated",,2022.0,,ANA Aeroportos de Portugal,37.019795,-7.980801,osm
+47836,Central Fotovoltaica de Paderne II,Solar PV,17.4,"MW, basis not stated",,2022.0,,NextEnergy Capital,37.147122,-8.215407,osm
+47837,Central Fotovoltaica de Montechoro II,Solar PV,24.9,"MW, basis not stated",,2024.0,,Iberdrola,37.145909,-8.214089,osm
+47838,Central Solar Fotovoltaica do Foral,Solar PV,35.84,"MW, basis not stated",,,,Neoen,37.198957,-8.249125,osm
+47841,Central Fotovoltaica de Santa Bárbara de Nexe,Solar PV,13.0,"MW, basis not stated",,2024.0,,,37.081995,-7.948892,osm
+47844,Central Fotovoltaica de Alta Concentração de Estoi,Solar PV,3.0,"MW, basis not stated",,2013.0,,"FISUN, SGPS, S.A.",37.076911,-7.856248,osm
+47849,Central Fotovoltaica de Apra B,Solar PV,6.7,"MW, basis not stated",,2014.0,,Finerge;Sol Cativante V,37.15259,-7.954562,osm
+47867,Parque Solar do Interior Alentejano,Solar PV,2.3,MWdc,,2008.0,,,37.610647,-8.098825,osm
+47870,Central Solar de Cachopo,Solar PV,2.0,"MW, basis not stated",,2017.0,,"Expoentesplendor Unipessoal, LDA",37.375006,-7.818376,osm
+47873,Central Fotovoltaica Suncoutim,Solar PV,1.267,"MW, basis not stated",,2014.0,,SUNCOUTIM,37.440321,-7.745581,osm
+47874,Central Fotovoltaica do Viçoso,Solar PV,47.99,"MW, basis not stated",,2022.0,,Galp New Energies,37.452101,-7.666548,osm
+47876,Central Fotovoltaica de São Marcos,Solar PV,48.9,"MW, basis not stated",,2022.0,,Galp New Energies,37.449374,-7.577303,osm
+47882,Central Fotovoltaica de Aljustrel,Solar PV,19.6,"MW, basis not stated",,2020.0,,Energi Innovation,37.813742,-8.262175,osm
+47897,Unidade de Produção para Autoconsumo da Almina,Solar PV,24.4,"MW, basis not stated",,,,GreenVolt,37.880066,-8.17793,osm
+47903,Central Fotovoltaica de Alta Concentração da Malhada Velha 2,Solar PV,5.0,"MW, basis not stated",,2014.0,,,38.081712,-8.220122,osm
+47929,Central Fotovoltaica Trindade,Solar PV,13.0,"MW, basis not stated",,2025.0,,"EDF EN Portugal, Unipessoal Lda.",37.953074,-7.897888,osm
+47933,Central Fotovoltaica de Beja,Solar PV,3.5,"MW, basis not stated",,2023.0,,,37.964947,-7.886333,osm
+47938,Central Fotovoltaica de Serpa,Solar PV,10.0,"MW, basis not stated",,2007.0,,"EDF EN Portugal, Unipessoal Lda.",37.933537,-7.583861,osm
+47939,Central Fotovoltaica de Serpa Norte,Solar PV,1.0,"MW, basis not stated",,,,Empresa de Desenvolvimento e Infra-estruturas do Alqueva,37.959583,-7.600067,osm
+47958,Central Solar de Ínsua,Solar PV,48.5,"MW, basis not stated",,2022.0,,Chint Solar,38.163234,-7.570083,osm
+47959,Central Fotovoltaica de Albercas,Solar PV,28.4,"MW, basis not stated",,2022.0,,Galp New Energies,37.456577,-7.541192,osm
+47992,Parque Solar Trajouce,Solar PV,4.4,"MW, basis not stated",,2014.0,,Horizon Equity Partners,38.73896,-9.330586,osm
+47996,Central Fotovoltaica de Mafra,Solar PV,4.3,"MW, basis not stated",,2024.0,,,38.891941,-9.255881,osm
+48005,Central Solar Fotovoltaica da Quinta do Anjo,Solar PV,40.52,"MW, basis not stated",,2022.0,"Azimuthbenefit, Ld.ª",NextEnergy,38.606152,-8.958407,osm
+48007,Central Solar Fotovoltaica de Algeruz II,Solar PV,27.35,"MW, basis not stated",,2022.0,,Iberdrola,38.558267,-8.814734,osm
+48014,Central Fotovoltaica de Bicas,Solar PV,4.8,"MW, basis not stated",,2024.0,,,38.293501,-8.628466,osm
+48015,Central Solar do Sado,Solar PV,15.0,"MW, basis not stated",,2021.0,,Tecneira,38.319088,-8.644815,osm
+48018,"Central Solar NAVIGATOR PULP Setúbal, S.A.",Solar PV,1.92,"MW, basis not stated",,2021.0,,The Navigator Company,38.494757,-8.805262,osm
+48021,Central Solar de Vale Matanças,Solar PV,7.2,"MW, basis not stated",,2018.0,,Foresight Group,38.407725,-8.486208,osm
+48025,Central Solar Fotovoltaica do Conde,Solar PV,13.51,"MW, basis not stated",,2022.0,,Iberdrola,38.633736,-8.978598,osm
+48026,Central Fotovoltaica de Pinhal Novo 1,Solar PV,9.0,"MW, basis not stated",,2023.0,,VOLTALIA,38.657087,-8.909891,osm
+48033,Central Fotovoltaica do Pinhal Novo,Solar PV,63.5,"MW, basis not stated",,2022.0,,EKZ Renewables AG,38.658164,-8.882763,osm
+48034,Central Fotovoltaica Alcochete II,Solar PV,12.72,"MW, basis not stated",,2023.0,,Iberdrola,38.694784,-8.893491,osm
+48035,Central Fotovoltaica Alcochete I,Solar PV,32.89,"MW, basis not stated",,2023.0,,Iberdrola,38.700287,-8.889631,osm
+48045,Central Fotovoltaica de Mato da Cruz,Solar PV,12.3,"MW, basis not stated",,2025.0,,,38.91189,-9.068838,osm
+48049,Central Fotovoltaica Inov Lx,Solar PV,2.0,"MW, basis not stated",,,,"LRCC - La Rad Campo Charro - Energias Renováveis, S. A.",38.922069,-9.079406,osm
+48064,Central Fotovoltaica da Exide,Solar PV,3.8,"MW, basis not stated",,2020.0,,Exide Technologies,38.990373,-8.965742,osm
+48080,Central Fotovoltaica do Infantado,Solar PV,14.4,"MW, basis not stated",,2020.0,,Exus Management Partners,38.786466,-8.746586,osm
+48086,Central Fotovoltaica de Vendas Novas 2,Solar PV,9.9,"MW, basis not stated",,2024.0,,Power&Sol - Energias Renováveis S.A,38.64113,-8.449479,osm
+48093,Hyperion Santo Estevão,Solar PV,16.0,"MW, basis not stated",,2026.0,,Hyperion Renewables,38.891305,-8.711189,osm
+48100,Parque Solar do Mexeeiro,Solar PV,30.0,"MW, basis not stated",,2021.0,,TotalEnergies,39.023949,-8.672574,osm
+48104,NEOEN - Herdade dos Pegos,Solar PV,2.2,"MW, basis not stated",,2014.0,,Neoen,38.920196,-8.45421,osm
+48121,Central Solar Fotovoltaica de Triana,Solar PV,22.0,"MW, basis not stated",,,,Eurowind Energy,39.07878,-8.971662,osm
+48122,Central Fotovoltaica de Cruz de Campo,Solar PV,12.0,"MW, basis not stated",,2020.0,,Hyperion Renewables,39.127792,-8.809544,osm
+48124,Central Solar Vale da Pedras,Solar PV,12.1,"MW, basis not stated",,2024.0,,,39.12612,-8.80918,osm
+48137,Central Fotovoltaica do Cadaval,Solar PV,2.02,"MW, basis not stated",,2022.0,,"VALPERAL - Sociedade Agropecuária, Lda",39.2774,-9.063289,osm
+48155,Central Solar Lusical,Solar PV,3.2,"MW, basis not stated",,,,TotalEnergies,39.444518,-8.841484,osm
+48195,Central Fotovoltaica de Alcanhões,Solar PV,18.0,"MW, basis not stated",,2021.0,,Hyperion Renewables,39.27626,-8.651416,osm
+48255,UPP Porto de Mós,Solar PV,2.0,"MW, basis not stated",,2024.0,,TECNEIRA,39.60892,-8.86083,osm
+48276,Central Solar da Azambuja,Solar PV,7.76,"MW, basis not stated",,2020.0,,Aquila Capital,39.544577,-8.684604,osm
+48277,Central Solar das Tapadas,Solar PV,7.76,"MW, basis not stated",,2020.0,,Aquila Capital,39.547996,-8.684876,osm
+48290,UPPs Ourém,Solar PV,5.0,"MW, basis not stated",,2025.0,,,39.645554,-8.567314,osm
+48336,Central Fotovoltaica de Alta Concentração de Évora,Solar PV,1.274,"MW, basis not stated",,2018.0,,Hyperion Energy Portugal Lda,38.524136,-7.832603,osm
+48337,Central Fotovoltaica de Vale de Moura,Solar PV,28.8,"MW, basis not stated",,2019.0,,Hyperion Energy Portugal Lda;Hyperion Energy Investments SGPS SA,38.517245,-7.831711,osm
+48352,Central Fotovoltaica de Montemor,Solar PV,12.0,"MW, basis not stated",,2024.0,,,38.709894,-8.277525,osm
+48367,Central Solar Mendo Marco,Solar PV,23.3,"MW, basis not stated",,2022.0,,Solaria,38.766497,-7.904682,osm
+48372,Central Solar dos Montes Novos,Solar PV,4.13,"MW, basis not stated",,2017.0,,Aquila Capital,38.838219,-7.654916,osm
+48375,Central Solar Fotovoltaica da Fonte Figueira,Solar PV,7.7,"MW, basis not stated",,2016.0,,,38.90312,-7.691073,osm
+48386,Central Solar Flutuante de Alqueva,Solar PV,5.0,MWdc,,2022.0,,Energias de Portugal,38.199382,-7.497602,osm
+48388,Central Fotovoltaica de Moura A,Solar PV,6.9,"MW, basis not stated",,2024.0,,,38.188027,-7.401542,osm
+48392,Central Fotovoltaica de Amareleja (Hyperion),Solar PV,14.0,"MW, basis not stated",,2020.0,,,38.214273,-7.256816,osm
+48396,Central Fotovoltaica de Terena,Solar PV,8.0,"MW, basis not stated",,2024.0,,R.Power S:A:,38.549877,-7.42687,osm
+48399,Central Fotovoltaica da Herdade de Canhões,Solar PV,13.7,"MW, basis not stated",,2022.0,,Solaria,38.580967,-7.434132,osm
+48401,Central Solar do Freixial,Solar PV,18.5,"MW, basis not stated",,2021.0,,Freixial Renováveis,38.703371,-7.457688,osm
+48416,Central Fotovoltaica da Esteveira,Solar PV,24.0,"MW, basis not stated",,2022.0,,Exus Management Partners,38.850744,-7.427813,osm
+48481,Hyperion Renewables Abrantes,Solar PV,24.0,"MW, basis not stated",,2026.0,,Hyperion Renewables,39.410294,-8.172112,osm
+48494,Central Solar de Tendeiros,Solar PV,24.0,"MW, basis not stated",,2019.0,,Corporacion Masaveu,39.433301,-7.586979,osm
+48503,Parque Solar Fotovoltaico Pracana/Padrão,Solar PV,48.0,"MW, basis not stated",,2025.0,,Energias de Portugal,39.563522,-7.822975,osm
+48504,Central Fotovoltaica de Garrido Vale Serrão,Solar PV,1.0,"MW, basis not stated",,2023.0,,VOLTALIA,39.707873,-7.873283,osm
+48553,UPP Monte Redondo,Solar PV,1.0,"MW, basis not stated",,2023.0,,TECNEIRA,39.886923,-8.819551,osm
+48565,Central Fotovoltaica da Navigator Paper Figueira (telhados),Solar PV,2.6,"MW, basis not stated",,2021.0,,The Navigator Company,40.064393,-8.852715,osm
+48580,Central Fotovoltaica do Rolhão,Solar PV,15.0,"MW, basis not stated",,2023.0,,,40.049106,-8.580846,osm
+48582,Central Solar de Monte de Vez,Solar PV,20.0,"MW, basis not stated",,2023.0,,EDP Renováveis,39.997498,-8.398719,osm
+48586,Central Solar Santo Varão (Prosolia Energy),Solar PV,5.5,"MW, basis not stated",,,,Prosolia Energy,40.168113,-8.592832,osm
+48587,Central Solar Fotovoltaica de Barcos,Solar PV,48.0,"MW, basis not stated",,2024.0,,Aquila Capital,40.133028,-8.443166,osm
+48589,Central Fotovoltaica de Garrido Antuzede,Solar PV,9.0,"MW, basis not stated",,2023.0,,VOLTALIA,40.256464,-8.47176,osm
+48604,Sotelha,Solar PV,12.0,"MW, basis not stated",,,,,40.507486,-8.615281,osm
+48613,Central Solar Fotovoltaica de Esgueira,Solar PV,5.0,"MW, basis not stated",,2026.0,,Eurowind Energy,40.622686,-8.58029,osm
+48634,IKEA Loja Matosinhos,Solar PV,1.209,"MW, basis not stated",,2016.0,,IKEA,41.210249,-8.688079,osm
+48644,Central Fotovoltaica do Parque Aventura,Solar PV,3.25,"MW, basis not stated",,2013.0,,Lipor,41.199404,-8.552686,osm
+48645,Central Fotovoltaica da Central de Valorização Orgânica,Solar PV,1.1,"MW, basis not stated",,2013.0,,Lipor,41.198859,-8.548747,osm
+48648,Central Fotovoltaica Inov OP,Solar PV,2.0,"MW, basis not stated",,,,"LRCC - La Rad Campo Charro - Energias Renováveis, S. A.",41.301655,-8.577492,osm
+48649,Central Fotovoltaica do Muro,Solar PV,28.37,"MW, basis not stated",,2026.0,,BNZ,41.305012,-8.576995,osm
+48651,UPAC Brasmar,Solar PV,1.0,"MW, basis not stated",,2022.0,,Brasmar,41.333933,-8.621298,osm
+48679,Central Fotovoltaica das Minas da Panasqueira,Solar PV,2.52,"MW, basis not stated",,,,"Beralt Tin and Wolfram Portugal, S. A.",40.158073,-7.744211,osm
+48682,Central Fotovoltaica de Doninhas,Solar PV,12.1,"MW, basis not stated",,2024.0,,"TotalEnergies Renewables Portugal Sol & Vento, S. A.",40.666343,-8.352422,osm
+48694,UPPs SEIA,Solar PV,3.0,"MW, basis not stated",,2023.0,,TECNEIRA,40.479467,-7.691523,osm
+48705,Central Solar Fotovoltaica de Monte Brito,Solar PV,7.4,"MW, basis not stated",,,,,39.868821,-7.436869,osm
+48724,Central solar fotovoltaica Mina de Orgueirel,Solar PV,8.4,"MW, basis not stated",,2023.0,,EDP Renováveis,40.308733,-7.143407,osm
+48791,Central Fotovoltaica de Larinho,Solar PV,11.6,"MW, basis not stated",,2021.0,,,41.195114,-7.006441,osm
+49932,Central Fotovoltaica de Mogadouro,Solar PV,48.99,"MW, basis not stated",,2020.0,,Salvador Caetano,41.344645,-6.558907,osm
+52880,Parque Fotovoltaico do Caniçal,Solar PV,6.6,"MW, basis not stated",,2010.0,,Nutroton,32.745996,-16.731562,osm
+52885,Central Fotovoltaica de Montechoro I,Solar PV,11.57,"MW, basis not stated",,2024.0,,Iberdrola,37.148996,-8.21803,osm
+52892,Central Solar Fotovoltaica Ourika!,Solar PV,60.0,"MW, basis not stated",,2018.0,,Aquila Capital,37.671371,-8.191414,osm
+52895,Parque Solar de Alcoutim,Solar PV,144.0,"MW, basis not stated",,,,Galp,37.452194,-7.605484,osm
+52911,Central Fotovoltaica de Casais da Marmeleira,Solar PV,12.1,"MW, basis not stated",,2022.0,,Solaria,39.025874,-8.993247,osm
+52913,Central Fotovoltaica de Cerca,Solar PV,202.2,"MW, basis not stated",,2024.0,,,39.076128,-8.962017,osm
+52915,Central Fotovoltaica de Rio Maior,Solar PV,204.0,"MW, basis not stated",,2025.0,,Neoen,39.179833,-8.916273,osm
+52916,Central Fotovoltaica de Torre Bela,Solar PV,68.0,"MW, basis not stated",,2025.0,,Neoen,39.191734,-8.921436,osm
+52917,Parque Solar Escalabis,Solar PV,189.0,"MW, basis not stated",,,,Escalabis Solar,39.205695,-8.798142,osm
+52918,Central Fotovoltaica de Glória,Solar PV,24.0,"MW, basis not stated",,2020.0,,Exus Management Partners,39.071678,-8.658616,osm
+52920,Central Fotovoltaica Aguarela do Mundo,Solar PV,1.455,"MW, basis not stated",,2018.0,,Aguarela do Mundo Águas Nascentes,39.312151,-8.438058,osm
+52921,Central Fotovoltaica de Casal da Cortiça,Solar PV,18.0,"MW, basis not stated",,2024.0,,Encavis,39.699404,-8.819545,osm
+52924,Parque Fotovoltaico da Herdade da Barba Rala / Casinha,Solar PV,25.0,"MW, basis not stated",,2019.0,,Energi Innovation,38.536636,-7.925381,osm
+52925,Central Fotovoltaica do Monte das Flores,Solar PV,2.9,"MW, basis not stated",,2017.0,,EDP Renováveis,38.541412,-7.961912,osm
+52930,Central Solar de São Bento do Ameixal 2,Solar PV,1.379,"MW, basis not stated",,2017.0,,Infraventus;Nascente Contagiante,38.836807,-7.652705,osm
+52940,Central Solar Fotovoltaica de Santas,Solar PV,180.0,"MW, basis not stated",,,,Akuo Renováveis Portugal,38.920237,-7.459897,osm
+52941,Central Fotovoltaica do Alcaide,Solar PV,25.0,"MW, basis not stated",,2026.0,,"Central Solar de Alcaide, Lda.",38.827344,-7.21922,osm
+52942,Central Solar Monte Falcato,Solar PV,14.1,"MW, basis not stated",,,,Solaria,38.839522,-7.159691,osm
+52950,Central Solar Fotovoltaica da Sertã,Solar PV,4.8,"MW, basis not stated",,,,R.Power,39.754816,-8.06878,osm
+52951,Parque Fotovoltaico de Nisa,Solar PV,46.112,"MW, basis not stated",,2024.0,,Palea Solar Farm Nisa,39.540899,-7.682062,osm
+52952,Central Solar Fotovoltaica Albispark,Solar PV,34.4,"MW, basis not stated",,2023.0,,Albispark,39.825064,-7.560414,osm
+52954,Central Fotovoltaica dos Fortios,Solar PV,12.65,"MW, basis not stated",,,,,39.324174,-7.446434,osm
+52959,Central Fotovoltaica da Navigator Paper Figueira,Solar PV,20.0,"MW, basis not stated",,,,The Navigator Company,40.060872,-8.857172,osm
+52961,Parque Fotovoltaico da Quinta da Cruz,Solar PV,17.5,"MW, basis not stated",,2022.0,,Lusiaves,40.029405,-8.622283,osm
+52962,UPAC Senhor Bacalhau I,Solar PV,1.0,"MW, basis not stated",,2022.0,,Capwatt,40.639525,-8.695446,osm
+52965,IKEA Industry Portugal - Penamaior,Solar PV,5.8,"MW, basis not stated",,2018.0,,IKEA,41.279239,-8.428208,osm
+52967,Central Fotovoltaica de Famalicão - Gemunde,Solar PV,49.0,"MW, basis not stated",,2025.0,,BNZ,41.401561,-8.558518,osm
+52968,UPP Pedrógão - TECNEIRA,Solar PV,1.0,"MW, basis not stated",,2023.0,,TECNEIRA,39.90822,-8.185758,osm
+52969,Central Fotovoltaica de Cabeço Santo,Solar PV,47.0,"MW, basis not stated",,,,Paraimo Green,40.497724,-8.305159,osm
+52970,Central Solar de Tábua,Solar PV,48.0,"MW, basis not stated",,2023.0,,GreenVolt,40.324673,-7.986921,osm
+52973,Central Solar Fotovoltaica do Fundão,Solar PV,126.5,"MW, basis not stated",,2023.0,,"Days of Luck, Unipessoal Lda.",40.189955,-7.465187,osm
+52975,Central Solar Fotovoltaica Quinta do Prazo,Solar PV,14.0,"MW, basis not stated",,,,Eurowind Energy,40.264193,-7.454494,osm
+52976,Central Solar Fotovoltaica do Cabeço Vermelho,Solar PV,95.6,"MW, basis not stated",,2024.0,,Pentagab;P2K Renováveis,40.148959,-7.271297,osm
+52977,Hyperion Renewables Celorico B,Solar PV,21.0,"MW, basis not stated",,,,,40.577115,-7.467806,osm
+52978,Central Solar Fotovoltaica Douro Solar,Solar PV,126.36,"MW, basis not stated",,,,Sonnedix,41.023767,-7.672991,osm
+52980,Central Solar Fotovoltaica de Valpaços,Solar PV,40.0,"MW, basis not stated",,,,GreenVenture,41.634989,-7.329929,osm
+53181,Central Solar Fotovoltaica da Mina - Tó,Solar PV,46.0,"MW, basis not stated",,2021.0,,"ENERFONT - Fontes de Energia, Lda.",41.3504,-6.56893,osm
+141366,Abogalheira,Wind,3.34,"MW, basis not stated",,2006.0,,,41.1926,-8.0427,gppd
+141367,Abrunheira (Ecoparque),"Other (biomass, waste, geothermal, ...)",2.8,"MW, basis not stated",,2012.0,,,38.937,-9.2859,gppd
+141368,Achada,Wind,6.9,"MW, basis not stated",,2005.0,,,39.1089,-9.1932,gppd
+141369,Agilde,Hydro,2.0,"MW, basis not stated",,2012.0,,,41.3545,-8.1028,gppd
+141370,Alagoa de Cima,Wind,13.5,"MW, basis not stated",,2005.0,,,41.9717,-8.4463,gppd
+141371,Almargem,Wind,6.0,"MW, basis not stated",,2007.0,,,38.8421,-9.2677,gppd
+141372,Alrota,Wind,5.0,"MW, basis not stated",,2008.0,,,38.9345,-9.1475,gppd
+141373,Alto Arganil,Wind,36.0,"MW, basis not stated",,2009.0,,,40.2017,-7.7923,gppd
+141374,Alto Douro,Wind,253.2,"MW, basis not stated",,2010.0,,,41.0696,-7.5769,gppd
+141375,Alto Lindoso,Hydro,630.0,"MW, basis not stated",,,,,41.8693,-8.2029,gppd
+141376,Alto Minho I,Wind,240.0,"MW, basis not stated",,2008.0,,,42.0154,-8.3456,gppd
+141377,Alto Rabagão,Hydro,68.0,"MW, basis not stated",,1964.0,,,41.738,-7.8534,gppd
+141378,Alto da Coutada,Wind,165.6,"MW, basis not stated",,2010.0,,,41.5452,-7.5545,gppd
+141379,Alto da Folgorosa,Wind,18.0,"MW, basis not stated",,2008.0,,,39.1347,-9.1322,gppd
+141380,Alto da Vaca,Wind,2.4,"MW, basis not stated",,2002.0,,,41.6641,-8.0846,gppd
+141381,Alto do Côto,Wind,4.5,"MW, basis not stated",,2003.0,,,40.9858,-8.0918,gppd
+141382,Alto do Marco,Wind,12.0,"MW, basis not stated",,2011.0,,,41.4073,-7.8009,gppd
+141383,Alto do Monção,Wind,32.0,"MW, basis not stated",,2006.0,,,40.5033,-8.2657,gppd
+141384,Alto do Seixal,Wind,1.6,"MW, basis not stated",,2006.0,,,41.7159,-7.7969,gppd
+141385,Alto do Talefe,Wind,13.5,"MW, basis not stated",,2004.0,,,40.9898,-7.9868,gppd
+141386,Alto dos Forninhos,Wind,8.2,"MW, basis not stated",,2014.0,,,39.2948,-7.3567,gppd
+141387,Alva,Hydro,1.5,"MW, basis not stated",,2001.0,,,40.2938,-7.9245,gppd
+141388,Alvadia,Hydro,10.0,"MW, basis not stated",,1993.0,,,41.4564,-7.8103,gppd
+141389,Alvaiázere,Wind,18.0,"MW, basis not stated",,2010.0,,,39.8289,-8.4129,gppd
+141390,Alvito,Hydro,3.4,"MW, basis not stated",,2010.0,,,38.2788,-7.9093,gppd
+141391,Alvão,Wind,22.8,"MW, basis not stated",,2002.0,,,41.4436,-7.7302,gppd
+141392,Além-Fazenda,Hydro,1.5,"MW, basis not stated",,1966.0,,,39.4699,-31.1415,gppd
+141393,Amaral,Wind,10.0,"MW, basis not stated",,2004.0,,,39.0259,-9.0442,gppd
+141394,Amieiro/Galego,Hydro,1.2,"MW, basis not stated",,2004.0,,,41.3736,-8.4142,gppd
+141395,Arada-Montemuro,Wind,121.2,"MW, basis not stated",,2008.0,,,40.9466,-8.0368,gppd
+141396,Arcela,Wind,11.5,"MW, basis not stated",,2005.0,,,38.9898,-9.1532,gppd
+141397,Archeira 2,Wind,4.0,"MW, basis not stated",,2004.0,,,39.0372,-9.2245,gppd
+141398,Aregos,Hydro,3.1,"MW, basis not stated",,1958.0,,,41.0939,-8.0278,gppd
+141399,Arga,Wind,36.0,"MW, basis not stated",,2006.0,,,41.8246,-8.7108,gppd
+141400,Arruda,Wind,6.0,"MW, basis not stated",,2006.0,,,38.9697,-9.1666,gppd
+141401,Assobio,Hydro,1.0,"MW, basis not stated",,2004.0,,,41.125,-7.9475,gppd
+141402,Aveiro (Aterro Sanitário),"Other (biomass, waste, geothermal, ...)",1.2,"MW, basis not stated",,2007.0,,,40.6566,-8.5973,gppd
+141403,Aveiro (CITVRSU),"Other (biomass, waste, geothermal, ...)",3.2,"MW, basis not stated",,2012.0,,,40.5983,-8.5601,gppd
+141404,Azinheira,Wind,14.0,"MW, basis not stated",,2007.0,,,41.427,-8.0581,gppd
+141405,Açor,Wind,24.3,"MW, basis not stated",,2004.0,,,40.216,-7.8652,gppd
+141406,Bairro,Wind,22.0,"MW, basis not stated",,2009.0,,,39.5866,-8.5783,gppd
+141407,Baixo Alentejo / Mértola,Wind,43.7,"MW, basis not stated",,2013.0,,,37.4833,-7.8078,gppd
+141408,Baião,Wind,6.3,"MW, basis not stated",,2009.0,,,41.1867,-7.9593,gppd
+141409,Barlavento (Aterro Sanitário),"Other (biomass, waste, geothermal, ...)",1.7,"MW, basis not stated",,2004.0,,,37.2122,-8.5278,gppd
+141410,Barroca,Hydro,2.0,"MW, basis not stated",,2005.0,,,40.1115,-7.7297,gppd
+141411,Barão de São João,Wind,50.0,"MW, basis not stated",,2009.0,,,37.1342,-8.7983,gppd
+141412,Beira Interior,Wind,50.0,"MW, basis not stated",,2014.0,,,40.8037,-7.3528,gppd
+141413,Beiras,Wind,100.8,"MW, basis not stated",,2010.0,,,40.2354,-7.7422,gppd
+141414,Belver,Hydro,80.7,"MW, basis not stated",,1951.0,,,39.4795,-7.9979,gppd
+141415,Bica da Cana,Wind,3.0,"MW, basis not stated",,1993.0,,,32.7488,-17.0516,gppd
+141416,Bigorne,Wind,7.0,"MW, basis not stated",,2002.0,,,41.0565,-7.8919,gppd
+141417,Boavista,Hydro,3.8,"MW, basis not stated",,1995.0,,,41.358,-8.4491,gppd
+141418,Bolores,Wind,5.2,"MW, basis not stated",,2003.0,,,38.86,-9.2265,gppd
+141419,Bordeira,Wind,24.0,"MW, basis not stated",,2009.0,,,37.2335,-8.8041,gppd
+141420,Bornes,Wind,60.0,"MW, basis not stated",,2009.0,,,41.4638,-6.9626,gppd
+141421,Borninhos,Wind,2.0,"MW, basis not stated",,2004.0,,,41.4829,-6.9375,gppd
+141422,Bouçoais-Sonim,Hydro,9.9,"MW, basis not stated",,2006.0,,,41.7277,-7.1954,gppd
+141423,Bouçã,Hydro,44.0,"MW, basis not stated",,1955.0,,,39.8533,-8.2188,gppd
+141424,Bragadas,Hydro,10.1,"MW, basis not stated",,1999.0,,,41.5413,-7.7891,gppd
+141425,Bragado,Hydro,3.1,"MW, basis not stated",,1998.0,,,41.5814,-7.6801,gppd
+141426,Braval (Ecoparque),"Other (biomass, waste, geothermal, ...)",1.1,"MW, basis not stated",,2011.0,,,41.5807,-8.3141,gppd
+141427,Bravo,Wind,16.0,"MW, basis not stated",,2009.0,,,39.9092,-8.0458,gppd
+141428,Bruceira,Hydro,1.6,"MW, basis not stated",,1928.0,,,39.5264,-7.6103,gppd
+141429,Bugalheira,Hydro,1.4,"MW, basis not stated",,1991.0,,,37.5497,-8.7131,gppd
+141430,Bulgueira,Wind,2.4,"MW, basis not stated",,2003.0,,,41.5289,-7.7193,gppd
+141431,Bustelo,Wind,18.0,"MW, basis not stated",,2009.0,,,41.0032,-7.9955,gppd
+141432,Cabeço Alto,Wind,11.7,"MW, basis not stated",,2000.0,,,41.876,-7.8364,gppd
+141433,Cabeço da Rainha,Wind,22.2,"MW, basis not stated",,2000.0,,,39.8555,-7.9142,gppd
+141435,Cabeço do Carvalho,Wind,1.11,"MW, basis not stated",,1996.0,,,33.0586,-16.3636,gppd
+141436,Cabril,Wind,20.2,"MW, basis not stated",,2002.0,,,40.9638,-8.0335,gppd
+141437,Cadafaz,Wind,10.2,"MW, basis not stated",,2001.0,,,40.1066,-8.0403,gppd
+141438,Cadraço,Wind,1.2,"MW, basis not stated",,2004.0,,,40.5561,-8.1948,gppd
+141439,Caldas,Wind,10.0,"MW, basis not stated",,2005.0,,,39.2948,-9.0126,gppd
+141440,Caldeirão,Hydro,40.0,"MW, basis not stated",,1994.0,,,40.5317,-7.3296,gppd
+141441,Calheta,Hydro,4.7,"MW, basis not stated",,1953.0,,,32.7289,-17.1751,gppd
+141442,Candal / Coelheira,Wind,40.0,"MW, basis not stated",,2006.0,,,40.8404,-8.1606,gppd
+141443,Candemil,Hydro,2.0,"MW, basis not stated",,2011.0,,,41.2468,-7.9745,gppd
+141444,Canedo,Hydro,10.0,"MW, basis not stated",,2008.0,,,41.6204,-7.7394,gppd
+141445,Caneiro,Hydro,1.6,"MW, basis not stated",,2002.0,,,41.3728,-8.3444,gppd
+141446,Caniçada,Hydro,62.0,"MW, basis not stated",,1954.0,,,41.6529,-8.2309,gppd
+141447,Caramulo,Wind,90.0,"MW, basis not stated",,2006.0,,,40.6198,-8.1508,gppd
+141448,Caravelas,Wind,1.2,"MW, basis not stated",,2000.0,,,41.3549,-7.7709,gppd
+141449,Carregal,Hydro,5.5,"MW, basis not stated",,1996.0,,,40.8072,-8.2438,gppd
+141450,Carreço-Outeiro,Wind,20.7,"MW, basis not stated",,2004.0,,,41.7579,-8.8176,gppd
+141451,Carreço-Outeiro II,Wind,13.8,"MW, basis not stated",,2010.0,,,41.7567,-8.8083,gppd
+141452,Casais,Wind,2.0,"MW, basis not stated",,2007.0,,,41.0083,-8.0822,gppd
+141453,Casal,Hydro,1.1,"MW, basis not stated",,1994.0,,,41.5444,-8.0167,gppd
+141454,Castanheira,Wind,4.0,"MW, basis not stated",,2004.0,,,41.3894,-6.6085,gppd
+141455,Catapereiro,Hydro,7.2,"MW, basis not stated",,2002.0,,,41.0912,-7.2715,gppd
+141456,Catefica,Wind,18.0,"MW, basis not stated",,2004.0,,,39.0417,-9.2324,gppd
+141457,Cefra,Hydro,1.1,"MW, basis not stated",,1995.0,,,41.5053,-7.9694,gppd
+141458,Cela,Wind,2.0,"MW, basis not stated",,2006.0,,,39.5383,-9.0498,gppd
+141459,Cercosa,Hydro,4.2,"MW, basis not stated",,1992.0,,,40.6703,-8.2469,gppd
+141460,Chaminé,Wind,6.9,"MW, basis not stated",,2004.0,,,37.8659,-8.7512,gppd
+141461,Chiqueiro,Wind,4.0,"MW, basis not stated",,2007.0,,,40.154,-7.7752,gppd
+141462,Chã do Guilhado,Wind,2.0,"MW, basis not stated",,2009.0,,,41.503,-7.6186,gppd
+141463,Chão Falcão,Wind,80.5,"MW, basis not stated",,2005.0,,,39.6093,-8.7551,gppd
+141464,Cinfães,Wind,8.0,"MW, basis not stated",,2009.0,,,41.0252,-8.0892,gppd
+141465,Coentral Safra,Wind,41.8,"MW, basis not stated",,2006.0,,,40.0602,-8.1639,gppd
+141466,Cogeração Amorim,"Other (biomass, waste, geothermal, ...)",1.1,"MW, basis not stated",,2004.0,,,40.9821,-8.5465,gppd
+141467,Cogeração Caima,"Other (biomass, waste, geothermal, ...)",9.0,"MW, basis not stated",,2001.0,,,39.4723,-8.3327,gppd
+141468,Cogeração Celbi,"Other (biomass, waste, geothermal, ...)",70.0,"MW, basis not stated",,1987.0,,,40.0522,-8.8763,gppd
+141469,Cogeração Celtejo,"Other (biomass, waste, geothermal, ...)",30.0,"MW, basis not stated",,1992.0,,,39.6622,-7.672,gppd
+141470,Cogeração EUROPA&C Energia Viana,"Other (biomass, waste, geothermal, ...)",38.8,"MW, basis not stated",,2002.0,,,41.6996,-8.7139,gppd
+141471,Cogeração SIAF,"Other (biomass, waste, geothermal, ...)",4.0,"MW, basis not stated",,1996.0,,,40.5848,-7.7916,gppd
+141472,Cogeração da Figueira da Foz (Lavos),"Other (biomass, waste, geothermal, ...)",95.0,"MW, basis not stated",,2004.0,,,40.0576,-8.8595,gppd
+141473,Cogeração de Cacia,"Other (biomass, waste, geothermal, ...)",35.1,"MW, basis not stated",,2005.0,,,40.687,-8.5897,gppd
+141474,Cogeração de Setúbal,"Other (biomass, waste, geothermal, ...)",53.9,"MW, basis not stated",,2004.0,,,38.4935,-8.8108,gppd
+141475,Coimbra (CITVRSU),"Other (biomass, waste, geothermal, ...)",3.2,"MW, basis not stated",,2012.0,,,40.2878,-8.4725,gppd
+141476,Corvete,Hydro,2.4,"MW, basis not stated",,1972.0,,,41.3965,-8.1793,gppd
+141477,Costa Vicentina,Wind,10.0,"MW, basis not stated",,2005.0,,,37.853,-8.7286,gppd
+141478,Covas do Barroso,Hydro,6.6,"MW, basis not stated",,1996.0,,,41.6305,-7.7949,gppd
+141479,Degracias,Wind,20.0,"MW, basis not stated",,2005.0,,,40.0227,-8.5163,gppd
+141480,Desterro,Hydro,13.2,"MW, basis not stated",,1959.0,,,40.3984,-7.6869,gppd
+141481,Dirão da Rua,Wind,2.6,"MW, basis not stated",,2004.0,,,40.3519,-7.1824,gppd
+141482,Enerfer I,Wind,8.0,"MW, basis not stated",,2012.0,,,39.7666,-7.5785,gppd
+141483,Ermal,Hydro,10.0,"MW, basis not stated",,1937.0,,,41.5781,-8.1528,gppd
+141484,Ermida,Hydro,8.5,"MW, basis not stated",,1993.0,,,40.9205,-7.963,gppd
+141485,Ermida (Ribeiradio),Hydro,7.0,"MW, basis not stated",,2015.0,,,40.7422,-8.3194,gppd
+141486,Espiga,Wind,6.0,"MW, basis not stated",,2005.0,,,41.8366,-8.8321,gppd
+141487,Espinhaço do Cão,Wind,10.0,"MW, basis not stated",,2008.0,,,37.22,-8.7834,gppd
+141488,Fagilde,Hydro,2.4,"MW, basis not stated",,1998.0,,,40.6292,-7.8255,gppd
+141489,Fajã da Nogueira,Hydro,2.4,"MW, basis not stated",,1971.0,,,32.7432,-16.9069,gppd
+141490,Fajã dos Padres,Hydro,1.7,"MW, basis not stated",,1993.0,,,32.6547,-17.0218,gppd
+141491,Fanhões,Wind,18.0,"MW, basis not stated",,2005.0,,,38.8926,-9.146,gppd
+141492,Feiticeiro (Baixo Sabor - Jusante),Hydro,36.0,"MW, basis not stated",,2015.0,,,41.202,-7.0936,gppd
+141493,Felgar,Wind,8.0,"MW, basis not stated",,2007.0,,,41.1699,-6.984,gppd
+141494,Figueiral,Wind,1.5,"MW, basis not stated",,2002.0,,,36.9486,-25.131,gppd
+141495,Fonte da Mesa,Wind,10.2,"MW, basis not stated",,1996.0,,,41.0948,-7.8687,gppd
+141496,Fonte da Mesa II,Wind,10.0,"MW, basis not stated",,2010.0,,,41.0863,-7.87,gppd
+141497,Fonte da Quelha,Wind,13.5,"MW, basis not stated",,2004.0,,,41.0117,-8.1008,gppd
+141498,Fonte do Juncal,Wind,8.06,"MW, basis not stated",,1992.0,,,32.7506,-17.0666,gppd
+141499,Frades II,Hydro,780.0,"MW, basis not stated",,,,,41.6934,-8.0279,gppd
+141500,France,Hydro,7.0,"MW, basis not stated",,1974.0,,,41.8792,-8.7061,gppd
+141501,Freigil,Hydro,4.6,"MW, basis not stated",,1988.0,,,41.075,-8.0233,gppd
+141502,Freita I,Wind,18.4,"MW, basis not stated",,2006.0,,,40.8839,-8.2633,gppd
+141503,Freita II,Wind,18.4,"MW, basis not stated",,2006.0,,,40.8758,-8.2457,gppd
+141504,Fráguas,Hydro,3.2,"MW, basis not stated",,1993.0,,,40.8378,-7.7843,gppd
+141505,Fábrica Têxtil de Vizela,Hydro,1.2,"MW, basis not stated",,2004.0,,,41.3769,-8.3283,gppd
+141506,Gameiro,Hydro,1.4,"MW, basis not stated",,1962.0,,,38.955,-8.1102,gppd
+141507,Gardunha,Wind,114.0,"MW, basis not stated",,2007.0,,,40.0695,-7.6647,gppd
+141508,Gevancas II,Wind,11.5,"MW, basis not stated",,2013.0,,,41.3977,-7.7934,gppd
+141509,Gi,Wind,6.4,"MW, basis not stated",,2000.0,,,38.9687,-9.0855,gppd
+141510,Graminhais,Wind,9.0,"MW, basis not stated",,2012.0,,,37.7976,-25.2569,gppd
+141511,Granja do Tedo,Hydro,2.2,"MW, basis not stated",,2008.0,,,41.0642,-7.6148,gppd
+141512,Guarda,Wind,8.0,"MW, basis not stated",,2007.0,,,40.5539,-7.2846,gppd
+141513,Guerreiros,Wind,18.0,"MW, basis not stated",,2008.0,,,37.2254,-8.7583,gppd
+141514,Guilhofrei,Hydro,4.0,"MW, basis not stated",,1939.0,,,41.5811,-8.1428,gppd
+141515,Idanha-a-Nova,Hydro,2.5,"MW, basis not stated",,1970.0,,,39.9447,-7.2011,gppd
+141516,Igreja Nova,Wind,7.2,"MW, basis not stated",,1999.0,,,38.9098,-9.276,gppd
+141517,Incineradora da Terceira,"Other (biomass, waste, geothermal, ...)",2.8,"MW, basis not stated",,2016.0,,,38.6818,-27.1806,gppd
+141518,Inverno da Calheta,Hydro,7.3,"MW, basis not stated",,1992.0,,,32.7215,-17.1789,gppd
+141519,Janeiro de Cima,Hydro,7.9,"MW, basis not stated",,1995.0,,,40.0655,-7.8055,gppd
+141520,Joguinho,Wind,26.0,"MW, basis not stated",,2006.0,,,39.1004,-9.167,gppd
+141521,LIPOR II,"Other (biomass, waste, geothermal, ...)",29.0,"MW, basis not stated",,1999.0,,,41.2285,-8.6498,gppd
+141522,Lagoa Funda,Wind,12.0,"MW, basis not stated",,2011.0,,,37.1196,-8.8854,gppd
+141523,Lagoa de D. João e Feirão,Wind,34.0,"MW, basis not stated",,2008.0,,,41.0317,-7.9352,gppd
+141524,Lameira,Wind,10.4,"MW, basis not stated",,2005.0,,,40.967,-8.0284,gppd
+141525,Lares,Gas,826.0,"MW, basis not stated",,2009.0,,,40.1245,-8.775,gppd
+141526,Leiria (Central de Valorização Orgânica),"Other (biomass, waste, geothermal, ...)",1.7,"MW, basis not stated",,2011.0,,,39.7321,-8.8828,gppd
+141527,Leomil,Wind,16.1,"MW, basis not stated",,2007.0,,,40.9575,-7.659,gppd
+141528,Lindoso,Hydro,44.1,"MW, basis not stated",,1922.0,,,41.8595,-8.2704,gppd
+141529,Lipor - Valongo,"Other (biomass, waste, geothermal, ...)",2.6,"MW, basis not stated",,2009.0,,,41.1995,-8.5458,gppd
+141530,Loiral,Wind,5.1,"MW, basis not stated",,2009.0,,,32.7452,-17.1036,gppd
+141531,Loiral II,Wind,6.0,"MW, basis not stated",,2011.0,,,32.7422,-17.0974,gppd
+141532,Lomba da Seixa,Wind,13.0,"MW, basis not stated",,2001.0,,,41.6024,-7.8958,gppd
+141534,Lomba do Vale,Wind,21.1,"MW, basis not stated",,2010.0,,,41.6026,-7.9896,gppd
+141535,Lourido,Hydro,2.8,"MW, basis not stated",,2012.0,,,41.3948,-8.1974,gppd
+141536,Lourinhã I,Wind,20.7,"MW, basis not stated",,2013.0,,,39.3004,-9.2765,gppd
+141538,Lousã,Wind,35.0,"MW, basis not stated",,2006.0,,,40.1005,-8.18,gppd
+141539,Lousã II,Wind,50.0,"MW, basis not stated",,2009.0,,,40.0598,-8.2073,gppd
+141540,Madrinha,Wind,10.0,"MW, basis not stated",,2006.0,,,37.3067,-8.6188,gppd
+141541,Mafômedes,Wind,4.2,"MW, basis not stated",,2008.0,,,41.2206,-7.9245,gppd
+141542,Mairos 1,Wind,2.6,"MW, basis not stated",,2006.0,,,41.8436,-7.3374,gppd
+141543,Malhadas Góis,Wind,9.9,"MW, basis not stated",,2001.0,,,40.0909,-8.0588,gppd
+141544,Malhadizes,Wind,12.0,"MW, basis not stated",,2005.0,,,40.0128,-8.2974,gppd
+141545,Malhanito,Wind,66.7,"MW, basis not stated",,2012.0,,,37.3302,-7.8044,gppd
+141546,Manteigas,Hydro,6.5,"MW, basis not stated",,2000.0,,,40.3885,-7.5445,gppd
+141547,Maranhão,Hydro,6.1,"MW, basis not stated",,1958.0,,,39.0152,-7.9756,gppd
+141548,Maravilha I,Wind,6.0,"MW, basis not stated",,2009.0,,,39.0707,-9.2235,gppd
+141549,Maravilha II,Wind,4.0,"MW, basis not stated",,2009.0,,,39.0565,-9.1992,gppd
+141550,Marvila,Wind,12.0,"MW, basis not stated",,2008.0,,,39.5701,-8.6888,gppd
+141551,Mato da Cruz (Aterro Sanitário),"Other (biomass, waste, geothermal, ...)",1.7,"MW, basis not stated",,2011.0,,,38.9186,-9.0712,gppd
+141552,Meadas,Wind,9.0,"MW, basis not stated",,2005.0,,,41.113,-7.854,gppd
+141553,Meia Serra (Estação de Tratamento de Resíduos),"Other (biomass, waste, geothermal, ...)",8.0,"MW, basis not stated",,2003.0,,,32.6507,-16.9046,gppd
+141554,Meimoa,Hydro,5.7,"MW, basis not stated",,2010.0,,,40.2597,-7.1389,gppd
+141555,Meroicinha,Wind,9.0,"MW, basis not stated",,2003.0,,,41.3716,-7.7577,gppd
+141556,Meroicinha II,Wind,15.0,"MW, basis not stated",,2011.0,,,41.387,-7.7491,gppd
+141557,Mesa do Galo I,Hydro,1.6,"MW, basis not stated",,1996.0,,,41.6587,-7.9797,gppd
+141558,Milagres,Wind,6.0,"MW, basis not stated",,2009.0,,,39.0353,-9.1401,gppd
+141559,Moinho Velho,Wind,1.8,"MW, basis not stated",,2004.0,,,38.9839,-9.1055,gppd
+141560,Moinho de Manique,Wind,2.6,"MW, basis not stated",,2004.0,,,38.8956,-9.2376,gppd
+141561,Moinho dos Chãos,Wind,1.8,"MW, basis not stated",,1992.0,,,37.9563,-8.8389,gppd
+141562,Montargil,Hydro,3.6,"MW, basis not stated",,1970.0,,,39.0542,-8.1766,gppd
+141563,Montezinho,Hydro,1.4,"MW, basis not stated",,1996.0,,,41.9376,-6.7752,gppd
+141564,Montijo,Wind,2.0,"MW, basis not stated",,2005.0,,,39.0223,-9.1393,gppd
+141565,Mosqueiros,Wind,8.0,"MW, basis not stated",,2008.0,,,40.4605,-7.3461,gppd
+141567,Mosteiro,Wind,9.1,"MW, basis not stated",,2004.0,,,40.3094,-7.1472,gppd
+141568,Mougueiras,Wind,8.0,"MW, basis not stated",,2009.0,,,39.908,-7.832,gppd
+141569,Mourisca,Wind,38.0,"MW, basis not stated",,2007.0,,,40.9472,-7.8051,gppd
+141570,Nave,Wind,38.0,"MW, basis not stated",,2007.0,,,40.9395,-7.7717,gppd
+141571,Negrelo e Guilhado,Wind,22.3,"MW, basis not stated",,2009.0,,,41.475,-7.6272,gppd
+141572,Norte (ETAR),"Other (biomass, waste, geothermal, ...)",1.4,"MW, basis not stated",,2009.0,,,39.8952,-8.9101,gppd
+141573,Nunes,Hydro,8.7,"MW, basis not stated",,1995.0,,,41.825,-6.9544,gppd
+141574,Odivelas,Hydro,2.5,"MW, basis not stated",,2010.0,,,38.1852,-8.1153,gppd
+141575,Oeste (Aterro Sanitário),"Other (biomass, waste, geothermal, ...)",1.1,"MW, basis not stated",,2011.0,,,39.1119,-9.0854,gppd
+141576,Ortiga,Wind,13.4,"MW, basis not stated",,2006.0,,,40.0051,-8.2365,gppd
+141577,Outeiro,Wind,30.0,"MW, basis not stated",,2005.0,,,41.334,-7.8362,gppd
+141578,Ovadas,Hydro,5.6,"MW, basis not stated",,1993.0,,,41.0558,-8.2487,gppd
+141579,Padrela,Wind,7.5,"MW, basis not stated",,2004.0,,,41.4384,-7.6498,gppd
+141580,Pagade,Hydro,1.9,"MW, basis not stated",,1993.0,,,41.8842,-8.6785,gppd
+141581,Palhal,Hydro,2.6,"MW, basis not stated",,1991.0,,,40.7428,-8.4608,gppd
+141582,Palmela (Ecoparque),"Other (biomass, waste, geothermal, ...)",2.4,"MW, basis not stated",,2011.0,,,38.616,-8.9804,gppd
+141583,Pampilhosa da Serra,Wind,114.0,"MW, basis not stated",,2005.0,,,40.1205,-7.9462,gppd
+141584,Paradela,Hydro,54.0,"MW, basis not stated",,1956.0,,,41.7688,-7.95,gppd
+141585,Paredes,Hydro,3.4,"MW, basis not stated",,1996.0,,,40.7523,-8.173,gppd
+141586,Passarinho,Wind,12.0,"MW, basis not stated",,2005.0,,,38.982,-9.174,gppd
+141587,Paul da Serra,Wind,6.0,"MW, basis not stated",,2010.0,,,32.7644,-17.0651,gppd
+141588,Paul da Serra (ENEREEM),Wind,3.3,"MW, basis not stated",,2003.0,,,32.759,-17.0682,gppd
+141589,Paus,Hydro,4.0,"MW, basis not stated",,1993.0,,,41.9146,-8.5902,gppd
+141590,Pedras,Wind,10.2,"MW, basis not stated",,2009.0,,,32.7426,-17.0587,gppd
+141591,Pedrógão,Hydro,10.0,"MW, basis not stated",,2006.0,,,38.1101,-7.6296,gppd
+141592,Pego C.C.,Gas,837.0,"MW, basis not stated",,,,,39.4689,-8.1113,gppd
+141593,Pego do Altar,Hydro,2.0,"MW, basis not stated",,1949.0,,,38.418,-8.3919,gppd
+141594,Pego power station,Coal,682.0,"MW, basis not stated",,1994.0,Tejo Energia SA,,39.468,-8.1097,gppd
+141595,Pena Suar,Wind,16.0,"MW, basis not stated",,1998.0,,,41.2927,-7.9216,gppd
+141596,Penacova,Hydro,9.6,"MW, basis not stated",,2001.0,,,40.2975,-8.2487,gppd
+141597,Penafiel (Aterro Sanitário),"Other (biomass, waste, geothermal, ...)",1.0,"MW, basis not stated",,2009.0,,,41.0714,-8.3522,gppd
+141598,Penamacor,Wind,123.8,"MW, basis not stated",,2006.0,,,40.2064,-7.2489,gppd
+141599,Penedo Ruivo,Wind,13.0,"MW, basis not stated",,2005.0,,,41.2358,-7.9083,gppd
+141600,Penhas Altas,Hydro,1.6,"MW, basis not stated",,1998.0,,,41.231,-8.4136,gppd
+141601,Penide,Hydro,4.9,"MW, basis not stated",,1951.0,,,41.5489,-8.5372,gppd
+141602,Perdigão,Wind,2.0,"MW, basis not stated",,2007.0,,,39.7072,-7.7448,gppd
+141603,Pereira,Hydro,5.2,"MW, basis not stated",,2006.0,,,40.9199,-7.9648,gppd
+141604,Pico Alto,Wind,6.0,"MW, basis not stated",,2007.0,,,37.2633,-8.2332,gppd
+141605,Pico Vermelho,"Other (biomass, waste, geothermal, ...)",13.0,"MW, basis not stated",,2006.0,,,37.7789,-25.4904,gppd
+141606,Pico da Urze,Wind,1.8,"MW, basis not stated",,1991.0,,,38.6092,-27.9439,gppd
+141607,Picotinhos - Valérios,Wind,2.0,"MW, basis not stated",,2006.0,,,38.8883,-9.2005,gppd
+141608,Pinhal Interior,Wind,144.0,"MW, basis not stated",,2006.0,,,39.9416,-7.9655,gppd
+141609,Pinheiro,Wind,21.6,"MW, basis not stated",,2002.0,,,40.9718,-7.9821,gppd
+141610,Pinhel,Hydro,6.8,"MW, basis not stated",,2004.0,,,40.8243,-7.0832,gppd
+141611,Planalto Beirão (Aterro Sanitário),"Other (biomass, waste, geothermal, ...)",3.9,"MW, basis not stated",,2010.0,,,40.4708,-8.157,gppd
+141612,Ponte Europa,Hydro,1.0,"MW, basis not stated",,2007.0,,,41.4807,-7.1878,gppd
+141613,Ponte da Esperança,Hydro,2.8,"MW, basis not stated",,1942.0,,,41.5767,-8.1681,gppd
+141614,Ponte de Jugais,Hydro,20.3,"MW, basis not stated",,1923.0,,,40.3848,-7.705,gppd
+141615,Ponte do Bico,Hydro,2.2,"MW, basis not stated",,1994.0,,,41.6062,-8.4271,gppd
+141616,Portal da Freita,Wind,1.1,"MW, basis not stated",,1998.0,,,41.2675,-7.8965,gppd
+141617,Portela do Pereiro,Wind,7.8,"MW, basis not stated",,2014.0,,,39.4988,-8.8972,gppd
+141618,Pracana,Wind,2.0,"MW, basis not stated",,2006.0,,,39.5703,-7.826,gppd
+141619,Pracana,Hydro,41.0,"MW, basis not stated",,1993.0,,,39.565,-7.8122,gppd
+141620,Prado Novo,Hydro,2.9,"MW, basis not stated",,1996.0,,,41.902,-6.7389,gppd
+141621,Prados,Wind,39.1,"MW, basis not stated",,2013.0,,,40.5384,-7.3826,gppd
+141622,Praia Norte,Wind,2.0,"MW, basis not stated",,2012.0,,,41.6875,-8.8453,gppd
+141623,Pó,Wind,9.1,"MW, basis not stated",,2006.0,,,39.3034,-9.2146,gppd
+141624,Quinta do Lorde,Wind,2.55,"MW, basis not stated",,2009.0,,,32.7279,-17.0637,gppd
+141625,Rabaçal,Wind,2.0,"MW, basis not stated",,2005.0,,,40.029,-8.5042,gppd
+141626,Raia,Wind,128.8,"MW, basis not stated",,2011.0,,,40.4297,-7.2443,gppd
+141627,Raiva,Hydro,24.0,"MW, basis not stated",,1982.0,,,40.3096,-8.2488,gppd
+141628,Raposa (Aterro Sanitário),"Other (biomass, waste, geothermal, ...)",1.1,"MW, basis not stated",,2011.0,,,39.1192,-8.6007,gppd
+141629,Raposeira,Wind,5.5,"MW, basis not stated",,2014.0,,,37.0964,-8.8617,gppd
+141630,Rebordelo,Hydro,10.0,"MW, basis not stated",,2006.0,,,41.7556,-7.1764,gppd
+141631,Ribabelide,Wind,14.0,"MW, basis not stated",,2008.0,,,41.0146,-7.8735,gppd
+141632,Ribadouro,Hydro,3.1,"MW, basis not stated",,1993.0,,,41.0991,-8.0826,gppd
+141633,Ribamar,Wind,6.0,"MW, basis not stated",,2004.0,,,39.0055,-9.4053,gppd
+141634,Ribatejo,Gas,1176.0,"MW, basis not stated",,2005.0,,,39.0118,-8.9521,gppd
+141635,Ribeira Grande,"Other (biomass, waste, geothermal, ...)",15.8,"MW, basis not stated",,1994.0,,,37.8011,-25.5053,gppd
+141636,Ribeira da Janela,Hydro,3.2,"MW, basis not stated",,1965.0,,,32.8555,-17.1546,gppd
+141637,Ribeiradio,Hydro,73.6,"MW, basis not stated",,2015.0,,,40.7422,-8.3194,gppd
+141638,Ronfe,Hydro,1.0,"MW, basis not stated",,1913.0,,,41.4384,-8.3741,gppd
+141639,Roxo,Hydro,1.7,"MW, basis not stated",,2010.0,,,37.9303,-8.0812,gppd
+141640,Ruães,Hydro,1.8,"MW, basis not stated",,1998.0,,,41.5842,-8.4802,gppd
+141641,Sabugueiro I,Hydro,12.8,"MW, basis not stated",,1947.0,,,40.3967,-7.6625,gppd
+141642,Sabugueiro II,Hydro,10.0,"MW, basis not stated",,1993.0,,,40.3964,-7.6622,gppd
+141643,Salamonde,Hydro,42.0,"MW, basis not stated",,1953.0,,,41.6917,-8.0912,gppd
+141644,Salgueiros-Guilhado,Wind,12.6,"MW, basis not stated",,2009.0,,,41.49,-7.601,gppd
+141645,Salão,Wind,4.25,"MW, basis not stated",,2013.0,,,38.5969,-28.6701,gppd
+141646,Santa Helena,Wind,4.0,"MW, basis not stated",,2005.0,,,41.0054,-7.8073,gppd
+141647,Santa Luzia,Hydro,24.4,"MW, basis not stated",,1943.0,,,40.0897,-7.8579,gppd
+141648,Santa Quitéria,Hydro,1.7,"MW, basis not stated",,1993.0,,,32.6616,-16.9503,gppd
+141649,Sardinha,Wind,26.0,"MW, basis not stated",,2008.0,,,38.8741,-9.2219,gppd
+141650,Seixal (Ecoparque),"Other (biomass, waste, geothermal, ...)",1.9,"MW, basis not stated",,2004.0,,,38.6105,-9.1477,gppd
+141651,Seixinhos,Wind,10.4,"MW, basis not stated",,2006.0,,,41.207,-7.8862,gppd
+141652,Senhora da Vitória,Wind,12.0,"MW, basis not stated",,2004.0,,,39.6316,-9.0744,gppd
+141653,Senhora de Monforte,Hydro,10.0,"MW, basis not stated",,1993.0,,,40.8174,-7.0293,gppd
+141654,Senhora do Castelo I,Wind,1.2,"MW, basis not stated",,2003.0,,,41.0337,-8.1505,gppd
+141656,Senhora do Porto,Hydro,8.8,"MW, basis not stated",,1945.0,,,41.5558,-8.2189,gppd
+141657,Senhora do Salto,Hydro,3.8,"MW, basis not stated",,1993.0,,,41.1274,-8.4324,gppd
+141658,Senhora do Socorro,Wind,8.0,"MW, basis not stated",,2006.0,,,39.0207,-9.2075,gppd
+141659,Seramena,Wind,2.0,"MW, basis not stated",,2011.0,,,39.0004,-9.1404,gppd
+141660,Sermonde (Aterro Sanitário),"Other (biomass, waste, geothermal, ...)",4.5,"MW, basis not stated",,2004.0,,,41.0461,-8.5913,gppd
+141661,Serpa,Hydro,1.7,"MW, basis not stated",,2010.0,,,37.9921,-7.6045,gppd
+141662,Serra Alta,Wind,2.0,"MW, basis not stated",,2009.0,,,40.3179,-6.8966,gppd
+141663,Serra d`El Rei,Wind,21.71,"MW, basis not stated",,2006.0,,,39.3217,-9.2659,gppd
+141664,Serra da Amêndoa,Wind,19.4,"MW, basis not stated",,2002.0,,,39.6222,-8.0282,gppd
+141665,Serra da Boa Viagem,Wind,6.0,"MW, basis not stated",,2010.0,,,40.197,-8.8565,gppd
+141666,Serra da Boneca - Torrão,Wind,2.0,"MW, basis not stated",,2007.0,,,41.0727,-8.3425,gppd
+141667,Serra da Boneca II,Wind,8.0,"MW, basis not stated",,2005.0,,,41.0594,-8.34,gppd
+141668,Serra da Cabreira,Wind,20.0,"MW, basis not stated",,2004.0,,,41.6483,-8.0434,gppd
+141669,Serra da Capucha,Wind,10.0,"MW, basis not stated",,2005.0,,,39.0607,-9.2597,gppd
+141670,Serra da Escusa,Wind,2.0,"MW, basis not stated",,2005.0,,,38.9675,-9.2438,gppd
+141671,Serra da Lage,Wind,4.5,"MW, basis not stated",,1999.0,,,39.6272,-7.9856,gppd
+141672,Serra de Alvoaça,Wind,36.1,"MW, basis not stated",,2007.0,,,40.2642,-7.6977,gppd
+141673,Serra de Todo-o-Mundo,Wind,10.0,"MW, basis not stated",,2004.0,,,39.2926,-9.0279,gppd
+141674,Serra de Água,Hydro,4.9,"MW, basis not stated",,1953.0,,,32.7435,-17.019,gppd
+141675,Serra do Alvão,Wind,42.0,"MW, basis not stated",,2008.0,,,41.4167,-7.7355,gppd
+141676,Serra do Barroso,Wind,18.0,"MW, basis not stated",,2003.0,,,41.6856,-7.8728,gppd
+141679,Serra do Cume,Wind,9.0,"MW, basis not stated",,2008.0,,,38.693,-27.1043,gppd
+141680,Serra do Cume Norte,Wind,3.6,"MW, basis not stated",,2013.0,,,38.6976,-27.103,gppd
+141681,Serra do Leiranco,Wind,32.2,"MW, basis not stated",,2014.0,,,41.7415,-7.6535,gppd
+141682,Serra do Mú,Wind,30.7,"MW, basis not stated",,2008.0,,,37.3759,-8.0889,gppd
+141683,Serra do Ralo,Wind,32.0,"MW, basis not stated",,2006.0,,,40.5793,-7.4009,gppd
+141684,Serra dos Candeeiros,Wind,111.0,"MW, basis not stated",,2005.0,,,39.4087,-8.9386,gppd
+141685,Sicó,Wind,20.0,"MW, basis not stated",,2008.0,,,39.9279,-8.5633,gppd
+141686,Sines power station,Coal,1296.0,"MW, basis not stated",,1986.0,EDP Produção,,37.9322,-8.8038,gppd
+141687,Sirigo,Wind,4.0,"MW, basis not stated",,2005.0,,,40.9637,-7.3903,gppd
+141688,Sistema Alforfa,Hydro,7.2,"MW, basis not stated",,1997.0,,,40.2758,-7.6118,gppd
+141689,Sobrado,Wind,8.0,"MW, basis not stated",,2009.0,,,40.9662,-8.0388,gppd
+141690,Sobral,Wind,14.0,"MW, basis not stated",,2006.0,,,38.9712,-9.1761,gppd
+141691,Socorridos,Hydro,24.0,"MW, basis not stated",,1990.0,,,32.6632,-16.9601,gppd
+141692,Sordo,Hydro,8.5,"MW, basis not stated",,1995.0,,,41.1697,-7.7886,gppd
+141693,Sotavento (Aterro Sanitário),"Other (biomass, waste, geothermal, ...)",1.2,"MW, basis not stated",,2011.0,,,37.1605,-7.5836,gppd
+141694,Soutinho,Hydro,3.2,"MW, basis not stated",,1993.0,,,40.6024,-8.2945,gppd
+141695,São Cristóvão,Wind,5.3,"MW, basis not stated",,2001.0,,,41.0724,-7.8778,gppd
+141696,São João,Wind,21.71,"MW, basis not stated",,2007.0,,,40.0216,-8.2888,gppd
+141697,São Macário,Wind,11.5,"MW, basis not stated",,2007.0,,,40.8702,-8.0787,gppd
+141699,São Mamede,Wind,6.9,"MW, basis not stated",,2006.0,,,38.9738,-9.2274,gppd
+141700,São Paio,Wind,10.0,"MW, basis not stated",,2005.0,,,41.9125,-8.7113,gppd
+141701,São Pedro,Wind,12.0,"MW, basis not stated",,2005.0,,,40.9943,-8.0913,gppd
+141702,São Pedro do Sul,Hydro,9.6,"MW, basis not stated",,1994.0,,,40.7604,-8.0438,gppd
+141703,Talhadas,Hydro,5.2,"MW, basis not stated",,1992.0,,,40.647,-8.3177,gppd
+141704,Tapada do Outeiro,Gas,990.0,"MW, basis not stated",,,,,41.07,-8.4587,gppd
+141705,Teixeiró,Wind,14.0,"MW, basis not stated",,2004.0,,,41.1953,-7.8894,gppd
+141706,Teixo,Hydro,7.0,"MW, basis not stated",,2008.0,,,40.5763,-8.2807,gppd
+141707,Tendais,Wind,12.0,"MW, basis not stated",,2007.0,,,41.0372,-8.1198,gppd
+141708,Termoeléctrica Centroliva,"Other (biomass, waste, geothermal, ...)",6.0,"MW, basis not stated",,1998.0,,,39.6566,-7.657,gppd
+141709,Termoeléctrica Terras de Sta. Maria,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",,2008.0,,,40.886,-8.4285,gppd
+141710,Termoeléctrica da Figueira da Foz,"Other (biomass, waste, geothermal, ...)",34.3,"MW, basis not stated",,2009.0,,,40.0529,-8.8762,gppd
+141711,Termoeléctrica da PALSER,"Other (biomass, waste, geothermal, ...)",3.0,"MW, basis not stated",,2010.0,,,39.8163,-8.1062,gppd
+141712,Termoeléctrica de Belmonte,"Other (biomass, waste, geothermal, ...)",2.0,"MW, basis not stated",,2010.0,,,40.3659,-7.3541,gppd
+141713,Termoeléctrica de Cacia,"Other (biomass, waste, geothermal, ...)",12.5,"MW, basis not stated",,2009.0,,,40.6852,-8.591,gppd
+141714,Termoeléctrica de Constância,"Other (biomass, waste, geothermal, ...)",13.7,"MW, basis not stated",,2009.0,,,39.4723,-8.3327,gppd
+141715,Termoeléctrica de Mortágua,"Other (biomass, waste, geothermal, ...)",9.0,"MW, basis not stated",,1999.0,,,40.3778,-8.1864,gppd
+141716,Termoeléctrica de Ródão,"Other (biomass, waste, geothermal, ...)",13.0,"MW, basis not stated",,2007.0,,,39.6621,-7.6715,gppd
+141717,Termoeléctrica de Setúbal,"Other (biomass, waste, geothermal, ...)",12.5,"MW, basis not stated",,2009.0,,,38.4916,-8.8113,gppd
+141718,Terra Fria,Wind,104.0,"MW, basis not stated",,2010.0,,,41.7783,-7.8747,gppd
+141719,Terragido,Hydro,8.5,"MW, basis not stated",,1992.0,,,41.2872,-7.7495,gppd
+141720,Terras Altas de Fafe,Wind,106.0,"MW, basis not stated",,2004.0,,,41.4841,-8.0671,gppd
+141721,Terras do Canto,Wind,2.4,"MW, basis not stated",,2005.0,,,38.4624,-28.2638,gppd
+141722,Terreiro das Bruxas,Wind,1.0,"MW, basis not stated",,2006.0,,,40.3045,-7.1641,gppd
+141723,Testos,Wind,24.0,"MW, basis not stated",,2008.0,,,40.9903,-7.8503,gppd
+141724,Tocha,Wind,9.0,"MW, basis not stated",,2012.0,,,40.324,-8.8092,gppd
+141725,Torga,Hydro,8.5,"MW, basis not stated",,1993.0,,,41.7061,-7.1175,gppd
+141726,Toutiço,Wind,102.0,"MW, basis not stated",,2008.0,,,40.1718,-7.8336,gppd
+141727,Touvedo,Hydro,22.0,"MW, basis not stated",,1993.0,,,41.8126,-8.3538,gppd
+141728,Trancoso,Wind,28.0,"MW, basis not stated",,2008.0,,,40.8566,-7.3813,gppd
+141729,Trandeiras,Wind,18.2,"MW, basis not stated",,2003.0,,,41.5467,-7.6897,gppd
+141730,Trutas,Hydro,2.2,"MW, basis not stated",,2009.0,,,41.8478,-6.9361,gppd
+141731,Túneis,Hydro,1.7,"MW, basis not stated",,1951.0,,,37.7465,-25.3072,gppd
+141732,Ucanha,Hydro,5.7,"MW, basis not stated",,2001.0,,,41.054,-7.7462,gppd
+141733,Vale Grande,Wind,12.3,"MW, basis not stated",,2011.0,,,40.187,-7.9197,gppd
+141734,Vale Soeiro,Hydro,4.4,"MW, basis not stated",,1993.0,,,40.8988,-7.9438,gppd
+141735,Vale de Estrela,Wind,25.3,"MW, basis not stated",,2014.0,,,40.4909,-7.2906,gppd
+141736,Vale de Galegos,Wind,27.8,"MW, basis not stated",,2010.0,,,39.0467,-9.3097,gppd
+141737,Vale de Madeira,Hydro,1.35,"MW, basis not stated",,2008.0,,,40.7981,-7.0148,gppd
+141738,Vale do Gaio,Hydro,1.0,"MW, basis not stated",,1949.0,,,38.2478,-8.2951,gppd
+141739,Vales,Hydro,3.2,"MW, basis not stated",,2009.0,,,41.4419,-7.4985,gppd
+141740,Valorsul (Central de Tratamento de Resíduos),"Other (biomass, waste, geothermal, ...)",50.6,"MW, basis not stated",,1998.0,,,38.8277,-9.0826,gppd
+141741,Valorsul (Central de Valorização Orgânica),"Other (biomass, waste, geothermal, ...)",1.7,"MW, basis not stated",,2005.0,,,38.7834,-9.2405,gppd
+141742,Varosa,Hydro,25.0,"MW, basis not stated",,1934.0,,,41.1208,-7.7761,gppd
+141743,Velada,Hydro,1.9,"MW, basis not stated",,1935.0,,,39.5914,-7.7092,gppd
+141744,Venda Nova,Hydro,90.0,"MW, basis not stated",,1951.0,,,41.6794,-7.9823,gppd
+141745,Vergão,Wind,13.0,"MW, basis not stated",,2003.0,,,39.7553,-7.9897,gppd
+141746,Viana do Castelo (Aterro Sanitário),"Other (biomass, waste, geothermal, ...)",2.0,"MW, basis not stated",,2010.0,,,41.6467,-8.7682,gppd
+141747,Videira,Wind,6.0,"MW, basis not stated",,2005.0,,,39.8729,-8.4022,gppd
+141748,Vidual,Wind,1.0,"MW, basis not stated",,2006.0,,,40.1291,-7.7945,gppd
+141749,Vila Cova,Hydro,23.4,"MW, basis not stated",,2001.0,,,40.3797,-7.7283,gppd
+141750,Vila Cova,Wind,34.5,"MW, basis not stated",,2014.0,,,41.315,-7.8975,gppd
+141751,Vila Franca de Xira,Wind,12.6,"MW, basis not stated",,2009.0,,,38.8903,-9.1181,gppd
+141752,Vila Lobos,Wind,10.0,"MW, basis not stated",,1998.0,,,41.0693,-7.8813,gppd
+141753,Vila Nova,Wind,26.0,"MW, basis not stated",,2004.0,,,40.0461,-8.2754,gppd
+141754,Vila Nova II,Wind,28.6,"MW, basis not stated",,2009.0,,,40.0537,-8.2523,gppd
+141755,Vila Viçosa,Hydro,4.0,"MW, basis not stated",,1993.0,,,40.9952,-8.2106,gppd
+141756,Vila do Bispo I,Wind,2.0,"MW, basis not stated",,1998.0,,,37.0988,-8.8613,gppd
+141757,Vila do Bispo II,Wind,10.5,"MW, basis not stated",,2003.0,,,37.0964,-8.8723,gppd
+141758,Vilar-Tabuaço,Hydro,58.0,"MW, basis not stated",,1965.0,,,40.9869,-7.5358,gppd
+141759,Vilarchão,Wind,2.0,"MW, basis not stated",,2005.0,,,41.6443,-8.0548,gppd
+141760,Viso,Wind,1.2,"MW, basis not stated",,2006.0,,,41.4083,-8.0674,gppd
+141761,Windplus,Wind,2.0,"MW, basis not stated",,2011.0,,,41.4313,-8.8423,gppd
+141762,Águas Frias,Hydro,2.4,"MW, basis not stated",,2002.0,,,40.8094,-8.0508,gppd
+153164,Central de Armazenamento de Energia da Ilha Terceira,Storage (BESS),15.0,"MW, basis not stated",,,,Eletricidade dos Açores,38.670025,-27.213449,osm
+153165,Central de Baterias Graciólica,Storage (BESS),7.425,"MW, basis not stated",,,,Graciólica,39.07387,-27.988418,osm
+153166,Central de Baterias da Vitória,Storage (BESS),15.0,"MW, basis not stated",,2022.0,,Empresa de Electricidade da Madeira,32.648234,-16.967202,osm
+171440,Sistema de Armazenamento de Energia da Ilha de São Miguel,Storage (BESS),20.0,"MW, basis not stated",,,,,37.781776,-25.612008,osm
+171442,Central Solar Sonnedix Acail,Solar PV,28.3,MWdc,,2026.0,,Sonnedix,40.871617,-8.565499,osm
+171444,Central Solar Sonnedix Felgueiras,Solar PV,39.9,MWdc,,2026.0,,Sonnedix,41.323552,-8.246382,osm
+172354,Central Fotovoltaica de Charneca das Lebres,Solar PV,15.3,MWdc,,2025.0,,EDP,37.229082,-8.799551,osm
+172734,Central Fotovoltaica de Alcochete (Hyperion),Solar PV,20.44,MWdc,,2026.0,,Hyperion Renewables,38.735588,-8.829789,osm
+173432,Central de Baterias do Caniçal,Storage (BESS),18.7,"MW, basis not stated",,,,,32.744109,-16.73574,osm
+173433,Central de Baterias do Porto Santo II,Storage (BESS),8.92,"MW, basis not stated",,2024.0,,,33.070327,-16.343075,osm
+173529,Central de Baterias do Porto Santo I,Storage (BESS),4.3,"MW, basis not stated",,2022.0,,,33.070869,-16.343187,osm
+181347,MEO PT,Data center,,,,,,MEO,38.05943,-8.113806,osm_dc
+181632,Minho Advanced Computing Centre,Data center,,,,,,Fundação para a Ciência e Tecnologia,41.403773,-8.391575,osm_dc
+181701,,Data center,,,,,,,41.177117,-8.642705,osm_dc
+181702,,Data center,,,,,,,41.163623,-8.638777,osm_dc
+175214,Equinix LS1,Data center,,,,,Equinix,Equinix,38.78791,-9.123328,osm_dc
+180941,NOS Imopolis II,Data center,,,,,,NOS,38.725119,-9.230542,osm_dc
+182571,NOS Imopolis I,Data center,,,,,,NOS,38.726022,-9.230628,osm_dc
+182952,Seixal Colocation Site,Data center,,,,,,TATA Communications,38.600002,-9.159857,osm_dc
+183521,Data Center Portugal Telecom da Covilhã,Data center,,,,,,Portugal Telecom,40.265479,-7.479523,osm_dc
+180257,Datacenter de Riba d'Ave,Data center,,,,,,REN;NOS,41.40368,-8.391602,osm_dc
+184673,,Data center,,,,,,,41.177722,-8.595026,osm_dc
+184674,,Data center,,,,,,,41.177721,-8.595138,osm_dc
+184675,,Data center,,,,,,,41.177788,-8.595133,osm_dc
+184676,,Data center,,,,,,,41.177885,-8.597519,osm_dc
+184856,Data Center IPT,Data center,,,,,,,39.599728,-8.388629,osm_dc
+180253,Start SIN01,Data center,,,,,,,37.934836,-8.812665,osm_dc
+185629,,Data center,,,,,,Altice,38.781267,-9.324495,osm_dc

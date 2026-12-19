@@ -1,0 +1,8 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+143758,Cove Power Station,Gas,65.6,"MW, basis not stated",,2009.0,T&TEC,,11.1425,-60.7913,gppd
+143759,Penal,Gas,236.0,"MW, basis not stated",,,Power Generation Company of Trinidad and Tobago,,10.1476,-61.4747,gppd
+143760,Point Lisas,Gas,852.0,"MW, basis not stated",,1999.0,Power Generation Company of Trinidad and Tobago,,10.4188,-61.4855,gppd
+143761,Port of Spain,Oil,260.0,"MW, basis not stated",,,Power Generation Company of Trinidad and Tobago,,10.6565,-61.5182,gppd
+143762,Scarborough,Oil,11.0,"MW, basis not stated",,,Power Generation Company of Trinidad and Tobago,,11.1847,-60.7378,gppd
+143763,Union Estate Power Station,Gas,720.0,"MW, basis not stated",,2012.0,Trinidad Generation Unlimited,Trinidad Generation Unlimited (TGU),10.2171,-61.6254,gppd
+183016,Microsoft,Data center,,,,,,Microsoft,10.671774,-61.539361,osm_dc

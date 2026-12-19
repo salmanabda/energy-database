@@ -1,0 +1,4 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+21977,Mafeteng Ha Ramarothole Solar Park,Solar PV,30.0,"MW, basis not stated",,2023.0,,,-29.809378,27.327811,osm
+140044,'Muela,Hydro,72.0,"MW, basis not stated",,,,,-28.7804,28.4535,gppd
+185207,,Data center,,,,,,,-29.306469,27.476732,osm_dc

@@ -1,0 +1,21 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+26606,مشروع ماس للطاقة الشمسية,Solar PV,54.0,"MW, basis not stated",,,,,17.612329,34.001093,osm
+143266,Atbara,Oil,15.1,"MW, basis not stated",,,,,17.7,34.0,gppd
+143267,El Jaili,Gas,319.0,"MW, basis not stated",,,,,16.12,32.692,gppd
+143268,El Obeid,Oil,14.3,"MW, basis not stated",,,,,13.1833,30.2167,gppd
+143269,Jebel Aulia Dam,Hydro,15.2,"MW, basis not stated",,,,,15.2396,32.4649,gppd
+143270,Jebel Aulia Dam,Hydro,15.2,"MW, basis not stated",,,,,15.2381,32.4857,gppd
+143271,Kenana,Oil,50.0,"MW, basis not stated",,,,,14.0333,33.1667,gppd
+143272,Khartoum North,Oil,351.0,"MW, basis not stated",,,,,15.65,32.563,gppd
+143273,Khasm El Girba,Hydro,11.01,"MW, basis not stated",,,,,14.9222,35.9083,gppd
+143274,Kilo-X Dit,Oil,260.0,"MW, basis not stated",,,,,15.5881,32.5342,gppd
+143275,Kilo-X Nec,Oil,33.5,"MW, basis not stated",,,,,15.6482,32.563,gppd
+143276,Kuku,Oil,23.0,"MW, basis not stated",,,,,5.8864,31.6856,gppd
+143277,Melut Sugar Factory,"Other (biomass, waste, geothermal, ...)",26.0,"MW, basis not stated",,,,,10.4333,32.2,gppd
+143278,Merowe,Hydro,1250.0,"MW, basis not stated",,,,,18.6667,32.05,gppd
+143279,Nyala,Oil,15.5,"MW, basis not stated",,,,,12.05,24.8833,gppd
+143280,Port Sudan,Oil,38.1,"MW, basis not stated",,,,,19.6158,37.2164,gppd
+143281,Rahad,Oil,12.6,"MW, basis not stated",,,,,12.7167,30.65,gppd
+143282,Roseires,Hydro,233.6,"MW, basis not stated",,,,,11.7988,34.3882,gppd
+143283,Sennar,Hydro,15.0,"MW, basis not stated",,,,,13.5667,33.6333,gppd
+143284,White Nile State,"Other (biomass, waste, geothermal, ...)",100.0,"MW, basis not stated",,,,,14.0724,32.4672,gppd

@@ -1,0 +1,23 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+90171,Qaradağ Günəş Elektrik Stansiyası,Solar PV,230.0,"MW, basis not stated",,,,,40.032378,49.347077,osm
+90175,Suraxanı GES,Solar PV,2.8,"MW, basis not stated",,2014.0,,,40.433031,50.054924,osm
+90550,Naxçıvan Günəş Elektrik Stansiyası,Solar PV,22.0,"MW, basis not stated",,2015.0,,,39.337787,45.447368,osm
+90554,Qobustan GES,Solar PV,2.863,"MW, basis not stated",,,,,40.540237,48.916892,osm
+129004,Astara ES,Gas,87.0,"MW, basis not stated",,2006.0,AzerEnerji,,38.456,48.875,gppd
+129005,Azerbaijan TPP,Oil,2400.0,"MW, basis not stated",,,AzerEnerji,,40.78,46.9901,gppd
+129006,Baku ES,Gas,105.0,"MW, basis not stated",,2007.0,AzerEnerji,,40.3734,49.9192,gppd
+129007,Baku TEC,Gas,107.0,"MW, basis not stated",,2000.0,AzerEnerji,,40.3734,49.9192,gppd
+129008,Gusar,Hydro,1.0,"MW, basis not stated",,2012.0,AzerEnerji,,41.3979,48.3308,gppd
+129009,Janub,Gas,780.0,"MW, basis not stated",,2013.0,AzerEnerji,,39.8943,48.9173,gppd
+129010,Khachmaz ES,Gas,87.0,"MW, basis not stated",,2006.0,AzerEnerji,,41.4635,48.806,gppd
+129011,Mingechevir,Hydro,402.0,"MW, basis not stated",,1953.0,AzerEnerji,,40.79,47.0287,gppd
+129012,Sangachal ES,Gas,299.0,"MW, basis not stated",,2008.0,AzerEnerji,,40.1794,49.47,gppd
+129013,Shamkir,Hydro,405.0,"MW, basis not stated",,,AzerEnerji,,40.9487,46.168,gppd
+129014,Shimal,Gas,400.0,"MW, basis not stated",,2002.0,AzerEnerji,,40.4995,50.2077,gppd
+129015,Sumqayit,Gas,525.0,"MW, basis not stated",,2009.0,AzerEnerji,,40.6036,49.6332,gppd
+129016,Varvara,Hydro,16.0,"MW, basis not stated",,1957.0,AzerEnerji,,40.6837,47.0926,gppd
+129017,Yenikend,Hydro,150.0,"MW, basis not stated",,2000.0,AzerEnerji,,40.9193,46.2829,gppd
+181582,İnformasiya mərkəzi,Data center,,,,,,,39.815638,46.751427,osm_dc
+177852,Pasha Technology Datacenter,Data center,,,,,,Pasha Technology,40.409521,49.833617,osm_dc
+183912,İT kursu,Data center,,,,,,,39.82527,46.767261,osm_dc
+185048,Zone 41,Data center,,,,,,,40.377088,49.88671,osm_dc

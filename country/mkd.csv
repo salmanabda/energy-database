@@ -1,0 +1,17 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+65478,,Solar PV,100.0,"MW, basis not stated",,,,,41.56973,21.011052,osm
+140067,Bitola Coal Power Plant Macedonia,Coal,675.0,"MW, basis not stated",,,,,41.058,21.4832,gppd
+140068,Globocica (Crn Drim) Hydroelectric Power Plant Macedonia,Hydro,42.0,"MW, basis not stated",,,,,41.3371,20.6347,gppd
+140069,Kalimantsi Hydroelectric Power Plant Macedonia,Hydro,12.6,"MW, basis not stated",,,,,41.9712,22.5781,gppd
+140070,Kozjak Hydroelectric Power Plant Macedonia,Hydro,80.0,"MW, basis not stated",,,,,41.8792,21.1921,gppd
+140071,Matka Hydroelectric Power Plant Macedonia,Hydro,9.6,"MW, basis not stated",,,,,41.9528,21.2982,gppd
+140072,Oslomej Coal Power Plant Macedonia,Coal,125.0,"MW, basis not stated",,,,,41.5824,21.0006,gppd
+140073,Raven Hydroelectric Power Plant Macedonia,Hydro,19.2,"MW, basis not stated",,,,,41.7791,20.8563,gppd
+140074,Spilje Hydroelectric Power Plant Macedonia,Hydro,84.0,"MW, basis not stated",,,,,41.4936,20.5054,gppd
+140075,Sveta Peka Hydroelectric Power Plant Macedonia,Hydro,36.4,"MW, basis not stated",,,,,41.9249,21.2647,gppd
+140076,Tikves Hydroelectric Power Plant Macedonia,Hydro,116.0,"MW, basis not stated",,,,,41.4035,21.9373,gppd
+140077,Vrben Hydroelectric Power Plant Macedonia,Hydro,12.8,"MW, basis not stated",,,,,41.7166,20.7219,gppd
+140078,Vrutok Hydroelectric Power Plant Macedonia,Hydro,150.0,"MW, basis not stated",,,,,41.7707,20.8377,gppd
+181348,Elektra,Data center,,,,,,,42.149829,21.298592,osm_dc
+177726,,Data center,,,,,,ФИНКИ,42.004205,21.409337,osm_dc
+185056,:IW Connect,Data center,,,,,,,41.026922,21.304064,osm_dc

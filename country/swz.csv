@@ -1,0 +1,14 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+22435,Nhlangano Sawmill,Solar PV,1.0,"MW, basis not stated",,,,Montigny,-27.094685,31.166936,osm
+22436,Lavumisa Solar Array,Solar PV,10.0,"MW, basis not stated",,2021.0,,Eswatini Electricity Corporation,-27.117069,31.724559,osm
+22438,,Solar PV,1.5,"MW, basis not stated",,,,,-26.514135,31.286022,osm
+22440,Eswatini Poultry Processors,Solar PV,1.0,"MW, basis not stated",,,,,-26.517471,31.298014,osm
+22442,RFM Hospital Solar Farm,Solar PV,1.0,"MW, basis not stated",,,,,-26.501177,31.361685,osm
+22444,Tambuti Estate,Solar PV,1.5,"MW, basis not stated",,,,Tambuti Estate,-26.735301,31.76628,osm
+22460,Tabankulu Estate,Solar PV,1.56,"MW, basis not stated",,,,,-26.136761,31.928931,osm
+143285,Edwaleni,Hydro,15.0,"MW, basis not stated",,,,,-26.5895,31.324,gppd
+143286,Lupohlo,Hydro,20.8,"MW, basis not stated",,,,,-26.3763,31.1552,gppd
+143287,Maguga Dam,Hydro,15.0,"MW, basis not stated",,,,,-26.0785,31.2616,gppd
+143288,Mhlume Mill,"Other (biomass, waste, geothermal, ...)",14.0,"MW, basis not stated",,,,,-26.0333,31.85,gppd
+143289,Simunye Mill,"Other (biomass, waste, geothermal, ...)",17.0,"MW, basis not stated",,,,,-26.1778,31.9073,gppd
+143290,Ubombo Mill,"Other (biomass, waste, geothermal, ...)",13.0,"MW, basis not stated",,,,,-26.7729,31.9416,gppd

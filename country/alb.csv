@@ -1,0 +1,15 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+58214,Nova Prospect,Solar PV,2.4,"MW, basis not stated",,2024.0,,Vega Energy,40.115497,19.778883,osm
+58215,Karavasta Solar,Solar PV,140.0,"MW, basis not stated",,,,Voltalia,40.845684,19.451079,osm
+65471,International Airport Zayed,Solar PV,12.5,"MW, basis not stated",,,,Vega Energy,42.027011,20.411567,osm
+86586,Sunny Side,Solar PV,120.0,"MW, basis not stated",,2024.0,,Vega Energy,40.742412,19.390249,osm
+86587,Banja floating solar plant,Solar PV,2.0,MWdc,,,,,40.959985,20.068035,osm
+128191,Bistrica 1,Hydro,27.0,"MW, basis not stated",,1965.0,,,39.9116,20.1047,gppd
+128192,Fierza,Hydro,500.0,"MW, basis not stated",,1978.0,,,42.2514,20.0431,gppd
+128193,Koman,Hydro,600.0,"MW, basis not stated",,1985.0,,,42.1033,19.8224,gppd
+128194,Lanabregas,Hydro,5.0,"MW, basis not stated",,1951.0,,,41.3428,19.8964,gppd
+128195,Shkopet,Hydro,24.0,"MW, basis not stated",,1963.0,,,41.6796,19.8305,gppd
+128196,Ulez,Hydro,25.0,"MW, basis not stated",,1958.0,,,41.6796,19.8936,gppd
+128197,Vau i Dijes,Hydro,250.0,"MW, basis not stated",,1971.0,,,42.0137,19.6359,gppd
+128198,Vlora,"Other (biomass, waste, geothermal, ...)",98.0,"MW, basis not stated",,,,,40.4874,19.434,gppd
+184124,ISPPro.al,Data center,,,,,,,42.121369,19.561237,osm_dc

@@ -1,0 +1,155 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11267,Amir Kabir Solar Power Plant,Solar PV,7.0,"MW, basis not stated",,,,,34.967212,48.56573,"gppd, osm"
+11268,Blue Earth 2,Solar PV,10.0,"MW, basis not stated",,,,,26.93,56.175,gppd
+11269,Ghadir,Solar PV,10.0,"MW, basis not stated",,,,,31.66,54.48,gppd
+11270,Isfahan,Solar PV,10.0,"MW, basis not stated",,,,,32.64,52.06,gppd
+11271,Khalij-e Fars,Solar PV,7.0,"MW, basis not stated",,,,,34.78,48.57,gppd
+11272,Khusf Solar PV Park,Solar PV,10.0,"MW, basis not stated",,,,,32.776495,58.918394,"gppd, osm"
+11273,Mokran Solar Farm Complex,Solar PV,20.0,"MW, basis not stated",,,,Mokran Solar Energy,30.088734,57.310836,"gppd, osm"
+11274,Yazd,Solar thermal (CSP),17.0,"MW, basis not stated",,2009.0,,,31.9545,54.0658,gppd
+26732,Sarvestan Solar Power Plant,Solar PV,4.0,"MW, basis not stated",,,,,29.283498,53.005729,osm
+26733,Nika Energy Solar Farm,Solar PV,10.0,"MW, basis not stated",,,,,29.567471,53.032122,osm
+26800,Qeshm Solar Power Plant,Solar PV,10.0,"MW, basis not stated",,,,,26.956373,56.163321,osm
+26805,Baft Solar Power Plant,Solar PV,10.0,"MW, basis not stated",,,,,29.213314,56.665591,osm
+26807,Nima Energy Solar Farm,Solar PV,10.0,"MW, basis not stated",,,,,29.756519,57.591842,osm
+26808,Chahak Solar Farm,Solar PV,10.0,"MW, basis not stated",,,,,29.836652,54.333611,osm
+89992,نیروگاه برق خورشیدی,Solar PV,10.0,"MW, basis not stated",,,,,32.195235,51.539095,osm
+89997,Jarghoye 1 Solar Power Plant,Solar PV,10.0,"MW, basis not stated",,2016.0,,,32.364511,52.149338,osm
+89998,Jarghoye 2 Solar Power Plant,Solar PV,10.0,"MW, basis not stated",,2016.0,,,32.368986,52.151381,osm
+90002,Persian Gulf Solar Power Plant,Solar PV,7.0,"MW, basis not stated",,2017.0,,,35.0118,48.756718,osm
+90003,BuAli Solar Power Plant,Solar PV,7.0,"MW, basis not stated",,,,,34.846585,48.979997,osm
+90004,Photovoltaic Power Plant of Shohada Hamedan,Solar PV,7.0,"MW, basis not stated",,2017.0,,Athos Solar,35.110858,48.787677,osm
+90005,Baba Taher Solar Power Plant,Solar PV,7.0,"MW, basis not stated",,,,,35.065641,48.998659,osm
+90010,,Solar PV,2.0,"MW, basis not stated",,,,,36.137734,49.73735,osm
+90012,,Solar PV,10.0,"MW, basis not stated",,,,,34.698546,50.91919,osm
+90013,Qom Solar Farm,Solar PV,10.0,"MW, basis not stated",,,,,34.766858,50.88786,osm
+90014,,Solar PV,1.0,"MW, basis not stated",,,,,34.263394,51.276557,osm
+90017,,Solar PV,10.0,"MW, basis not stated",,,,پارس ری انرژی بهار,35.339329,51.262385,osm
+90018,,Solar PV,1.0,"MW, basis not stated",,,,Alborz Niroo شرکت انرژی سازنده البرز نیرو,35.335364,51.267055,osm
+90470,,Solar PV,10.0,"MW, basis not stated",,,,,31.776654,54.54851,osm
+90472,Shahid Fakhrizadeh Solar Power Plant,Solar PV,10.0,"MW, basis not stated",,,,,32.400823,53.729829,osm
+90474,Maham Energy Solar Farm,Solar PV,10.0,"MW, basis not stated",,,,,32.344021,53.854938,osm
+90475,Pejvak Omran Kish Solar Farm,Solar PV,10.0,"MW, basis not stated",,,,,32.344859,53.862193,osm
+90477,نیروگاه خورشیدی نور ماهان,Solar PV,10.0,"MW, basis not stated",,,,,30.08736,57.316874,osm
+90481,,Solar PV,7.0,"MW, basis not stated",,,,,32.62309,59.787013,osm
+90483,Pasargad Solar Farm,Solar PV,10.0,"MW, basis not stated",,,,تابان انرژی,36.111988,54.341024,osm
+90484,,Solar PV,5.0,"MW, basis not stated",,,,,34.219208,59.983474,osm
+90546,Eqlid Solar Farm,Solar PV,10.0,"MW, basis not stated",,2017.0,,بانک سپه,30.917731,52.784142,osm
+90547,Abadeh Solar Farm,Solar PV,10.0,"MW, basis not stated",,,,,31.231864,52.479928,osm
+139348,Abadan C.C.,Gas,820.0,"MW, basis not stated",,2002.0,,,30.402,48.358,gppd
+139349,Ahwaz (ramiin),Oil,1903.0,"MW, basis not stated",,,,,31.5027,48.883,gppd
+139350,Aliabad Power Plant,Gas,1500.0,"MW, basis not stated",,2010.0,Iran Power Plant Investment Company,,36.9443,54.8902,gppd
+139351,Amir Kabir,Hydro,90.0,"MW, basis not stated",,1961.0,,,35.9564,51.089,gppd
+139352,Ardebil Sabalan,Gas,954.0,"MW, basis not stated",,2013.0,TAVANIR,,38.5315,48.1818,gppd
+139353,Ardestan,Gas,484.0,"MW, basis not stated",,2011.0,MAPNA Group,,33.396,52.5765,gppd
+139354,Asalooyeh,Oil,50.0,"MW, basis not stated",,2007.0,,,27.4866,52.659,gppd
+139355,Asaluyeh Power Plant,Gas,973.0,"MW, basis not stated",,2009.0,MAPNA Group,,27.4068,52.7818,gppd
+139356,Bandar Abbas,Gas,50.0,"MW, basis not stated",,2002.0,,,27.1467,56.1153,gppd
+139357,Bandar Abbas,Oil,1280.0,"MW, basis not stated",,,,,27.1467,56.1153,gppd
+139358,Bandar Imam,Gas,250.0,"MW, basis not stated",,2013.0,National Petrochemical Company,,30.4813,49.0836,gppd
+139359,Besat,Oil,247.5,"MW, basis not stated",,,,,35.6423,51.4273,gppd
+139360,Bistoon,Oil,640.0,"MW, basis not stated",,1995.0,,,34.3468,47.3575,gppd
+139361,Bushehr,Nuclear,1000.0,"MW, basis not stated",,2013.0,Nuclear Power Production & Developement Co. of Iran,Nuclear Power Production & Developement Co. of Iran,28.8298,50.8857,gppd
+139362,Chahbahar (Kenarak),Oil,64.0,"MW, basis not stated",,1978.0,,,25.2919,60.643,gppd
+139363,Damavand C.C.,Gas,2880.0,"MW, basis not stated",,2015.0,Moshanir,,35.4156,51.851,gppd
+139364,Dez,Hydro,520.0,"MW, basis not stated",,1962.0,,,32.6053,48.464,gppd
+139365,Dorood Zan Dam,Hydro,10.0,"MW, basis not stated",,1989.0,,,27.0517,53.6208,gppd
+139366,Fajr Petroshimi,Gas,585.0,"MW, basis not stated",,2005.0,,,30.453,49.086,gppd
+139367,Farg Darab,Oil,4.0,"MW, basis not stated",,2002.0,,,28.7519,54.5444,gppd
+139368,Fars,Gas,1034.0,"MW, basis not stated",,,,,29.3587,52.6155,gppd
+139369,Ferdosi C.C.,Gas,954.0,"MW, basis not stated",,2007.0,,,36.4481,59.4027,gppd
+139370,Gara Chilar,Hydro,130.0,"MW, basis not stated",,2015.0,Iran Water and Power Resources Development Company,,38.8658,46.5308,gppd
+139371,Genevah,Gas,484.0,"MW, basis not stated",,2014.0,MAPNA Group,,29.5387,50.7151,gppd
+139372,Ghaen,Oil,73.5,"MW, basis not stated",,,,,28.2013,58.4917,gppd
+139373,Gilan,Gas,184.0,"MW, basis not stated",,,,,37.1586,49.6329,gppd
+139374,Hormozgan (Khalije Fars),Gas,990.0,"MW, basis not stated",,,,,29.3587,52.6155,gppd
+139375,Iranshahr GT,Gas,324.0,"MW, basis not stated",,2014.0,Moshanir,,27.2293,60.4913,gppd
+139376,Jahrom,Gas,972.0,"MW, basis not stated",,2014.0,Moshanir,,28.7031,53.542,gppd
+139378,Jiroft,Hydro,32.0,"MW, basis not stated",,1977.0,,,28.678,57.7406,gppd
+139379,Kahak,Wind,100.0,"MW, basis not stated",,2014.0,,,36.1309,49.7262,gppd
+139380,Kalan,Hydro,115.5,"MW, basis not stated",,1998.0,,,35.807,51.7914,gppd
+139381,Kangan,Gas,164.0,"MW, basis not stated",,1995.0,,,28.8012,53.7733,gppd
+139382,Karkheh,Hydro,400.0,"MW, basis not stated",,,,,32.4858,48.1341,gppd
+139383,Karoune 3,Hydro,2000.0,"MW, basis not stated",,,,,31.8055,50.0893,gppd
+139384,Karoune 4,Hydro,765.0,"MW, basis not stated",,2011.0,Iran Water and Power Resources Development Company,,31.6001,50.471,gppd
+139385,Kazeroon,Gas,1372.0,"MW, basis not stated",,,,,29.5633,51.696,gppd
+139386,Kerman,Gas,1912.0,"MW, basis not stated",,,,,30.21,56.7932,gppd
+139387,Kharg Olefins,Gas,110.0,"MW, basis not stated",,2009.0,Petrochemical Industries Development Management Company (PIDMCO),,29.2702,50.2889,gppd
+139388,Khohrang Dam,Hydro,39.0,"MW, basis not stated",,,,,32.453,50.147,gppd
+139389,Khuy,Gas,348.0,"MW, basis not stated",,,,,38.4051,44.911,gppd
+139390,Kish,Gas,159.0,"MW, basis not stated",,,,,26.5578,54.0194,gppd
+139391,Koramshahr,Gas,954.0,"MW, basis not stated",,2008.0,,,30.3413,48.2424,gppd
+139392,Latyan,Hydro,45.0,"MW, basis not stated",,,,,35.7898,51.6785,gppd
+139393,Lousan (Shahid Beheshti),Gas,120.0,"MW, basis not stated",,1977.0,,,36.6206,49.5107,gppd
+139394,Maroun,Hydro,75.0,"MW, basis not stated",,2004.0,,,30.5959,50.2417,gppd
+139395,Mashhad,Gas,327.0,"MW, basis not stated",,,,,36.2713,59.6508,gppd
+139396,Masjed Soleyman,Hydro,2000.0,"MW, basis not stated",,2002.0,,,32.029,49.399,gppd
+139397,Mess Sarcheshmeh,Gas,154.0,"MW, basis not stated",,1977.0,,,29.2488,57.218,gppd
+139398,Mobin Petroshimi,Gas,738.0,"MW, basis not stated",,2006.0,,,27.5546,52.55,gppd
+139399,Montazare Ghaem,Gas,997.0,"MW, basis not stated",,,,,35.73,51.0055,gppd
+139400,Neishabour,Gas,941.0,"MW, basis not stated",,,,,36.2804,58.7774,gppd
+139401,Neka (Shahid Salimi),Oil,1779.6,"MW, basis not stated",,,,,36.8387,53.2593,gppd
+139402,Orumia,Gas,951.0,"MW, basis not stated",,2011.0,Arian Mahtaab Gostar Company,,37.3457,45.2651,gppd
+139403,Paresar,Gas,930.0,"MW, basis not stated",,2011.0,TAVANIR,,37.6378,49.0849,gppd
+139404,Qeshm Pasargard Power Plant,Gas,540.0,"MW, basis not stated",,,TAVANIR,,26.9279,55.9629,gppd
+139405,Qom,Gas,714.0,"MW, basis not stated",,,,,34.579,50.755,gppd
+139407,Rey,Gas,128.0,"MW, basis not stated",,,,,35.5207,51.4078,gppd
+139408,Rud'e Shur,Gas,954.0,"MW, basis not stated",,,,,35.413,50.904,gppd
+139409,Sabalan,Gas,696.0,"MW, basis not stated",,,,,37.2928,48.3658,gppd
+139410,Sahand,Oil,650.0,"MW, basis not stated",,,,,37.424,46.013,gppd
+139411,Sahid Montazere Ghaem,Oil,626.0,"MW, basis not stated",,,,,35.73,51.0,gppd
+139412,Sanandaj,Gas,636.0,"MW, basis not stated",,,,,35.3954,47.0306,gppd
+139413,Sefid Rood,Hydro,87.0,"MW, basis not stated",,1964.0,,,36.7434,49.4022,gppd
+139414,Semnan,Gas,25.0,"MW, basis not stated",,,,,35.5729,53.3971,gppd
+139415,Seymareh,Hydro,480.0,"MW, basis not stated",,2013.0,Iran Water and Power Resources Development Company,,33.2923,47.1982,gppd
+139416,Shahid Abbaspuor,Hydro,2000.0,"MW, basis not stated",,,,,32.0549,49.607,gppd
+139417,Shahid M. Montazeri,Oil,1600.0,"MW, basis not stated",,,,,32.7952,51.4959,gppd
+139418,Shahid Mofateh,Oil,100.0,"MW, basis not stated",,,,,35.128,48.852,gppd
+139419,Shahid Rajaee,Gas,2040.0,"MW, basis not stated",,,,,36.1595,50.2997,gppd
+139420,Shahid Salimi,Gas,435.0,"MW, basis not stated",,,,,36.8334,53.2521,gppd
+139421,Shahid Zanbagh (Yazd),Oil,97.0,"MW, basis not stated",,,,,31.8972,54.3675,gppd
+139422,Shariati,Gas,406.0,"MW, basis not stated",,,,,36.2369,59.7324,gppd
+139423,Shazand,Oil,1300.0,"MW, basis not stated",,,,,34.0,49.5,gppd
+139424,Shiraz,Gas,195.0,"MW, basis not stated",,,,,29.6036,52.5388,gppd
+139425,Shirkooh,Gas,484.0,"MW, basis not stated",,2012.0,TAVANIR,,31.9502,54.0947,gppd
+139426,Shirvan,Gas,1404.0,"MW, basis not stated",,2011.0,TAVANIR,,37.3397,58.0486,gppd
+139427,Shobaad,Gas,484.0,"MW, basis not stated",,2014.0,Mahtaab Gostar,,28.0524,57.7784,gppd
+139428,Shoot-e-Moghan,Hydro,13.0,"MW, basis not stated",,2002.0,,,38.9669,48.0733,gppd
+139429,Siahbishe,Hydro,1040.0,"MW, basis not stated",,2011.0,Iran Water and Power Resources Development Company,,36.2179,51.3047,gppd
+139430,Soltaniyeh,Gas,648.0,"MW, basis not stated",,2010.0,Iran Power Development Company,,36.5636,48.8042,gppd
+139431,South Isfahan (Chehelsotoon),Gas,418.0,"MW, basis not stated",,,,,32.258,51.527,gppd
+139432,Sufian,Gas,150.0,"MW, basis not stated",,1984.0,,,38.08,46.2919,gppd
+139433,Tabriz,Gas,987.0,"MW, basis not stated",,1978.0,,,38.0093,46.0981,gppd
+139434,Tabriz,Oil,650.0,"MW, basis not stated",,,,,38.08,46.2919,gppd
+139435,Tabriz Petroshimi,Gas,70.0,"MW, basis not stated",,1933.0,,,38.08,46.2919,gppd
+139436,Tarasht,Gas,50.0,"MW, basis not stated",,1959.0,,,35.724,51.3526,gppd
+139437,Touss,Gas,600.0,"MW, basis not stated",,2006.0,,,36.4464,59.4112,gppd
+139438,Upper Gotvand,Hydro,1016.0,"MW, basis not stated",,2012.0,Iran Water and Power Resources Development Company,,32.2607,48.9241,gppd
+139439,Yazd,Gas,120.0,"MW, basis not stated",,1998.0,,,31.9545,54.0658,gppd
+139441,Zagros,Gas,648.0,"MW, basis not stated",,2015.0,Tavanir,,34.3523,47.3637,gppd
+139442,Zahedan,Oil,100.0,"MW, basis not stated",,,,,29.477,60.807,gppd
+139443,Zarand,Oil,60.0,"MW, basis not stated",,1973.0,,,30.8127,56.564,gppd
+139444,Zargan,Gas,43.0,"MW, basis not stated",,,,,31.3742,48.7731,gppd
+139445,Zobahan,Gas,162.0,"MW, basis not stated",,,,,32.6572,51.6776,gppd
+139446,Zobahan (gas),Gas,139.0,"MW, basis not stated",,1975.0,,,32.6572,51.6776,gppd
+181218,MAKNANET,Data center,,,,,,آفاق اندیش داده پردیس,35.73528,51.843725,osm_dc
+181360,شرکت فناوری رایان افزار پارسان,Data center,,,,,,,36.764953,45.719094,osm_dc
+181423,مرکز تعویض پلاک,Data center,,,,,,,34.070286,47.977702,osm_dc
+181424,فرمانداری شهرستان دلفان,Data center,,,,,,,34.067273,47.975931,osm_dc
+181524,Computer Center of Rezaeinejad Campus,Data center,,,,,,K. N. Toosi University of Technology,35.750821,51.563831,osm_dc
+181551,Hi Data,Data center,,,,,,Company,36.146916,49.221262,osm_dc
+181639,کیمیا شبکه,Data center,,,,,,,32.629006,51.638304,osm_dc
+181658,دفتر ارتباطی ایرانسل,Data center,,,,,,,37.762669,45.97609,osm_dc
+181694,Light Company,Data center,,,,,,DigitalOcean,36.464232,52.346584,osm_dc
+181788,مدرسه یاران مهدی,Data center,,,,,,,31.524433,49.89389,osm_dc
+183357,,Data center,,,,,,,33.438281,48.008901,osm_dc
+183358,,Data center,,,,,,,33.444089,48.0012,osm_dc
+183359,,Data center,,,,,,,33.443767,48.001915,osm_dc
+183870,مخابرات مرکزی,Data center,,,,,,,39.350429,45.072646,osm_dc
+183871,۱۱۷خرابی تلفن ویا,Data center,,,,,,,39.350247,45.073014,osm_dc
+184121,ساختمان مهندسین مهرزاد,Data center,,,,,,,36.764978,45.719112,osm_dc
+184272,فراهوش,Data center,,,,,,,29.624551,52.521266,osm_dc
+184310,انبار مغزه,Data center,,,,,,,31.009815,56.367938,osm_dc
+184553,Telecommunication Logistics,Data center,,,,,,,33.396559,47.971306,osm_dc
+184697,Computer Center of Faculty of Mathematics,Data center,,,,,,K. N. Toosi University of Technology,35.750489,51.563702,osm_dc
+185098,اداره مخابرات آذرشهر,Data center,,,,,,,37.761614,45.976505,osm_dc

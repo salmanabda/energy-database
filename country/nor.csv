@@ -1,0 +1,334 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+85104,Engene solkraftverk,Solar PV,5.8,"MW, basis not stated",,2025.0,,,59.289901,9.916627,osm
+88433,Rema 1000 lager Stavanger,Solar PV,1.018,"MW, basis not stated",,2017.0,,,58.810711,5.716915,osm
+88449,ASKO Vestfold-Telemark,Solar PV,1.09,"MW, basis not stated",,,,ASKO,59.056633,10.074551,osm
+88451,ASKO Oslofjord,Solar PV,2.2,"MW, basis not stated",,,,ASKO,59.568974,10.192903,osm
+88452,Optimera sentrallager,Solar PV,2.842,"MW, basis not stated",,2024.0,,Optimera,59.572528,10.752224,osm
+88454,Asko Øst,Solar PV,4.872,"MW, basis not stated",,2014.0,,Asko Øst,59.589445,10.742376,osm
+88455,Oslo Fashion Outlet,Solar PV,1.0,"MW, basis not stated",,,,,59.624433,10.740999,osm
+88456,Rema 1000 hovedlager Vinterbro,Solar PV,2.5,"MW, basis not stated",,2019.0,,Rema 1000,59.732228,10.77366,osm
+88460,Buer solkraftverk,Solar PV,1.1,"MW, basis not stated",,2024.0,,,59.273952,11.270893,osm
+127939,Måna solkraftverk,Solar PV,4.98,"MW, basis not stated",,2025.0,,Innlandet Fornybar,62.136962,10.592961,osm
+128034,Asko Vest,Solar PV,2.509,"MW, basis not stated",,2017.0,,Asko Vest,60.398629,5.470331,osm
+128038,Coop Norge Hovedlager,Solar PV,3.73,"MW, basis not stated",,,,Coop,60.176095,11.147344,osm
+128039,XXL hovedlager,Solar PV,2.848,"MW, basis not stated",,,,XXL,60.180374,11.177837,osm
+128040,Furuset solkraftverk,Solar PV,7.0,"MW, basis not stated",,2023.0,,Solgrid,61.37365,11.170998,osm
+140682,Abjora,Hydro,103.0,"MW, basis not stated",,,,,60.8648,9.279,gppd
+140683,Adamselv,Hydro,60.0,"MW, basis not stated",,,,,70.372,26.7876,gppd
+140684,Alta krv,Hydro,180.0,"MW, basis not stated",,,,,69.7049,23.8185,gppd
+140685,Ana-Sira,Hydro,183.0,"MW, basis not stated",,,,,58.295,6.4531,gppd
+140686,Arna,Hydro,9.0,"MW, basis not stated",,,,,60.4602,5.4377,gppd
+140687,Aroy,Hydro,108.0,"MW, basis not stated",,,,,61.2768,7.1547,gppd
+140688,Arvik,Hydro,5.0,"MW, basis not stated",,,,,60.1261,12.4564,gppd
+140689,Asebotn,Hydro,17.0,"MW, basis not stated",,,,,59.0568,6.6587,gppd
+140690,Asen,Hydro,10.0,"MW, basis not stated",,,,,63.9333,9.7667,gppd
+140691,Askara,Hydro,157.0,"MW, basis not stated",,,,,61.8117,5.6615,gppd
+140692,Askerudfoss,Hydro,15.0,"MW, basis not stated",,,,,60.8971,6.2015,gppd
+140693,Aunfoss,Hydro,36.0,"MW, basis not stated",,,,,64.6101,12.578,gppd
+140694,Aura,Hydro,352.0,"MW, basis not stated",,,,,62.6646,8.5244,gppd
+140695,Aurland5,Hydro,1398.0,"MW, basis not stated",,,,,60.8629,7.3017,gppd
+140696,Bagn,Hydro,85.0,"MW, basis not stated",,,,,60.8261,9.5448,gppd
+140697,Bardufoss,Hydro,2.0,"MW, basis not stated",,,,,69.0437,18.5897,gppd
+140698,Batsvann,Hydro,38.0,"MW, basis not stated",,,,,68.0662,17.7754,gppd
+140699,Begna,Hydro,1.0,"MW, basis not stated",,,,,60.2026,10.2499,gppd
+140700,Bergerfoss,Hydro,3.0,"MW, basis not stated",,,,,60.2278,10.3753,gppd
+140701,Bergsbotn,Hydro,10.0,"MW, basis not stated",,,,,69.4332,17.4829,gppd
+140702,Berild,Hydro,17.0,"MW, basis not stated",,,,,62.4475,7.4875,gppd
+140703,Berlifoss,Hydro,13.0,"MW, basis not stated",,,,,58.9458,8.4821,gppd
+140704,Bessakerfjellet,Wind,58.0,"MW, basis not stated",,,,,64.2221,10.3721,gppd
+140705,Bingsfoss,Hydro,36.0,"MW, basis not stated",,,,,59.99,11.2648,gppd
+140706,Bjelland,Hydro,70.0,"MW, basis not stated",,,,,58.4068,7.5282,gppd
+140707,Bjerka,Hydro,29.0,"MW, basis not stated",,,,,66.0627,13.9978,gppd
+140708,Bjolvo,Hydro,117.0,"MW, basis not stated",,,,,60.4321,6.4184,gppd
+140709,Bjordal,Hydro,6.0,"MW, basis not stated",,,,,59.5393,5.5952,gppd
+140710,Bogna,Hydro,60.0,"MW, basis not stated",,,,,64.2215,12.0369,gppd
+140711,Borgund,Hydro,240.0,"MW, basis not stated",,,,,61.0586,7.8191,gppd
+140712,Borregaard inst,Hydro,62.0,"MW, basis not stated",,,,,59.2765,11.1305,gppd
+140713,Boylefoss,Hydro,102.0,"MW, basis not stated",,,,,58.5962,8.7164,gppd
+140714,Bratsberg,Hydro,140.0,"MW, basis not stated",,,,,63.3729,10.4098,gppd
+140715,Brattingfoss,Hydro,14.0,"MW, basis not stated",,,,,64.0433,11.0835,gppd
+140716,Brattset,Hydro,92.0,"MW, basis not stated",,,,,62.8021,10.0122,gppd
+140717,Breiava,Hydro,16.0,"MW, basis not stated",,,,,59.1593,6.6173,gppd
+140718,Brekkefoss,Hydro,2.0,"MW, basis not stated",,,,,60.8876,8.4604,gppd
+140719,Brokke,Hydro,443.0,"MW, basis not stated",,,,,59.1233,7.5106,gppd
+140720,Brulandsfoss,Hydro,15.0,"MW, basis not stated",,,,,61.4358,5.9152,gppd
+140721,Brunstad,Hydro,4.0,"MW, basis not stated",,,,,62.2845,6.6772,gppd
+140722,Bruvollelva,Hydro,4.0,"MW, basis not stated",,,,,64.2663,12.2944,gppd
+140723,Byafossen,Hydro,4.0,"MW, basis not stated",,,,,64.0381,11.5525,gppd
+140724,Byrkjelo,Hydro,25.0,"MW, basis not stated",,,,,61.7336,6.5086,gppd
+140725,Byrte,Hydro,25.0,"MW, basis not stated",,,,,59.5576,7.8115,gppd
+140726,Daja,Hydro,31.0,"MW, basis not stated",,,,,67.0882,16.0569,gppd
+140727,Dale,Hydro,171.0,"MW, basis not stated",,,,,61.3375,5.412,gppd
+140728,Dalsfoss,Hydro,8.0,"MW, basis not stated",,,,,58.9671,9.3137,gppd
+140729,Dalvatn,Hydro,37.0,"MW, basis not stated",,,,,59.6906,6.5701,gppd
+140730,Dittielva,Hydro,6.0,"MW, basis not stated",,,,,68.6564,18.7843,gppd
+140731,Dividalen,Hydro,30.0,"MW, basis not stated",,,,,68.8741,19.5607,gppd
+140732,Djupdal,Hydro,17.0,"MW, basis not stated",,,,,59.9396,9.3392,gppd
+140733,Djupfjord 1,Hydro,5.0,"MW, basis not stated",,,,,68.6026,15.4734,gppd
+140734,Dokkelva,Hydro,5.0,"MW, basis not stated",,,,,62.6797,8.1373,gppd
+140735,Dragefossen,Hydro,4.0,"MW, basis not stated",,,,,67.0239,15.3217,gppd
+140736,Driva,Hydro,160.0,"MW, basis not stated",,,,,62.623,8.8895,gppd
+140737,Duge,Hydro,200.0,"MW, basis not stated",,,,,58.6659,6.5031,gppd
+140738,Dversetelva,Hydro,4.0,"MW, basis not stated",,,,,67.1611,15.4057,gppd
+140739,Dynjanfoss,Hydro,39.0,"MW, basis not stated",,,,,58.9516,8.3953,gppd
+140740,EVM,Gas,382.0,"MW, basis not stated",,,,,60.8085,5.0374,gppd
+140741,Eidefossen,Hydro,14.0,"MW, basis not stated",,,,,61.8037,9.3037,gppd
+140742,Eidsfoss,Hydro,18.0,"MW, basis not stated",,,,,59.297,9.2199,gppd
+140743,Eikelandsosen,Hydro,35.0,"MW, basis not stated",,,,,60.2486,5.7382,gppd
+140744,Einunna,Hydro,12.0,"MW, basis not stated",,,,,62.2313,10.3421,gppd
+140745,Eiriksdal,Hydro,100.0,"MW, basis not stated",,,,,61.2359,6.1984,gppd
+140746,Eitro,Hydro,5.0,"MW, basis not stated",,,,,60.2941,5.9238,gppd
+140747,Eldrevatn,Hydro,6.0,"MW, basis not stated",,,,,61.0192,8.1309,gppd
+140748,Ellenelva,Hydro,6.0,"MW, basis not stated",,,,,69.3807,19.6447,gppd
+140749,Embla,Hydro,6.0,"MW, basis not stated",,,,,62.2171,6.9098,gppd
+140750,Embrets3,Hydro,78.0,"MW, basis not stated",,,,,59.901,9.929,gppd
+140751,Evanger,Hydro,446.0,"MW, basis not stated",,,,,60.6566,6.1121,gppd
+140752,Fagerli,Hydro,60.0,"MW, basis not stated",,,,,67.1193,16.0771,gppd
+140753,Fagervollan,Hydro,22.0,"MW, basis not stated",,,,,66.3703,13.6567,gppd
+140754,Fakken,Wind,59.0,"MW, basis not stated",,,,,70.1023,20.1077,gppd
+140755,Fall,Hydro,6.0,"MW, basis not stated",,,,,60.6778,10.3526,gppd
+140756,Faslefoss,Hydro,20.0,"MW, basis not stated",,,,,60.957,9.3008,gppd
+140757,Fausa,Hydro,8.0,"MW, basis not stated",,,,,62.3575,6.8948,gppd
+140758,Finndola,Hydro,130.0,"MW, basis not stated",,,,,59.178,8.0128,gppd
+140759,Finnfjordbotn,Gas,49.0,"MW, basis not stated",,,,,69.2306,18.0889,gppd
+140760,Fjone,Hydro,60.0,"MW, basis not stated",,,,,59.217,8.4518,gppd
+140761,Flatenfoss,Hydro,14.0,"MW, basis not stated",,,,,58.6299,8.6888,gppd
+140762,Flittig,Hydro,5.0,"MW, basis not stated",,,,,59.3229,9.5375,gppd
+140763,Follafoss,Hydro,49.0,"MW, basis not stated",,,,,63.987,11.102,gppd
+140764,Forsa,Hydro,14.0,"MW, basis not stated",,,,,68.2762,16.6251,gppd
+140765,Forsanvatn,Hydro,11.0,"MW, basis not stated",,,,,67.9507,15.654,gppd
+140766,Fortun,Hydro,273.0,"MW, basis not stated",,,,,61.5049,7.7003,gppd
+140767,Fossan,Hydro,3.0,"MW, basis not stated",,,,,63.0273,11.6968,gppd
+140768,Fossheim,Hydro,9.0,"MW, basis not stated",,,,,61.5801,6.4998,gppd
+140769,Fossmark,Hydro,11.0,"MW, basis not stated",,,,,60.5121,5.7255,gppd
+140770,Fossum,Hydro,1.0,"MW, basis not stated",,,,,59.2414,9.5607,gppd
+140771,Framruste,Hydro,85.0,"MW, basis not stated",,,,,61.941,7.8813,gppd
+140772,Froystul,Hydro,50.0,"MW, basis not stated",,,,,59.8467,8.4274,gppd
+140773,Funna,Hydro,22.0,"MW, basis not stated",,,,,63.4369,11.7341,gppd
+140774,Funnefoss,Hydro,44.0,"MW, basis not stated",,,,,60.1671,11.5293,gppd
+140775,Furset,Hydro,5.0,"MW, basis not stated",,,,,62.2828,6.8848,gppd
+140776,Gamlebrofoss,Hydro,17.0,"MW, basis not stated",,,,,59.6578,9.6515,gppd
+140777,Gandvik,Hydro,5.0,"MW, basis not stated",,,,,70.0147,29.1153,gppd
+140778,Gausbu,Hydro,9.0,"MW, basis not stated",,,,,59.3674,7.8963,gppd
+140779,Geithusfoss,Hydro,15.0,"MW, basis not stated",,,,,59.929,9.9635,gppd
+140780,Giskemo,Hydro,5.0,"MW, basis not stated",,,,,62.4772,6.8586,gppd
+140781,Gjerdsvik,Hydro,6.0,"MW, basis not stated",,,,,62.256,5.5839,gppd
+140782,Gjuva,Hydro,11.0,"MW, basis not stated",,,,,60.9297,8.4229,gppd
+140783,Glomfjord,Hydro,32.0,"MW, basis not stated",,,,,66.8138,13.966,gppd
+140784,Grana,Hydro,90.0,"MW, basis not stated",,,,,63.1163,9.675,gppd
+140785,Gravfoss,Hydro,24.0,"MW, basis not stated",,,,,59.9294,9.9465,gppd
+140786,Gresslifoss,Hydro,26.0,"MW, basis not stated",,,,,63.0577,11.4394,gppd
+140787,Grodemfoss,Hydro,4.0,"MW, basis not stated",,,,,60.4397,5.8595,gppd
+140788,Gronvollfoss,Hydro,40.0,"MW, basis not stated",,,,,59.6577,9.2079,gppd
+140789,Grov,Wind,45.0,"MW, basis not stated",,,,,61.8243,8.9741,gppd
+140790,Grytdalen,Hydro,1.0,"MW, basis not stated",,,,,63.109,8.559,gppd
+140791,Grytten,Hydro,6.0,"MW, basis not stated",,,,,62.5024,7.7718,gppd
+140792,Grytten Kraftver,Hydro,160.0,"MW, basis not stated",,,,,62.5024,7.7718,gppd
+140793,Hanefoss,Hydro,42.0,"MW, basis not stated",,,,,58.5294,8.3377,gppd
+140794,Hardeland,Hydro,42.0,"MW, basis not stated",,,,,59.6576,6.0967,gppd
+140795,Harpefossen,Hydro,100.0,"MW, basis not stated",,,,,61.5815,9.8421,gppd
+140796,Haugfoss,Hydro,4.0,"MW, basis not stated",,,,,59.9138,9.8857,gppd
+140797,Haukeli,Hydro,6.0,"MW, basis not stated",,,,,59.7331,7.5464,gppd
+140798,Haukland,Hydro,6.0,"MW, basis not stated",,,,,58.4651,6.5443,gppd
+140799,Haukrei,Hydro,19.0,"MW, basis not stated",,,,,59.2048,7.8318,gppd
+140800,Haverstad,Hydro,62.0,"MW, basis not stated",,,,,58.5066,7.4195,gppd
+140801,Havoygavlen,Wind,40.0,"MW, basis not stated",,,,,71.0109,24.5824,gppd
+140802,Heggmoen,Hydro,12.0,"MW, basis not stated",,,,,67.3558,14.8521,gppd
+140803,Hegsetfoss,Hydro,40.0,"MW, basis not stated",,,,,63.1653,11.2307,gppd
+140804,Hekni,Hydro,60.0,"MW, basis not stated",,,,,58.995,7.5473,gppd
+140805,Hellandsfoss,Hydro,35.0,"MW, basis not stated",,,,,60.8324,5.8825,gppd
+140806,Hemsil 2,Hydro,188.0,"MW, basis not stated",,,,,60.7053,8.9718,gppd
+140807,Hensfoss,Hydro,20.0,"MW, basis not stated",,,,,60.2113,10.2367,gppd
+140808,Herva,Hydro,45.0,"MW, basis not stated",,,,,61.5662,7.8624,gppd
+140809,Hitra,Wind,55.0,"MW, basis not stated",,,,,63.526,8.7793,gppd
+140810,Hjartdola,Hydro,150.0,"MW, basis not stated",,,,,59.6042,8.712,gppd
+140811,Hjelmeland,Hydro,6.0,"MW, basis not stated",,,,,59.2239,6.2193,gppd
+140812,Hjorteland,Hydro,9.0,"MW, basis not stated",,,,,59.3748,6.4495,gppd
+140813,Hodnaberg,Hydro,43.0,"MW, basis not stated",,,,,60.5579,6.2112,gppd
+140815,Hog Jare,Wind,74.0,"MW, basis not stated",,,,,58.6464,5.7483,gppd
+140816,Hogga,Hydro,20.0,"MW, basis not stated",,,,,59.3105,9.0452,gppd
+140817,Hogstad,Hydro,11.0,"MW, basis not stated",,,,,59.3213,9.657,gppd
+140818,Hol 3,Hydro,348.0,"MW, basis not stated",,,,,60.5744,8.411,gppd
+140819,Holen,Hydro,460.0,"MW, basis not stated",,,,,59.346,7.2493,gppd
+140820,Holsbru,Hydro,56.0,"MW, basis not stated",,,,,61.3119,7.8316,gppd
+140821,Hommelfoss,Hydro,3.0,"MW, basis not stated",,,,,60.9002,5.6179,gppd
+140822,Honnefoss,Hydro,4.0,"MW, basis not stated",,,,,58.419,6.1095,gppd
+140823,Hopselva,Hydro,5.0,"MW, basis not stated",,,,,60.3122,5.6698,gppd
+140824,Horga,Hydro,7.0,"MW, basis not stated",,,,,60.0561,9.5393,gppd
+140825,Hovatn,Hydro,55.0,"MW, basis not stated",,,,,58.9829,7.6694,gppd
+140826,Hove,Hydro,73.0,"MW, basis not stated",,,,,61.0698,6.5948,gppd
+140827,Hunderfossen,Hydro,124.0,"MW, basis not stated",,,,,61.2171,10.4394,gppd
+140828,Hundhammerfjelle,Wind,46.0,"MW, basis not stated",,,,,64.7554,11.3764,gppd
+140829,Hylen,Hydro,190.0,"MW, basis not stated",,,,,58.4653,6.544,gppd
+140830,Hynna,Hydro,5.0,"MW, basis not stated",,,,,63.0578,11.4394,gppd
+140831,Innset,Hydro,105.0,"MW, basis not stated",,,,,68.6576,18.82,gppd
+140832,Innvik,Hydro,17.0,"MW, basis not stated",,,,,61.8428,6.6285,gppd
+140833,Istad,Hydro,6.0,"MW, basis not stated",,,,,62.8053,7.7004,gppd
+140834,Iveland,Hydro,53.0,"MW, basis not stated",,,,,58.3904,7.8944,gppd
+140835,Jorundland,Hydro,65.0,"MW, basis not stated",,,,,58.8976,8.2598,gppd
+140836,Jossang krv.,Hydro,38.0,"MW, basis not stated",,,,,59.0003,6.075,gppd
+140837,Jossingfjord,Hydro,7.0,"MW, basis not stated",,,,,58.3258,6.3517,gppd
+140838,Jostedal,Hydro,320.0,"MW, basis not stated",,,,,61.5266,7.2879,gppd
+140839,Jukla,Hydro,44.0,"MW, basis not stated",,,,,60.1891,6.3831,gppd
+140840,Julskaret,Hydro,8.0,"MW, basis not stated",,,,,63.1403,10.9664,gppd
+140841,Juvfossen,Hydro,7.0,"MW, basis not stated",,,,,62.2462,6.8901,gppd
+140842,Kaggefoss,Hydro,101.0,"MW, basis not stated",,,,,59.9314,9.9476,gppd
+140843,Kaldestad,Hydro,30.0,"MW, basis not stated",,,,,60.5545,6.0227,gppd
+140844,Kalvedalen,Hydro,22.0,"MW, basis not stated",,,,,61.2567,8.7586,gppd
+140845,Kangsliaga,Hydro,3.0,"MW, basis not stated",,,,,61.2567,8.7586,gppd
+140846,Kanstadbotn,Hydro,6.0,"MW, basis not stated",,,,,62.676,8.157,gppd
+140847,Kaupanger,Hydro,6.0,"MW, basis not stated",,,,,61.1832,7.2349,gppd
+140848,Kildalen,Hydro,9.0,"MW, basis not stated",,,,,69.666,21.1067,gppd
+140849,Kiste,Hydro,7.0,"MW, basis not stated",,,,,59.2428,9.8119,gppd
+140850,Kistefoss,Hydro,7.0,"MW, basis not stated",,,,,60.2221,10.3687,gppd
+140851,Kjela,Hydro,72.0,"MW, basis not stated",,,,,59.7308,7.4255,gppd
+140852,Kjollefjord,Wind,50.0,"MW, basis not stated",,,,,70.9217,27.2541,gppd
+140853,Kjosnesfjorden,Hydro,97.0,"MW, basis not stated",,,,,61.5177,6.6154,gppd
+140854,Kleiva,Hydro,5.0,"MW, basis not stated",,,,,59.7393,6.5187,gppd
+140855,Klosterfoss,Hydro,12.0,"MW, basis not stated",,,,,59.1984,9.6096,gppd
+140856,Knutfoss,Hydro,5.0,"MW, basis not stated",,,,,64.5228,12.4264,gppd
+140857,Kobbelv,Hydro,352.0,"MW, basis not stated",,,,,67.6232,15.9902,gppd
+140858,Kolsvik,Hydro,163.0,"MW, basis not stated",,,,,65.204,12.7936,gppd
+140859,Krokevatn,Hydro,4.0,"MW, basis not stated",,,,,60.9838,5.6986,gppd
+140860,Kvanangen,Hydro,64.0,"MW, basis not stated",,,,,69.7142,22.1694,gppd
+140861,Kvanndal,Hydro,50.0,"MW, basis not stated",,,,,59.6581,6.9834,gppd
+140862,Kvannvatn,Hydro,4.0,"MW, basis not stated",,,,,66.4177,14.523,gppd
+140863,Kvilldal,Hydro,1444.0,"MW, basis not stated",,,,,59.5118,6.5846,gppd
+140864,Kvinen,Hydro,90.0,"MW, basis not stated",,,,,58.9281,7.0838,gppd
+140865,Kvitfossen,Hydro,8.0,"MW, basis not stated",,,,,68.3268,14.6523,gppd
+140866,Kvittingen,Hydro,56.0,"MW, basis not stated",,,,,60.4647,5.9085,gppd
+140867,Lakshola,Hydro,34.0,"MW, basis not stated",,,,,67.4482,15.7505,gppd
+140868,Lang Sima,Hydro,580.0,"MW, basis not stated",,,,,60.4986,7.1447,gppd
+140869,Langfjord,Hydro,10.0,"MW, basis not stated",,,,,65.3752,12.7007,gppd
+140870,Langvatn,Hydro,115.0,"MW, basis not stated",,,,,66.337,14.1667,gppd
+140871,Lassajavrre,Hydro,9.0,"MW, basis not stated",,,,,69.6606,22.22,gppd
+140872,Laudal,Hydro,38.0,"MW, basis not stated",,,,,58.245,7.5141,gppd
+140873,Lavkajohka,Hydro,10.0,"MW, basis not stated",,,,,69.2343,20.5261,gppd
+140874,Leinafoss,Hydro,5.0,"MW, basis not stated",,,,,60.8318,7.1186,gppd
+140875,Leirfossene,Hydro,53.0,"MW, basis not stated",,,,,68.2394,14.5326,gppd
+140876,Liarelva,Hydro,2.0,"MW, basis not stated",,,,,59.807,5.9818,gppd
+140877,Lindland,Hydro,24.0,"MW, basis not stated",,,,,58.3588,6.3034,gppd
+140878,Lio,Hydro,51.0,"MW, basis not stated",,,,,59.4627,7.9391,gppd
+140879,Litjfossen,Hydro,83.0,"MW, basis not stated",,,,,62.6648,10.1463,gppd
+140880,Litledalen,Hydro,20.0,"MW, basis not stated",,,,,59.6635,6.0654,gppd
+140881,Logna,Hydro,22.0,"MW, basis not stated",,,,,58.7638,7.5096,gppd
+140882,Lomen,Hydro,60.0,"MW, basis not stated",,,,,61.1355,8.8793,gppd
+140883,Lomi,Hydro,140.0,"MW, basis not stated",,,,,67.124,16.0969,gppd
+140884,Luostejok,Hydro,2.0,"MW, basis not stated",,,,,69.8295,25.1672,gppd
+140885,Lutufallet,Hydro,15.0,"MW, basis not stated",,,,,61.0656,12.5818,gppd
+140886,Lya,Hydro,6.0,"MW, basis not stated",,,,,60.6643,8.681,gppd
+140887,Lysbotn,Hydro,6.0,"MW, basis not stated",,,,,69.3871,17.7976,gppd
+140888,Lysebotn,Hydro,264.0,"MW, basis not stated",,,,,59.0538,6.6258,gppd
+140889,Matre,Hydro,275.0,"MW, basis not stated",,,,,60.8744,5.5905,gppd
+140890,Maudal,Hydro,29.0,"MW, basis not stated",,,,,58.7647,6.3684,gppd
+140891,Mauranger,Hydro,307.0,"MW, basis not stated",,,,,60.1318,6.3305,gppd
+140892,Mel,Hydro,60.0,"MW, basis not stated",,,,,61.3467,6.5565,gppd
+140893,Melkefoss,Hydro,26.0,"MW, basis not stated",,,,,69.3993,29.7872,gppd
+140894,Melkoya,Gas,250.0,"MW, basis not stated",,,,,70.684,23.5929,gppd
+140895,Mesna,Hydro,42.0,"MW, basis not stated",,,,,61.117,10.4709,gppd
+140896,Midtre Tessa,Hydro,9.0,"MW, basis not stated",,,,,61.846,8.9611,gppd
+140897,Modalen,Hydro,2.0,"MW, basis not stated",,,,,60.8366,5.8599,gppd
+140898,Mofjellet,Hydro,1.0,"MW, basis not stated",,,,,66.3008,14.2484,gppd
+140899,Mosvik,Hydro,46.0,"MW, basis not stated",,,,,63.7265,10.8685,gppd
+140900,Mykstufoss,Hydro,72.0,"MW, basis not stated",,,,,60.0493,9.2006,gppd
+140901,Naddvik,Hydro,118.0,"MW, basis not stated",,,,,61.1822,7.6355,gppd
+140902,Naturkraft CCPP,Gas,520.0,"MW, basis not stated",,,,,59.2751,5.5129,gppd
+140903,Nea,Hydro,260.0,"MW, basis not stated",,,,,63.0293,11.687,gppd
+140904,Nedre Rossaga,Hydro,378.0,"MW, basis not stated",,,,,66.052,13.782,gppd
+140905,Nedre Vinstra,Hydro,343.0,"MW, basis not stated",,,,,61.5761,9.7978,gppd
+140906,NedreFiskumfoss,Hydro,51.0,"MW, basis not stated",,,,,64.5433,12.455,gppd
+140907,NedreNea,Hydro,70.0,"MW, basis not stated",,,,,63.1517,11.2396,gppd
+140908,Nes OEK,Hydro,299.0,"MW, basis not stated",,,,,60.6044,9.0697,gppd
+140909,Nomeland,Hydro,56.0,"MW, basis not stated",,,,,58.3567,7.9045,gppd
+140910,Norddalen,Hydro,9.0,"MW, basis not stated",,,,,68.1743,17.9191,gppd
+140911,Nore 1,Hydro,302.0,"MW, basis not stated",,,,,60.2385,9.0008,gppd
+140912,Novle,Hydro,50.0,"MW, basis not stated",,,,,59.8385,6.8805,gppd
+140913,Nygard,Hydro,93.0,"MW, basis not stated",,,,,60.8933,6.0563,gppd
+140914,Nygardsfjellet,Wind,36.0,"MW, basis not stated",,,,,68.5078,17.8764,gppd
+140915,Oksla,Hydro,240.0,"MW, basis not stated",,,,,60.1201,6.5566,gppd
+140916,Oljusjoen,Hydro,56.0,"MW, basis not stated",,,,,60.9727,8.0747,gppd
+140917,Ormsetfoss,Hydro,50.0,"MW, basis not stated",,,,,63.8451,10.6878,gppd
+140918,Osa,Hydro,96.0,"MW, basis not stated",,,,,61.235,11.5091,gppd
+140919,Ovre Rossaga,Hydro,188.0,"MW, basis not stated",,,,,65.8873,13.8012,gppd
+140920,Ovre Vinstra,Hydro,150.0,"MW, basis not stated",,,,,61.4833,9.3125,gppd
+140921,Oyberget,Hydro,109.0,"MW, basis not stated",,,,,61.9342,8.0307,gppd
+140922,RKA Nyhamna,Gas,253.0,"MW, basis not stated",,,,,62.8489,6.9433,gppd
+140923,Ramfoss,Hydro,39.0,"MW, basis not stated",,,,,60.0825,9.8155,gppd
+140924,Rana,Hydro,570.0,"MW, basis not stated",,,,,66.3034,14.2624,gppd
+140925,Refsdal,Hydro,100.0,"MW, basis not stated",,,,,61.0213,6.5673,gppd
+140926,Rendal 2,Hydro,114.0,"MW, basis not stated",,,,,61.8123,11.1214,gppd
+140927,Rendalen,Hydro,113.0,"MW, basis not stated",,,,,61.8123,11.1214,gppd
+140928,Roldal,Hydro,192.0,"MW, basis not stated",,,,,59.8215,6.8176,gppd
+140929,Roskrepp,Hydro,56.0,"MW, basis not stated",,,,,59.0257,7.0853,gppd
+140930,Rygene,Hydro,65.0,"MW, basis not stated",,,,,58.4062,8.6377,gppd
+140931,Saheim,Hydro,206.0,"MW, basis not stated",,,,,59.877,8.5929,gppd
+140932,Sarp,Hydro,90.0,"MW, basis not stated",,,,,59.2764,11.1337,gppd
+140933,Saurdal,Hydro,674.0,"MW, basis not stated",,,,,59.4828,6.6726,gppd
+140934,Savalen,Hydro,78.0,"MW, basis not stated",,,,,62.1868,10.6171,gppd
+140935,Sildvik,Hydro,75.0,"MW, basis not stated",,,,,68.4087,17.8011,gppd
+140936,Siso,Hydro,229.0,"MW, basis not stated",,,,,67.325,15.7073,gppd
+140937,Sjona,Hydro,60.0,"MW, basis not stated",,,,,66.3106,13.5635,gppd
+140938,Sjonsta,Hydro,88.0,"MW, basis not stated",,,,,67.1944,15.7086,gppd
+140939,Skibotn,Hydro,83.0,"MW, basis not stated",,,,,69.3153,20.3582,gppd
+140940,Skjerka,Hydro,120.0,"MW, basis not stated",,,,,58.554,7.3762,gppd
+140941,Skjomen,Hydro,360.0,"MW, basis not stated",,,,,68.2038,17.3607,gppd
+140942,Skogfoss,Hydro,54.0,"MW, basis not stated",,,,,69.3729,29.694,gppd
+140943,Skollenborg,Hydro,102.0,"MW, basis not stated",,,,,59.6189,9.6677,gppd
+140944,Smola,Wind,160.0,"MW, basis not stated",,,,,63.4106,7.9099,gppd
+140945,Solberg2,Hydro,240.0,"MW, basis not stated",,,,,59.6365,11.1542,gppd
+140946,Solhom,Hydro,250.0,"MW, basis not stated",,,,,58.7683,7.0202,gppd
+140947,Songa,Hydro,140.0,"MW, basis not stated",,,,,59.7776,7.7258,gppd
+140948,Sonna,Hydro,310.0,"MW, basis not stated",,,,,59.6471,6.3538,gppd
+140949,Sorfjord2,Hydro,88.0,"MW, basis not stated",,,,,68.0645,16.6638,gppd
+140950,Stakaldefossen,Hydro,107.0,"MW, basis not stated",,,,,61.4459,6.0097,gppd
+140951,Steinsfoss,Hydro,125.0,"MW, basis not stated",,,,,58.3002,7.9675,gppd
+140952,Steinsland,Hydro,198.0,"MW, basis not stated",,,,,60.9261,5.9781,gppd
+140953,Storlivatn,Hydro,66.0,"MW, basis not stated",,,,,59.6852,6.5196,gppd
+140954,Straumsmo,Hydro,170.0,"MW, basis not stated",,,,,68.7408,18.643,gppd
+140955,Stuvane,Hydro,42.0,"MW, basis not stated",,,,,61.0514,7.6418,gppd
+140956,Suldal 2,Hydro,350.0,"MW, basis not stated",,,,,59.6496,6.8166,gppd
+140957,Sundsbarm,Hydro,118.0,"MW, basis not stated",,,,,59.4976,8.6343,gppd
+140958,Sundsfjord,Hydro,128.0,"MW, basis not stated",,,,,66.9709,14.1516,gppd
+140959,Svartisen,Hydro,780.0,"MW, basis not stated",,,,,66.7282,13.9135,gppd
+140960,Svean,Hydro,42.0,"MW, basis not stated",,,,,63.2793,10.4728,gppd
+140961,Svelgen,Hydro,140.0,"MW, basis not stated",,,,,61.7688,5.3076,gppd
+140962,Svelgfoss,Hydro,111.0,"MW, basis not stated",,,,,59.5813,9.2572,gppd
+140963,Svorkmo,Hydro,61.0,"MW, basis not stated",,,,,63.1783,9.7708,gppd
+140964,Sy-Sima,Hydro,720.0,"MW, basis not stated",,,,,60.4986,7.1443,gppd
+140965,Tevla,Hydro,60.0,"MW, basis not stated",,,,,63.3904,11.9106,gppd
+140966,Tinfos Telemark,Hydro,70.0,"MW, basis not stated",,,,,59.5686,9.2645,gppd
+140967,Tjodan,Hydro,130.0,"MW, basis not stated",,,,,59.0521,6.6524,gppd
+140968,Tjorhom,Hydro,140.0,"MW, basis not stated",,,,,58.8794,6.8212,gppd
+140969,Tokke,Hydro,480.0,"MW, basis not stated",,,,,59.4479,8.0354,gppd
+140970,Tonstad,Hydro,1130.0,"MW, basis not stated",,,,,58.6648,6.7084,gppd
+140971,Torpa,Hydro,170.0,"MW, basis not stated",,,,,60.9961,10.0577,gppd
+140972,Trolheim,Hydro,169.0,"MW, basis not stated",,,,,63.0024,9.0191,gppd
+140973,Tunnsjodal,Hydro,203.0,"MW, basis not stated",,,,,64.7041,12.8358,gppd
+140974,Tussa,Hydro,64.0,"MW, basis not stated",,,,,62.1088,6.5594,gppd
+140975,Tyin,Hydro,440.0,"MW, basis not stated",,,,,61.3103,7.8316,gppd
+140976,Tysso 2,Hydro,258.0,"MW, basis not stated",,,,,60.1292,6.6412,gppd
+140977,Ulset,Hydro,40.0,"MW, basis not stated",,,,,62.6187,10.2545,gppd
+140978,Usta,Hydro,206.0,"MW, basis not stated",,,,,60.5743,8.4096,gppd
+140979,Ustekveikja,Hydro,42.0,"MW, basis not stated",,,,,60.5277,7.7524,gppd
+140980,Uvdal 1,Hydro,150.0,"MW, basis not stated",,,,,60.265,8.9308,gppd
+140981,Vamma,Hydro,252.0,"MW, basis not stated",,,,,59.5423,11.1704,gppd
+140982,Vemork,Hydro,224.0,"MW, basis not stated",,,,,59.8468,8.4274,gppd
+140983,Vemundsbotn,Hydro,55.0,"MW, basis not stated",,,,,60.855,5.6951,gppd
+140984,Vessingfoss,Hydro,45.0,"MW, basis not stated",,,,,62.9957,11.8285,gppd
+140985,Vinje,Hydro,375.0,"MW, basis not stated",,,,,59.6246,7.8508,gppd
+140986,Vrangfoss,Hydro,42.0,"MW, basis not stated",,,,,59.3021,9.2047,gppd
+140987,Ylja,Hydro,66.0,"MW, basis not stated",,,,,61.1975,8.3808,gppd
+181254,Maan Group,Data center,,,,,,Privat,58.860111,5.59835,osm_dc
+181391,R74n Vault,Data center,,,,,,,77.475486,23.475382,osm_dc
+181601,VisBook AS,Data center,,,,,,,62.594399,9.689364,osm_dc
+175357,Stack Infrastructure OSLO1A,Data center,,,,,,Stack Infrastructure,59.924824,10.80956,osm_dc
+177710,Bulk Data Centers Oslo Internet Exchange,Data center,,,,,,,59.938695,10.83547,osm_dc
+184096,Green Mountain Ytre Enebakk,Data center,,,,,,,59.758886,10.992439,osm_dc
+178479,Green Mountain Ytre Enebakk,Data center,,,,,,,59.757377,10.993731,osm_dc
+184800,,Data center,,,,,,Green Mountain,60.842668,11.264926,osm_dc
+184801,,Data center,,,,,,Green Mountain,60.842583,11.268317,osm_dc
+184802,,Data center,,,,,,Green Mountain,60.842625,11.266649,osm_dc
+185827,Troll Housing,Data center,,,,,,Troll Housing AS,62.862472,7.108773,osm_dc
+177712,Bulk N01 Campus,Data center,42.0,MW IT load (data center),,,CoreWeave,,58.256723,7.893287,"epoch_dc, osm_dc"
+186113,STACK Infrastructure OSL04,Data center,,,,,,Stack Infrastructure,59.632735,11.004645,osm_dc
+186138,Tydal Data Center,Data center,,,,,,,63.033576,11.686838,osm_dc

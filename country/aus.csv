@@ -1,0 +1,778 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+6648,Adelaide Showgrounds,Solar PV,1.0,"MW, basis not stated",,,Adelaide Showgrounds,,-34.9453,138.5882,gppd
+6649,Bannerton Solar Park,Solar PV,88.0,"MW, basis not stated",,,Foresight Solar Australia,,-34.686539,142.779672,"gppd, osm"
+6650,Barcaldine KDB,Solar PV,20.0,"MW, basis not stated",,,,,-23.549,145.318,gppd
+6651,Barcaldine YD,Solar PV,10.9,"MW, basis not stated",,,,,-23.538775,145.27319,"gppd, osm"
+6652,Beryl Solar Farm,Solar PV,111.0,"MW, basis not stated",,,,New Energy Solar,-32.35484,149.471743,"gppd, osm"
+6653,Brisbane BNE,Solar PV,6.0,"MW, basis not stated",,,,,-27.39548,153.129553,"gppd, osm"
+6654,Broken Hill Solar Plant,Solar PV,53.0,"MW, basis not stated",,,AGL Energy,AGL,-31.987382,141.392768,"gppd, osm"
+6655,Bungala Solar Power Project,Solar PV,245.0,"MW, basis not stated",,,,Enel Green Power,-32.415399,137.840629,"gppd, osm"
+6657,CSIRO Energy Centre,Solar PV,1.5,"MW, basis not stated",,,CSIRO,,-32.8835,151.7275,gppd
+6658,Childers Solar Farm,Solar PV,75.0,"MW, basis not stated",,2019.0,,ESCO Pacific,-25.304903,152.40344,"gppd, osm"
+6659,Clare Solar Farm,Solar PV,100.0,"MW, basis not stated",,,FRV-Fotowatio Renewable Ventures,Fotowatio Renewable Ventures (FRV),-19.83927,147.204942,"gppd, osm"
+6660,Clermont Solar Farm,Solar PV,89.0,"MW, basis not stated",,2019.0,,Wirsol,-22.836911,147.57993,"gppd, osm"
+6661,Collinsville Solar Farm,Solar PV,42.5,"MW, basis not stated",,,RATCH Australia Corporation Limited,,-20.542064,147.807606,"gppd, osm"
+6662,Darling Downs Solar Farm,Solar PV,110.0,"MW, basis not stated",,,APA Group,,-27.113785,150.882591,"gppd, osm"
+6663,Darwin Airport Solar Stage 1,Solar PV,4.0,"MW, basis not stated",,2016.0,,,-12.415496,130.890285,"gppd, osm"
+6664,Daydream Solar Farm,Solar PV,150.0,"MW, basis not stated",,,Edify Energy,,-20.480034,147.761499,"gppd, osm"
+6665,DeGrussa Solar Farm,Solar PV,10.6,"MW, basis not stated",,2016.0,,,-25.549939,119.316392,"gppd, osm"
+6666,Dubbo,Solar PV,30.0,"MW, basis not stated",,,,,-32.273,148.658,gppd
+6667,Emerald Solar Park,Solar PV,72.0,"MW, basis not stated",,2018.0,Lighthouse Solar Fund,,-23.508179,148.125364,"gppd, osm"
+6668,Emu Downs Solar Farm,Solar PV,20.0,"MW, basis not stated",,,,APA Group,-30.489174,115.416242,"gppd, osm"
+6669,Gannawarra Solar Farm,Solar PV,50.0,"MW, basis not stated",,2018.0,Wirsol,Canadian Solar,-35.72913,143.783164,"gppd, osm"
+6670,Goondiwindi Solar Farm,Solar PV,4.77,"MW, basis not stated",,2017.0,,,-28.545958,150.281887,"gppd, osm"
+6671,Greenough River Solar Farm,Solar PV,10.0,"MW, basis not stated",,,Verve Energy/GE Energy Financial Services JV,,-28.903817,115.111573,"gppd, osm"
+6672,Griffith Solar Farm,Solar PV,36.0,"MW, basis not stated",,,Neoen,Neoen,-34.317582,146.122705,"gppd, osm"
+6673,Gullen Solar Farm,Solar PV,10.0,"MW, basis not stated",,,,,-34.609652,149.475938,"gppd, osm"
+6674,Hamilton Solar Farm,Solar PV,57.5,"MW, basis not stated",,,Edify Energy,Gentari,-20.496582,147.739049,"gppd, osm"
+6675,Haughton Solar Farm,Solar PV,100.0,"MW, basis not stated",,,Pacific Blue Australia,Pacific Hydro,-19.748544,147.0492,"gppd, osm"
+6676,Hayman Solar Farm,Solar PV,50.0,"MW, basis not stated",,,Edify Energy Blackrock,,-20.509522,147.756308,"gppd, osm"
+6677,Hughenden Solar Farm,Solar PV,20.0,"MW, basis not stated",,,,,-20.854993,144.18606,"gppd, osm"
+6678,Karadoc Solar Farm,Solar PV,86.0,"MW, basis not stated",,,BayWa,Atmos Renewables,-34.410302,142.248954,"gppd, osm"
+6679,Kidston Solar Farm,Solar PV,50.0,"MW, basis not stated",,,,Genex Power,-18.889519,144.142297,"gppd, osm"
+6680,Lake Cargelligo CSP,Solar thermal (CSP),3.0,"MW, basis not stated",,,,,-33.311,146.4092,gppd
+6681,Lakeland Solar and Storage,Solar PV + battery storage,12.2,"MW, basis not stated",,,,,-15.868848,144.862115,"gppd, osm"
+6682,Liddell Solar Thermal,Solar thermal (CSP),9.3,"MW, basis not stated",,,Macquarie Generation,,-32.3761,150.9797,gppd
+6683,Lilyvale Solar Farm,Solar PV,100.0,"MW, basis not stated",,,FRV Fotowatio Renewable Ventures,Fotowatio Renewable Ventures (FRV),-23.084107,148.426291,"gppd, osm"
+6684,Manildra Solar Farm,Solar PV,55.9,"MW, basis not stated",,,First Solar Australia,New Energy Solar,-33.173593,148.719309,"gppd, osm"
+6685,Moree Solar Farm,Solar PV,56.0,"MW, basis not stated",,,FRV-Fotowatio Renewable Ventures,,-29.568614,149.866403,"gppd, osm"
+6686,Mugga Lane Solar Farm,Solar PV,13.0,"MW, basis not stated",,2017.0,Maoneng Australia,Maoneng,-35.399882,149.146006,"gppd, osm"
+6687,Dubbo Solar Hub (Narromine Solar Farm),Solar PV,10.0,"MW, basis not stated",,2018.0,,Bouygues Construction,-32.220197,148.254892,"gppd, osm"
+6688,Normanton Solar Farm,Solar PV,5.0,"MW, basis not stated",,2017.0,,Scouller Energy,-17.680859,141.049904,"gppd, osm"
+6689,Northam Solar Farm,Solar PV,10.0,"MW, basis not stated",,,,,-31.651903,116.711364,"gppd, osm"
+6690,Numurkah Solar Farm,Solar PV,128.0,"MW, basis not stated",,,Neoen,Neoen,-36.159917,145.477034,"gppd, osm"
+6691,Nyngan Solar Plant,Solar PV,102.0,"MW, basis not stated",,2015.0,AGL Energy,AGL Energy,-31.55549,147.086201,"gppd, osm"
+6692,Oakey Solar Farm,Solar PV,80.0,"MW, basis not stated",,,,Canadian Solar,-27.411045,151.652095,"gppd, osm"
+6694,Parkes Solar Farm,Solar PV,66.0,"MW, basis not stated",,,NEOEN,Neoen,-33.11672,148.079284,"gppd, osm"
+6695,Perth Zoo,Solar PV,2.37,"MW, basis not stated",,,Perth Zoo,,-31.9767,115.8548,gppd
+6696,Peterborough SA,Solar PV,4.9,"MW, basis not stated",,,,,-32.945,138.905,gppd
+6697,Rollingstone QLD,Solar PV,125.0,"MW, basis not stated",,,,,-19.03,146.394,gppd
+6698,Ross River Solar Farm,Solar PV,116.0,"MW, basis not stated",,2020.0,,Palisade Integrated Management Services,-19.423659,146.714353,"gppd, osm"
+6699,Royalla Solar Farm,Solar PV,24.0,"MW, basis not stated",,,Abdul Latif Jameel Energy and Environment Services,Fotowatio Renewable Ventures,-35.489885,149.143022,"gppd, osm"
+6700,Rugby Run Solar Farm,Solar PV,67.0,"MW, basis not stated",,2019.0,Adani Renewables,Adani,-22.136484,147.928835,"gppd, osm"
+6701,Summerhill Solar Farm,Solar PV,5.0,"MW, basis not stated",,2019.0,,Newcastle City Council,-32.891372,151.649344,"gppd, osm"
+6702,Sun Metals Solar Farm,Solar PV,124.0,"MW, basis not stated",,,Sun Metals Corporation PTY,,-19.33169,146.880498,"gppd, osm"
+6703,Sunraysia Solar Farm,Solar PV,200.0,"MW, basis not stated",,,,AGL Energy,-34.804384,143.490112,"gppd, osm"
+6704,Susan River Solar Farm,Solar PV,95.0,"MW, basis not stated",,2018.0,,ESCO Pacific,-25.420618,152.740731,"gppd, osm"
+6705,Swan Hill Solar Farm,Solar PV,14.4,"MW, basis not stated",,,,,-35.342472,143.517822,"gppd, osm"
+6706,Tailem Bend Solar Power Project,Solar PV,95.0,"MW, basis not stated",,,Vena Energy,Vena Energy,-35.271563,139.485948,"gppd, osm"
+6707,University of Queensland (St Lucia Campus) Solar Array,Solar PV,1.2,"MW, basis not stated",,,University of Queensland,,-27.495,153.0101,gppd
+6708,Uterne Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,Epuron,,-23.768005,133.869364,"gppd, osm"
+6709,Sunshine Coast Solar Farm,Solar PV,15.0,"MW, basis not stated",,,,,-26.560111,153.025617,"gppd, osm"
+6710,Wemen Solar Farm,Solar PV,97.5,"MW, basis not stated",,,CEFC,Wirsol,-34.797409,142.546851,"gppd, osm"
+6711,White Rock Solar Farm,Solar PV,20.0,"MW, basis not stated",,2018.0,,Goldwind Capital Australia Pty Ltd,-29.764255,151.553078,"gppd, osm"
+6712,Whitsunday Solar Farm,Solar PV,69.0,"MW, basis not stated",,2018.0,Edify Energy,Edify Energy,-20.49278,147.756699,"gppd, osm"
+6713,Whyalla Solar Farm Stage 1,Solar PV,6.0,"MW, basis not stated",,2018.0,,,-33.006806,137.557698,"gppd, osm"
+6714,Williamsdale Solar Farm,Solar PV,11.137,"MW, basis not stated",,,,Impact Investment Group,-35.570942,149.128548,"gppd, osm"
+6715,Wilpena Solar Farm,Solar PV,145.0,"MW, basis not stated",,,AGL,,-31.5234,138.6198,gppd
+6716,Yatpool Solar Farm,Solar PV,106.0,"MW, basis not stated",,,,,-34.396449,142.173762,"gppd, osm"
+18280,Garden Island Microgrid,Solar PV,2.0,"MW, basis not stated",,,,Carnegie,-32.240191,115.68173,osm
+18283,Cunderdin Solar Farm,Solar PV,100.0,"MW, basis not stated",,,,,-31.655795,117.276349,osm
+18286,Merredin Solar Farm,Solar PV,100.0,"MW, basis not stated",,,,Risen Energy,-31.541471,118.239265,osm
+18288,Badgingarra Solar Farm,Solar PV,17.5,"MW, basis not stated",,,,APA Group,-30.457861,115.344387,osm
+18294,Black Rock Solar Farm,Solar PV,3.0,"MW, basis not stated",,,,Barwon Water,-38.277067,144.416107,osm
+18299,Melbourne Airport Solar Farm,Solar PV,12.0,"MW, basis not stated",,2020.0,,Melbourne Airport,-37.641378,144.831731,osm
+18302,Eastern Treatment Plant Solar Farm,Solar PV,19.4,"MW, basis not stated",,,,Melbourne Water,-38.072662,145.163033,osm
+18309,Winneke Solar Farm,Solar PV,9.0,"MW, basis not stated",,,,Melbourne Water,-37.665401,145.305731,osm
+18314,Esperance Solar Farm,Solar PV,4.0,"MW, basis not stated",,2022.0,,Horizon Power,-33.758856,121.837781,osm
+18326,Murray Bridge-Onkaparinga Pipeline No. 2 Pump Solar Farm,Solar PV,13.74,"MW, basis not stated",,,,SA Water,-35.096844,139.209534,osm
+18329,Kadina Solar Farm,Solar PV,4.95,"MW, basis not stated",,,,,-33.977989,137.726928,osm
+18336,Morgan-Whyalla Pipeline Pumping Station No 4 Solar Farm,Solar PV,5.88,"MW, basis not stated",,,,SA Water,-33.961689,139.052072,osm
+18337,Morgan-Whyalla Pipeline Pumping Station No 3 Solar Farm,Solar PV,7.38,"MW, basis not stated",,,,SA Water,-33.97357,139.193486,osm
+18339,Mannum Solar Farm Stage 1,Solar PV,5.0,"MW, basis not stated",,,,,-35.086217,139.262255,osm
+18341,Mannum Solar Farm,Solar PV,6.86,"MW, basis not stated",,,,Epic Energy,-34.914679,139.268389,osm
+18346,Morgan-Whyalla Pipeline Pumping Station No 2 Solar Farm,Solar PV,6.0,"MW, basis not stated",,,,,-33.968667,139.429079,osm
+18347,Morgan-Whyalla Pipeline Pumping Station No 1 Solar Farm,Solar PV,4.0,"MW, basis not stated",,,,,-34.018247,139.679293,osm
+18351,Streaky Bay Solar Farm,Solar PV,3.1,"MW, basis not stated",,,,,-32.798194,134.270852,osm
+18353,Tregalana Stage 1 Solar Farm,Solar PV,2.0,"MW, basis not stated",,,,,-33.00309,137.566323,osm
+18356,Bungama 2 Solar Farm,Solar PV,5.0,"MW, basis not stated",,,,,-33.199189,138.064199,osm
+18360,Port Bonython Solar Farm,Solar PV,2.12,"MW, basis not stated",,,,Santos,-32.985091,137.76694,osm
+18361,Northern Power Station Road Solar Farm,Solar PV,4.4,"MW, basis not stated",,,,,-32.519466,137.80464,osm
+18363,Peterborough Solar Farm,Solar PV,4.9,"MW, basis not stated",,,,,-32.979091,138.815458,osm
+18372,Kiamal Solar Farm (Stage 1),Solar PV,200.0,"MW, basis not stated",,,,,-35.021484,142.29806,osm
+18381,Zilzie Wines Solar Farm,Solar PV,1.07,"MW, basis not stated",,,,,-34.3431,142.243997,osm
+18391,Robinvale Solar Farm,Solar PV,9.4,"MW, basis not stated",,2020.0,,Suntech,-34.605393,142.769421,osm
+18397,Limondale Solar Farm,Solar PV,349.0,MWdc,,2020.0,RWE,Belectric,-34.771028,143.501661,osm
+18398,Stanhope Solar Project 1,Solar PV,8.2,"MW, basis not stated",,,,,-36.47849,144.94764,osm
+18399,Stanhope Solar Project 3,Solar PV,8.2,"MW, basis not stated",,,,,-36.475934,144.976118,osm
+18402,Stanhope Solar Project 4,Solar PV,8.2,"MW, basis not stated",,,,,-36.435117,145.016331,osm
+18409,Pine Lodge Solar Farm,Solar PV,5.0,"MW, basis not stated",,,,,-36.411821,145.54841,osm
+18413,Finley Solar Farm,Solar PV,162.36,"MW, basis not stated",,,,,-35.649963,145.505133,osm
+18414,Winton Solar Farm,Solar PV,85.0,"MW, basis not stated",,,,,-36.50417,146.124496,osm
+18415,Mokoan Solar Farm,Solar PV,58.0,"MW, basis not stated",,,,Lightsource BP,-36.486735,146.119841,osm
+18416,Mokoan Solar Farm,Solar PV,58.0,"MW, basis not stated",,,,Lightsource BP,-36.48518,146.119022,osm
+18417,Mokoan Solar Farm,Solar PV,58.0,"MW, basis not stated",,,,Lightsource BP,-36.48881,146.124164,osm
+18418,Mokoan Solar Farm,Solar PV,58.0,"MW, basis not stated",,,,Lightsource BP,-36.489219,146.128701,osm
+18421,Wangaratta Solar Farm,Solar PV,38.0,"MW, basis not stated",,,,CleanPeak Energy,-36.32443,146.365598,osm
+18424,Corowa Solar Farm,Solar PV,30.0,"MW, basis not stated",,,,Terrain Solar,-35.980211,146.359591,osm
+18428,Walla Walla Solar Farm,Solar PV,300.0,MWdc,,2021.0,Fotowatio Renewable Ventures (FRV),,-35.748107,146.965677,osm
+18429,Culcairn Solar Farm,Solar PV,402.5,MWdc,,2021.0,Neoen Australia,Neoen,-35.705966,146.962411,osm
+18430,Avonlie Solar Farm,Solar PV,245.0,"MW, basis not stated",,,,,-34.913445,146.592613,osm
+18431,Uranquinty Solar Farm,Solar PV,8.2,"MW, basis not stated",,,,CleanPeak Energy,-35.206057,147.264111,osm
+18432,Wagga Wagga Solar Farm,Solar PV,30.0,"MW, basis not stated",,,,,-35.07087,147.439245,osm
+18433,Junee Solar Farm,Solar PV,30.0,"MW, basis not stated",,2021.0,,,-34.813974,147.571545,osm
+18434,Darlington Point Solar Farm,Solar PV,275.0,"MW, basis not stated",,2020.0,,Canadian Solar,-34.649227,146.063179,osm
+18435,Grong Grong Solar Farm,Solar PV,1.5,"MW, basis not stated",,,,,-34.725036,146.745292,osm
+18437,Leeton Fivebough Solar Farm,Solar PV,20.0,"MW, basis not stated",,,,,-34.547843,146.428164,osm
+18438,Sebastopol Solar Farm,Solar PV,90.0,"MW, basis not stated",,2023.0,,Fotowatio Renewable Ventures (FRV),-34.609983,147.559204,osm
+18441,Hillston Sun Farm,Solar PV,85.0,"MW, basis not stated",,,,Amp Power,-33.534009,145.522392,osm
+18442,Wyalong Solar Farm,Solar PV,75.0,"MW, basis not stated",,,,Mytillneos,-33.888486,147.314824,osm
+18443,West Wyalong Solar Farm,Solar PV,107.0,"MW, basis not stated",,,,Lighthouse BP,-33.809558,147.324943,osm
+18460,Woodlawn Solar Farm,Solar PV,2.4,"MW, basis not stated",,2018.0,,,-35.06007,149.55392,osm
+18468,Goonumbla Solar Farm,Solar PV,69.75,"MW, basis not stated",,,,Fotowatio Renewable Ventures (FRV),-33.110001,148.090584,osm
+18470,Trundle Solar Farm,Solar PV,6.4,"MW, basis not stated",,,,Tranexsolar,-32.933248,147.731371,osm
+18472,Peak Hill Solar Farm,Solar PV,6.4,"MW, basis not stated",,,,Tranexsolar,-32.741497,148.180534,osm
+18473,Molong Solar Farm,Solar PV,30.0,"MW, basis not stated",,,,Terrain Solar,-33.089811,148.912197,osm
+18474,Suntop Solar Farm,Solar PV,150.0,"MW, basis not stated",,,,,-32.581824,148.827184,osm
+18477,Wollar Solar Farm,Solar PV,280.0,"MW, basis not stated",,,,Wollar Solar,-32.418578,149.937197,osm
+18479,Nevertire Solar Farm,Solar PV,105.0,"MW, basis not stated",,2022.0,,Atmos Renewables,-31.822363,147.702763,osm
+18480,Dubbo Solar Hub (Dubbo South Keswick Solar Farm),Solar PV,15.0,"MW, basis not stated",,2018.0,,Bouygues Construction,-32.272906,148.658627,osm
+18481,Christies Beach Wastewater Treatment Plant Solar Farm,Solar PV,4.8,"MW, basis not stated",,,,,-35.124455,138.472293,osm
+18482,Adelaide Desalination Plant Solar Farm,Solar PV,24.72,"MW, basis not stated",,,,,-35.099628,138.482704,osm
+18483,,Solar PV,2.0,"MW, basis not stated",,,,Costa Group,-35.124638,139.178402,osm
+18484,South Hummocks Solar Farm,Solar PV,5.0,"MW, basis not stated",,,,,-34.088525,138.091169,osm
+18485,Bolivar Wastewater Treatment Plant Solar Farm,Solar PV,11.25,"MW, basis not stated",,,,,-34.772082,138.579822,osm
+18486,Port Augusta Renewable Energy Park Solar Farm,Solar PV,107.0,"MW, basis not stated",,,,,-32.557217,137.858903,osm
+18487,Cohuna Solar Farm,Solar PV,28.0,"MW, basis not stated",,,,Enel Green Power,-35.886814,144.217805,osm
+18489,,Solar PV,3.3,"MW, basis not stated",,2017.0,,,-34.077445,142.018857,osm
+18491,Glenrowan West Solar Farm,Solar PV,149.0,"MW, basis not stated",,,,,-36.493207,146.157252,osm
+18492,Coleambally Solar Farm,Solar PV,150.0,"MW, basis not stated",,,,Neoen,-34.761682,145.934211,osm
+18493,Bomen Solar Farm,Solar PV,120.0,"MW, basis not stated",,,,Spark Infrastructure,-35.047532,147.441094,osm
+18495,Jemalong Solar Farm,Solar PV,50.0,"MW, basis not stated",,2021.0,,Genex Power,-33.405535,147.644404,osm
+18496,Majura Solar Farm,Solar PV,2.3,"MW, basis not stated",,2016.0,,,-35.236369,149.19644,osm
+18497,Wellington Solar Farm,Solar PV,330.0,"MW, basis not stated",,2024.0,Aula,Aula,-32.515476,148.955262,osm
+18498,Stubbo Solar Farm,Solar PV,400.0,MWdc,,2025.0,ACEN Australia,ACEN,-32.245975,149.578837,osm
+18525,USCAWRC Solar Farm,Solar PV,4.4,"MW, basis not stated",,,,,-33.85572,150.773109,osm
+18526,DHL HP8 Solar,Solar PV,1.7,"MW, basis not stated",,,,,-33.840083,150.811874,osm
+18528,Gunnedah Solar Farm,Solar PV,110.0,"MW, basis not stated",,,,,-30.939058,150.342075,osm
+18532,Schwartz Solar Farm,Solar PV,5.0,"MW, basis not stated",,2019.0,,Schwartz Family Company,-32.771263,151.35199,osm
+18536,Petersons Solar Farm,Solar PV,5.0,"MW, basis not stated",,,,,-30.548521,151.675579,osm
+18537,UNE Solar Farm,Solar PV,5.0,"MW, basis not stated",,,,,-30.480284,151.643973,osm
+18551,New England Solar Farm,Solar PV,400.0,MWdc,,2023.0,,ACEN Australia,-30.614517,151.59994,osm
+18552,Metz Solar Farm,Solar PV,115.0,"MW, basis not stated",,,,FRV Services Australia,-30.511223,151.861563,osm
+22923,Solex Solar Farm,Solar PV,600.0,"MW, basis not stated",,,,Solex,-24.876235,113.700142,osm
+22925,,Solar PV,1.6,"MW, basis not stated",,2017.0,,Carnegie EMC,-26.753561,116.658406,osm
+22928,Onslow Solar Farm,Solar PV,1.0,"MW, basis not stated",,,,Horizon Power,-21.775564,115.083238,osm
+22930,Chichester Hub Solar Farm,Solar PV,60.0,"MW, basis not stated",,,,,-22.420328,119.748801,osm
+22933,Port Hedland Solar,Solar PV,45.0,"MW, basis not stated",,,,APA Group,-20.438059,118.559656,osm
+22973,Agnew Gold Mine Solar Farm,Solar PV,4.0,"MW, basis not stated",,,,EDL Energy,-27.995324,120.512356,osm
+22974,Leinster Solar Farm,Solar PV,10.7,"MW, basis not stated",,,,BHP,-27.817131,120.747233,osm
+22980,"Solar Systems, Umuwa",Solar PV,3.0,"MW, basis not stated",,2003.0,,Solar Systems,-26.473549,132.01542,osm
+22983,Kings Canyon Solar Farm,Solar PV,1.05,"MW, basis not stated",,,,,-24.250904,131.500644,osm
+23008,Katherine Solar Farm,Solar PV,25.0,"MW, basis not stated",,,,ENI Australia,-14.427143,132.22405,osm
+23010,Darwin Airport Solar,Solar PV,1.7,"MW, basis not stated",,,,,-12.400268,130.860322,osm
+23012,Manton Solar Farm,Solar PV,10.0,"MW, basis not stated",,,,ENI Australia,-12.88438,131.146507,osm
+23014,Darwin Airport Solar Stage 2,Solar PV,1.5,"MW, basis not stated",,2016.0,,,-12.401059,130.869991,osm
+23015,Robertson Barracks Solar Farm,Solar PV,9.2,"MW, basis not stated",,,,,-12.417114,130.969724,osm
+23016,Jabiru Hybrid Renewable Power Station,Solar PV,3.9,"MW, basis not stated",,,,EDL,-12.653174,132.855664,osm
+23021,Coober Pedy Hybrid Renewable Power Station (Solar),Solar PV,1.0,"MW, basis not stated",,2019.0,,EDL Energy,-29.028563,134.773347,osm
+23029,Dugald River Solar Farm,Solar PV,88.0,"MW, basis not stated",,2023.0,,APA Group,-20.81133,139.493827,osm
+23034,Longreach Solar Farm,Solar PV,15.0,"MW, basis not stated",,,,Canadian Solar,-23.446552,144.359148,osm
+23036,Barcaldine Solar Farm,Solar PV,55.0,"MW, basis not stated",,2014.0,,Elecnor Australia,-23.547998,145.318742,osm
+23037,Kennedy Energy Park Solar Farm,Solar PV,15.0,"MW, basis not stated",,,,,-20.874907,144.420484,osm
+23061,Weipa Solar Farm,Solar PV,1.7,"MW, basis not stated",,2016.0,,EDL,-12.646854,141.856487,osm
+23065,Middlemount Solar Farm,Solar PV,34.0,"MW, basis not stated",,2020.0,,,-22.823549,148.718979,osm
+23122,Batchelor Solar Farm,Solar PV,10.0,"MW, basis not stated",,,,ENI Australia,-13.053183,131.041099,osm
+23123,Gangarri Solar Farm,Solar PV,120.0,"MW, basis not stated",,,,Shell,-26.267011,149.748397,osm
+23124,Wandoan South Solar 1,Solar PV,125.0,"MW, basis not stated",,,,Vena Energy,-26.254868,149.774739,osm
+23135,Warwick Solar Farm,Solar PV,64.0,"MW, basis not stated",,2020.0,,University of Queensland,-28.183353,152.07126,osm
+23136,Maryrorough Solar Farm,Solar PV,27.3,"MW, basis not stated",,,,,-27.708171,151.54625,osm
+23149,Edenvale Solar Park,Solar PV,204.0,"MW, basis not stated",,,,Sojitz Corporation;ENEOS Australia Pty Ltd,-26.930036,150.583847,osm
+23151,Everleigh Solar Park Project,Solar PV,139.0,"MW, basis not stated",,,,Dream Project Incubators Pty Ltd,-26.944677,150.587617,osm
+23152,Western Downs Green Power Hub,Solar PV,460.0,MWdc,,2022.0,Neoen,Neoen,-26.956699,150.679206,osm
+23153,Columboola Solar Farm,Solar PV,162.0,"MW, basis not stated",,,,,-26.631834,150.296522,osm
+23154,Chinchilla Baking Board Solar Farm,Solar PV,19.9,"MW, basis not stated",,2019.0,,Diamond Energy,-26.720064,150.554042,osm
+23155,Blue Grass Solar Farm,Solar PV,148.0,"MW, basis not stated",,,,X-ELIO,-26.683376,150.504384,osm
+23156,Moura Solar Farm,Solar PV,110.0,"MW, basis not stated",,,,,-24.516796,150.085727,osm
+23158,Woolooga Solar Farm,Solar PV,176.0,"MW, basis not stated",,,,LightsourceBP,-26.075982,152.435466,osm
+23159,Munna Creek Solar Farm,Solar PV,120.0,"MW, basis not stated",,,,,-25.874893,152.435354,osm
+23202,Yarranlea Solar Farm,Solar PV,103.0,"MW, basis not stated",,,,Risen Energy,-27.70949,151.5324,osm
+128484,Albany Wind Farm,Wind,21.6,"MW, basis not stated",,,Verve Energy,,-35.0641,117.7977,gppd
+128485,Amcor Gawler,Oil,4.0,"MW, basis not stated",,,Energy Response,,-34.5509,138.7659,gppd
+128486,Angaston,Oil,50.0,"MW, basis not stated",,,Infratil Energy Australia Pty Ltd,,-34.5034,139.0246,gppd
+128487,Anglesea,Coal,165.0,"MW, basis not stated",,,Alcoa of Australia Ltd,,-38.3861,144.1828,gppd
+128488,Angurugu,Oil,3.6,"MW, basis not stated",,,BHP,,-13.8584,136.4209,gppd
+128489,Appin (Mine),Gas,55.6,"MW, basis not stated",,,Energy Developments CSM (NSW) Pty Ltd,,-34.2082,150.7722,gppd
+128490,Ararat Wind Farm,Wind,240.0,"MW, basis not stated",,,Renewable Energy Systems Ltd,,-37.2385,143.0794,gppd
+128491,Argyle Diamond Mine,Oil,32.0,"MW, basis not stated",,,Rio Tinto - Argyle Diamond Mines,,-16.7162,128.4031,gppd
+128492,Bairnsdale,Gas,94.0,"MW, basis not stated",,,Alinta DEBO,,-37.8429,147.5639,gppd
+128493,Ballarat Base Hospital,Gas,3.0,"MW, basis not stated",,,Ballarat Base Hospital,,-37.5596,143.8469,gppd
+128494,Banimboola,Hydro,12.85,"MW, basis not stated",,,AGL Energy Pty Ltd,,-36.5344,147.4594,gppd
+128495,Bankstown Sports Club,Oil,2.0,"MW, basis not stated",,,Bankstown Sports Club,,-33.9197,151.0332,gppd
+128496,Barcaldine (Len Wishaw),Gas,37.0,"MW, basis not stated",,,Ergon Energy Qld Pty Ltd,,-23.5525,145.3142,gppd
+128497,Barron Gorge,Hydro,60.0,"MW, basis not stated",,,Stanwell Corporation Ltd,,-16.8502,145.6465,gppd
+128498,Bastyan,Hydro,79.9,"MW, basis not stated",,,Hydro-Electric Corporation (Tasmania),,-41.736,145.5321,gppd
+128499,Bayswater,Coal,2640.0,"MW, basis not stated",,,Macquarie Generation,,-32.3953,150.9491,gppd
+128500,Belconnen,"Other (biomass, waste, geothermal, ...)",1.0,"MW, basis not stated",,,EDL LFG ACT Pty Ltd,,-35.2142,148.9872,gppd
+128501,Bell Bay (Bell Bay Three),Gas,115.0,"MW, basis not stated",,,Aurora Energy Tamar Valley Pty Ltd,,-41.1429,146.903,gppd
+128502,Bendeela (Shoalhaven Scheme),Hydro,240.0,"MW, basis not stated",,,Origin Energy,,-34.7337,150.4669,gppd
+128503,Berrimah,Gas,10.0,"MW, basis not stated",,,NT Government,,-12.4262,130.9195,gppd
+128504,Berwick,"Other (biomass, waste, geothermal, ...)",7.2,"MW, basis not stated",,,Energy Developments LFG (Victoria) Pty Ltd,,-38.1197,145.2665,gppd
+128505,Bidyadanga,Oil,1.3,"MW, basis not stated",,,Energy Developments Ltd,,-18.6816,121.7848,gppd
+128506,Blayney Wind Farm,Wind,9.9,"MW, basis not stated",,,Eraring Energy,,-33.6219,149.1982,gppd
+128507,Blowering,Hydro,70.0,"MW, basis not stated",,,Snowy Hydro Ltd,,-35.3986,148.2463,gppd
+128508,Blue Lake Milling Power Plant,Oil,1.0,"MW, basis not stated",,,Vibe Energy Pty Ltd,,-36.3164,140.7575,gppd
+128509,Bluff Point (Woolnorth) Wind Farm,Wind,65.0,"MW, basis not stated",,,Hydro-Electric Corporation (Tasmania),,-40.7207,144.6869,gppd
+128510,Boco Rock,Wind,113.0,"MW, basis not stated",,,Boco Rock Wind Farm Pty Ltd,,-36.5763,149.1267,gppd
+128511,Bodangora Wind Farm,Wind,113.0,"MW, basis not stated",,,Infigen Energy,,-32.4146,149.0998,gppd
+128512,Bogong (Mount Beauty Hydro Scheme),Hydro,300.0,"MW, basis not stated",,,AGL Energy Pty Ltd,,-36.8055,147.228,gppd
+128513,Braemar 1,Gas,504.0,"MW, basis not stated",,,Alinta Energy,,-27.1109,150.9053,gppd
+128514,Braemar 2,Gas,519.0,"MW, basis not stated",,,Arrow Energy,,-27.1128,150.9049,gppd
+128515,Bremer Bay Diesel Backup,Oil,1.3,"MW, basis not stated",,,Verve Energy,,-34.4018,119.3888,gppd
+128516,Brewer,Gas,8.5,"MW, basis not stated",,,Central Energy Power,,-23.8817,133.8281,gppd
+128517,Broadmeadows,"Other (biomass, waste, geothermal, ...)",12.2,"MW, basis not stated",,,Energy Developments LFG (Victoria) Pty Ltd,,-37.6878,144.9663,gppd
+128518,Broadwater,"Other (biomass, waste, geothermal, ...)",38.0,"MW, basis not stated",,,NSW Sugar Milling,,-29.0118,153.4335,gppd
+128519,Broken Hill,Gas,50.0,"MW, basis not stated",,,Essential Energy,,-31.9863,141.4203,gppd
+128520,Brooklyn,"Other (biomass, waste, geothermal, ...)",2.83,"MW, basis not stated",,,Energy Developments LFG (Victoria) Pty Ltd,,-37.818,144.8319,gppd
+128521,Broome,Gas,39.6,"MW, basis not stated",,,Energy Developments Ltd,,-17.981,122.2046,gppd
+128522,Brown Mountain,Hydro,4.95,"MW, basis not stated",,,Eraring Energy,,-36.5951,149.474,gppd
+128523,Browns Plains,"Other (biomass, waste, geothermal, ...)",2.2,"MW, basis not stated",,,Energy Developments LFG (Qld) Pty Ltd,,-27.6721,153.0663,gppd
+128524,Bulwer Island,Gas,33.0,"MW, basis not stated",,,ATCO and Origin Energy,,-27.4036,153.1363,gppd
+128525,Burrendong,Hydro,19.0,"MW, basis not stated",,,AGL Energy Pty Ltd,,-32.6646,149.108,gppd
+128526,Burrinjuck Power Station,Hydro,27.0,"MW, basis not stated",,,Eraring Energy,,-35.0025,148.5834,gppd
+128527,Burrup Peninsula (Karratha Gas Plant),Gas,240.0,"MW, basis not stated",,,Woodside Pty Ltd,,-20.6286,116.7821,gppd
+128528,Burrup Peninsula (Pluto Phase 1),Gas,160.0,"MW, basis not stated",,,Woodside Pty Ltd,,-20.5937,116.7802,gppd
+128529,Butlers Gorge,Hydro,14.4,"MW, basis not stated",,,Hydro-Electric Corporation (Tasmania),,-42.2669,146.2618,gppd
+128530,Callide A,Coal,30.0,"MW, basis not stated",,,CS Energy,,-24.334,150.628,gppd
+128531,Callide B,Coal,700.0,"MW, basis not stated",,,CS Energy,,-24.3449,150.6197,gppd
+128533,Camballin,Gas,1.04,"MW, basis not stated",,,Energy Developments Ltd,,-18.0278,124.1621,gppd
+128534,Canning Vale,"Other (biomass, waste, geothermal, ...)",4.0,"MW, basis not stated",,,Landfill Gas and Power Pty Ltd,,-32.0739,115.8914,gppd
+128535,Cannington Mine,Gas,40.0,"MW, basis not stated",,,BHP Billiton,,-21.8601,140.9158,gppd
+128536,Canunda Wind Farm,Wind,46.0,"MW, basis not stated",,,International Power - GDF Suez Australia,,-37.7603,140.4033,gppd
+128537,Cape Bridgewater Wind Farm,Wind,58.0,"MW, basis not stated",,,Pacific Hydro Pty Ltd,,-38.3577,141.385,gppd
+128538,Cape Lambert,Gas,105.0,"MW, basis not stated",,,Rio Tinto Australia Pty Ltd,,-20.6488,117.1407,gppd
+128541,Cape Preston,Gas,450.0,"MW, basis not stated",,,Citic Pacific Mining,,-21.0767,116.159,gppd
+128543,Capital Hill Wind Farm,Wind,140.0,"MW, basis not stated",,,Infigen Energy Pty Ltd,,-35.166,149.5186,gppd
+128544,Capral (Aluminium Smelter),Gas,300.0,"MW, basis not stated",,,Capral Ltd,,-32.7897,151.4813,gppd
+128545,Carnarvon,Gas,15.0,"MW, basis not stated",,,,,-24.8692,113.6754,gppd
+128546,Catagunya,Hydro,48.0,"MW, basis not stated",,,Hydro-Electric Corporation (Tasmania),,-42.4524,146.5977,gppd
+128547,Cathedral Rocks Wind Farm,Wind,66.0,"MW, basis not stated",,,TRUenergy & Acciona Energy,,-34.8509,135.5852,gppd
+128548,Cawse Nickel Mine,Gas,21.0,"MW, basis not stated",,,,,-30.3808,121.1635,gppd
+128549,Cethana,Hydro,85.0,"MW, basis not stated",,,Hydro-Electric Corporation (Tasmania),,-41.4787,146.1349,gppd
+128550,Challicum Hills Wind Farm,Wind,52.5,"MW, basis not stated",,,Pacific Hydro Pty Ltd,,-37.3898,143.114,gppd
+128551,Channel Island,Gas,310.0,"MW, basis not stated",,,NT Government,,-12.555,130.8666,gppd
+128552,Charlestown Square,Gas,2.8,"MW, basis not stated",,,GPT RE Limited,,-32.9643,151.6936,gppd
+128553,Christmas Creek Iron Ore Mine,Oil,58.0,"MW, basis not stated",,,Contract Power Holdings,,-22.399,119.732,gppd
+128554,Claytons,"Other (biomass, waste, geothermal, ...)",11.0,"MW, basis not stated",,,Energy Developments LFG (Victoria) Pty Ltd,,-37.9502,145.1187,gppd
+128555,Clements Gap Wind Farm,Wind,57.0,"MW, basis not stated",,,Pacific Hydro Pty Ltd,,-33.5086,138.1192,gppd
+128556,Cloudbreak,Oil,44.0,"MW, basis not stated",,,Contract Power,,-22.3247,119.404,gppd
+128557,Clover,Hydro,30.0,"MW, basis not stated",,,AGL Energy Pty Ltd,,-36.7853,147.2205,gppd
+128558,Cluny,Hydro,17.0,"MW, basis not stated",,,Hydro-Electric Corporation (Tasmania),,-42.5064,146.6812,gppd
+128559,Cockburn,Gas,240.0,"MW, basis not stated",,,Verve Energy,,-32.2001,115.7737,gppd
+128560,Codrington Wind Farm,Wind,18.2,"MW, basis not stated",,,Energy Pacific (Victoria) Pty Ltd,,-38.2835,141.9547,gppd
+128561,Collgar Wind Farm,Wind,206.0,"MW, basis not stated",,,UBS IIT/ REST,,-31.5432,118.4566,gppd
+128562,Collie (Bluewaters),Coal,416.0,"MW, basis not stated",,,Griffin Energy,,-33.331,116.229,gppd
+128563,Collie A,Coal,340.0,"MW, basis not stated",,,Verve Energy,,-33.3422,116.2612,gppd
+128564,Collinsville,Coal,190.0,"MW, basis not stated",,,RATCH Australia,,-20.5447,147.8049,gppd
+128565,Colongra,Gas,724.0,"MW, basis not stated",,,Delta Electricity,,-33.2099,151.5448,gppd
+128566,Condamine A,Gas,144.0,"MW, basis not stated",,,Queensland Gas Company,,-26.6682,150.27,gppd
+128567,Condong Sugar Mill,"Other (biomass, waste, geothermal, ...)",30.0,"MW, basis not stated",,,Delta Electricity,,-28.3138,153.4341,gppd
+128568,Copeton,Hydro,24.0,"MW, basis not stated",,,AGL Energy Pty Ltd,,-29.9102,150.9235,gppd
+128569,Coral Bay Diesel Backup,Oil,2.24,"MW, basis not stated",,,Verve Energy,,-23.1521,113.7762,gppd
+128570,Corio,"Other (biomass, waste, geothermal, ...)",1.0,"MW, basis not stated",,,EDL LFG Vic Pty Ltd,,-38.0587,144.4056,gppd
+128571,Crookwell Wind Farm,Wind,4.8,"MW, basis not stated",,,Eraring Energy,,-34.5165,149.5425,gppd
+128572,Crowlands Wind Farm,Wind,80.0,"MW, basis not stated",,,Pacific Hydro,,-37.1216,143.1537,gppd
+128573,Cullerin Range Wind Farm,Wind,30.0,"MW, basis not stated",,,Origin Energy,,-34.805,149.4001,gppd
+128574,Daandine,Gas,33.0,"MW, basis not stated",,,Energy Infrastructure Investments Pty Ltd,,-27.0863,150.943,gppd
+128575,Dampier,Gas,120.0,"MW, basis not stated",,,Rio Tinto Australia Pty Ltd,,-20.648,116.7219,gppd
+128576,Darling Downs,Gas,644.0,"MW, basis not stated",,,Origin Energy,,-27.1169,150.8942,gppd
+128577,Darlot Gold Mine,Gas,11.7,"MW, basis not stated",,,Barrick Gold,,-27.8972,121.2698,gppd
+128578,Dartmouth (Mount Beauty Hydro Scheme),Hydro,150.0,"MW, basis not stated",,,AGL Energy Pty Ltd,,-36.5564,147.5206,gppd
+128579,Denham Diesel Backup,Oil,1.6,"MW, basis not stated",,,Verve Energy,,-25.9167,113.534,gppd
+128580,Derby,Gas,12.53,"MW, basis not stated",,,Energy Developments Ltd,,-17.3141,123.6441,gppd
+128581,Devils Gate,Hydro,60.0,"MW, basis not stated",,,Hydro-Electric Corporation (Tasmania),,-41.3505,146.2632,gppd
+128582,Diamantina,Gas,242.0,"MW, basis not stated",,,APA Group and AGL Energy Ltd,,-20.7837,139.4833,gppd
+128583,Dry Creek,Gas,156.0,"MW, basis not stated",,,Synergen Power,,-34.8475,138.5818,gppd
+128584,EarthPower Biomass Plant,"Other (biomass, waste, geothermal, ...)",3.9,"MW, basis not stated",,,Earthpower Technologies Sydney Pty Ltd,,-33.8204,151.042,gppd
+128585,Eastern Creek,"Other (biomass, waste, geothermal, ...)",5.4,"MW, basis not stated",,,Energy Developments LFG(NSW) Pty Ltd,,-33.8142,150.8537,gppd
+128586,Eastern Creek 2,"Other (biomass, waste, geothermal, ...)",8.984,"MW, basis not stated",,,LMS Energy Generation Pty Ltd,,-33.8125,150.8617,gppd
+128587,Eildon,Hydro,120.0,"MW, basis not stated",,,AGL Energy Pty Ltd,,-37.222,145.9215,gppd
+128588,Eildon Small Hydro,Hydro,5.0,"MW, basis not stated",,,Pacific Hydro Investments Pty Ltd,,-37.2431,145.8974,gppd
+128589,Elliott,Oil,1.0,"MW, basis not stated",,,Territory Generation,,-17.5504,133.5393,gppd
+128590,Emu Downs Wind Farm,Wind,79.2,"MW, basis not stated",,,Griffin Energy & Stanwell Corporation Ltd,,-30.4882,115.3768,gppd
+128591,Energy Brix,Coal,195.0,"MW, basis not stated",,,Energy Brix (Aust) Corp,,-38.2546,146.4137,gppd
+128592,Eraring,Oil,41.5,"MW, basis not stated",,,Eraring Energy,,-33.0617,151.5223,gppd
+128593,Esperance,Gas,33.0,"MW, basis not stated",,,Infrastructure Capital Group,,-33.8762,121.8998,gppd
+128594,Esperance Wind Farm Nine Mile Beach,Wind,3.6,"MW, basis not stated",,,Verve Energy,,-33.8927,121.7778,gppd
+128595,Esperance Wind Farm Ten Mile Lagoon,Wind,2.03,"MW, basis not stated",,,Verve Energy,,-33.8802,121.769,gppd
+128596,Exmouth,Gas,8.0,"MW, basis not stated",,,Burns and Roe Worley,,-21.9465,114.125,gppd
+128597,Fisher,Hydro,43.2,"MW, basis not stated",,,Hydro-Electric Corporation (Tasmania),,-41.6732,146.2687,gppd
+128598,Fitzroy Crossing,Gas,4.06,"MW, basis not stated",,,Energy Developments Ltd,,-18.1956,125.5597,gppd
+128599,Geraldton,Gas,21.0,"MW, basis not stated",,,Verve Energy,,-28.7701,114.6485,gppd
+128600,German Creek,Gas,45.2,"MW, basis not stated",,,Energy Developments CSM (Qld) Pty Ltd,,-22.9281,148.5515,gppd
+128601,Gladstone,Coal,1680.0,"MW, basis not stated",,,GPS Joint Venture,,-23.8508,151.2187,gppd
+128602,Glenbawn,Hydro,5.8,"MW, basis not stated",,,AGL Energy Pty Ltd,,-32.1097,150.9982,gppd
+128603,Glennies Creek,Gas,13.0,"MW, basis not stated",,,EnviroGen Pty Ltd,,-32.4598,151.1286,gppd
+128604,Glenorchy,"Other (biomass, waste, geothermal, ...)",1.6,"MW, basis not stated",,,AGL Energy Pty Ltd,,-42.8415,147.255,gppd
+128605,Gordon,Hydro,432.0,"MW, basis not stated",,,Hydro-Electric Corporation (Tasmania),,-42.7405,145.9828,gppd
+128606,Gosnells,"Other (biomass, waste, geothermal, ...)",1.1,"MW, basis not stated",,,AGL Energy Pty Ltd,,-32.0228,116.0129,gppd
+128607,Grange Avenue,"Other (biomass, waste, geothermal, ...)",2.0,"MW, basis not stated",,,Energy Developments LFG (NSW) Pty Ltd,,-33.7029,150.8312,gppd
+128609,Gullen Range Wind Farm,Wind,165.5,"MW, basis not stated",,,Tianrun Australia,,-34.6149,149.4597,gppd
+128610,Gunning,Wind,47.0,"MW, basis not stated",,,Acciona Energy Australia,,-34.6977,149.3861,gppd
+128611,Guthega,Hydro,80.0,"MW, basis not stated",,,Snowy Hydro Ltd,,-36.3501,148.4135,gppd
+128612,Hallam Road,"Other (biomass, waste, geothermal, ...)",8.984,"MW, basis not stated",,,LMS Energy Generation Pty Ltd,,-38.0535,145.2699,gppd
+128613,Hallet 5 - The Bluff,Wind,52.5,"MW, basis not stated",,,AGL Energy Pty Ltd,,-33.3855,138.7928,gppd
+128614,Hallett,Gas,228.3,"MW, basis not stated",,,TRUenergy,,-33.3487,138.7517,gppd
+128617,Halls Creek,Gas,3.69,"MW, basis not stated",,,Energy Developments Ltd,,-18.2328,127.6619,gppd
+128618,Hazelwood,Coal,1600.0,"MW, basis not stated",,2017.0,72% Engie 28% Mitsui & Co.,,-38.2731,146.3923,gppd
+128619,Henderson,"Other (biomass, waste, geothermal, ...)",3.2,"MW, basis not stated",,,Waste Gas Resources,,-32.165,115.8008,gppd
+128620,Highbury,"Other (biomass, waste, geothermal, ...)",2.0,"MW, basis not stated",,,EDL LFG SA Pty Ltd,,-34.849,138.7203,gppd
+128621,Hobart,"Other (biomass, waste, geothermal, ...)",1.0,"MW, basis not stated",,,AGL Energy Pty Ltd,,-42.8883,147.2888,gppd
+128622,Hopetoun Diesel Backup,Oil,1.3,"MW, basis not stated",,,Verve Energy,,-33.905,120.1299,gppd
+128623,Hopetoun Wind Turbines,Wind,1.2,"MW, basis not stated",,,Verve Energy,,-33.9078,120.1297,gppd
+128624,Hume,Hydro,70.0,"MW, basis not stated",,,Eraring Energy,,-36.1066,147.0326,gppd
+128625,Hunter,Oil,29.0,"MW, basis not stated",,,Infratil Energy Australia Pty Ltd,,-32.836,151.4505,gppd
+128626,Hunter Valley,Gas,50.0,"MW, basis not stated",,,Macquarie Generation,,-32.3893,150.9664,gppd
+128627,Inkerman Sugar Mill,"Other (biomass, waste, geothermal, ...)",10.5,"MW, basis not stated",,,CSR,,-19.6422,147.4016,gppd
+128628,Invicta Sugar Mill,"Other (biomass, waste, geothermal, ...)",150.0,"MW, basis not stated",,,CSR,,-19.5167,147.1065,gppd
+128629,Isis Central Sugar Mill,"Other (biomass, waste, geothermal, ...)",25.0,"MW, basis not stated",,,AGL Energy Pty Ltd,,-25.194,152.2086,gppd
+128630,Jacks Gully,"Other (biomass, waste, geothermal, ...)",2.3,"MW, basis not stated",,,Energy Developments LFG (NSW) Pty Ltd,,-34.0734,150.7427,gppd
+128631,Jeeralang A,Gas,204.0,"MW, basis not stated",,,Industry Funds Management Nominees Ltd Ecogen Holdings,,-38.2753,146.4263,gppd
+128633,Jindabyne Dam Mini Hydro,Hydro,1.1,"MW, basis not stated",,,Snowy Hydro Ltd,,-36.4351,148.6333,gppd
+128634,John Butters,Hydro,144.0,"MW, basis not stated",,,Hydro-Electric Corporation (Tasmania),,-42.1548,145.5345,gppd
+128635,Jounama,Hydro,14.0,"MW, basis not stated",,,Snowy Hydro Ltd,,-35.562,148.3055,gppd
+128636,Jundee Gold Mine,Gas,21.0,"MW, basis not stated",,,Newmount Australia,,-26.3712,120.5776,gppd
+128637,KRC Cogeneration Plant,Gas,4.2,"MW, basis not stated",,,AGL,,-27.4453,153.1185,gppd
+128638,Kalamia Sugar Mill,"Other (biomass, waste, geothermal, ...)",9.0,"MW, basis not stated",,,Sucrogen (Kalamia) Pty Ltd,,-19.5223,147.4152,gppd
+128639,Kalamunda,Oil,1.3,"MW, basis not stated",,,Landfill Gas and Power Pty Ltd,,-31.9768,115.9988,gppd
+128640,Kalbarri Wind Farm,Wind,1.7,"MW, basis not stated",,,Verve Energy,,-27.8995,114.1946,gppd
+128641,Kalgoorlie (Parkeston),Gas,110.0,"MW, basis not stated",,,Newmount Australia / Transalta,,-30.7378,121.5065,gppd
+128642,Kalgoorlie Nickel Smelter,Gas,42.0,"MW, basis not stated",,,Southern Cross Energy,,-30.8737,121.4842,gppd
+128643,Kambalda,Gas,42.0,"MW, basis not stated",,,Southern Cross Energy,,-31.1919,121.6741,gppd
+128644,Kangaroo Valley (Shoalhaven Scheme),Hydro,160.0,"MW, basis not stated",,,Eraring Energy,,-34.723,150.4795,gppd
+128645,Kareeya,Hydro,88.0,"MW, basis not stated",,,Stanwell Corporation Ltd,,-17.767,145.5779,gppd
+128646,Karratha,Gas,86.0,"MW, basis not stated",,,ATCO Power,,-20.7626,116.8375,gppd
+128647,Katherine,Gas,34.7,"MW, basis not stated",,,NT Government,,-14.4587,132.2445,gppd
+128648,Kemerton,Gas,260.9,"MW, basis not stated",,,Transfield Services Infrastructure Fund,,-33.1633,115.7805,gppd
+128649,Kiata Wind Farm,Wind,31.05,"MW, basis not stated",,,Windlab Limited,,-36.3966,141.7474,gppd
+128650,King Island (Currie),Oil,8.55,"MW, basis not stated",,,Hydro Tasmania,,-39.9388,143.892,gppd
+128651,Kogan Creek,Coal,744.0,"MW, basis not stated",,,CS Energy,,-26.9177,150.7493,gppd
+128652,Koombooloomba,Hydro,7.3,"MW, basis not stated",,,Stanwell Corporation Ltd,,-17.8313,145.6034,gppd
+128653,Kununurra,Oil,12.4,"MW, basis not stated",,,Horizon Power,,-15.7796,128.7395,gppd
+128654,Kwinana,Gas,21.0,"MW, basis not stated",,,Verve Energy,,-32.197,115.7759,gppd
+128655,Kwinana (Alcoa Refinery),Gas,74.5,"MW, basis not stated",,,Alcoa of Australia Ltd,,-32.1946,115.7797,gppd
+128656,Kwinana Cogeneration,Gas,123.0,"MW, basis not stated",,,International Power Plc & Mitsui & Co Ltd & Transfield,,-32.2225,115.7661,gppd
+128657,Kwinana High Efficiency Gas Turbine Plant,Gas,200.0,"MW, basis not stated",,,Verve Energy,,-32.1973,115.7754,gppd
+128658,Kwinana NewGen,Gas,320.0,"MW, basis not stated",,,Newgen Power Kwinana Partnership,,-32.202,115.7728,gppd
+128659,Kwinana Swift,Gas,120.0,"MW, basis not stated",,,Western Energy Pty Ltd,,-32.2243,115.7783,gppd
+128660,Ladbroke Grove,Gas,80.0,"MW, basis not stated",,,Origin Energy,,-37.4567,140.7827,gppd
+128661,Lake Bonney Stage 1 Wind Farm,Wind,80.5,"MW, basis not stated",,,Infigen Energy Pty Ltd,,-37.7815,140.4058,gppd
+128664,Lake Echo,Hydro,32.4,"MW, basis not stated",,,Hydro-Electric Corporation (Tasmania),,-42.2537,146.6207,gppd
+128665,Lake Glenmaggie,Hydro,4.0,"MW, basis not stated",,,Pacific Hydro Investments Pty Ltd,,-37.9047,146.8011,gppd
+128666,Lake Keepit,Hydro,6.5,"MW, basis not stated",,,Country Energy,,-30.8792,150.4914,gppd
+128667,Lake William Hovell,Hydro,2.0,"MW, basis not stated",,,Pacific Hydro Investments Pty Ltd,,-36.9129,146.3921,gppd
+128668,Landfill Management Services Shoal Bay,"Other (biomass, waste, geothermal, ...)",1.1,"MW, basis not stated",,,LMS Energy Generation Pty Ltd,,-12.3892,130.9254,gppd
+128669,Laverton,Oil,1.5,"MW, basis not stated",,,Energy Developments,,-28.6216,122.3965,gppd
+128670,Laverton (Granny Smith Gold Mine),Oil,30.6,"MW, basis not stated",,,Barrick Gold of Australia,,-28.8096,122.415,gppd
+128671,Laverton North,Gas,312.0,"MW, basis not stated",,,Snowy Hydro Ltd,,-37.8416,144.7887,gppd
+128672,Leichhardt,Gas,60.0,"MW, basis not stated",,,APA Group and AGL Energy Ltd,,-20.7835,139.4864,gppd
+128673,Leinster Nickel Mine,Gas,59.0,"MW, basis not stated",,,Southern Cross Energy,,-27.8141,120.699,gppd
+128674,Lemonthyme,Hydro,81.6,"MW, basis not stated",,,Hydro-Electric Corporation (Tasmania),,-41.6038,146.139,gppd
+128675,Leonards Hill,Wind,4.1,"MW, basis not stated",,,Hepburn Community Wind Park Co-operative Ltd,,-37.4271,144.1222,gppd
+128676,Leonora,Gas,4.43,"MW, basis not stated",,,Energy Developments,,-28.8811,121.3213,gppd
+128677,Liapootah,Hydro,87.3,"MW, basis not stated",,,Hydro-Electric Corporation (Tasmania),,-42.3763,146.5099,gppd
+128678,Liddell,Coal,2200.0,"MW, basis not stated",,,Macquarie Generation,,-32.3713,150.9776,gppd
+128679,Lincoln Gap,Wind,10.0,"MW, basis not stated",,,Nexif Energy Australia,,-32.5645,137.5572,gppd
+128680,Longford,Gas,31.0,"MW, basis not stated",,,TRUenergy,,-38.2236,147.1657,gppd
+128681,Lonsdale,Oil,20.0,"MW, basis not stated",,,Infratil Energy Australia Pty Ltd,,-35.1097,138.491,gppd
+128682,Lower Lake Margaret,Hydro,3.2,"MW, basis not stated",,,Hydro-Electric Corporation (Tasmania),,-42.0147,145.5261,gppd
+128683,Lower Rubicon,Hydro,13.55,"MW, basis not stated",,,AGL Energy Pty Ltd,,-37.3027,145.8458,gppd
+128684,Loy Yang A,Coal,2180.0,"MW, basis not stated",,,GEAC Great Energy Alliance Corporation,,-38.2536,146.5746,gppd
+128685,Loy Yang B,Coal,1000.0,"MW, basis not stated",,,IPM Australia Limited,,-38.2564,146.5864,gppd
+128686,Lucas Heights I,"Other (biomass, waste, geothermal, ...)",5.39,"MW, basis not stated",,,Energy Developments LFG (NSW) Pty Ltd,,-34.0293,151.0021,gppd
+128688,Macarthur Wind Farm,Wind,420.0,"MW, basis not stated",,,AGL Energy Pty Ltd,,-38.0648,142.1844,gppd
+128689,Mackay,Gas,30.0,"MW, basis not stated",,,Stanwell Corporation Ltd,,-21.1446,149.1591,gppd
+128690,Mackintosh,Hydro,79.9,"MW, basis not stated",,,Hydro-Electric Corporation (Tasmania),,-41.6997,145.6461,gppd
+128691,Macknade Sugar Mill,"Other (biomass, waste, geothermal, ...)",8.0,"MW, basis not stated",,,Sucrogen (Herbert) Pty Ltd,,-18.589,146.258,gppd
+128692,Mandurah,"Other (biomass, waste, geothermal, ...)",1.3,"MW, basis not stated",,,,,-32.5079,115.759,gppd
+128693,Marble Bar Diesel Backup,Oil,1.28,"MW, basis not stated",,,Horizon Power,,-21.1649,119.7419,gppd
+128694,Maryborough,"Other (biomass, waste, geothermal, ...)",7.5,"MW, basis not stated",,,MSF Sugar,,-25.5476,152.7171,gppd
+128695,Maryvale Mill,"Other (biomass, waste, geothermal, ...)",54.5,"MW, basis not stated",,,Australian Paper,,-38.1809,146.4479,gppd
+128696,McArthur River Mine,Gas,78.0,"MW, basis not stated",,,Energy Developments Ltd,,-16.4335,136.0935,gppd
+128697,McKay Creek (Mount Beauty Hydro Scheme),Hydro,150.0,"MW, basis not stated",,,AGL Energy Pty Ltd,,-36.8584,147.2345,gppd
+128698,Meadowbank,Hydro,40.0,"MW, basis not stated",,,Hydro-Electric Corporation (Tasmania),,-42.6112,146.8457,gppd
+128699,Meekatharra,Oil,2.9,"MW, basis not stated",,,Energy Developments,,-26.5952,118.483,gppd
+128700,Melbourne,Gas,1.2,"MW, basis not stated",,,Cogent Energy,,-37.8086,144.9685,gppd
+128701,Merredin,Gas,82.0,"MW, basis not stated",,,,,-31.5423,118.227,gppd
+128702,Mica Creek,Gas,325.0,"MW, basis not stated",,,Stanwell Corporation,,-20.7776,139.4906,gppd
+128703,Millmerran,Coal,856.0,"MW, basis not stated",,,Intergen,,-27.9615,151.2789,gppd
+128704,Mintaro,Gas,90.0,"MW, basis not stated",,,Synergen Power,,-33.9031,138.7383,gppd
+128705,Moorabool North Wind Farm,Wind,131.0,"MW, basis not stated",,,Goldwind Australia,,-37.655,144.1913,gppd
+128706,Moorabool South Wind Farm,Wind,131.0,"MW, basis not stated",,,Goldwind Australia,,-37.7402,144.1622,gppd
+128707,Moranbah,Gas,12.56,"MW, basis not stated",,,Energy Developments Ltd,,-21.9851,148.0246,gppd
+128708,Moranbah North,Gas,45.7,"MW, basis not stated",,,Energy Development Projects (Australia) Pty Ltd,,-21.8967,147.9507,gppd
+128709,Mornington,"Other (biomass, waste, geothermal, ...)",1.0,"MW, basis not stated",,,LMS Generation Pty Ltd,,-38.3916,144.8553,gppd
+128710,Mortlake,Gas,566.0,"MW, basis not stated",,,Origin Energy,,-38.0632,142.6675,gppd
+128711,Mortons Lane Wind Farm,Wind,20.0,"MW, basis not stated",,,China Guangdong Nuclear Wind Energy Company,,-37.8413,142.4653,gppd
+128712,Mount Keith Nickel Mine,Gas,112.0,"MW, basis not stated",,,Southern Cross Energy,,-27.2146,120.548,gppd
+128713,Mount Magnet,Gas,1.9,"MW, basis not stated",,,,,-28.0871,117.8327,gppd
+128714,Mount Millar Wind Farm,Wind,70.0,"MW, basis not stated",,,Meridian Energy Australia,,-33.6255,136.7039,gppd
+128715,Mount Stuart,Oil,423.0,"MW, basis not stated",,,Origin Energy,,-19.338,146.8512,gppd
+128716,Mt Gambier,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",,,Carter Holt Harvey Wood Products Australia Pty Limited,,-37.8388,140.8057,gppd
+128717,Mt Gellibrand Wind Farm,Wind,189.0,"MW, basis not stated",,,Acciona Energy,,-38.2587,143.8019,gppd
+128718,Mt Mercer Wind Farm,Wind,131.0,"MW, basis not stated",,,,,-37.8317,143.8892,gppd
+128719,Mt Piper,Coal,1400.0,"MW, basis not stated",,,Delta,,-33.3589,150.0313,gppd
+128720,Mugga Lane,"Other (biomass, waste, geothermal, ...)",3.5,"MW, basis not stated",,,Energy Developments LFG (ACT) Pty Ltd,,-35.3953,149.1458,gppd
+128721,Muja C,Coal,400.0,"MW, basis not stated",,,Verve Energy,,-33.446,116.3062,gppd
+128723,Mulgrave,"Other (biomass, waste, geothermal, ...)",13.0,"MW, basis not stated",,,MSF Sugar,,-17.0932,145.7887,gppd
+128724,Mumbida Wind Farm,Wind,55.0,"MW, basis not stated",,,Verve Energy Pty Ltd,,-28.9918,114.9599,gppd
+128725,Mungarra,Gas,112.0,"MW, basis not stated",,,Verve Energy,,-28.8893,115.1177,gppd
+128726,Mungullah,Gas,18.0,"MW, basis not stated",,,Horizon Power,,-24.8911,113.7095,gppd
+128727,Munmorah,Coal,600.0,"MW, basis not stated",,,Delta Electricity,,-33.2117,151.5418,gppd
+128728,Murra Warra Wind Farm,Wind,429.0,"MW, basis not stated",,,RES Australia,,-36.4333,142.3182,gppd
+128729,Murray 1,Hydro,950.0,"MW, basis not stated",,,Snowy Hydro Ltd,,-36.2467,148.1901,gppd
+128730,Murray 2,Hydro,552.0,"MW, basis not stated",,,Snowy Hydro Ltd,,-36.2423,148.1362,gppd
+128731,Murrin Murrin (Nickel Mine),Gas,78.0,"MW, basis not stated",,,Minara Resources,,-28.9238,121.3293,gppd
+128732,Musselroe,Wind,168.0,"MW, basis not stated",,,Hydro Tasmania Wind Operations Pty Ltd,,-40.7798,148.0097,gppd
+128733,Narrogin Bioenergy Plant,"Other (biomass, waste, geothermal, ...)",1.0,"MW, basis not stated",,,Verve Energy  Western Power  Oil Mallee Co  Enecon Pty Ltd,,-32.9521,117.1916,gppd
+128734,Neerabup,Gas,330.0,"MW, basis not stated",,,Newgen Neerabup Partnership,,-31.6712,115.8021,gppd
+128735,Newman Iron Ore Mine,Gas,170.0,"MW, basis not stated",,,Alinta Energy,,-23.3443,119.7086,gppd
+128736,Newport,Gas,500.0,"MW, basis not stated",,,Industry Funds Management,,-37.8415,144.8942,gppd
+128737,Nhulunbuy,Oil,24.0,"MW, basis not stated",,,Rio Tinto,,-12.1889,136.6872,gppd
+128738,Nieterana,Hydro,2.2,"MW, basis not stated",,,Hydro-Electric Corporation (Tasmania),,-42.2686,146.2629,gppd
+128739,Nine Network,Oil,3.2,"MW, basis not stated",,,Nine Network,,-33.811,151.1966,gppd
+128740,Noranda,"Other (biomass, waste, geothermal, ...)",1.1,"MW, basis not stated",,,LMS Energy Generation Pty Ltd,,-31.8654,115.8773,gppd
+128741,Norseman Mine,Oil,9.0,"MW, basis not stated",,,,,-32.1963,121.7943,gppd
+128742,North Brown Hill  Wind Farm,Wind,132.3,"MW, basis not stated",,,AGL Energy Pty Ltd,,-33.3093,138.7296,gppd
+128743,North Sydney,Gas,2.4,"MW, basis not stated",,,Cogent Energy,,-33.8398,151.2069,gppd
+128744,Nymboida,Hydro,33.6,"MW, basis not stated",,,Essential Energy,,-29.9257,152.7417,gppd
+128745,Oakey,Gas,282.0,"MW, basis not stated",,,Oakey Power Pty Ltd,,-27.4183,151.6797,gppd
+128746,Oakland Hills Wind Farm,Wind,67.0,"MW, basis not stated",,,AGL Energy Pty Ltd,,-37.6871,142.5467,gppd
+128747,Oaky,Hydro,4.8,"MW, basis not stated",,,Essential Energy,,-30.5751,152.069,gppd
+128748,Oaky Creek,Gas,20.0,"MW, basis not stated",,,EnvironGen (Oaky) Pty Ltd,,-22.9878,148.5817,gppd
+128749,Onslow,Gas,3.6,"MW, basis not stated",,,,,-21.6582,115.099,gppd
+128750,Ord River,Hydro,30.0,"MW, basis not stated",,,Pacific Hydro Pty Ltd,,-16.1201,128.7383,gppd
+128751,Osborne,Gas,180.0,"MW, basis not stated",,,Origin Energy,,-34.798,138.5079,gppd
+128752,Owen Springs,Gas,36.0,"MW, basis not stated",,,NT Government,,-23.8636,133.8255,gppd
+128753,Paloona,Hydro,28.0,"MW, basis not stated",,,Hydro-Electric Corporation (Tasmania),,-41.2826,146.249,gppd
+128754,Paraburdoo,Gas,155.0,"MW, basis not stated",,,Rio Tinto Australia Pty Ltd,,-23.2233,117.6133,gppd
+128755,Paraburdoo (Standby),Gas,20.0,"MW, basis not stated",,,Rio Tinto Australia Pty Ltd,,-23.2238,117.6137,gppd
+128756,Pedler Creek,"Other (biomass, waste, geothermal, ...)",3.0,"MW, basis not stated",,,Energy Developments LFG (SA) Pty Ltd,,-35.2023,138.5021,gppd
+128757,Pelican Point,Gas,478.0,"MW, basis not stated",,,International Power - GDF Suez Australia,,-34.765,138.5053,gppd
+128758,Pindari,Hydro,6.7,"MW, basis not stated",,,AGL Energy Pty Ltd,,-29.3886,151.2442,gppd
+128759,Pine Creek,Gas,34.76,"MW, basis not stated",,,NGD (NT) / Cosmo Power,,-13.7856,131.8624,gppd
+128760,Pinjar,Gas,576.0,"MW, basis not stated",,,Verve Energy,,-31.5568,115.8204,gppd
+128761,Pinjarra Bauxite Mine and Alumina Refinery,Gas,280.0,"MW, basis not stated",,,Alinta Energy,,-32.6473,115.9469,gppd
+128762,Pioneer Sugar Mill,"Other (biomass, waste, geothermal, ...)",67.8,"MW, basis not stated",,,CSR,,-19.5575,147.3308,gppd
+128763,Plane Creek Sugar Mill,"Other (biomass, waste, geothermal, ...)",14.0,"MW, basis not stated",,,Sucrogen (Plane Creek Mill) Pty Ltd,,-21.4282,149.2159,gppd
+128764,Plutonic Gold Mine,Gas,28.0,"MW, basis not stated",,,Barrick Gold of Australia,,-25.311,119.4508,gppd
+128765,Poatina,Hydro,100.0,"MW, basis not stated",,,Hydro-Electric Corporation (Tasmania),,-41.8115,146.9192,gppd
+128766,Port Hedland,Gas,126.0,"MW, basis not stated",,,Alinta Energy,,-20.4283,118.5498,gppd
+128767,Port Hedland (Smaller),Gas,84.0,"MW, basis not stated",,,Alinta Energy,,-20.3782,118.5384,gppd
+128768,Port Lincoln,Oil,73.5,"MW, basis not stated",,,Synergen Power,,-34.7003,135.8044,gppd
+128769,Port Stanvac,Oil,57.6,"MW, basis not stated",,,Infratil Energy Australia Pty Ltd,,-35.1104,138.4915,gppd
+128770,Proserpine Sugar Mill,"Other (biomass, waste, geothermal, ...)",17.0,"MW, basis not stated",,,Sucrogen,,-20.3985,148.5797,gppd
+128771,Quarantine,Gas,224.0,"MW, basis not stated",,,Origin Energy,,-34.7793,138.5224,gppd
+128772,Racecourse Mill,"Other (biomass, waste, geothermal, ...)",3.5,"MW, basis not stated",,,Mackay Sugar Limited,,-21.1635,149.1344,gppd
+128773,Ravensthorpe,Oil,56.0,"MW, basis not stated",,,First Quantum Minerals,,-33.61,120.36,gppd
+128774,Red Hill,"Other (biomass, waste, geothermal, ...)",3.65,"MW, basis not stated",,,Landfill Gas and Power Pty Ltd,,-31.8317,116.0992,gppd
+128775,Redbank,Coal,150.0,"MW, basis not stated",,,Biogreen Energy Pty Limited,,-32.5802,151.0719,gppd
+128776,Reece,Hydro,238.0,"MW, basis not stated",,,Hydro-Electric Corporation (Tasmania),,-41.7238,145.1359,gppd
+128777,Remount,"Other (biomass, waste, geothermal, ...)",2.2,"MW, basis not stated",,,LMS Energy Generation Pty Ltd,,-41.395,147.1554,gppd
+128778,Repulse,Hydro,28.0,"MW, basis not stated",,,Hydro-Electric Corporation (Tasmania),,-42.5077,146.647,gppd
+128779,Revesby Workers Club,Oil,2.5,"MW, basis not stated",,,Revesby Workers Club,,-33.9534,151.0137,gppd
+128780,Rochedale,"Other (biomass, waste, geothermal, ...)",4.0,"MW, basis not stated",,,LMS Energy Generation Pty Ltd,,-27.5591,153.1236,gppd
+128781,Rockingham,"Other (biomass, waste, geothermal, ...)",2.1,"MW, basis not stated",,,AGL Energy Pty Ltd,,-32.2863,115.8154,gppd
+128782,Rocky Point Sugar Sugar Mill,"Other (biomass, waste, geothermal, ...)",30.0,"MW, basis not stated",,,Stanwell Corporation Ltd,,-27.7334,153.3276,gppd
+128783,Roghan Road,"Other (biomass, waste, geothermal, ...)",2.0,"MW, basis not stated",,,Energy Developments LFG (Qld) Pty Ltd,,-27.3388,153.0344,gppd
+128784,Roma,Gas,80.0,"MW, basis not stated",,,Origin Energy,,-26.5772,148.8402,gppd
+128785,Ron Goodin,Gas,44.6,"MW, basis not stated",,,NT Government,,-23.7091,133.8912,gppd
+128786,Rowallan,Hydro,10.5,"MW, basis not stated",,,Hydro-Electric Corporation (Tasmania),,-41.7295,146.2176,gppd
+128787,Roy Hill,Oil,6.0,"MW, basis not stated",,,Alinta Energy,,-22.4812,119.9472,gppd
+128788,Rubicon,Hydro,13.55,"MW, basis not stated",,,AGL Energy Pty Ltd,,-37.3272,145.8605,gppd
+128789,Sapphire Wind Farm,Wind,270.0,"MW, basis not stated",,,CWP Renewables,,-29.6997,151.4119,gppd
+128790,Savannah Nickel Mine,Oil,10.8,"MW, basis not stated",,,Contract Power,,-17.3631,128.0331,gppd
+128791,Shenton Park WMRC Project,"Other (biomass, waste, geothermal, ...)",1.0,"MW, basis not stated",,,AnaeCo Ltd,,-31.9577,115.7924,gppd
+128792,Shepparton Biogas Generation Plant,"Other (biomass, waste, geothermal, ...)",1.1,"MW, basis not stated",,,Diamond Energy Pty Ltd,,-36.3218,145.379,gppd
+128793,Smithfield Energy,Gas,170.9,"MW, basis not stated",,,Marubeni Australia Power Services,,-33.85,150.9495,gppd
+128794,Snowtown North,Wind,148.0,"MW, basis not stated",,,Tilt Renewables,,-33.714,138.1402,gppd
+128796,Snuggery,Gas,63.0,"MW, basis not stated",,,International Power - GDF Suez Australia,,-37.6646,140.4156,gppd
+128797,Solomon Iron Ore Mine,Gas,125.0,"MW, basis not stated",,,,,-22.1581,117.9849,gppd
+128798,Somerton,Gas,160.0,"MW, basis not stated",,,AGL Energy Pty Ltd,,-37.6318,144.9531,gppd
+128799,South Cardup (Shale Road Landfill),"Other (biomass, waste, geothermal, ...)",3.3,"MW, basis not stated",,,Western Australian Landfill Services,,-32.2664,116.0193,gppd
+128800,South Johnstone,"Other (biomass, waste, geothermal, ...)",20.0,"MW, basis not stated",,,MSF Sugar,,-17.6057,145.991,gppd
+128801,Springvale,"Other (biomass, waste, geothermal, ...)",4.2,"MW, basis not stated",,,Energy Developments LFG (Victoria) Pty Ltd,,-37.9733,145.1396,gppd
+128802,St George Leagues Club,Oil,1.0,"MW, basis not stated",,,St George Leagues Club,,-33.9748,151.1294,gppd
+128803,Stanwell,Coal,1460.0,"MW, basis not stated",,,Stanwell Corporation Ltd,,-23.5097,150.3195,gppd
+128804,Stapylton Green Energy,"Other (biomass, waste, geothermal, ...)",4.8,"MW, basis not stated",,,Stapylton Green Energy,,-27.7334,153.2463,gppd
+128805,Starfish Hill Wind Farm,Wind,34.5,"MW, basis not stated",,,RATCH-Australia,,-35.5678,138.1432,gppd
+128806,Studland Bay (Woolnorth) Wind Farm,Wind,75.0,"MW, basis not stated",,,Hydro-Electric Corporation (Tasmania),,-40.7788,144.7362,gppd
+128807,Summerhill,"Other (biomass, waste, geothermal, ...)",2.2,"MW, basis not stated",,,LMS Energy Generation Pty Ltd,,-32.8885,151.643,gppd
+128808,Suncoast Gold Macadamia,"Other (biomass, waste, geothermal, ...)",1.5,"MW, basis not stated",,,AGL Energy Pty Ltd,,-26.2261,152.6981,gppd
+128809,Sunrise Dam,Gas,28.4,"MW, basis not stated",,,Energy Generation / AngloGold Ashanti,,-29.0927,122.4393,gppd
+128810,Swanbank E,Gas,385.0,"MW, basis not stated",,,CS Energy,,-27.6554,152.8179,gppd
+128811,Symex Port Melbourne,Gas,5.9,"MW, basis not stated",,,Symex Holding Ltd,,-37.8298,144.9444,gppd
+128812,Tableland,"Other (biomass, waste, geothermal, ...)",7.0,"MW, basis not stated",,,MSF Sugar,,-17.1193,145.345,gppd
+128813,Tahmoor,Gas,7.0,"MW, basis not stated",,,EnviroGen Pty Ltd,,-34.2482,150.5808,gppd
+128814,Tallawarra,Gas,460.0,"MW, basis not stated",,,TRUenergy,,-34.5228,150.8081,gppd
+128815,Tamala Park,"Other (biomass, waste, geothermal, ...)",4.65,"MW, basis not stated",,,Landfill Gas and Power Pty Ltd,,-31.7078,115.7266,gppd
+128816,Tamar Valley,Gas,390.0,"MW, basis not stated",,,Aurora Energy (Tamar Valley),,-41.1401,146.9036,gppd
+128817,Taralga Wind Farm,Wind,107.0,"MW, basis not stated",,,State Power Investment Corperation,,-34.4314,149.8652,gppd
+128818,Tarong,Coal,1400.0,"MW, basis not stated",,,Stanwell Corporation Ltd,,-26.7824,151.9153,gppd
+128819,Tarong (Oil),Oil,15.0,"MW, basis not stated",,,Tarong Energy Corporation,,-26.7858,151.9172,gppd
+128820,Tarong North,Coal,443.0,"MW, basis not stated",,,Tarong Energy Corporation,,-26.7758,151.9146,gppd
+128821,Tarraleah,Hydro,90.0,"MW, basis not stated",,,Hydro-Electric Corporation (Tasmania),,-42.3012,146.4572,gppd
+128822,Tatura Biogas Generation Plant,"Other (biomass, waste, geothermal, ...)",1.1,"MW, basis not stated",,,Diamond Energy Pty Ltd,,-36.4793,145.235,gppd
+128823,Tea Tree Gully,"Other (biomass, waste, geothermal, ...)",1.0,"MW, basis not stated",,,EDL LFG SA Pty Ltd,,-34.8303,138.7129,gppd
+128824,Telfer Gold Mine,Gas,159.0,"MW, basis not stated",,,Newcrest Mining Ltd,,-21.7129,122.2091,gppd
+128825,Tennant Creek,Gas,16.7,"MW, basis not stated",,,NT Government,,-19.6549,134.1753,gppd
+128826,Teralba,Gas,3.0,"MW, basis not stated",,,EnviroGen Pty Ltd,,-32.9455,151.6119,gppd
+128827,Terminal Storage,Hydro,2.5,"MW, basis not stated",,,Hydro-Electric Corp Tasmania/SA Water,,-34.8393,138.7112,gppd
+128828,The Drop,Hydro,3.0,"MW, basis not stated",,,Pacific Hydro Investments Pty Ltd,,-35.6043,145.7837,gppd
+128829,Ti Tree Bioenergy,"Other (biomass, waste, geothermal, ...)",3.3,"MW, basis not stated",,,Veolia Environmental Services (Aust) Pty Ltd,,-27.6802,152.6593,gppd
+128830,Timber Creek,Oil,1.0,"MW, basis not stated",,,NT Government,,-15.6562,130.479,gppd
+128831,Tods Corner,Hydro,1.7,"MW, basis not stated",,,Hydro-Electric Corporation (Tasmania),,-41.9707,146.7938,gppd
+128832,Tomago Aluminium Smelter,Gas,810.0,"MW, basis not stated",,,Tomago Aluminium,,-32.8217,151.7178,gppd
+128833,Toora Wind Farm,Wind,21.0,"MW, basis not stated",,,RATCH-Australia,,-38.6451,146.3441,gppd
+128834,Torrens Island A,Gas,480.0,"MW, basis not stated",,,AGL Energy Pty Ltd,,-34.8068,138.5213,gppd
+128836,Tower Mine,Gas,41.2,"MW, basis not stated",,,Energy Developments Ltd,,-34.2207,150.7179,gppd
+128837,Townsville,Gas,220.0,"MW, basis not stated",,,RATCH Australia,,-19.2011,146.6187,gppd
+128838,Traralgon Network Support Station,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",,,Nova Power,,-38.1793,146.5654,gppd
+128839,Trevallyn,Hydro,80.0,"MW, basis not stated",,,Hydro-Electric Corporation (Tasmania),,-41.4226,147.1119,gppd
+128840,Tribute,Hydro,82.8,"MW, basis not stated",,,Hydro-Electric Corporation (Tasmania),,-41.8129,145.6538,gppd
+128841,Tully Sugar Mill,"Other (biomass, waste, geothermal, ...)",21.4,"MW, basis not stated",,,COFCO,,-17.9373,145.9267,gppd
+128842,Tumut 1 (Upper Tumut),Hydro,616.0,"MW, basis not stated",,,Snowy Hydro Ltd,,-35.9517,148.3637,gppd
+128843,Tumut 2 (Upper Tumut),Hydro,336.0,"MW, basis not stated",,,Snowy Hydro Ltd,,-35.8814,148.3672,gppd
+128844,Tumut 3,Hydro,1500.0,"MW, basis not stated",,,Snowy Hydro Ltd,,-35.6112,148.2917,gppd
+128845,Tungatinah,Hydro,125.0,"MW, basis not stated",,,Hydro-Electric Corporation (Tasmania),,-42.2967,146.4565,gppd
+128846,Upper Lake Margaret,Hydro,8.4,"MW, basis not stated",,,Hydro-Electric Corporation (Tasmania),,-42.0046,145.5437,gppd
+128847,Uranquinty,Gas,664.0,"MW, basis not stated",,,Origin Energy,,-35.1794,147.2157,gppd
+128848,Vales Point B,Coal,1360.0,"MW, basis not stated",,,Delta Electricity,,-33.1607,151.5431,gppd
+128849,Valley (Peaking Facility),Gas,300.0,"MW, basis not stated",,,Snowy Hydro Ltd,,-38.2536,146.5892,gppd
+128850,Victoria Sugar Mill,"Other (biomass, waste, geothermal, ...)",24.0,"MW, basis not stated",,,Sucrogen Pty Ltd,,-18.6508,146.2016,gppd
+128851,Visy Paper Gibson Island,"Other (biomass, waste, geothermal, ...)",2.0,"MW, basis not stated",,,Visy Pulp and Paper,,-27.4405,153.1158,gppd
+128852,Visy Pulp and Paper Tumut,"Other (biomass, waste, geothermal, ...)",20.0,"MW, basis not stated",,,Visy Pulp and Paper,,-35.2959,148.1371,gppd
+128853,Wadeye,Gas,6.8,"MW, basis not stated",,,NT Government,,-14.2602,129.5368,gppd
+128854,Wagerup,Gas,380.0,"MW, basis not stated",,,Alinta Energy,,-32.916,115.9186,gppd
+128856,Walkaway Wind Farm,Wind,90.0,"MW, basis not stated",,,Infigen Energy Pty Ltd,,-28.9229,114.9282,gppd
+128857,Wallerawang C,Coal,500.0,"MW, basis not stated",,,TRUenergy,,-33.4028,150.0833,gppd
+128858,Warmun,Oil,1.3,"MW, basis not stated",,,Energy Developments Ltd,,-17.0259,128.2113,gppd
+128859,Warragamba,Hydro,50.0,"MW, basis not stated",,,Eraring Energy,,-33.8832,150.5965,gppd
+128860,Warrego,Gas,19.0,"MW, basis not stated",,,,,-19.4434,133.8236,gppd
+128861,Waterloo Wind Farm,Wind,111.0,"MW, basis not stated",,,TRUenergy,,-34.001,138.9109,gppd
+128862,Wattle Point Wind Farm,Wind,90.75,"MW, basis not stated",,,ANZ Energy Infrastructure Trust,,-35.1104,137.7058,gppd
+128863,Waubra Wind Farm,Wind,192.0,"MW, basis not stated",,,Acciona Energy Australia,,-37.3575,143.6037,gppd
+128864,Wayatinah,Hydro,38.3,"MW, basis not stated",,,Hydro-Electric Corporation (Tasmania),,-42.4272,146.5347,gppd
+128865,Weddell,Gas,86.0,"MW, basis not stated",,,NT Power and Water,,-12.5771,130.9502,gppd
+128866,West Angelas Mine,Gas,86.0,"MW, basis not stated",,,Rio Tinto,,-23.1546,118.7245,gppd
+128867,West Illawarra Leagues Club,Oil,1.0,"MW, basis not stated",,,West Illawarra Leagues Club,,-34.4515,150.8429,gppd
+128868,West Kalgoorlie,Oil,60.0,"MW, basis not stated",,,Verve Energy,,-30.7806,121.4234,gppd
+128869,West Kiewa (Mount Beauty Hydro Scheme),Hydro,62.0,"MW, basis not stated",,,AGL Energy Pty Ltd,,-36.7601,147.186,gppd
+128870,West Nowra (Shoalhaven),"Other (biomass, waste, geothermal, ...)",1.0,"MW, basis not stated",,,AGL Energy Pty Ltd,,-34.882,150.5515,gppd
+128871,Western Suburbs Leagues Club (Campbelltown),Oil,1.0,"MW, basis not stated",,,Western Suburbs Leagues Club (Campbelltown),,-34.0513,150.8329,gppd
+128872,Whitwood Road,"Other (biomass, waste, geothermal, ...)",1.0,"MW, basis not stated",,,LMS Energy Generation Pty Ltd,,-27.659,152.8237,gppd
+128873,Wilga Park,Gas,16.0,"MW, basis not stated",,,Santos,,-30.3634,149.6772,gppd
+128874,Wilmot,Hydro,81.6,"MW, basis not stated",,,Hydro-Electric Corporation (Tasmania),,-41.4833,146.1251,gppd
+128875,Wiluna,Oil,1.3,"MW, basis not stated",,,Energy Developments,,-26.5922,120.2185,gppd
+128876,Wiluna Gold Mine,Gas,21.0,"MW, basis not stated",,,Apex Minerals,,-26.6316,120.2519,gppd
+128877,Windimurra Vanadium Mine,Gas,23.7,"MW, basis not stated",,,Atlantic Ltd,,-28.2933,118.5371,gppd
+128878,Windy Hill Wind Farm,Wind,12.0,"MW, basis not stated",,,RATCH-Australia,,-17.5922,145.5306,gppd
+128879,Wingfield I,"Other (biomass, waste, geothermal, ...)",5.0,"MW, basis not stated",,,Energy Developments LFG (SA) Pty Ltd,,-34.8348,138.5572,gppd
+128881,Wivenhoe,Hydro,4.7,"MW, basis not stated",,,Stanwell Corporation Ltd,,-27.3952,152.6092,gppd
+128882,Wivenhoe Hydroelectric,Hydro,500.0,"MW, basis not stated",,,CS Energy,,-27.3722,152.632,gppd
+128883,Wodgina,Gas,13.7,"MW, basis not stated",,,Energy Developments Ltd,,-21.1739,118.6747,gppd
+128884,Wollert,"Other (biomass, waste, geothermal, ...)",6.738,"MW, basis not stated",,,LMS Energy Generation Pty Ltd,,-37.583,145.0487,gppd
+128885,Wonthaggi Wind Farm,Wind,12.0,"MW, basis not stated",,,Origin Energy,,-38.6037,145.5462,gppd
+128886,Woodlawn Bioreactor,"Other (biomass, waste, geothermal, ...)",7.0,"MW, basis not stated",,,Veolia Environmental Services (Aust) Pty Ltd,,-35.059,149.5769,gppd
+128887,Woodlawn Wind Farm,Wind,48.0,"MW, basis not stated",,,Infigen Energy Pty Ltd,,-35.0861,149.5716,gppd
+128888,Woodman Point,"Other (biomass, waste, geothermal, ...)",1.8,"MW, basis not stated",,,Water Corporation,,-32.1424,115.7713,gppd
+128889,Worsley,Coal,120.0,"MW, basis not stated",,,BHP,,-33.2355,116.0688,gppd
+128890,Worsley Cogeneration,Gas,106.0,"MW, basis not stated",,,Worsley Alumina Pty Ltd,,-33.2365,116.0637,gppd
+128891,Wyangala A,Hydro,20.0,"MW, basis not stated",,,Country Energy,,-33.981,148.9473,gppd
+128892,Wyndham,"Other (biomass, waste, geothermal, ...)",1.0,"MW, basis not stated",,,LMS Energy,,-37.9375,144.5902,gppd
+128893,Xstata X41,Gas,30.0,"MW, basis not stated",,,APA Group,,-20.7437,139.4803,gppd
+128894,Yallourn,Coal,1480.0,"MW, basis not stated",,,TRUenergy,,-38.177,146.3428,gppd
+128895,Yaloak South Wind Farm,Wind,131.0,"MW, basis not stated",,,Pacific Hydro,,-37.7281,144.2408,gppd
+128896,Yambuk Wind Farm,Wind,30.0,"MW, basis not stated",,,Energy Pacific (Victoria) Pty Ltd,,-38.3079,142.0151,gppd
+128897,Yarrawonga,Hydro,9.0,"MW, basis not stated",,,AGL Energy Pty Ltd,,-36.0094,145.9995,gppd
+128898,Yarwun,Gas,154.0,"MW, basis not stated",,,Rio Tinto Australia - Yarwun Pty Ltd,,-23.8306,151.1519,gppd
+128899,Yulara,Gas,10.95,"MW, basis not stated",,,NT Government,,-25.2323,130.9912,gppd
+128900,Yurralyi Maya (Karratha Seven Mile),Gas,180.0,"MW, basis not stated",,,Rio Tinto Australia Pty Ltd,,-20.762,116.742,gppd
+152464,Collie Battery,Storage (BESS),219.0,"MW, basis not stated",,2025.0,Synergy,Synergy,-33.336856,116.261254,osm
+152465,Kwinana BESS 2,Storage (BESS),225.0,"MW, basis not stated",,2023.0,,Synergy,-32.202465,115.778452,osm
+152466,Kwinana BESS 1,Storage (BESS),100.0,"MW, basis not stated",,2023.0,,Synergy,-32.198551,115.778527,osm
+152471,Wallgrove Battery,Storage (BESS),50.0,"MW, basis not stated",,,,TransGrid,-33.813919,150.830814,osm
+152472,Liddell Battery,Storage (BESS),500.0,"MW, basis not stated",,2026.0,AGL,AGL Energy,-32.37609,150.978627,osm
+152473,Waratah Super Battery,Storage (BESS),850.0,"MW, basis not stated",,2025.0,Akaysha Energy,Akaysha Energy,-33.215288,151.543474,osm
+152483,Kalbarri Battery Energy Storage System,Storage (BESS),5.0,"MW, basis not stated",,,,,-27.899458,114.194092,osm
+152484,,Storage (BESS),11.0,"MW, basis not stated",,2017.0,,,-23.344223,119.707412,osm
+152485,Port Hedland Battery,Storage (BESS),35.0,"MW, basis not stated",,,,APA Group,-20.42925,118.550406,osm
+152486,Agnew Gold Mine Battery,Storage (BESS),13.0,"MW, basis not stated",,,,EDL Energy,-27.997362,120.51327,osm
+152487,Kennedy Energy Park Battery,Storage (BESS),2.0,"MW, basis not stated",,,,,-20.873798,144.412767,osm
+152489,Black River BESS,Storage (BESS),5.0,"MW, basis not stated",,,,,-19.232171,146.653627,osm
+152491,Wandoan South Battery Energy Storage System,Storage (BESS),100.0,"MW, basis not stated",,,,,-26.261523,149.765941,osm
+152493,Tarong BESS,Storage (BESS),300.0,"MW, basis not stated",,,Stanwell,Stanwell,-26.780508,151.910083,osm
+152495,Bouldercombe Battery,Storage (BESS),50.0,"MW, basis not stated",,,,Genex,-23.535251,150.489057,osm
+153867,Lake Bonney Battery,Storage (BESS),25.0,"MW, basis not stated",,2019.0,,Infigen,-37.738979,140.38681,osm
+153869,Ballarat Energy Storage System,Storage (BESS),30.0,"MW, basis not stated",,,,EnergyAustralia,-37.567605,143.919894,osm
+153870,Phillip Island Battery,Storage (BESS),5.0,"MW, basis not stated",,,,Mondo Power,-38.484903,145.238216,osm
+153871,Mornington Battery Energy Storage System,Storage (BESS),240.0,"MW, basis not stated",,,,Valent Energy,-38.269464,145.204468,osm
+153872,Victoria Big Battery,Storage (BESS),300.0,"MW, basis not stated",,2021.0,,Neoen Energy,-38.038251,144.290458,osm
+153873,Melbourne Renewable Energy Hub,Storage (BESS),600.0,"MW, basis not stated",,,,GreenPoint Energy,-37.669085,144.733494,osm
+153874,Rangebank BESS,Storage (BESS),200.0,"MW, basis not stated",,,,,-38.085459,145.25999,osm
+153875,Hazlewood BESS,Storage (BESS),150.0,"MW, basis not stated",,,,,-38.267956,146.389966,osm
+153877,Dalrymple BESS,Storage (BESS),30.0,"MW, basis not stated",,2018.0,,AGL,-34.933954,137.743531,osm
+153878,Torrens Island Battery,Storage (BESS),250.0,"MW, basis not stated",,,,AGL Energy,-34.802313,138.520266,osm
+153879,Templers BESS,Storage (BESS),111.0,"MW, basis not stated",,,,,-34.461503,138.772916,osm
+153880,Lincoln Gap Wind Farm BESS,Storage (BESS),10.0,"MW, basis not stated",,,,,-32.564227,137.557669,osm
+153881,Blyth Battery,Storage (BESS),238.5,"MW, basis not stated",,,,Neoen,-33.849193,138.405196,osm
+153882,Bulgana Green Power Hub - BESS,Storage (BESS),20.0,"MW, basis not stated",,,,,-37.038163,142.983558,osm
+153883,Koorangie Energy Storage System,Storage (BESS),185.0,"MW, basis not stated",,,,Edify Energy,-35.726611,143.752295,osm
+153884,Gannawarra Energy Storage System,Storage (BESS),25.0,"MW, basis not stated",,,,,-35.734202,143.780064,osm
+153885,Riverina Energy Storage System,Storage (BESS),125.0,"MW, basis not stated",,,,,-34.646349,146.035015,osm
+153886,Darlington Point Energy Storage System,Storage (BESS),25.0,"MW, basis not stated",,,,,-34.647014,146.035237,osm
+153887,Broken Hill Battery,Storage (BESS),50.0,"MW, basis not stated",,,,,-31.986313,141.422949,osm
+153888,Capital Battery,Storage (BESS),100.0,"MW, basis not stated",,,,Neoen,-35.33826,149.215537,osm
+153889,Hornsdale Power Reserve,Storage (BESS),150.0,"MW, basis not stated",,,,Neoen,-33.086497,138.518746,osm
+173315,Yiray Clean Energy Park,Solar PV,6.8,"MW, basis not stated",,2026.0,,EDP Australia,-33.243481,149.053965,osm
+181043,Telstra,Data center,,,,,,Telstra,-32.06536,115.801413,osm_dc
+175814,Vocus Data Centre,Data center,,,,,,,-33.914996,151.193159,osm_dc
+180384,Interactive Data Centre,Data center,,,,,,Interactive,-33.816022,151.192489,osm_dc
+175960,Simtronic,Data center,,,,,,,-33.752799,150.694489,osm_dc
+177443,NextDC,Data center,,,,,,NextDC,-27.453995,153.033383,osm_dc
+179794,42 -24 Cambridge,Data center,,,,,,42 - 24 Pty Ltd,-42.829872,147.465242,osm_dc
+181950,Payam Data Recovery,Data center,,,,1998.0,,,-33.870544,151.209933,osm_dc
+180089,Fujitsu North Ryde Data Centre,Data center,,,,,,,-33.786708,151.131894,osm_dc
+182129,TransACT Telehouse,Data center,,,,,,TransACT,-35.251704,149.134471,osm_dc
+182168,Iron Mountain,Data center,,,,,,Iron Mountain,-35.387632,149.170102,osm_dc
+179621,CDC Hume Datacentre 2,Data center,,,,,,CDC,-35.38902,149.167866,osm_dc
+175891,Canberra 1,Data center,,,,,,NextDC,-35.245322,149.096239,osm_dc
+175265,DigiCo SYD1,Data center,,,,,,DigiCo,-33.875602,151.197698,osm_dc
+180299,NextDC A1,Data center,,,,,,NextDC,-34.925693,138.607858,osm_dc
+179403,Interactive 2 Data Centre,Data center,,,,,,Interactive,-37.832457,144.935513,osm_dc
+182422,Interactive 2 Data Centre,Data center,,,,,,Interactive,-37.832614,144.934783,osm_dc
+178640,Verizon Data Centre,Data center,,,,,,,-33.872338,151.194638,osm_dc
+182604,DXC Technology,Data center,,,,,,,-37.857357,145.165229,osm_dc
+182667,Pawsey Supercomputing Centre,Data center,,,,,,,-31.992678,115.883602,osm_dc
+180250,Fujitsu Homebush Data Centre,Data center,,,,,,,-33.849814,151.071646,osm_dc
+179559,Pier Data Centre,Data center,,,,,,DC Alliance,-32.059448,115.916117,osm_dc
+176405,,Data center,,,,,,Australian Data Centres,-35.211276,149.146284,osm_dc
+182767,CDC Laverton,Data center,,,,,,CDC,-37.841573,144.775387,osm_dc
+182775,Datacom Data Centre,Data center,,,,,,,-37.824349,144.961481,osm_dc
+182809,DXN Data Centre,Data center,,,,,,,-33.845208,151.07365,osm_dc
+182833,Intellicentre 4 Bunker,Data center,,,,,,Macquarie Telecom Group,-35.301054,149.202111,osm_dc
+182885,,Data center,,,,,,TPG Telecom Limited,-33.832737,151.057517,osm_dc
+175997,NextDC M1 Melbourne Data Centre,Data center,,,,,,NextDC,-37.822643,144.932249,osm_dc
+182947,,Data center,,,,,,,-31.99631,115.888469,osm_dc
+176124,AAPT Data Centre,Data center,,,,,,,-37.820208,145.007628,osm_dc
+176158,NEXTDC - S1 Sydney,Data center,,,,,,NextDC,-33.785183,151.131506,osm_dc
+179752,Firmus LST01,Data center,,,,,,Firmus,-41.440825,147.176543,osm_dc
+183082,,Data center,,,planned,,,Firmus,-41.177583,146.449519,osm_dc
+175218,Equinix International Business Exchange SY2 Data Center,Data center,,,,,,Equinix,-33.921635,151.188102,osm_dc
+183222,Powertel Data Centre,Data center,,,,,,,-37.818839,144.961554,osm_dc
+175983,Securiton Data Centre,Data center,,,,,,,-37.818875,144.957767,osm_dc
+176039,TPG Data Centre,Data center,,,,,,,-37.801122,144.943382,osm_dc
+183225,Vocus DC-MEL04 Mitcham Data Centre,Data center,,,,,,,-37.821432,145.187735,osm_dc
+183226,Fujitsu Data Centre,Data center,,,,,,,-37.947187,145.185516,osm_dc
+178593,Fujitsu Data Centre,Data center,,,,,,,-37.947627,145.185751,osm_dc
+183228,Micron21 Data Centre,Data center,,,,,,,-37.822106,145.313985,osm_dc
+180680,Telstra Clayton Data Centre,Data center,,,,,,Telstra,-37.920755,145.131939,osm_dc
+183230,Equinix International Business Exchange SY1 Data Center,Data center,,,,,,Equinix,-33.920788,151.188555,osm_dc
+176130,Equinix International Business Exchange SY3 Data Center,Data center,,,,,,Equinix,-33.911672,151.192775,osm_dc
+183232,DigiCo SYD1,Data center,,,,,,DigiCo,-33.87544,151.198056,osm_dc
+183233,Fujitsu Western Sydney Data Centre,Data center,,,,,,Fujitsu,-33.821853,150.92378,osm_dc
+177517,Powertel Data Centre,Data center,,,,,,,-33.864956,151.204461,osm_dc
+175575,Optus Data Centre,Data center,,,,,,,-33.878702,151.198784,osm_dc
+183236,TPG Data Centre,Data center,,,,,,,-33.863694,151.203644,osm_dc
+183237,Southern Cross Cable Network Landing Station,Data center,,,,,,Southern Cross Cable Network,-33.763655,151.27373,osm_dc
+178724,Digital Realty MEL10,Data center,,,,,,Digital Realty,-37.781861,144.779304,osm_dc
+183278,Equinix ME1,Data center,,,,,,Equinix,-37.823208,144.915508,osm_dc
+183295,,Data center,,,,,,VicTrack,-37.832112,144.884905,osm_dc
+177237,DigiCo ADL1,Data center,,,,,,DigiCo,-34.740409,138.644023,osm_dc
+176984,Equinix SY4,Data center,,,,,,Equinix,-33.918298,151.189439,osm_dc
+183573,AWS Asia Pacific (Sydney) Region Data Centre,Data center,,,,,,Amazon Web Services,-34.037156,150.768118,osm_dc
+177607,Australian Liquidity Centre,Data center,,,,,,Australian Securities Exchange,-33.819976,151.186354,osm_dc
+177715,AirTrunk MEL1,Data center,,,,,,AirTrunk,-37.800002,144.773713,osm_dc
+177714,AirTrunk SYD1 Sydney West,Data center,,,,,,AirTrunk,-33.799481,150.881898,osm_dc
+177217,Digital Realty,Data center,,,,,,Digital Realty,-37.78173,144.778576,osm_dc
+183688,Equinix SY9x,Data center,,,,,,Equinix,-33.823552,151.034715,osm_dc
+178073,NEXTDC - S2 Sydney,Data center,,,,,,NextDC,-33.785168,151.125276,osm_dc
+179615,CDC Eastern Creek Campus EC1,Data center,,,,,,Canberra Data Centres,-33.818001,150.839475,osm_dc
+178072,NextDC P2 Perth Data Centre,Data center,,,,,,NextDC,-31.950165,115.868231,osm_dc
+177238,DigiCo ADL2,Data center,,,,,,DigiCo,-34.968477,138.608342,osm_dc
+180335,NEXTDC - S6 Sydney,Data center,,,,2024.0,,NextDC,-33.819485,151.186008,osm_dc
+180681,Telstra Data Centre,Data center,,,,,,Telstra,-33.818781,151.191304,osm_dc
+179011,SC1 Sunshine Coast Data Centre,Data center,,,,,,NextDC,-26.659702,153.09285,osm_dc
+176703,,Data center,,,,,,,-33.81404,151.192491,osm_dc
+179617,CDC Eastern Creek Campus EC3,Data center,,,,,,Canberra Data Centres,-33.817745,150.838296,osm_dc
+184150,ANZ Data Centre,Data center,,,,,,ANZ,-37.688121,144.877192,osm_dc
+184151,ANZ Data Centre,Data center,,,,,,ANZ,-37.687589,144.877446,osm_dc
+179620,Fyshwick 1,Data center,,,,,,Canberra Data Centres,-35.337543,149.18223,osm_dc
+179619,Fyshwick 2,Data center,,,,,,Canberra Data Centres,-35.338035,149.183107,osm_dc
+184169,AWS Asia Pacific (Sydney) Region Data Centre,Data center,,,,,,Amazon Web Services,-33.794742,150.869477,osm_dc
+184170,CDC Eastern Creek Campus EC5,Data center,,,,,,CDC,-33.818294,150.836707,osm_dc
+179618,CDC Eastern Creek Campus EC4,Data center,,,,,,Canberra Data Centres,-33.818675,150.83759,osm_dc
+179616,CDC Eastern Creek Campus EC2,Data center,,,,,,Canberra Data Centres,-33.818321,150.839972,osm_dc
+184173,Sydney 01,Data center,,,,,,DCI Data Centers,-33.804987,150.886514,osm_dc
+177218,Digital Erskine Park 1,Data center,,,,,,Digital Realty,-33.816238,150.795852,osm_dc
+177851,Digital Erskine Park 2,Data center,,,,,,Digital Realty,-33.817231,150.79544,osm_dc
+179397,Equinix PE2,Data center,,,,,,Equinix,-31.955939,115.798021,osm_dc
+184209,Equinix ME4,Data center,,,,,,Equinix,-37.788482,144.786361,osm_dc
+176676,Equinix ME4,Data center,,,,,,Equinix,-37.788283,144.785146,osm_dc
+184228,AirTrunk Sydney North,Data center,,,,,,AirTrunk,-33.807754,151.144734,osm_dc
+179625,Hume 4,Data center,,,,,,Canberra Data Centres,-35.395928,149.163787,osm_dc
+179622,CDC Hume Datacentre 3,Data center,,,,,,CDC,-35.389312,149.168452,osm_dc
+179623,CDC Hume Datacentre 1,Data center,,,,,,CDC,-35.388655,149.167604,osm_dc
+179732,Vocus Sydney SYD02,Data center,,,,,,Vocus,-33.733704,150.969864,osm_dc
+184341,Intellicentre 5 Bunker,Data center,,,,,,Macquarie Telecom Group,-35.301458,149.20151,osm_dc
+179624,Hume 5,Data center,,,,,,Canberra Data Centres,-35.395364,149.162227,osm_dc
+184343,,Data center,,,,,,Verizon,-35.321369,149.180541,osm_dc
+178760,Equinix CA1,Data center,,,,,,Equinix,-35.207965,149.134722,osm_dc
+184345,,Data center,,,,,,Department of Defence,-35.350794,149.196813,osm_dc
+175382,TransACT Telehouse,Data center,,,,,,TransACT,-35.251577,149.134168,osm_dc
+184471,Telstra,Data center,,,,,,Telstra,-33.830889,150.794884,osm_dc
+184483,AWS Asia Pacific (Sydney) Region Data Centre,Data center,,,,,,Amazon Web Services,-34.035687,150.766016,osm_dc
+178888,42-24 Derwent Park,Data center,,,,,,42 - 24 Pty Ltd,-42.839243,147.29712,osm_dc
+180541,LEDC - WGA1 - Wagga Wagga,Data center,,,,,,Leading Edge Data Centres,-35.126104,147.348911,osm_dc
+176375,Equinix ME2,Data center,,,,,,Equinix,-37.822202,144.915291,osm_dc
+178582,Equinix SY5,Data center,,,,,,Equinix,-33.91933,151.189981,osm_dc
+179506,NEXTDC - S3 Sydney,Data center,,,,,,NextDC,-33.81911,151.184574,osm_dc
+179781,LEDC - TMW1 - Tamworth,Data center,,,,,,Leading Edge Data Centre,-31.074207,150.921597,osm_dc
+180014,DigiCo TSV1,Data center,,,,,,DigiCo,-19.271362,146.77155,osm_dc
+184951,Microsoft MEL11,Data center,,,,,,Microsoft,-37.80932,144.722474,osm_dc
+184965,Microsoft SYD05 Data Centre,Data center,,,,,,Microsoft,-33.836087,150.772945,osm_dc
+184966,AWS Asia Pacific (Sydney) Region Data Centre,Data center,,,,,,Amazon Web Services,-33.809511,150.839035,osm_dc
+184967,AWS Asia Pacific (Sydney) Region Data Centre,Data center,,,,,,Amazon Web Services,-33.795195,150.870283,osm_dc
+184968,,Data center,,,,,Stockland,,-33.779922,151.126024,osm_dc
+178080,Intellicentre 2,Data center,,,,,,Macquarie Data Centres,-33.780731,151.12767,osm_dc
+184970,Intellicentre 3 East,Data center,,,,,,Macquarie Data Centres,-33.781269,151.127241,osm_dc
+178314,Intellicentre 3 Super West,Data center,,,under construction,,,Macquarie Data Centres,-33.780962,151.12696,osm_dc
+184973,Microsoft MEL04,Data center,,,,,,Microsoft,-37.822453,144.858844,osm_dc
+184974,,Data center,,,,,,,-37.687379,144.877734,osm_dc
+184975,AirTrunk MEL1,Data center,,,,,,AirTrunk,-37.800994,144.773592,osm_dc
+184976,AirTrunk MEL1,Data center,,,,,,AirTrunk,-37.800411,144.771938,osm_dc
+175600,Equinix ME5,Data center,,,,,,Equinix,-37.807979,144.953362,osm_dc
+179508,NEXTDC M3 Melbourne Data Centre,Data center,,,,,,NextDC,-37.804781,144.865619,osm_dc
+180297,NEXTDC Darwin D1,Data center,,,,,,NextDC,-12.45628,130.843969,osm_dc
+185060,Microsoft MEL07,Data center,,,,,,Microsoft,-37.685547,144.87492,osm_dc
+185299,Stack Infrastructure MEL01A,Data center,,,,,,Stack Infrastructure,-37.81996,144.747642,osm_dc
+185300,Amazon Web Services,Data center,,,,,,Amazon Web Services,-37.838208,144.755711,osm_dc
+185301,Microsoft MEL05,Data center,,,,,,Microsoft,-37.821336,144.857429,osm_dc
+185330,Southern Highlands Data Campus,Data center,,,,,,Cloud Carrier,-34.515398,150.369734,osm_dc
+177307,Equinix SY7 - Sydney,Data center,,,,,,Equinix,-34.463518,150.85693,osm_dc
+185332,LEDC - ABX1 - Albury,Data center,,,,,,Leading Edge Data Centres,-36.071258,146.955215,osm_dc
+178858,LEDC - NTL1 - Newcastle,Data center,,,,,,Leading Edge Data Centres,-32.883225,151.730595,osm_dc
+179782,LEDC - DBO1 - Dubbo,Data center,,,,,,Leading Edge Data Centres,-32.241071,148.58149,osm_dc
+180540,LEDC - CFS1 - Coffs Harbour,Data center,,,,,,Leading Edge Data Centres,-30.314403,153.117028,osm_dc
+185340,Torquay Cable Landing Station,Data center,,,,,,SUBCO Pty Ltd,-38.32744,144.312868,osm_dc
+185406,,Data center,,,,,,,-33.810893,150.838591,osm_dc
+176677,Equinix SY6,Data center,,,,,,Equinix,-33.836664,151.053293,osm_dc
+178763,Goodman - SYD01,Data center,,,under construction,,,Goodman,-33.818342,151.186275,osm_dc
+185472,CDC Eastern Creek Campus EC6,Data center,,,,,,CDC,-33.817333,150.837514,osm_dc
+185473,Microsoft SYD06 Data Centre,Data center,,,,,,Microsoft,-33.836278,150.775569,osm_dc
+185515,BK2,Data center,,,,,,CDC,-37.816385,144.844511,osm_dc
+180412,BK1,Data center,,,,,,CDC,-37.817264,144.844577,osm_dc
+185517,Stack Infrastructure MEL01B,Data center,,,,,,Stack Infrastructure,-37.820415,144.747591,osm_dc
+185793,Equinix SY5b,Data center,,,,,,Equinix,-33.920141,151.189825,osm_dc
+185805,Stack Infrastructure MEL01C,Data center,,,,,,Stack Infrastructure,-37.82131,144.747435,osm_dc
+185806,Stack Infrastructure MEL01D,Data center,,,,,,Stack Infrastructure,-37.821768,144.747379,osm_dc
+185807,Amazon Web Services,Data center,,,,,,Amazon Web Services,-37.701399,144.599868,osm_dc
+185838,Amazon Web Services,Data center,,,under construction,,,Amazon Web Services,-37.841894,144.752962,osm_dc
+185839,Amazon Web Services,Data center,,,under construction,,,Amazon Web Services,-37.843202,144.752493,osm_dc
+185840,Amazon Web Services,Data center,,,under construction,,,Amazon Web Services,-37.562918,144.950329,osm_dc
+185841,Amazon Web Services,Data center,,,under construction,,,Amazon Web Services,-37.561333,144.950231,osm_dc
+185910,AirTrunk SYD3 Sydney West,Data center,,,,,,AirTrunk,-33.797797,150.875522,osm_dc
+185911,AirTrunk SYD1 Sydney West,Data center,,,,,,AirTrunk,-33.800449,150.880802,osm_dc
+178865,DigiCo BNE1,Data center,,,,,,DigiCo,-27.415833,153.091456,osm_dc
+180707,DigiCo BNE2,Data center,,,,,,DigiCo,-27.416599,153.092172,osm_dc
+175238,Southgate Melbourne,Data center,41.0,MW IT load (data center),,,Firmus,,-37.820231,144.965661,epoch_dc

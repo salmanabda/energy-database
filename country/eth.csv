@@ -1,0 +1,16 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+24939,Bokolmayo/Boqolmayo,Solar PV,2.0,"MW, basis not stated",,,,,4.525583,41.541476,osm
+136075,Adama,Wind,153.0,"MW, basis not stated",,,,,8.5913,39.2495,gppd
+136076,Aluto-Langano,"Other (biomass, waste, geothermal, ...)",7.3,"MW, basis not stated",,2013.0,,,7.7886,38.7947,gppd
+136077,Awash II,Hydro,64.0,"MW, basis not stated",,1996.0,,,8.3932,39.352,gppd
+136078,Beles,Hydro,460.0,"MW, basis not stated",,2010.0,,,11.8196,36.9181,gppd
+136079,Fincha,Hydro,134.0,"MW, basis not stated",,1973.0,,,9.558,37.3663,gppd
+136080,Fincha Amerti Nesha,Hydro,100.0,"MW, basis not stated",,2011.0,,,9.558,37.3663,gppd
+136081,Gilgel Gibe I,Hydro,184.0,"MW, basis not stated",,2004.0,,,7.8349,37.3236,gppd
+136082,Gilgel Gibe II,Hydro,420.0,"MW, basis not stated",,2010.0,,,7.7571,37.5624,gppd
+136083,Gilgel Gibe III,Hydro,1870.0,"MW, basis not stated",,2015.0,,,6.8482,37.3018,gppd
+136084,Koka,Hydro,43.2,"MW, basis not stated",,1960.0,,,8.4684,39.1588,gppd
+136085,Melka Wekana,Hydro,153.0,"MW, basis not stated",,1983.0,,,7.1761,39.4311,gppd
+136086,Tekeze,Hydro,300.0,"MW, basis not stated",,2009.0,,,13.3492,38.7405,gppd
+136087,Tis Abay I,Hydro,84.4,"MW, basis not stated",,,,,11.4887,37.5999,gppd
+185607,,Data center,,,,,,,10.329884,37.745471,osm_dc

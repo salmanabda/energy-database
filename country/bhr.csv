@@ -1,0 +1,13 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+6717,Awali,Solar PV,5.0,"MW, basis not stated",,,,,26.072189,50.573074,"gppd, osm"
+129018,Al Dur Power and Water,Gas,1540.0,"MW, basis not stated",,2012.0,Al Dur Power & Water Company,,25.9714,50.6076,gppd
+129019,Al Ezzel Power Station,Gas,962.0,"MW, basis not stated",,2007.0,Gulf Investment Corporation  Suez Tractebel  Pension Fund of Bahrain,,26.2175,50.6595,gppd
+129020,Alba Power Station,Gas,3665.0,"MW, basis not stated",,,Aluminum Bahrain,,26.0945,50.6008,gppd
+129021,Hawar Power ad Water Station,Oil,7.3,"MW, basis not stated",,1985.0,,,26.1981,50.5919,gppd
+129022,Hidd Power and Water station 1,Gas,963.0,"MW, basis not stated",,1999.0,International Power PLC  Sumitomo Corporation  Suez Tractebel,,26.2223,50.6621,gppd
+129023,Rifa'a Power Station,Gas,700.0,"MW, basis not stated",,,,,26.1199,50.5889,gppd
+129024,Sitra Power an Water Station,Gas,1205.0,"MW, basis not stated",,,,,26.1833,50.6237,gppd
+184129,Batelco Hamala Data Center,Data center,,,,,,Batelco,26.156458,50.47474,osm_dc
+184130,Amazon Web Services,Data center,,,,,,Amazon Web Services,26.154521,50.474026,osm_dc
+185110,Amazon Web Services,Data center,,,,,,Amazon Web Services,26.050422,50.503772,osm_dc
+185518,Amazon Web Services,Data center,,,,,,Amazon Web Services,26.069382,50.605102,osm_dc

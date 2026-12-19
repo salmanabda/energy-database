@@ -1,0 +1,17 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+6780,Centrale Solaire d'Essakane,Solar PV,15.0,"MW, basis not stated",,,,Total Eren,14.364331,0.078108,"gppd, osm"
+6781,Centrale solaire de Zagtouli,Solar PV,33.0,"MW, basis not stated",,2017.0,,Sonabel,12.306165,-1.634892,"gppd, osm"
+24562,Centrale Solaire de Kodeni,Solar PV,38.0,"MW, basis not stated",,,,,11.111869,-4.357578,osm
+24565,Zina Solar Plant,Solar PV,26.6,"MW, basis not stated",,,,,12.037257,-3.418903,osm
+24572,Pa,Solar PV,30.0,"MW, basis not stated",,,,,11.532403,-3.25413,osm
+24573,Centrale Photovoltaique Ouagadougou nord-ouest - Gonsin,Solar PV,43.0,"MW, basis not stated",,2024.0,,,12.435242,-1.725313,osm
+24574,Centrale solaire de Zano,Solar PV,24.0,"MW, basis not stated",,2023.0,,Qair,11.702949,-0.367179,osm
+24576,Nagréongo,Solar PV,30.0,"MW, basis not stated",,,,GreenYellow,12.451389,-1.243565,osm
+24577,Ziga Solar plant,Solar PV,1.1,"MW, basis not stated",,,,,12.491346,-1.119237,osm
+24578,Ziga Water Treatment Plant,Solar PV,3.0,"MW, basis not stated",,,,,12.490928,-1.104954,osm
+131575,Bagre,Hydro,16.0,"MW, basis not stated",,,Société Nationale d'électricité du Burkina Faso,,11.475,-0.546,gppd
+131576,Bobo,Oil,23.846,"MW, basis not stated",,,Société Nationale d'électricité du Burkina Faso,,11.2,-4.3,gppd
+131577,Kompienga,Hydro,14.0,"MW, basis not stated",,,Société Nationale d'électricité du Burkina Faso,,11.07,0.7,gppd
+131578,Kossodo,Oil,64.0,"MW, basis not stated",,,Société Nationale d'électricité du Burkina Faso,,12.3703,-1.5247,gppd
+131579,Ouaga,Oil,58.56,"MW, basis not stated",,,Société Nationale d'électricité du Burkina Faso,,12.3703,-1.5247,gppd
+152608,,Storage (BESS),10.0,"MW, basis not stated",,2024.0,,,12.433754,-1.729447,osm

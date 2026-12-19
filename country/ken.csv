@@ -1,0 +1,30 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11890,Garissa Solar Power Station,Solar PV,50.0,"MW, basis not stated",,,,,-0.335011,39.605856,"gppd, osm"
+22853,Malindi Solar Power Station,Solar PV,40.0,"MW, basis not stated",,,,,-3.201672,39.752034,osm
+22855,,Solar PV,5.0,"MW, basis not stated",,,,,-1.423361,36.949444,osm
+24897,Alten Solar Power Station,Solar PV,44.0,"MW, basis not stated",,,,,0.405227,35.375097,osm
+24898,Radiant Solar Power Station,Solar PV,40.0,"MW, basis not stated",,,,,0.419765,35.361177,osm
+24899,Eldosol Solar Power Station,Solar PV,40.0,"MW, basis not stated",,,,,0.414006,35.359917,osm
+139972,Gitaru,Hydro,225.0,"MW, basis not stated",,1978.0,Kenya Electric Generating Company,,-0.7967,37.7497,gppd
+139973,Iberafrica I & II (Nairobi south diesel PP),Oil,109.0,"MW, basis not stated",,,Iberafrica Power Ltd.,,-1.2431,36.8905,gppd
+139974,Kamburu,Hydro,94.2,"MW, basis not stated",,1974.0,Kenya Electric Generating Company,,-0.8093,37.6867,gppd
+139975,Kiambere,Hydro,168.0,"MW, basis not stated",,1987.0,Kenya Electric Generating Company,,-0.64,37.91,gppd
+139976,Kindaruma,Hydro,72.0,"MW, basis not stated",,1968.0,Kenya Electric Generating Company,,-0.806,37.811,gppd
+139977,Kipevu I,Oil,74.0,"MW, basis not stated",,2011.0,Kenya Electric Generating Company,,-4.04,39.638,gppd
+139978,Kipevu II (Tsavo),Oil,74.5,"MW, basis not stated",,2001.0,"Tsavo Power Company, Kenya",,-4.0379,39.6333,gppd
+139980,Lake Turkana,Wind,310.0,"MW, basis not stated",,2017.0,Lake Turkana Wind Power Ltd.,,2.6447,36.7378,gppd
+139981,Masinga,Hydro,40.0,"MW, basis not stated",,1980.0,Kenya Electric Generating Company,,-0.879,37.588,gppd
+139982,Ngong,Wind,25.5,"MW, basis not stated",,1993.0,Kenya Electric Generating Company,,-1.3811,36.6356,gppd
+139983,Olkaria I,"Other (biomass, waste, geothermal, ...)",45.0,"MW, basis not stated",,1981.0,Kenya Electric Generating Company,,-0.8893,36.2557,gppd
+139984,Olkaria I,"Other (biomass, waste, geothermal, ...)",185.0,"MW, basis not stated",,1981.0,Kenya Electric Generating Company,,-0.8933,36.3086,gppd
+139985,Olkaria I units 4 & 5,"Other (biomass, waste, geothermal, ...)",140.0,"MW, basis not stated",,2015.0,Kenya Electric Generating Company,,-0.891,36.2961,gppd
+139986,Olkaria II,"Other (biomass, waste, geothermal, ...)",105.0,"MW, basis not stated",,1982.0,Kenya Electric Generating Company,,-0.8644,36.2985,gppd
+139987,Olkaria III (Orpower 4),"Other (biomass, waste, geothermal, ...)",139.0,"MW, basis not stated",,2015.0,Ormat Technologies Inc,,-0.8905,36.2892,gppd
+139988,Olkaria IV,"Other (biomass, waste, geothermal, ...)",140.0,"MW, basis not stated",,2014.0,Kenya Electric Generating Company,,-0.9186,36.3338,gppd
+139989,Rabai,Oil,90.0,"MW, basis not stated",,2009.0,Rabai Power Ltd.,,-3.9334,39.5626,gppd
+139990,Sondu Miru,Hydro,60.0,"MW, basis not stated",,2007.0,Kenya Electric Generating Company,,-0.3426,34.8521,gppd
+139991,Tana,Hydro,20.0,"MW, basis not stated",,2011.0,Kenya Electric Generating Company,,-0.7854,37.2654,gppd
+139992,Thika,Oil,88.0,"MW, basis not stated",,2012.0,Thika Power Limited,,1.0605,37.0508,gppd
+139993,Turkwel,Hydro,106.0,"MW, basis not stated",,1990.0,Kenya Electric Generating Company,,1.9138,35.3443,gppd
+181555,Server Room,Data center,,,,,,,-2.800132,37.53857,osm_dc
+177960,,Data center,,,,,,,-1.349869,36.748959,osm_dc

@@ -1,0 +1,12 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+24544,Centrale Solaire Photovoltaïque de Boundiali,Solar PV,37.5,"MW, basis not stated",,2024.0,,,9.55686,-6.507673,osm
+24545,Centrale Solaire Ferké,Solar PV,52.0,"MW, basis not stated",,2026.0,,Ferké Solar,9.501972,-5.231464,osm
+135837,Ayame (Ayme) I Hydroelectric Power Plant Cote dIvoire,Hydro,20.0,"MW, basis not stated",,,,,5.6058,-3.1691,gppd
+135838,Ayame (Ayme) II Hydroelectric Power Plant Cote dIvoire,Hydro,30.0,"MW, basis not stated",,,,,5.5819,-3.1591,gppd
+135839,Azito OCGT Power Plant Ivory Coast,Gas,294.0,"MW, basis not stated",,,,,5.3015,-4.0763,gppd
+135840,Buyo Hydroelectric Power Plant Cote dIvoire,Hydro,165.0,"MW, basis not stated",,,,,6.2422,-7.0453,gppd
+135841,Centrale Vridi OCGT Power Plant Cote DIvoire,Gas,100.0,"MW, basis not stated",,,,,5.2579,-4.0079,gppd
+135842,Kossou Hydroelectric Power Plant Cote dIvoire,Hydro,174.0,"MW, basis not stated",,,,,7.0304,-5.473,gppd
+135843,Taabo Hydroelectric Power Plant Cote dIvoire,Hydro,210.0,"MW, basis not stated",,,,,6.2093,-5.0829,gppd
+135844,Vridi CIPREL OCGT Power Plant Cote DIvoire,Gas,210.0,"MW, basis not stated",,,,,5.2612,-4.0096,gppd
+180625,Raxio CIV1,Data center,,,,,,Raxio,5.227713,-3.759155,osm_dc

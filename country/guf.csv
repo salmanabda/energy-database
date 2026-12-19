@@ -1,0 +1,7 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+9618,Centrale solaire photovoltaïque Toucan 2,Solar PV,5.0,"MW, basis not stated",,2020.0,,EDF PEI,4.897095,-52.504052,"gppd, osm"
+137623,Dégrad des Cannes,Gas,72.0,"MW, basis not stated",,,Électricité de France,,4.8632,-52.2756,gppd
+137624,Dégrad des Cannes,Oil,40.0,"MW, basis not stated",,,Électricité de France,,4.8626,-52.2748,gppd
+137625,Kourou,Gas,20.0,"MW, basis not stated",,,Électricité de France,,5.1636,-52.6702,gppd
+137626,Kourou,"Other (biomass, waste, geothermal, ...)",2.0,"MW, basis not stated",,,Électricité de France,,5.1636,-52.6702,gppd
+137627,Petit Saut,Hydro,113.6,"MW, basis not stated",,1994.0,Électricité de France,,5.0627,-53.0476,gppd

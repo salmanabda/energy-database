@@ -1,0 +1,21 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+89403,مشروع العهد لإنتاج الكهرباء بالطاقة الكهروضوئية - المرحلة الاولى,Solar PV,10.0,"MW, basis not stated",,2022.0,,,33.577772,36.606016,osm
+143625,Al Nasryeh (Nasserieh) OCGT Power Plant Syria,Gas,384.0,"MW, basis not stated",,,,,33.8012,36.6828,gppd
+143626,Al Tayem OCGT Power Plant Syria,Gas,100.0,"MW, basis not stated",,,,,35.2308,40.0672,gppd
+143627,Al-Zara Thermal Power Plant Syria,Oil,660.0,"MW, basis not stated",,,,,34.959,36.661,gppd
+143628,Aleppo OCGT Power Plant Syria,Gas,30.0,"MW, basis not stated",,,,,36.1743,37.4401,gppd
+143629,Aleppo Thermal Power Plant Syria,Oil,1065.0,"MW, basis not stated",,,,,36.1763,37.437,gppd
+143630,Baath Hydroelectric Power Project Syria,Hydro,75.0,"MW, basis not stated",,,,,35.8853,38.7472,gppd
+143631,Banias (Baniyas) Refinery Thermal Power Plant,Oil,48.0,"MW, basis not stated",,,,,35.2132,35.965,gppd
+143632,Banias Thermal Power Plant Syria,Oil,680.0,"MW, basis not stated",,,,,35.1715,35.927,gppd
+143633,Dier Ali CCGT Power Plant Syria,Gas,750.0,"MW, basis not stated",,,,,33.2698,36.3278,gppd
+143634,Homs Refinery Cogen Power Plant Syria,Oil,64.0,"MW, basis not stated",,,,,34.7184,36.6326,gppd
+143635,Jandar CCGT Power Plant Syria,Gas,700.0,"MW, basis not stated",,,,,34.4662,36.7834,gppd
+143636,Mehardeh Thermal Power Plant Syria,Oil,630.0,"MW, basis not stated",,,,,35.263,36.585,gppd
+143637,Swedieh ( Suwaidiyah) OCGT Power Plant Syria,Gas,150.0,"MW, basis not stated",,,,,37.0025,42.0698,gppd
+143638,Taqba (Al-Thawra) Hydroelectric Power Project Syria,Hydro,800.0,"MW, basis not stated",,,,,35.8722,38.5667,gppd
+143639,Teshreen (Tishrin) Hydroelectric Power Project Syria,Hydro,630.0,"MW, basis not stated",,,,,36.3814,38.1833,gppd
+143640,Teshreen (Tishrin) OCGT Power Project Syria,Gas,256.0,"MW, basis not stated",,,,,33.4214,36.6889,gppd
+143641,Teshreen (Tishrin) Thermal Power Project Syria,Oil,400.0,"MW, basis not stated",,,,,33.4186,36.6861,gppd
+143642,Zayzoun (Zayzun) CCGT Power Plant Syria,Gas,544.0,"MW, basis not stated",,,,,35.737,36.362,gppd
+181451,مركز خدمات لشركة ارامكس,Data center,,,,,,,33.546331,36.322808,osm_dc

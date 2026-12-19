@@ -1,0 +1,42 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+12233,Badín,Solar PV,6.0,"MW, basis not stated",,,,,48.265,19.056,gppd
+12234,L'adovo,Solar PV,18.0,"MW, basis not stated",,,,,48.347164,19.624493,"gppd, osm"
+79146,,Solar PV,1.0,"MW, basis not stated",,,,,49.036721,18.293703,osm
+79147,,Solar PV,1.0,"MW, basis not stated",,,,,49.036699,18.294487,osm
+79233,FVE Prievidza,Solar PV,5.0,"MW, basis not stated",,,,SYLVIO s.r.o.,48.762899,18.592181,osm
+79238,,Solar PV,1.7,"MW, basis not stated",,,,,48.593575,19.374549,osm
+79246,PV Poltar,Solar PV,1.2,"MW, basis not stated",,2011.0,,Windkraft Simonsfeld,48.422643,19.799835,osm
+142424,Bohunice Nuclear Power Plant Slovakia,Nuclear,880.0,"MW, basis not stated",,,,,48.496,17.6816,gppd
+142425,Cierny Vah Pumped Storage Hydroelectric Power Plant Slovakia,Hydro,735.0,"MW, basis not stated",,,,,49.0088,19.9122,gppd
+142426,Cunovo Hydroelectric Power Plant Slovakia,Hydro,24.0,"MW, basis not stated",,,,,48.0299,17.2254,gppd
+142427,Dubnica nad Vahom Hydroelectric Power Plant Slovakia,Hydro,16.5,"MW, basis not stated",,,,,48.9638,18.1454,gppd
+142428,Gabcikovo Hydroelectric Power Plant Slovakia,Hydro,720.0,"MW, basis not stated",,,,,47.88,17.5384,gppd
+142429,Horna Streda Hydroelectric Power Plant Slovakia,Hydro,25.5,"MW, basis not stated",,,,,48.6605,17.855,gppd
+142430,Hricov Hydroelectric Power Plant Slovakia,Hydro,31.5,"MW, basis not stated",,,,,49.2594,18.6815,gppd
+142431,Ilava Hydroelectric Power Plant Slovakia,Hydro,15.0,"MW, basis not stated",,,,,49.0057,18.235,gppd
+142432,Kostolna Hydroelectric Power Plant Slovakia,Hydro,25.5,"MW, basis not stated",,,,,48.861,17.9689,gppd
+142433,Kralova Hydroelectric Power Plant Slovakia,Hydro,45.06,"MW, basis not stated",,,,,48.1912,19.8296,gppd
+142434,Kreplany Hydroelectric Power Plant Slovakia,Hydro,24.75,"MW, basis not stated",,,,,49.1281,19.0941,gppd
+142435,Levice CCGT CHP Power Plant Slovakia,Gas,80.0,"MW, basis not stated",,,,,48.2022,18.597,gppd
+142436,Lipovec Hydroelectric Power Plant Slovakia,Hydro,38.4,"MW, basis not stated",,,,,49.132,18.9114,gppd
+142437,Liptovska Mara Pumped Storage Hydroelectric Power Plant Slovakia,Hydro,198.0,"MW, basis not stated",,,,,49.0986,19.4889,gppd
+142438,Madunice Hydroelectric Power Plant Slovakia,Hydro,43.2,"MW, basis not stated",,,,,48.4884,17.7938,gppd
+142439,Malzenice CCGT Power Plant Slovakia,Gas,430.0,"MW, basis not stated",,,,,48.4296,17.6978,gppd
+142440,Miskova Hydroelectric Power Plant Slovakia,Hydro,93.6,"MW, basis not stated",,,,,49.1928,18.5083,gppd
+142441,Mochovce Nuclear Power Plant Slovakia,Nuclear,880.0,"MW, basis not stated",,,,,48.2621,18.459,gppd
+142442,Nosice Hydroelectric Power Plant Slovakia,Hydro,67.5,"MW, basis not stated",,,,,49.1275,18.3642,gppd
+142443,Novaky (ENO) Thermal CHP Power Plant Slovakia,Coal,518.0,"MW, basis not stated",,,,,48.6988,18.5335,gppd
+142444,Nove Mesto n.V. Hydroelectric Power Plant Slovakia,Hydro,25.5,"MW, basis not stated",,,,,48.7725,17.8516,gppd
+142445,Orava Hydroelectric Power Plant Slovakia,Hydro,21.75,"MW, basis not stated",,,,,49.3756,19.557,gppd
+142446,PPC Bratislava CCGT CHP Power Plant Slovakia,Gas,218.0,"MW, basis not stated",,,,,48.1775,17.1548,gppd
+142447,Povazska Bystrica Hydroelectric Power Plant Slovakia,Hydro,55.2,"MW, basis not stated",,,,,49.1331,18.4538,gppd
+142448,Ruzin Pumped Storage Hydroelectric Power plant Slovakia,Hydro,60.0,"MW, basis not stated",,,,,48.8616,21.0911,gppd
+142449,Sucany Hydroelectric Power Plant Slovakia,Hydro,38.4,"MW, basis not stated",,,,,49.1072,18.9916,gppd
+142450,Trencin Hydroelectric Power Plant Slovakia,Hydro,16.5,"MW, basis not stated",,,,,48.9022,18.056,gppd
+142451,Vojany (EVO) Thermal Power Plant Slovakia,Coal,880.0,"MW, basis not stated",,,,,48.5536,21.9782,gppd
+173091,,Storage (BESS),1.25,"MW, basis not stated",,,,Veolia,48.616239,21.138574,osm
+181193,Telekom,Data center,,,,,,"Slovak Telekom, a.s.",48.698225,21.260204,osm_dc
+181501,SWAN Datacentrum,Data center,,,,,,SWAN,48.121258,17.093694,osm_dc
+182525,,Data center,,,,,,,48.74078,21.228239,osm_dc
+183754,Centrum výpočtovej techniky FHPV PU,Data center,,,,,,,48.988526,21.235638,osm_dc
+185816,Perun,Data center,,,,,,Slovenská akadémia vied,48.167609,17.072346,osm_dc

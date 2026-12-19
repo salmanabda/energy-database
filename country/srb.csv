@@ -1,0 +1,21 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+77931,Ada PVPP Solar Energy Plant,Solar PV,26.0,"MW, basis not stated",,,,Nofar Energy,45.794593,19.945316,osm
+79281,Solarna elektrana Aleksinac,Solar PV,16.0,"MW, basis not stated",,,,MK Energy,43.518005,21.708297,osm
+79282,,Solar PV,1.0,"MW, basis not stated",,,,,44.809933,20.302807,osm
+79283,Соларна електрана Сараорци,Solar PV,9.86,"MW, basis not stated",,2024.0,,AVR Solar Park,44.493067,21.071532,osm
+79284,EPS Solarna elektrana,Solar PV,10.0,"MW, basis not stated",,,,EPS,44.675141,21.173115,osm
+79325,Kladovo Solar Park,Solar PV,2.0,"MW, basis not stated",,,,,44.5533,22.542104,osm
+88084,,Solar PV,1.0,"MW, basis not stated",,,,Prima Energy,45.2019,19.700099,osm
+142395,HE BAJINA BASTA,Hydro,420.0,"MW, basis not stated",,,,,43.9645,19.4102,gppd
+142396,HE DJERDAP I,Hydro,1086.0,"MW, basis not stated",,,,,44.6684,22.5268,gppd
+142397,HE DJERDAP II,Hydro,270.0,"MW, basis not stated",,,,,44.3065,22.5667,gppd
+142398,RHE BAJINA BASTA,Hydro,614.0,"MW, basis not stated",,,,,43.9645,19.4102,gppd
+142399,TE KOLUBARA,Coal,245.0,"MW, basis not stated",,,,,44.4806,20.2934,gppd
+142400,TE KOSOVO A,Coal,617.0,"MW, basis not stated",,,,,42.6773,21.0886,gppd
+142401,TE KOSOVO B,Coal,618.0,"MW, basis not stated",,,,,42.6945,21.059,gppd
+142402,TE KOSTOLAC A,Coal,281.0,"MW, basis not stated",,,,,44.7229,21.1717,gppd
+142404,TE MORAVA,Coal,110.0,"MW, basis not stated",,,,,44.2248,21.1627,gppd
+142405,TENT A,Coal,1730.0,"MW, basis not stated",,,,,44.6711,20.1593,gppd
+142406,TENT B,Coal,1270.0,"MW, basis not stated",,,,,44.6551,20.0053,gppd
+184268,,Data center,,,,,,,44.028882,20.928784,osm_dc
+179069,A1 Data centar,Data center,,,,,,A1,44.026204,20.934229,osm_dc

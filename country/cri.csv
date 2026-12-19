@@ -1,0 +1,35 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+8327,Buenos Aires de Pocosol,Solar PV,5.0,"MW, basis not stated",,,,,10.58,-84.505,gppd
+23570,Miravalles Solar Park,Solar PV,1.01,"MW, basis not stated",,2012.0,,Instituto Costarricense de Electricidad,10.71828,-85.179608,osm
+135811,Alberto Echandi Hydroelectric Station Costa Rica,Hydro,4.7,"MW, basis not stated",,,,,10.3916,-84.4383,gppd
+135812,Angostura Hydroelectric Power Station Costa Rica,Hydro,210.0,"MW, basis not stated",,,,,9.9221,-83.6423,gppd
+135813,Arenal Hydroelectric Power Plant Costa Rica,Hydro,157.5,"MW, basis not stated",,,,,10.4755,-84.9989,gppd
+135814,Birris 1 Hydroelectric Power Plant Costa Rica,Hydro,18.6,"MW, basis not stated",,,,,9.866,-83.7771,gppd
+135815,Birris 3 Hydroelectric Power Plant Costa Rica,Hydro,4.4,"MW, basis not stated",,,,,9.8944,-83.7869,gppd
+135816,Boca de Pozo Geothermal Power Plant Costa Rica,"Other (biomass, waste, geothermal, ...)",5.0,"MW, basis not stated",,,,,10.7041,-85.1942,gppd
+135817,Cachi Hydroelectric Power Station Costa Rica,Hydro,102.0,"MW, basis not stated",,,,,9.8407,-83.8037,gppd
+135818,Corobici (Miguel Pablo Dengo) Hydroelectric Power Plant Costa Rica,Hydro,180.0,"MW, basis not stated",,,,,10.4695,-85.0763,gppd
+135819,Don Pedro Hydroelectric Power Plant Costa Rica,Hydro,14.0,"MW, basis not stated",,,,,10.313,-84.172,gppd
+135820,Garabito ICE Power Plant Costa Rica,Oil,200.0,"MW, basis not stated",,,,,10.0444,-84.7601,gppd
+135821,La Garita Hydroelectic Power Plant Costa Rica,Hydro,30.0,"MW, basis not stated",,,,,9.9853,-84.339,gppd
+135822,La Joya Hydroelectric Power Station Costa Rica,Hydro,50.0,"MW, basis not stated",,,,,9.8546,-83.685,gppd
+135823,Miravalles I and II Geothermal Power Plant Costa Rica,"Other (biomass, waste, geothermal, ...)",115.0,"MW, basis not stated",,,,,10.7002,-85.1944,gppd
+135824,Miravalles III Geothermal Power Plant Costa Rica,"Other (biomass, waste, geothermal, ...)",27.5,"MW, basis not stated",,,,,10.718,-85.1819,gppd
+135825,Miravalles V Geothermal Power Plant Costa Rica,"Other (biomass, waste, geothermal, ...)",15.45,"MW, basis not stated",,,,,10.6922,-85.19,gppd
+135826,Moin I Power Plant Costa Rica,Oil,32.0,"MW, basis not stated",,,,,9.9924,-83.0999,gppd
+135827,Moin II and III Power Plant Costa Rica,Oil,234.45,"MW, basis not stated",,,,,9.9935,-83.1,gppd
+135828,Pailas Geothermal Power Plant Costa Rica,"Other (biomass, waste, geothermal, ...)",36.0,"MW, basis not stated",,,,,10.754,-85.3797,gppd
+135829,Penas Blancas Hydroelectric Power Plant Costa Rica,Hydro,38.0,"MW, basis not stated",,,,,10.3916,-84.4383,gppd
+135830,Pirris Hydroelectric Power Station Costa Rica,Hydro,134.0,"MW, basis not stated",,,,,9.6314,-84.198,gppd
+135831,Rio Macho Hydroelectic Power Plant Costa Rica,Hydro,120.0,"MW, basis not stated",,,,,9.7757,-83.8414,gppd
+135832,Rio Volcan Hydroelectric Plant Costa Rica,Hydro,17.0,"MW, basis not stated",,,,,10.313,-84.172,gppd
+135833,Sandillal Hydroelectric Power Plant Costa Rica,Hydro,32.0,"MW, basis not stated",,,,,10.4645,-85.1034,gppd
+135834,Toro I Hydroelectric Station Costa Rica,Hydro,23.2,"MW, basis not stated",,,,,10.2204,-84.3056,gppd
+135835,Toro II Hydroelectric Power Station Costa Rica,Hydro,65.2,"MW, basis not stated",,,,,10.222,-84.3058,gppd
+135836,Ventanas-Garita Hydroelectric Power Station Costa Rica,Hydro,97.4,"MW, basis not stated",,,,,9.9443,-84.3506,gppd
+181444,Amazon,Data center,,,,,,Amazon Web Services,9.945711,-84.070705,osm_dc
+181475,Microsoft,Data center,,,,,,Microsoft,9.931225,-84.098824,osm_dc
+182327,Edificio de Operaciones,Data center,,,,,,,10.648338,-85.652585,osm_dc
+184080,ICE - Centro de Datos,Data center,,,,,,ICE,9.821645,-83.94362,osm_dc
+184127,Centro de Cómputo,Data center,,,,,,,9.889423,-84.036743,osm_dc
+185044,Centro de Datos - Banco Nacional,Data center,,,,,,Banco Nacional,9.974955,-84.059204,osm_dc

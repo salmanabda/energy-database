@@ -1,0 +1,28 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+8793,Providencia Solar PV Project (Spica),Solar PV,25.0,"MW, basis not stated",,,,Neoen,13.452766,-89.010365,"gppd, osm"
+8794,Planta solar Bosphore I de El Carmen,Solar PV,10.0,"MW, basis not stated",,,,AES,13.365555,-88.011544,"gppd, osm"
+8795,La Union,Solar PV,10.0,"MW, basis not stated",,,,,13.34,-87.885,gppd
+8796,Los Remedios,Solar PV,25.62,"MW, basis not stated",,,,,13.583432,-89.814853,"gppd, osm"
+8797,Planta solar Bosphore I de Pasaquina,Solar PV,10.0,"MW, basis not stated",,,,AES,13.549153,-87.822619,"gppd, osm"
+8800,Trinidad / Marquez,Solar PV,18.0,"MW, basis not stated",,,,,13.578693,-89.79722,"gppd, osm"
+23509,EDESOLAR,Solar PV,2.7,"MW, basis not stated",,2020.0,,Grupo EDECSA,13.62173,-89.803268,osm
+23510,Planta solar Bosphore II de Sonsonate,Solar PV,10.0,"MW, basis not stated",,,,AES,13.636019,-89.761031,osm
+23516,Planta Opico Power,Solar PV,5.2,"MW, basis not stated",,,,AES,13.773063,-89.476637,osm
+23527,Planta solar Bosphore III de Nejapa,Solar PV,10.0,"MW, basis not stated",,,,AES,13.847327,-89.243384,osm
+23532,Planta Solar Bosphore II de Santa Ana II - San Sebastián Salitrillo,Solar PV,10.0,"MW, basis not stated",,,,AES,14.000044,-89.65032,osm
+23537,Planta solar Bosphore II de Santa Ana I,Solar PV,10.0,"MW, basis not stated",,,,AES,14.017586,-89.505956,osm
+23538,Planta solar Bosphore III de Guazapa,Solar PV,10.0,"MW, basis not stated",,,,AES,13.936479,-89.182884,osm
+23547,Planta solar Bosphore II de Jiquilisco,Solar PV,10.0,"MW, basis not stated",,,,AES,13.339612,-88.530646,osm
+23550,Planta solar Moncagua,Solar PV,2.5,"MW, basis not stated",,,,AES,13.51718,-88.261172,osm
+136045,15 de Septiembre Hydroelectric Power Plant El Salvador,Hydro,180.2,"MW, basis not stated",,,,,13.6231,-88.5602,gppd
+136046,Acajutla Thermal Power Plant El Salvador,Oil,324.0,"MW, basis not stated",,,,,13.5834,-89.8239,gppd
+136047,Ahuachapan Geothermal Power Plant El Salvador,"Other (biomass, waste, geothermal, ...)",95.0,"MW, basis not stated",,,,,13.9202,-89.8174,gppd
+136048,Berlin Geothermal Power Plant El Salvador,"Other (biomass, waste, geothermal, ...)",109.0,"MW, basis not stated",,,,,13.525,-88.5089,gppd
+136049,Cerron Grande Hydroelectric Power Plant El Salvador,Hydro,170.0,"MW, basis not stated",,,,,13.9386,-88.9014,gppd
+136050,Cinco de Noviembre Hydroelectric Power Plant El Salvador,Hydro,99.4,"MW, basis not stated",,,,,13.9908,-88.7579,gppd
+136051,Guajoyo Hydroelectric Power Plant El Salvador,Hydro,19.7,"MW, basis not stated",,,,,14.2279,-89.4727,gppd
+136052,Nejapa IC Power Plant El Salvador,Oil,151.2,"MW, basis not stated",,,,,13.7778,-89.2013,gppd
+184494,Estacion Terrena Izalco,Data center,,,,,,,13.737859,-89.589379,osm_dc
+184643,,Data center,,,,,,,13.737971,-89.589305,osm_dc
+184666,,Data center,,,,,,,13.697489,-89.215941,osm_dc
+184667,Centro Nacional de Registros,Data center,,,,,,,13.702989,-89.213394,osm_dc

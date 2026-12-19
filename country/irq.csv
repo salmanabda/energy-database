@@ -1,0 +1,36 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+89984,وێستگەی وزەی خۆری کارگەی دەلتا سمنت,Solar PV,100.0,"MW, basis not stated",,,,,35.59261,45.119847,osm
+90545,Coca Cola Solar Plant,Solar PV,4.4,"MW, basis not stated",,,,,36.309921,43.720201,osm
+139447,Adhaim Dam,Hydro,27.0,"MW, basis not stated",,2000.0,Iraq Ministry of Water Resources,,34.5649,44.5156,gppd
+139448,Al-Anbar,Gas,1642.6,"MW, basis not stated",,2013.0,Iraq's Ministry of Electricity,,33.5337,43.026,gppd
+139449,Al-Hartha,Oil,800.0,"MW, basis not stated",,1979.0,Iraq's Ministry of Electricity,,30.6787,47.7515,gppd
+139450,Al-Mansurya,Gas,728.0,"MW, basis not stated",,2013.0,Iraq's Ministry of Electricity,,32.7833,44.2825,gppd
+139451,Al-Mussaib,Oil,1280.0,"MW, basis not stated",,2013.0,Iraqi Ministry of Electricity,,32.8407,44.2749,gppd
+139452,Al-Najaf,Gas,180.0,"MW, basis not stated",,2011.0,Iraq's Ministry of Electricity,,31.9748,44.384,gppd
+139453,Al-Najybia,Gas,500.0,"MW, basis not stated",,2016.0,Ministry of Electricity Republic of Iraq (MoE),,30.5757,47.7672,gppd
+139454,Al-Quds,Oil,500.0,"MW, basis not stated",,,Iraq's Ministry of Electricity,,33.4898,44.3616,gppd
+139455,Al-Shemal,Oil,2100.0,"MW, basis not stated",,1988.0,Ministry for Industry and Minerals,,36.0547,43.2961,gppd
+139456,Baiji,Oil,720.0,"MW, basis not stated",,,Iraq's Ministry of Electricity,,35.0375,43.5582,gppd
+139457,Baiji,Gas,600.0,"MW, basis not stated",,,Iraq's Ministry of Electricity,,35.0296,43.5592,gppd
+139458,DIBIS,Gas,320.0,"MW, basis not stated",,2012.0,Iraq's Ministry of Electricity,,35.6801,44.0655,gppd
+139459,Darbandikhan Dam,Hydro,248.0,"MW, basis not stated",,1961.0,Iraq Ministry of Water Resources,,35.1129,45.7053,gppd
+139460,Dokan Dam,Hydro,400.0,"MW, basis not stated",,1979.0,Iraq Ministry of Water Resources,,35.9542,44.571,gppd
+139461,Doura,Oil,640.0,"MW, basis not stated",,,Iraq's Ministry of Electricity,,33.2602,44.3751,gppd
+139462,Duhok,Gas,1000.0,"MW, basis not stated",,2010.0,Iraq's Ministry of Electricity,,36.9445,42.7817,gppd
+139463,Erbil,Gas,1500.0,"MW, basis not stated",,2008.0,Iraq's Ministry of Electricity,,36.0084,43.9169,gppd
+139464,Haditha Dam,Hydro,660.0,"MW, basis not stated",,1987.0,Iraq Ministry of Water Resources,,34.207,42.355,gppd
+139465,Hemrin Dam,Hydro,50.0,"MW, basis not stated",,1981.0,Iraq's Ministry of Water Resources,,34.1115,44.9737,gppd
+139466,Khor Al Zubayr,Gas,252.0,"MW, basis not stated",,2005.0,Iraq's Ministry of Electricity,,30.2118,47.8179,gppd
+139467,Mosul Dam,Hydro,1052.0,"MW, basis not stated",,1986.0,Iraq's Ministry of Water Resources,,36.6254,42.8178,gppd
+139468,Mosul Dam Regulator,Hydro,62.0,"MW, basis not stated",,1986.0,Iraq's Ministry of Water Resources,,36.6254,42.8179,gppd
+139469,Mulla Abdulla (New),Gas,222.0,"MW, basis not stated",,,Iraq's Ministry of Electricity,,35.6743,44.0751,gppd
+139470,Sadr,Gas,320.0,"MW, basis not stated",,2011.0,Iraq's Ministry of Electricity,,33.4178,44.4653,gppd
+139471,Samarra Barrage,Hydro,75.0,"MW, basis not stated",,1956.0,Iraq's Ministry of Water Resources,,34.1943,43.8542,gppd
+139472,Shatt Al-Basra,Gas,1250.0,"MW, basis not stated",,2013.0,Iraq's Ministry of Electricity,,30.1859,47.837,gppd
+139473,South Baghdad 1,Gas,646.0,"MW, basis not stated",,2004.0,Iraq's Ministry of Electricity,,33.2872,44.4576,gppd
+139474,Taji 1,Gas,316.0,"MW, basis not stated",,2012.0,Iraq's Ministry of Electricity,,33.5347,44.2782,gppd
+153979,Solar panels Energy,Solar PV,45.0,"MW, basis not stated",,,,,37.143819,43.033326,osm
+181344,تۆمارگای گشتی,Data center,,,,,,تۆمارگای گشتی,35.577174,45.366465,osm_dc
+181437,تربية المقدادية,Data center,,,,,,,33.974653,44.939037,osm_dc
+181546,شعبة اللجان الطبية,Data center,,,,,,,33.423463,43.298,osm_dc
+185837,داتاسەنتەری کامێراکانی ڕاپەڕین,Data center,,,,,,,36.263054,44.852542,osm_dc

@@ -1,0 +1,6 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+32567,Tenaga Suria Brunei Power Station,Solar PV,1.2,"MW, basis not stated",,,,,4.612821,114.341112,osm
+131551,Berakas CCGT Power Plant Brunei,Gas,102.0,"MW, basis not stated",,,,,4.9707,114.9303,gppd
+131552,Bukit Panggal CCGT Power Station Brunei,Gas,110.0,"MW, basis not stated",,,,,4.8282,114.7461,gppd
+131553,Gadong 2 Power Plant Brunei Darussalam,Gas,128.0,"MW, basis not stated",,,,,4.9111,114.9103,gppd
+131554,Lumut Cogen Power Station Brunei,Gas,246.0,"MW, basis not stated",,,,,4.6654,114.4646,gppd

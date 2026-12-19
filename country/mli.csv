@@ -1,0 +1,8 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+24555,Centrale solaire de Kita,Solar PV,50.0,"MW, basis not stated",,,,Akuo Energy,13.028421,-9.523129,osm
+24668,Fekola Mine,Solar PV,52.0,"MW, basis not stated",,,,,12.532132,-11.352095,osm
+24669,Centrale Solaire de Loulo,Solar PV,68.0,"MW, basis not stated",,,,,13.079806,-11.394208,osm
+140136,Felou Hydroelectric Power Plant Mali,Hydro,62.3,"MW, basis not stated",,,,,14.3582,-11.3492,gppd
+140137,Manantali Hydroelectric Power Plant Mali,Hydro,200.0,"MW, basis not stated",,,,,13.1956,-10.4289,gppd
+140138,Selingue Hydroelectric Power Plant Mali,Hydro,44.0,"MW, basis not stated",,,,,11.6383,-8.23,gppd
+140139,Sotuba Hydroelectric Power Plant Mali,Hydro,5.2,"MW, basis not stated",,,,,12.6379,-7.9254,gppd

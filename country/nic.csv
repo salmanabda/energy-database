@@ -1,0 +1,19 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11977,Puerto Sandino,Solar PV,12.6,"MW, basis not stated",,,,,12.2,-86.735,gppd
+23572,ENESOLAR-3/APAS,Solar PV,70.0,"MW, basis not stated",,,,MEM,12.010874,-86.10939,osm
+23581,Parque Fotovoltaico Solaris,Solar PV,12.0,"MW, basis not stated",,2017.0,,ENATREL,12.20934,-86.717951,osm
+140618,ALBANISA Che Guevara II IV V (Masaya) IC Power Plant Nicaragua,Oil,61.2,"MW, basis not stated",,,,,12.0144,-86.086,gppd
+140619,ALBANISA Che Guevara III (Managua) IC Power Plant Nicaragua,Oil,20.4,"MW, basis not stated",,,,,12.1542,-86.2582,gppd
+140620,ALBANISA Che Guevara VI VII (Nagarote) IC Power Plant Nicaragua,Oil,54.4,"MW, basis not stated",,,,,12.2803,-86.5768,gppd
+140621,ALBANISA Che Guevara VIII (Leon) IC Power Plant Nicaragua,Oil,27.2,"MW, basis not stated",,,,,12.4702,-86.8849,gppd
+140622,CENSA Amfels IC Poqwer Plant Nicaragua,Oil,64.0,"MW, basis not stated",,,,,12.1857,-86.7473,gppd
+140623,Carlos Fonesca (Santa Barbara)  Hydroelectric Power Plant Nicaragua,Hydro,54.4,"MW, basis not stated",,,,,12.7158,-86.2798,gppd
+140624,Centroamerica Hydroelectric Power Plant Nicaragua,Hydro,50.0,"MW, basis not stated",,,,,13.1068,-86.0516,gppd
+140625,Corinto Barge IC Power Plant Nicaragua,Oil,71.0,"MW, basis not stated",,,,,12.4883,-87.1673,gppd
+140626,ENEL Las Brisas Thermal Power Plant Nicaragua,Gas,65.0,"MW, basis not stated",,,,,12.1581,-86.3107,gppd
+140627,ENEL Managua Thermal Power Plant Nicaragua,Oil,57.4,"MW, basis not stated",,,,,12.1542,-86.2577,gppd
+140628,Momotombo Geothermal Power Plant Nicaragua,"Other (biomass, waste, geothermal, ...)",77.0,"MW, basis not stated",,,,,12.394,-86.5418,gppd
+140629,Monte Rosa Cogen Power Plant Nicaragua,"Other (biomass, waste, geothermal, ...)",56.5,"MW, basis not stated",,,,,12.7058,-87.2351,gppd
+140630,Nicaragua Sugar Estates Cogen Power Plant Nicaragua,"Other (biomass, waste, geothermal, ...)",59.3,"MW, basis not stated",,,,,12.531,-87.0474,gppd
+140631,San Jacinto-Tizate Geothermal Power Plant Nicaragua,"Other (biomass, waste, geothermal, ...)",82.0,"MW, basis not stated",,,,,12.6088,-86.773,gppd
+140632,Tipitapa IC Power Plant Nicaragua,Oil,51.0,"MW, basis not stated",,,,,12.1698,-86.1052,gppd
