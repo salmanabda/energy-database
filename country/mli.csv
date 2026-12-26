@@ -1,0 +1,16 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+24553,Kéniéba solar project,Solar PV,1.1,MWac,operating,2017.0,,,12.871344,-11.230266,"gem_gspt, osm"
+24555,Akuo Kita solar farm,Solar PV,50.0,MWdc,operating,2020.0,Akuo Energy SAS [100%],Akuo Kita Solar,13.028421,-9.523129,"gem_gspt, osm"
+24668,Fekola Mine,Solar PV,52.0,"MW, basis not stated",,,,,12.532132,-11.352095,osm
+24669,Fekola Gold Mine solar farm,Solar PV,52.0,"MW, basis not stated",operating,2021.0,Suntrace; BayWa R.E. AG,B2Gold,13.079806,-11.394208,"gem_gspt, osm"
+140136,Felou hydroelectric plant,Hydro,62.0,"MW, basis not stated",operating,2013.0,Organisation pour la mise en valeur du fleuve Sénégal,,14.3582,-11.3492,"gem_hydro, gppd"
+140137,Manantali hydroelectric plant,Hydro,200.0,"MW, basis not stated",operating,2002.0,,Société de Gestion de l’Energie de Manantali,13.1955,-10.4292,"gem_hydro, gppd"
+140138,Selingue hydroelectric plant,Hydro,48.0,"MW, basis not stated",operating,1980.0,Energie du Mali,,11.6384,-8.2293,"gem_hydro, gppd"
+140139,Sotuba Hydroelectric Power Plant Mali,Hydro,5.2,"MW, basis not stated",,,,,12.6379,-7.9254,gppd
+232205,Loulo-Gounkoto complex solar farm,Solar PV,60.0,"MW, basis not stated",operating,2020.0,Barrick Mining Corp [100%],,12.8244,-11.1987,gem_gspt
+232206,Safo solar power plant,Solar PV,100.0,MWdc,construction,2026.0,,,12.765,-7.927,gem_gspt
+232207,Sanankoroba 200MW solar farm,Solar PV,200.0,"MW, basis not stated",construction,,NovaWind,,12.4024,-7.9457,gem_gspt
+268089,Gouina hydroelectric plant,Hydro,140.0,"MW, basis not stated",operating,2022.0,Organisation pour la mise en valeur du fleuve Sénégal [100%],,14.013,-11.099,gem_hydro
+278807,Fekola Mine power station,Oil,64.0,"MW, basis not stated",operating,,,,12.537556,-11.373382,gem_gogpt
+278808,Kayes power station,Oil,90.0,"MW, basis not stated",operating,2018.0,Albatros Energy Mali SA [100%],,14.379174,-11.379417,gem_gogpt
+278809,Sirakoro power station,Oil,100.0,"MW, basis not stated",operating,2023.0,MAN Energy Solutions SE [100%],,12.583066,-7.894287,gem_gogpt

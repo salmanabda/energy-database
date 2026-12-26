@@ -1,0 +1,11 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+138369,Kingston 1,Oil,22.0,"MW, basis not stated",,,Guyana Power & Light,,6.8136,-58.1649,gppd
+138370,Kingston 11,Oil,36.3,"MW, basis not stated",,,Guyana Power & Light,,6.8228,-58.1654,gppd
+138372,Versailles Power Station,Oil,22.0,"MW, basis not stated",,,Guyana Power & Light,,6.7891,-58.1893,gppd
+138373,Vreed en Hoop,Oil,26.0,"MW, basis not stated",,,Guyana Power & Light,,6.809,-58.179,gppd
+173490,Lethem solar farm,Solar PV,1.0,"MW, basis not stated",operating,2022.0,,,3.389695,-59.792976,"gem_gspt, osm"
+218614,Bartica solar farm,Solar PV,1.5,"MW, basis not stated",operating,2023.0,,,6.4038,-58.6247,gem_gspt
+218615,Essequibo solar farm,Solar PV,8.0,MWdc,construction,,,,6.758,-58.2315,gem_gspt
+218616,Hampshire solar farm,Solar PV,3.0,MWdc,operating,2025.0,,,6.2501,-57.3663,gem_gspt
+278058,Powership Ela Sultan (Guyana) power station,Oil,72.0,"MW, basis not stated",operating,2024.0,Karpowership [100%],,6.80974,-58.175631,gem_gogpt
+278059,Wales power station,Gas,300.0,"MW, basis not stated",construction,2027.0,Guyana Power and Light Inc [100%],,6.702742,-58.20634,gem_gogpt

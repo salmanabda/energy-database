@@ -1,0 +1,38 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+84908,Solar Nica,Solar PV,4.0,"MW, basis not stated",,,,Elenger,56.432659,21.021083,osm
+84950,,Solar PV,3.0,"MW, basis not stated",,,,A/S “Agrofirma Tērvete”,56.500344,23.34726,osm
+85055,,Solar PV,5.0,"MW, basis not stated",,,,Sunly,56.522286,24.564099,osm
+85089,Kokneses SES,Solar PV,5.3,"MW, basis not stated",,,,Saules Energy,56.640153,25.38089,osm
+85193,Brocēni SES,Solar PV,6.5,"MW, basis not stated",,,,AJ Power,56.696605,22.569805,osm
+85284,,Solar PV,2.1,"MW, basis not stated",,,,DEREX,56.932982,23.655916,osm
+85301,Carnikavas SES,Solar PV,12.0,"MW, basis not stated",,,,Saules Energy,57.117858,24.297716,osm
+85309,Inčukalna SES,Solar PV,3.1,"MW, basis not stated",,,,Saules Energy,57.096844,24.699797,osm
+85336,Cēsu SES,Solar PV,19.8,"MW, basis not stated",,,,Saules Energy,57.304625,25.303619,osm
+85340,Valmieras SES,Solar PV,7.1,"MW, basis not stated",,,,Saules Energy,57.525681,25.467261,osm
+85341,Brenguļu SES,Solar PV,7.0,"MW, basis not stated",,,,Saules Energy,57.541852,25.511798,osm
+86273,,Solar PV,2.36,"MW, basis not stated",,2024.0,,,56.545078,27.343266,osm
+86274,Zilupes SES,Solar PV,2.8,"MW, basis not stated",,2023.0,,Saules Energy,56.390886,28.104158,osm
+88429,"Saules elektrostacija ""Birži""",Solar PV,11.0,"MW, basis not stated",,,,Elektrum,56.398753,25.759573,osm
+88430,Jēkabpils saules enerģijas parks,Solar PV,121.0,"MW, basis not stated",,,,Green Genius,56.534247,25.891537,osm
+88432,Kalkūnes SES,Solar PV,13.3,"MW, basis not stated",,,,Saules Energy,55.840773,26.472317,osm
+140032,Kegums hydroelectric plant,Hydro,240.0,"MW, basis not stated",operating,1940.0,Latvenergo AS [100%],,56.7401,24.7104,"gem_hydro, gppd"
+140033,Plavinas hydroelectric plant,Hydro,894.0,"MW, basis not stated",operating,1965.0,Latvenergo AS [100%],,56.5833,25.2401,"gem_hydro, gppd"
+140034,Riga-1 power station,Gas,158.0,"MW, basis not stated",operating,2005.0,Latvenergo AS [100%],,56.9904,24.1788,"gem_gogpt, gppd"
+140035,Riga hydroelectric plant,Hydro,402.0,"MW, basis not stated",operating,1974.0,Latvenergo AS [100%],,56.8514,24.272,"gem_hydro, gppd"
+140036,Riga-2 power station,Gas,881.0,"MW, basis not stated",operating,2009.0,Latvenergo AS [100%],,56.918,24.2766,"gem_gogpt, gppd"
+173684,,Solar PV,2.101,MWdc,,,,DEREX,56.932983,23.655911,osm
+181237,,Data center,,,,,,Delska,56.889193,24.231972,osm_dc
+181635,,Data center,,,,,,Delska,56.888914,24.232678,osm_dc
+181636,,Data center,,,,,,Delska,56.957886,24.154916,osm_dc
+177697,,Data center,,,,,,,56.948332,24.201049,osm_dc
+181638,,Data center,,,,,,,56.980376,24.155045,osm_dc
+232074,Barkava 2 solar farm,Solar PV,81.0,"MW, basis not stated",construction,,Sunly,,56.7276,26.5978,gem_gspt
+232075,Dagda solar farm,Solar PV,90.0,"MW, basis not stated",construction,,Sunly,,56.104,27.5657,gem_gspt
+232076,Matīši solar farm,Solar PV,54.0,"MW, basis not stated",construction,,Sunly,,57.693,25.1662,gem_gspt
+232077,Stelpe solar farm,Solar PV,145.0,"MW, basis not stated",operating,2025.0,UAB Ignitis Renewables [100%],,56.4541,24.612,gem_gspt
+232078,Vārme solar farm,Solar PV,94.0,"MW, basis not stated",operating,2025.0,UAB Ignitis Renewables [100%],,56.8614,22.1929,gem_gspt
+259991,Grobina wind farm,Wind,20.0,"MW, basis not stated",operating,2002.0,Utilitas OÜ [100%],,56.538,21.2419,gem_wind
+259992,Pope wind farm,Wind,21.0,"MW, basis not stated",operating,2012.0,Winergy SIA [100%],,57.399,21.8514,gem_wind
+259993,Targale wind farm,Wind,59.0,"MW, basis not stated",operating,2022.0,Utilitas OÜ [100%],,57.3382,21.6796,gem_wind
+271485,Gren Jelgava power station,"Other (biomass, waste, geothermal, ...)",23.0,"MW, basis not stated",operating,2013.0,Gren Oy [100%],Gren Latvija,56.6357393,23.7098027,gem_bioenergy
+278732,Imanta power station,Gas,48.0,"MW, basis not stated",operating,2006.0,Rigas Siltums AS [100%],,56.96269,24.03559,gem_gogpt

@@ -1,0 +1,9 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+136053,Bioco Lpg Plant,Gas,10.5,"MW, basis not stated",,,,,3.7806,8.7196,gppd
+136054,Djibloho hydroelectric plant,Hydro,120.0,"MW, basis not stated",operating,2012.0,Ministry of Mines Industry and Energy [100%],,1.6332,10.5906,"gem_hydro, gppd"
+136055,Malabo,Gas,20.0,"MW, basis not stated",,,,,3.75,8.79,gppd
+205478,Annobón solar farm,Solar PV,5.0,"MW, basis not stated",operating,,Princeton Power Systems; MAECI Solar,,-1.4343,5.6348,gem_gspt
+266953,Sendje hydroelectric plant,Hydro,200.0,"MW, basis not stated",construction,2026.0,Government of Equatorial Guinea,,1.5924,9.7586,gem_hydro
+277750,Malabo Turbogas power plant,Gas,154.0,"MW, basis not stated",operating,1999.0,Sociedad de Electricidad de Guinea Ecuatorial SA [100%],,3.77327,8.71928,gem_gogpt
+281433,Bata power station,Oil,24.0,"MW, basis not stated",operating,2016.0,Sociedad de Electricidad de Guinea Ecuatorial SA [100%],,1.844271,9.782268,gem_gogpt
+281434,Equatorial Guinea power station,Gas,40.0,"MW, basis not stated",operating,2018.0,Sociedad de Electricidad de Guinea Ecuatorial SA [100%],,1.692843,10.051647,gem_gogpt

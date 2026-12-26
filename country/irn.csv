@@ -1,0 +1,292 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11267,Amir Kabir Solar Power Plant,Solar PV,7.0,"MW, basis not stated",,,,,34.967212,48.56573,"gppd, osm"
+11268,Blue Earth 2,Solar PV,10.0,"MW, basis not stated",,,,,26.93,56.175,gppd
+11270,Isfahan,Solar PV,10.0,"MW, basis not stated",,,,,32.64,52.06,gppd
+11271,Khalij-e Fars,Solar PV,7.0,"MW, basis not stated",,,,,34.78,48.57,gppd
+11272,Khusf Solar PV Park,Solar PV,10.0,"MW, basis not stated",,,,,32.776495,58.918394,"gppd, osm"
+11273,Mokran 1 solar farm,Solar PV,20.0,MWdc,operating,2017.0,Durion AG [100%],Mokran Solar Energy,30.088734,57.310836,"gem_gspt, gppd, osm"
+11274,Yazd,Solar thermal (CSP),17.0,"MW, basis not stated",,2009.0,,,31.9545,54.0658,gppd
+26732,Sarvestan Solar Power Plant,Solar PV,4.0,"MW, basis not stated",,,,,29.283498,53.005729,osm
+26733,Nika Energy Solar Farm,Solar PV,10.0,"MW, basis not stated",,,,,29.567471,53.032122,osm
+26800,Qeshm Solar Power Plant,Solar PV,10.0,"MW, basis not stated",,,,,26.956373,56.163321,osm
+26805,Baft Solar Power Plant,Solar PV,10.0,"MW, basis not stated",,,,,29.213314,56.665591,osm
+26807,Nima Energy Solar Farm,Solar PV,10.0,"MW, basis not stated",,,,,29.756519,57.591842,osm
+26808,Chahak Solar Farm,Solar PV,10.0,"MW, basis not stated",,,,,29.836652,54.333611,osm
+89992,نیروگاه برق خورشیدی,Solar PV,10.0,"MW, basis not stated",,,,,32.195235,51.539095,osm
+89997,Jarghoye 1 Solar Power Plant,Solar PV,10.0,"MW, basis not stated",,2016.0,,,32.364511,52.149338,osm
+89998,Jarghoye 2 Solar Power Plant,Solar PV,10.0,"MW, basis not stated",,2016.0,,,32.368986,52.151381,osm
+90002,Persian Gulf Solar Power Plant,Solar PV,7.0,"MW, basis not stated",,2017.0,,,35.0118,48.756718,osm
+90003,BuAli Solar Power Plant,Solar PV,7.0,"MW, basis not stated",,,,,34.846585,48.979997,osm
+90004,Photovoltaic Power Plant of Shohada Hamedan,Solar PV,7.0,"MW, basis not stated",,2017.0,,Athos Solar,35.110858,48.787677,osm
+90005,Baba Taher Solar Power Plant,Solar PV,7.0,"MW, basis not stated",,,,,35.065641,48.998659,osm
+90010,,Solar PV,2.0,"MW, basis not stated",,,,,36.137734,49.73735,osm
+90012,,Solar PV,10.0,"MW, basis not stated",,,,,34.698546,50.91919,osm
+90013,Qom solar project,Solar PV,8.7,MWac,operating,2018.0,,,34.766858,50.88786,"gem_gspt, osm"
+90014,,Solar PV,1.0,"MW, basis not stated",,,,,34.263394,51.276557,osm
+90017,,Solar PV,10.0,"MW, basis not stated",,,,پارس ری انرژی بهار,35.339329,51.262385,osm
+90018,,Solar PV,1.0,"MW, basis not stated",,,,Alborz Niroo شرکت انرژی سازنده البرز نیرو,35.335364,51.267055,osm
+90470,,Solar PV,10.0,"MW, basis not stated",,,,,31.776654,54.54851,osm
+90472,Atarabad A solar project,Solar PV,10.0,MWdc,operating,2021.0,,,32.400823,53.729829,"gem_gspt, osm"
+90474,Maham Energy Solar Farm,Solar PV,10.0,"MW, basis not stated",,,,,32.344021,53.854938,osm
+90475,Pejvak Omran Kish Solar Farm,Solar PV,10.0,"MW, basis not stated",,,,,32.344859,53.862193,osm
+90477,نیروگاه خورشیدی نور ماهان,Solar PV,10.0,"MW, basis not stated",,,,,30.08736,57.316874,osm
+90481,,Solar PV,7.0,"MW, basis not stated",,,,,32.62309,59.787013,osm
+90483,Pasargad Solar Farm,Solar PV,10.0,"MW, basis not stated",,,,تابان انرژی,36.111988,54.341024,osm
+90484,,Solar PV,5.0,"MW, basis not stated",,,,,34.219208,59.983474,osm
+90546,Eqlid Solar Farm,Solar PV,10.0,"MW, basis not stated",,2017.0,,بانک سپه,30.917731,52.784142,osm
+90547,Abadeh Solar Farm,Solar PV,10.0,"MW, basis not stated",,,,,31.231864,52.479928,osm
+139348,Abadan power station,Gas,814.0,"MW, basis not stated",operating,2014.0,Abadan Power Generation Company PJSC [100%],,30.402,48.358,"gem_gogpt, gppd"
+139349,Ahwaz (ramiin),Oil,1903.0,"MW, basis not stated",,,,,31.5027,48.883,gppd
+139350,Aliabad Katoul power station,Gas,972.0,"MW, basis not stated",operating,2010.0,Azarakhsh Power Generation Co [100%],Sana Operation and Maintenance,36.945496,54.889224,"gem_gogpt, gppd"
+139351,Amir Kabir hydroelectric plant,Hydro,90.0,"MW, basis not stated",operating,1961.0,Tehran Regional Water Authority [100%],,35.9584,51.0888,"gem_hydro, gppd"
+139352,Ardebil Sabalan power station,Gas,1435.0,"MW, basis not stated",operating,2021.0,Sabalan Bargh Omid Co [100%],,38.531517,48.182374,"gem_gogpt, gppd"
+139353,Zavareh power station,Gas,484.0,"MW, basis not stated",operating,2012.0,Persian Foulad (Steel) Co [100%],,33.39758,52.576494,"gem_gogpt, gppd"
+139354,Asalooyeh,Oil,50.0,"MW, basis not stated",,2007.0,,,27.4866,52.659,gppd
+139355,Asaluyeh power station,Gas,1293.0,"MW, basis not stated",operating,2009.0,MAPNA Assaluyeh Power Plant Co [100%],,27.4068,52.7818,"gem_gogpt, gppd"
+139356,Bandar Abbas power station,Gas,1894.0,"MW, basis not stated",operating,1986.0,Hormozgan Regional Electric Co [100%],,27.144769,56.111904,"gem_gogpt, gppd"
+139357,Bandar Abbas,Oil,1280.0,"MW, basis not stated",,,,,27.1467,56.1153,gppd
+139358,Bandar Imam power station,Gas,328.0,"MW, basis not stated",operating,1991.0,Ab Niroo Bandar Imam Co [100%],,30.435872,49.108914,"gem_gogpt, gppd"
+139359,Besat,Oil,247.5,"MW, basis not stated",,,,,35.6423,51.4273,gppd
+139360,Bistoon,Oil,640.0,"MW, basis not stated",,1995.0,,,34.3468,47.3575,gppd
+139361,Bushehr nuclear power plant,Nuclear,1000.0,"MW, basis not stated",operating,2013.0,Nuclear Power Production And Development CO Of Iran [100%],Nuclear Power Production And Development CO Of Iran,28.82962,50.88601,"gem_nuclear, gppd"
+139362,Chahbahar (Kenarak),Oil,64.0,"MW, basis not stated",,1978.0,,,25.2919,60.643,gppd
+139363,Damavand power station,Gas,2868.0,"MW, basis not stated",operating,2012.0,Damavand Power Generation Management Co [100%],,35.4156,51.851,"gem_gogpt, gppd"
+139364,Dez 1 hydroelectric plant,Hydro,520.0,"MW, basis not stated",operating,1963.0,Iran Water and Power Resources Development Co,,32.605,48.4633,"gem_hydro, gppd"
+139365,Dorood Zan Dam,Hydro,10.0,"MW, basis not stated",,1989.0,,,27.0517,53.6208,gppd
+139366,Fajr Petrochimi 1 power station,Gas,835.0,"MW, basis not stated",operating,2005.0,Persain Gulf Fajr Energy Co [100%],,30.453,49.086,"gem_gogpt, gppd"
+139367,Farg Darab,Oil,4.0,"MW, basis not stated",,2002.0,,,28.7519,54.5444,gppd
+139368,Fars power station,Gas,1035.0,"MW, basis not stated",operating,2001.0,Fars Tejarat Power Generation Co [100%],,29.3587,52.6155,"gem_gogpt, gppd"
+139369,Ferdosi power station,Gas,1452.0,"MW, basis not stated",operating,2008.0,MAPNA Tous Power Generation Co [100%],MAPNA Tous Power Generation,36.447935,59.402632,"gem_gogpt, gppd"
+139370,Gara Chilar,Hydro,130.0,"MW, basis not stated",,2015.0,Iran Water and Power Resources Development Company,,38.8658,46.5308,gppd
+139371,Genaveh power station,Gas,484.0,"MW, basis not stated",operating,2014.0,MAPNA Genaveh Power Generation Co [100%],,29.538701,50.715071,"gem_gogpt, gppd"
+139372,Ghaen power plant,Oil,75.0,"MW, basis not stated",operating,1994.0,Thermal Power Plants Holding Co [100%],,28.216707,58.550408,"gem_gogpt, gppd"
+139373,Gilan power station,Gas,1305.0,"MW, basis not stated",operating,1997.0,Ghadir Electricity and Energy Investment Company PJSC [100%],,37.1586,49.6329,"gem_gogpt, gppd"
+139374,Hafez power station,Gas,972.0,"MW, basis not stated",operating,2012.0,Fars Gas Power Plant Company FZE [100%],,29.368009,52.611928,"gem_gogpt, gppd"
+139375,Iranshahr power station,Gas,740.0,"MW, basis not stated",operating,1995.0,Sistan and Balochestan Power Plant Generation Management [100%],,27.227739,60.491051,"gem_gogpt, gppd"
+139376,Jahrom power station,Gas,1434.0,"MW, basis not stated",operating,2019.0,Iran Power Development Co [100%],Iran Power Development Co,28.7033,53.545,"gem_gogpt, gppd"
+139378,Jiroft hydroelectric plant,Hydro,32.0,"MW, basis not stated",operating,1977.0,,,28.678,57.7406,"gem_hydro, gppd"
+139379,Kahak wind farm,Wind,48.0,"MW, basis not stated",operating,2015.0,Iran Power Plant Projects Management Co [100%],MAPNA Renewable Energies Generation,36.1376,49.7234,"gem_wind, gppd"
+139380,Kalan hydroelectric plant,Hydro,116.0,"MW, basis not stated",operating,1998.0,Tehran Water,,35.8066,51.7915,"gem_hydro, gppd"
+139381,Kangan,Gas,164.0,"MW, basis not stated",,1995.0,,,28.8012,53.7733,gppd
+139382,Karkheh hydroelectric plant,Hydro,400.0,"MW, basis not stated",operating,2002.0,Iran Water & Power Resources Development Co,Iran Water and Power Resources Development,32.4912,48.1279,"gem_hydro, gppd"
+139383,Karun III hydroelectric plant,Hydro,2000.0,"MW, basis not stated",operating,2006.0,Iran Water and Power Resources Development Co [100%],Iran Water and Power Resources Development,31.8042,50.0888,"gem_hydro, gppd"
+139384,Karun IV hydroelectric plant,Hydro,1000.0,"MW, basis not stated",operating,2010.0,Iran Water and Power Resources Development Co [100%],Iran Water and Power Resources Development,31.5992,50.4722,"gem_hydro, gppd"
+139385,Kazeroon power station,Gas,1372.0,"MW, basis not stated",operating,2005.0,South Fars Power Generation Management Co [100%],,29.562836,51.695857,"gem_gogpt, gppd"
+139386,Kerman power station,Gas,1912.0,"MW, basis not stated",operating,2009.0,Kerman Regional Electric Co [100%],,30.21,56.7932,"gem_gogpt, gppd"
+139387,Kharg power plant,Gas,77.8,"MW, basis not stated",operating,2009.0,South Fars Power Generation Management Co [100%]; Iran Power Plant Projects Management Co [100%],,29.23715,50.321436,"gem_gogpt, gppd"
+139388,Khohrang Dam hydroelectric plant,Hydro,39.0,"MW, basis not stated",operating,2005.0,Iran Water and Power Resources Development Co,,32.453,50.147,"gem_hydro, gppd"
+139389,Khoy power station,Gas,349.3,"MW, basis not stated",operating,1997.0,Parto Shams Taban Co [100%],,38.405888,44.910776,"gem_gogpt, gppd"
+139390,Kish Island power plant,Gas,146.3,"MW, basis not stated",operating,1999.0,Kish Water And Power Co [100%],,26.534675,53.9874,"gem_gogpt, gppd"
+139391,Khorramshahr power station,Gas,972.0,"MW, basis not stated",operating,2010.0,Iran Power Plant Investment Co [72%]; Saba Power and Energy Group [3%]; Farab Co [25%],,30.482363,48.248559,"gem_gogpt, gppd"
+139392,Latyan hydroelectric plant,Hydro,45.0,"MW, basis not stated",operating,1969.0,Tehran Water,,35.7898,51.6785,"gem_hydro, gppd"
+139393,Shahid Beheshti power station,Gas,360.0,"MW, basis not stated",operating,1973.0,Loshan Power Generation Management Co [100%],,36.657261,49.458115,"gem_gogpt, gppd"
+139394,Maroun,Hydro,75.0,"MW, basis not stated",,2004.0,,,30.5959,50.2417,gppd
+139395,Mashhad power station,Gas,328.1,"MW, basis not stated",operating,1974.0,Ofogh Persian Gulf Energy Development Co [100%],,36.2713,59.6508,"gem_gogpt, gppd"
+139396,Masjed Soleyman 1 hydroelectric plant,Hydro,1000.0,"MW, basis not stated",operating,2002.0,Iran Water and Power Resources Development Co [100%],Iran Water and Power Resources Development,32.0274,49.4012,"gem_hydro, gppd"
+139397,Mess Sarcheshmeh,Gas,154.0,"MW, basis not stated",,1977.0,,,29.2488,57.218,gppd
+139398,Mobin Gas Utility power station,Gas,987.2,"MW, basis not stated",operating,2006.0,Mobin Petrochemical Co [100%],,27.554665,52.549903,"gem_gogpt, gppd"
+139399,Montazere Ghaem power station,Gas,1624.2,"MW, basis not stated",operating,1973.0,Montazer Ghaem Generation Management Co [100%],,35.730355,51.002242,"gem_gogpt, gppd"
+139400,Neishabour power station,Gas,1041.0,"MW, basis not stated",operating,2003.0,Saina Gostar Pardisan Co [100%],,36.2804,58.7774,"gem_gogpt, gppd"
+139401,Neka (Shahid Salimi),Oil,1779.6,"MW, basis not stated",,,,,36.8387,53.2593,gppd
+139402,Urmia power station,Gas,1425.0,"MW, basis not stated",operating,2016.0,Tadbir Sazan Saramad [100%],,37.3457,45.2651,"gem_gogpt, gppd"
+139403,Pareh Sar power station,Gas,968.0,"MW, basis not stated",operating,2013.0,MAPNA Pareh Sar Power Plant Co [100%],,37.639667,49.086701,"gem_gogpt, gppd"
+139404,Qeshm (Pasargard) power station,Gas,320.0,"MW, basis not stated",operating,2022.0,Qeshm Movalled Co [100%],,26.9279,55.9629,"gem_gogpt, gppd"
+139405,Qom power station,Gas,714.0,"MW, basis not stated",operating,1998.0,Qom Electric Power Generation Management Co [100%],,34.579,50.755,"gem_gogpt, gppd"
+139407,Rey power station,Gas,797.8,"MW, basis not stated",operating,1978.0,Thermal Power Plants Holding Co [100%],,35.5207,51.4078,"gem_gogpt, gppd"
+139408,Rudshur power station,Gas,1134.0,"MW, basis not stated",operating,2025.0,Amir Kabir Electricity Generation & Development Co [100%],,35.418,50.911,"gem_gogpt, gppd"
+139409,Sabalan,Gas,696.0,"MW, basis not stated",,,,,37.2928,48.3658,gppd
+139410,Sahand,Oil,650.0,"MW, basis not stated",,,,,37.424,46.013,gppd
+139411,Sahid Montazere Ghaem,Oil,626.0,"MW, basis not stated",,,,,35.73,51.0,gppd
+139412,Sanandaj power station,Gas,956.0,"MW, basis not stated",operating,2012.0,MAPNA Sanandaj Power Generation Co [100%],MAPNA Sanandaj Power Generation,35.3954,47.0306,"gem_gogpt, gppd"
+139413,Sefid Rud hydroelectric plant,Hydro,87.0,"MW, basis not stated",operating,1962.0,Regional Water Company of Gilan,,36.7599,49.3875,"gem_hydro, gppd"
+139414,Semnan power station,Gas,690.0,"MW, basis not stated",operating,2010.0,Saman Semnan Power Plant Generating Company JSC [100%],,35.637908,53.477047,"gem_gogpt, gppd"
+139415,Seymareh hydroelectric plant,Hydro,480.0,"MW, basis not stated",operating,2013.0,Iran Water and Power Resources Development Co [100%],Iran Water and Power Resources Development,33.2916,47.1986,"gem_hydro, gppd"
+139416,Shahid Abbaspuor 1 hydroelectric plant,Hydro,1000.0,"MW, basis not stated",operating,1977.0,Iran Water and Power Resources Development Co [100%],,32.0517,49.6072,"gem_hydro, gppd"
+139417,Shahid M. Montazeri,Oil,1600.0,"MW, basis not stated",,,,,32.7952,51.4959,gppd
+139418,Shahid Mofateh,Oil,100.0,"MW, basis not stated",,,,,35.128,48.852,gppd
+139419,Shahid Rajaee power station,Gas,2044.0,"MW, basis not stated",operating,1992.0,Tehran Regional Electricity Co [100%],,36.157023,50.292308,"gem_gogpt, gppd"
+139420,Shahid Salimi power station,Gas,2561.0,"MW, basis not stated",operating,1981.0,Mazandaran Regional Electric Co [100%],,36.837904,53.258944,"gem_gogpt, gppd"
+139421,Shahid Zanbagh (Yazd),Oil,97.0,"MW, basis not stated",,,,,31.8972,54.3675,gppd
+139422,Shariati power station,Gas,475.0,"MW, basis not stated",operating,1986.0,unknown [56%]; Taban Energy Pasargad Industries Development Co [44%],,36.2369,59.7324,"gem_gogpt, gppd"
+139423,Shazand,Oil,1300.0,"MW, basis not stated",,,,,34.0,49.5,gppd
+139424,Shiraz power station,Gas,196.0,"MW, basis not stated",operating,1965.0,Fars Tejarat Power Generation Co [100%],,29.6036,52.5388,"gem_gogpt, gppd"
+139425,Shirkooh power station,Gas,484.0,"MW, basis not stated",operating,2013.0,Yazd Power Generation Co [100%],,31.959919,54.074595,"gem_gogpt, gppd"
+139426,Shirvan power station,Gas,1434.0,"MW, basis not stated",operating,2019.0,Khorasan Regional Electric Co [100%],,37.3397,58.0486,"gem_gogpt, gppd"
+139427,Shobad power station,Gas,1084.0,"MW, basis not stated",operating,2016.0,MahTaab Kahnouj Power Generation Co [100%],,28.048333,57.782583,"gem_gogpt, gppd"
+139428,Shoot-e-Moghan,Hydro,13.0,"MW, basis not stated",,2002.0,,,38.9669,48.0733,gppd
+139429,Siahbishe hydroelectric plant,Hydro,1000.0,"MW, basis not stated",operating,2013.0,Iran Water and Power Resources Development Co [100%],Iran Water and Power Resources Development,36.2184,51.3076,"gem_hydro, gppd"
+139430,Soltanieh power station,Gas,648.0,"MW, basis not stated",operating,2010.0,Persian Holding [100%],Saba Operation and Maintenance Company,36.563815,48.805734,"gem_gogpt, gppd"
+139431,South Isfahan power station,Gas,954.0,"MW, basis not stated",operating,2006.0,South Isfahan Power Plant Co [100%],,32.258086,51.527243,"gem_gogpt, gppd"
+139432,Soofian Gas power plant,Gas,100.0,"MW, basis not stated",operating,1984.0,East Azerbaijan Power Generation Management Co [100%],,38.279089,45.984915,"gem_gogpt, gppd"
+139433,Tabriz power station,Gas,736.0,"MW, basis not stated",operating,1986.0,East Azerbaijan Power Generation Management Co [100%],,38.0093,46.0981,"gem_gogpt, gppd"
+139434,Tabriz,Oil,650.0,"MW, basis not stated",,,,,38.08,46.2919,gppd
+139435,Tabriz Petroshimi,Gas,70.0,"MW, basis not stated",,1933.0,,,38.08,46.2919,gppd
+139436,Tarasht power plant,Gas,25.8,"MW, basis not stated",construction,2026.0,Thermal Power Plants Holding Co [100%],,35.708056,51.345556,"gem_gogpt, gppd"
+139437,Touss power station,Gas,600.0,"MW, basis not stated",operating,1987.0,Ofogh Tamin Energy Toos Co [100%],,36.4464,59.4112,"gem_gogpt, gppd"
+139438,Upper Gotvand hydroelectric plant,Hydro,1000.0,"MW, basis not stated",operating,2012.0,Iran Water and Power Resources Development Co [100%],Iran Water and Power Resources Development,32.2674,48.9365,"gem_hydro, gppd"
+139439,Yazd power station,Gas,1004.0,"MW, basis not stated",operating,1998.0,Yazd Regional Electricity JSC [100%],,31.9545,54.0658,"gem_gogpt, gppd"
+139441,Zagros Kosar power station,Gas,648.0,"MW, basis not stated",operating,2010.0,Zagros Kosar Power Plant Production and Management PJSC [100%],,34.351911,47.362213,"gem_gogpt, gppd"
+139442,Zahedan,Oil,100.0,"MW, basis not stated",,,,,29.477,60.807,gppd
+139443,Zarand,Oil,60.0,"MW, basis not stated",,1973.0,,,30.8127,56.564,gppd
+139444,Zargan power station,Gas,418.0,"MW, basis not stated",operating,1992.0,Saba Power and Energy Group [100%],,31.374041,48.774186,"gem_gogpt, gppd"
+139445,Zobahan,Gas,162.0,"MW, basis not stated",,,,,32.6572,51.6776,gppd
+139446,Zobahan (gas),Gas,139.0,"MW, basis not stated",,1975.0,,,32.6572,51.6776,gppd
+181218,MAKNANET,Data center,,,,,,آفاق اندیش داده پردیس,35.73528,51.843725,osm_dc
+181360,شرکت فناوری رایان افزار پارسان,Data center,,,,,,,36.764953,45.719094,osm_dc
+181423,مرکز تعویض پلاک,Data center,,,,,,,34.070286,47.977702,osm_dc
+181424,فرمانداری شهرستان دلفان,Data center,,,,,,,34.067273,47.975931,osm_dc
+181524,Computer Center of Rezaeinejad Campus,Data center,,,,,,K. N. Toosi University of Technology,35.750821,51.563831,osm_dc
+181551,Hi Data,Data center,,,,,,Company,36.146916,49.221262,osm_dc
+181639,کیمیا شبکه,Data center,,,,,,,32.629006,51.638304,osm_dc
+181658,دفتر ارتباطی ایرانسل,Data center,,,,,,,37.762669,45.97609,osm_dc
+181694,Light Company,Data center,,,,,,DigitalOcean,36.464232,52.346584,osm_dc
+181788,مدرسه یاران مهدی,Data center,,,,,,,31.524433,49.89389,osm_dc
+183357,,Data center,,,,,,,33.438281,48.008901,osm_dc
+183358,,Data center,,,,,,,33.444089,48.0012,osm_dc
+183359,,Data center,,,,,,,33.443767,48.001915,osm_dc
+183870,مخابرات مرکزی,Data center,,,,,,,39.350429,45.072646,osm_dc
+183871,۱۱۷خرابی تلفن ویا,Data center,,,,,,,39.350247,45.073014,osm_dc
+184121,ساختمان مهندسین مهرزاد,Data center,,,,,,,36.764978,45.719112,osm_dc
+184272,فراهوش,Data center,,,,,,,29.624551,52.521266,osm_dc
+184310,انبار مغزه,Data center,,,,,,,31.009815,56.367938,osm_dc
+184553,Telecommunication Logistics,Data center,,,,,,,33.396559,47.971306,osm_dc
+184697,Computer Center of Faculty of Mathematics,Data center,,,,,,K. N. Toosi University of Technology,35.750489,51.563702,osm_dc
+185098,اداره مخابرات آذرشهر,Data center,,,,,,,37.761614,45.976505,osm_dc
+220126,Aras Talar Amir solar farm,Solar PV,40.0,"MW, basis not stated",operating,2025.0,,,38.9226,45.562,gem_gspt
+220128,Darab County solar project,Solar PV,2.4,MWac,operating,2017.0,,,28.6407,55.2051,gem_gspt
+220130,Karaj County solar project,Solar PV,5.0,MWac,operating,2017.0,,,35.9015,50.9547,gem_gspt
+220131,Khoramshahr County solar project,Solar PV,7.9,MWac,operating,2021.0,,,30.5347,48.1557,gem_gspt
+220132,Markazi solar farm,Solar PV,100.0,"MW, basis not stated",operating,2025.0,Renewable Energy and Energy Efficiency Organization,,35.0206,50.3585,gem_gspt
+259281,Aqkand wind farm,Wind,50.0,"MW, basis not stated",operating,2019.0,Iran Power Plant Projects Management Co [100%],MAPNA Renewable Energies Generation,37.2512,48.1046,gem_wind
+259282,Binalood wind farm,Wind,28.0,"MW, basis not stated",operating,2017.0,Iran Power Plant Investment Co [100%],Binalood Green Power Generation,35.9834,59.3971,gem_wind
+259283,Dorh wind farm,Wind,50.0,"MW, basis not stated",construction,,Iran Power Plant Projects Management Co [100%],MAPNA Renewable Energies Generation,32.8634,59.2177,gem_wind
+259284,Harzvil wind farm,Wind,14.0,"MW, basis not stated",operating,,Manjil Green Power Generation company [100%],Manjil Green Power Generation company,36.767,49.4376,gem_wind
+259286,Khaf wind farm,Wind,10.0,"MW, basis not stated",operating,2023.0,Fanavaran Energy Pak Co [100%],,34.58,60.1523,gem_wind
+259287,Manjil wind farm,Wind,93.0,"MW, basis not stated",operating,,Manjil Green Power Generation company [100%],Manjil Green Power Generation company,36.737,49.3944,gem_wind
+259288,Mil Nader wind farm,Wind,50.0,"MW, basis not stated",operating,2024.0,Iran Power Plant Projects Management Co [100%],MAPNA Renewable Energies Generation,31.0278,61.4948,gem_wind
+259289,Siahpoush (Mahtaab) wind farm,Wind,61.0,"MW, basis not stated",operating,2018.0,Arian MahTaab Gostar Co [100%],Arian MahTaab Gostar,36.7118,49.3352,gem_wind
+259290,Siahpoush (Manjil) wind farm,Wind,48.0,"MW, basis not stated",operating,,Manjil Green Power Generation company; Arian MahTaab Gostar Co,Manjil Green Power Generation company,36.7002,49.3503,gem_wind
+259291,Tizbaad wind farm,Wind,100.0,"MW, basis not stated",operating,2019.0,Arian MahTaab Gostar Co [100%],Arian MahTaab Gostar,34.4707,60.3146,gem_wind
+267577,Azad Pumped Storage hydroelectric plant,Hydro,510.0,"MW, basis not stated",construction,2027.0,Iran Water and Power Resources Development Co [100%],,35.3521,46.5681,gem_hydro
+267578,Chamshir hydroelectric plant,Hydro,165.0,"MW, basis not stated",operating,2019.0,Iran Water and Power Resources Development Co [100%],Iran Water and Power Resources Development,30.4145,50.6532,gem_hydro
+267579,Daryan hydroelectric plant,Hydro,210.0,"MW, basis not stated",operating,2018.0,Iran Water and Power Resources Development Co,Farab,35.1524,46.3036,gem_hydro
+267586,Khersan 3 hydroelectric plant,Hydro,400.0,"MW, basis not stated",construction,2027.0,Iran Water and Power Resources Development Co [100%],,31.3866,50.8376,gem_hydro
+267589,Lavarak hydroelectric plant,Hydro,47.0,"MW, basis not stated",operating,2009.0,Iran Water & Power Resources Development Co,,35.8097,51.7485,gem_hydro
+267590,Maroun Dam hydroelectric plant,Hydro,150.0,"MW, basis not stated",operating,2004.0,Khuzestan Water & Power Authority,,30.7145,50.3558,gem_hydro
+267592,Masjed Soleyman 2 hydroelectric plant,Hydro,1000.0,"MW, basis not stated",operating,2007.0,Iran Water and Power Resources Development Co [100%],,32.0274,49.4012,gem_hydro
+267593,Mollasadra hydroelectric plant,Hydro,100.0,"MW, basis not stated",operating,2007.0,Government of Iran,,30.6425,52.082,gem_hydro
+267594,Rais Ali Dilavari hydroelectric plant,Hydro,70.0,"MW, basis not stated",operating,2007.0,Fars Regional Water Company,,29.6242,51.0877,gem_hydro
+267595,Rudbar Lorestan hydroelectric plant,Hydro,450.0,"MW, basis not stated",operating,2016.0,Iran Water and Power Resources Development Co [100%],Iran Water and Power Resources Development,32.9039,49.6842,gem_hydro
+267596,Sardasht hydroelectric plant,Hydro,150.0,"MW, basis not stated",operating,2019.0,Iran Water and Power Resources Development Co [100%],,36.0811,45.566,gem_hydro
+267600,Shahid Abbaspuor 2 hydroelectric plant,Hydro,1000.0,"MW, basis not stated",operating,2004.0,Iran Water and Power Resources Development Co [100%],,32.0517,49.6072,gem_hydro
+267603,Zayanderud hydroelectric plant,Hydro,55.0,"MW, basis not stated",operating,1970.0,Water Regional Company of Esfahan,,32.7342,50.737,gem_hydro
+270407,Meshginshahr geothermal power plant,"Other (biomass, waste, geothermal, ...)",5.0,"MW, basis not stated",operating,2022.0,Thermal Power Plants Holding Co,,38.25652,47.74113,gem_geothermal
+275931,Tabas power station,Coal,650.0,"MW, basis not stated",construction,2029.0,Thermal Power Plants Holding Co [100%],,33.227766,56.24132,gem_coal
+278228,Abpakhsh power station,Gas,100.0,"MW, basis not stated",operating,,,Iranian Gas Engineering and Development Company (IGEDC),29.36347,51.074793,gem_gogpt
+278229,Al-Mahdi Smelter power station,Gas,366.0,"MW, basis not stated",operating,2023.0,Almahdi Aluminium Corp [100%],,27.162136,56.080616,gem_gogpt
+278231,Aras Free power station,Gas,451.0,"MW, basis not stated",construction,,Mani International Group [100%],,38.930239,45.63263,gem_gogpt
+278233,Aryan power plant,Gas,366.0,"MW, basis not stated",operating,2022.0,Energy Development North & South Co [100%],,36.683,48.5087,gem_gogpt
+278237,Bastami power station,Gas,484.0,"MW, basis not stated",operating,2013.0,Shahrood Power Generation Co [100%],,36.296694,54.787162,gem_gogpt
+278238,Behbahan power station,Gas,824.0,"MW, basis not stated",operating,2017.0,MAPNA Khuzestan Power Generation Co [100%]; Ghadir Electricity and Energy Investment Company PJSC [100%],,30.719673,50.074832,gem_gogpt
+278239,Besat power station,Gas,249.0,"MW, basis not stated",operating,1968.0,Besat Power Generation Management Co [100%],,35.642157,51.427265,gem_gogpt
+278240,Bistoon power station,Gas,640.0,"MW, basis not stated",operating,1994.0,Bistoon Power Generation Co [100%],,34.346929,47.357553,gem_gogpt
+278241,Buin Zahra power plant,Gas,500.0,"MW, basis not stated",operating,,Thermal Power Plants Holding Co [100%],,35.7654,50.0529,gem_gogpt
+278242,Butia power plant,Gas,310.0,"MW, basis not stated",operating,2022.0,Butia Iranian Steel Co [100%],Iran Power Plant Projects Management,30.602249,56.911473,gem_gogpt
+278243,Caspian (Mazandaran West) power station,Gas,460.0,"MW, basis not stated",operating,2021.0,MahTaab Caspian Power Generation Co [100%],,36.619861,51.5075,gem_gogpt
+278244,Chabahar power station,Gas,575.0,"MW, basis not stated",operating,2022.0,Saba Power and Energy Group [100%],,25.328319,60.786341,gem_gogpt
+278245,Chadormalu power station,Gas,1038.0,"MW, basis not stated",operating,2016.0,Chadormalu Mining & Industrial Co [100%],,32.399645,53.725967,gem_gogpt
+278246,Dalahoo power station,Gas,620.0,"MW, basis not stated",operating,2019.0,Farab Operations and Maintenance Co [100%],,34.127024,46.57678,gem_gogpt
+278247,Damavand Petrochemical power station,Gas,831.0,"MW, basis not stated",operating,2017.0,Damavand Petrochemical Co [100%],,27.578211,52.530223,gem_gogpt
+278249,Dehdasht Petrochemical Power Plant,Gas,84.0,"MW, basis not stated",construction,2026.0,Dehdasht Petrochemical Industries Co [100%],Dehdasht Petrochemical Industries,30.883699,50.596559,gem_gogpt
+278250,Dokouheh power station,Gas,307.0,"MW, basis not stated",operating,2023.0,Thermal Power Plants Holding Co [100%],,32.521829,48.220956,gem_gogpt
+278252,Fajr Petrochimi 2 power station,Gas,648.0,"MW, basis not stated",operating,2010.0,Persain Gulf Fajr Energy Co [100%],,30.483039,49.084712,gem_gogpt
+278256,Ghadir Lamerd power station,Gas,630.0,"MW, basis not stated",construction,,Ghadir Electricity and Energy Investment Company PJSC [100%],,27.388715,53.25221,gem_gogpt
+278258,Golgohar Sirjan power station,Gas,1038.0,"MW, basis not stated",operating,2019.0,Gohar Energy Sirjan Company PJSC [100%],,29.151985,55.367123,gem_gogpt
+278260,Heris power station,Gas,490.0,"MW, basis not stated",operating,2019.0,Heris Power Plant Co [100%],,38.225228,46.96294,gem_gogpt
+278261,Hormoz power station,Gas,160.0,"MW, basis not stated",operating,2018.0,Ghadir Oxin Electricity Development Co [100%],,27.122019,56.092492,gem_gogpt
+278262,ILam Hirbodan power plant,Gas,75.0,"MW, basis not stated",operating,2008.0,National Iranian Gas Co [100%],,33.703237,46.226019,gem_gogpt
+278263,ILam Petrochemical power plant,Gas,120.0,"MW, basis not stated",operating,,Ilam Petrochemical Co [100%],,33.634811,46.404357,gem_gogpt
+278265,Isfahan power station,Gas,835.0,"MW, basis not stated",operating,1969.0,Isfahan Power Generation Management Co [100%],,32.625907,51.571552,gem_gogpt
+278266,Isin power plant,Gas,648.0,"MW, basis not stated",operating,2014.0,Hormozgan Regional Electric Co [100%],,27.302266,56.303453,gem_gogpt
+278268,Kashan power station,Gas,484.0,"MW, basis not stated",operating,2019.0,Thermal Power Plants Holding Co [100%],,33.86608,51.694677,gem_gogpt
+278271,Khoramabad power station,Gas,667.0,"MW, basis not stated",operating,2020.0,Khoramabad Power Generation Co [100%],,33.373823,48.401078,gem_gogpt
+278274,Kish Gas Field power plant,Gas,180.0,"MW, basis not stated",operating,,National Iranian Oil Co [100%],,26.531518,53.988247,gem_gogpt
+278275,Kish power plant,Oil,100.2,"MW, basis not stated",operating,2016.0,Arian MahTaab Gostar Co [100%],,26.499199,54.00393,gem_gogpt
+278276,Mahshahr power station,Gas,648.0,"MW, basis not stated",operating,2016.0,Khuzestan Regional Electricity Co [100%],,30.625793,49.133604,gem_gogpt
+278277,Makran Power and Steam power plant,Gas,183.0,"MW, basis not stated",operating,2025.0,Mokran Abniroo Co [100%],,25.296521,60.641755,gem_gogpt
+278278,Maku Combined-Cycle Power Plant,Gas,120.0,"MW, basis not stated",operating,2018.0,Maku Free Trade and Industrial Zone Authority [100%],,39.291428,44.466357,gem_gogpt
+278280,Mobarakeh Steel power station,Gas,932.0,"MW, basis not stated",operating,1991.0,Mobarakeh Steel Co [100%],,32.244167,51.426389,gem_gogpt
+278284,PGSEZ power station,Gas,1500.0,"MW, basis not stated",construction,2026.0,Persian Gulf Mineral and Metal Industries Special Economic Zone Co [100%],,27.096478,56.041687,gem_gogpt
+278285,Parand power station,Gas,1668.0,"MW, basis not stated",operating,2017.0,MAPNA Parand Power Generation Co [100%],,35.462011,51.012413,gem_gogpt
+278287,Persian Gulf power plant,Gas,990.0,"MW, basis not stated",operating,2005.0,Persian Gulf Power Generation Co [100%],,27.421792,56.501754,gem_gogpt
+278288,Qeshm (Ghadir) power station,Gas,500.0,"MW, basis not stated",operating,2025.0,Qeshm Gostar Power Generation Co [100%],,26.901076,55.911071,gem_gogpt
+278291,Ramin power station,Gas,1850.0,"MW, basis not stated",operating,1979.0,Ahvaz Power Generation Management Co [100%],,31.502387,48.883421,gem_gogpt
+278294,Sabzevar power station,Gas,183.0,"MW, basis not stated",operating,2024.0,Ibn Yamin Power Generation Co [100%],,36.215182,57.667823,gem_gogpt
+278295,Sahand power station,Gas,1101.0,"MW, basis not stated",operating,2004.0,Thermal Power Plants Holding Co [100%],,37.424404,46.012774,gem_gogpt
+278296,Samangan power station,Gas,492.0,"MW, basis not stated",operating,2017.0,Kermanian Power Group [100%],,29.547048,55.766466,gem_gogpt
+278300,Shahid Kaveh power station,Gas,636.0,"MW, basis not stated",operating,2009.0,Khorasan Regional Electric Co [100%],,33.753313,59.147037,gem_gogpt
+278301,Shahid Mofateh power station,Gas,1000.0,"MW, basis not stated",operating,1994.0,Shahid Mofatteh Power Generation Co [100%],,35.128401,48.852517,gem_gogpt
+278302,Shahid Montazeri power station,Gas,1600.0,"MW, basis not stated",operating,1984.0,Shahid Mohammad Montazeri Power Generation Management Co [100%],,32.797008,51.495249,gem_gogpt
+278306,Shazand power station,Gas,1300.0,"MW, basis not stated",operating,2001.0,Shazand Power Generation Co [100%],,33.998142,49.499215,gem_gogpt
+278311,Shohadaye Marvdash Petrochemical power plant,Gas,81.0,"MW, basis not stated",operating,2015.0,Shiraz Petrochemical Co [100%],,29.883361,52.744562,gem_gogpt
+278314,South Pars Central power station,Gas,1262.0,"MW, basis not stated",operating,2008.0,Pars Oil and Gas Co [100%],,27.486297,52.658899,gem_gogpt
+278315,Taban power station,Gas,484.0,"MW, basis not stated",operating,2017.0,Jam Energy Development Co [100%],,31.951231,54.092926,gem_gogpt
+278317,Tonbak LNG power station,Gas,810.0,"MW, basis not stated",operating,2010.0,Iran Natural Gas Liquefaction Co [100%],,27.760306,52.14044,gem_gogpt
+278318,Torbat-Haidarieh Combined-Cycle power station,Gas,366.0,"MW, basis not stated",operating,2023.0,Rashed Torbat-e-Heydarieh Electrical Co [100%],,35.370016,59.304785,gem_gogpt
+278321,Veys power station,Gas,307.0,"MW, basis not stated",construction,2026.0,Thermal Power Plants Holding Co [100%],,31.503881,48.89741,gem_gogpt
+278322,West Karun power station,Gas,520.0,"MW, basis not stated",operating,2019.0,West Karun Mapna Power Generation Co [100%],,31.165563,48.015203,gem_gogpt
+278323,Yazd ISCC power station,Gas,474.0,"MW, basis not stated",operating,2013.0,Iran Power Development Co [100%],,31.833644,54.343819,gem_gogpt
+278326,Zahedan II Power Plant,Gas,530.0,"MW, basis not stated",construction,,Ofogh Mehr Tous Co [100%],,29.422705,60.809964,gem_gogpt
+278327,Zarand Tpph power station,Gas,484.0,"MW, basis not stated",operating,2023.0,Thermal Power Plants Holding Co [100%],,30.664929,56.621365,gem_gogpt
+278330,Zimover Sari Combined Cycle Power Plant,Gas,150.0,"MW, basis not stated",construction,2027.0,Neyriz Ghadir Steel Co [100%],,29.168352,54.621345,gem_gogpt
+281458,Abdan Refinery No.3 power plant,Gas,210.0,"MW, basis not stated",operating,,National Iranian Oil Co [100%],,30.358124,48.282745,gem_gogpt
+281459,Abfa Mobile power plant,Gas,10.0,"MW, basis not stated",operating,2019.0,National Water And Wastewater Engineering Company Of Iran [100%],,32.654954,51.66162,gem_gogpt
+281460,Alyaf Gostar power plant,Gas,14.4,"MW, basis not stated",operating,2017.0,Yazd Regional Electricity JSC [100%],,31.898536,54.354448,gem_gogpt
+281461,Amir Abad 1 power plant,Gas,8.0,"MW, basis not stated",operating,2010.0,Special Economic Zone Of Amirabad Port [100%],,36.8484,53.342587,gem_gogpt
+281462,Amir Abad 2 power plant,Gas,50.0,"MW, basis not stated",operating,2010.0,Special Economic Zone Of Amirabad Port [100%],,36.8484,53.342587,gem_gogpt
+281463,Amol Small-Scale power plant,Gas,7.0,"MW, basis not stated",operating,2020.0,Thermal Power Plants Holding Co [100%],,36.470682,52.347366,gem_gogpt
+281464,Andimeshk II power plant,Gas,25.0,"MW, basis not stated",operating,2020.0,Iran Power Plant Projects Management Co [100%],,32.468115,48.348416,gem_gogpt
+281465,Ardebil Diesel Power Plant,Oil,40.0,"MW, basis not stated",operating,,East Azerbaijan Power Generation Management Co [100%],,38.254517,48.255598,gem_gogpt
+281466,Babol Small-Scale power plant,Gas,29.0,"MW, basis not stated",operating,2020.0,Thermal Power Plants Holding Co [100%],,36.538703,52.677174,gem_gogpt
+281467,Babolsar Power Plant,Gas,29.0,"MW, basis not stated",operating,2020.0,Thermal Power Plants Holding Co [100%],,36.700895,52.650682,gem_gogpt
+281468,Bandar Abbas Gas power plant,Gas,50.0,"MW, basis not stated",operating,2002.0,Hormozgan Regional Electric Co [100%],,27.144769,56.111904,gem_gogpt
+281469,Bandar Abbas Refinery power plant,Gas,42.0,"MW, basis not stated",operating,2005.0,Bandar Abbas Oil Refining Co [100%],,27.166877,56.067107,gem_gogpt
+281470,Behshahr Mobile power plant,Gas,25.0,"MW, basis not stated",operating,2017.0,Thermal Power Plants Holding Co [100%],,36.698736,53.542232,gem_gogpt
+281471,Beshel Industrial Park power plant,Gas,25.1,"MW, basis not stated",operating,2014.0,Ministry of Energy (Iran) [100%],,36.360274,52.873521,gem_gogpt
+281472,Bidboland Power Plant,Gas,84.4,"MW, basis not stated",construction,2026.0,Bidboland Persian Gulf Gas Refining Co [100%],,30.730559,50.102766,gem_gogpt
+281473,Boushehr power plant,Gas,50.0,"MW, basis not stated",operating,,South Fars Power Generation Management Co [100%],,28.914738,50.826925,gem_gogpt
+281474,Chamestan Small-Scale power plant,Gas,28.9,"MW, basis not stated",operating,2020.0,Thermal Power Plants Holding Co [100%],,36.479538,52.116894,gem_gogpt
+281475,Dezful Small-Scale power plant,Gas,25.0,"MW, basis not stated",operating,2022.0,,Khuzestan Regional Electricity,32.387139,48.399104,gem_gogpt
+281476,Doroud Medium-Scale power plant,Gas,41.6,"MW, basis not stated",construction,,Thermal Power Plants Holding Co [100%],,33.498629,49.05363,gem_gogpt
+281477,Eslamabad-e-Gharb Power Plant,Gas,100.0,"MW, basis not stated",operating,2016.0,Thermal Power Plants Holding Co [100%],,34.109452,46.523108,gem_gogpt
+281478,Fajr-e-Jam Refining power plant,Gas,84.0,"MW, basis not stated",operating,,National Iranian Gas Co [100%],,28.762137,51.515396,gem_gogpt
+281479,Fazelabad power plant,Gas,27.9,"MW, basis not stated",operating,,Taban Energy Pasargad Industries Development Co [100%],,37.059407,55.205473,gem_gogpt
+281480,Foolad Mobarake Power Plant,Gas,29.4,"MW, basis not stated",construction,,Mobarakeh Steel Co [100%],,32.279136,51.478512,gem_gogpt
+281481,Gachsaran power station,Gas,34.3,"MW, basis not stated",operating,2018.0,,,30.36887,50.79443,gem_gogpt
+281483,Hadis Mehr Pars power plant,Gas,24.9,"MW, basis not stated",operating,,Hadis Mehr Co [100%],,29.592265,52.584959,gem_gogpt
+281484,Kahnouj power plant,Gas,75.0,"MW, basis not stated",operating,2007.0,"Iranian Electricity Production, Transmission and Distribution Management JSC [100%]",,27.966171,57.676853,gem_gogpt
+281485,Kangan power plant,Gas,164.0,"MW, basis not stated",operating,1995.0,Thermal Power Plants Holding Co [100%],,27.832657,52.364402,gem_gogpt
+281486,Kharg NGL power plant,Gas,125.0,"MW, basis not stated",construction,,National Iranian Oil Co [100%],,29.23318,50.319891,gem_gogpt
+281488,Khatam Medium-Scale power plant,Gas,41.6,"MW, basis not stated",construction,,Thermal Power Plants Holding Co [100%],,30.428129,54.177951,gem_gogpt
+281489,Khatoon Abad Medium-Scale power plant,Oil,42.0,"MW, basis not stated",operating,2026.0,National Iranian Copper Industries Co [100%],National Iranian Copper Industries,29.952913,55.863576,gem_gogpt
+281491,MAPNA Mobile power plant 1,Oil,25.0,"MW, basis not stated",operating,2017.0,Thermal Power Plants Holding Co [100%],,27.369316,62.340063,gem_gogpt
+281492,Mahmoodabad Small-Scale Power Plant,"Other (biomass, waste, geothermal, ...)",12.0,"MW, basis not stated",operating,2020.0,Ministry of Energy (Iran) [100%],Mazandaran Regional Electric,36.630823,52.266654,gem_gogpt
+281493,Morvarid Power plant,Gas,41.6,"MW, basis not stated",construction,,Thermal Power Plants Holding Co [100%],,26.528275,53.977116,gem_gogpt
+281494,Noshahr power plant,Gas,47.4,"MW, basis not stated",operating,2008.0,Thermal Power Plants Holding Co [100%],,36.649284,51.491284,gem_gogpt
+281495,Nur Small-Scale power plant,Gas,25.0,"MW, basis not stated",operating,,Thermal Power Plants Holding Co [100%],,36.257687,51.893992,gem_gogpt
+281496,Parand Mobile power plant,Gas,25.0,"MW, basis not stated",operating,,Thermal Power Plants Holding Co [100%],,35.463743,51.013181,gem_gogpt
+281497,Parsian Gas power plant,Gas,120.0,"MW, basis not stated",operating,,Iranian Gas Engineering & Development Co [100%],,29.128688,53.143471,gem_gogpt
+281498,Qeshm Water and power plant,Gas,85.0,"MW, basis not stated",operating,2013.0,Mapna Qeshm Water and Power Generation Co [100%],,26.909253,55.943772,gem_gogpt
+281499,Rey Medium-Scale power plant,Gas,84.0,"MW, basis not stated",operating,2025.0,Thermal Power Plants Holding Co [100%],,35.532785,51.416702,gem_gogpt
+281500,Sarakhs 2 power plant,Gas,75.0,"MW, basis not stated",operating,2013.0,Sarakhs Special Economic Zone [50%]; Shams Sarakhs Power Generation Co [50%],,36.444014,61.034218,gem_gogpt
+281501,Sarcheshmeh Copper Complex power plant,Gas,150.0,"MW, basis not stated",operating,,National Iranian Copper Industries Co [100%],,29.981443,55.857606,gem_gogpt
+281502,Sari Small-Scale power plant,Gas,29.0,"MW, basis not stated",operating,,Thermal Power Plants Holding Co [100%],,36.565952,53.058136,gem_gogpt
+281503,Shush Medium-Scale power plant,Gas,41.6,"MW, basis not stated",construction,,Thermal Power Plants Holding Co [100%],,32.19584,48.255429,gem_gogpt
+281504,Sirjan power plant,Gas,26.0,"MW, basis not stated",operating,2016.0,Niroo Gostar Sirjan Co [100%],,29.513893,55.631497,gem_gogpt
+281505,Sirri Island Gas power plant,Gas,26.0,"MW, basis not stated",operating,,Iranian Offshore Oil Co [100%],,25.908927,54.533188,gem_gogpt
+281507,South Pars Field power plant,Gas,180.0,"MW, basis not stated",operating,2010.0,Pars Oil and Gas Co [100%],,27.528084,52.576763,gem_gogpt
+281509,Tarasht-Niroo Parse Power Plant,Gas,8.3,"MW, basis not stated",operating,,Niroo Parse Co [100%],Niroo Parse,35.705038,51.349557,gem_gogpt
+281510,Tonekabon power plant,Gas,25.0,"MW, basis not stated",operating,2016.0,Niroo Parse Co [100%],,36.815164,50.869284,gem_gogpt
+281511,Zahedan Medium-Scale power plant,Gas,126.0,"MW, basis not stated",operating,2022.0,Thermal Power Plants Holding Co [100%],,29.456572,60.884453,gem_gogpt
+281512,Zahedan1 power station,Gas,226.3,"MW, basis not stated",operating,1986.0,Thermal Power Plants Holding Co [100%],,29.457259,60.76013,gem_gogpt
+281513,Zarand 1 power plant,Gas,60.0,"MW, basis not stated",operating,1973.0,Thermal Power Plants Holding Co [100%],,30.806113,56.593905,gem_gogpt

@@ -1,0 +1,33 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+77691,SFVE TEP KAL,Solar PV,1.226,"MW, basis not stated",,,,TEP-Solar d.o.o.,45.667525,14.151149,osm
+77701,Sončna elektrarna Prapretno,Solar PV,3.0,"MW, basis not stated",,2022.0,,Holdingu Slovenske elektrarne (HSE),46.134541,15.067984,osm
+77705,Sončna elektrarna Blate,Solar PV,1.5,"MW, basis not stated",,2022.0,,Rudis,46.146709,15.10349,osm
+77727,Zlatoličje-Formin solar farm,Solar PV,2.5,"MW, basis not stated",operating,2022.0,Dravske Elektrarne Maribor (DEM),DEM d.o.o.,46.447716,15.800919,"gem_gspt, osm"
+142452,Brestanica (TEB) power station,Gas,337.0,"MW, basis not stated",operating,2000.0,Termoelektrarna Brestanica doo [100%],,45.9975,15.4796,"gem_gogpt, gppd"
+142453,Te-Tol power station,Coal,124.0,"MW, basis not stated",operating,1966.0,Janvo Podjetje Energetika Ljubljana doo [100%],,46.05796,14.54513,"gem_coal, gppd"
+142454,Formin hydroelectric plant,Hydro,116.0,"MW, basis not stated",operating,1978.0,Dravske Elektrarne Maribor (DEM) [100%],,46.4026,16.0338,"gem_hydro, gppd"
+142455,Zlatoličje hydroelectric plant,Hydro,116.0,"MW, basis not stated",operating,1968.0,Dravske Elektrarne Maribor (DEM) [100%],,46.4479,15.7868,"gem_hydro, gppd"
+142456,Krško nuclear power plant,Nuclear,727.0,"MW, basis not stated",operating,1983.0,GEN energija doo [50%]; Hrvatska elektroprivreda dd [50%],Nuklearna Elektrarna Krško,45.9389,15.51601,"gem_nuclear, gppd"
+142457,Sostanj power station,Coal,600.0,"MW, basis not stated",operating,2015.0,Termoelektrarna Šoštanj doo [100%],,46.3723,15.0534,"gem_coal, gppd"
+142458,TET,Coal,110.0,"MW, basis not stated",,,,,46.1258,15.0611,gppd
+142459,Avče hydroelectric plant,Hydro,180.0,"MW, basis not stated",operating,2009.0,Soške Elektrarne Nova Gorica [100%],,46.1027,13.6707,"gem_hydro, gppd"
+181771,Arctur,Data center,,,,,,,45.956777,13.663706,osm_dc
+185266,Gradbišče ARNES,Data center,,,,,,ARNES,46.565488,15.606832,osm_dc
+238141,Kanalski Vrh solar farm,Solar PV,2.9,"MW, basis not stated",operating,2025.0,Soške Elektrarne Nova Gorica,,46.0822,13.6679,gem_gspt
+238142,Slovenia solar project IX,Solar PV,1.2,MWac,operating,2017.0,,,45.9536,13.6636,gem_gspt
+238143,Slovenia solar project XII,Solar PV,2.3,MWac,operating,2025.0,,,46.1368,14.4111,gem_gspt
+268867,Arto-Blanca hydroelectric plant,Hydro,39.0,"MW, basis not stated",operating,2009.0,GEN energija doo [51%]; Holding Slovenske elektrarne doo [49%],Hidroelektrarne na Spodnji Savi,45.9895,15.3813,gem_hydro
+268869,Boštanj hydroelectric plant,Hydro,33.0,"MW, basis not stated",operating,2006.0,GEN energija doo [51%]; Holding Slovenske elektrarne doo [49%],Hidroelektrarne na Spodnji Savi,46.0171,15.2812,gem_hydro
+268870,Brežice hydroelectric plant,Hydro,45.0,"MW, basis not stated",operating,2014.0,GEN energija doo [51%]; Holding Slovenske elektrarne doo [49%],Hidroelektrarne na Spodnji Savi,45.8991,15.5882,gem_hydro
+268871,Doblar hydroelectric plant,Hydro,70.0,"MW, basis not stated",operating,1939.0,Holding Slovenske elektrarne doo [100%],Soške Elektrarne Nova Gorica,46.1141,13.6886,gem_hydro
+268872,Fala hydroelectric plant,Hydro,58.0,"MW, basis not stated",operating,1918.0,Dravske Elektrarne Maribor (DEM),,46.5587,15.4563,gem_hydro
+268874,Krško hydroelectric plant,Hydro,39.0,"MW, basis not stated",operating,2013.0,GEN energija doo [51%]; Holding Slovenske elektrarne doo [49%],Hidroelektrarne na Spodnji Savi,45.9748,15.4815,gem_hydro
+268875,Mariborski Otok hydroelectric plant,Hydro,60.0,"MW, basis not stated",operating,1948.0,Dravske Elektrarne Maribor (DEM),,46.5691,15.6043,gem_hydro
+268876,Mavčiče hydroelectric plant,Hydro,38.0,"MW, basis not stated",operating,1987.0,GEN energija doo [100%],Savske elektrarne Ljubljana,46.1838,14.408,gem_hydro
+268877,Ozbalt hydroelectric plant,Hydro,73.0,"MW, basis not stated",operating,1960.0,Dravske Elektrarne Maribor (DEM),,46.5769,15.4055,gem_hydro
+268878,Solkan hydroelectric plant,Hydro,32.0,"MW, basis not stated",operating,1984.0,Holding Slovenske elektrarne doo [100%],Soške Elektrarne Nova Gorica,45.9843,13.6549,gem_hydro
+268879,Vrhovo hydroelectric plant,Hydro,43.0,"MW, basis not stated",operating,1993.0,GEN energija doo [100%],Savske elektrarne Ljubljana,46.0442,15.2237,gem_hydro
+268880,Vuhred hydroelectric plant,Hydro,72.0,"MW, basis not stated",operating,1956.0,Dravske Elektrarne Maribor (DEM) [100%],,46.5876,15.2756,gem_hydro
+268881,Vuzenica hydroelectric plant,Hydro,56.0,"MW, basis not stated",operating,1953.0,Dravske Elektrarne Maribor (DEM),,46.5932,15.1524,gem_hydro
+279629,Sostanj power station,Gas,84.0,"MW, basis not stated",operating,2008.0,Termoelektrarna Šoštanj doo [100%],,46.3723,15.0534,gem_gogpt
+279630,Te-Tol power station,Gas,114.0,"MW, basis not stated",operating,2024.0,Janvo Podjetje Energetika Ljubljana doo [100%],,46.05796,14.54513,gem_gogpt

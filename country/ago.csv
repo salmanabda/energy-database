@@ -1,0 +1,44 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+21810,Central Fotovoltaica de Caraculo,Solar PV,25.0,"MW, basis not stated",,,,Solenova,-15.023905,12.623745,osm
+21811,Baía Farta solar farm,Solar PV,96.0,MWdc,operating,2022.0,Angolan Ministry of Energy and Water,PRODEL,-12.661469,13.184671,"gem_gspt, osm"
+21945,Xangongo Hybrid Power Plant,Solar PV,5.0,"MW, basis not stated",,,,,-16.765305,14.983637,osm
+21947,Centra Solar Fotovoltaica da Estação Elevatória do Canal do Cafu,Solar PV,1.5,"MW, basis not stated",,,,,-16.491977,15.178744,osm
+21948,Central Fotovoltaica da Marlin – Chibia,Solar PV,5.94,"MW, basis not stated",,,,Marlin Granite,-15.282042,13.662292,osm
+21951,Central Solar Fotovoltaíca do Bíopio,Solar PV,144.9,"MW, basis not stated",,,,Empresa Pública de Produção de Electricidade,-12.39942,13.761344,osm
+21952,Central Híbrida do Longonjo,Solar PV,2.0,"MW, basis not stated",,,,,-12.916611,15.266882,osm
+21953,Londuimbali Hybrid Power Station,Solar PV,5.0,"MW, basis not stated",,,,Empresa Pública de Produção de Electricidade,-12.238214,15.32283,osm
+21955,Parque Solar Fotovoltaico do Cuito,Solar PV,14.65,"MW, basis not stated",,,,,-12.41997,16.857335,osm
+21956,Luena solar farm,Solar PV,25.3,MWdc,operating,2024.0,Sun Africa LLC [100%],,-11.75617,19.949222,"gem_gspt, osm"
+22342,Central Híbrida de Sanza Pombo,Solar PV,2.0,"MW, basis not stated",,,,,-7.311934,16.010366,osm
+22343,Saurimo Solar,Solar PV,27.0,MWdc,operating,2024.0,Sun Africa LLC [100%],,-9.673479,20.448274,"gem_gspt, osm"
+22345,Lucapa Hybrid solar farm,Solar PV,7.2,MWdc,operating,2024.0,Sun Africa LLC [100%],,-8.483152,20.686817,"gem_gspt, osm"
+128231,Biopio,Oil,22.8,"MW, basis not stated",,,,,-12.4706,13.7319,gppd
+128232,Biopio (hydro),Hydro,14.6,"MW, basis not stated",,,,,-12.4706,13.7319,gppd
+128233,Cambambe I hydroelectric plant,Hydro,180.0,"MW, basis not stated",operating,1962.0,PRODEL [100%],,-9.7503,14.4819,"gem_hydro, gppd"
+128234,Capanda hydroelectric plant,Hydro,520.0,"MW, basis not stated",operating,2004.0,PRODEL [100%],,-9.7933,15.4635,"gem_hydro, gppd"
+128235,Cazenga,Gas,132.0,"MW, basis not stated",,,,,-8.8383,13.2344,gppd
+128236,Huambo,Oil,16.26,"MW, basis not stated",,,,,-12.76,15.75,gppd
+128237,Lobito,Gas,20.0,"MW, basis not stated",,,,,-12.37,13.57,gppd
+128238,Central Caminho de Ferro de Luanda (CFL) power station,Oil,125.0,"MW, basis not stated",operating,,,Public Electricity Production,-8.82779,13.27575,"gem_gogpt, gppd"
+128240,Malongo,Oil,10.0,"MW, basis not stated",,,,,-5.55,12.2,gppd
+128241,Matala hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,1954.0,Public Electricity Production Co,,-14.7333,15.0333,"gem_hydro, gppd"
+128242,Namibe,Gas,11.68,"MW, basis not stated",,,,,-15.1961,12.1522,gppd
+128243,Rio Luachimo,Hydro,16.0,"MW, basis not stated",,,,,-7.3,20.85,gppd
+128244,Xitoto,Oil,11.34,"MW, basis not stated",,,,,-15.3333,15.0,gppd
+183747,,Data center,,,,,,,-14.813566,13.441489,osm_dc
+186907,Bailundo Hybrid solar farm,Solar PV,8.0,MWdc,operating,2025.0,Sun Africa LLC [100%],,-12.779,15.749,gem_gspt
+186909,Benguela solar farm,Solar PV,97.0,MWdc,operating,2022.0,Sun Africa LLC [100%],,-12.9267,14.759,gem_gspt
+186910,Biópio solar farm,Solar PV,189.0,MWdc,operating,2022.0,Sun Africa LLC [100%],,-12.4667,15.7442,gem_gspt
+186911,Cazombo solar farm,Solar PV,25.4,"MW, basis not stated",operating,2025.0,MCA Group,,-11.9031,22.8873,gem_gspt
+186912,Lubango Solar,Solar PV,35.0,MWdc,operating,2025.0,Etablissements Maurel & Prom SA [19%]; Sonangol EP [30%]; TotalEnergies SE [51%],Total Eren; Greentech,-12.6575,15.026,gem_gspt
+186916,Solenova Namibe solar farm,Solar PV,25.0,MWdc,operating,2023.0,Solenova,,-15.026,12.6575,gem_gspt
+248184,Morro do Ouro wind farm,Wind,50.0,"MW, basis not stated",operating,2014.0,,,-15.2198,12.7258,gem_wind
+265025,Caculo Cabaça hydroelectric plant,Hydro,2172.0,"MW, basis not stated",construction,2027.0,China Gezhouba Group Co Ltd [100%],,-9.7296,14.8163,gem_hydro
+265027,Cambambe II hydroelectric plant,Hydro,700.0,"MW, basis not stated",operating,2017.0,PRODEL [100%],,-9.7383,14.4854,gem_hydro
+265029,Gove Dam hydroelectric plant,Hydro,60.0,"MW, basis not stated",operating,2012.0,Elecnor SA,,-13.452,15.8709,gem_hydro
+265030,Laúca hydroelectric plant,Hydro,2070.0,"MW, basis not stated",operating,2017.0,Gabinete de Aproveitamento do Médio Kwanza (GAMEK),PRODEL,-9.7449,15.1251,gem_hydro
+265031,Lomaúm hydroelectric plant,Hydro,50.0,"MW, basis not stated",operating,2015.0,Empresa Nacional de Electricidade,,-12.7254,14.3857,gem_hydro
+265032,Luachimo hydroelectric plant,Hydro,34.0,"MW, basis not stated",operating,1957.0,,,-7.3618,20.8492,gem_hydro
+270877,Biocom power station,"Other (biomass, waste, geothermal, ...)",100.0,"MW, basis not stated",operating,2014.0,Companhia de Bioenergia de Angola Lda [100%],,-9.5806,15.7225,gem_bioenergy
+276648,Central de Quileva power plant,Oil,84.0,"MW, basis not stated",operating,2018.0,Public Electricity Production Co [100%],,-12.38199,13.5921,gem_gogpt
+276649,Soyo power station,Gas,720.0,"MW, basis not stated",operating,2017.0,Sonagás [100%],,-6.181824,12.325453,gem_gogpt

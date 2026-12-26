@@ -1,0 +1,316 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+8757,Aalborg,Solar PV,16.6,"MW, basis not stated",,,,,57.2544,9.9886,gppd
+8758,Bornholm solar project II,Solar PV,7.0,"MW, basis not stated",operating,2018.0,,,55.045322,15.07033,"gem_gspt, gppd, osm"
+8760,Falster,Solar PV,10.0,"MW, basis not stated",,,,,54.825,11.975,gppd
+8761,Hjørring solar project,Solar PV,5.0,"MW, basis not stated",operating,2018.0,,,57.55777,9.947109,"gem_gspt, gppd, osm"
+8763,Lolland solar project II,Solar PV,7.0,"MW, basis not stated",operating,2018.0,,European Energy A/S,54.720066,11.288818,"gem_gspt, gppd, osm"
+8764,Lerchenborg solar farm,Solar PV,61.0,MWdc,operating,2015.0,WIRCON GmbH [100%],SMA Solar Technology,55.647741,11.075162,"gem_gspt, gppd, osm"
+8765,Læsø,Solar PV,10.0,"MW, basis not stated",,,,,57.295,11.015,gppd
+8766,Nees solar farm,Solar PV,45.0,MWac,operating,2017.0,NRGi; Better Energy,Better Energy,56.386127,8.218623,"gem_gspt, gppd, osm"
+8767,Sønderborg solar project I,Solar PV,2.0,"MW, basis not stated",operating,2013.0,Danfoss Group,,55.0345,9.8195,"gem_gspt, gppd"
+8768,Vandel solar farm,Solar PV,274.5,"MW, basis not stated",operating,2017.0,European Energy A/S [40%]; Allianz Global Investors [60%]; BeGreen AS [40%]; Infranode [60%],Energi Innovation; BeGreen,55.6969,9.1957,"gem_gspt, gppd"
+76979,Aabenraa solar project III,Solar PV,19.0,"MW, basis not stated",operating,2015.0,,,54.945791,9.268539,"gem_gspt, osm"
+76980,Aabenraa solar project I,Solar PV,14.0,"MW, basis not stated",operating,2022.0,,,54.946561,9.276852,"gem_gspt, osm"
+77062,Vollerup solar farm,Solar PV,25.0,MWdc,operating,2018.0,Better Energy [100%],Better Energy,54.92817,9.862246,"gem_gspt, osm"
+77064,Lysabild Solpark,Solar PV,33.0,"MW, basis not stated",,,,Nordic Solar,54.913463,9.996659,osm
+77068,Ringkøbing-Skjern solar project III,Solar PV,15.0,"MW, basis not stated",operating,2015.0,,,56.091144,8.37135,"gem_gspt, osm"
+77069,Ringkøbing-Skjern solar project VI,Solar PV,15.0,"MW, basis not stated",operating,2015.0,,Nørhede - Hjortmose Solenergi I/S,56.096875,8.356282,"gem_gspt, osm"
+77071,Lemvig solar project I,Solar PV,14.0,"MW, basis not stated",operating,2020.0,,,56.365819,8.314004,"gem_gspt, osm"
+77072,Urup Solcellepark,Solar PV,50.2,"MW, basis not stated",,2024.0,,Lynggaard ApS,55.803922,8.790044,osm
+77073,Holsted solar farm,Solar PV,175.0,"MW, basis not stated",operating,2024.0,European Energy A/S,,55.529072,8.882681,"gem_gspt, osm"
+77077,Billund solar project,Solar PV,4.0,"MW, basis not stated",operating,2024.0,,,55.716516,9.137515,"gem_gspt, osm"
+77079,Solpark Stevning,Solar PV,27.0,"MW, basis not stated",,2022.0,,Better Energy Stevning P/S,55.011516,9.824245,osm
+77080,Assens solar project II,Solar PV,4.0,"MW, basis not stated",operating,2021.0,,Assens Fjernvarme,55.256763,9.915182,"gem_gspt, osm"
+77081,Ebberup Solcellepark,Solar PV,44.1,"MW, basis not stated",,,,Better Energy A/S,55.257624,9.989909,osm
+77082,Kolding solar project I,Solar PV,14.0,"MW, basis not stated",operating,2022.0,,,55.426595,9.30739,"gem_gspt, osm"
+77087,Middelfart solar project,Solar PV,16.0,"MW, basis not stated",operating,2022.0,,Better Energy A/S,55.482783,9.856402,"gem_gspt, osm"
+77091,Ringkøbing-Skjern solar project I,Solar PV,9.0,"MW, basis not stated",operating,2022.0,,,55.96391,8.559263,"gem_gspt, osm"
+77093,Herning solar project II,Solar PV,17.0,"MW, basis not stated",operating,2022.0,,,56.205172,8.734916,"gem_gspt, osm"
+77094,Romvigvej Solcellepark,Solar PV,36.7,"MW, basis not stated",,2025.0,,,56.210468,8.787934,osm
+77095,St. Soels solar farm,Solar PV,19.0,MWdc,operating,2022.0,Eurowind Energy A/S,,56.269231,8.748736,"gem_gspt, osm"
+77096,Greenlab Skive solar farm,Solar PV,26.0,"MW, basis not stated",operating,2023.0,Eurowind Energy A/S [100%],Eurowind Energy,56.636365,8.981476,"gem_gspt, osm"
+77102,Rejstrup solar farm,Solar PV,28.0,MWdc,operating,2020.0,Better Energy [100%],Better Energy,56.520254,9.849805,"gem_gspt, osm"
+77235,Lolland solar project III,Solar PV,3.0,"MW, basis not stated",operating,2013.0,,,54.708496,11.304169,"gem_gspt, osm"
+77236,Lolland solar project I,Solar PV,5.0,"MW, basis not stated",operating,2015.0,,Sydsol ApS,54.89584,11.120582,"gem_gspt, osm"
+77450,Svendborg solar project II,Solar PV,2.0,"MW, basis not stated",operating,2023.0,,Rødkilde Gods,55.069121,10.40016,"gem_gspt, osm"
+77451,Svendborg solar project I,Solar PV,7.0,"MW, basis not stated",operating,2021.0,,Solar Park Rødkilde 1 P/S,55.081326,10.406889,"gem_gspt, osm"
+77453,Odense solar project III,Solar PV,4.0,"MW, basis not stated",operating,2020.0,,,55.357597,10.434762,"gem_gspt, osm"
+77456,Nordfyns solar project,Solar PV,3.0,"MW, basis not stated",operating,2022.0,,,55.498352,10.337416,"gem_gspt, osm"
+77458,Slagelse solar farm,Solar PV,26.0,MWdc,operating,2020.0,Better Energy [100%],Better Energy,55.428751,11.445878,"gem_gspt, osm"
+77464,Randers solar project,Solar PV,18.0,"MW, basis not stated",operating,2020.0,,Google og Better Energy,56.486743,10.114346,"gem_gspt, osm"
+77465,Karevej Solcellepark,Solar PV,24.6,"MW, basis not stated",,2020.0,,,56.526947,10.287397,osm
+77468,Naestved solar farm,Solar PV,51.0,MWdc,operating,2020.0,Better Energy [100%],Better Energy,55.16292,11.902314,"gem_gspt, osm"
+77469,Faxe solar project I,Solar PV,10.0,"MW, basis not stated",operating,2022.0,,Royal Unibrew,55.260824,12.102706,"gem_gspt, osm"
+77470,Solpark Freerslev,Solar PV,80.0,"MW, basis not stated",,,,,55.333103,12.013913,osm
+77471,Faxe solar project II,Solar PV,5.0,"MW, basis not stated",operating,2018.0,,,55.360048,12.07818,"gem_gspt, osm"
+77473,Tryggevælde solar farm,Solar PV,55.0,MWdc,operating,2022.0,Andel AMBA [100%],European Energy,55.325214,12.219314,"gem_gspt, osm"
+85098,Naessundvej solar farm,Solar PV,30.0,MWac,operating,2020.0,Conquest Group,European Energy,56.753819,8.680872,"gem_gspt, osm"
+85101,Navnsø Solcellepark,Solar PV,33.1,"MW, basis not stated",,2021.0,,,56.87789,9.459467,osm
+85105,Mariagerfjord solar project,Solar PV,15.0,"MW, basis not stated",operating,2022.0,,K/S Veddum Kær Sol,56.780799,10.194455,"gem_gspt, osm"
+85106,Skelgårdsvej Solcellepark,Solar PV,25.0,"MW, basis not stated",,2022.0,,,57.17839,10.398982,osm
+85108,Læsø solar project,Solar PV,7.0,"MW, basis not stated",operating,2018.0,,,57.268121,10.936589,"gem_gspt, osm"
+85109,Ålbæk Solcellepark,Solar PV,17.3,"MW, basis not stated",,2021.0,,Frederikshavn Forsyning A/S,57.610768,10.419222,osm
+88017,Bjerndrup Solpark,Solar PV,56.07,"MW, basis not stated",,2022.0,,Better Energy Bjerndrup P/S,54.942336,9.324936,osm
+88019,Holmen solar farm,Solar PV,72.0,"MW, basis not stated",operating,2021.0,Conquest Group [100%]; European Energy A/S [100%],,55.851826,8.331904,"gem_gspt, osm"
+88020,Solcellepark Høvsøre,Solar PV,32.3,"MW, basis not stated",,2022.0,,Jysk Energi,56.439476,8.172376,osm
+88021,Skovgaard Energy Solcellepark,Solar PV,39.0,"MW, basis not stated",,2022.0,,,56.507096,8.192241,osm
+88022,Kassø solar farm,Solar PV,304.0,"MW, basis not stated",operating,2002.0,European Energy A/S [100%]; European Energy A/S [51%]; Mitsui & Co Ltd [49%],European Energy,55.022061,9.241674,"gem_gspt, osm"
+88023,Mejls Solcellepark,Solar PV,49.8,"MW, basis not stated",,2022.0,,Better Energy Mejls P/S,55.695593,8.503891,osm
+88024,Vindingvej Solcellepark,Solar PV,38.4,"MW, basis not stated",,2022.0,,,55.866527,8.664043,osm
+88025,Heartland solar farm,Solar PV,207.0,MWdc,operating,2021.0,Heartland [100%],Better Energy,56.377336,8.485584,"gem_gspt, osm"
+88026,Stoholm Solcellepark,Solar PV,54.3,"MW, basis not stated",,2022.0,,,56.50333,9.160197,osm
+88027,Kvosted Solcellepark,Solar PV,79.8,"MW, basis not stated",,2022.0,,,56.534646,9.224209,osm
+88028,Horsens solar project,Solar PV,3.0,"MW, basis not stated",operating,2022.0,,,55.838593,9.789736,"gem_gspt, osm"
+88029,Voldby Solcellepark,Solar PV,44.4,"MW, basis not stated",,2022.0,,,56.222386,9.907369,osm
+88030,Silkeborg solar project,Solar PV,12.0,"MW, basis not stated",operating,2016.0,,Better Energy,56.270563,9.713538,"gem_gspt, osm"
+88036,Rødby Fjord solar farm,Solar PV,71.0,MWdc,operating,2022.0,Encavis AG [100%],European Energy,54.704444,11.304388,"gem_gspt, osm"
+88038,Solpark Horslunde,Solar PV,22.8,"MW, basis not stated",,,,MC-GROUP ApS,54.912106,11.209378,osm
+88047,Odense solar project II,Solar PV,1.0,"MW, basis not stated",operating,2022.0,,,55.343684,10.398913,"gem_gspt, osm"
+88048,Højby solar farm,Solar PV,32.0,MWdc,operating,2024.0,Nordic Solar SA,GreenGo Energy Group A/S,55.339969,10.453034,"gem_gspt, osm"
+88049,Solcellepark Svendborg Øst,Solar PV,23.94,"MW, basis not stated",,2022.0,,Better Energy A/S,55.088117,10.646339,osm
+88050,Fraugde solar farm,Solar PV,85.0,"MW, basis not stated",operating,2024.0,Better Energy,Better Energy Fraugde P/S,55.345138,10.502847,"gem_gspt, osm"
+88051,Stouby Solcellepark,Solar PV,68.8,"MW, basis not stated",,2024.0,,,56.565679,10.156608,osm
+88371,Bornholm solar project I,Solar PV,7.0,"MW, basis not stated",operating,2018.0,,,55.063954,14.887649,"gem_gspt, osm"
+88434,Viborg solar farm,Solar PV,50.0,MWdc,operating,2020.0,LHI Group [100%],European Energy,57.077599,8.682848,"gem_gspt, osm"
+88435,Vust Holme Solcellepark,Solar PV,23.5,"MW, basis not stated",,2022.0,,,57.090121,9.106601,osm
+88446,Badskær Solcellepark,Solar PV,55.5,"MW, basis not stated",,2023.0,,Better Energy Badskær P/S,57.300359,10.377618,osm
+135934,Amager Bakke power station,"Other (biomass, waste, geothermal, ...)",63.0,"MW, basis not stated",operating,2019.0,I/S Amager Resourcecenter [100%],,55.6842,12.6193,"gem_bioenergy, gppd"
+135935,Amager power station,Coal,330.0,"MW, basis not stated",retired,1982.0,HOFOR A/S,,55.6859,12.6277,gppd
+135936,Anholt wind farm,Wind,400.0,"MW, basis not stated",operating,2013.0,PKA [20%]; Pension Danmark [30%]; Ørsted A/S [50%],Ørsted,56.5897,11.1827,"gem_wind, gppd"
+135937,Asnaes power station,Coal,787.0,"MW, basis not stated",retired,1975.0,DONG Energy A/S,,55.6615,11.0809,gppd
+135938,Avedoerevaerket (AvedÃ¸re),Coal,815.0,"MW, basis not stated",,,Dong Energy,,55.6035,12.4812,gppd
+135939,Avedøre Offshore wind farm,Wind,11.0,"MW, basis not stated",operating,2011.0,unknown [1%]; Hvidovre Vindmøllelaug IS (Community Ownership) [33%]; Ørsted A/S [66%],Ørsted,55.6023,12.4611,"gem_wind, gppd"
+135940,Draeby Fed,Wind,9.2,"MW, basis not stated",,2010.0,100% Vattenfall,,55.4503,10.5215,gppd
+135941,Enstedvaerket,Coal,626.0,"MW, basis not stated",,1979.0,Dong Energy,,55.0206,9.4419,gppd
+135942,Esbjerg power station,Coal,378.0,"MW, basis not stated",retired,1992.0,Ørsted,Ørsted,55.4552,8.4544,gppd
+135943,Frederikshavn Offshore wind farm,Wind,10.6,"MW, basis not stated",operating,2023.0,SE Blue Renewables; European Energy A/S [100%],Eurowind Energy,57.4375,10.5707,"gem_wind, gppd"
+135944,Fyns power station,Coal,362.0,"MW, basis not stated",retired,1984.0,Fjernvarme Fyn,,55.4292,10.4104,gppd
+135945,H.C. Ørsted power station,Gas,21.0,"MW, basis not stated",operating,2003.0,Ørsted A/S [100%],,55.65685,12.55696,"gem_gogpt, gppd"
+135946,Hagesholm wind farm,Wind,23.0,"MW, basis not stated",operating,2011.0,Vattenfall AB [100%],Vattenfall,55.7623,11.5914,"gem_wind, gppd"
+135947,Herning power station,"Other (biomass, waste, geothermal, ...)",80.0,"MW, basis not stated",operating,2022.0,Ørsted A/S [100%],,56.1214,9.0068,"gem_bioenergy, gppd"
+135948,Hollandsbjerg wind farm,Wind,17.0,"MW, basis not stated",operating,2002.0,Vattenfall AB [100%],Vattenfall,56.4968,10.2474,"gem_wind, gppd"
+135949,Horns Rev A,Wind,160.0,"MW, basis not stated",,2002.0,60% Vattenfall,,55.5297,7.9062,gppd
+135950,Horns Rev B,Wind,209.3,"MW, basis not stated",,2010.0,,,55.6,7.5825,gppd
+135951,Klim Fjordeholme wind farm,Wind,70.0,"MW, basis not stated",operating,2015.0,Vattenfall AB [100%],Vattenfall,57.0693,9.1432,"gem_wind, gppd"
+135953,Middelgrunden Offshore wind farm,Wind,40.0,"MW, basis not stated",operating,2000.0,Middelgrunden Wind Turbine Cooperative; Copenhagen Energy A/S,Middelgrunden Wind Turbine Cooperative; Copenhagen Energy,55.6923,12.6708,"gem_wind, gppd"
+135954,Nordjylland power station,Coal,411.0,"MW, basis not stated",operating,1998.0,Aalborg Forsyning A/S [100%],,57.073694,10.040779,"gem_coal, gppd"
+135955,Nørre Økse Sø wind farm,Wind,28.0,"MW, basis not stated",operating,2000.0,European Energy A/S [100%],Eurowind Energy,57.1279,9.5502,"gem_wind, gppd"
+135956,Randers,Coal,52.0,"MW, basis not stated",retired,,,,56.4584,10.0475,gppd
+135957,Rejsby Hede wind farm,Wind,24.0,"MW, basis not stated",operating,1995.0,European Energy A/S [100%],Eurowind Energy,55.0281,8.6769,"gem_wind, gppd"
+135958,Roedsand 1,Wind,165.6,"MW, basis not stated",,2003.0,,,54.54,11.715,gppd
+135960,Rønland Offshore wind farm,Wind,17.0,"MW, basis not stated",operating,2003.0,unknown [1%]; Harboøre Tange ApS [37%]; Private Owners - Thyborøn Harboøre Møllelaug [50%]; Harboøre Møllelaug I/S [12%],Harboøre Tange; Harboøre Møllelaug,56.6704,8.2162,"gem_wind, gppd"
+135961,Samsø Offshore wind farm,Wind,21.0,"MW, basis not stated",operating,2003.0,Community Ownership [20%]; Samsø Municipality [50%]; Private Owners [30%],Wind Estate,55.7281,10.5834,"gem_wind, gppd"
+135962,Skaerbaekvaerket,Gas,392.0,"MW, basis not stated",,1997.0,,,55.513,9.6128,gppd
+135963,Sprogo Offshore wind farm,Wind,21.0,"MW, basis not stated",operating,2009.0,European Energy A/S [100%],NorSea Group,55.341,10.9396,"gem_wind, gppd"
+135964,Stigsnaesvaerket,Coal,264.0,"MW, basis not stated",,1970.0,,,55.2079,11.2528,gppd
+135965,Studstrupvaerket,Coal,730.0,"MW, basis not stated",,,Dong Energy,,56.2521,10.3423,gppd
+135966,SvanemÃ¸lle,Gas,81.0,"MW, basis not stated",,1985.0,,,55.7131,12.588,gppd
+135967,Tuno Knob,Wind,5.0,"MW, basis not stated",,1995.0,Dong Energy,,55.9694,10.3556,gppd
+135968,Vindeby,Wind,5.0,"MW, basis not stated",,,Dong Energy,,54.97,11.1301,gppd
+153648,,Storage (BESS),30.0,"MW, basis not stated",,,,EWII Energi,55.170778,14.724424,osm
+181550,Ribe Hostingcenter,Data center,,,,,,Ribe Mediehus,55.345385,8.773977,osm_dc
+181748,stoltenhoff.net,Data center,,,,,,,54.986839,9.443291,osm_dc
+181884,Kolo DK4 Viby J.,Data center,,,,,,Kolo,56.117579,10.155778,osm_dc
+181887,Kolo DK5 Copenhagen,Data center,,,,,,Kolo,55.705226,12.535328,osm_dc
+175227,Digital Realty Copenhagen CPH1,Data center,,,,,,Digital Realty,55.72764,12.377369,osm_dc
+178024,Adeo Datacenter ApS,Data center,,,,,,Adeo Datacenter ApS,55.667726,12.367781,osm_dc
+175235,,Data center,,,,,,GlobalConnect,55.662067,12.300239,osm_dc
+176083,,Data center,,,,,Nianet,,55.693321,12.420408,osm_dc
+183080,Google Data Center Fredericia,Data center,,,,2020.0,Google,Google,55.557974,9.653174,"osm_dc, wikidata_dc"
+183245,Foulum Data Center,Data center,,,,,APPLE ApS,Apple,56.483256,9.573909,"osm_dc, wikidata_dc"
+183464,Prime Data Centers - Saeby Campus AAL01,Data center,,,,,,Prime Data Centers,57.318648,10.50074,osm_dc
+183494,Meta Odense Data center,Data center,,,,,Cassin Networks ApS,Meta,55.366729,10.485049,"osm_dc, wikidata_dc"
+183735,Aeven EIA1,Data center,,,,,,Aeven,55.693514,12.416943,osm_dc
+178559,Bulk Infrastructure DK01 Campus,Data center,,,,,,Bulk Infrastructure,55.509028,8.496464,osm_dc
+178592,,Data center,,,,2002.0,,DigiPlex,55.66804,12.622162,osm_dc
+177546,Meta Odense Data Center,Data center,,,,,,Meta,55.36921,10.481129,osm_dc
+184453,Digital Realty Copenhagen CPH2,Data center,,,,,,Digital Realty,55.727794,12.376043,osm_dc
+184698,CPH01,Data center,,,,,,Microsoft,55.581177,12.099329,osm_dc
+185103,CPH07,Data center,,,,,,Microsoft,55.643701,12.259218,osm_dc
+205255,Aabenraa solar project II,Solar PV,2.0,"MW, basis not stated",operating,2021.0,,,55.0641,9.3774,gem_gspt
+205257,Aabenraa solar project IV,Solar PV,1.8,"MW, basis not stated",operating,2024.0,,,55.0283,9.3183,gem_gspt
+205259,Aalborg solar project I,Solar PV,1.0,MWac,operating,2025.0,,,57.0786,10.2524,gem_gspt
+205260,Aarhus solar project I,Solar PV,1.0,"MW, basis not stated",operating,2023.0,,,56.1825,10.1049,gem_gspt
+205261,Aarhus solar project II,Solar PV,2.0,"MW, basis not stated",operating,2015.0,,,56.1902,10.1677,gem_gspt
+205262,Aarhus solar project III,Solar PV,1.2,"MW, basis not stated",operating,2023.0,,,56.1611,10.0572,gem_gspt
+205264,Assens solar project I,Solar PV,1.0,"MW, basis not stated",operating,2022.0,,,55.3806,10.0581,gem_gspt
+205266,Ballerup solar project,Solar PV,2.0,"MW, basis not stated",operating,2012.0,,,55.7345,12.3813,gem_gspt
+205267,Barmosen solar farm,Solar PV,137.0,MWdc,operating,2023.0,BeGreen AS,BeGreen,55.0495,11.8977,gem_gspt
+205271,Capital Region Of Denmark solar project V,Solar PV,2.1,MWac,operating,2025.0,,,56.0095,12.2052,gem_gspt
+205272,Capital Region Of Denmark solar project VII,Solar PV,1.4,MWac,operating,2025.0,,,56.0699,12.1521,gem_gspt
+205273,Denmark solar project XVIII,Solar PV,1.4,MWac,operating,2025.0,,,55.7174,8.6134,gem_gspt
+205274,Denmark solar project XXII,Solar PV,1.0,MWac,operating,2025.0,,,55.2376,9.2586,gem_gspt
+205275,Denmark solar project XXIII,Solar PV,2.1,MWac,operating,2025.0,,,55.0348,9.8045,gem_gspt
+205280,Frederikssund solar project,Solar PV,7.2,"MW, basis not stated",operating,2025.0,,,55.8272,12.1166,gem_gspt
+205281,Glejbjerg solar farm,Solar PV,148.2,"MW, basis not stated",operating,2025.0,European Energy A/S [100%],,55.5221,8.8277,gem_gspt
+205283,Guldborg solar farm,Solar PV,34.0,"MW, basis not stated",operating,2022.0,Better Energy [100%],Better Energy,54.7596,11.8166,gem_gspt
+205284,Guldborgsund solar project I,Solar PV,3.0,"MW, basis not stated",operating,2021.0,,,54.6698,11.7361,gem_gspt
+205285,Guldborgsund solar project III,Solar PV,2.0,"MW, basis not stated",operating,2018.0,,,54.885,12.0274,gem_gspt
+205288,Herning solar project I,Solar PV,14.0,"MW, basis not stated",operating,2022.0,,,56.2066,8.7737,gem_gspt
+205290,Herning solar project III,Solar PV,2.0,"MW, basis not stated",operating,2013.0,,,56.083,9.0081,gem_gspt
+205291,Herning solar project IV,Solar PV,19.0,"MW, basis not stated",operating,2022.0,,,56.2691,8.7494,gem_gspt
+205292,Herning solar project V,Solar PV,1.8,"MW, basis not stated",operating,2025.0,,,56.2668,8.999,gem_gspt
+205294,Holbæk solar project,Solar PV,7.0,"MW, basis not stated",operating,2018.0,,,55.7597,11.5291,gem_gspt
+205298,Horsens solar project II,Solar PV,3.5,MWac,operating,2019.0,,,55.9785,9.6272,gem_gspt
+205299,Hvidovre solar project,Solar PV,2.0,"MW, basis not stated",operating,2015.0,,,55.6486,12.468,gem_gspt
+205301,Ikast-Brande solar project I,Solar PV,2.0,"MW, basis not stated",operating,2023.0,,,55.9412,9.1802,gem_gspt
+205302,Ikast-Brande solar project II,Solar PV,2.0,"MW, basis not stated",operating,2013.0,,,55.9473,9.173,gem_gspt
+205303,Ikast-Brande solar project III,Solar PV,1.1,"MW, basis not stated",operating,2025.0,,,56.1315,9.3577,gem_gspt
+205304,Ingerslev Å solar farm,Solar PV,65.0,MWdc,operating,2025.0,BeGreen AS,,56.5401,10.3346,gem_gspt
+205305,Ishøj solar project,Solar PV,1.0,"MW, basis not stated",operating,2020.0,,,55.6246,12.3248,gem_gspt
+205308,Kolding solar project II,Solar PV,1.0,"MW, basis not stated",operating,2013.0,,,55.5141,9.4605,gem_gspt
+205309,Kolding solar project III,Solar PV,1.9,"MW, basis not stated",operating,2024.0,,,55.4673,9.4273,gem_gspt
+205311,Lemvig solar project II,Solar PV,2.0,"MW, basis not stated",operating,2019.0,,,56.3666,8.3143,gem_gspt
+205313,Lidsø solar farm,Solar PV,215.0,MWdc,operating,2025.0,Alight AB,,54.7069,11.3092,gem_gspt
+205317,Lolland solar project IV,Solar PV,1.0,"MW, basis not stated",operating,2015.0,,,54.8228,11.162,gem_gspt
+205318,Lolland solar project V,Solar PV,5.0,"MW, basis not stated",operating,2014.0,,,54.8256,11.1708,gem_gspt
+205325,Norddjurs solar project,Solar PV,5.0,"MW, basis not stated",operating,2022.0,,,56.4185,10.9101,gem_gspt
+205327,North Denmark Region solar project II,Solar PV,1.0,MWac,operating,2025.0,,,56.8885,8.538,gem_gspt
+205328,North Denmark Region solar project XX,Solar PV,2.0,MWac,operating,2024.0,,,56.8593,9.8922,gem_gspt
+205329,Odense solar project I,Solar PV,1.0,"MW, basis not stated",operating,2023.0,,,55.3466,10.2883,gem_gspt
+205334,Rebild solar project,Solar PV,1.1,"MW, basis not stated",operating,2025.0,,,56.7083,9.6185,gem_gspt
+205335,Region Of Southern Denmark solar project I,Solar PV,1.0,MWac,operating,2025.0,,,54.8522,10.4085,gem_gspt
+205336,Region Of Southern Denmark solar project II,Solar PV,1.0,MWac,operating,2025.0,,,55.6671,8.5659,gem_gspt
+205337,Region Of Southern Denmark solar project X,Solar PV,1.7,MWac,operating,2025.0,,,54.8838,10.4148,gem_gspt
+205338,Region Of Southern Denmark solar project XII,Solar PV,2.2,MWac,operating,2025.0,,,55.545,10.0489,gem_gspt
+205339,Region Zealand solar project I,Solar PV,1.7,MWac,operating,2025.0,,,55.3512,11.1357,gem_gspt
+205340,Region Zealand solar project IX,Solar PV,1.1,MWac,operating,2025.0,,,55.7338,11.3626,gem_gspt
+205343,Ringkøbing-Skjern solar project II,Solar PV,4.0,"MW, basis not stated",operating,2014.0,,,56.091,8.3718,gem_gspt
+205345,Ringkøbing-Skjern solar project V,Solar PV,1.0,"MW, basis not stated",operating,2013.0,,,56.1489,8.154,gem_gspt
+205349,Silkeborg solar project II,Solar PV,6.7,"MW, basis not stated",operating,2024.0,,,56.3519,9.3827,gem_gspt
+205351,Sorø solar project,Solar PV,1.6,"MW, basis not stated",operating,2024.0,,,55.4645,11.5713,gem_gspt
+205355,Svinningegarden solar farm,Solar PV,34.0,MWdc,operating,2021.0,Encavis AG [100%],European Energy,55.6887,11.706,gem_gspt
+205356,Syddjurs solar project,Solar PV,12.5,"MW, basis not stated",operating,2025.0,,,56.3659,10.5007,gem_gspt
+205358,Sønderborg solar project II,Solar PV,2.0,"MW, basis not stated",operating,2022.0,,,54.9196,9.8194,gem_gspt
+205360,Tårnby solar project,Solar PV,2.0,"MW, basis not stated",operating,2023.0,,,55.6241,12.6802,gem_gspt
+205361,Tårnby solar project I,Solar PV,4.1,"MW, basis not stated",operating,2014.0,,,55.6299,12.6401,gem_gspt
+205362,Tønder solar project,Solar PV,2.4,"MW, basis not stated",operating,2025.0,,,55.236,9.0708,gem_gspt
+205365,Varde solar project,Solar PV,1.0,"MW, basis not stated",operating,2013.0,,,55.7879,8.5786,gem_gspt
+205366,Varde solar project I,Solar PV,1.0,"MW, basis not stated",operating,2025.0,,,55.6022,8.5026,gem_gspt
+205367,Vejle solar project,Solar PV,1.0,"MW, basis not stated",operating,2022.0,,,55.9063,9.1991,gem_gspt
+205369,Viborg solar project I,Solar PV,2.0,"MW, basis not stated",operating,2014.0,,,56.2869,9.1103,gem_gspt
+205370,Vildbjerg solar farm,Solar PV,66.7,MWdc,operating,2023.0,BeGreen AS [100%],,56.1943,8.7492,gem_gspt
+205372,Vordingborg solar project,Solar PV,1.0,"MW, basis not stated",operating,2013.0,,,54.9417,12.2617,gem_gspt
+254844,Aalestrup wind farm,Wind,12.0,"MW, basis not stated",operating,2011.0,European Energy A/S [100%],Eurowind Energy,56.6895,9.5275,gem_wind
+254845,Abildå wind farm,Wind,12.0,"MW, basis not stated",operating,2013.0,Wind Estate A/S [100%],,56.1478,8.624,gem_wind
+254846,Ålborg wind farm,Wind,12.0,"MW, basis not stated",operating,2002.0,,,57.0754,10.0365,gem_wind
+254847,Allestrupgård wind farm,Wind,12.0,"MW, basis not stated",operating,2015.0,Private Investor - Lars Eriksen [15%]; Wind Estate A/S [50%]; Community Ownership [35%],,56.5742,10.0732,gem_wind
+254849,Åsted wind farm,Wind,14.0,"MW, basis not stated",operating,2012.0,HWE; Østergaard Vindkraft K/S; Aasted Vindkraft IS,,56.7547,9.0065,gem_wind
+254850,Ausumgaard wind farm,Wind,12.0,"MW, basis not stated",operating,2012.0,Ausumgaard IS [100%],,56.4201,8.6084,gem_wind
+254852,Bajlum wind farm,Wind,15.0,"MW, basis not stated",operating,2013.0,Vattenfall AB [100%],Vattenfall,56.6854,8.9679,gem_wind
+254853,Bindesbøl wind farm,Wind,24.0,"MW, basis not stated",operating,2010.0,Bindesbøl Vindkraft IS [100%],,55.892,8.598,gem_wind
+254854,Blæsbjerg wind farm,Wind,14.0,"MW, basis not stated",operating,2018.0,Thy-Mors Energi; Eurowind Energy A/S,,56.322,8.4623,gem_wind
+254855,Bølå wind farm,Wind,28.0,"MW, basis not stated",operating,2000.0,WIND1 A/S [100%],,54.8551,9.2244,gem_wind
+254856,Bøvling wind farm,Wind,11.0,"MW, basis not stated",operating,2009.0,,,56.4623,8.2394,gem_wind
+254857,Brande wind farm,Wind,10.0,"MW, basis not stated",operating,2013.0,,,55.9754,9.1258,gem_wind
+254858,Brorstrup wind farm,Wind,11.0,"MW, basis not stated",operating,2010.0,,,56.7633,9.613,gem_wind
+254859,Døstrup Vest wind farm,Wind,16.0,"MW, basis not stated",operating,2016.0,European Energy A/S [100%],Eurowind Energy,56.6746,9.7141,gem_wind
+254860,Døstrup wind farm,Wind,15.0,"MW, basis not stated",operating,2011.0,European Energy A/S [100%],Eurowind Energy,56.6961,9.7671,gem_wind
+254861,Egebjerg wind farm,Wind,22.0,"MW, basis not stated",operating,2017.0,GK Energi ApS [100%],,57.432,10.1314,gem_wind
+254863,Gammel Vrå Enge wind farm,Wind,22.0,"MW, basis not stated",operating,2000.0,,,57.1987,9.8953,gem_wind
+254864,Gårestrup wind farm,Wind,10.0,"MW, basis not stated",operating,2016.0,Grøn Vind [100%],Vestas Wind Systems,57.4921,9.9189,gem_wind
+254865,Gedmose wind farm,Wind,13.0,"MW, basis not stated",operating,2018.0,Vestforsyning A/S [100%],Vestas Wind Systems,56.3772,8.4708,gem_wind
+254866,Gettrup wind farm,Wind,12.0,"MW, basis not stated",operating,2008.0,Skovgaard Invest ApS; Private Owners; Community Ownership; Wind Estate A/S,,56.7355,8.3731,gem_wind
+254867,Gilbjergvej wind farm,Wind,12.0,"MW, basis not stated",operating,2012.0,,,55.6746,9.043,gem_wind
+254868,Grønkær wind farm,Wind,18.0,"MW, basis not stated",operating,2018.0,European Energy A/S [100%],,56.4376,8.3403,gem_wind
+254870,Handest Hede wind farm,Wind,22.0,"MW, basis not stated",operating,2018.0,SUSI Partners AG; Community Ownership; Eurowind Energy A/S,Eurowind Energy,56.5714,9.8656,gem_wind
+254871,Hanstholm Havn wind farm,Wind,11.0,"MW, basis not stated",operating,2018.0,Momentum Energy Group [100%],,57.1243,8.6053,gem_wind
+254872,Hejmdal wind farm,Wind,22.0,"MW, basis not stated",operating,2017.0,Best Energy [100%],Vestas Wind Systems,55.8316,8.7274,gem_wind
+254873,Hejring Laug wind farm,Wind,15.0,"MW, basis not stated",operating,2012.0,Hejring Laug Vindpark K/S (Community Ownership); Eurowind Energy A/S,Eurowind Energy,56.632,9.6281,gem_wind
+254874,Hillerslev wind farm,Wind,28.8,"MW, basis not stated",operating,,,,57.042,8.4793,gem_wind
+254875,Hirtshals Havn wind farm,Wind,17.0,"MW, basis not stated",operating,2020.0,Monument Energy Group [100%],,57.5936,9.9924,gem_wind
+254876,Hogager wind farm,Wind,46.0,"MW, basis not stated",operating,2016.0,Lisby Windpower ApS [23%]; Energi Danmark Vind AS [70%]; unknown [7%],Vestas Wind Systems,56.3605,8.8419,gem_wind
+254877,Høgsted wind farm,Wind,17.0,"MW, basis not stated",operating,2017.0,Wind Estate A/S [100%],Vestas Wind Systems,57.3862,10.0334,gem_wind
+254878,Højstrup wind farm,Wind,12.0,"MW, basis not stated",operating,2013.0,Højstrup Vind KS [100%],,57.3694,10.3256,gem_wind
+254880,Holmen wind farm,Wind,40.0,"MW, basis not stated",operating,2010.0,Holmen Vindkraft I / SI (Community Ownership) [100%]; European Energy A/S [18%]; unknown [72%]; unknown [10%],,55.8459,8.3316,gem_wind
+254881,Horns Rev Offshore wind farm,Wind,776.0,"MW, basis not stated",operating,2002.0,Ørsted A/S [40%]; Vattenfall AB [60%]; Energinet [100%]; Vattenfall AB [100%],Vattenfall; Ørsted,55.6825,7.7729,gem_wind
+254882,Ilshøj wind farm,Wind,14.0,"MW, basis not stated",operating,2014.0,Wind 1 AS; Wind Estate A/S,,56.5569,10.1681,gem_wind
+254883,Kappel (Aquila Capital) wind farm,Wind,25.0,"MW, basis not stated",operating,2017.0,Aquila Capital [100%],Vestas Wind Systems,54.7644,11.0187,gem_wind
+254884,Kikkenborg wind farm,Wind,16.0,"MW, basis not stated",operating,2013.0,Skovgaard Invest ApS; Gunnar Lisby Kjær; Kikkenborg Vindkraft I/S; Wind Estate A/S,,56.364,8.3151,gem_wind
+254886,Korsnakke wind farm,Wind,21.0,"MW, basis not stated",operating,2017.0,HOFOR A/S [100%],,54.9111,11.0324,gem_wind
+254887,Kragerup Estate wind farm,Wind,18.0,"MW, basis not stated",operating,2012.0,Private Owners - Birgitte Dinesen; Private Investor - Olav Ditlevsen,,55.4955,11.4118,gem_wind
+254888,Kriegers Flak Offshore wind farm,Wind,605.0,"MW, basis not stated",operating,2021.0,Vattenfall AB [100%],Vattenfall,54.9855,12.9965,gem_wind
+254889,Krogstrup wind farm,Wind,12.0,"MW, basis not stated",operating,2013.0,Krogstrup Vindkraft IS; Krogstrup Enge IV KS,,56.8461,9.3841,gem_wind
+254890,Krusbjerg wind farm,Wind,10.0,"MW, basis not stated",operating,2013.0,Wind Estate A/S [100%],,56.218,8.9705,gem_wind
+254891,Kyttrup wind farm,Wind,11.0,"MW, basis not stated",operating,2010.0,,,56.2921,8.3057,gem_wind
+254892,Lem Kær wind farm,Wind,34.0,"MW, basis not stated",operating,2011.0,Lem Kaer Vindkraft I/S; Vestas Wind Systems A/S,,56.0535,8.3429,gem_wind
+254893,Lerchenborg Estate wind farm,Wind,18.0,"MW, basis not stated",operating,2012.0,Private Investor - Lars Kronshage; Private Owners - Christian Cornelius Knud Lerche-Lerchenborg; Hans Henrik Hensberg,,55.6549,11.0598,gem_wind
+254894,Lindum wind farm,Wind,12.0,"MW, basis not stated",operating,2013.0,Private Investor - Lars Kronshage; Lerchenborg Estate A/S; Private Investor - Hans Henrik Hensberg,,56.7628,9.0375,gem_wind
+254895,Lønborg Hede wind farm,Wind,71.0,"MW, basis not stated",operating,2011.0,Community Ownership; Local Energy A/S; SUSI Partners AG [77%]; unknown [23%]; Local Energy A/S; Community Ownership,,55.8536,8.4331,gem_wind
+254896,Lyngdrup wind farm,Wind,43.0,"MW, basis not stated",operating,2009.0,GK Energi ApS; WIND1 A/S; GK Energi ApS [100%],,57.1224,10.1506,gem_wind
+254897,Måde Esbjerg wind farm,Wind,32.0,"MW, basis not stated",operating,2016.0,European Energy A/S [100%],,55.454,8.5025,gem_wind
+254899,Møgelvang wind farm,Wind,11.0,"MW, basis not stated",operating,2017.0,Møgelvang Vindmøllelaug I/S; Elkær Vind KS,,56.4102,8.858,gem_wind
+254900,Nejst wind farm,Wind,22.0,"MW, basis not stated",operating,2013.0,Jysk Energi [100%]; Jysk Vindenergi ApS; Energi Fyn Produktion,Vestas Wind Systems,57.2243,9.9516,gem_wind
+254901,Nissum Bredning Offshore wind farm,Wind,28.0,"MW, basis not stated",operating,2018.0,Nissum Brednings Vindmøllelaug I/S [55%]; Jysk Energi [45%],,56.6771,8.2518,gem_wind
+254902,Nøjsomheds Odde wind farm,Wind,32.0,"MW, basis not stated",operating,2018.0,SUSI Partners AG [75%]; European Energy A/S [25%],Eurowind Energy,54.9409,11.0858,gem_wind
+254903,Nørhede-Hjortmose (AURA Energi) wind farm,Wind,72.0,"MW, basis not stated",operating,2013.0,Encavis AG; AURA Energi; Møllelauget Nørhede-Hjortmose Vindkraft I/S,Vestas Wind Systems,56.0954,8.3664,gem_wind
+254905,Nørrekær Enge wind farm,Wind,30.0,"MW, basis not stated",operating,2009.0,European Energy A/S [100%],Eurowind Energy,57.0101,9.3949,gem_wind
+254906,Odense Ny Havneterminal wind farm,Wind,10.0,"MW, basis not stated",operating,2018.0,Energi Fyn [100%],Energi Fyn,55.4718,10.5524,gem_wind
+254907,Øslev wind farm,Wind,11.0,"MW, basis not stated",operating,2010.0,,,57.0287,9.2669,gem_wind
+254908,Osterild Testing Center wind farm,Wind,53.0,"MW, basis not stated",operating,2020.0,Siemens Gamesa Renewable Energy SA [100%],Technical University of Denmark (DTU); Vestas,57.0465,8.8834,gem_wind
+254909,Østrup wind farm,Wind,20.0,"MW, basis not stated",operating,2015.0,Energi Fyn Produktion; Østrup Vindmøllelaug I/S; Private Investor - Jorgen Holm Westergaard,Vestas Wind Systems,57.2589,9.6637,gem_wind
+254910,Overgaard wind farm,Wind,153.0,"MW, basis not stated",operating,2008.0,European Energy A/S [100%]; Wind Estate A/S [100%],Vestas Wind Systems,56.6751,10.272,gem_wind
+254911,Ovnbøl wind farm,Wind,12.0,"MW, basis not stated",operating,2012.0,Hans Henrik Hensberg [100%],,55.6923,8.5171,gem_wind
+254912,Pulsen wind farm,Wind,18.0,"MW, basis not stated",operating,2013.0,Ulrik Linden [100%],Vestas Wind Systems,57.2249,10.3506,gem_wind
+254913,Quistrup wind farm,Wind,11.0,"MW, basis not stated",operating,2012.0,Energi Danmark Vind AS [33%]; Private Individual - Janus Skak Olufsen [33%]; Communinity Owners - Vindmøllelauget Ørumgaard I/S [33%]; unknown [1%],Jesper Noe,56.4573,8.6246,gem_wind
+254915,Rens Hedegård Plantage wind farm,Wind,15.0,"MW, basis not stated",operating,2010.0,WIND1 A/S; Wind Estate A/S,,54.885,9.0467,gem_wind
+254916,Rodby Fjord wind farm,Wind,36.0,"MW, basis not stated",operating,2016.0,European Energy A/S [100%],Vestas Wind Systems,54.726,11.2763,gem_wind
+254917,Rødbyhavn wind farm,Wind,29.0,"MW, basis not stated",operating,2018.0,HOFOR A/S [100%],,54.7428,11.2847,gem_wind
+254918,Rødsand wind farm,Wind,373.0,"MW, basis not stated",operating,2003.0,Ørsted A/S [30%]; Energi E2 AS [50%]; E.ON Sverige  AB [20%]; RWE AG [20%]; Andel Holding A/S [80%],Energi E2; RWE,54.5265,11.617,gem_wind
+254920,Ryå-Vest wind farm,Wind,11.0,"MW, basis not stated",operating,2005.0,,,57.2364,9.9405,gem_wind
+254921,Saltø wind farm,Wind,11.0,"MW, basis not stated",operating,2017.0,Salto Estate [100%],,55.219,11.6385,gem_wind
+254923,Skodsebølle wind farm,Wind,11.0,"MW, basis not stated",operating,2018.0,Private Owners - Skodsebølle Wind Turbine Association [100%],,54.7858,11.2415,gem_wind
+254924,Skovengen wind farm,Wind,17.0,"MW, basis not stated",operating,2018.0,Private Owners - Skovengen Vindmøllelaug I/S; Ulrik Linden,Vestas Wind Systems,57.1655,10.4037,gem_wind
+254925,Sønder Herreds wind farm,Wind,18.0,"MW, basis not stated",operating,2014.0,WIND1 A/S [45%]; unknown [10%]; Morsø Municipality [45%],WIND1,56.7567,8.6452,gem_wind
+254926,Southeast Nees wind farm,Wind,21.0,"MW, basis not stated",operating,2009.0,HOFOR A/S; HOFOR A/S [100%],,56.371,8.2677,gem_wind
+254928,St. Soels wind farm,Wind,25.0,"MW, basis not stated",operating,2021.0,Community Ownership [20%]; Eurowind Energy A/S [80%],,56.2751,8.7409,gem_wind
+254929,Stakroge wind farm,Wind,18.0,"MW, basis not stated",operating,2017.0,Lisby Windpower ApS; Skovgaard Invest ApS; JJB Vind ApS; Community Ownership,,55.9072,8.8562,gem_wind
+254930,Store Røttinge wind farm,Wind,10.0,"MW, basis not stated",operating,2015.0,SEAS-NVE Energy Group [100%],,55.148,11.9586,gem_wind
+254931,Svindbæk wind farm,Wind,32.0,"MW, basis not stated",operating,2018.0,European Energy A/S [100%],,55.9136,9.1957,gem_wind
+254932,Svoldrup Kær (Wind 1) wind farm,Wind,14.0,"MW, basis not stated",operating,2010.0,Wind 1 AS [100%],,56.7734,9.3747,gem_wind
+254933,Tagmark wind farm,Wind,29.0,"MW, basis not stated",operating,2021.0,NRGi Renewables [100%],NRGi Renewables,57.0217,8.7611,gem_wind
+254934,Thorsminde wind farm,Wind,11.0,"MW, basis not stated",operating,2018.0,HOFOR A/S [100%],Vestas Wind Systems,56.1462,9.7537,gem_wind
+254935,Thorup-Sletten wind farm,Wind,74.0,"MW, basis not stated",operating,2020.0,GK Gruppen ApS; Community Ownership; Eurowind Energy A/S,Eurowind Energy,57.0082,9.2215,gem_wind
+254936,Thyholm wind farm,Wind,15.0,"MW, basis not stated",operating,2020.0,Noer Wind [25%]; Ny Odgaard Wind [75%],Torp Vind 1,56.6735,8.4738,gem_wind
+254937,Tim wind farm,Wind,36.0,"MW, basis not stated",operating,2013.0,Energicenter Nord ApS [100%],,56.1902,8.2634,gem_wind
+254938,Tjæreborg Enge wind farm,Wind,35.8,"MW, basis not stated",operating,2008.0,Vattenfall AB [100%],Vattenfall,55.445,8.5975,gem_wind
+254939,Tjørneby wind farm,Wind,15.0,"MW, basis not stated",operating,2014.0,European Energy A/S [100%],,54.9302,11.1764,gem_wind
+254940,Troldhede wind farm,Wind,18.0,"MW, basis not stated",operating,2012.0,Bertel Jensen Co; Community Ownership [20%]; Private Owners; Private Investor - Ken Jensen; unknown [80%],,56.0144,8.7355,gem_wind
+254941,Turebylille wind farm,Wind,17.0,"MW, basis not stated",operating,2016.0,Turebylille Vindmøllepark ApS [100%],,55.3655,12.0968,gem_wind
+254942,Tvis wind farm,Wind,13.0,"MW, basis not stated",operating,2014.0,European Energy A/S [75%]; Private Owners [25%],,56.3233,8.7654,gem_wind
+254943,Udbyneder wind farm,Wind,51.1,"MW, basis not stated",operating,,,,56.3997,10.1415,gem_wind
+254944,Ulvemose And Bækhede Plantage wind farm,Wind,35.0,"MW, basis not stated",operating,2016.0,European Energy A/S [100%],,55.6067,8.6559,gem_wind
+254945,Urup Hede wind farm,Wind,18.0,"MW, basis not stated",operating,2012.0,Best Energy [100%],Vestas Wind Systems,55.8108,8.8011,gem_wind
+254946,Veddum wind farm,Wind,38.0,"MW, basis not stated",operating,2021.0,Community Ownership; Eurowind Energy A/S,Eurowind Energy,56.7824,10.1968,gem_wind
+254947,Vedersø wind farm,Wind,16.0,"MW, basis not stated",operating,2002.0,Ørsted A/S [100%],,56.2225,8.2334,gem_wind
+254948,Vemb wind farm,Wind,40.0,"MW, basis not stated",operating,2015.0,Bundgård Hede IS; Schmidt Holding Group Inc; Nørgaard Vind I/S; Hvashøj Vindkraft IS; Community Ownership; Lisby Windpower ApS; Skræddergaard Vindkraft I/S; Skovgaard Invest ApS,Vestas Wind Systems,56.3767,8.3795,gem_wind
+254949,Venner wind farm,Wind,11.0,"MW, basis not stated",operating,2020.0,,,56.0228,8.3183,gem_wind
+254950,Vester Barde wind farm,Wind,15.0,"MW, basis not stated",operating,2011.0,Community Owners - Vester Barde Vinkraft I/S; Wind Estate A/S,,56.1314,8.6776,gem_wind
+254951,Vesterhav Offshore wind farm,Wind,350.0,"MW, basis not stated",operating,2024.0,Vattenfall AB [100%],,56.6999,8.0446,gem_wind
+254952,Videbæk Mose wind farm,Wind,12.0,"MW, basis not stated",operating,2013.0,Hans Møller Knudsen; Community Owners - Videbæk Mose Vindkraft I/S,,56.1126,8.6122,gem_wind
+254953,Vindtved wind farm,Wind,21.0,"MW, basis not stated",operating,2018.0,Skovgaard Invest ApS; Community Owners - Vintevd Vindkraft I/S,,54.9084,8.9347,gem_wind
+254954,Vognkær wind farm,Wind,30.0,"MW, basis not stated",operating,2010.0,Community Ownership [100%]; Encavis AG [100%],,56.1261,8.2328,gem_wind
+254955,Volder Mark wind farm,Wind,20.0,"MW, basis not stated",operating,2014.0,JH Energy ApS; Community Owners - Volder Mark Vindkraft I/S; Østergaard Vindkraft I/S; Rønn-Sønder I/S,,56.4624,8.2138,gem_wind
+270642,Amager power station,"Other (biomass, waste, geothermal, ...)",218.0,"MW, basis not stated",operating,1971.0,HOFOR A/S [100%],,55.686777,12.627702,gem_bioenergy
+270765,Asnaes power station,"Other (biomass, waste, geothermal, ...)",30.0,"MW, basis not stated",operating,2019.0,Ørsted A/S [100%],,55.661528,11.080892,gem_bioenergy
+270788,Avedore power station,"Other (biomass, waste, geothermal, ...)",835.0,"MW, basis not stated",operating,1990.0,Ørsted A/S [100%],,55.60216,12.479064,gem_bioenergy
+271417,Fyns power station,"Other (biomass, waste, geothermal, ...)",59.0,"MW, basis not stated",operating,2009.0,Fjernvarme Fyn A/S [100%],,55.429412,10.410212,gem_bioenergy
+272552,Lisbjerg power station,"Other (biomass, waste, geothermal, ...)",37.0,"MW, basis not stated",operating,2017.0,City of Aarhaus [100%],,56.2282,10.1577,gem_bioenergy
+272572,Maabjerg power station,"Other (biomass, waste, geothermal, ...)",27.0,"MW, basis not stated",operating,2012.0,Maabjerg Energy Center Holding A/S [100%],,56.39457,8.618573,gem_bioenergy
+272827,Ostkraft power station,"Other (biomass, waste, geothermal, ...)",37.0,"MW, basis not stated",operating,2016.0,Bornholms Energi Og Forsyning Holding A/S [100%],,55.1,14.7,gem_bioenergy
+272972,Randers power station,"Other (biomass, waste, geothermal, ...)",52.0,"MW, basis not stated",operating,1982.0,Verdo Holding A/S [100%],,56.4579,10.0466,gem_bioenergy
+273439,Skaerbaek power station,"Other (biomass, waste, geothermal, ...)",95.0,"MW, basis not stated",operating,1951.0,Ørsted A/S [100%],Ørsted,55.5123,9.6188,gem_bioenergy
+273495,Studstrup power station,"Other (biomass, waste, geothermal, ...)",362.0,"MW, basis not stated",operating,1985.0,Ørsted A/S [100%],Ørsted,56.250196,10.344861,gem_bioenergy
+273723,Vestforbrænding power station,"Other (biomass, waste, geothermal, ...)",39.0,"MW, basis not stated",operating,1998.0,Vestforbrænding I/S [100%],,55.706959,12.421154,gem_bioenergy
+277634,Akzo Mariager power station,Gas,25.0,"MW, basis not stated",operating,1999.0,Maricogen A/S [100%],,56.681337,10.042186,gem_gogpt
+277635,DTU Cogeneration power station,Gas,38.0,"MW, basis not stated",operating,1998.0,Danske Commodities A/S [100%],,55.78469,12.52276,gem_gogpt
+277636,Esbjerg Reserve power station,Gas,25.0,"MW, basis not stated",operating,2005.0,Nordic Energy Invest AS [100%],,55.46181,8.46562,gem_gogpt
+277637,Fyns power station,Gas,362.0,"MW, basis not stated",operating,2024.0,Fjernvarme Fyn A/S [100%],,55.429412,10.410212,gem_gogpt
+277638,Grenaa Reserve power station,Gas,25.0,"MW, basis not stated",operating,2008.0,Nordic Energy Invest AS [100%],,56.42181,10.89476,gem_gogpt
+277639,H.C. Ørsted Works power station,Gas,273.0,"MW, basis not stated",operating,2003.0,EP NL Europoort Tolling BV [100%],,55.650523,12.533432,gem_gogpt
+277641,Hjørring Cogeneration power station,Gas,59.0,"MW, basis not stated",operating,1996.0,Hjorring Varmeforsyning AMBA [100%],,57.46417,9.98229,gem_gogpt
+277642,Horsens power station,Gas,34.0,"MW, basis not stated",operating,1991.0,Ørsted A/S [100%],,55.851905,9.857664,gem_gogpt
+277643,Kyndby power station,Oil,126.0,"MW, basis not stated",operating,1973.0,Ørsted A/S [100%],,55.8124,11.8793,gem_gogpt
+277644,Silkeborgvaerket power station,Gas,108.2,"MW, basis not stated",operating,1995.0,Silkeborg Forsyning A/S [100%],,56.201,9.558,gem_gogpt
+277645,Sønderborg Kraftvarmeværk CHP power station,Gas,52.0,"MW, basis not stated",operating,,Sønderborg Kraftvarme A/S [100%],,54.930277,9.781908,gem_gogpt
+277646,Viborg power station,Gas,55.0,"MW, basis not stated",operating,1996.0,Energi Viborg A/S [100%],,56.47377,9.41262,gem_gogpt

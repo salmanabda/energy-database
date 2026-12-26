@@ -1,0 +1,160 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+6718,Gopalganj,Solar PV,5.0,"MW, basis not stated",,,,,26.585,84.145,gppd
+6719,Teknaf (Tsel) solar farm,Solar PV,20.0,MWac,operating,2018.0,Joules Power LTD (JPL) [100%],Technaf Solartech Energy Limited,20.982046,92.255685,"gem_gspt, gppd, osm"
+31626,Manikganj solar farm,Solar PV,35.0,MWdc,operating,2021.0,Spectra Engineers Ltd; Shunfeng Investments Ltd,Spectra Solar Park LTD (SSPL),23.781,89.824652,"gem_gspt, osm"
+31629,Sirajganji solar farm,Solar PV,68.0,MWac,operating,2024.0,Bangladesh China Renewable Energy Company LTD (BCRECL) [100%],Northwest Power Generation Company Limited,24.402726,89.737088,"gem_gspt, osm"
+31630,Sarishabari Solar Power Plant,Solar PV,3.0,"MW, basis not stated",,,,,24.772373,89.842679,osm
+31631,Intraco Solar 30 MW,Solar PV,30.0,"MW, basis not stated",,2022.0,,,25.998757,89.153613,osm
+31632,200MW Teesta Solar Ltd,Solar PV,200.0,"MW, basis not stated",,2023.0,,Teesta Solar Ltd.,25.62704,89.539499,osm
+31636,,Solar PV,8.0,"MW, basis not stated",,,,Sympa Solar Power Limited,26.48364,88.410528,osm
+31845,Mongla solar farm,Solar PV,100.0,MWac,operating,2021.0,Energon Technologies FZE; China Sunergy Company LTD (ESUN),Orion Power,22.573815,89.568599,"gem_gspt, osm"
+33240,Sonagazi (EGCB) solar farm,Solar PV,75.0,MWdc,operating,,Electricity Generation Company of Bangladesh Ltd [100%],,22.786141,91.367022,"gem_gspt, osm"
+33241,Kaptai solar power plant,Solar PV,7.0,"MW, basis not stated",,,,,22.490374,92.226765,osm
+33246,Sutiakhali solar farm,Solar PV,50.0,MWdc,operating,2020.0,HDFC Sinpower Ltd [100%],HDFC Sinpower,24.701848,90.460385,"gem_gspt, osm"
+129025,Amnura,Oil,50.0,"MW, basis not stated",,2011.0,,,24.6301,88.4006,gppd
+129026,Ashuganj power station,Gas,1481.0,"MW, basis not stated",operating,1986.0,Ashuganj Power Station Co Ltd [100%],,24.043332,91.014254,"gem_gogpt, gppd"
+129027,Baghabari power station,Gas,100.0,"MW, basis not stated",operating,2001.0,Bangladesh Power Development Board [100%],,24.13568,89.590839,"gem_gogpt, gppd"
+129028,Barabkunda (Regent),Oil,22.0,"MW, basis not stated",,2016.0,,,22.5713,91.6841,gppd
+129029,Barishal GT-unit-1 2,Gas,40.0,"MW, basis not stated",,1987.0,,,22.6588,90.3373,gppd
+129030,Barapukuria power station,Coal,400.0,"MW, basis not stated",operating,2006.0,Bangladesh Power Development Board [100%],,25.553438,88.95048,"gem_coal, gppd"
+129031,Bera power station,Oil,74.6,"MW, basis not stated",operating,2011.0,Bangladesh Power Development Board [100%],,24.090694,89.618295,"gem_gogpt, gppd"
+129032,Bheramara GT (Unit-1 2 3),Oil,560.0,"MW, basis not stated",,1976.0,,,24.0487,89.0173,gppd
+129033,Bhola power station,Gas,445.0,"MW, basis not stated",operating,2015.0,Bangladesh Power Development Board [100%]; Nutan Bidyut (Bangladesh) Ltd [100%],,22.479292,90.710957,"gem_gogpt, gppd"
+129034,Bogra GBB,Gas,42.0,"MW, basis not stated",,2009.0,,,24.8408,89.3506,gppd
+129035,PowerPac Keraniganj power station,Oil,108.0,"MW, basis not stated",operating,2012.0,PowerPac Holdings Ltd [100%],,23.647921,90.347748,"gem_gogpt, gppd"
+129036,Rauzan power station,Gas,420.0,"MW, basis not stated",operating,1993.0,Bangladesh Power Development Board [100%],,22.4570026,91.9778187,"gem_gogpt, gppd"
+129037,Faridpur peaking power station,Oil,55.8,"MW, basis not stated",operating,2011.0,Bangladesh Power Development Board [100%],,23.619185,89.773302,"gem_gogpt, gppd"
+129038,Fenchuganj power station,Gas,201.0,"MW, basis not stated",operating,1995.0,Bangladesh Power Development Board [100%],,24.685359,91.91923,"gem_gogpt, gppd"
+129039,Feni (Doreen),Gas,33.0,"MW, basis not stated",,2009.0,Doreen Power Company,,23.9186,90.6926,gppd
+129040,Ghorasal power station,Gas,1045.0,"MW, basis not stated",operating,1999.0,Bangladesh Power Development Board [100%],,23.980072,90.637084,"gem_gogpt, gppd"
+129041,Gopalganj Peaking,Oil,109.0,"MW, basis not stated",,,,,23.9797,90.637,gppd
+129042,Hathazari peaking power station,Oil,97.9,"MW, basis not stated",operating,2011.0,Bangladesh Power Development Board [100%],,22.491425,91.80549,"gem_gogpt, gppd"
+129043,Hobiganj (Confidence-EP),Gas,11.0,"MW, basis not stated",,,Confidence EP,,24.2639,91.379,gppd
+129044,Haripur (HPL) power station,Gas,360.0,"MW, basis not stated",operating,2001.0,Haripur Power Ltd [100%],,23.67774,90.532318,"gem_gogpt, gppd"
+129045,PowerPac Jamalpur power station,Oil,107.1,"MW, basis not stated",operating,2016.0,PowerPac Holdings Ltd [100%],,24.910505,89.961385,"gem_gogpt, gppd"
+129046,Jangalia (Summit),Gas,85.0,"MW, basis not stated",,2009.0,Summit Corporation Limited,,23.4289,91.17,gppd
+129047,Jhulda power plant,Oil,316.8,"MW, basis not stated",operating,2012.0,ACORN Infrastructure Services Ltd [100%],,22.297091,91.805393,"gem_gogpt, gppd"
+129048,Karnafuli hydroelectric plant,Hydro,230.0,"MW, basis not stated",operating,1962.0,Bangladesh Power Development Board (BPDB) [100%],,22.4949,92.2254,"gem_hydro, gppd"
+129050,Katakhali (Northern) power station,Oil,53.4,"MW, basis not stated",operating,2012.0,Northern Power Solution Ltd [100%],,24.3671,88.6756,"gem_gogpt, gppd"
+129051,Kamalaghat power station,Oil,56.1,"MW, basis not stated",operating,2018.0,Banco Energy Generation Ltd [100%],,23.5735,90.4903,"gem_gogpt, gppd"
+129052,Khulna power station,Gas,555.0,"MW, basis not stated",operating,2016.0,North-West Power Generation Co Ltd [100%]; Bangladesh Power Development Board [100%],,22.866248,89.536417,"gem_gogpt, gppd"
+129053,Kodda power station,Oil,153.5,"MW, basis not stated",operating,2015.0,Bangladesh Power Development Board [100%]; Rural Power Company Ltd [0%],,23.991123,90.343501,"gem_gogpt, gppd"
+129054,Summit Madanganj power plant,Oil,198.7,"MW, basis not stated",operating,2011.0,Summit Power Ltd [100%]; Summit Power Ltd [51%]; Summit Power Ltd [49%],,23.596184,90.515034,"gem_gogpt, gppd"
+129055,Meghnaghat-II power station,Gas,590.0,"MW, basis not stated",operating,2024.0,Summit Meghnaghat Power Co Ltd [50%]; General Electric Co [50%],,23.608172,90.595154,"gem_gogpt, gppd"
+129056,Mymensingh power station,Gas,210.0,"MW, basis not stated",operating,2007.0,Rural Power Company Ltd [100%],,24.761578,90.416515,"gem_gogpt, gppd"
+129057,Narshingdi (Doreen),Oil,22.0,"MW, basis not stated",,,Doreen Power Company,,23.9186,90.6926,gppd
+129058,Noapara (khanjahan ali),Oil,40.0,"MW, basis not stated",,2011.0,Khanjahan Ali Power Company,,22.3602,91.7812,gppd
+129059,Northen 55 MW,Oil,55.0,"MW, basis not stated",,,,,23.8094,90.2433,gppd
+129060,Pagla (DPA),Oil,50.0,"MW, basis not stated",,,,,23.6584,90.4584,gppd
+129061,Patenga 50 MW,Oil,50.0,"MW, basis not stated",,,,,22.2385,91.8129,gppd
+129062,Rangpur GT,Oil,20.0,"MW, basis not stated",,1988.0,,,25.7233,89.2432,gppd
+129063,Santahar Peaking power station,Oil,52.2,"MW, basis not stated",operating,2012.0,Bangladesh Power Development Board [100%],,24.79772,88.984258,"gem_gogpt, gppd"
+129064,Shajibazar power station,Gas,430.0,"MW, basis not stated",operating,2016.0,Bangladesh Power Development Board [100%],,24.253425,91.379936,"gem_gogpt, gppd"
+129065,Shiddirgonj power station,Gas,335.0,"MW, basis not stated",operating,2019.0,Electricity Generation Company of Bangladesh Ltd [100%],,23.684283,90.516272,"gem_gogpt, gppd"
+129066,Shikalbaha power station,Oil,110.5,"MW, basis not stated",operating,2019.0,Baraka Shikalbaha Power Ltd [100%],,22.335919,91.877772,"gem_gogpt, gppd"
+129068,Dutch Bangla Siddhirganj power station,Oil,106.8,"MW, basis not stated",operating,2011.0,unknown [33%]; Dutch Bangla Power and Associates Ltd [67%],,23.671144,90.525227,"gem_gogpt, gppd"
+129069,Summit Barisal 110MW,Gas,110.0,"MW, basis not stated",,,Summit Corporation Limited,,22.659,90.3364,gppd
+129070,Bibiyana South power station,Gas,383.0,"MW, basis not stated",operating,2021.0,Bangladesh Power Development Board [100%],,24.634998,91.660499,"gem_gogpt, gppd"
+129071,Summit Power  Comilla,Gas,25.0,"MW, basis not stated",,,Summit Corporation Limited,,23.44,91.1869,gppd
+129072,Summit Power  Maona,Gas,33.0,"MW, basis not stated",,,Summit Corporation Limited,,24.2276,90.4201,gppd
+129073,Summit Power (Madhabdi+Ashulia),Gas,80.0,"MW, basis not stated",,,Summit Corporation Limited,,23.8901,90.0323,gppd
+129074,Summit Power Rupgonj,Gas,33.0,"MW, basis not stated",,,Summit Corporation Limited,,23.755,90.5496,gppd
+129075,Sylhet power station,Gas,225.0,"MW, basis not stated",operating,2020.0,Bangladesh Power Development Board [100%],,24.910271,91.828812,"gem_gogpt, gppd"
+129076,Thakurgaon (RZ),Oil,47.0,"MW, basis not stated",,,,,26.0383,88.4256,gppd
+129078,Tongi power station,Gas,105.0,"MW, basis not stated",operating,2005.0,Bangladesh Power Development Board [100%],,23.896606,90.409989,"gem_gogpt, gppd"
+129079,Ullapara (Summit),Gas,11.0,"MW, basis not stated",,2009.0,Summit Corporation Limited,,24.3071,89.5512,gppd
+181142,,Data center,,,,,,,22.720152,89.069116,osm_dc
+183727,,Data center,,,,,,,24.071556,90.229401,osm_dc
+183889,Bangladesh Data Center Company Limited (BDCCL),Data center,,,,,,,24.071453,90.229448,osm_dc
+180527,Bangladesh Technosity Limited,Data center,,,,,,,24.065276,90.235911,osm_dc
+185361,Summit Communications Limited,Data center,,,,,,,24.063997,90.232031,osm_dc
+185508,,Data center,,,,,,,24.064033,90.232063,osm_dc
+187619,Gaibandha Beximco solar farm,Solar PV,200.0,MWac,operating,2023.0,Bangladesh Export Import Co Ltd [100%],,25.3288,89.5417,gem_gspt
+187620,Jamuna solar farm,Solar PV,68.0,"MW, basis not stated",operating,2024.0,Bangladesh China Renewable Energy Company LTD (BCRECL) [100%],,24.3999,89.7353,gem_gspt
+187622,Moidhara solar farm,Solar PV,134.0,MWdc,operating,2021.0,Orion Renewable Energy Group LLC [100%],,22.5708,89.5726,gem_gspt
+187624,Muktagacha solar farm,Solar PV,22.2,MWac,construction,,Bangladesh Power Development Board [100%],,24.7308,90.1981,gem_gspt
+187625,Pabna (BCRECL) solar farm,Solar PV,65.0,MWdc,operating,2025.0,Bangladesh China Renewable Energy Company LTD (BCRECL) [100%],,23.8252,89.6107,gem_gspt
+187626,Panchagarh (Beximco) solar farm,Solar PV,30.0,MWdc,construction,,Jiangsu Zhongtian Technology Co Ltd [20%]; Beximco Power Co Ltd [80%],,26.5156,88.4305,gem_gspt
+187627,Rangpur (Intraco) solar farm,Solar PV,30.0,MWac,operating,2022.0,Intraco Solar Power LTD (ISPL); Juli New Energy Co Ltd,,25.8553,89.2225,gem_gspt
+187630,Sundarganj solar farm,Solar PV,275.0,MWdc,operating,2023.0,Jiangsu Zhongtian Technology Co Ltd [20%]; Beximco Power Co Ltd [80%],,25.5662,89.5174,gem_gspt
+248439,Khurushkul wind farm,Wind,60.0,"MW, basis not stated",operating,2023.0,US-DK Green Energy (BD) Ltd [100%],,21.4347,92.0053,gem_wind
+270650,Aminbazar Waste-To-Energy power station,"Other (biomass, waste, geothermal, ...)",70.0,"MW, basis not stated",construction,,China Machinery Engineering Corp [100%],,23.795258,90.298461,gem_bioenergy
+271418,Gaizpur City Waste-to-Energy power station,"Other (biomass, waste, geothermal, ...)",42.0,"MW, basis not stated",operating,2022.0,Canves Environmental Investment Co Ltd [100%],Canves Environmental Investment,23.9999,90.4203,gem_bioenergy
+273907,Rooppur nuclear power plant,Nuclear,2400.0,"MW, basis not stated",construction,2026.0,Bangladesh Atomic Energy Commission [100%],Nuclear Power Plant Company Bangladesh,24.0656,89.0453,gem_nuclear
+274119,Banshkhali power station (S Alam),Coal,1320.0,"MW, basis not stated",operating,2023.0,S. Alam Cold Rolled Steels Ltd [70%]; STG Development Group [10%]; SEPCOIII Electric Power Construction Co Ltd [20%]; S. Alam Cold Rolled Steels Ltd [70%]; SEPCOIII Electric Power Construction Co Ltd [20%]; STG Development Group [10%],,21.970844,91.888932,gem_coal
+274121,Barisal power station,Coal,350.0,"MW, basis not stated",operating,2022.0,Barisal Electric Power Company Ltd [100%],,21.961035,90.062712,gem_coal
+274122,Matarbari power station,Coal,1200.0,"MW, basis not stated",operating,2023.0,Coal Power Generation Company Bangladesh Ltd [100%],,21.70184,91.8834,gem_coal
+274123,Patuakhali power station (RPCL/NORINCO),Coal,1320.0,"MW, basis not stated",operating,2025.0,Rural Power Company Ltd [50%]; Norinco [50%],,22.025149,90.312349,gem_coal
+274124,Payra power station (BCPCL),Coal,1320.0,"MW, basis not stated",operating,2020.0,Bangladesh-China Power Co Ltd [100%],,21.9999671,90.3056554,gem_coal
+274125,Rampal power station,Coal,1320.0,"MW, basis not stated",operating,2022.0,Bangladesh India Friendship Power Company Pvt Ltd [100%],,22.592458,89.556427,gem_coal
+276814,AGGREKO Aurahati power station,Oil,106.9,"MW, basis not stated",operating,2018.0,Aggreko Ltd [100%],,23.6522,90.341507,gem_gogpt
+276815,AGGREKO Bramhangoan power station,Oil,106.9,"MW, basis not stated",operating,2018.0,Aggreko Ltd [100%],,23.640384,90.458055,gem_gogpt
+276816,Anlima Energy power station,Oil,126.4,"MW, basis not stated",operating,2020.0,Anlima Energy Ltd [100%],,22.329071,91.874191,gem_gogpt
+276817,Ashuganj (United) power station,Gas,210.6,"MW, basis not stated",operating,2015.0,United Ashuganj Energy Ltd [100%],,24.040892,91.004521,gem_gogpt
+276818,Ashuganj East power station,Gas,420.0,"MW, basis not stated",operating,2022.0,Ashuganj Power Station Co Ltd [100%],,24.04477,91.017108,gem_gogpt
+276821,Bangla Trac Power Unit-1 power station,Oil,214.4,"MW, basis not stated",operating,2018.0,ACORN Infrastructure Services Ltd [100%],,23.546548,90.777898,gem_gogpt
+276822,Bangla Trac Power Unit-2 power station,Oil,107.8,"MW, basis not stated",operating,2018.0,ACORN Infrastructure Services Ltd [100%],,23.017703,89.413519,gem_gogpt
+276824,Bhairab power station,Oil,54.6,"MW, basis not stated",operating,2021.0,Doreen Power Generations and Systems Ltd [100%],,24.055985,90.979431,gem_gogpt
+276825,Bheramara power station,Gas,410.0,"MW, basis not stated",operating,2017.0,North-West Power Generation Co Ltd [100%],,24.049377,89.017492,gem_gogpt
+276827,Bibiana II (Summit) power station,Gas,341.0,"MW, basis not stated",operating,2015.0,Summit Bibiyana Power Co Ltd [100%],,24.639505,91.65947,gem_gogpt
+276828,Bibiana III power station,Gas,400.0,"MW, basis not stated",operating,2019.0,Bangladesh Power Development Board [100%],,24.636557,91.656487,gem_gogpt
+276830,CLC Bosila power station,Oil,105.3,"MW, basis not stated",operating,2017.0,CLC Power Company Ltd [100%],,23.742906,90.342789,gem_gogpt
+276831,Chandpur power station,Gas,163.0,"MW, basis not stated",operating,2012.0,Bangladesh Power Development Board [100%],,23.222418,90.669029,gem_gogpt
+276832,Chapainawabganj power station,Oil,107.1,"MW, basis not stated",operating,2017.0,Bangladesh Power Development Board [100%],,24.655853,88.404188,gem_gogpt
+276833,Chowmuhani power station,Oil,117.4,"MW, basis not stated",operating,2019.0,HF Power Ltd [100%],,22.973712,91.097491,gem_gogpt
+276834,Confidence Bagura power station,Oil,222.6,"MW, basis not stated",operating,2019.0,Confidence Power Bogura Ltd [100%],,24.768642,89.346059,gem_gogpt
+276835,Confidence Rangpur power station,Oil,113.0,"MW, basis not stated",operating,2019.0,Confidence Power Rangpur Ltd [100%],,25.659125,89.272738,gem_gogpt
+276836,Confidence Zodiac power station,Oil,59.4,"MW, basis not stated",operating,2019.0,Zodiac Power Chittagong Ltd [100%],,22.33221,91.874943,gem_gogpt
+276837,DNPGL Manikganj power station,Oil,57.9,"MW, basis not stated",operating,2016.0,Dhaka Northern Power Generations Ltd [100%],,23.866712,89.996945,gem_gogpt
+276838,Desh Chandpur power station,Oil,221.0,"MW, basis not stated",operating,2018.0,Desh Energy Ltd [100%],,23.224022,90.673872,gem_gogpt
+276839,Dohazari power station,Oil,102.0,"MW, basis not stated",operating,2011.0,Bangladesh Power Development Board [100%],,22.152248,92.071345,gem_gogpt
+276840,Doreen Chandpur power station,Oil,125.0,"MW, basis not stated",operating,2019.0,Doreen Power Generations and Systems Ltd [100%],,23.598773,90.488997,gem_gogpt
+276842,EPV Chittagong power station,Oil,112.0,"MW, basis not stated",operating,2015.0,Energypac Power Venture Ltd [100%],,22.334642,91.87643,gem_gogpt
+276843,EPV Thakurgaon power station,Oil,112.0,"MW, basis not stated",operating,2022.0,Energypac Power Venture Ltd [51%]; EMA Power Investment Ltd [49%],,22.334642,91.87643,gem_gogpt
+276844,Energyprima Shahjibazar power station,Gas,50.0,"MW, basis not stated",operating,2008.0,Energyprima Ltd [100%],,24.327199,91.371012,gem_gogpt
+276846,Fenchuganj (BEDL) power station,Oil,55.1,"MW, basis not stated",operating,2009.0,Baraka Power Ltd [100%],,24.683104,91.918923,gem_gogpt
+276848,Feni Lanka power station,Oil,138.7,"MW, basis not stated",operating,2020.0,Feni Lanka Power Ltd [100%],,23.017307,91.346185,gem_gogpt
+276850,Ghorashal (Regent) power station,Gas,113.9,"MW, basis not stated",operating,2014.0,Regent Energy & Power Ltd [100%],,23.970687,90.641427,gem_gogpt
+276851,Gopalganj power station,Oil,111.7,"MW, basis not stated",operating,2011.0,Energypac Power Generation PLC [100%],,23.030107,89.821256,gem_gogpt
+276853,Haripur power station,Gas,412.0,"MW, basis not stated",operating,2013.0,Electricity Generation Company of Bangladesh Ltd [100%],,23.680401,90.52135,gem_gogpt
+276855,Jamuna Industrial Park power station,Gas,78.4,"MW, basis not stated",operating,2021.0,Jamuna Group [100%],,24.144149,91.335783,gem_gogpt
+276856,Jangalia power station,Oil,53.5,"MW, basis not stated",operating,2014.0,Lakdhanavi Bangla Power Ltd [100%],,23.431147,91.170174,gem_gogpt
+276859,Kanchan Purbachal power station,Oil,58.2,"MW, basis not stated",operating,2021.0,Kanchan Purbachal Power Generation Ltd [100%],,23.819761,90.547899,gem_gogpt
+276860,Karnaphuli power station,Oil,110.5,"MW, basis not stated",operating,2019.0,Karnaphuli Power Ltd [100%],,22.338476,91.888944,gem_gogpt
+276862,Katakhali power station,Oil,52.2,"MW, basis not stated",operating,2012.0,Bangladesh Power Development Board [100%],Northern Power Solution,24.367428,88.675651,gem_gogpt
+276866,Kushiara power station,Gas,163.0,"MW, basis not stated",operating,2017.0,Kushiara Power Company Ltd [100%],,24.684884,91.917388,gem_gogpt
+276867,Madhumati power plant,Oil,110.5,"MW, basis not stated",operating,2019.0,North-West Power Generation Co Ltd [100%],,22.934644,89.810976,gem_gogpt
+276869,Manikganj power station,Oil,162.0,"MW, basis not stated",operating,2020.0,Manikganj Power Generations Ltd [100%],,23.793729,90.237605,gem_gogpt
+276870,Meghnaghat (MPL) power station,Gas,450.0,"MW, basis not stated",operating,2002.0,Meghnaghat Power Ltd [100%],,23.609062,90.599703,gem_gogpt
+276871,Meghnaghat-I power station,Gas,335.0,"MW, basis not stated",operating,2015.0,Summit Meghnaghat Power Co Ltd [100%],,23.608172,90.595154,gem_gogpt
+276873,Midland Ashuganj Power station,Gas,56.0,"MW, basis not stated",operating,2013.0,Midland Power Co Ltd [100%],,24.028821,90.988441,gem_gogpt
+276874,Midland East Power station,Oil,161.0,"MW, basis not stated",operating,2018.0,Midland Power Co Ltd [100%],,24.027482,90.989066,gem_gogpt
+276875,Mirsarai (Powergen) power station,Oil,166.5,"MW, basis not stated",operating,2023.0,B-R Powergen Ltd [100%],,22.782425,91.549886,gem_gogpt
+276877,Narayanganj power station,Oil,99.8,"MW, basis not stated",operating,2021.0,Desh Energy Ltd [100%],,23.682574,90.524271,gem_gogpt
+276878,Natore power station,Oil,53.5,"MW, basis not stated",operating,2014.0,Rajlanka Power Co Ltd [100%],,24.39495,88.986553,gem_gogpt
+276879,Nawabganj power station,Oil,57.9,"MW, basis not stated",operating,2016.0,Dhaka Southern Power Generations Ltd [100%],,23.6873,90.2824,gem_gogpt
+276880,Orion Gagnagar power station,Oil,107.1,"MW, basis not stated",operating,2014.0,Digital Power & Associates Ltd [100%],,23.598282,90.485242,gem_gogpt
+276881,Orion Power Meghnaghat power station,Oil,107.1,"MW, basis not stated",operating,2011.0,Orion Power Meghnaghat Ltd [100%],,23.611555,90.593226,gem_gogpt
+276882,Orion Power Rupsha power station,Oil,110.5,"MW, basis not stated",operating,2018.0,Orion Power Ruphsa Ltd [100%],,22.767114,89.584801,gem_gogpt
+276883,Orion Power Sonargaon power station,Oil,109.8,"MW, basis not stated",operating,2019.0,Orion Power Sonargaon Ltd [100%],,23.607029,90.573162,gem_gogpt
+276884,Paramount Baghabari power station,Oil,216.0,"MW, basis not stated",operating,2018.0,Paramount BTrac Energy Ltd [100%],,24.132738,89.594794,gem_gogpt
+276887,Precision energy power station,Gas,60.0,"MW, basis not stated",operating,2008.0,Precision Energy Ltd [100%],,24.04551,91.018652,gem_gogpt
+276888,RPCL Gazipur power station,Oil,163.9,"MW, basis not stated",operating,2012.0,Rural Power Company Ltd [100%],,23.990993,90.344339,gem_gogpt
+276890,Rupsha power station,Gas,800.0,"MW, basis not stated",construction,2027.0,North-West Power Generation Co Ltd [100%],,22.853987,89.551191,gem_gogpt
+276892,Sayedpur power station,Oil,150.0,"MW, basis not stated",construction,2026.0,Bangladesh Power Development Board [100%],,25.782652,88.897118,gem_gogpt
+276894,Shiddhirgonj Peaking power station,Gas,210.0,"MW, basis not stated",operating,2010.0,Electricity Generation Company of Bangladesh Ltd [100%],,23.683172,90.526097,gem_gogpt
+276895,Shiddhirgonj Thermal power station,Gas,210.0,"MW, basis not stated",operating,2015.0,Bangladesh Power Development Board [100%],,23.682719,90.525111,gem_gogpt
+276898,Sikalbaha Peaking power station,Gas,150.0,"MW, basis not stated",operating,2010.0,Bangladesh Power Development Board [100%],,22.323513,91.863078,gem_gogpt
+276899,Sikalbaha power station,Gas,225.0,"MW, basis not stated",operating,2017.0,Bangladesh Power Development Board [100%],,22.323513,91.863078,gem_gogpt
+276900,Sirajgonj power station,Gas,1089.0,"MW, basis not stated",operating,2014.0,North-West Power Generation Co Ltd [100%]; Sembcorp Industries Ltd [100%],,24.386142,89.743267,gem_gogpt
+276901,Sreepur power station,Oil,163.0,"MW, basis not stated",operating,2025.0,B-R Powergen Ltd [100%],,24.22987,90.52823,gem_gogpt
+276902,Summit Barisal power plant,Oil,119.5,"MW, basis not stated",operating,2016.0,Summit Power Ltd [40%]; Summit Barisal Power Ltd [60%],,22.659245,90.335928,gem_gogpt
+276903,Summit Gazipur I power station,Oil,147.3,"MW, basis not stated",operating,2018.0,Ace Alliance Power Ltd [64%]; unknown [36%],,23.99458,90.337796,gem_gogpt
+276904,Summit Gazipur II power station,Oil,307.4,"MW, basis not stated",operating,2018.0,Summit Gazipur II Power Ltd [80%]; Summit Power Ltd [20%],,23.994702,90.337828,gem_gogpt
+276905,Summit Khulna (KPCL) power station,Oil,119.0,"MW, basis not stated",operating,1998.0,Khulna Power Company Ltd [82%]; Summit Power Ltd [17%],,22.866567,89.538835,gem_gogpt
+276909,UANPL Anwara power station,Oil,314.1,"MW, basis not stated",operating,2019.0,unknown [1%]; United Anwara Power Ltd [99%],,22.231956,91.827789,gem_gogpt
+276910,UJPL Jamalpur power station,Oil,123.8,"MW, basis not stated",operating,2019.0,United Jamalpur Power Ltd [99%]; unknown [1%],,24.901461,89.988298,gem_gogpt
+276911,UMPL Mymensingh power station,Oil,205.4,"MW, basis not stated",operating,2015.0,United Mymensingh Power Ltd [100%],,24.900503,89.988247,gem_gogpt
+276912,UPGD Anwara power station,Gas,590.0,"MW, basis not stated",construction,2026.0,United Power Generation & Distribution Company Ltd [100%],,22.233716,91.865981,gem_gogpt
+276913,Unique Meghnaghat power station,Gas,584.0,"MW, basis not stated",operating,2024.0,Unique Meghnaghat Power Ltd [100%],,23.616284,90.613311,gem_gogpt
+276914,United Payra power plant,Oil,157.1,"MW, basis not stated",operating,2021.0,United Payra Power Ltd [100%],,22.370304,90.322186,gem_gogpt

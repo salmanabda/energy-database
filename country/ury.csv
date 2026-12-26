@@ -1,0 +1,83 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+17246,Alto Cielo PV Solar Plant,Solar PV,26.0,MWdc,operating,2016.0,Solarpack [100%],Solarpack,-30.419342,-57.45999,"gem_gspt, gppd, osm"
+17247,Arapey Solar,Solar PV,10.0,"MW, basis not stated",,,,Giacotte S. A.,-30.871795,-57.454352,"gppd, osm"
+17248,Casalko solar farm,Solar PV,1.8,MWdc,operating,2017.0,,Casalko,-32.209676,-58.005055,"gem_gspt, gppd, osm"
+17249,Del Litoral solar farm,Solar PV,17.0,MWdc,operating,2017.0,Atlas Renewable Energy [100%],Jolipark S. A.,-31.439934,-57.864292,"gem_gspt, gppd, osm"
+17250,DICANO,Solar PV,11.25,"MW, basis not stated",,,,,-32.296,-58.025,gppd
+17251,El Naranjal Solar Plant,Solar PV,58.8,MWdc,operating,2017.0,Atlas Renewable Energy [100%],Atlas Renewable Energy,-31.261535,-57.872032,"gem_gspt, gppd, osm"
+17252,FENIMA,Solar PV,9.5,"MW, basis not stated",,,,,-32.296,-58.02,gppd
+17253,La Jacinta Solar Plant,Solar PV,65.0,MWdc,operating,2015.0,Invenergy LLC [100%],Fotowatio Renewable Ventures (FRV),-31.430563,-57.90798,"gem_gspt, gppd, osm"
+17254,Menafra solar farm,Solar PV,24.0,MWdc,operating,2017.0,,Giacote,-32.607588,-57.437823,"gem_gspt, gppd, osm"
+17255,Natelu solar farm,Solar PV,11.1,MWdc,operating,2017.0,Solaria Energía y Medio Ambiente SA [100%],Solaria Energía y Medio Ambiente,-33.260901,-57.991558,"gem_gspt, gppd, osm"
+17256,PETILCORAN,Solar PV,9.5,"MW, basis not stated",,,,,-32.296,-58.015,gppd
+17257,Raditon,Solar PV,8.0,"MW, basis not stated",,,,Raditon S. A.,-32.386669,-58.133049,"gppd, osm"
+17951,Punta del Tigre solar farm,Solar PV,30.0,MWdc,operating,,Administración Nacional de Usinas y Transmisiones Eléctricas CO LTD,UTE,-34.75062,-56.553776,"gem_gspt, osm"
+17958,Vignano / TS / Abril,Solar PV,3.0,"MW, basis not stated",,,,,-32.295012,-58.024063,osm
+17959,Casa Blanca Solar Project,Solar PV,30.2,MWdc,operating,2017.0,,Dianco; Fenima; Petilcoran,-32.287396,-58.028083,"gem_gspt, osm"
+152093,Alur Bella Union power station,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",operating,,Alcoholes del Uruguay SA [100%],Alcoholes del Uruguay,-30.3300941,-57.6218843,"gem_bioenergy, gppd"
+152094,Bioener Rivera power station,"Other (biomass, waste, geothermal, ...)",12.0,"MW, basis not stated",operating,,Bioener SA [100%],Bioener,-30.93764,-55.5584676,"gem_bioenergy, gppd"
+152095,CARACOLES 1 del PARQUE EÓLICO ING. EMANUELE CAMBILARGIU,Wind,10.0,"MW, basis not stated",,,,,-34.6269,-54.9575,gppd
+152097,Arias wind farm,Wind,70.0,"MW, basis not stated",operating,2017.0,Administracion Nacional De Usinas y Trasmisiones Eléctricas [100%],Administracion Nacional De Usinas y Trasmisiones Eléctricas,-33.835,-56.5686,"gem_wind, gppd"
+152098,Constitución hydroelectric plant,Hydro,333.0,"MW, basis not stated",operating,1982.0,UTE [100%],UTE,-33.0558,-57.4519,"gem_hydro, gppd"
+152099,CTR,Gas,212.0,"MW, basis not stated",,,,,-34.8265,-56.2366,gppd
+152101,Rincón Del Bonete hydroelectric plant,Hydro,152.0,"MW, basis not stated",operating,1945.0,UTE [100%],UTE,-32.8312,-56.4217,"gem_hydro, gppd"
+152102,ENGRAW,Wind,3.6,"MW, basis not stated",,,,,-34.2042,-55.748,gppd
+152103,Fenirol power station,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",operating,,,,-31.6979956,-55.9320558,"gem_bioenergy, gppd"
+152104,Galofer power station,"Other (biomass, waste, geothermal, ...)",14.0,"MW, basis not stated",operating,,,Galofer,-33.2505059,-54.4021102,"gem_bioenergy, gppd"
+152105,Juan Pablo Terra wind farm,Wind,67.2,"MW, basis not stated",operating,2014.0,Administracion Nacional De Usinas y Trasmisiones Eléctricas [100%],Administracion Nacional De Usinas y Trasmisiones Eléctricas,-30.4881,-57.1013,"gem_wind, gppd"
+152106,LAS ROSAS,"Other (biomass, waste, geothermal, ...)",1.2,"MW, basis not stated",,,,,-34.8189,-54.9721,gppd
+152107,LIDERDAT,"Other (biomass, waste, geothermal, ...)",5.0,"MW, basis not stated",,,,,-32.3035,-58.0887,gppd
+152109,Luz De Loma wind farm,Wind,20.0,"MW, basis not stated",operating,2014.0,Grupo Fortuny [100%],Grupo Fortuny,-33.8831,-56.3947,"gem_wind, gppd"
+152110,Luz De Rio wind farm,Wind,50.0,"MW, basis not stated",operating,2014.0,Luz de Rio SA [100%],Luz de Rio,-33.8831,-56.3947,"gem_wind, gppd"
+152111,MARYSTAY,Wind,2.0,"MW, basis not stated",,,,,-34.6323,-56.5932,gppd
+152112,Melowind wind farm,Wind,50.0,"MW, basis not stated",operating,2015.0,Atlantica Sustainable Infrastructure Ltd [100%],Atlantica Sustainable Infrastructure,-32.6053,-54.2364,"gem_wind, gppd"
+152113,Minas wind farm,Wind,42.0,"MW, basis not stated",operating,2014.0,Akuo Energy SAS [100%],Akuo Energy,-34.4613,-55.3167,"gem_wind, gppd"
+152114,Montes del Plata power station,"Other (biomass, waste, geothermal, ...)",180.0,"MW, basis not stated",operating,2014.0,Celulosa y Energía Punta Pereira SA [100%],Celulosa y Energía Punta Pereira,-34.2248,-58.0497,"gem_bioenergy, gppd"
+152115,José Battle y Ordoñez power station,Oil,70.0,"MW, basis not stated",operating,2010.0,Administracion Nacional De Usinas y Trasmisiones Eléctricas [100%],,-34.885275,-56.197189,"gem_gogpt, gppd"
+152116,Nuevo Manantial wind farm,Wind,14.0,"MW, basis not stated",operating,2008.0,Nuevo Manantial SA,Nuevo Manantial,-34.2855,-54.0536,"gem_wind, gppd"
+152117,Pampa (Nordex) wind farm,Wind,141.6,"MW, basis not stated",operating,2016.0,Nordex [100%],Administracion Nacional De Usinas y Trasmisiones Eléctricas; República Administradora de Fondos de Inversión SA (RAFISA),-32.2045,-56.2159,"gem_wind, gppd"
+152118,18 De Julio wind farm,Wind,10.0,"MW, basis not stated",operating,2016.0,Orofino; Private Individual - Gerardo Zambrano; Barraca Deambrosi SA; Private Investor - Gonxalo Charbonnier,Ventus Engineering,-33.6585,-53.5648,"gem_wind, gppd"
+152119,Artilleros wind farm,Wind,65.1,"MW, basis not stated",operating,2014.0,Eletrobras SA; Administracion Nacional De Usinas y Trasmisiones Eléctricas,Eletrobras; Administracion Nacional De Usinas y Trasmisiones Eléctricas,-34.3482,-57.5812,"gem_wind, gppd"
+152122,Florida wind farm,Wind,50.0,"MW, basis not stated",operating,2014.0,Akuo Energy SAS,Akuo Energy,-34.0957,-56.1036,"gem_wind, gppd"
+152124,PARQUE EÓLICO JULIETA,Wind,3.6,"MW, basis not stated",,,,,-33.0857,-55.1711,gppd
+152125,Kiyú wind farm,Wind,49.2,"MW, basis not stated",operating,2017.0,Cobra Group [100%],Cobra Group,-34.653,-56.7881,"gem_wind, gppd"
+152126,PARQUE EÓLICO LIBERTAD,Wind,7.7,"MW, basis not stated",,,,,-34.6346,-56.5865,gppd
+152128,Kentilux wind farm,Wind,17.2,"MW, basis not stated",operating,2011.0,Sudestada [100%],Sudestada,-34.7404,-56.5757,"gem_wind, gppd"
+152129,PARQUE EÓLICO MALDONADO,Wind,50.0,"MW, basis not stated",,,,,-34.5154,-54.9075,gppd
+152131,PARQUE EÓLICO MARÍA LUZ,Wind,9.75,"MW, basis not stated",,,,,-34.2931,-56.5275,gppd
+152132,PARQUE EÓLICO NUEVO PASTORALE I,Wind,49.2,"MW, basis not stated",,,,,-33.8948,-56.9202,gppd
+152133,PARQUE EÓLICO ROSARIO,Wind,9.0,"MW, basis not stated",,,,,-34.2265,-57.3366,gppd
+152134,PARQUE EÓLICO SOLÍS DE MATAOJO,Wind,10.0,"MW, basis not stated",,,,,-34.6403,-55.5541,gppd
+152135,Rosario Ventus I wind farm,Wind,9.0,"MW, basis not stated",operating,2015.0,,,-34.2743,-57.3433,"gem_wind, gppd"
+152136,PARQUE EÓLICO VILLA RODRÍGUEZ,Wind,10.0,"MW, basis not stated",,,,,-34.3783,-56.5944,gppd
+152137,Peralta wind farm,Wind,58.8,"MW, basis not stated",operating,2015.0,,Enercon,-32.6048,-56.4118,"gem_wind, gppd"
+152139,PONLAR,"Other (biomass, waste, geothermal, ...)",7.5,"MW, basis not stated",,,,,-31.0751,-55.7559,gppd
+152140,Punta del Tigre A power station,Gas,300.0,"MW, basis not stated",operating,2006.0,Administracion Nacional De Usinas y Trasmisiones Eléctricas [100%],,-34.7498,-56.5411,"gem_gogpt, gppd"
+152141,PUNTA DEL TIGRE A,Oil,300.0,"MW, basis not stated",,,,,-34.75,-56.5422,gppd
+152142,Rincón De Baygorria hydroelectric plant,Hydro,108.0,"MW, basis not stated",operating,1960.0,UTE [100%],UTE,-32.8735,-56.8059,"gem_hydro, gppd"
+152144,SAN GREGORIO,Oil,1.44,"MW, basis not stated",,,,,-32.6135,-55.8344,gppd
+152145,SANTA FE,Wind,1.8,"MW, basis not stated",,,,,-34.6512,-56.5844,gppd
+152148,TURBINA RÍO BRANCO,Oil,4.3,"MW, basis not stated",,,,,-32.6576,-53.3357,gppd
+152149,UPM power station,"Other (biomass, waste, geothermal, ...)",160.0,"MW, basis not stated",operating,2007.0,UPM SA [100%],UPM,-33.121,-58.2551,"gem_bioenergy, gppd"
+152150,Valentines wind farm,Wind,70.0,"MW, basis not stated",operating,2016.0,Inter-American Investment Corporation (IIC); Banco Bilbao Vizcaya Argentaria SA (BBVA); Administracion Nacional De Usinas y Trasmisiones Eléctricas; China Co-financing Fund for Latin America and the Caribbean (China - LAC Cooperation Fund),Areaflin,-33.2899,-55.1006,"gem_wind, gppd"
+152151,Uruply power station,"Other (biomass, waste, geothermal, ...)",12.0,"MW, basis not stated",operating,,Lumin Productos Forestales LLC [100%],,-31.6418861,-55.9018558,"gem_bioenergy, gppd"
+152152,ZENDALEATHER,Gas,3.72,"MW, basis not stated",,,,,-34.8467,-56.2347,gppd
+181848,DataCenter de Google Uruguay,Data center,,,,,,Google,-34.815242,-55.995001,osm_dc
+178148,Datacenter Ingeniero José Luis Massera,Data center,,,,,,ANTEL,-34.72514,-55.947255,osm_dc
+247969,Cerneral solar farm,Solar PV,1.0,MWdc,operating,,,Cerneral,-32.6534,-56.1109,gem_gspt
+247972,Giacote PV Solar Project,Solar PV,20.0,MWdc,operating,,Sky Solar Holdings Ltd [100%],Sky Solar Holdings,-32.6848,-57.6034,gem_gspt
+247973,Gylpin solar farm,Solar PV,1.0,MWdc,operating,,,Gylpin,-32.6534,-56.1109,gem_gspt
+247978,Vingano solar farm,Solar PV,9.5,MWdc,operating,,,Vingano,-32.6534,-56.1109,gem_gspt
+247979,Yarnel solar farm,Solar PV,9.5,MWdc,operating,2017.0,,Yarnel,-32.6534,-56.1109,gem_gspt
+263878,Campo Palomas wind farm,Wind,70.0,"MW, basis not stated",operating,2017.0,Invenergy LLC [100%],Invenergy,-31.1207,-57.5542,gem_wind
+263879,Carapé wind farm,Wind,91.0,"MW, basis not stated",operating,2015.0,Cubico Sustainable Investments,,-34.3602,-54.6948,gem_wind
+263880,Cerro Grande wind farm,Wind,50.0,"MW, basis not stated",operating,2017.0,PlusPetrol SA [100%],Enercon,-32.2828,-53.9223,gem_wind
+263885,Los Caracoles wind farm,Wind,20.0,"MW, basis not stated",operating,2008.0,Administracion Nacional De Usinas y Trasmisiones Eléctricas [100%],Administracion Nacional De Usinas y Trasmisiones Eléctricas,-34.6501,-54.967,gem_wind
+263887,Luz De Mar wind farm,Wind,18.0,"MW, basis not stated",operating,2014.0,Grupo Fortuny [100%],Grupo Fortuny,-33.8831,-56.3947,gem_wind
+263889,Maldonado wind farm,Wind,100.0,"MW, basis not stated",operating,2014.0,Alarde GmbH & Co KG [100%],Alarde; R del Este,-34.4091,-54.8797,gem_wind
+263895,Palmatir wind farm,Wind,50.0,"MW, basis not stated",operating,2014.0,Atlantica Sustainable Infrastructure Ltd [100%],Atlantica Sustainable Infrastructure,-32.4919,-56.3551,gem_wind
+263898,Santa Rita wind farm (Uruguay),Wind,70.0,"MW, basis not stated",operating,,,Eletrobras; Administracion Nacional De Usinas y Trasmisiones Eléctricas,-31.3881,-57.9603,gem_wind
+263900,Talas De Maciel wind farm,Wind,100.0,"MW, basis not stated",operating,2014.0,Cubico Sustainable Investments [100%]; Abengoa SA [100%],Cubico Sustainable Investments; Abengoa,-33.6273,-56.6969,gem_wind
+273665,UPM Paso de los Toros power station,"Other (biomass, waste, geothermal, ...)",310.0,"MW, basis not stated",operating,2023.0,UPM SA [100%],UPM,-32.866,-56.5354,gem_bioenergy
+281322,Punta del Tigre B power station,Gas,532.2,"MW, basis not stated",operating,2019.0,Administracion Nacional De Usinas y Trasmisiones Eléctricas [100%],,-34.752191,-56.542386,gem_gogpt
+281323,UTE Central Termica La Tablada power station,Oil,200.0,"MW, basis not stated",operating,1992.0,Administracion Nacional De Usinas y Trasmisiones Eléctricas [100%],,-34.82643,-56.235589,gem_gogpt

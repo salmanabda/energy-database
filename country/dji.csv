@@ -1,0 +1,9 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+135969,Boulaos power station,Oil,108.0,"MW, basis not stated",operating,1999.0,,,11.57537,43.15705,"gem_gogpt, gppd"
+205373,Ali Sabieh solar farm,Solar PV,15.0,"MW, basis not stated",operating,2010.0,,,11.1524,42.71,gem_gspt
+205374,Dikhil solar farm,Solar PV,20.0,"MW, basis not stated",operating,2019.0,,,11.1076,42.3701,gem_gspt
+205375,Djibouti Solar Park,Solar PV,60.0,"MW, basis not stated",operating,2021.0,,,11.5754,43.1401,gem_gspt
+205376,Gulf of Tadjoura solar farm,Solar PV,25.0,"MW, basis not stated",operating,2022.0,,,11.7874,42.8794,gem_gspt
+205377,Lake Assal solar farm,Solar PV,30.0,"MW, basis not stated",operating,2020.0,,,11.6388,42.4677,gem_gspt
+205378,Obock solar farm,Solar PV,10.0,"MW, basis not stated",operating,2020.0,,,11.9673,43.2868,gem_gspt
+254956,Ghoubet wind farm,Wind,59.0,"MW, basis not stated",operating,2023.0,Red Sea Power [100%],Red Sea Wind Energy S.A.E. (RSWE),11.5484,42.4504,gem_wind

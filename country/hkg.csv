@@ -1,0 +1,18 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+132975,Black Point power station,Gas,3800.5,"MW, basis not stated",operating,1996.0,Castle Peak Power Co Ltd [100%],China Light and Power,22.413823,113.91098,"gem_gogpt, gppd"
+132981,CKI Lamma power station,Coal,1050.0,"MW, basis not stated",operating,1992.0,Hong Kong Electric Co Ltd [100%],,22.2188909,114.1082183,"gem_coal, gppd"
+133009,Castle Peak power station,Coal,3060.0,"MW, basis not stated",operating,1985.0,Castle Peak Power Co Ltd [100%],,22.3750979,113.9205405,"gem_coal, gppd"
+134415,CKI Lamma power station,Gas,1995.0,"MW, basis not stated",operating,1991.0,Hong Kong Electric Co Ltd [100%],,22.2188909,114.1082183,"gem_gogpt, gppd"
+134732,Penny's Bay power station,Oil,300.0,"MW, basis not stated",operating,1992.0,Castle Peak Power Co Ltd [100%],,22.320682,114.041712,"gem_gogpt, gppd"
+182988,South Lantau Submarine Cable Station,Data center,,,,,,,22.225197,113.929423,osm_dc
+183420,Government Data Centre Complex,Data center,,,,,,,22.339872,114.148115,osm_dc
+178720,Digital Realty Kin Tak HKG11,Data center,,,,,,Digital Realty,22.370381,114.129042,osm_dc
+180425,Mega IDC,Data center,,,under construction,,,,22.293967,114.274406,osm_dc
+177287,Mega Plus,Data center,,,,,,,22.293365,114.274437,osm_dc
+183975,,Data center,,,,,,,22.294907,114.274446,osm_dc
+183976,,Data center,,,,,,,22.294112,114.274374,osm_dc
+184670,Hospital Authority Supporting Services Centre,Data center,,,,,醫院管理局 Hospital Authority,,22.28336,113.94089,osm_dc
+175246,MEGA Gateway,Data center,,,,,,,22.365128,114.11904,osm_dc
+175285,Mega IDC,Data center,,,,,,,22.29487,114.274519,osm_dc
+218636,Plover Cove Reservoir solar farm,Solar PV,1.0,"MW, basis not stated",operating,2017.0,,,22.4769,114.2611,gem_gspt
+273357,Shek Kwu Chau power station,"Other (biomass, waste, geothermal, ...)",60.0,"MW, basis not stated",operating,2026.0,Keppel Seghers Hong Kong Ltd [100%],Keppel Infrastructure Holdings Pte LTD (Keppel Infrastructure),22.1892,113.9877,gem_bioenergy

@@ -1,0 +1,9 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+6782,Mubuga solar project,Solar PV,6.0,MWac,operating,2021.0,,,-3.375495,29.987406,"gem_gspt, gppd, osm"
+131580,Kabu,Hydro,20.0,"MW, basis not stated",,,,,-2.89,29.12,gppd
+131581,Mpanda Burundi,Hydro,10.4,"MW, basis not stated",,,,,-3.0833,29.3944,gppd
+131582,Rwegura,Hydro,19.17,"MW, basis not stated",,,,,-2.9319,29.5194,gppd
+190514,Bubanza SB solar project,Solar PV,8.0,MWac,operating,2021.0,,,-3.1479,29.3625,gem_gspt
+265463,Jiji hydroelectric plant,Hydro,35.0,"MW, basis not stated",operating,2025.0,Government of Burundi,,-3.8871,29.5662,gem_hydro
+273472,SOSUMO Mill power station,"Other (biomass, waste, geothermal, ...)",2.0,"MW, basis not stated",operating,,Société Sucrière du Moso SARL [100%],Société Sucrière du Moso,-4.0270149,30.1557553,gem_bioenergy
+281422,Centrale Interpetrol power station,Gas,30.0,"MW, basis not stated",operating,2017.0,Interpetrol Energy SA [100%],,-3.354048,29.382185,gem_gogpt

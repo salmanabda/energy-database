@@ -1,0 +1,1162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Utility-scale solar PV plant in 3D | Joule Intelligence</title>
+<style>
+:root {
+  --bg: #f4f5f7;
+  --card: #fbfbfa;
+  --border: #d8dde6;
+  --border-strong: #94a3b8;
+  --text: #181c24;
+  --muted: #5a6475;
+  --accent: #0369a1;
+  --accent-soft: #e0f2fe;
+  --accent-warm: #d97706;
+  --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0;
+  background: var(--bg); color: var(--text);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+.pv-page {
+  width: min(1160px, 100% - 20px);
+  margin: 12px auto 28px;
+  display: flex; flex-direction: column; gap: 10px;
+}
+.pv-header {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;
+}
+.pv-title-block { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.pv-fig {
+  font-family: var(--mono); font-size: 11px; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--muted);
+}
+.pv-title { margin: 0; font-size: 15px; font-weight: 600; letter-spacing: -0.01em; }
+.pv-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.pv-btn {
+  appearance: none; border: 1px solid var(--border); background: #ffffff; color: var(--text);
+  font-family: var(--sans); font-size: 12px; font-weight: 500; padding: 5px 10px;
+  border-radius: 6px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+.pv-btn:hover { background: #f1f5f9; border-color: var(--border-strong); }
+.pv-btn.active { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+.pv-dot { width: 7px; height: 7px; border-radius: 999px; background: #22c55e; }
+.pv-btn.paused .pv-dot { background: #94a3b8; }
+.pv-sun-ctrl {
+  display: inline-flex; align-items: center; gap: 6px; background: #ffffff;
+  border: 1px solid var(--border); border-radius: 6px; padding: 3px 8px;
+  font-size: 11.5px; color: var(--muted); font-family: var(--mono);
+}
+.pv-sun-ctrl input[type="range"] { width: 78px; accent-color: var(--accent-warm); cursor: pointer; }
+
+.pv-card {
+  position: relative; background: var(--card); border: 1px solid var(--border);
+  border-radius: 8px; box-shadow: 0 1px 2px rgba(15,23,42,0.04), 0 8px 24px rgba(15,23,42,0.04);
+  overflow: hidden;
+}
+#viewport {
+  position: relative; width: 100%; aspect-ratio: 2250 / 1275; max-height: 76vh; min-height: 300px;
+  background: linear-gradient(180deg, #fcfdff 0%, #f1f5f9 100%);
+  overflow: hidden;
+}
+#gl { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+#gl:active { cursor: grabbing; }
+#pins-svg {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  pointer-events: none; overflow: visible;
+}
+.pin-item { pointer-events: auto; cursor: pointer; outline: none; }
+.pin-item:hover .pin-bg, .pin-item:focus-visible .pin-bg { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 1.8; }
+.pin-item.selected .pin-bg { fill: var(--accent); stroke: #0c4a6e; stroke-width: 1.8; }
+.pin-item.selected text { fill: #ffffff; }
+
+.hud-tl {
+  pointer-events: none; position: absolute; top: 10px; left: 12px;
+  font-family: var(--mono); font-size: 11px; color: var(--muted);
+  background: rgba(255,255,255,0.86); backdrop-filter: blur(4px);
+  padding: 3px 8px; border-radius: 5px; border: 1px solid rgba(216,221,230,0.9);
+}
+.hud-bl {
+  pointer-events: none; position: absolute; bottom: 8px; left: 12px;
+  font-size: 11px; color: var(--muted);
+  background: rgba(255,255,255,0.82); padding: 2px 7px; border-radius: 4px;
+}
+.hud-br { position: absolute; bottom: 8px; right: 10px; display: flex; gap: 4px; }
+.z-btn {
+  width: 26px; height: 26px; border-radius: 5px; border: 1px solid var(--border);
+  background: rgba(255,255,255,0.92); color: var(--text); font-family: var(--mono);
+  font-size: 13px; cursor: pointer;
+}
+.z-btn:hover { background: #f1f5f9; }
+
+.pv-info-bar {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 9px 14px; border-top: 1px solid var(--border); background: #ffffff;
+  font-size: 13px; min-height: 40px;
+}
+.pv-info-text { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.pv-info-num {
+  font-family: var(--mono); font-size: 11px; font-weight: 700;
+  background: var(--accent); color: #ffffff; padding: 1px 6px; border-radius: 999px;
+}
+.pv-info-name { font-weight: 600; color: var(--text); }
+.pv-info-fn { color: var(--muted); }
+.pv-status { font-family: var(--mono); font-size: 11px; color: var(--muted); white-space: nowrap; }
+
+.pv-parts-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 6px;
+}
+.pv-part-btn {
+  appearance: none; border: 1px solid var(--border); background: #ffffff; color: var(--text);
+  border-radius: 6px; padding: 6px 8px; font-size: 12px; text-align: left; cursor: pointer;
+  display: flex; align-items: center; gap: 7px; transition: background 0.14s, border-color 0.14s;
+}
+.pv-part-btn:hover { background: #f1f5f9; border-color: var(--border-strong); }
+.pv-part-btn.selected { background: var(--accent-soft); border-color: var(--accent); color: #0c4a6e; font-weight: 600; }
+.pv-part-badge {
+  flex: none; width: 20px; height: 20px; border-radius: 999px; background: #f1f5f9;
+  border: 1px solid var(--border); font-family: var(--mono); font-size: 10.5px; font-weight: 700;
+  display: inline-flex; align-items: center; justify-content: center; color: var(--text);
+}
+.pv-part-btn.selected .pv-part-badge { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+
+.pv-notes {
+  background: #ffffff; border: 1px solid var(--border); border-radius: 8px;
+  padding: 10px 14px; font-size: 12px; color: var(--muted);
+  display: grid; grid-template-columns: 1fr 1fr; gap: 14px;
+}
+.pv-notes h3 {
+  margin: 0 0 5px; font-size: 11px; font-family: var(--mono);
+  text-transform: uppercase; letter-spacing: 0.06em; color: var(--text);
+}
+.pv-notes ul { margin: 0; padding-left: 16px; line-height: 1.45; }
+
+@media (max-width: 640px) {
+  .pv-page { width: calc(100% - 10px); margin: 6px auto 18px; gap: 6px; }
+  .pv-title { font-size: 13px; }
+  .pv-fig { font-size: 10px; }
+  .pv-btn { padding: 4px 7px; font-size: 11px; }
+  .pv-sun-ctrl { padding: 2px 6px; font-size: 10.5px; }
+  .pv-sun-ctrl input[type="range"] { width: 58px; }
+  #viewport { aspect-ratio: 4 / 3; min-height: 260px; }
+  .hud-bl { display: none; }
+  .hud-tl { font-size: 9.5px; padding: 2px 6px; }
+  .pv-info-bar { flex-direction: column; align-items: flex-start; gap: 3px; padding: 7px 9px; font-size: 11.5px; }
+  .pv-status { white-space: normal; font-size: 10px; }
+  .pv-parts-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px; }
+  .pv-part-btn { padding: 5px 6px; font-size: 10.5px; }
+  .pv-notes { grid-template-columns: 1fr; gap: 8px; font-size: 11.5px; }
+}
+</style>
+<!-- joule-anatomy-brand -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+body.iso[data-theme="light"]{--anatomy-page:#ffffff;--anatomy-card:#fbfcfd;--anatomy-paper:#fbfcfd;
+  --anatomy-text:#4a5b74;--anatomy-strong:#0e2240;--anatomy-muted:#6b7b91;--anatomy-blue:#1450a3}
+body.iso{font-family:Inter,system-ui,sans-serif;font-size:15px}
+body.iso .iso-page{margin-top:36px}
+.ja-hero{background:#0e2240;color:#fff;padding:clamp(28px,4vw,52px) max(5vw,16px)}
+.ja-hero .ja-wrap{max-width:1100px;margin:0 auto}
+.ja-hero .ja-kicker{font:600 12.5px/1 Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#f2a93b;margin:0 0 12px}
+.ja-hero h1{font:600 clamp(30px,4.6vw,48px)/1.08 "Source Serif 4",Georgia,serif;letter-spacing:-.02em;margin:0;color:#fff;text-wrap:balance}
+.ja-hero p.ja-lead{color:#c9d6e6;max-width:66ch;font:17px/1.55 Inter,system-ui,sans-serif;margin:14px 0 0}
+.ja-hero p.ja-tip{color:#9fb2c9;max-width:80ch;font:13.5px/1.5 Inter,system-ui,sans-serif;margin:12px 0 0}
+</style>
+<script>document.documentElement.classList.add("light");document.documentElement.classList.remove("dark");</script><style>
+body.m3d{margin:0;padding:0;background:#fff}
+.m3d-wrap{max-width:1100px;margin:32px auto 72px;padding:0 16px}
+</style><style>:root{--bg:#fff}.pv-title-block{display:none}.pv-page{width:100%;margin-top:0}</style><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512' width='512' height='512'%3E%3Crect width='512' height='512' rx='96' fill='%230e2240'/%3E%3Cg transform='translate(76,60) scale(3.6)'%3E%3Ccircle cx='50' cy='13' r='8' fill='%23f2a93b'/%3E%3Cpath d='M20 57 A30 30 0 0 1 80 57 Z' fill='%23ffffff'/%3E%3Cpath d='M44.6 27.5 A30 30 0 0 1 55.4 27.5 L55.4 57 L44.6 57 Z' fill='%232b8fd6'/%3E%3Crect x='24' y='61' width='52' height='20' fill='%23ffffff'/%3E%3Crect x='14' y='85' width='72' height='7' rx='2' fill='%23ffffff'/%3E%3C/g%3E%3C/svg%3E"><style>@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap");
+.gs-top{background:#0e2240;color:#c9d6e6;font:12.5px/1 "Inter",system-ui,sans-serif;padding:8px 24px;display:flex;gap:18px;
+  justify-content:space-between;flex-wrap:wrap}
+.gs-top a{color:#fff;text-decoration:none}.gs-top a:hover{text-decoration:underline}
+.gs-head{background:#fff;color:#0e2240;display:flex;align-items:center;gap:22px;padding:0 24px;min-height:64px;flex-wrap:wrap;
+  font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;position:relative;z-index:1000;border-bottom:1px solid #d9e1ea}
+.gs-brand{display:flex;align-items:center;gap:11px;color:#0e2240;text-decoration:none;font:600 19px/1 "Source Serif 4",Georgia,serif}
+.gs-brand .jo-logo{display:block;height:36px;width:auto}
+.gs-brand b{font:400 13px/1 "Inter",system-ui,sans-serif;color:#5b6b80;margin-left:2px}
+.gs-nav{display:flex;flex-wrap:wrap;gap:0;margin-left:auto;align-self:stretch}
+.gs-nav a{color:#0e2240;text-decoration:none;padding:0 11px;font-size:14px;font-weight:500;display:flex;align-items:center;
+  border-bottom:2px solid transparent;margin-bottom:-1px}
+.gs-nav a:hover{color:#1450a3}
+.gs-nav a.on{color:#1450a3;border-bottom-color:#1450a3}
+.gs-nav a:focus-visible,.gs-brand:focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+.gs-menu{display:none;margin-left:auto;background:none;border:1px solid #d9e1ea;color:#0e2240;border-radius:4px;
+  padding:4px 10px;font-size:18px;cursor:pointer}
+.gs-dd{position:relative;display:flex;align-items:stretch}
+.gs-dd>button{background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;color:#0e2240;font:500 14px "Inter",system-ui,sans-serif;
+  padding:0 11px;cursor:pointer;display:flex;align-items:center;gap:4px}
+.gs-dd>button:after{content:"";border:4px solid transparent;border-top-color:currentColor;margin-top:4px}
+.gs-dd.on>button{color:#1450a3;border-bottom-color:#1450a3}.gs-dd>button:hover{color:#1450a3}
+.gs-dd>button:focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+.gs-sub{display:none;position:absolute;top:100%;left:0;min-width:230px;background:#fff;border:1px solid #d9e1ea;border-radius:0 0 6px 6px;
+  box-shadow:0 8px 20px rgba(14,34,64,.12);padding:6px 0;z-index:1001}
+.gs-dd:hover .gs-sub,.gs-dd:focus-within .gs-sub{display:block}
+.gs-sub a{display:block;padding:8px 16px;border:0;margin:0;font-weight:400}.gs-sub a.on{color:#1450a3;font-weight:600;border:0}
+.gs-sub a small{display:block;color:#5b6b80;font-size:12px}
+.gs-sub.wide{columns:2;column-gap:0;min-width:520px;left:auto;right:0}.gs-dd:last-child .gs-sub{left:auto;right:0}.gs-sub.wide a{break-inside:avoid}
+.gs-sub b.gs-sh{display:block;padding:8px 16px 2px;font:600 11px "Inter",system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#5b6b80;break-after:avoid}
+@media(max-width:1020px){.gs-menu{display:block}.gs-nav{display:none;width:100%;padding-bottom:10px;flex-direction:column}
+  .gs-nav.open{display:flex}.gs-nav a{padding:9px 4px;border-bottom:0}
+  .gs-dd{flex-direction:column;align-items:stretch}.gs-dd>button{padding:9px 4px;border:0;justify-content:flex-start}
+  .gs-sub{display:block;position:static;box-shadow:none;border:0;padding:0 0 4px 14px;min-width:0}.gs-sub a{padding:7px 4px}
+  .gs-sub.wide{columns:1;min-width:0}.gs-sub b.gs-sh{padding:8px 4px 2px}}
+.gs-foot{border-top:3px solid #f2a93b;background:#0e2240;color:#a9bbd0;font:13.5px/1.7 "Inter",system-ui,sans-serif;padding:40px 24px 30px;margin-top:64px}
+.gs-foot a{color:#e3ebf5;text-decoration:none}.gs-foot a:hover{text-decoration:underline}
+.gs-foot .in{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:24px 40px}
+.gs-foot h4{color:#fff;font:600 14px/1.3 "Inter",sans-serif;margin:0 0 8px}
+.gs-foot .nm{color:#fff;font:600 18px/1.3 "Source Serif 4",Georgia,serif;margin-bottom:6px}
+.gs-foot .legal{max-width:1200px;margin:28px auto 0;padding-top:16px;border-top:1px solid rgba(255,255,255,.12);font-size:12.5px}
+@media(max-width:760px){.gs-foot .in{grid-template-columns:1fr 1fr}.gs-top>span:first-child{display:none}.gs-top>span+span{margin-left:auto}}
+</style><style>
+.th-tabs{display:flex;flex-wrap:wrap;gap:0;margin:0 0 18px;border-bottom:1px solid #d9e1ea;font:500 14.5px/1 "Inter",system-ui,sans-serif}
+.th-tabs a{padding:11px 14px;color:#33465f;text-decoration:none;border-bottom:2px solid transparent;margin-bottom:-1px}
+.th-tabs a:hover{color:#1450a3}.th-tabs a.on{color:#1450a3;border-bottom-color:#1450a3;font-weight:600}
+.th-tabs a:focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+.th-tabbar{background:#fff;border-bottom:1px solid #d9e1ea;padding:0 max(5vw,16px)}
+.th-tabbar .th-tabs{margin:0;border-bottom:0;max-width:1280px}
+</style></head>
+<body class="m3d">
+<div class="gs-top" data-ji="1"><span>Energy data, sourced value by value</span><span><span id="ji-member"><a href="/research/login" style="font-weight:600">Members sign in</a> <span style="opacity:.5">|</span></span> <a href="../../contact.html">Contact</a></span></div><script>(function(){var s=document.getElementById('ji-member');if(!s||location.protocol!=='https:')return;var a=s.querySelector('a');if(a)a.href='/research/login?next='+encodeURIComponent(location.pathname);if(document.cookie.indexOf('ji_in=')<0)return;fetch('/research/me',{credentials:'same-origin'}).then(function(r){return r.json()}).then(function(m){if(!m.name)return;var n=document.createElement('span');n.textContent=m.name;s.innerHTML='&#128100; '+n.innerHTML+' &middot; <a href="/research/logout" style="font-weight:600">Sign out</a> <span style="opacity:.5">|</span> ';}).catch(function(){});})();</script><header class="gs-head"><a class="gs-brand" href="../../index.html"><svg class="jo-logo" role="img" aria-label="Joule Intelligence" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 312 56" width="201" height="36"><g transform="translate(4,4) scale(0.48)"><circle cx="50" cy="13" r="8" fill="#f2a93b"/><path d="M20 57 A30 30 0 0 1 80 57 Z" fill="#0e2240"/><path d="M44.6 27.5 A30 30 0 0 1 55.4 27.5 L55.4 57 L44.6 57 Z" fill="#2b8fd6"/><rect x="24" y="61" width="52" height="20" fill="#0e2240"/><rect x="14" y="85" width="72" height="7" rx="2" fill="#0e2240"/></g><path d="M65.23 21.490000000000002 68.23 21.79C68.32 32.8 68.35 33.43 68.35 35.71C68.35 38.89 68.29 40.72 67.96 42.31L67.3 41.8C66.37 41.08 65.83 40.84 64.93 40.84C63.97 40.84 63.22 41.23 63.01 42.46C63.25 43.72 64.45 44.17 66.07 44.17C67.54 44.17 68.95 43.66 70.18 42.13C71.59 40.42 71.98 38.65 71.98 33.85V29.259999999999998C71.98 26.71 71.98 24.22 72.03999999999999 21.76L74.59 21.490000000000002V20.080000000000002H65.23ZM83.86 40.42C87.88 40.42 91.09 37.66 91.09 32.83C91.09 28.0 87.69999999999999 25.21 83.86 25.21C79.99 25.21 76.63 28.03 76.63 32.83C76.63 37.63 79.81 40.42 83.86 40.42ZM83.86 38.98C81.67 38.98 80.53 37.0 80.53 32.86C80.53 28.72 81.67 26.68 83.86 26.68C86.02 26.68 87.22 28.72 87.22 32.86C87.22 37.0 86.02 38.98 83.86 38.98ZM104.14 40.27 109.24000000000001 40.0V38.77L107.41 38.41V29.740000000000002L107.5 25.72L107.11 25.39L102.01 26.08V27.19L103.93 27.58L103.81 36.22C102.73 37.27 101.5 37.93 100.39 37.93C99.04 37.93 98.32000000000001 37.15 98.32000000000001 34.9V29.740000000000002L98.47 25.72L98.11 25.39L92.89 26.020000000000003V27.19L94.84 27.61L94.75 35.02C94.69 38.98 96.31 40.42 98.8 40.42C100.69 40.42 102.43 39.49 103.9 37.63ZM110.83 40.0H118.63V38.77L116.56 38.38C116.53 36.82 116.5 35.26 116.5 33.7V22.51L116.61999999999999 18.25L116.17 17.98L110.74 19.330000000000002V20.5L112.92999999999999 20.8V33.7C112.92999999999999 35.26 112.89999999999999 36.82 112.86999999999999 38.38L110.83 38.77ZM127.63 26.68C129.16 26.68 130.20999999999998 27.700000000000003 130.20999999999998 29.77C130.20999999999998 30.85 129.85 31.48 128.29 31.48H124.24C124.47999999999999 27.91 126.07 26.68 127.63 26.68ZM127.78 40.42C130.87 40.42 132.51999999999998 39.13 133.78 36.94L132.97 36.28C131.89 37.51 130.63 38.05 128.92 38.05C126.25 38.05 124.36 36.31 124.21 32.89H133.45C133.57 32.44 133.63 31.9 133.63 31.240000000000002C133.63 27.61 131.2 25.21 127.63 25.21C123.64 25.21 120.46 28.21 120.46 32.980000000000004C120.46 37.72 123.39999999999999 40.42 127.78 40.42Z" fill="#0e2240"/><path d="M144.97 40V38.59L149.08 38.14H149.83L154 38.59V40ZM147.46 40Q147.52 38.47 147.535 36.94Q147.55 35.41 147.55 33.835Q147.55 32.26 147.55 30.7V29.41Q147.55 27.85 147.55 26.29Q147.55 24.73 147.535 23.17Q147.52 21.61 147.46 20.08H151.51Q151.48 21.58 151.45 23.14Q151.42 24.7 151.42 26.26Q151.42 27.82 151.42 29.41V30.7Q151.42 32.23 151.42 33.79Q151.42 35.35 151.45 36.895Q151.48 38.44 151.51 40ZM144.97 21.49V20.08H154V21.49L149.83 21.94H149.08ZM156.19 40V38.77L159.25 38.17H160.69L163.6 38.77V40ZM158.11 40Q158.14 39.31 158.155 38.185Q158.17 37.06 158.185 35.845Q158.2 34.63 158.2 33.7V32.11Q158.2 31.27 158.185 30.7Q158.17 30.13 158.155 29.62Q158.14 29.11 158.11 28.51L155.98 28.24V27.13L160.99 25.21L161.47 25.51L161.77 28.93V28.99V33.7Q161.77 34.63 161.785 35.845Q161.8 37.06 161.815 38.185Q161.83 39.31 161.86 40ZM165.31 40V38.77L168.31 38.17H169.75L172.72 38.77V40ZM167.17 40Q167.2 39.31 167.215 38.2Q167.23 37.09 167.245 35.875Q167.26 34.66 167.26 33.7V30.88Q167.26 29.08 166.765 28.405Q166.27 27.73 165.16 27.73Q164.53 27.73 163.87 27.955Q163.21 28.18 162.52 28.645Q161.83 29.11 161.08 29.86L160.84 28.3H161.26Q162.07 27.28 162.97 26.605Q163.87 25.93 164.845 25.57Q165.82 25.21 166.78 25.21Q168.73 25.21 169.78 26.5Q170.83 27.79 170.83 30.58V33.7Q170.83 34.66 170.845 35.875Q170.86 37.09 170.875 38.2Q170.89 39.31 170.92 40ZM177.67 27.43V25.63H183.13V27.43ZM179.68 40.42Q177.91 40.42 176.875 39.52Q175.84 38.62 175.84 36.64Q175.84 35.98 175.855 35.365Q175.87 34.75 175.87 33.88V27.43H173.65V25.9L177.28 25.45L175.84 26.53L177.22 21.49H179.62L179.47 26.23V26.83V36.31Q179.47 37.42 179.905 37.93Q180.34 38.44 181.06 38.44Q181.54 38.44 181.96 38.245Q182.38 38.05 182.89 37.69L183.61 38.44Q183.22 39.07 182.65 39.52Q182.08 39.97 181.345 40.195Q180.61 40.42 179.68 40.42ZM191.95 40.42Q189.76 40.42 188.11 39.55Q186.46 38.68 185.545 37.015Q184.63 35.35 184.63 32.98Q184.63 30.58 185.59 28.84Q186.55 27.1 188.185 26.155Q189.82 25.21 191.8 25.21Q193.6 25.21 194.935 25.96Q196.27 26.71 197.035 28.06Q197.8 29.41 197.8 31.24Q197.8 31.75 197.755 32.155Q197.71 32.56 197.62 32.89H186.22V31.48H192.46Q193.66 31.48 194.02 31.03Q194.38 30.58 194.38 29.77Q194.38 28.72 194.05 28.03Q193.72 27.34 193.135 27.01Q192.55 26.68 191.8 26.68Q190.96 26.68 190.165 27.235Q189.37 27.79 188.875 29.05Q188.38 30.31 188.38 32.5Q188.38 34.33 188.98 35.575Q189.58 36.82 190.645 37.435Q191.71 38.05 193.09 38.05Q194.38 38.05 195.355 37.615Q196.33 37.18 197.14 36.28L197.95 36.94Q197.32 38.02 196.51 38.8Q195.7 39.58 194.59 40Q193.48 40.42 191.95 40.42ZM199.36 40V38.77L202.48 38.17H203.89L207.16 38.77V40ZM201.37 40Q201.4 38.95 201.415 37.9Q201.43 36.85 201.445 35.8Q201.46 34.75 201.46 33.7V20.8L199.27 20.5V19.33L204.7 17.98L205.15 18.25L205.03 22.51V33.7Q205.03 34.75 205.045 35.8Q205.06 36.85 205.075 37.9Q205.09 38.95 205.12 40ZM208.66 40V38.77L211.78 38.17H213.19L216.46 38.77V40ZM210.67 40Q210.7 38.95 210.715 37.9Q210.73 36.85 210.745 35.8Q210.76 34.75 210.76 33.7V20.8L208.57 20.5V19.33L214 17.98L214.45 18.25L214.33 22.51V33.7Q214.33 34.75 214.345 35.8Q214.36 36.85 214.375 37.9Q214.39 38.95 214.42 40ZM218.17 40V38.77L221.2 38.17H222.64L225.58 38.77V40ZM220.06 40Q220.09 39.31 220.105 38.185Q220.12 37.06 220.135 35.845Q220.15 34.63 220.15 33.7V32.29Q220.15 31.06 220.135 30.235Q220.12 29.41 220.06 28.51L217.93 28.24V27.13L223.33 25.21L223.81 25.51L223.72 29.74V33.7Q223.72 34.63 223.735 35.845Q223.75 37.06 223.765 38.185Q223.78 39.31 223.81 40ZM221.8 22.6Q220.84 22.6 220.195 22Q219.55 21.4 219.55 20.47Q219.55 19.51 220.195 18.91Q220.84 18.31 221.8 18.31Q222.73 18.31 223.39 18.91Q224.05 19.51 224.05 20.47Q224.05 21.4 223.39 22Q222.73 22.6 221.8 22.6ZM232.99 47.02Q230.89 47.02 229.615 46.54Q228.34 46.06 227.755 45.265Q227.17 44.47 227.17 43.51Q227.17 42.73 227.575 42.07Q227.98 41.41 228.88 40.84Q229.78 40.27 231.22 39.82L231.52 40.06Q230.98 40.48 230.635 40.915Q230.29 41.35 230.14 41.8Q229.99 42.25 229.99 42.82Q229.99 43.69 230.41 44.275Q230.83 44.86 231.655 45.145Q232.48 45.43 233.71 45.43Q235.36 45.43 236.44 45.085Q237.52 44.74 238.06 44.125Q238.6 43.51 238.6 42.76Q238.6 41.8 237.97 41.185Q237.34 40.57 235.84 40.57H232.63Q231.97 40.57 231.4 40.525Q230.83 40.48 230.38 40.39V40.27Q229.24 39.97 228.64 39.325Q228.04 38.68 228.04 37.69Q228.04 36.79 228.655 35.89Q229.27 34.99 230.59 33.94V33.61L231.67 34.12Q231.13 34.69 230.875 35.14Q230.62 35.59 230.62 36.07Q230.62 36.85 231.1 37.21Q231.58 37.57 232.6 37.57H236.11Q238.06 37.57 239.26 38.065Q240.46 38.56 241.015 39.445Q241.57 40.33 241.57 41.56Q241.57 42.61 241 43.585Q240.43 44.56 239.35 45.34Q238.27 46.12 236.665 46.57Q235.06 47.02 232.99 47.02ZM233.65 34.96Q231.82 34.96 230.515 34.375Q229.21 33.79 228.535 32.695Q227.86 31.6 227.86 30.1Q227.86 28.6 228.55 27.505Q229.24 26.41 230.545 25.81Q231.85 25.21 233.68 25.21Q234.73 25.21 235.6 25.405Q236.47 25.6 237.145 25.975Q237.82 26.35 238.33 26.86L238.42 26.95Q238.93 27.55 239.215 28.345Q239.5 29.14 239.5 30.1Q239.5 31.57 238.795 32.665Q238.09 33.76 236.785 34.36Q235.48 34.96 233.65 34.96ZM233.62 33.7Q234.46 33.7 235.045 33.235Q235.63 32.77 235.93 31.945Q236.23 31.12 236.23 30.01Q236.23 28.93 235.93 28.135Q235.63 27.34 235.075 26.92Q234.52 26.5 233.71 26.5Q232.9 26.5 232.315 26.95Q231.73 27.4 231.43 28.195Q231.13 28.99 231.13 30.1Q231.13 31.18 231.415 31.99Q231.7 32.8 232.255 33.25Q232.81 33.7 233.62 33.7ZM237.28 27.58V26.68H237.49L241.3 25.18L241.75 25.48V27.58ZM250.33 40.42Q248.14 40.42 246.49 39.55Q244.84 38.68 243.925 37.015Q243.01 35.35 243.01 32.98Q243.01 30.58 243.97 28.84Q244.93 27.1 246.565 26.155Q248.2 25.21 250.18 25.21Q251.98 25.21 253.315 25.96Q254.65 26.71 255.415 28.06Q256.18 29.41 256.18 31.24Q256.18 31.75 256.135 32.155Q256.09 32.56 256 32.89H244.6V31.48H250.84Q252.04 31.48 252.4 31.03Q252.76 30.58 252.76 29.77Q252.76 28.72 252.43 28.03Q252.1 27.34 251.515 27.01Q250.93 26.68 250.18 26.68Q249.34 26.68 248.545 27.235Q247.75 27.79 247.255 29.05Q246.76 30.31 246.76 32.5Q246.76 34.33 247.36 35.575Q247.96 36.82 249.025 37.435Q250.09 38.05 251.47 38.05Q252.76 38.05 253.735 37.615Q254.71 37.18 255.52 36.28L256.33 36.94Q255.7 38.02 254.89 38.8Q254.08 39.58 252.97 40Q251.86 40.42 250.33 40.42ZM258.37 40V38.77L261.43 38.17H262.87L265.78 38.77V40ZM260.29 40Q260.32 39.31 260.335 38.185Q260.35 37.06 260.365 35.845Q260.38 34.63 260.38 33.7V32.11Q260.38 31.27 260.365 30.7Q260.35 30.13 260.335 29.62Q260.32 29.11 260.29 28.51L258.16 28.24V27.13L263.17 25.21L263.65 25.51L263.95 28.93V28.99V33.7Q263.95 34.63 263.965 35.845Q263.98 37.06 263.995 38.185Q264.01 39.31 264.04 40ZM267.49 40V38.77L270.49 38.17H271.93L274.9 38.77V40ZM269.35 40Q269.38 39.31 269.395 38.2Q269.41 37.09 269.425 35.875Q269.44 34.66 269.44 33.7V30.88Q269.44 29.08 268.945 28.405Q268.45 27.73 267.34 27.73Q266.71 27.73 266.05 27.955Q265.39 28.18 264.7 28.645Q264.01 29.11 263.26 29.86L263.02 28.3H263.44Q264.25 27.28 265.15 26.605Q266.05 25.93 267.025 25.57Q268 25.21 268.96 25.21Q270.91 25.21 271.96 26.5Q273.01 27.79 273.01 30.58V33.7Q273.01 34.66 273.025 35.875Q273.04 37.09 273.055 38.2Q273.07 39.31 273.1 40ZM284.02 40.42Q281.8 40.42 280.18 39.52Q278.56 38.62 277.675 36.955Q276.79 35.29 276.79 32.95Q276.79 30.49 277.78 28.765Q278.77 27.04 280.45 26.125Q282.13 25.21 284.17 25.21Q285.64 25.21 286.84 25.765Q288.04 26.32 288.82 27.25Q289.6 28.18 289.72 29.32Q289.54 30.01 289.135 30.34Q288.73 30.67 288.04 30.67Q287.23 30.67 286.72 30.16Q286.21 29.65 286.09 28.57L285.58 26.17L287.38 27.37Q286.66 26.98 285.955 26.83Q285.25 26.68 284.59 26.68Q283.51 26.68 282.58 27.295Q281.65 27.91 281.095 29.2Q280.54 30.49 280.54 32.44Q280.54 34.39 281.155 35.62Q281.77 36.85 282.805 37.45Q283.84 38.05 285.1 38.05Q285.82 38.05 286.495 37.885Q287.17 37.72 287.785 37.33Q288.4 36.94 288.97 36.25L289.81 36.94Q289.24 38.05 288.43 38.83Q287.62 39.61 286.54 40.015Q285.46 40.42 284.02 40.42ZM299.02 40.42Q296.83 40.42 295.18 39.55Q293.53 38.68 292.615 37.015Q291.7 35.35 291.7 32.98Q291.7 30.58 292.66 28.84Q293.62 27.1 295.255 26.155Q296.89 25.21 298.87 25.21Q300.67 25.21 302.005 25.96Q303.34 26.71 304.105 28.06Q304.87 29.41 304.87 31.24Q304.87 31.75 304.825 32.155Q304.78 32.56 304.69 32.89H293.29V31.48H299.53Q300.73 31.48 301.09 31.03Q301.45 30.58 301.45 29.77Q301.45 28.72 301.12 28.03Q300.79 27.34 300.205 27.01Q299.62 26.68 298.87 26.68Q298.03 26.68 297.235 27.235Q296.44 27.79 295.945 29.05Q295.45 30.31 295.45 32.5Q295.45 34.33 296.05 35.575Q296.65 36.82 297.715 37.435Q298.78 38.05 300.16 38.05Q301.45 38.05 302.425 37.615Q303.4 37.18 304.21 36.28L305.02 36.94Q304.39 38.02 303.58 38.8Q302.77 39.58 301.66 40Q300.55 40.42 299.02 40.42Z" fill="#1450a3"/></svg></a><button class="gs-menu" aria-label="Menu" aria-expanded="false" onclick="var n=this.nextElementSibling;n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button><nav class="gs-nav" aria-label="Main"><div class="gs-dd on"><button type="button" aria-haspopup="true">Technologies</button><div class="gs-sub"><a href="../../technologies.html" class=on>All technologies<small>Reports, concept maps and explainers for 21 technologies</small></a><a href="../../tech/solar-pv.html">Solar PV</a><a href="../../tech/onshore-wind.html">Onshore wind</a><a href="../../tech/offshore-wind.html">Offshore wind</a><a href="../../tech/battery-storage.html">Battery storage</a><a href="../../tech/hydropower.html">Hydropower</a><a href="../../tech/nuclear.html">Nuclear</a><a href="../../tech/gas-power.html">Gas power</a><a href="../../tech/hydrogen.html">Hydrogen</a><a href="../../tech/transmission.html">Transmission</a></div></div><div class="gs-dd"><button type="button" aria-haspopup="true">Data</button><div class="gs-sub wide"><b class="gs-sh">Maps</b><a href="../../map.html">Power plants<small>Every plant on one map, with sources</small></a><a href="../../datacenters.html">Data centers<small>Data-centre sites worldwide</small></a><a href="../../infra-map.html">Energy infrastructure<small>Lines, substations and pipelines</small></a><a href="../../ogim.html">Oil and gas<small>Wells, pipelines and terminals worldwide</small></a><a href="../../geothermal-map.html">Geothermal potential<small>Heat flow, depth to heat and plants by type</small></a><b class="gs-sh">Markets and grids</b><a href="../../electricity.html">Electricity by country<small>Generation, demand and mix</small></a><a href="../../fuel-prices.html">Fuel prices<small>Gas, oil and coal prices</small></a><a href="../../uk-carbon.html">UK grid carbon<small>Carbon intensity, updated nightly</small></a><a href="../../grid-hours.html">Grid carbon by hour</a><a href="../../ev-market.html">EV market</a><a href="../../energy-explorer.html">Energy explorer</a><b class="gs-sh">Files</b><a href="../../tables.html">Tables and downloads<small>The same records as tables and CSV</small></a><a href="../../sources.html">Sources and licences</a></div></div><div class="gs-dd"><button type="button" aria-haspopup="true">Research</button><div class="gs-sub"><a href="../../reports-library.html">Reports<small>Technology, grid and country reports</small></a><a href="../../reports.html">Cost intelligence<small>Global prices, regions and countries</small></a><a href="../../research/index.html">Research studies<small>Pre-registered studies</small></a></div></div><div class="gs-dd"><button type="button" aria-haspopup="true">Tools</button><div class="gs-sub"><a href="../../tools.html">All tools<small>Calculators and explorers, grouped by technology</small></a><a href="../../tools.html#h-solar-pv">Solar PV tools</a><a href="../../tools.html#h-battery-storage">Battery storage tools</a><a href="../../tools.html#h-electric-vehicles">Electric vehicle tools</a><a href="../../tools.html#h-power-grids">Power grid tools</a><a href="../../tools.html#h-oil-gas-coal">Oil, gas and coal tools</a><a href="../../tools.html#h-all-energy">All-energy tools</a></div></div><div class="gs-dd"><button type="button" aria-haspopup="true">Media</button><div class="gs-sub"><a href="../../news.html">News<small>Energy news and research, by technology</small></a><a href="../../podcast.html">Podcast<small>Monthly episodes, with chapters and transcripts</small></a><a href="../../video.html">Video<small>Short explainers</small></a></div></div><div class="gs-dd"><button type="button" aria-haspopup="true">About</button><div class="gs-sub"><a href="../../services.html">Services</a><a href="../../about.html">About</a><a href="../../methodology.html">Methodology<small>How every value is checked</small></a><a href="../../contact.html">Contact</a></div></div></nav></header><div class="th-tabbar"><nav class="th-tabs" aria-label="Solar photovoltaics pages"><a href="../solar-pv.html">Report</a><a href="../media/solar-pv.html">Watch and listen</a><a href="../maps/solar-pv.html">Concept map</a><a href="../anatomy/solar-pv.html">Plant anatomy</a><a href="../module-anatomy/solar-pv.html">Module anatomy</a><a href="../cell-anatomy/solar-pv.html">TOPCon cell</a><a href="../utility-scale-solar-pv/solar-pv.html">PV plant anatomy</a><a href="../utility-scale-solar-pv-3d/solar-pv.html" class=on aria-current=page>PV plant in 3D</a></nav></div><header class="ja-hero"><div class="ja-wrap"><p class="ja-kicker">Solar PV · Single-axis tracking</p><h1>Utility-scale solar PV plant in 3D</h1><p class="ja-lead">The same plant as a model you can turn: the tracker rows following the sun, the string inverters, the medium-voltage transformer station, the plant substation and the grid line, with the weather station and the control building. The part numbers are the same as in the anatomy drawing.</p><p class="ja-tip">Drag to orbit and scroll or use the + and − buttons to zoom. The buttons jump to the whole plant, the exploded module and tracker row, or the section across two rows; Tracking pauses the sun and the power flow, and the numbered pins and chips pick out each part. The model is schematic: only four tracker rows are drawn and distances are shortened.</p></div></header><div class="m3d-wrap">
+<main class="pv-page">
+  <header class="pv-header">
+    <div class="pv-title-block">
+      <span class="pv-fig">Fig 2 · WebGL 3D</span>
+      <h1 class="pv-title">Utility-Scale Solar PV Plant (Single-Axis Bifacial Trackers)</h1>
+    </div>
+    <div class="pv-controls">
+      <button id="btn-plant" type="button" class="pv-btn active">Plant View</button>
+      <button id="btn-explode" type="button" class="pv-btn">Explode</button>
+      <button id="btn-section" type="button" class="pv-btn">Section</button>
+      <button id="btn-run" type="button" class="pv-btn"><span class="pv-dot"></span><span id="run-label">Tracking</span></button>
+      <label class="pv-sun-ctrl" title="Manual solar position">
+        <span>Sun</span>
+        <input id="sun-slider" type="range" min="4" max="96" value="28" />
+        <span id="sun-readout">34°E</span>
+      </label>
+    </div>
+  </header>
+
+  <section class="pv-card">
+    <div id="viewport">
+      <canvas id="gl"></canvas>
+      <svg id="pins-svg" aria-label="Numbered interactive part pins 1 to 14"></svg>
+      <div class="hud-tl" id="hud-mode">PLANT VIEW · TRACKING &amp; POWER FLOW ACTIVE</div>
+      <div class="hud-bl">Drag to orbit · Scroll to zoom · Click pins 1–14 to inspect</div>
+      <div class="hud-br">
+        <button id="btn-zin" type="button" class="z-btn" title="Zoom in">+</button>
+        <button id="btn-zout" type="button" class="z-btn" title="Zoom out">−</button>
+      </div>
+    </div>
+    <div class="pv-info-bar">
+      <div id="pv-info-text" class="pv-info-text">
+        <span class="pv-info-fn">Click any numbered pin (1–14) or part button below to inspect its function.</span>
+      </div>
+      <div id="pv-status" class="pv-status">WEBGL 3D · SINGLE-AXIS TRACKERS &amp; POWER FLOW ACTIVE</div>
+    </div>
+  </section>
+
+  <section class="pv-parts-grid" aria-label="Numbered solar PV plant components">
+    <button type="button" class="pv-part-btn" data-part="pv_modules"><span class="pv-part-badge">1</span><span>PV modules</span></button><button type="button" class="pv-part-btn" data-part="tracker"><span class="pv-part-badge">2</span><span>Single-axis tracker and torque tube</span></button><button type="button" class="pv-part-btn" data-part="drive_motor"><span class="pv-part-badge">3</span><span>Tracker drive motor</span></button><button type="button" class="pv-part-btn" data-part="piles"><span class="pv-part-badge">4</span><span>Piles and foundations</span></button><button type="button" class="pv-part-btn" data-part="string_cables"><span class="pv-part-badge">5</span><span>String cables</span></button><button type="button" class="pv-part-btn" data-part="string_inverters"><span class="pv-part-badge">6</span><span>String inverters</span></button><button type="button" class="pv-part-btn" data-part="ac_cables"><span class="pv-part-badge">7</span><span>AC collection cables</span></button><button type="button" class="pv-part-btn" data-part="mv_station"><span class="pv-part-badge">8</span><span>Medium-voltage transformer station</span></button><button type="button" class="pv-part-btn" data-part="mv_collector"><span class="pv-part-badge">9</span><span>Medium-voltage collector lines</span></button><button type="button" class="pv-part-btn" data-part="substation"><span class="pv-part-badge">10</span><span>Plant substation and main transformer</span></button><button type="button" class="pv-part-btn" data-part="grid_line"><span class="pv-part-badge">11</span><span>Grid line</span></button><button type="button" class="pv-part-btn" data-part="weather_station"><span class="pv-part-badge">12</span><span>Weather station</span></button><button type="button" class="pv-part-btn" data-part="control_building"><span class="pv-part-badge">13</span><span>Control building and plant controller</span></button><button type="button" class="pv-part-btn" data-part="roads_fence"><span class="pv-part-badge">14</span><span>Access roads and fence</span></button>
+  </section>
+
+  <section class="pv-notes" aria-label="Assumed dimensions and scale notes">
+    <div>
+      <h3>Assumed Representative Sizes</h3>
+      <ul><li>Module class: generic utility-scale bifacial glass-glass module (~2.3 m × 1.1 m), 1-in-portrait (1P) on a N–S horizontal single-axis tracker</li><li>Tracker geometry: ~5.5 m row pitch, ~2.3 m collector chord (GCR ≈ 0.42), ~1.5 m torque-tube pivot height, ±55° mechanical tilt range with backtracking</li><li>Driven steel H-piles: ~1.5 m above grade with ~1.8–2.2 m soil embedment (generic firm-soil assumption)</li><li>Electrical hierarchy: DC strings -> field string inverters -> pad-mounted MV transformer station -> plant HV substation -> overhead transmission line</li></ul>
+    </div>
+    <div>
+      <h3>Not to Scale</h3>
+      <ul><li>Plant footprint is compressed to four representative tracker rows so array, MV station, substation, weather mast, control building, and grid line fit one view.</li><li>Cable diameters, trench widths, module glass/cell layer thicknesses (in exploded view), and tracker torque tubes are enlarged for visual legibility.</li><li>Clearances between the PV array, MV transformer station, plant substation, and transmission tower are shortened relative to real utility-scale setbacks.</li></ul>
+    </div>
+  </section>
+</main>
+
+<script>
+(() => {
+  const PARTS = [{"num":1,"id":"pv_modules","name":"PV modules","fn":"Bifacial glass-glass silicon modules converting direct sunlight and ground-reflected albedo into DC electricity.","group":"array"},{"num":2,"id":"tracker","name":"Single-axis tracker and torque tube","fn":"North-south rotating steel torque tube with mounting rails and bearings that tilts modules east to west.","group":"array"},{"num":3,"id":"drive_motor","name":"Tracker drive motor","fn":"Slew-drive gearbox and electric motor mounted on the center pile to rotate the torque tube with the sun.","group":"array"},{"num":4,"id":"piles","name":"Piles and foundations","fn":"Galvanized driven steel H-piles anchored into the soil to carry tracker weight and wind loads.","group":"array"},{"num":5,"id":"string_cables","name":"String cables","fn":"UV-resistant DC wiring routed along the tracker row to connect module strings to the string inverter.","group":"dc"},{"num":6,"id":"string_inverters","name":"String inverters","fn":"Field-mounted power electronics converting variable DC from multiple module strings into synchronized low-voltage AC.","group":"ac"},{"num":7,"id":"ac_cables","name":"AC collection cables","fn":"Buried low-voltage three-phase cables carrying inverter AC output to the medium-voltage transformer station.","group":"ac"},{"num":8,"id":"mv_station","name":"Medium-voltage transformer station","fn":"Pad-mounted step-up transformer and switchgear raising low-voltage AC to medium-voltage collector level.","group":"mv"},{"num":9,"id":"mv_collector","name":"Medium-voltage collector lines","fn":"Underground medium-voltage cables aggregating power from transformer stations to the plant substation.","group":"mv"},{"num":10,"id":"substation","name":"Plant substation and main transformer","fn":"High-voltage switchyard and main power transformer stepping collector power up to transmission voltage.","group":"grid"},{"num":11,"id":"grid_line","name":"Grid line","fn":"Overhead transmission tower and three-phase conductors exporting plant output to the utility grid.","group":"grid"},{"num":12,"id":"weather_station","name":"Weather station","fn":"Meteorological mast with pyranometers and anemometer measuring irradiance, wind speed, and temperature.","group":"aux"},{"num":13,"id":"control_building","name":"Control building and plant controller","fn":"Site operations enclosure housing SCADA servers, protection relays, and the power plant controller.","group":"aux"},{"num":14,"id":"roads_fence","name":"Access roads and fence","fn":"Compacted gravel O&M roadways and perimeter security fencing with gated site access.","group":"site"}];
+  const WORLD = {"ground":{"x":-208,"y":-102,"w":416,"d":204},"soilBottom":-20,"subsoilSplit":-10,"groundZ":0,"trackerRows":[{"x":-162,"y0":-68,"y1":68,"piles":[-56,-24,4,32,60],"driveY":4,"hero":false},{"x":-124,"y0":-68,"y1":68,"piles":[-56,-24,4,32,60],"driveY":4,"hero":false},{"x":-86,"y0":-68,"y1":68,"piles":[-56,-24,4,32,60],"driveY":4,"hero":false},{"x":-48,"y0":-68,"y1":68,"piles":[-56,-24,4,32,60],"driveY":4,"hero":true}],"tracker":{"pivotZ":14,"pileEmbedZ":-14,"chordW":20,"moduleGapY":1.4,"moduleLenY":10.6,"modulesPerRow":11},"inverters":[{"x":-14,"y":-44,"z":0},{"x":-14,"y":4,"z":0},{"x":-14,"y":48,"z":0}],"road":{"mainX":4,"mainW":16,"eastBranchY":-8,"eastBranchW":12},"mvStation":{"x":48,"y":26,"w":36,"d":30},"weatherStation":{"x":42,"y":-66,"mastH":34},"controlBuilding":{"x":92,"y":-64,"w":44,"d":26,"h":18},"substation":{"x":138,"y":20,"w":56,"d":52},"gridTower":{"x":186,"y":-48,"baseW":14,"height":76}};
+  const PART_BY_ID = Object.fromEntries(PARTS.map(p => [p.id, p]));
+
+  const viewport = document.getElementById("viewport");
+  const canvas = document.getElementById("gl");
+  const pinsSvg = document.getElementById("pins-svg");
+  const infoText = document.getElementById("pv-info-text");
+  const statusEl = document.getElementById("pv-status");
+  const hudMode = document.getElementById("hud-mode");
+  const btnPlant = document.getElementById("btn-plant");
+  const btnExplode = document.getElementById("btn-explode");
+  const btnSection = document.getElementById("btn-section");
+  const btnRun = document.getElementById("btn-run");
+  const runLabel = document.getElementById("run-label");
+  const sunSlider = document.getElementById("sun-slider");
+  const sunReadout = document.getElementById("sun-readout");
+  const partBtns = [...document.querySelectorAll(".pv-part-btn")];
+
+  const gl = canvas.getContext("webgl", { antialias: true, alpha: true, powerPreference: "high-performance" });
+  if (!gl) {
+    viewport.innerHTML = '<div style="padding:24px;font-size:13px;">WebGL unavailable. Open utility-scale-solar-pv.html for the vector SVG isometric cutaway.</div>';
+    return;
+  }
+
+  function compile(type, src) {
+    const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s);
+    if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s));
+    return s;
+  }
+  function makeProg(vs, fs) {
+    const p = gl.createProgram();
+    gl.attachShader(p, compile(gl.VERTEX_SHADER, vs));
+    gl.attachShader(p, compile(gl.FRAGMENT_SHADER, fs));
+    gl.linkProgram(p);
+    if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(p));
+    return p;
+  }
+
+  // Clean architectural WebGL shader with dynamic sun lighting, soft ground-contact AO,
+  // subtle specular highlights on PV glass/metal, and selection dim/highlight.
+  const SOLID_VS = `
+    attribute vec3 aPos;
+    attribute vec3 aNorm;
+    attribute vec3 aCol;
+    attribute float aPart;
+    attribute float aSpec;
+    uniform mat4 uMvp;
+    uniform mat4 uModel;
+    uniform mat3 uNormMat;
+    varying vec3 vWorld;
+    varying vec3 vNorm;
+    varying vec3 vCol;
+    varying float vPart;
+    varying float vSpec;
+    void main() {
+      vec4 wp = uModel * vec4(aPos, 1.0);
+      vWorld = wp.xyz;
+      vNorm = normalize(uNormMat * aNorm);
+      vCol = aCol;
+      vPart = aPart;
+      vSpec = aSpec;
+      gl_Position = uMvp * vec4(aPos, 1.0);
+    }
+  `;
+
+  const SOLID_FS = `
+    precision mediump float;
+    varying vec3 vWorld;
+    varying vec3 vNorm;
+    varying vec3 vCol;
+    varying float vPart;
+    varying float vSpec;
+    uniform vec3 uSunDir;
+    uniform vec3 uCamPos;
+    uniform float uSelectedPart;
+    uniform float uAlpha;
+
+    void main() {
+      vec3 N = normalize(vNorm);
+      vec3 L = normalize(uSunDir);
+      vec3 V = normalize(uCamPos - vWorld);
+      vec3 H = normalize(L + V);
+
+      // Soft hemisphere + directional sun + cool sky fill
+      float hemi = 0.5 + 0.5 * N.z;
+      float ndl = max(dot(N, L), 0.0);
+      float fill = max(dot(N, normalize(vec3(-0.4, 0.7, 0.55))), 0.0) * 0.24;
+      float ao = mix(0.84, 1.0, smoothstep(-2.0, 14.0, vWorld.z));
+
+      vec3 light = (vec3(0.46, 0.49, 0.53) * mix(0.84, 1.08, hemi)
+                  + vec3(0.62, 0.60, 0.56) * ndl
+                  + vec3(0.32, 0.36, 0.42) * fill) * ao;
+
+      float spec = pow(max(dot(N, H), 0.0), 34.0) * vSpec * (0.35 + 0.65 * ndl);
+      vec3 col = vCol * light + vec3(0.95, 0.98, 1.0) * spec;
+
+      // Subtle selection focus dimming for non-selected parts
+      if (uSelectedPart > 0.5) {
+        if (abs(vPart - uSelectedPart) < 0.25) {
+          col = mix(col, vec3(0.05, 0.55, 0.85), 0.14);
+        } else if (vPart > 0.5) {
+          col = mix(col, vec3(0.92, 0.94, 0.96), 0.48);
+        }
+      }
+
+      gl_FragColor = vec4(col, uAlpha);
+    }
+  `;
+
+  const prog = makeProg(SOLID_VS, SOLID_FS);
+  const loc = {
+    aPos: gl.getAttribLocation(prog, "aPos"),
+    aNorm: gl.getAttribLocation(prog, "aNorm"),
+    aCol: gl.getAttribLocation(prog, "aCol"),
+    aPart: gl.getAttribLocation(prog, "aPart"),
+    aSpec: gl.getAttribLocation(prog, "aSpec"),
+    uMvp: gl.getUniformLocation(prog, "uMvp"),
+    uModel: gl.getUniformLocation(prog, "uModel"),
+    uNormMat: gl.getUniformLocation(prog, "uNormMat"),
+    uSunDir: gl.getUniformLocation(prog, "uSunDir"),
+    uCamPos: gl.getUniformLocation(prog, "uCamPos"),
+    uSelectedPart: gl.getUniformLocation(prog, "uSelectedPart"),
+    uAlpha: gl.getUniformLocation(prog, "uAlpha"),
+  };
+
+  // Minimal 4x4 matrix math (column-major WebGL)
+  const mat4 = {
+    identity() { return new Float32Array([1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1]); },
+    mul(a, b) {
+      const o = new Float32Array(16);
+      for (let c = 0; c < 4; c++)
+        for (let r = 0; r < 4; r++)
+          o[c*4+r] = a[r]*b[c*4] + a[4+r]*b[c*4+1] + a[8+r]*b[c*4+2] + a[12+r]*b[c*4+3];
+      return o;
+    },
+    perspective(fovRad, aspect, near, far) {
+      const f = 1 / Math.tan(fovRad / 2), nf = 1 / (near - far);
+      return new Float32Array([
+        -f/aspect, 0, 0, 0, // x east, y south, z up is left-handed: mirrored so the view matches the drawing
+        0, f, 0, 0,
+        0, 0, (far+near)*nf, -1,
+        0, 0, 2*far*near*nf, 0
+      ]);
+    },
+    lookAt(eye, target, up) {
+      let zx = eye[0]-target[0], zy = eye[1]-target[1], zz = eye[2]-target[2];
+      let zl = Math.hypot(zx, zy, zz) || 1; zx /= zl; zy /= zl; zz /= zl;
+      let xx = up[1]*zz - up[2]*zy, xy = up[2]*zx - up[0]*zz, xz = up[0]*zy - up[1]*zx;
+      let xl = Math.hypot(xx, xy, xz) || 1; xx /= xl; xy /= xl; xz /= xl;
+      let yx = zy*xz - zz*xy, yy = zz*xx - zx*xz, yz = zx*xy - zy*xx;
+      return new Float32Array([
+        xx, yx, zx, 0,
+        xy, yy, zy, 0,
+        xz, yz, zz, 0,
+        -(xx*eye[0]+xy*eye[1]+xz*eye[2]),
+        -(yx*eye[0]+yy*eye[1]+yz*eye[2]),
+        -(zx*eye[0]+zy*eye[1]+zz*eye[2]),
+        1
+      ]);
+    },
+    translate(x, y, z) {
+      return new Float32Array([1,0,0,0, 0,1,0,0, 0,0,1,0, x,y,z,1]);
+    },
+    rotateY(rad) {
+      const c = Math.cos(rad), s = Math.sin(rad);
+      return new Float32Array([c,0,-s,0, 0,1,0,0, s,0,c,0, 0,0,0,1]);
+    },
+    normalMat3(m) {
+      return new Float32Array([m[0],m[1],m[2], m[4],m[5],m[6], m[8],m[9],m[10]]);
+    }
+  };
+
+  function hexRgb(h) {
+    const n = parseInt(h.slice(1), 16);
+    return [((n >> 16) & 255) / 255, ((n >> 8) & 255) / 255, (n & 255) / 255];
+  }
+
+  // Geometry builder helper (interleaved pos[3], norm[3], col[3], part[1], spec[1] = 11 floats)
+  class MeshBuilder {
+    constructor() { this.v = []; }
+    tri(a, b, c, n, col, part = 0, spec = 0.08) {
+      for (const p of [a, b, c]) {
+        this.v.push(p[0], p[1], p[2], n[0], n[1], n[2], col[0], col[1], col[2], part, spec);
+      }
+    }
+    quad(a, b, c, d, n, col, part = 0, spec = 0.08) {
+      this.tri(a, b, c, n, col, part, spec);
+      this.tri(a, c, d, n, col, part, spec);
+    }
+    box(x, y, z, w, d, h, colHex, part = 0, spec = 0.08) {
+      const col = hexRgb(colHex);
+      const x1 = x + w, y1 = y + d, z1 = z + h;
+      this.quad([x,y,z1], [x1,y,z1], [x1,y1,z1], [x,y1,z1], [0,0,1], col, part, spec);   // +z
+      this.quad([x,y1,z], [x1,y1,z], [x1,y,z], [x,y,z], [0,0,-1], col, part, spec);      // -z
+      this.quad([x1,y,z], [x1,y1,z], [x1,y1,z1], [x1,y,z1], [1,0,0], col, part, spec);   // +x
+      this.quad([x,y1,z], [x,y,z], [x,y,z1], [x,y1,z1], [-1,0,0], col, part, spec);      // -x
+      this.quad([x,y1,z], [x1,y1,z], [x1,y1,z1], [x,y1,z1], [0,1,0], col, part, spec);   // +y
+      this.quad([x1,y,z], [x,y,z], [x,y,z1], [x1,y,z1], [0,-1,0], col, part, spec);      // -y
+    }
+    cylZ(cx, cy, z0, z1, r0, r1, segs, colHex, part = 0, spec = 0.14) {
+      const col = hexRgb(colHex);
+      for (let i = 0; i < segs; i++) {
+        const a0 = (i / segs) * Math.PI * 2;
+        const a1 = ((i + 1) / segs) * Math.PI * 2;
+        const c0 = Math.cos(a0), s0 = Math.sin(a0), c1 = Math.cos(a1), s1 = Math.sin(a1);
+        const p00 = [cx + c0*r0, cy + s0*r0, z0], p10 = [cx + c1*r0, cy + s1*r0, z0];
+        const p01 = [cx + c0*r1, cy + s0*r1, z1], p11 = [cx + c1*r1, cy + s1*r1, z1];
+        const nm = [(c0+c1)*0.5, (s0+s1)*0.5, 0];
+        this.quad(p00, p10, p11, p01, nm, col, part, spec);
+        this.tri([cx, cy, z1], p01, p11, [0,0,1], col, part, spec);
+      }
+    }
+    tube(a, b, rad, colHex, part = 0, spec = 0.12) {
+      const col = hexRgb(colHex);
+      const dx = b[0]-a[0], dy = b[1]-a[1], dz = b[2]-a[2];
+      const len = Math.hypot(dx, dy, dz) || 1;
+      const ux = dx/len, uy = dy/len, uz = dz/len;
+      let vx = -uy, vy = ux, vz = 0;
+      if (Math.hypot(vx, vy) < 0.01) { vx = 1; vy = 0; vz = 0; }
+      const vl = Math.hypot(vx, vy, vz); vx /= vl; vy /= vl; vz /= vl;
+      const wx = uy*vz - uz*vy, wy = uz*vx - ux*vz, wz = ux*vy - uy*vx;
+      const segs = 8;
+      for (let i = 0; i < segs; i++) {
+        const t0 = (i/segs)*Math.PI*2, t1 = ((i+1)/segs)*Math.PI*2;
+        const c0 = Math.cos(t0), s0 = Math.sin(t0), c1 = Math.cos(t1), s1 = Math.sin(t1);
+        const n0 = [vx*c0 + wx*s0, vy*c0 + wy*s0, vz*c0 + wz*s0];
+        const n1 = [vx*c1 + wx*s1, vy*c1 + wy*s1, vz*c1 + wz*s1];
+        const p00 = [a[0]+n0[0]*rad, a[1]+n0[1]*rad, a[2]+n0[2]*rad];
+        const p10 = [a[0]+n1[0]*rad, a[1]+n1[1]*rad, a[2]+n1[2]*rad];
+        const p01 = [b[0]+n0[0]*rad, b[1]+n0[1]*rad, b[2]+n0[2]*rad];
+        const p11 = [b[0]+n1[0]*rad, b[1]+n1[1]*rad, b[2]+n1[2]*rad];
+        const nm = [(n0[0]+n1[0])*0.5, (n0[1]+n1[1])*0.5, (n0[2]+n1[2])*0.5];
+        this.quad(p00, p10, p11, p01, nm, col, part, spec);
+      }
+    }
+    polyline(pts, rad, colHex, part = 0, spec = 0.12) {
+      for (let i = 0; i < pts.length - 1; i++) this.tube(pts[i], pts[i+1], rad, colHex, part, spec);
+    }
+    sphere(cx, cy, cz, r, colHex, part = 0, spec = 0.25) {
+      const col = hexRgb(colHex);
+      const lat = 6, lon = 10;
+      for (let i = 0; i < lat; i++) {
+        const th0 = (i/lat)*Math.PI, th1 = ((i+1)/lat)*Math.PI;
+        for (let j = 0; j < lon; j++) {
+          const ph0 = (j/lon)*Math.PI*2, ph1 = ((j+1)/lon)*Math.PI*2;
+          const pt = (th, ph) => [
+            cx + r*Math.sin(th)*Math.cos(ph),
+            cy + r*Math.sin(th)*Math.sin(ph),
+            cz + r*Math.cos(th),
+          ];
+          const p00 = pt(th0, ph0), p10 = pt(th0, ph1), p11 = pt(th1, ph1), p01 = pt(th1, ph0);
+          const nm = [Math.sin((th0+th1)*0.5)*Math.cos((ph0+ph1)*0.5), Math.sin((th0+th1)*0.5)*Math.sin((ph0+ph1)*0.5), Math.cos((th0+th1)*0.5)];
+          this.quad(p00, p01, p11, p10, nm, col, part, spec);
+        }
+      }
+    }
+    upload() {
+      const buf = gl.createBuffer();
+      gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+      gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(this.v), gl.STATIC_DRAW);
+      return { buf, count: this.v.length / 11 };
+    }
+  }
+
+  function drawMesh(mesh, modelMat, vpMat, alpha = 1.0) {
+    gl.bindBuffer(gl.ARRAY_BUFFER, mesh.buf);
+    const stride = 11 * 4;
+    gl.vertexAttribPointer(loc.aPos, 3, gl.FLOAT, false, stride, 0);
+    gl.vertexAttribPointer(loc.aNorm, 3, gl.FLOAT, false, stride, 12);
+    gl.vertexAttribPointer(loc.aCol, 3, gl.FLOAT, false, stride, 24);
+    gl.vertexAttribPointer(loc.aPart, 1, gl.FLOAT, false, stride, 36);
+    gl.vertexAttribPointer(loc.aSpec, 1, gl.FLOAT, false, stride, 40);
+    gl.uniformMatrix4fv(loc.uModel, false, modelMat);
+    gl.uniformMatrix4fv(loc.uMvp, false, mat4.mul(vpMat, modelMat));
+    gl.uniformMatrix3fv(loc.uNormMat, false, mat4.normalMat3(modelMat));
+    gl.uniform1f(loc.uAlpha, alpha);
+    gl.drawArrays(gl.TRIANGLES, 0, mesh.count);
+  }
+
+  // ---- Build Static Plant Geometry ----
+  const staticB = new MeshBuilder();
+  const g = WORLD.ground;
+
+  // Soil strata plinth
+  staticB.box(g.x, g.y, WORLD.soilBottom, g.w, g.d, WORLD.subsoilSplit - WORLD.soilBottom, "#bfb09b", 0, 0.02);
+  staticB.box(g.x, g.y, WORLD.subsoilSplit, g.w, g.d, -WORLD.subsoilSplit, "#e5dfd3", 0, 0.02);
+
+  // Substation gravel yard
+  const sub = WORLD.substation;
+  staticB.box(sub.x - 4, sub.y - 4, 0, sub.w + 8, sub.d + 8, 0.4, "#d7dde5", 10, 0.03);
+
+  // Part 14: Access roads & perimeter security fence
+  staticB.box(WORLD.road.mainX, -92, 0, WORLD.road.mainW, 184, 0.45, "#d8dee6", 14, 0.04);
+  staticB.box(WORLD.road.mainX + WORLD.road.mainW, -18, 0, 128, 13, 0.45, "#d8dee6", 14, 0.04);
+  staticB.box(-192, 82, 0, 344, 10, 0.45, "#dce1e8", 14, 0.04);
+
+  const fx0 = -198, fx1 = 198, fy0 = -94, fy1 = 94, fh = 8.5;
+  function addFence(ax, ay, bx, by, posts) {
+    for (let i = 0; i <= posts; i++) {
+      const t = i / posts;
+      const px = ax + (bx - ax) * t, py = ay + (by - ay) * t;
+      staticB.box(px - 0.5, py - 0.5, 0, 1.0, 1.0, fh, "#64748b", 14, 0.15);
+    }
+    staticB.tube([ax, ay, fh], [bx, by, fh], 0.35, "#64748b", 14, 0.15);
+    staticB.tube([ax, ay, fh * 0.5], [bx, by, fh * 0.5], 0.25, "#94a3b8", 14, 0.12);
+  }
+  addFence(fx0, fy0, fx1, fy0, 16);
+  addFence(fx0, fy0, fx0, fy1, 8);
+  addFence(fx1, fy0, fx1, fy1, 8);
+  addFence(fx0, fy1, WORLD.road.mainX - 2, fy1, 8);
+  addFence(WORLD.road.mainX + WORLD.road.mainW + 2, fy1, fx1, fy1, 8);
+  // Gate posts
+  staticB.box(WORLD.road.mainX - 2.6, fy1 - 0.8, 0, 1.6, 1.6, fh + 2, "#334155", 14, 0.2);
+  staticB.box(WORLD.road.mainX + WORLD.road.mainW + 1.0, fy1 - 0.8, 0, 1.6, 1.6, fh + 2, "#334155", 14, 0.2);
+
+  // Part 4 (Piles) & Part 3 (Tracker drive motors)
+  for (const row of WORLD.trackerRows) {
+    for (const py of row.piles) {
+      staticB.box(row.x - 1.2, py - 1.2, 0, 2.4, 2.4, WORLD.tracker.pivotZ - 1.2, "#cbd5e1", 4, 0.22);
+      staticB.box(row.x - 2.0, py - 2.0, 0, 4.0, 4.0, 1.2, "#e2e8f0", 4, 0.08);
+      if (py === 60) {
+        staticB.box(row.x - 1.1, py - 1.1, WORLD.tracker.pileEmbedZ, 2.2, 2.2, -WORLD.tracker.pileEmbedZ, "#64748b", 4, 0.18);
+      }
+    }
+    const dy = row.driveY, pz = WORLD.tracker.pivotZ;
+    staticB.box(row.x - 2.6, dy - 2.6, pz - 4.2, 5.2, 5.2, 5.0, "#0284c7", 3, 0.3);
+    staticB.tube([row.x + 2.4, dy, pz - 1.8], [row.x + 6.6, dy, pz - 1.8], 1.5, "#0369a1", 3, 0.3);
+    staticB.box(row.x + 1.2, dy - 1.4, 5.5, 2.4, 2.8, 3.6, "#f8fafc", 3, 0.12);
+  }
+
+  // Part 6: String inverters
+  for (const inv of WORLD.inverters) {
+    staticB.box(inv.x - 4, inv.y - 5, 0, 8, 10, 1.4, "#e2e8f0", 6, 0.05);
+    staticB.box(inv.x - 1, inv.y - 3.6, 1.4, 1.6, 1.4, 9.5, "#64748b", 6, 0.2);
+    staticB.box(inv.x - 1, inv.y + 2.2, 1.4, 1.6, 1.4, 9.5, "#64748b", 6, 0.2);
+    staticB.box(inv.x - 2.4, inv.y - 4.2, 4.0, 5.2, 8.4, 7.2, "#f8fafc", 6, 0.15);
+    staticB.box(inv.x - 3.2, inv.y - 4.8, 11.4, 6.8, 9.6, 0.7, "#cbd5e1", 6, 0.2);
+  }
+
+  // Part 8: Medium-voltage transformer station
+  const mv = WORLD.mvStation;
+  staticB.box(mv.x, mv.y, 0, mv.w, mv.d, 2.4, "#e2e8f0", 8, 0.05);
+  staticB.box(mv.x + 2, mv.y + 3, 2.4, 13, 22, 13.5, "#f1f5f9", 8, 0.12);
+  const mvTx = mv.x + 18, mvTy = mv.y + 5;
+  staticB.box(mvTx, mvTy, 2.4, 14, 18, 12.5, "#a9c0b6", 8, 0.18);
+  for (let i = 0; i < 4; i++) {
+    staticB.box(mvTx + 1.5 + i * 3.1, mvTy + 18, 3.2, 1.4, 2.6, 10.2, "#92aca1", 8, 0.15);
+  }
+  staticB.tube([mvTx + 2, mvTy + 4, 17.5], [mvTx + 12, mvTy + 4, 17.5], 2.0, "#a9c0b6", 8, 0.2);
+  for (let i = 0; i < 3; i++) {
+    staticB.cylZ(mvTx + 3.5 + i * 3.6, mvTy + 12, 14.9, 19.8, 0.9, 0.55, 10, "#9a6f50", 8, 0.3);
+  }
+
+  // Part 12: Weather station
+  const ws = WORLD.weatherStation;
+  staticB.box(ws.x - 5, ws.y - 5, 0, 10, 10, 1.6, "#e2e8f0", 12, 0.06);
+  staticB.cylZ(ws.x, ws.y, 1.6, ws.mastH, 1.1, 0.75, 10, "#cbd5e1", 12, 0.28);
+  staticB.box(ws.x + 0.8, ws.y - 1.8, 9, 3.2, 3.6, 5.2, "#f8fafc", 12, 0.12);
+  staticB.tube([ws.x - 7.5, ws.y, 22], [ws.x + 7.5, ws.y, 22], 0.55, "#475569", 12, 0.2);
+  staticB.cylZ(ws.x - 6.5, ws.y, 22, 24.4, 1.4, 0.7, 10, "#f8fafc", 12, 0.2);
+  staticB.cylZ(ws.x + 6.5, ws.y, 22, 24.0, 1.3, 0.7, 10, "#0284c7", 12, 0.25);
+  staticB.tube([ws.x - 5.5, ws.y, ws.mastH - 1], [ws.x + 5.5, ws.y, ws.mastH - 1], 0.45, "#475569", 12, 0.2);
+
+  // Part 13: Control building & plant controller (cutaway front wall)
+  const cb = WORLD.controlBuilding;
+  staticB.box(cb.x - 2, cb.y - 2, 0, cb.w + 4, cb.d + 4, 1.8, "#e2e8f0", 13, 0.05);
+  staticB.box(cb.x, cb.y, 1.8, cb.w, 2.2, cb.h, "#eef2f6", 13, 0.08);
+  staticB.box(cb.x, cb.y, 1.8, 2.2, cb.d, cb.h, "#eef2f6", 13, 0.08);
+  staticB.box(cb.x + cb.w - 2.2, cb.y, 1.8, 2.2, cb.d * 0.55, cb.h, "#eef2f6", 13, 0.08);
+  staticB.box(cb.x - 1, cb.y - 1, 1.8 + cb.h, cb.w + 2, cb.d * 0.55, 1.8, "#dce3ec", 13, 0.1);
+  staticB.box(cb.x + cb.w, cb.y + 4, 1.8, 4.2, 7.0, 7.2, "#cbd5e1", 13, 0.16);
+  for (let i = 0; i < 3; i++) {
+    staticB.box(cb.x + 6 + i * 8.5, cb.y + 4, 1.8, 6.2, 5.2, 12.5, "#334155", 13, 0.2);
+  }
+  staticB.box(cb.x + 16, cb.y + 15, 1.8, 16, 5.5, 4.5, "#cbd5e1", 13, 0.1);
+  staticB.box(cb.x + 19, cb.y + 16, 6.4, 10, 1.2, 4.8, "#0284c7", 13, 0.35);
+
+  // Part 10: Plant substation & main step-up transformer
+  const stx = sub.x + 12, sty = sub.y + 14;
+  staticB.box(stx - 3, sty - 3, 0.4, 28, 26, 2.2, "#e2e8f0", 10, 0.05);
+  staticB.box(stx, sty, 2.6, 20, 18, 17, "#b6c2d0", 10, 0.18);
+  for (let i = 0; i < 4; i++) {
+    staticB.box(stx + 2 + i * 4.4, sty + 18, 4.0, 2.0, 3.6, 13.5, "#9aa8ba", 10, 0.16);
+  }
+  staticB.tube([stx + 2, sty + 3.5, 22.8], [stx + 18, sty + 3.5, 22.8], 2.6, "#b6c2d0", 10, 0.2);
+  const bushTops = [];
+  for (let i = 0; i < 3; i++) {
+    const bx = stx + 4.5 + i * 5.5, by = sty + 11;
+    staticB.cylZ(bx, by, 19.6, 28.5, 1.3, 0.75, 10, "#9a6f50", 10, 0.32);
+    bushTops.push([bx, by, 28.5]);
+  }
+  for (let i = 0; i < 3; i++) {
+    const cbx = sub.x + 2, cby = sub.y + 16 + i * 5.2;
+    staticB.box(cbx, cby, 0.4, 4.2, 3.4, 6.0, "#cbd5e1", 10, 0.18);
+    staticB.cylZ(cbx + 2.1, cby + 1.7, 6.4, 12.2, 0.7, 0.55, 8, "#9a6f50", 10, 0.28);
+  }
+  const gx0 = sub.x + 8, gx1 = sub.x + 36, gy = sub.y + 2, gh = 30;
+  staticB.box(gx0 - 1.2, gy - 1.2, 0.4, 2.4, 2.4, gh, "#cbd5e1", 10, 0.22);
+  staticB.box(gx1 - 1.2, gy - 1.2, 0.4, 2.4, 2.4, gh, "#cbd5e1", 10, 0.22);
+  staticB.box(gx0 - 2.0, gy - 1.4, gh - 2.0, gx1 - gx0 + 4.0, 2.8, 2.2, "#cbd5e1", 10, 0.22);
+  const gantryPts = [[gx0 + 5, gy, gh - 1], [gx0 + 14, gy, gh - 1], [gx0 + 23, gy, gh - 1]];
+  for (let i = 0; i < 3; i++) {
+    staticB.polyline([bushTops[i], [bushTops[i][0], bushTops[i][1] - 4, 31], gantryPts[i]], 0.48, "#475569", 10, 0.25);
+  }
+
+  // Part 11: Grid transmission tower & overhead lines
+  const gt = WORLD.gridTower;
+  const tx = gt.x, ty = gt.y, th = gt.height, bw = gt.baseW, tw = 3.2;
+  const legsB = [[tx-bw/2,ty-bw/2,2],[tx+bw/2,ty-bw/2,2],[tx+bw/2,ty+bw/2,2],[tx-bw/2,ty+bw/2,2]];
+  const legsT = [[tx-tw/2,ty-tw/2,th],[tx+tw/2,ty-tw/2,th],[tx+tw/2,ty+tw/2,th],[tx-tw/2,ty+tw/2,th]];
+  for (const lb of legsB) staticB.box(lb[0]-1.5, lb[1]-1.5, 0, 3, 3, 2.2, "#e2e8f0", 11, 0.05);
+  for (let i = 0; i < 4; i++) staticB.tube(legsB[i], legsT[i], 0.55, "#64748b", 11, 0.25);
+  for (let t = 0; t < 5; t++) {
+    const f0 = t / 5, f1 = (t + 1) / 5;
+    const lp = (a, b, f) => [a[0]+(b[0]-a[0])*f, a[1]+(b[1]-a[1])*f, a[2]+(b[2]-a[2])*f];
+    const p0 = legsB.map((b, i) => lp(b, legsT[i], f0));
+    const p1 = legsB.map((b, i) => lp(b, legsT[i], f1));
+    for (let s = 0; s < 4; s++) {
+      const n = (s + 1) % 4;
+      staticB.tube(p0[s], p1[n], 0.3, "#94a3b8", 11, 0.2);
+      staticB.tube(p0[n], p1[s], 0.3, "#94a3b8", 11, 0.2);
+      staticB.tube(p1[s], p1[n], 0.35, "#64748b", 11, 0.2);
+    }
+  }
+  const armZs = [th - 8, th - 20, th - 32], armSpans = [14, 18, 15];
+  const hvPaths = [];
+  for (let i = 0; i < 3; i++) {
+    const az = armZs[i], sp = armSpans[i];
+    staticB.tube([tx - sp, ty, az], [tx + sp, ty, az], 0.6, "#475569", 11, 0.25);
+    staticB.tube([tx - sp, ty, az], [tx - sp, ty, az - 4.2], 0.65, "#92400e", 11, 0.28);
+    staticB.tube([tx + sp, ty, az], [tx + sp, ty, az - 4.2], 0.65, "#92400e", 11, 0.28);
+    const a = gantryPts[i], b = [tx - sp, ty, az - 4.2];
+    const mid = [(a[0]+b[0])*0.5, (a[1]+b[1])*0.5, Math.min(a[2], b[2]) - 4.2];
+    const outEnd = [tx + sp + 34, ty - 24, az - 2.0];
+    const outMid = [(tx+sp+outEnd[0])*0.5, (ty+outEnd[1])*0.5, az - 7.5];
+    const linePts = [a, mid, b, [tx + sp, ty, az - 4.2], outMid, outEnd];
+    staticB.polyline(linePts, 0.45, "#334155", 11, 0.22);
+    hvPaths.push(linePts);
+  }
+
+  // ---- Cables (Parts 5, 7, 9) + Pulse paths strictly along cable centerlines ----
+  const dcPaths = [];
+  for (const inv of WORLD.inverters) {
+    const pts = [[-162, inv.y, 1.3], [-124, inv.y, 1.3], [-86, inv.y, 1.3], [-48, inv.y, 1.3], [inv.x - 1.5, inv.y, 1.3], [inv.x - 1.5, inv.y, 5.5]];
+    staticB.polyline(pts, 0.72, "#dc2626", 5, 0.16);
+    dcPaths.push(pts);
+  }
+  const acPaths = [
+    [[-14, -44, 2.4], [-4, -44, 0.5], [-4, 36, 0.5], [mv.x + 2, 36, 0.5], [mv.x + 2, mv.y + 12, 2.4]],
+    [[-14, 4, 2.4],   [-1, 4, 0.5],   [-1, 38, 0.5], [mv.x + 2, 38, 0.5], [mv.x + 2, mv.y + 12, 2.4]],
+    [[-14, 48, 2.4],  [2, 48, 0.5],   [2, 40, 0.5],  [mv.x + 2, 40, 0.5], [mv.x + 2, mv.y + 12, 2.4]],
+  ];
+  for (const pts of acPaths) staticB.polyline(pts, 0.9, "#2563eb", 7, 0.18);
+
+  const mvPaths = [
+    [[82, 36, 3.0], [86, 36, 0.6], [142, 36, 0.6], [142, 34, 4.0]],
+    [[82, 40, 3.0], [86, 40, 0.6], [144, 40, 0.6], [144, 38, 4.0]],
+    [[82, 44, 3.0], [86, 44, 0.6], [146, 44, 0.6], [146, 42, 4.0]],
+  ];
+  for (const pts of mvPaths) staticB.polyline(pts, 1.05, "#ea580c", 9, 0.2);
+
+  const staticMesh = staticB.upload();
+
+  // ---- Dynamic Tracker Row Mesh (centered at local x=0, z=0 so it rotates cleanly around Y axis!) ----
+  const trkB = new MeshBuilder();
+  // Part 2: Steel torque tube + mounting purlin rails
+  trkB.tube([0, -69, 0], [0, 69, 0], 1.15, "#cbd5e1", 2, 0.28);
+  for (let m = 0; m < WORLD.tracker.modulesPerRow; m++) {
+    const stepY = 136 / WORLD.tracker.modulesPerRow;
+    const my = -68 + m * stepY + 0.7;
+    const mLen = stepY - 1.4;
+    // Transverse rail
+    trkB.box(-9.2, my + mLen * 0.5 - 0.5, 0.9, 18.4, 1.0, 0.8, "#94a3b8", 2, 0.22);
+    // Part 1: Bifacial PV module frame + solar silicon cell surface
+    trkB.box(-10.0, my, 1.7, 20.0, mLen, 0.75, "#cbd5e1", 1, 0.22);
+    trkB.box(-9.5, my + 0.35, 2.2, 19.0, mLen - 0.7, 0.35, "#1d4ed8", 1, 0.52);
+  }
+  const trackerRowMesh = trkB.upload();
+
+  // ---- Exploded Bifacial PV Module Layers (rendered when mode === "explode") ----
+  const expModLayers = [
+    { zBase: 0,  zExp: 46, col: "#bae6fd", h: 0.7, alpha: 0.72, name: "front_glass" },
+    { zBase: 0,  zExp: 38, col: "#fef08a", h: 0.45, alpha: 0.68, name: "front_eva" },
+    { zBase: 0,  zExp: 30, col: "#1d4ed8", h: 0.6, alpha: 1.0,  name: "cells" },
+    { zBase: 0,  zExp: 22, col: "#fef08a", h: 0.45, alpha: 0.68, name: "rear_eva" },
+    { zBase: 0,  zExp: 14, col: "#7dd3fc", h: 0.7, alpha: 0.72, name: "rear_glass" },
+    { zBase: 0,  zExp: 6,  col: "#cbd5e1", h: 1.4, alpha: 1.0,  name: "frame" },
+    { zBase: 0,  zExp: -2, col: "#334155", h: 2.2, alpha: 1.0,  name: "jbox" },
+  ].map((ly) => {
+    const b = new MeshBuilder();
+    if (ly.name === "frame") {
+      b.box(-10, -14, 0, 20, 1.6, ly.h, ly.col, 1, 0.26);
+      b.box(-10, 12.4, 0, 20, 1.6, ly.h, ly.col, 1, 0.26);
+      b.box(-10, -14, 0, 1.6, 28, ly.h, ly.col, 1, 0.26);
+      b.box(8.4, -14, 0, 1.6, 28, ly.h, ly.col, 1, 0.26);
+    } else if (ly.name === "jbox") {
+      b.box(-3.2, -9.5, 0, 6.4, 4.2, ly.h, ly.col, 1, 0.16);
+      b.tube([-1.5, -5.3, 1.0], [-4.5, 1.0, 1.0], 0.4, "#dc2626", 5, 0.15);
+      b.tube([1.5, -5.3, 1.0], [4.5, 1.0, 1.0], 0.4, "#1e293b", 5, 0.15);
+    } else {
+      b.box(-9.4, -13.4, 0, 18.8, 26.8, ly.h, ly.col, 1, ly.name === "cells" ? 0.55 : 0.35);
+    }
+    return { ...ly, mesh: b.upload() };
+  });
+
+  // Reusable small glowing pulse sphere (strictly inside cable radius) + sun sphere + ground shadow quad
+  const pulseB = new MeshBuilder();
+  pulseB.sphere(0, 0, 0, 0.95, "#fde047", 0, 0.1);
+  const pulseMesh = pulseB.upload();
+
+  const sunB = new MeshBuilder();
+  sunB.sphere(0, 0, 0, 9.5, "#f59e0b", 0, 0.1);
+  const sunMesh = sunB.upload();
+
+  const shadowB = new MeshBuilder();
+  shadowB.box(-10, -68, 0.3, 20, 136, 0.15, "#1e293b", 0, 0.0);
+  const shadowMesh = shadowB.upload();
+
+  // ---- Power flow path sampler ----
+  function samplePolyline(pts, u) {
+    let total = 0;
+    const lens = [];
+    for (let i = 0; i < pts.length - 1; i++) {
+      const l = Math.hypot(pts[i+1][0]-pts[i][0], pts[i+1][1]-pts[i][1], pts[i+1][2]-pts[i][2]);
+      lens.push(l); total += l;
+    }
+    let target = (u % 1) * total;
+    for (let i = 0; i < lens.length; i++) {
+      if (target <= lens[i] || i === lens.length - 1) {
+        const f = lens[i] > 0 ? target / lens[i] : 0;
+        return [
+          pts[i][0] + (pts[i+1][0] - pts[i][0]) * f,
+          pts[i][1] + (pts[i+1][1] - pts[i][1]) * f,
+          pts[i][2] + (pts[i+1][2] - pts[i][2]) * f,
+        ];
+      }
+      target -= lens[i];
+    }
+    return pts[0];
+  }
+
+  // ---- Solar tracking + backtracking math ----
+  const RAD = Math.PI / 180;
+  function computeTracker(progress) {
+    const gcr = 0.422, maxTilt = 55;
+    const zenithDeg = -76 + progress * 152;
+    const alpha = zenithDeg * RAD;
+    const cosA = Math.abs(Math.cos(alpha));
+    let tiltDeg = zenithDeg, backtracking = false;
+    if (cosA < gcr && Math.abs(zenithDeg) > 1) {
+      tiltDeg = (alpha - Math.sign(alpha) * Math.acos(Math.max(-1, Math.min(1, cosA / gcr)))) / RAD;
+      backtracking = true;
+    }
+    tiltDeg = Math.max(-maxTilt, Math.min(maxTilt, tiltDeg));
+    return { zenithDeg, elevDeg: Math.max(10, 90 - Math.abs(zenithDeg)), tiltDeg, tiltRad: tiltDeg * RAD, backtracking };
+  }
+
+  // ---- Camera & View Modes (responsive distance so whole plant fits first view on phone!) ----
+  function plantDistForAspect(aspect) {
+    // Wider screens need ~515; narrow phone screens (~1.33 aspect) need ~645 so entire plant + grid tower fits cleanly
+    return aspect < 1.45 ? 645 : 515;
+  }
+  const cam = { yaw: -0.50, pitch: 0.44, dist: 515, tx: 10, ty: 0, tz: 12 };
+  const camGoal = { ...cam };
+
+  let mode = "plant"; // "plant" | "explode" | "section"
+  let running = !(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  let selectedId = null;
+  let sunProgress = 0.28;
+  let sunDir = 1;
+  let explodeT = 0;
+  let flowT = 0;
+
+  function applyPreset(nextMode) {
+    mode = nextMode;
+    const aspect = Math.max(0.8, canvas.clientWidth / Math.max(1, canvas.clientHeight));
+    if (mode === "plant") {
+      Object.assign(camGoal, { yaw: -0.50, pitch: 0.44, dist: plantDistForAspect(aspect), tx: 10, ty: 0, tz: 12 });
+    } else if (mode === "explode") {
+      Object.assign(camGoal, { yaw: -0.52, pitch: 0.34, dist: 168, tx: -48, ty: 2, tz: 34 });
+    } else if (mode === "section") {
+      // Crisp end-on North-looking architectural cross-section across two tracker rows
+      Object.assign(camGoal, { yaw: 0.0, pitch: 0.14, dist: 155, tx: -67, ty: 4, tz: 14 });
+    }
+    btnPlant.classList.toggle("active", mode === "plant");
+    btnExplode.classList.toggle("active", mode === "explode");
+    btnSection.classList.toggle("active", mode === "section");
+  }
+
+  // ---- 14 Clickable Pins (always projected to foreground SVG overlay + collision separation) ----
+  const PIN_ANCHORS = [
+    { num: 1,  id: "pv_modules",       w: [-124, -10, 18] },
+    { num: 2,  id: "tracker",          w: [-48, -36, 15] },
+    { num: 3,  id: "drive_motor",      w: [-46, 4, 13] },
+    { num: 4,  id: "piles",            w: [-86, 60, 2] },
+    { num: 5,  id: "string_cables",    w: [-30, 48, 2] },
+    { num: 6,  id: "string_inverters", w: [-14, 4, 11] },
+    { num: 7,  id: "ac_cables",        w: [16, 38, 1] },
+    { num: 8,  id: "mv_station",       w: [66, 36, 18] },
+    { num: 9,  id: "mv_collector",     w: [110, 40, 1] },
+    { num: 10, id: "substation",       w: [158, 36, 26] },
+    { num: 11, id: "grid_line",        w: [186, -48, 66] },
+    { num: 12, id: "weather_station",  w: [42, -66, 30] },
+    { num: 13, id: "control_building", w: [112, -52, 18] },
+    { num: 14, id: "roads_fence",      w: [12, 92, 6] },
+  ];
+
+  // Build SVG pin DOM nodes once
+  pinsSvg.innerHTML = PIN_ANCHORS.map((p) => {
+    const part = PART_BY_ID[p.id];
+    return `<g class="pin-item" data-part="${p.id}" data-num="${p.num}" tabindex="0" role="button" aria-label="${p.num}. ${part.name}">
+      <line class="pin-leader" x1="0" y1="0" x2="0" y2="0" stroke="#475569" stroke-width="1.05" stroke-dasharray="2.5 2"/>
+      <circle class="pin-anchor" cx="0" cy="0" r="2.6" fill="#0369a1" stroke="#ffffff" stroke-width="0.9"/>
+      <g class="pin-badge">
+        <circle class="pin-bg" cx="0" cy="0" r="11" fill="#ffffff" stroke="#334155" stroke-width="1.35"/>
+        <text x="0" y="3.8" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#181c24">${p.num}</text>
+      </g>
+    </g>`;
+  }).join("");
+  const pinEls = [...pinsSvg.querySelectorAll(".pin-item")];
+
+  function projectToScreen(pt, vp, w, h) {
+    const x = vp[0]*pt[0] + vp[4]*pt[1] + vp[8]*pt[2] + vp[12];
+    const y = vp[1]*pt[0] + vp[5]*pt[1] + vp[9]*pt[2] + vp[13];
+    const clipW = vp[3]*pt[0] + vp[7]*pt[1] + vp[11]*pt[2] + vp[15];
+    if (clipW <= 0.01) return null;
+    return [(x / clipW * 0.5 + 0.5) * w, (0.5 - y / clipW * 0.5) * h];
+  }
+
+  // The close-up views point at the parts that are open there; pin 1 follows the tilting module
+  const CLOSE = {
+    explode: { 1: [-48, 0, 22 + 46], 2: [-48, 68.5, 28], 3: [-46, 4, 13], 4: [-48, 60, 8], 5: [-30, 48, 2], 6: [-14, 48, 11] },
+    section: { 2: [-48, 69, 14], 3: [-46, 4, 13], 4: [-86, 60, 5], 5: [-30, 48, 2], 6: [-14, 48, 11] },
+  };
+  function anchorFor(a) {
+    if (mode === "section" && a.num === 1) {
+      const t = computeTracker(sunProgress).tiltRad;
+      return [-86 - 6 * Math.cos(t), 67, 15 - 6 * Math.sin(t)];
+    }
+    return (CLOSE[mode] && CLOSE[mode][a.num]) || a.w;
+  }
+
+  function updatePins(vp, w, h) {
+    const pad = 16;
+    const minDist = w < 460 ? 22 : 26;
+    const activeList = [];
+    for (let i = 0; i < PIN_ANCHORS.length; i++) {
+      const a = PIN_ANCHORS[i];
+      const el = pinEls[i];
+      // In explode or section mode, keep pins focused on array/inverter parts (1..6) for clarity
+      const visible = mode === "plant" || a.num <= 6;
+      const sc = visible ? projectToScreen(anchorFor(a), vp, w, h) : null;
+      if (!sc || sc[0] < -20 || sc[0] > w + 20 || sc[1] < -20 || sc[1] > h + 20) {
+        el.style.display = "none";
+        continue;
+      }
+      el.style.display = "";
+      activeList.push({
+        el,
+        ax: sc[0],
+        ay: sc[1],
+        px: Math.max(pad, Math.min(w - pad, sc[0])),
+        py: Math.max(pad + 18, Math.min(h - pad, sc[1] - 24)),
+      });
+    }
+
+    // Iterative pairwise repulsion so NO two pins ever overlap!
+    for (let iter = 0; iter < 18; iter++) {
+      for (let i = 0; i < activeList.length; i++) {
+        for (let j = i + 1; j < activeList.length; j++) {
+          const A = activeList[i], B = activeList[j];
+          const dx = B.px - A.px, dy = B.py - A.py;
+          const d = Math.hypot(dx, dy) || 0.01;
+          if (d < minDist) {
+            const push = (minDist - d) * 0.54;
+            const nx = dx / d, ny = dy / d;
+            A.px = Math.max(pad, Math.min(w - pad, A.px - nx * push));
+            A.py = Math.max(pad + 18, Math.min(h - pad, A.py - ny * push));
+            B.px = Math.max(pad, Math.min(w - pad, B.px + nx * push));
+            B.py = Math.max(pad + 18, Math.min(h - pad, B.py + ny * push));
+          }
+        }
+      }
+    }
+
+    for (const item of activeList) {
+      const l = item.el.querySelector(".pin-leader");
+      const c = item.el.querySelector(".pin-anchor");
+      const b = item.el.querySelector(".pin-badge");
+      l.setAttribute("x1", item.ax.toFixed(1)); l.setAttribute("y1", item.ay.toFixed(1));
+      l.setAttribute("x2", item.px.toFixed(1)); l.setAttribute("y2", item.py.toFixed(1));
+      c.setAttribute("cx", item.ax.toFixed(1)); c.setAttribute("cy", item.ay.toFixed(1));
+      b.setAttribute("transform", `translate(${item.px.toFixed(1)} ${item.py.toFixed(1)})`);
+    }
+  }
+
+  function selectPart(id) {
+    selectedId = selectedId === id ? null : id;
+    for (const el of pinEls) el.classList.toggle("selected", el.dataset.part === selectedId);
+    for (const btn of partBtns) btn.classList.toggle("selected", btn.dataset.part === selectedId);
+    if (selectedId && PART_BY_ID[selectedId]) {
+      const p = PART_BY_ID[selectedId];
+      infoText.innerHTML = `<span class="pv-info-num">${p.num}</span><span class="pv-info-name">${p.name}</span><span class="pv-info-fn">${p.fn}</span>`;
+    } else {
+      infoText.innerHTML = `<span class="pv-info-fn">Click any numbered pin (1–14) or part button below to inspect its function.</span>`;
+    }
+  }
+
+  // ---- Input & Controls ----
+  btnPlant.addEventListener("click", () => applyPreset("plant"));
+  btnExplode.addEventListener("click", () => applyPreset("explode"));
+  btnSection.addEventListener("click", () => applyPreset("section"));
+  btnRun.addEventListener("click", () => {
+    running = !running;
+    btnRun.classList.toggle("paused", !running);
+    runLabel.textContent = running ? "Tracking" : "Paused";
+  });
+  sunSlider.addEventListener("input", () => {
+    running = false;
+    btnRun.classList.add("paused");
+    runLabel.textContent = "Manual";
+    sunProgress = parseFloat(sunSlider.value) / 100;
+  });
+  document.getElementById("btn-zin").addEventListener("click", () => { camGoal.dist = Math.max(95, camGoal.dist * 0.84); });
+  document.getElementById("btn-zout").addEventListener("click", () => { camGoal.dist = Math.min(720, camGoal.dist * 1.18); });
+
+  for (const el of pinEls) {
+    el.addEventListener("click", (e) => { e.stopPropagation(); selectPart(el.dataset.part); });
+    el.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); selectPart(el.dataset.part); } });
+  }
+  for (const btn of partBtns) btn.addEventListener("click", () => selectPart(btn.dataset.part));
+  window.addEventListener("keydown", (e) => { if (e.key === "Escape" && selectedId) selectPart(selectedId); });
+
+  let dragging = false, lx = 0, ly = 0;
+  canvas.addEventListener("pointerdown", (e) => { dragging = true; lx = e.clientX; ly = e.clientY; canvas.setPointerCapture(e.pointerId); });
+  canvas.addEventListener("pointermove", (e) => {
+    if (!dragging) return;
+    const dx = e.clientX - lx, dy = e.clientY - ly;
+    lx = e.clientX; ly = e.clientY;
+    camGoal.yaw -= dx * 0.0065;
+    camGoal.pitch = Math.max(0.08, Math.min(1.28, camGoal.pitch + dy * 0.0055));
+  });
+  canvas.addEventListener("pointerup", () => { dragging = false; });
+  canvas.addEventListener("wheel", (e) => {
+    e.preventDefault();
+    camGoal.dist = Math.max(95, Math.min(720, camGoal.dist * (1 + Math.sign(e.deltaY) * 0.08)));
+  }, { passive: false });
+
+  function resize() {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2.5);
+    const w = Math.max(1, Math.round(viewport.clientWidth * dpr));
+    const h = Math.max(1, Math.round(viewport.clientHeight * dpr));
+    if (canvas.width !== w || canvas.height !== h) {
+      canvas.width = w; canvas.height = h;
+      if (mode === "plant") camGoal.dist = plantDistForAspect(viewport.clientWidth / Math.max(1, viewport.clientHeight));
+    }
+  }
+  window.addEventListener("resize", resize);
+  resize();
+  applyPreset("plant");
+  Object.assign(cam, camGoal);
+
+  // ---- Main Render Loop ----
+  gl.enable(gl.DEPTH_TEST);
+  gl.enable(gl.BLEND);
+  gl.blendFuncSeparate(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA, gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
+  gl.useProgram(prog);
+  gl.enableVertexAttribArray(loc.aPos);
+  gl.enableVertexAttribArray(loc.aNorm);
+  gl.enableVertexAttribArray(loc.aCol);
+  gl.enableVertexAttribArray(loc.aPart);
+  gl.enableVertexAttribArray(loc.aSpec);
+
+  let lastTs = performance.now();
+  function frame(ts) {
+    const dt = Math.min(0.05, (ts - lastTs) / 1000);
+    lastTs = ts;
+    resize();
+
+    if (running) {
+      sunProgress += dt * (sunDir > 0 ? 0.055 : -1.3); // a day from east to west, then a quick reset
+      if (sunProgress >= 0.96) { sunProgress = 0.96; sunDir = -1; }
+      if (sunProgress <= 0.04) { sunProgress = 0.04; sunDir = 1; }
+    }
+    flowT += dt * 0.24;
+    explodeT += ((mode === "explode" ? 1 : 0) - explodeT) * Math.min(1, dt * 6);
+
+    // Smooth camera follow
+    const kCam = Math.min(1, dt * 7);
+    cam.yaw += (camGoal.yaw - cam.yaw) * kCam;
+    cam.pitch += (camGoal.pitch - cam.pitch) * kCam;
+    cam.dist += (camGoal.dist - cam.dist) * kCam;
+    cam.tx += (camGoal.tx - cam.tx) * kCam;
+    cam.ty += (camGoal.ty - cam.ty) * kCam;
+    cam.tz += (camGoal.tz - cam.tz) * kCam;
+
+    const st = computeTracker(sunProgress);
+    const dir = st.tiltDeg < -1 ? "E" : st.tiltDeg > 1 ? "W" : "";
+    sunReadout.textContent = `${Math.abs(st.tiltDeg).toFixed(0)}°${dir}`;
+    sunSlider.value = String(Math.round(sunProgress * 100));
+
+    const modeTag = mode === "plant" ? "PLANT VIEW" : mode === "explode" ? "EXPLODED MODULE & ROW" : "TWO-ROW SECTION";
+    const btTag = st.backtracking ? "BACKTRACKING" : `TILT ${st.tiltDeg >= 0 ? "+" : ""}${st.tiltDeg.toFixed(0)}°`;
+    hudMode.textContent = `${modeTag} · ${btTag} · POWER FLOW ACTIVE`;
+    statusEl.textContent = `WEBGL 3D · ${modeTag} · ${btTag}`;
+
+    gl.viewport(0, 0, canvas.width, canvas.height);
+    gl.clearColor(0.965, 0.975, 0.985, 1.0);
+    gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+
+    const eye = [
+      cam.tx + Math.sin(cam.yaw) * Math.cos(cam.pitch) * cam.dist,
+      cam.ty + Math.cos(cam.yaw) * Math.cos(cam.pitch) * cam.dist,
+      cam.tz + Math.sin(cam.pitch) * cam.dist,
+    ];
+    const aspect = canvas.width / Math.max(1, canvas.height);
+    const vp = mat4.mul(mat4.perspective(36 * RAD, aspect, 2, 1800), mat4.lookAt(eye, [cam.tx, cam.ty, cam.tz], [0, 0, 1]));
+
+    // Dynamic sun direction vector (East = +x in morning when zenithDeg < 0)
+    const zenRad = st.zenithDeg * RAD;
+    const sunDirVec = [-Math.sin(zenRad), 0.25, Math.max(0.24, Math.cos(zenRad))];
+    gl.uniform3fv(loc.uSunDir, sunDirVec);
+    gl.uniform3fv(loc.uCamPos, eye);
+    gl.uniform1f(loc.uSelectedPart, selectedId && PART_BY_ID[selectedId] ? PART_BY_ID[selectedId].num : 0);
+
+    // 1. Static plant
+    drawMesh(staticMesh, mat4.identity(), vp, 1.0);
+
+    // 2. Dynamic ground shadows + rotating single-axis tracker rows
+    const pz = WORLD.tracker.pivotZ;
+    for (let i = 0; i < WORLD.trackerRows.length; i++) {
+      const row = WORLD.trackerRows[i];
+      const shShiftX = -sunDirVec[0] / sunDirVec[2] * pz;
+      drawMesh(shadowMesh, mat4.translate(row.x + shShiftX, 0, 0), vp, 0.14);
+
+      const liftZ = (row.hero ? 14 * explodeT : 0);
+      const mRow = mat4.mul(mat4.translate(row.x, 0, pz + liftZ), mat4.rotateY(-st.tiltRad));
+      drawMesh(trackerRowMesh, mRow, vp, 1.0);
+    }
+
+    // 3. Exploded Bifacial PV Module (smoothly appears above the hero tracker row in Explode mode)
+    if (explodeT > 0.02) {
+      for (const ly of expModLayers) {
+        const zPos = 22 + ly.zExp * explodeT;
+        drawMesh(ly.mesh, mat4.translate(-48, 0, zPos), vp, ly.alpha * explodeT);
+      }
+    }
+
+    // 4. Sun orb in the sky (visible in Section & high-orbit views)
+    const sunWorld = [cam.tx + sunDirVec[0] * 140, -110, 22 + sunDirVec[2] * 115];
+    drawMesh(sunMesh, mat4.translate(sunWorld[0], sunWorld[1], sunWorld[2]), vp, 0.92);
+
+    // 5. Animated power-flow pulses strictly along DC, AC, MV, and HV cable centerlines
+    const drawPulses = (paths, speed, count) => {
+      for (const pts of paths) {
+        for (let k = 0; k < count; k++) {
+          const pos = samplePolyline(pts, (flowT * speed + k / count) % 1);
+          drawMesh(pulseMesh, mat4.translate(pos[0], pos[1], pos[2]), vp, 0.95);
+        }
+      }
+    };
+    drawPulses(dcPaths, 0.75, 3);
+    drawPulses(acPaths, 0.9, 3);
+    drawPulses(mvPaths, 1.1, 3);
+    drawPulses(hvPaths, 1.25, 3);
+
+    // 6. Update non-overlapping foreground 1–14 pins
+    updatePins(vp, viewport.clientWidth, viewport.clientHeight);
+
+    requestAnimationFrame(frame);
+  }
+
+  requestAnimationFrame(frame);
+})();
+</script>
+</div></body>
+</html>

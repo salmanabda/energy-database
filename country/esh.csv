@@ -1,0 +1,11 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+24606,Noor Boujdour I solar farm,Solar PV,20.0,MWdc,operating,2018.0,ACWA Power Co; MASEN,ACWA Power,26.162044,-14.358598,"gem_gspt, osm"
+24653,Noor Laayoune solar farm,Solar PV,85.0,MWdc,operating,2018.0,ACWA Power Co; MASEN,ACWA Power,26.989409,-12.943346,"gem_gspt, osm"
+140455,Foum El Oued wind farm,Wind,51.0,"MW, basis not stated",operating,2013.0,Moroccan Wind Energy Company (EEM) [100%],,27.0182,-13.3838,"gem_wind, gppd"
+152431,Dakhla IC Power Plant Western Sahara,Oil,23.4,"MW, basis not stated",,,,,23.6816,-15.9594,gppd
+264007,Aftissat wind farm,Wind,402.0,"MW, basis not stated",operating,2018.0,Moroccan Wind Energy Company (EEM) [100%],Moroccan Wind Energy Company (EEM),25.7431,-14.5929,gem_wind
+264008,Biranzarane wind farm,Wind,360.0,"MW, basis not stated",construction,,CME Windfarm Safi SA [100%],,24.1797,-13.7668,gem_wind
+264009,Boujdour wind farm,Wind,300.0,"MW, basis not stated",operating,2023.0,Office National de l'Electricité et de l'Eau Potable (Morocco) [100%],Navera Group; Enel Green Power,24.1682,-13.8921,gem_wind
+264010,Dakhla wind farm,Wind,60.0,"MW, basis not stated",operating,2025.0,ENGIE SA; Navera Group,ENGIE; Navera Renewables,24.1797,-13.7668,gem_wind
+264012,Ghrad Jrad wind farm,Wind,80.0,"MW, basis not stated",construction,,Voltalia SA [100%],,26.7301,-12.9767,gem_wind
+281371,Laayoune Diesel power plant,Oil,72.0,"MW, basis not stated",operating,2017.0,Office National de l'Electricité et de l'Eau Potable [100%],,27.15084,-13.19959,gem_gogpt

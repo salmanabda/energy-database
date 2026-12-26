@@ -1,0 +1,12 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+135804,Djoue,Hydro,15.0,"MW, basis not stated",,,,,-4.3012,15.2067,gppd
+135805,Imboulou hydroelectric plant,Hydro,120.0,"MW, basis not stated",operating,2011.0,,,-2.9353,16.0373,"gem_hydro, gppd"
+135806,Loango,Oil,45.3,"MW, basis not stated",,,,,-2.9872,12.0608,gppd
+135807,Moukoukoulou hydroelectric plant,Hydro,74.0,"MW, basis not stated",operating,1979.0,Energie Electrique du Congo,Energie Electrique du Congo,-3.8987,13.7656,"gem_hydro, gppd"
+135808,Mpila,Oil,25.6,"MW, basis not stated",,,,,-4.2496,15.3025,gppd
+135809,Pointe-Noire Sne,Gas,300.0,"MW, basis not stated",,,,,-4.9154,11.9362,gppd
+135810,Sounda Gorge,Hydro,10.0,"MW, basis not stated",,,,,-4.0767,12.1569,gppd
+237851,Ignié solar farm,Solar PV,50.0,MWac,construction,,Tinda Cash Group [100%],Tinda Cash Group,-0.3043,15.4995,gem_gspt
+272780,N'kayi Mill power station,"Other (biomass, waste, geothermal, ...)",6.0,"MW, basis not stated",operating,,,,-4.1816016,13.2879639,gem_bioenergy
+279235,Centrale Électrique du Congo (CEC) power station,Gas,484.0,"MW, basis not stated",operating,2010.0,Société Centrale Electrique du Congo SA [100%],,-4.889746,11.915549,gem_gogpt
+279236,Congo Natural Gas Combined Cycle power plant,Gas,50.0,"MW, basis not stated",operating,2021.0,Aksa Enerji Uretim AŞ [100%],Aksa Enerji Uretim,-4.920492,11.937759,gem_gogpt

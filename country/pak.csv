@@ -1,0 +1,203 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11983,Adhi Kot,Solar PV,12.0,"MW, basis not stated",,,,,32.12,71.83,gppd
+11984,Din Garh,Solar PV,50.0,"MW, basis not stated",,,,,29.115,72.265,gppd
+11985,Pakistan Parliament,Solar PV,1.0,"MW, basis not stated",,2016.0,,,33.730197,73.097036,"gppd, osm"
+11986,Quaid-E-Azam solar farm,Solar PV,400.0,MWdc,operating,2015.0,Quaid-e-Azam Solar Power Ltd,Best Green Energy Pakistan,29.318685,71.823989,"gem_gspt, gppd, osm"
+11987,QeA} Zorlu,Solar PV,117.4,"MW, basis not stated",,,,,29.274,71.799,gppd
+28470,Hub Hub District solar project,Solar PV,3.7,"MW, basis not stated",,,,,25.052861,66.869694,osm
+28572,Attock Cement solar farm,Solar PV,21.0,"MW, basis not stated",operating,2022.0,Attock Cement Pakistan Ltd [100%],,25.123086,66.917945,"gem_gspt, osm"
+30349,Sukkur solar farm,Solar PV,150.0,MWdc,operating,2024.0,H1 Holdings Pty Ltd [49%]; Scatec ASA [51%],Scatec,27.403471,69.010727,"gem_gspt, osm"
+30791,Crest Energy,Solar PV,100.0,"MW, basis not stated",,,,Crest Energy Pakistan Limited,29.301497,71.820948,osm
+30792,Best Green Energy,Solar PV,100.0,"MW, basis not stated",,,,Best Green Energy Pakistan Limited,29.30103,71.83579,osm
+30794,Appolo Solar Development,Solar PV,100.0,"MW, basis not stated",,,,Appolo Solar Development Pakistan Limited,29.312581,71.839133,osm
+30810,Bahawalpur City Tehsil Bahawalpur District solar project,Solar PV,2.2,"MW, basis not stated",,,,,29.378926,71.778107,osm
+31789,Gharo Mirpur Sakro solar farm,Solar PV,50.0,MWdc,operating,2019.0,Private Owners - Rana Nasim Ahmed; Norsk Solar AS; WindForce Pvt Ltd,Gharo Solar Private Limited (GSPL),24.714022,67.558493,"gem_gspt, osm"
+31790,Oursun solar farm,Solar PV,50.0,MWdc,operating,2018.0,Oursun Pakistan Ltd,,24.71595,67.535679,"gem_gspt, osm"
+90620,Quetta City Tehsil Quetta District solar project,Solar PV,3.3,"MW, basis not stated",,,,,30.20146,67.048437,osm
+90705,Muzaffargarh solar project II,Solar PV,1.4,"MW, basis not stated",,,,,30.082357,71.17501,osm
+90721,Muzaffargarh solar project I,Solar PV,2.2,"MW, basis not stated",,,,,30.080658,71.252933,osm
+91075,Multan District solar project,Solar PV,1.1,"MW, basis not stated",,,,,30.253939,71.614391,osm
+91116,Pakistan Punjab solar project XII,Solar PV,1.4,"MW, basis not stated",,,,,30.376781,71.882429,osm
+91168,Chaubara solar farm,Solar PV,100.0,MWdc,operating,2022.0,Zhenfa Energy Group Co Ltd [100%],Zhenfa Energy Group,30.894127,71.563547,"gem_gspt, osm"
+91240,Harappa Solar,Solar PV,18.0,"MW, basis not stated",,,,,30.580019,72.897427,osm
+92114,Lucky Cement solar farm,Solar PV,59.0,"MW, basis not stated",operating,2022.0,Lucky Cement Ltd [100%],,32.281328,70.73658,"gem_gspt, osm"
+92133,Pakistan Punjab solar project III,Solar PV,12.7,"MW, basis not stated",,,,,32.900705,71.602219,osm
+92426,Pakistan Punjab solar project XIII,Solar PV,1.4,"MW, basis not stated",,,,,31.58436,73.167331,osm
+92579,Pakistan Punjab solar project VI,Solar PV,3.6,"MW, basis not stated",,,,,31.879348,73.37679,osm
+92641,Pakistan Punjab solar project VIII,Solar PV,3.4,"MW, basis not stated",,,,,32.7281,72.818075,osm
+92643,Pakistan Punjab solar project IV,Solar PV,12.1,"MW, basis not stated",,,,,32.720577,72.918019,osm
+92652,Pakistan Punjab solar project XI,Solar PV,1.5,"MW, basis not stated",,,,,33.014886,72.931045,osm
+92685,Kohat Kohat District solar project,Solar PV,1.6,"MW, basis not stated",,,,,33.552125,71.440047,osm
+92691,Kohat District solar project,Solar PV,5.4,"MW, basis not stated",,,,,33.541625,71.539487,osm
+92847,Jhang Bahtar solar project,Solar PV,12.5,MWdc,operating,2019.0,,,33.693306,72.722776,"gem_gspt, osm"
+92851,Rawalpindi Rawalpindi District solar project I,Solar PV,6.6,"MW, basis not stated",,,,,33.614499,72.977881,osm
+92884,Bestway Cement Solar Area,Solar PV,13.3,"MW, basis not stated",,,,,33.83396,72.83008,osm
+92887,Haripur District solar project II,Solar PV,9.7,"MW, basis not stated",,,,,33.853074,72.874407,osm
+92927,Gujar Khan Rawalpindi District solar project,Solar PV,6.6,"MW, basis not stated",,,,,33.216489,73.284755,osm
+92933,Attock House Solar,Solar PV,1.0,"MW, basis not stated",,,,,33.558652,73.083601,osm
+92934,POL Office Solar,Solar PV,1.0,"MW, basis not stated",,,,,33.560035,73.082725,osm
+93258,Kasur District solar project,Solar PV,3.5,"MW, basis not stated",,,,,31.256576,74.011816,osm
+94697,Pakistan Punjab solar project XIV,Solar PV,1.14,"MW, basis not stated",,,,,31.685742,74.088562,osm
+95385,Pakistan Punjab solar project X,Solar PV,1.7,"MW, basis not stated",,,,,32.533868,74.564703,osm
+96050,AJ Power,Solar PV,12.0,"MW, basis not stated",,,,,32.094545,71.815972,osm
+96055,Sialkot International Airport Limited,Solar PV,1.8,"MW, basis not stated",,2023.0,,,32.532363,74.37037,osm
+140997,Lalpir Power Limited power station,Oil,326.0,"MW, basis not stated",operating,1994.0,Lalpir Power Ltd [100%],,30.172245,70.993563,"gem_gogpt, gppd"
+140998,Atlas Power Sheikhupura,Gas,225.0,"MW, basis not stated",,2009.0,IPP,,31.6786,74.0839,gppd
+140999,Bin Qasim,Oil,1260.0,"MW, basis not stated",,,Karachi Electric Supply Company (KESC),,24.7844,67.3604,gppd
+141000,Chashma hydroelectric plant,Hydro,184.0,"MW, basis not stated",operating,2001.0,Pakistan Water and Power Development Authority [100%],,32.4351,71.3699,"gem_hydro, gppd"
+141001,Chashma nuclear power plant,Nuclear,1330.0,"MW, basis not stated",operating,2000.0,Pakistan Atomic Energy Commission [100%],Pakistan Atomic Energy Commission,32.392,71.4616,"gem_nuclear, gppd"
+141002,Chichoki,Hydro,13.0,"MW, basis not stated",,,Water and Power Development Authority (WAPDA),,31.7131,73.9783,gppd
+141003,Daral Khwar hydroelectric plant,Hydro,37.0,"MW, basis not stated",operating,2021.0,Pakhtunkhwa Energy Development Organization (PEDO),,35.1989,72.5435,"gem_hydro, gppd"
+141004,Dargai,Hydro,20.0,"MW, basis not stated",,,Water and Power Development Authority (WAPDA),,34.8617,72.0359,gppd
+141005,Hydrochina Dawood wind farm,Wind,50.0,"MW, basis not stated",operating,2017.0,Hydrochina CORP (PowerChina) [100%],Hydrochina CORP (PowerChina),24.6719,67.4953,"gem_wind, gppd"
+141006,Engro power station,Gas,227.0,"MW, basis not stated",operating,2010.0,Engro Powergen Qadirpur Ltd [100%],,28.02607,69.364931,"gem_gogpt, gppd"
+141007,Faisalabad Sitara Chemical power plant,Coal,90.0,"MW, basis not stated",operating,2016.0,Sitara Chemical Industries Ltd [100%],,31.522924,73.388223,"gem_coal, gppd"
+141008,Fauji Fertilizer power station,Coal,118.0,"MW, basis not stated",operating,2017.0,FFBL Power Company Ltd [100%],,24.83309,67.41962,"gem_coal, gppd"
+141009,Fauji Kabirwala power station,Gas,170.0,"MW, basis not stated",operating,1999.0,Fauji Kabirwala Power Company Ltd [100%],,30.523444,71.954846,"gem_gogpt, gppd"
+141010,Foundation power station,Gas,185.0,"MW, basis not stated",operating,2011.0,Foundation Power Company (Daharki) Ltd [100%],,27.980482,69.673621,"gem_gogpt, gppd"
+141011,Foundation Wind Energy wind farm,Wind,100.0,"MW, basis not stated",operating,2014.0,Fauji Foundation [100%],Fauji Foundation,24.6098,67.4001,"gem_wind, gppd"
+141012,Ghazi Barotha hydroelectric plant,Hydro,1450.0,"MW, basis not stated",operating,2003.0,Pakistan Water and Power Development Authority; China Three Gorges CORP (CTG),,33.7809,72.2562,"gem_hydro, gppd"
+141014,Gul Ahmed Power Project power plant,Oil,135.9,"MW, basis not stated",operating,1997.0,Gul Ahmed Energy Ltd [100%],,24.850613,67.146332,"gem_gogpt, gppd"
+141015,Habibullah Coastal power station,Gas,140.0,"MW, basis not stated",operating,1999.0,Habibullah Coastal Power Company Pvt Ltd [100%],,30.269936,66.964979,"gem_gogpt, gppd"
+141016,Hub power plant,Oil,1292.0,"MW, basis not stated",operating,1997.0,Hub Power Company Ltd [100%],,24.906247,66.694615,"gem_gogpt, gppd"
+141018,Japan Power Company Lahore,Oil,120.0,"MW, basis not stated",,2000.0,IPP,,31.3255,74.2617,gppd
+141019,Zorlu Energy wind farm,Wind,50.0,"MW, basis not stated",operating,2012.0,Zorlu Renewable Pakistan Pvt Ltd [100%],Zorlu Renewable Pakistan,25.057,67.9848,"gem_wind, gppd"
+141021,Kohinoor Energy Limited power plant,Oil,128.0,"MW, basis not stated",operating,1994.0,Kohinoor Energy Ltd [100%],,31.263346,74.187707,"gem_gogpt, gppd"
+141022,Korangi (gas turbine),Gas,80.0,"MW, basis not stated",retired,,Karachi Electric Supply Company (KESC),,24.8483,67.1453,gppd
+141023,Korangi power station,Gas,220.0,"MW, basis not stated",operating,2009.0,K-Electric Ltd [100%],,24.785529,67.137679,"gem_gogpt, gppd"
+141024,Kot Addu Power Company ltd.,Hydro,1368.0,"MW, basis not stated",,,Water and Power Development Authority (WAPDA),,30.4451,70.9811,gppd
+141025,Lakhra,Coal,150.0,"MW, basis not stated",mothballed,1995.0,Lakhra Power Generation Co Ltd,,25.7041,68.2861,gppd
+141026,Liberty power station,Gas,235.0,"MW, basis not stated",operating,2001.0,Liberty Power Ltd [100%],,28.032142,69.633708,"gem_gogpt, gppd"
+141027,Mangla hydroelectric plant,Hydro,1070.0,"MW, basis not stated",operating,1986.0,Pakistan Water and Power Development Authority; China Three Gorges CORP (CTG),,33.1274,73.644,"gem_hydro, gppd"
+141028,Maple Leaf power station,Coal,40.0,"MW, basis not stated",operating,2017.0,Maple Leaf Power Ltd [100%],,32.904671,71.610642,"gem_coal, gppd"
+141029,Metro Power wind farm,Wind,50.0,"MW, basis not stated",operating,2016.0,DL Energy Co Ltd; Metro Power Co Ltd,Hydrochina CORP (PowerChina),25.1718,67.9695,"gem_wind, gppd"
+141030,Muzaffargarh sugar mill power station,Coal,120.0,"MW, basis not stated",operating,2017.0,Fatima Energy Ltd [100%],,30.29455,70.96697,"gem_coal, gppd"
+141031,Naltar V,Hydro,14.0,"MW, basis not stated",,,,,36.166,74.1755,gppd
+141032,Nishat Chunian power station,Oil,199.9,"MW, basis not stated",operating,2010.0,Nishat Chunian Power Ltd [100%],,31.123729,73.901666,"gem_gogpt, gppd"
+141033,Nishat Power Limited power plant,Oil,199.9,"MW, basis not stated",operating,2010.0,Nishat Power Ltd [100%],,31.123729,73.901666,"gem_gogpt, gppd"
+141034,Pakgen Power Limited power plant,Oil,365.0,"MW, basis not stated",operating,1995.0,Pakgen Power Ltd [100%],,30.172871,70.993445,"gem_gogpt, gppd"
+141035,Patrind hydroelectric plant,Hydro,150.0,"MW, basis not stated",operating,2017.0,Daewoo Engineering & Construction Co Ltd; Korea Water Resources CORP (KOWACO),Star Hydro Power LTD (SHPL),34.3411,73.4295,"gem_hydro, gppd"
+141036,Piranghaib  Multan,Oil,192.0,"MW, basis not stated",,,Government RPP,,30.215,71.5492,gppd
+141037,Port Qasim EPC power station,Coal,1320.0,"MW, basis not stated",operating,2017.0,Port Qasim Electric Power Company Pvt Ltd [100%],,24.7845,67.36939,"gem_coal, gppd"
+141038,Rasul,Hydro,22.0,"MW, basis not stated",,,Water and Power Development Authority (WAPDA),,32.5834,73.4843,gppd
+141039,SITE,Gas,100.0,"MW, basis not stated",retired,2009.0,Karachi Electric Supply Company (KESC),,24.913,66.9902,gppd
+141040,Saba Power power plant,Oil,134.0,"MW, basis not stated",operating,1999.0,Saba Power Company Pvt Ltd [100%],,31.732836,73.875051,"gem_gogpt, gppd"
+141041,Sahiwal power station,Coal,1320.0,"MW, basis not stated",operating,2017.0,Huaneng Shandong Ruyi (Pakistan) Energy Pvt Ltd [100%],,30.71422,73.23802,"gem_coal, gppd"
+141042,Shadiwal,Hydro,14.0,"MW, basis not stated",,,Water and Power Development Authority (WAPDA),,31.4498,74.2783,gppd
+141043,Southern Electric Power Company,Oil,135.0,"MW, basis not stated",retired,1999.0,IPP,,31.2911,74.2489,gppd
+141044,Tapal Energy Power Project power plant,Oil,126.0,"MW, basis not stated",operating,1997.0,Tapal Energy Pvt Ltd [100%],,25.000136,66.907712,"gem_gogpt, gppd"
+141045,Tarbela hydroelectric plant,Hydro,3478.0,"MW, basis not stated",operating,1977.0,Pakistan Water and Power Development Authority; China Three Gorges CORP (CTG),,34.0894,72.6875,"gem_hydro, gppd"
+141046,Tenega Generasi wind farm,Wind,50.0,"MW, basis not stated",operating,2016.0,Dawood Lawrencepur Ltd [100%],General Electric,24.6135,67.4298,"gem_wind, gppd"
+141047,China Three Gorges First wind farm,Wind,50.0,"MW, basis not stated",operating,2014.0,China Three Gorges CORP (CTG) [100%],Goldwind,25.0801,67.9414,"gem_wind, gppd"
+141048,Uch power station,Gas,990.0,"MW, basis not stated",operating,2000.0,UCH Power (Private) Ltd [100%]; UCH-II Power Pvt Ltd [100%],,28.582708,68.176209,"gem_gogpt, gppd"
+141050,Walter Power Interenational Naudero-I,Gas,101.0,"MW, basis not stated",,,Government RPP,,27.6648,68.3622,gppd
+141051,Warsak hydroelectric plant,Hydro,243.0,"MW, basis not stated",operating,1960.0,Pakistan Water and Power Development Authority; China Three Gorges CORP (CTG),,34.1642,71.3591,"gem_hydro, gppd"
+141052,Yunus Energy wind farm,Wind,50.0,"MW, basis not stated",operating,2016.0,Yunus Brothers Group (YBG) [100%],Nordex; Descon,25.1459,67.9497,"gem_wind, gppd"
+181294,GIS Data-Center,Data center,,,,,,,31.575169,74.427397,osm_dc
+181595,Translation Zone,Data center,,,,,,,24.864242,67.074546,osm_dc
+181596,SSS & Company,Data center,,,,,,,24.874727,67.027159,osm_dc
+181602,M.A.F Co.,Data center,,,,,,,24.836313,67.075616,osm_dc
+181604,karachi massage center & Spa,Data center,,,,,,,24.830675,67.072266,osm_dc
+181621,Disk Masters pakistan Karachi,Data center,,,,,,,24.860943,67.024582,osm_dc
+179020,Sajjad Serves,Data center,,,,,,,24.887328,67.046661,osm_dc
+181623,Al-Ayesha Chambers,Data center,,,,,,,24.858193,67.02412,osm_dc
+181693,KIU Data Center,Data center,,,,,,,35.924872,74.365264,osm_dc
+184860,SLRC KMC,Data center,,,,,,Khyber Medical College,33.999218,71.485055,osm_dc
+260360,ACT1 Wind Energy wind farm,Wind,30.0,"MW, basis not stated",operating,2016.0,Akhtar Group [100%],,24.9523,67.8541,gem_wind
+260361,ACT2 Wind Energy wind farm,Wind,50.0,"MW, basis not stated",operating,2022.0,Akhtar Group [100%],,24.9533,67.8389,gem_wind
+260362,Artistic Energy wind farm,Wind,99.0,"MW, basis not stated",operating,2018.0,Artistic Milliners [100%],Artistic Energy; Artistic Wind Power,24.997,67.8685,gem_wind
+260364,China Three Gorges Second wind farm,Wind,50.0,"MW, basis not stated",operating,2018.0,China Three Gorges CORP (CTG) [100%],China Three Gorges CORP (CTG),25.1177,67.9175,gem_wind
+260365,China Three Gorges Third wind farm,Wind,50.0,"MW, basis not stated",operating,2018.0,China Three Gorges CORP (CTG) [100%],China Three Gorges CORP (CTG),25.1286,67.9232,gem_wind
+260366,Din Energy wind farm,Wind,50.0,"MW, basis not stated",operating,2022.0,Din Group [100%],Hydrochina CORP (PowerChina); Siemens Gamesa Renewable Energy,25.0857,67.7793,gem_wind
+260367,FFC Energy wind farm,Wind,50.0,"MW, basis not stated",operating,2013.0,Haldor Topsoe AS; Fauji Foundation,Fauji Foundation,25.0647,67.995,gem_wind
+260369,Gul Ahmed (DL Energy) wind farm,Wind,50.0,"MW, basis not stated",operating,2016.0,DL Energy Co Ltd; Gul Ahmed Wind Power Ltd,,25.1531,67.9684,gem_wind
+260370,Gul Ahmed (Hydro China) wind farm,Wind,50.0,"MW, basis not stated",operating,2022.0,Gul Ahmed Energy Ltd [100%],Hydrochina CORP (PowerChina),25.153,67.9684,gem_wind
+260371,Hawa Energy wind farm,Wind,50.0,"MW, basis not stated",operating,2018.0,Hawa Energy; DL Energy Co Ltd,General Electric,25.1428,68.0551,gem_wind
+260372,Helios Power wind farm,Wind,50.0,"MW, basis not stated",operating,2024.0,Helios Power Pvt Ltd [100%],Helios Power,30.0488,69.8111,gem_wind
+260374,Indus Wind Energy Farm,Wind,50.0,"MW, basis not stated",operating,2022.0,Indus Group Inc; British International Investment PLC,,24.9358,67.713,gem_wind
+260375,Jhimpir Power (Burj Capital) wind farm,Wind,50.0,"MW, basis not stated",operating,2018.0,Burj Capital [100%],Harbin Electric; General Electric,25.1384,68.0452,gem_wind
+260376,Lakeside Energy wind farm,Wind,50.0,"MW, basis not stated",operating,2022.0,Naveena Group; Al Karam Textile Mills Pvt Ltd,Gamesa Electric,25.012,67.7308,gem_wind
+260377,Liberty wind farm (Pakistan),Wind,100.0,"MW, basis not stated",operating,2022.0,Liberty Mills Ltd; British International Investment PLC,,24.9097,67.7997,gem_wind
+260378,Master Green Energy wind farm,Wind,50.0,"MW, basis not stated",operating,2021.0,Master Group [100%],Hydrochina CORP (PowerChina),25.3929,68.1246,gem_wind
+260379,Master Wind Energy wind farm,Wind,53.0,"MW, basis not stated",operating,2016.0,Master Group [100%],Hydrochina CORP (PowerChina); General Electric,25.0892,67.9997,gem_wind
+260380,Meridian Energy wind farm,Wind,50.0,"MW, basis not stated",operating,2024.0,Meridian Energy  [100%],Meridian Energy,30.0488,69.8111,gem_wind
+260382,Metro Wind Power wind farm,Wind,60.0,"MW, basis not stated",operating,2022.0,,Metro Wind Power,24.9921,67.7031,gem_wind
+260383,Nasda Green Energy wind farm,Wind,50.0,"MW, basis not stated",operating,2022.0,,Nasda Green Energy,25.0056,67.7524,gem_wind
+260384,Sachal wind farm,Wind,50.0,"MW, basis not stated",operating,2017.0,Arif Habib Group [100%],Hydrochina CORP (PowerChina),25.137,67.9366,gem_wind
+260385,Sapphire wind farm (Pakistan),Wind,50.0,"MW, basis not stated",operating,2015.0,Sapphire Textile Mills Ltd [100%],General Electric,25.1218,67.8634,gem_wind
+260386,Sapphire-Tricon wind farm,Wind,150.0,"MW, basis not stated",operating,2017.0,Sapphire Textile Mills Ltd [100%],General Electric,25.0541,67.8285,gem_wind
+260388,Tricom wind farm,Wind,50.0,"MW, basis not stated",operating,2021.0,Yunus Brothers Group (YBG) [100%],Hydrochina CORP (PowerChina),25.1118,68.0648,gem_wind
+260389,UEP wind farm,Wind,99.0,"MW, basis not stated",operating,2017.0,United Energy GP (UEG) [100%],China Gezhouba Group Equipment Industry,25.106,67.837,gem_wind
+260391,Zephyr wind farm,Wind,50.0,"MW, basis not stated",operating,2019.0,British International Investment PLC [100%],Gamesa Electric,24.7045,67.4773,gem_wind
+268557,Allai Khwar hydroelectric plant,Hydro,121.0,"MW, basis not stated",operating,2013.0,Pakistan Water and Power Development Authority; China Three Gorges CORP (CTG),,34.8464,73.0006,gem_hydro
+268558,Balakot hydroelectric plant,Hydro,300.0,"MW, basis not stated",construction,2030.0,Pakhtunkhwa Energy Development Organization [100%],,34.5001,73.2501,gem_hydro
+268561,Dasu hydroelectric plant,Hydro,2160.0,"MW, basis not stated",construction,2027.0,Pakistan Water and Power Development Authority [100%],,35.3185,73.1948,gem_hydro
+268562,Diamer Basha hydroelectric plant,Hydro,4500.0,"MW, basis not stated",construction,2028.0,Pakistan Water and Power Development Authority; China Three Gorges CORP (CTG),,35.5223,73.743,gem_hydro
+268563,Duber Khwar hydroelectric plant,Hydro,130.0,"MW, basis not stated",operating,2013.0,Pakistan Water and Power Development Authority; China Three Gorges CORP (CTG),,35.1195,72.9276,gem_hydro
+268565,Golen Gol hydroelectric plant,Hydro,108.0,"MW, basis not stated",operating,2018.0,Pakistan Water and Power Development Authority [100%],,35.9505,71.9582,gem_hydro
+268566,Gorkin Matiltan hydroelectric plant,Hydro,84.0,"MW, basis not stated",construction,2027.0,Pakhtunkhwa Energy Development Organization [100%],,35.5696,72.6707,gem_hydro
+268567,Gulpur hydroelectric plant,Hydro,102.0,"MW, basis not stated",operating,2020.0,Mira Power Ltd [100%],,33.4544,73.8633,gem_hydro
+268568,Jaggran-I hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,2000.0,,,34.6014,73.7623,gem_hydro
+268569,Jaggran-II hydroelectric plant,Hydro,48.0,"MW, basis not stated",construction,2026.0,,FWO-HMC-CNTIC-BITC JV,34.5927,73.9185,gem_hydro
+268570,Jinnah hydroelectric plant,Hydro,96.0,"MW, basis not stated",operating,2013.0,Pakistan Water and Power Development Authority; China Three Gorges CORP (CTG),,32.9271,71.5036,gem_hydro
+268571,Karot hydroelectric plant,Hydro,720.0,"MW, basis not stated",operating,2022.0,China Three Gorges South Asia Investment LTD (CSAIL) [100%],Karot Power CO LTD (KPCL),33.6013,73.607,gem_hydro
+268572,Keyal Khwar hydroelectric plant,Hydro,128.0,"MW, basis not stated",construction,,Pakistan Water and Power Development Authority; China Three Gorges CORP (CTG),,34.9027,72.807,gem_hydro
+268573,Khan Khawar hydroelectric plant,Hydro,72.0,"MW, basis not stated",operating,2012.0,Pakistan Water and Power Development Authority; China Three Gorges CORP (CTG),,34.9028,72.8075,gem_hydro
+268574,Koto hydroelectric plant,Hydro,41.0,"MW, basis not stated",operating,2025.0,,,34.8629,71.9162,gem_hydro
+268575,Kurram Tangi hydroelectric plant,Hydro,83.0,"MW, basis not stated",construction,,Pakistan Water and Power Development Authority,,33.195,70.5337,gem_hydro
+268576,Lawi hydroelectric plant,Hydro,69.0,"MW, basis not stated",construction,,,,35.559,71.7909,gem_hydro
+268577,Malakand 3 hydroelectric plant,Hydro,81.0,"MW, basis not stated",operating,2008.0,Pakhtunkhwa Energy Development Organization [100%],,34.5188,71.9189,gem_hydro
+268579,Mohmand hydroelectric plant,Hydro,800.0,"MW, basis not stated",construction,2026.0,Pakistan Water and Power Development Authority; China Three Gorges CORP (CTG),,34.5342,71.2756,gem_hydro
+268580,Neelum Jhelum hydroelectric plant,Hydro,969.0,"MW, basis not stated",operating,2018.0,Pakistan Water and Power Development Authority [100%],,34.3929,73.7169,gem_hydro
+268581,New Bong Escape hydroelectric plant,Hydro,84.0,"MW, basis not stated",operating,2013.0,Laraib Energy [100%],,33.0914,73.7133,gem_hydro
+268583,Suki Kinari hydroelectric plant,Hydro,884.0,"MW, basis not stated",operating,2024.0,China Gezhouba Group International Engineering Company Ltd; Haseeb Khan Pvt Ltd; China Gezhouba Group Overseas Investment Co Ltd,Suki Kinari Hydro,34.8466,73.5546,gem_hydro
+268584,Tarbela 4th Extension hydroelectric plant,Hydro,1410.0,"MW, basis not stated",operating,2018.0,Pakistan Water and Power Development Authority; China Three Gorges CORP (CTG),,34.0896,72.6867,gem_hydro
+268585,Tarbela 5th Extension hydroelectric plant,Hydro,1530.0,"MW, basis not stated",construction,2026.0,Pakistan Water and Power Development Authority; China Three Gorges CORP (CTG),,34.0877,72.6995,gem_hydro
+270633,Almoiz power station,"Other (biomass, waste, geothermal, ...)",27.0,"MW, basis not stated",operating,,,,32.0390436,70.9772691,gem_bioenergy
+270634,Al-Noor Sugar Mill power station,"Other (biomass, waste, geothermal, ...)",22.0,"MW, basis not stated",operating,,Al-Noor Sugar Mills Ltd [100%],Al-Noor Sugar Mills,26.5567252,67.9866124,gem_bioenergy
+270738,Ansari Sugar power station,"Other (biomass, waste, geothermal, ...)",30.0,"MW, basis not stated",operating,,,,24.9941956,68.6580628,gem_bioenergy
+270803,Bahawalpur power station,"Other (biomass, waste, geothermal, ...)",31.0,"MW, basis not stated",operating,2024.0,Bahawalpur Energy Ltd [100%],Ashraf Sugar Mills,29.2923,71.5088,gem_bioenergy
+270818,Bandhi Sugar Mill power station,"Other (biomass, waste, geothermal, ...)",12.0,"MW, basis not stated",operating,2012.0,Bandhi Sugar Mills Ltd [100%],Bandhi Sugar Mills,26.6068848,68.3170123,gem_bioenergy
+270956,Bulleh Shah Paper Mill power station,"Other (biomass, waste, geothermal, ...)",41.0,"MW, basis not stated",operating,2015.0,Bulleh Shah Packaging Pvt Ltd [100%],Bulleh Shah Packaging,31.1303,74.3585,gem_bioenergy
+271049,Chiniot power station,"Other (biomass, waste, geothermal, ...)",60.0,"MW, basis not stated",operating,2015.0,Chiniot Power Ltd [100%],Ramzan Sugar Mills,31.6116,72.7607,gem_bioenergy
+271665,Hamza Sugar Biomass power station,"Other (biomass, waste, geothermal, ...)",60.0,"MW, basis not stated",operating,2018.0,,Hamza Sugar Mills,28.6875182,70.7444844,gem_bioenergy
+272068,Indus Sugar Mill power station,"Other (biomass, waste, geothermal, ...)",11.0,"MW, basis not stated",operating,,Indus Energy Ltd [100%],Indus Sugar Mill,29.0135,70.3333,gem_bioenergy
+272170,JDW Sugar Mill power station,"Other (biomass, waste, geothermal, ...)",53.2,"MW, basis not stated",operating,2014.0,JDW Sugar Mills Ltd [100%],JDW Sugar Mills,28.0475817,69.3212815,gem_bioenergy
+272475,Lahore Waste-to-Energy power station,"Other (biomass, waste, geothermal, ...)",50.0,"MW, basis not stated",construction,2027.0,Lahore Xingzhong Renewable Energy Co Ltd [100%],,31.6277,74.4186,gem_bioenergy
+272492,Layyah Sugar Mills power station,"Other (biomass, waste, geothermal, ...)",41.0,"MW, basis not stated",operating,2017.0,Thal Ltd [100%],,30.9861,70.9497,gem_bioenergy
+272641,Mehran Sugar power station,"Other (biomass, waste, geothermal, ...)",26.5,"MW, basis not stated",operating,2018.0,Mehran Sugar Mills Ltd [100%],Mehran Sugar Mills,25.4875303,68.7132422,gem_bioenergy
+273037,RYK Sugar Mill power station,"Other (biomass, waste, geothermal, ...)",18.0,"MW, basis not stated",operating,,RYK Mills Ltd [100%],,28.9932601,70.7839308,gem_bioenergy
+273205,Shahtaj Sugar Mills power station,"Other (biomass, waste, geothermal, ...)",32.0,"MW, basis not stated",operating,2025.0,Shahtaj Sugar Mills Ltd [100%],,32.5887,73.4546,gem_bioenergy
+273356,Sheikoo Sugar Mill power station,"Other (biomass, waste, geothermal, ...)",22.0,"MW, basis not stated",operating,2019.0,Sheikhoo Power Private Ltd [100%],Sheikhoo Sugar Mills,30.304,71.06,gem_bioenergy
+273535,Tandlianwala Chanar power statin,"Other (biomass, waste, geothermal, ...)",30.0,"MW, basis not stated",operating,2024.0,,,30.9754603,73.1478668,gem_bioenergy
+273993,Karachi nuclear power plant,Nuclear,2200.0,"MW, basis not stated",operating,2021.0,Pakistan Atomic Energy Commission [100%],Pakistan Atomic Energy Commission,24.845,66.7888,gem_nuclear
+276094,Dera Ghazi Khan Cement power station,Coal,30.0,"MW, basis not stated",operating,2016.0,DG Khan Cement Co Ltd [100%],,30.33167,70.5394,gem_coal
+276097,Hub Cement power station,Coal,30.0,"MW, basis not stated",operating,2021.0,DG Khan Cement Co Ltd [100%],,25.15589,66.78361,gem_coal
+276098,Hubco power station,Coal,1320.0,"MW, basis not stated",operating,2019.0,China Power Hub Generation Company Pvt Ltd [100%],,24.914675,66.68876,gem_coal
+276099,Jamshoro power station,Coal,660.0,"MW, basis not stated",operating,2025.0,Jamshoro Power Co Ltd [100%],,25.472222,68.266111,gem_coal
+276103,Port Qasim Lucky power station,Coal,660.0,"MW, basis not stated",operating,2022.0,Lucky Electric Power Co Ltd [100%],,24.812805,67.27456,gem_coal
+276105,Sheikhupura power station,Coal,31.5,"MW, basis not stated",construction,2025.0,Mughal Energy Ltd [100%],,31.6526,74.1808,gem_coal
+276106,ThalNova power station,Coal,330.0,"MW, basis not stated",operating,2023.0,ThalNova Power Pvt Ltd [100%],,24.815456,70.388369,gem_coal
+276107,Thar Block I power station,Coal,1320.0,"MW, basis not stated",operating,2023.0,Thar Coal Block-I Power Generation Co Ltd [100%],,24.710803,70.302493,gem_coal
+276108,Thar Block II power station,Coal,660.0,"MW, basis not stated",operating,2019.0,Engro PowerGen Thar Pvt Ltd [100%],,24.812481,70.394069,gem_coal
+276109,Thar Energy Limited power station,Coal,330.0,"MW, basis not stated",operating,2022.0,Thar Energy Ltd [100%],,24.806214,70.400501,gem_coal
+279090,Atlas Power Limited power station,Oil,224.5,"MW, basis not stated",operating,2009.0,Atlas Power Ltd [100%],,31.678405,74.083768,gem_gogpt
+279091,Attock Gen Limited power station (AGL),Oil,160.0,"MW, basis not stated",operating,2009.0,Attock Gen Ltd [100%],,33.556331,73.073259,gem_gogpt
+279092,Balloki power station,Gas,1320.0,"MW, basis not stated",operating,2018.0,National Power Parks Management Company Pvt Ltd [100%],,31.036966,73.926699,gem_gogpt
+279093,Bhikki power station,Gas,1180.0,"MW, basis not stated",operating,2018.0,Quaid-e-Azam Thermal Power Pvt Ltd [100%],,31.603651,73.904604,gem_gogpt
+279094,Bin Qasim power station,Gas,2732.0,"MW, basis not stated",operating,1983.0,K-Electric Ltd [100%],,24.784864,67.360305,gem_gogpt
+279098,Guddu power station,Gas,1762.0,"MW, basis not stated",operating,1987.0,Central Power Generation Co Ltd [100%],,28.424884,69.700893,gem_gogpt
+279101,Halmore power station,Gas,225.0,"MW, basis not stated",operating,2011.0,Halmore Power Generation Co Ltd [100%],,30.277758,66.97264,gem_gogpt
+279102,Haveli Bahadur Shah (HBS) power station,Gas,1230.0,"MW, basis not stated",operating,2018.0,National Power Parks Management Company Pvt Ltd [100%],,31.127192,72.189402,gem_gogpt
+279104,Jamshoro power station,Gas,850.0,"MW, basis not stated",operating,1989.0,Jamshoro Power Co Ltd [100%],,25.472222,68.266111,gem_gogpt
+279105,KAPCO power station,Gas,1600.0,"MW, basis not stated",operating,1996.0,Kot Addu Power Co Ltd [100%],,30.445841,70.982274,gem_gogpt
+279109,Liberty Power Tech power station,Oil,199.9,"MW, basis not stated",operating,2011.0,Liberty Power Ltd [100%],,31.698557,73.208359,gem_gogpt
+279111,Muzaffargarh power station,Gas,830.0,"MW, basis not stated",operating,1993.0,Northern Power Generation Company Ltd [100%],,30.105559,71.163855,gem_gogpt
+279112,Nandipur power station,Gas,567.0,"MW, basis not stated",operating,2014.0,Northern Power Generation Company Ltd [100%],,32.242593,74.266934,gem_gogpt
+279113,Narowal power plant,Oil,218.9,"MW, basis not stated",operating,2012.0,Hub Power Company Ltd [100%],,32.059246,74.781682,gem_gogpt
+279116,Nooriabad power plant,Gas,100.0,"MW, basis not stated",operating,2017.0,Sindh Nooriabad Power Company Pvt Ltd [100%],,25.274038,68.486457,gem_gogpt
+279117,Orient power station,Gas,225.0,"MW, basis not stated",operating,2010.0,Orient Power Company Pvt Ltd [100%],,31.188005,73.887917,gem_gogpt
+279119,Rousch power station,Gas,450.0,"MW, basis not stated",operating,1999.0,Rousch (Pakistan) Power Ltd [100%],,30.568648,72.139604,gem_gogpt
+279121,Saif power station,Gas,225.0,"MW, basis not stated",operating,2010.0,Saif Power Ltd [100%],,30.696186,73.259363,gem_gogpt
+279122,Sapphire Electric power station,Gas,225.0,"MW, basis not stated",operating,2010.0,Sapphire Electric Co Ltd [100%],,31.761001,74.035548,gem_gogpt
+279124,Trimmu power station,Gas,1263.0,"MW, basis not stated",operating,2023.0,Punjab Thermal Power Pvt Ltd [100%],,31.116943,72.188502,gem_gogpt

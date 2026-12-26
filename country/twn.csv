@@ -1,0 +1,242 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+12545,Changhua Coastal solar farm,Solar PV,100.0,MWdc,operating,2019.0,Taiwan Power Co [100%],Taiwan Power,24.100851,120.389686,"gem_gspt, gppd, osm"
+12546,Kouhu solar project,Solar PV,5.0,MWac,operating,2017.0,,,23.562733,120.171328,"gem_gspt, gppd, osm"
+12547,Sungen Central Taiwan Science Park AUO Rooftop solar farm,Solar PV,24.4,"MW, basis not stated",operating,2017.0,,Sungen Power,24.217117,120.616901,"gem_gspt, gppd, osm"
+36410,Pingtung Linbian Floating solar farm,Solar PV,17.0,"MW, basis not stated",operating,,,INA Energy; SolarEdge Technologies,22.425809,120.515833,"gem_gspt, osm"
+36494,Fangliao solar farm,Solar PV,7.0,"MW, basis not stated",operating,2022.0,Star Shining Energy Co Ltd [100%],Shengli Energy,22.416872,120.616323,"gem_gspt, osm"
+36517,鳳山水庫太陽光電場,Solar PV,2.0,"MW, basis not stated",,,,,22.536472,120.385814,osm
+36535,Kaiyang solar farm,Solar PV,25.0,MWdc,operating,2021.0,Chailease Holding Co Ltd [80%]; Ysolar Co Ltd [20%],Kaiyang lntelligent Energy,22.471154,120.546042,"gem_gspt, osm"
+36625,Mituo Fishery solar farm,Solar PV,69.0,"MW, basis not stated",operating,2024.0,,Da Chuang Green Energy,22.775477,120.254652,"gem_gspt, osm"
+36626,,Solar PV,2.0,"MW, basis not stated",,,,,22.820648,120.231698,osm
+36721,Tainan solar project XXXI,Solar PV,1.4,MWac,operating,2022.0,,,22.952416,120.315569,"gem_gspt, osm"
+36724,Kaohsiung Dashu Heshan solar farm,Solar PV,30.0,"MW, basis not stated",construction,,,,22.71549,120.414358,"gem_gspt, osm"
+36728,Pingtung County solar project IV,Solar PV,1.1,MWac,operating,2018.0,,,22.756327,120.4745,"gem_gspt, osm"
+36730,七股太陽光電場,Solar PV,1.8,"MW, basis not stated",,2018.0,,台灣電力公司,23.096769,120.137554,osm
+36731,Tainan Qigu Nanxu and Xinritai solar farm,Solar PV,100.0,"MW, basis not stated",construction,,Santi Group [100%],森崴能源股份有限公司,23.159881,120.09535,"gem_gspt, osm"
+36733,Tainan solar project XVI,Solar PV,1.0,MWac,operating,2021.0,,,23.237998,120.106224,"gem_gspt, osm"
+36734,Tainan Beimen Fishery solar farm,Solar PV,128.0,"MW, basis not stated",operating,2023.0,J&V Energy Technology Co Ltd [100%],,23.267834,120.147501,"gem_gspt, osm"
+36738,Chimei Green Energy Area solar farm,Solar PV,15.2,"MW, basis not stated",operating,2021.0,,Chimei Green Energy,23.127389,120.331127,"gem_gspt, osm"
+36741,Syuejia solar farm,Solar PV,75.9,MWdc,operating,2020.0,Daya Group [100%],Sin Zhong Electric,23.242516,120.218771,"gem_gspt, osm"
+36755,Ye Heng Salt Industry Land solar farm,Solar PV,20.0,"MW, basis not stated",operating,2020.0,Formosa Solar Renewable Power Group,Ye Heng Power,23.313291,120.168963,"gem_gspt, osm"
+36756,Budai Xinwen Floating solar farm,Solar PV,35.5,MWdc,operating,2021.0,J&V Energy Technology Co Ltd [100%],Kuang He Energy,23.318023,120.167166,"gem_gspt, osm"
+36760,Vena Mingus solar farm,Solar PV,70.0,MWdc,operating,2020.0,Vena Energy; DBS Bank Ltd,Vena Energy,23.330433,120.184814,"gem_gspt, osm"
+36762,,Solar PV,18.5,"MW, basis not stated",,,,,23.371568,120.2366,osm
+36771,Chiayi (Guangyu) solar farm,Solar PV,49.1,"MW, basis not stated",operating,2023.0,Guangyu Energy Co Ltd,,23.427166,120.181432,"gem_gspt, osm"
+36789,Maxinsolar Yunlin Kouhu solar farm,Solar PV,40.0,MWdc,operating,2020.0,New Green Power Co Ltd [100%],Young Zhou Energy,23.597555,120.172109,"gem_gspt, osm"
+36793,Coltrane solar project,Solar PV,10.0,MWdc,operating,2019.0,,Vena Energy,23.586826,120.173266,"gem_gspt, osm"
+36800,Yunlin E2 solar farm,Solar PV,272.0,MWdc,operating,2023.0,Vena Energy [100%],Shuo Li PV Energy,23.727908,120.16069,"gem_gspt, osm"
+36802,Yunlin Mailiao Tienji solar farm,Solar PV,32.3,"MW, basis not stated",operating,2021.0,Power Master Group,Tien Ji Power,23.787759,120.223398,"gem_gspt, osm"
+36803,內埔子水庫太陽光電場,Solar PV,1.972,MWdc,,,,,23.533012,120.494482,osm
+36817,Changbin Industrial park Lunwei East FPV solar farm,Solar PV,192.3,"MW, basis not stated",operating,2024.0,United Renewable Energy Co Ltd [60%]; Hexa Renewables Co Ltd [40%],華暄綠能,24.108575,120.424367,"gem_gspt, osm"
+36818,Changbin Lunwei Xinglun solar farm,Solar PV,119.7,MWdc,operating,2025.0,,星暘能源股份有限公司,24.095029,120.411485,"gem_gspt, osm"
+36820,Changbin Lunwei East solar farm,Solar PV,248.0,MWdc,operating,2021.0,Chenya Energy Co Ltd [100%],Chenya Energy; Hold Good Energy,24.11826,120.426252,"gem_gspt, osm"
+36909,Miaoli County solar project IV,Solar PV,1.1,MWac,operating,2022.0,,,24.579403,120.82922,"gem_gspt, osm"
+36933,Miaoli County solar project XIV,Solar PV,1.0,MWac,operating,2024.0,,,24.686709,120.894326,"gem_gspt, osm"
+36943,,Solar PV,1.999,"MW, basis not stated",,,,,24.893018,120.993848,osm
+36947,,Solar PV,1.999,"MW, basis not stated",,,,,24.895368,121.029698,osm
+36948,桃園後庄掩埋場,Solar PV,2.997,"MW, basis not stated",,2017.0,,大同智能,24.946165,121.00961,osm
+37024,興達太陽能發電廠,Solar PV,1.627,"MW, basis not stated",,,,,22.85248,120.201919,osm
+37025,五甲尾滯洪池光電廠,Solar PV,4.999,"MW, basis not stated",,,,,22.82684,120.295375,osm
+37026,成勁關廟電廠,Solar PV,3.483,"MW, basis not stated",,,,成勁電力公司,22.89426,120.353112,osm
+37027,Tianchu solar farm,Solar PV,50.0,"MW, basis not stated",operating,2023.0,Ysolar Co Ltd [100%],Tien Chu Energy,23.113819,120.134117,"gem_gspt, osm"
+37028,天禽第一期太陽能電廠,Solar PV,19.567,"MW, basis not stated",,,,天禽能源股份有限公司,23.139012,120.131845,osm
+37029,台南鹽田光電場,Solar PV,150.0,"MW, basis not stated",,2020.0,,台灣電力公司,23.179515,120.108888,osm
+37030,天衝太陽能電廠,Solar PV,116.51,"MW, basis not stated",,2021.0,,天衝能源股份有限公司,23.143315,120.129191,osm
+37031,Tainan Wushantou Dam solar farm,Solar PV,13.7,"MW, basis not stated",operating,2022.0,Star Energy,Xing Ye Green Energy,23.191341,120.378278,"gem_gspt, osm"
+37034,速力綠能芳苑發電廠,Solar PV,8.2,"MW, basis not stated",,2021.0,,台灣速力綠能股份有限公司,23.923758,120.32591,osm
+37037,,Solar PV,1.999,"MW, basis not stated",,2018.0,,,24.890711,120.980332,osm
+37038,,Solar PV,1.999,"MW, basis not stated",,2018.0,,,24.890455,121.015464,osm
+37039,,Solar PV,1.978,"MW, basis not stated",,2018.0,,,24.90336,121.009845,osm
+37040,,Solar PV,1.987,"MW, basis not stated",,2019.0,,,24.91685,121.030061,osm
+37041,,Solar PV,1.982,"MW, basis not stated",,2017.0,,,24.937482,121.008651,osm
+37042,,Solar PV,1.86,"MW, basis not stated",,2019.0,,,24.932355,121.036733,osm
+143643,Changbin,Wind,96.0,"MW, basis not stated",,2007.0,,,23.3167,121.4566,gppd
+143644,Changhua power station,Coal,271.0,"MW, basis not stated",retired,1995.0,Formosa Chemicals & Fibers,,24.0929,120.5608,gppd
+143645,Chiahui,Gas,670.0,"MW, basis not stated",,2004.0,,,23.5072,120.4352,gppd
+143646,Chinshan,Nuclear,1272.0,"MW, basis not stated",retired,,,,25.2861,121.5874,gppd
+143647,Chuying,Hydro,2.0,"MW, basis not stated",,1941.0,,,22.8554,120.535,gppd
+143648,Daguan II hydroelectric plant,Hydro,1000.0,"MW, basis not stated",operating,1985.0,Taiwan Power Co [100%],,23.8545,120.8704,"gem_hydro, gppd"
+143650,Datan,Wind,14.0,"MW, basis not stated",,2005.0,,,23.3979,121.3603,gppd
+143651,Datan wind,Wind,15.1,"MW, basis not stated",,,,,23.3979,121.3603,gppd
+143652,Ho-Ping power station,Coal,1320.0,"MW, basis not stated",operating,2002.0,Ho-Ping Power Co [100%],,24.307782,121.76346,"gem_coal, gppd"
+143653,Houli,Hydro,1.0,"MW, basis not stated",,2010.0,,,24.3108,120.7214,gppd
+143654,Hsieh-Ho power station,Oil,1000.0,"MW, basis not stated",operating,1980.0,Taiwan Power Co [100%],,25.157227,121.73974,"gem_gogpt, gppd"
+143655,Hsinkang SK power station,Coal,361.0,"MW, basis not stated",operating,1990.0,Formosa Chemicals & Fibre Corp [100%],,23.518563,120.37488,"gem_coal, gppd"
+143656,Hsinta (coal),Coal,3526.0,"MW, basis not stated",mothballed,,,,22.8558,120.1972,gppd
+143657,Hsinta power station,Gas,3526.0,"MW, basis not stated",operating,1998.0,Taiwan Power Co,,22.856179,120.197438,"gem_gogpt, gppd"
+143658,Jenwu Plant,Coal,362.0,"MW, basis not stated",retired,1989.0,Formosa Plastics Corp,,22.7016,120.335,gppd
+143659,Kuosheng,Nuclear,2040.0,"MW, basis not stated",retired,,,,25.2025,121.6629,gppd
+143660,Linkou,Gas,300.0,"MW, basis not stated",,1998.0,,,25.1195,121.299,gppd
+143661,Linkou Wind,Wind,6.0,"MW, basis not stated",,2011.0,,,23.1363,120.4883,gppd
+143662,Maanshan,Nuclear,1902.0,"MW, basis not stated",retired,1984.0,Taiwan Power Co [100%] (台灣電力公司),Taiwan Power (台灣電力公司),21.9589,120.7501,gppd
+143663,Mailiao power station,Coal,3000.0,"MW, basis not stated",operating,1999.0,Mai-Liao Power Corp [100%]; Formosa Petrochemical Corp [100%],,23.803419,120.189024,"gem_coal, gppd"
+143664,Miaoli,Wind,50.0,"MW, basis not stated",,2006.0,,,24.614,120.7874,gppd
+143666,Mingtan hydroelectric plant,Hydro,1602.0,"MW, basis not stated",operating,1993.0,Taiwan Power Co [100%],,23.8368,120.8695,"gem_hydro, gppd"
+143667,NanPu power station,Gas,1118.0,"MW, basis not stated",operating,1995.0,Taiwan Power Co [100%],,22.600761,120.299218,"gem_gogpt, gppd"
+143668,Penghu,Wind,10.0,"MW, basis not stated",,,,,24.4408,120.8124,gppd
+143669,Shimen Wind,Wind,3.96,"MW, basis not stated",,2004.0,,,24.7572,121.1911,gppd
+143670,Shuili,Hydro,13.0,"MW, basis not stated",,1992.0,,,23.8117,120.8539,gppd
+143671,Shuilian,Hydro,9.5,"MW, basis not stated",,1985.0,,,23.8693,121.5097,gppd
+143672,Star Buck power station,Gas,490.0,"MW, basis not stated",operating,2009.0,Star Buck Power Corp [100%],,24.129192,120.422142,"gem_gogpt, gppd"
+143673,Dajia River Kukuan hydroelectric plant,Hydro,218.0,"MW, basis not stated",operating,2000.0,Taiwan Power Co [100%],,24.2091,121.024,"gem_hydro, gppd"
+143674,Taichung,Gas,288.0,"MW, basis not stated",,,,,24.2131,120.485,gppd
+143675,Taichung power station,Coal,5500.0,"MW, basis not stated",operating,1991.0,Taiwan Power Co [100%],,24.2131,120.485,"gem_coal, gppd"
+143676,Talin power station,Gas,550.0,"MW, basis not stated",operating,1994.0,Taiwan Power Co [100%],,22.5370831,120.3287967,"gem_gogpt, gppd"
+143677,Tunghsiao power station,Gas,3179.0,"MW, basis not stated",operating,2000.0,Taiwan Power Co [100%],,24.490013,120.673505,"gem_gogpt, gppd"
+143678,Yuanshan,Hydro,18.0,"MW, basis not stated",,1941.0,,,24.8858,120.9964,gppd
+181384,中華電信IDC台中黎明機房,Data center,,,,,,中華電信數據通信分公司,24.157894,120.634731,osm_dc
+183070,中華電信,Data center,,,,,,,22.668435,121.468979,osm_dc
+183107,中華電信 新北三多測量台,Data center,,,,,,,25.007331,121.412249,osm_dc
+183130,,Data center,,,,,,,25.029157,121.425958,osm_dc
+177335,ACER eDC,Data center,,,,,,,24.849783,121.181677,osm_dc
+183281,中華電信台南營運處第二客戶網路中心,Data center,,,,,,中華電信,22.96948,120.183335,osm_dc
+183514,,Data center,,,,,,,24.139971,120.426122,osm_dc
+183515,,Data center,,,,,,,24.13936,120.424312,osm_dc
+183516,,Data center,,,,,,,24.1385,120.42563,osm_dc
+183866,,Data center,,,,,,,25.028459,121.42022,osm_dc
+183867,,Data center,,,,,,,25.02864,121.420282,osm_dc
+239195,AcSacca Floating solar farm,Solar PV,62.4,MWdc,operating,2021.0,AcBel Polytech Co Ltd,AcSacca Solar Energy,23.9178,120.4239,gem_gspt
+239198,CSC Solar Corp Rooftop solar project,Solar PV,99.4,"MW, basis not stated",operating,2022.0,China Steel Corp,CSC Solar Corporation,22.5555,120.3556,gem_gspt
+239202,Changhua (Taini) solar farm,Solar PV,12.1,"MW, basis not stated",operating,2018.0,Taiwan Cement Green Energy Co Ltd,,24.1275,120.4258,gem_gspt
+239204,Changhua County solar project I,Solar PV,1.2,MWac,operating,2017.0,,,23.9512,120.3759,gem_gspt
+239205,Changhua Haijing solar farm,Solar PV,34.0,MWdc,construction,,Maiora Renewable Energy Co Ltd [100%],Maiora Haijing Energy,23.858,120.2702,gem_gspt
+239206,Changhua Yongyao solar farm,Solar PV,13.3,MWdc,operating,2023.0,Maiora Renewable Energy Co Ltd,Yongyao Energy,23.8728,120.2958,gem_gspt
+239208,Chiayi Fishery solar farm,Solar PV,21.2,MWdc,operating,2024.0,TCC Group Holdings Co Ltd [100%],TCC Chiachien Green Energy,23.3803,120.2169,gem_gspt
+239209,Chiayi Yizhu Sunnyrich Fishery solar farm,Solar PV,130.0,"MW, basis not stated",operating,2023.0,Sunny Rich Group [100%],,23.3842,120.2143,gem_gspt
+239210,Chiayi Yizhu Sunnyrich Tai Yang Fishery solar farm,Solar PV,50.0,"MW, basis not stated",operating,2021.0,Sunny Rich Group [100%],,23.3676,120.1998,gem_gspt
+239211,Chien Yao Tainan Guantian solar farm,Solar PV,19.4,"MW, basis not stated",operating,2022.0,,Chien Tao Energy Technology,23.2224,120.3013,gem_gspt
+239213,Cole solar farm,Solar PV,42.0,MWdc,operating,2022.0,Vena Energy [100%],Vena Energy Taiwan Renewables,23.281,120.222,gem_gspt
+239216,Fenglin solar farm,Solar PV,75.0,"MW, basis not stated",operating,2023.0,Star Shining Energy Co Ltd [100%],Shengfeng Power,23.7929,121.4897,gem_gspt
+239219,Kaohsiung solar project IX,Solar PV,2.0,MWac,operating,2024.0,,,22.8797,120.446,gem_gspt
+239220,Kouhu Maozheng and Maoxin solar farm,Solar PV,178.0,"MW, basis not stated",operating,2023.0,Star Shining Energy Co Ltd [100%],Maozheng Energy,23.5515,120.1716,gem_gspt
+239226,Penghu solar farm,Solar PV,30.0,"MW, basis not stated",construction,,HD Renewable Energy Co Ltd [100%],,23.5712,119.6663,gem_gspt
+239227,Ping-E Highway solar farm,Solar PV,18.7,"MW, basis not stated",operating,2024.0,Santi Group [51%]; Power Master Group [49%],He Fong Energy,22.1262,120.7129,gem_gspt
+239229,Pingtung County solar project XI,Solar PV,1.0,MWac,operating,2024.0,,,22.5877,120.6268,gem_gspt
+239230,Pingtung Fangliao (INA Energy) solar farm,Solar PV,62.3,"MW, basis not stated",operating,2023.0,INA Energy Co Ltd [100%],Pau Shing Energy,22.3907,120.6048,gem_gspt
+239231,Pingtung Gaoshu (Yu Shu) solar farm,Solar PV,39.0,"MW, basis not stated",operating,2021.0,Formosa Solar Renewable Power Group,Yu Shu Power,22.8111,120.5633,gem_gspt
+239233,Pingtung Linbian Zhen'an solar farm,Solar PV,54.8,"MW, basis not stated",operating,2021.0,INA Energy Co Ltd,Pau Cheng Energy,22.4355,120.5137,gem_gspt
+239235,Qigu Riyun solar farm,Solar PV,43.0,"MW, basis not stated",construction,,HD Renewable Energy Co Ltd [100%],Riyun Green Energy,23.1229,120.1004,gem_gspt
+239236,Shizi Township HeFeng solar farm,Solar PV,42.0,"MW, basis not stated",construction,,Santi Group [100%],,22.1984,120.7042,gem_gspt
+239244,Tainan Qigu (Nanxu) solar farm,Solar PV,52.5,"MW, basis not stated",operating,2024.0,Nanxu Electric Power Co Ltd,,23.1605,120.1217,gem_gspt
+239247,Tainan Salt Fields solar farm,Solar PV,151.8,"MW, basis not stated",operating,2021.0,Taiwan Power Co [100%],Taiwan Power,23.9739,120.982,gem_gspt
+239248,Tainan Solar Power City solar farm,Solar PV,512.0,"MW, basis not stated",operating,2011.0,City of Tainan [100%],,23.9739,120.982,gem_gspt
+239250,Tainan solar project,Solar PV,10.0,MWac,operating,2020.0,,,23.164,120.104,gem_gspt
+239254,Tianjui solar farm,Solar PV,50.0,"MW, basis not stated",operating,2024.0,Ysolar Co Ltd [100%],,23.0925,120.0885,gem_gspt
+239255,Tianquan solar farm,Solar PV,25.0,"MW, basis not stated",operating,2021.0,Ysolar Co Ltd [100%],Tienchuan Intelligent Energy,22.445,120.5412,gem_gspt
+239256,Tianren solar farm,Solar PV,50.0,MWdc,operating,2023.0,Ysolar Co Ltd [100%],Tien Jen Energy,23.1715,120.1358,gem_gspt
+239257,Tianxin solar farm,Solar PV,50.0,MWdc,operating,2023.0,Ysolar Co Ltd [100%],Tien Sin Intelligent Green Energy,23.1626,120.1329,gem_gspt
+239258,Tianyang solar farm,Solar PV,100.0,"MW, basis not stated",construction,,Ysolar Co Ltd [100%],Tien Ying Energy,23.1071,120.1265,gem_gspt
+239263,Whole Sun No.1 Taiwan solar farm,Solar PV,55.0,"MW, basis not stated",operating,2021.0,Chenya Energy Co Ltd,Whole Sun No.1,23.2483,120.1763,gem_gspt
+239264,Yaoguang solar farm,Solar PV,24.0,"MW, basis not stated",operating,2021.0,Chailease Holding Co Ltd [80%]; Ysolar Co Ltd [20%],Yaokuang lntelligent Energy,22.5028,120.5405,gem_gspt
+239266,Yiyang Taiyuan solar farm,Solar PV,99.0,"MW, basis not stated",construction,,Ysolar Co Ltd [100%],,22.388,120.5733,gem_gspt
+239267,Yuan Yu solar farm,Solar PV,37.6,"MW, basis not stated",operating,2022.0,Houju Energy Technology Co Ltd,Yuan Yu Solar Energy,23.415,120.2267,gem_gspt
+239268,Yuheng solar farm,Solar PV,25.0,"MW, basis not stated",operating,2021.0,Ysolar Co Ltd [100%],YuHeng Intelligent Energy,22.4418,120.5489,gem_gspt
+239271,Zhao Young CSBC Corporation Rooftop solar farm,Solar PV,13.8,"MW, basis not stated",operating,2020.0,GRP II TAIWAN UK Ltd; J&V Energy Technology Co Ltd,Zhao Young,22.5477,120.3421,gem_gspt
+262167,Beiyuan wind farm,Wind,14.0,"MW, basis not stated",operating,2021.0,Leadway Wind & Solar Co Ltd [100%],Beiyuan Wind Power,23.9484,120.355,gem_wind
+262168,Changbin wind farm,Wind,96.6,"MW, basis not stated",operating,2007.0,WPD AG [100%],Luwei Wind Power,24.1544,120.427,gem_wind
+262169,Changfang And Xidao Offshore wind farm,Wind,600.0,"MW, basis not stated",operating,2022.0,Global Synergy Public Company (GPSC); Copenhagen Infrastructure Partners P/S; Taiwan Life Insurance Co Ltd; TransGlobe Life Inc; Copenhagen Infrastructure Partners P/S; Taiwan Life Insurance Co Ltd; TransGlobe Life Inc; Taiwan Life Insurance Co Ltd [6%]; TransGlobe Life Inc [6%]; Copenhagen Infrastructure Partners P/S [87%],Xidao Wind Power; Xidao Offshore Wind Power,24.1115,120.2042,gem_wind
+262170,Changkong wind farm,Wind,86.0,"MW, basis not stated",operating,2007.0,Taiwan Power Co [100%],Taiwan Power,24.1063,120.3984,gem_wind
+262171,Changwang wind farm,Wind,14.0,"MW, basis not stated",operating,2019.0,TCC Green Energy Corp [100%],Chang Wang Wind Power,24.1257,120.4261,gem_wind
+262172,Changyuan wind farm,Wind,14.0,"MW, basis not stated",operating,2021.0,Leadway Wind & Solar Co Ltd [100%],Changyuan Wind Power,23.9424,120.3635,gem_wind
+262173,Chuangwei wind farm,Wind,49.4,"MW, basis not stated",operating,2021.0,WPD AG [100%],Chuangwei Wind Power,23.8154,120.2634,gem_wind
+262174,Datan wind farm,Wind,15.0,"MW, basis not stated",operating,2005.0,Taiwan Power Co [100%],Taiwan Power,25.0347,121.0491,gem_wind
+262175,Formosa 1 offshore wind farm,Wind,128.0,"MW, basis not stated",operating,2019.0,Formosa Seagull Power Investment Co Ltd [25%]; JERA Co Inc [32%]; Ørsted A/S [35%],Swancor Renewable Energy; Synera Renewable Energy,24.7097,120.8152,gem_wind
+262176,Formosa 2 offshore wind farm,Wind,376.0,"MW, basis not stated",operating,2023.0,Synera Renewable Energy Co Ltd [25%]; JERA Co Inc [49%]; J&V Energy Technology Co Ltd [26%],,24.772,120.6472,gem_wind
+262177,Greater Changhua Northwest wind farm,Wind,583.0,"MW, basis not stated",construction,2026.0,Ørsted Taiwan Ltd [100%],Greater Changhua Offshore Wind Farm NW,24.2494,120.22,gem_wind
+262178,Greater Changhua Southeast wind farm,Wind,605.0,"MW, basis not stated",operating,2023.0,Cathay Capital Private Equity SAS [25%]; Ørsted A/S [50%]; Caisse de dépôt et placement du Québec [25%],Ørsted,24.2306,120.0278,gem_wind
+262179,Greater Changhua Southwest wind farm,Wind,295.0,"MW, basis not stated",operating,2023.0,Ørsted A/S [100%],,24.1518,119.9938,gem_wind
+262180,Guanyin wind farm,Wind,48.6,"MW, basis not stated",operating,2010.0,WPD Taiwan Energy Co Ltd [100%]; WPD AG,Guanwei Wind Power; WPD,25.0214,121.039,gem_wind
+262181,Guanyuan wind farm,Wind,30.0,"MW, basis not stated",operating,2005.0,Taiwan Power Co [100%],Taiwan Power,25.0669,121.1106,gem_wind
+262182,Hai Long Offshore wind farm,Wind,532.0,"MW, basis not stated",operating,2025.0,Mitsui & Co Ltd [20%]; Yushan Energy [20%]; Northland Power Inc [60%],Yushan Energy; Northland Power,24.0335,119.7085,gem_wind
+262183,Houlong wind farm,Wind,44.0,"MW, basis not stated",operating,2013.0,WPD Taiwan Energy Co Ltd [100%],Longwei Wind Power,24.6681,120.8205,gem_wind
+262184,Hsinchu Xiangshan wind farm,Wind,12.0,"MW, basis not stated",operating,2007.0,Taiwan Power Co [100%],Taiwan Power,24.7374,120.8836,gem_wind
+262185,Hsinfeng wind farm,Wind,12.0,"MW, basis not stated",operating,2012.0,WPD Taiwan Energy Co Ltd [100%],Fengwei Wind Power,24.9347,120.9825,gem_wind
+262186,Hsinyuan wind farm,Wind,25.0,"MW, basis not stated",operating,2024.0,WPD Taiwan Energy Co Ltd [100%],,23.8092,120.3401,gem_wind
+262187,Leadway wind farm,Wind,33.4,"MW, basis not stated",operating,2021.0,WPD Taiwan Energy Co Ltd [100%]; WPD AG,Leadway Wind Power,24.0145,120.3578,gem_wind
+262188,Miaoli Dapeng wind farm,Wind,50.0,"MW, basis not stated",operating,2005.0,WPD Taiwan Energy Co Ltd [100%],Miaoli Wind Power,24.6086,120.7306,gem_wind
+262189,Penghu Longmen wind farm,Wind,18.0,"MW, basis not stated",operating,2022.0,Taiwan Power Co [100%],Taiwan Power,23.5609,119.6903,gem_wind
+262190,Sihu wind farm,Wind,28.0,"MW, basis not stated",operating,2010.0,Taiwan Power Co [100%],Taiwan Power,23.6461,120.1487,gem_wind
+262191,Starwind wind farm,Wind,11.0,"MW, basis not stated",operating,2020.0,Taiwan Cogeneration Corp [100%],Star Energy,23.924,120.3203,gem_wind
+262192,Taichung Port wind farm,Wind,36.0,"MW, basis not stated",operating,2005.0,Taiwan Power Co [100%],,24.3044,120.5441,gem_wind
+262193,Taichung wind farm,Wind,88.0,"MW, basis not stated",operating,2008.0,WPD Taiwan Energy Co Ltd [100%],Zhongwei Wind Power; Tongwei Wind Power,24.3927,120.5887,gem_wind
+262194,Taipower Offshore wind farm,Wind,109.2,"MW, basis not stated",operating,2021.0,Taiwan Power Co [100%],Jan De Nul Group; Hitachi,23.9646,120.2383,gem_wind
+262195,Tongyuan wind farm,Wind,28.0,"MW, basis not stated",operating,2014.0,WPD Taiwan Energy Co Ltd [100%],Tongyuan Wind Power,24.4667,120.6504,gem_wind
+262196,Tung Kang wind farm,Wind,12.0,"MW, basis not stated",operating,2016.0,Tung Ho Steel Enterprise Corp [100%],Tung Kang Wind Power,24.5914,120.7232,gem_wind
+262197,Wanggong wind farm,Wind,23.0,"MW, basis not stated",operating,2010.0,Taiwan Power Co [100%],Taiwan Power,23.984,120.3389,gem_wind
+262198,Yunlin Mailiao wind farm,Wind,46.0,"MW, basis not stated",operating,2009.0,Taiwan Power Co [100%],Taiwan Power,23.8134,120.2687,gem_wind
+262199,Yunlin Offshore wind farm,Wind,640.0,"MW, basis not stated",operating,2025.0,Skyborn Renewables [25%]; TotalEnergies Group [23%]; unknown [27%]; Electricity Generating PCL [25%],Skyborn Renewables Taiwan,23.5998,120.0283,gem_wind
+262200,Zhong Neng wind farm,Wind,300.0,"MW, basis not stated",operating,2024.0,Diamond Generating Asia; Copenhagen Infrastructure Partners P/S; China Steel Co Ltd,Zhongneng Energy,23.9671,120.217,gem_wind
+264378,Changbin (TCC) wind farm,Wind,16.2,"MW, basis not stated",operating,2020.0,TCC Green Energy Corp [100%],,24.1261,120.4279,gem_wind
+264379,Zhunan wind farm,Wind,15.0,"MW, basis not stated",operating,2006.0,InfraVest Wind Power Group [100%],Miaoli Wind Power; Chiwei Wind Power,24.6769,120.8373,gem_wind
+269269,Bihai hydroelectric plant,Hydro,61.0,"MW, basis not stated",operating,2011.0,Taiwan Power Co,,24.3353,121.6762,gem_hydro
+269270,Cengwen hydroelectric plant,Hydro,50.0,"MW, basis not stated",operating,1973.0,Taiwan Power Co,,23.2498,120.5365,gem_hydro
+269271,Daguan I hydroelectric plant,Hydro,110.0,"MW, basis not stated",operating,1934.0,Taiwan Power Co [100%],,23.8524,120.8714,gem_hydro
+269273,Dajia River Chingshan hydroelectric plant,Hydro,368.0,"MW, basis not stated",operating,2015.0,Taiwan Power Co [100%],,24.2516,121.1019,gem_hydro
+269274,Dajia River Deji hydroelectric plant,Hydro,234.0,"MW, basis not stated",operating,1974.0,Taiwan Power Co [100%],,24.2545,121.1655,gem_hydro
+269276,Dajia River Ma'an hydroelectric plant,Hydro,134.0,"MW, basis not stated",operating,1998.0,Taiwan Power Co [100%],,24.1822,120.8411,gem_hydro
+269277,Dajia River Tienlun hydroelectric plant,Hydro,195.0,"MW, basis not stated",operating,1952.0,Taiwan Power Co [100%],,24.1846,120.9228,gem_hydro
+269278,Feicui hydroelectric plant,Hydro,70.0,"MW, basis not stated",operating,1986.0,Taiwan Power Co,,24.9094,121.5774,gem_hydro
+269279,Liwu hydroelectric plant,Hydro,32.0,"MW, basis not stated",operating,1944.0,,,24.177,121.5835,gem_hydro
+269281,Mingtan Jugong hydroelectric plant,Hydro,43.0,"MW, basis not stated",operating,1937.0,Taiwan Power Company Co Ltd,,23.818,120.8571,gem_hydro
+269282,Shimen hydroelectric plant,Hydro,90.0,"MW, basis not stated",operating,1964.0,Taiwan Power Co [100%],,24.8127,121.2439,gem_hydro
+269283,Shimen Yixing hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,1983.0,Taiwan Power Company Co Ltd,,24.7773,121.363,gem_hydro
+269284,Tungpu Longjian hydroelectric plant,Hydro,97.0,"MW, basis not stated",operating,1959.0,Taiwan Power Co [100%],,24.0224,121.4101,gem_hydro
+269285,Wanda hydroelectric plant,Hydro,56.0,"MW, basis not stated",operating,1957.0,Taiwan Power Co,,23.9805,121.1393,gem_hydro
+269286,Zhuolan hydroelectric plant,Hydro,80.0,"MW, basis not stated",operating,2003.0,Taiwan Power Co [100%],,24.3498,120.8812,gem_hydro
+270475,Qingshui geothermal power plant,"Other (biomass, waste, geothermal, ...)",4.2,"MW, basis not stated",operating,2021.0,Fabulous Power Co Ltd; Taiwan Cogeneration Corp,,24.61228,121.637,gem_geothermal
+270506,Sihuangziping geothermal power plant,"Other (biomass, waste, geothermal, ...)",1.0,"MW, basis not stated",operating,2023.0,New Taipei City Government,Fabulous Power,25.1955,121.6023,gem_geothermal
+270812,Bali Refuse Incineration power station,"Other (biomass, waste, geothermal, ...)",41.0,"MW, basis not stated",operating,1990.0,Veolia Environnement SA [100%],Veolia Environnement,25.1359,121.3687,gem_bioenergy
+270850,Beitou Refuse incinerator power station,"Other (biomass, waste, geothermal, ...)",48.0,"MW, basis not stated",operating,1984.0,Environmental Protection Bureau of Taipei City Government [100%],Environmental Protection Bureau of Taipei City Government,25.1083,121.5003,gem_bioenergy
+271425,Gangshan EfW power station,"Other (biomass, waste, geothermal, ...)",38.0,"MW, basis not stated",operating,2001.0,Municipality of Kaohsiung City [100%],Xinding Okayama,22.811,120.2694,gem_bioenergy
+271950,Houli Incineration power station,"Other (biomass, waste, geothermal, ...)",22.6,"MW, basis not stated",operating,1990.0,Taichung City [100%],,24.2875894,120.6982777,gem_bioenergy
+271951,Houli Mill power station,"Other (biomass, waste, geothermal, ...)",107.0,"MW, basis not stated",construction,2029.0,Cheng Loong Corp [100%],,24.2867366,120.7267573,gem_bioenergy
+271954,Hsinchu Refuse power station,"Other (biomass, waste, geothermal, ...)",24.0,"MW, basis not stated",operating,2001.0,Hsinchu City [100%],,24.8348388,120.9169115,gem_bioenergy
+272177,Jhunan Incineration power station,"Other (biomass, waste, geothermal, ...)",11.8,"MW, basis not stated",operating,2008.0,CTCI Corp [100%],ECOVE Energy Miaoli,24.6730968,120.8357672,gem_bioenergy
+272373,Kanding Incineration power station,"Other (biomass, waste, geothermal, ...)",22.5,"MW, basis not stated",operating,,,,22.4998138,120.4978226,gem_bioenergy
+272375,Kaohsiung Central MSW power station,"Other (biomass, waste, geothermal, ...)",23.1,"MW, basis not stated",operating,1999.0,,,22.6654937,120.3315363,gem_bioenergy
+272376,Kaohsiung South Incinerator power station,"Other (biomass, waste, geothermal, ...)",49.0,"MW, basis not stated",operating,2000.0,,,22.5505,120.3765,gem_bioenergy
+272553,Lize Incineration power station,"Other (biomass, waste, geothermal, ...)",16.2,"MW, basis not stated",operating,,,,24.6599197,121.8355172,gem_bioenergy
+272569,Lutsao Refuse power station,"Other (biomass, waste, geothermal, ...)",28.0,"MW, basis not stated",operating,,,Onyx Ta-Ho Environmental Services,23.4485642,120.2795913,gem_bioenergy
+272709,Muzha Refuse power station,"Other (biomass, waste, geothermal, ...)",13.5,"MW, basis not stated",operating,1985.0,Environmental Protection Bureau of Taipei City Government [100%],,25.005527,121.5877115,gem_bioenergy
+272990,Renwu Refuse incineration power station,"Other (biomass, waste, geothermal, ...)",33.0,"MW, basis not stated",operating,1989.0,Onyx Ta-Ho Environmental Services Co Ltd [100%],SUEZ NWS,22.7002,120.3695,gem_bioenergy
+273372,Shulin Refuse power station,"Other (biomass, waste, geothermal, ...)",24.8,"MW, basis not stated",operating,1995.0,New Taipei City Government [100%],,24.9671155,121.3801707,gem_bioenergy
+273527,Tainan WtE power station,"Other (biomass, waste, geothermal, ...)",14.3,"MW, basis not stated",operating,1999.0,City of Tainan [100%],Sino Environmental Technology,23.0451945,120.0746278,gem_bioenergy
+273538,Taoyuan EfW power station,"Other (biomass, waste, geothermal, ...)",40.0,"MW, basis not stated",operating,2001.0,Taoyuan County Government [100%],ECOVE,24.9917,121.2494,gem_bioenergy
+273755,Wenshan Waste Incineration power station,"Other (biomass, waste, geothermal, ...)",14.5,"MW, basis not stated",operating,1995.0,,,24.1526959,120.599138,gem_bioenergy
+273786,Xindian WtE power station,"Other (biomass, waste, geothermal, ...)",16.0,"MW, basis not stated",operating,1995.0,Environmental Protection Bureau of Taipei City Government [100%],Environmental Protection Bureau of Taipei City Government,24.9587,121.49766,gem_bioenergy
+273806,Yongkang Municipal Waste power station,"Other (biomass, waste, geothermal, ...)",22.5,"MW, basis not stated",operating,,,,23.0402643,120.282664,gem_bioenergy
+276300,CCPC Miaoli Factory power station,Coal,49.0,"MW, basis not stated",operating,2018.0,Chang Chun Petrochemical Co Ltd [100%],,24.5932386,120.8179175,gem_coal
+276301,Chiutang Mill power station,Coal,44.0,"MW, basis not stated",operating,2011.0,YFY Inc [100%],,22.6622018,120.4184757,gem_coal
+276302,Formosa Petrochemical Utility Station No.4,Coal,300.0,"MW, basis not stated",operating,1998.0,Formosa Petrochemical Corp [100%],,23.800744,120.196757,gem_coal
+276303,Haifeng power station,Coal,404.0,"MW, basis not stated",operating,2000.0,Formosa Petrochemical Corp [100%],,23.7709631,120.1772654,gem_coal
+276305,Houli Mill power station,Coal,83.0,"MW, basis not stated",operating,1996.0,Cheng Loong Corp [100%],,24.2867366,120.7267573,gem_coal
+276307,Hwa Ya Cogen power station,Coal,300.0,"MW, basis not stated",operating,2004.0,Hwa Ya Power Corp [100%],,25.035413,121.372605,gem_coal
+276308,Jinshin power station,Coal,114.0,"MW, basis not stated",operating,1997.0,Formosa Plastics Corp [100%],,25.0553617,121.2826287,gem_coal
+276309,Kuan-Tien power station,Coal,48.0,"MW, basis not stated",operating,2000.0,Taiwan Cogeneration Corp [100%],,23.2109,120.319735,gem_coal
+276310,Linkou power station,Coal,2400.0,"MW, basis not stated",operating,2016.0,Taiwan Power Co [100%],,25.0931977,121.5582038,gem_coal
+276311,Linyuan Plant power station,Coal,46.0,"MW, basis not stated",operating,1991.0,Formosa Plastics Corp [100%],,22.5071364,120.4097027,gem_coal
+276312,Longder power station,Coal,324.0,"MW, basis not stated",operating,2001.0,Formosa Chemicals & Fibre Corp [100%],,24.6293576,121.8172207,gem_coal
+276313,Mailiao Formosa Petrochemical power station,Coal,300.0,"MW, basis not stated",operating,1997.0,Formosa Petrochemical Corp [100%],,23.80877,120.211888,gem_coal
+276316,Talin power station,Coal,1600.0,"MW, basis not stated",operating,2018.0,Taipower,Taipower,22.537,120.335,gem_coal
+279841,Chang-Bin power station,Gas,490.0,"MW, basis not stated",operating,2004.0,Star Energy Power Corp [100%],,24.126383,120.431048,gem_gogpt
+279842,Chia-Hui power station,Gas,1210.0,"MW, basis not stated",operating,2003.0,Chiahui Power Corp [100%],,23.5323966,120.4730286,gem_gogpt
+279843,Chienshan power plant,Oil,129.6,"MW, basis not stated",operating,2000.0,Taiwan Power Co [100%],,23.56378,119.658661,gem_gogpt
+279844,Chimei power station,Gas,64.0,"MW, basis not stated",operating,2023.0,CHIMEI Corp [100%],,22.9272584,120.2431627,gem_gogpt
+279845,China Steel power station,Gas,143.8,"MW, basis not stated",operating,,China Steel Corp [100%],,22.5548212,120.3491792,gem_gogpt
+279846,Chungchia power station,Gas,611.0,"MW, basis not stated",construction,2026.0,Chung Chia Power Co Ltd [100%],,24.2257173,120.4681562,gem_gogpt
+279847,Datan power station,Gas,7539.0,"MW, basis not stated",operating,2006.0,Taiwan Power Co [100%],,25.029685,121.04822,gem_gogpt
+279848,Dragon Steel power station,Gas,320.0,"MW, basis not stated",operating,,China Steel Corp [100%],,24.2293567,120.5014581,gem_gogpt
+279849,Fong Der power station,Gas,2080.0,"MW, basis not stated",operating,2004.0,Sun Ba Power Corp [100%],,23.0833831,120.3554167,gem_gogpt
+279850,Hai-Fu power station,Gas,536.0,"MW, basis not stated",operating,1999.0,Ever Power IPP Co Ltd [100%],,25.116523,121.256293,gem_gogpt
+279852,Hsin Tao power station,Gas,600.0,"MW, basis not stated",operating,2002.0,Hsin Tao Power Corp [100%],,24.814156,121.1978,gem_gogpt
+279853,Hsin Yu cogeneration power station,Gas,155.0,"MW, basis not stated",operating,1999.0,Hsin Yu Energy Development Co Ltd [100%],,24.782387,121.005877,gem_gogpt
+279855,Kuo Kuang power station,Gas,480.0,"MW, basis not stated",operating,2003.0,Kuo Kuang Power Co Ltd [100%],,25.042752,121.342135,gem_gogpt
+279856,Mailiao power station,Gas,2400.0,"MW, basis not stated",construction,2029.0,Mai-Liao Power Corp [100%],,23.803419,120.189024,gem_gogpt
+279858,Shu-Lin power station,Gas,52.0,"MW, basis not stated",operating,2022.0,Nan Ya Plastics Corp [100%],,24.9734331,121.4044035,gem_gogpt
+279860,Taichung power station,Oil,280.0,"MW, basis not stated",operating,1980.0,Taiwan Power Co [100%],,24.212265,120.485459,gem_gogpt
+281602,CCP Dafa Factory power station,Gas,34.0,"MW, basis not stated",construction,,"Chang Chun Plastics Co., Ltd. [100%]",,22.5751799,120.4233629,gem_gogpt
+281603,CCPC Miaoli Factory power station,Gas,34.0,"MW, basis not stated",construction,2026.0,Chang Chun Petrochemical Co Ltd [100%],,24.5932386,120.8179175,gem_gogpt
+281604,Ta-Yuan Cogen power station,Gas,30.0,"MW, basis not stated",operating,2022.0,Ta-Yuan Cogen Co Ltd [100%],,25.0792402,121.1760537,gem_gogpt
+281605,Tashan power plant,Oil,113.3,"MW, basis not stated",operating,1982.0,Taiwan Power Co [100%],,24.41373,118.281358,gem_gogpt
+282374,,Solar PV,1.2,"MW, basis not stated",,,,,22.762744,120.401277,osm
+282521,,Solar PV,1.2,"MW, basis not stated",,,,,22.762237,120.401778,osm

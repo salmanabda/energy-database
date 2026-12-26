@@ -1,0 +1,5 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+133118,Coloane A power station,Oil,271.2,"MW, basis not stated",operating,1978.0,Companhia de Electricidade de Macau SA [100%],,22.13739,113.57995,"gem_gogpt, gppd"
+133119,Coloane B power station,Gas,136.0,"MW, basis not stated",operating,2003.0,Companhia de Electricidade de Macau SA [100%],,22.141111,113.580833,"gem_gogpt, gppd"
+182624,Archives of Macao,Data center,,,,,,,22.19876,113.546948,osm_dc
+272574,Macau power station,"Other (biomass, waste, geothermal, ...)",58.7,"MW, basis not stated",operating,1992.0,Macau Environmental Protection Bureau [100%],SINOGAL,22.160851,113.572076,gem_bioenergy

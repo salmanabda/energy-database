@@ -1,0 +1,47 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+21944,Victoria Falls Solar Plant - Phase 1,Solar PV,5.0,"MW, basis not stated",,2023.0,,"Power Ventures (Private) Limited, a subsidiary of Southern  Energy",-18.093767,25.880908,osm
+22306,Blanket Mine Solar Plant,Solar PV,12.2,MWac,operating,2023.0,CrossBoundary Energy (CBE),Caledonia Mining Services (Private) Limited,-20.855241,28.913029,"gem_gspt, osm"
+22308,Turk Mine Solar Power Plant,Solar PV,4.4,"MW, basis not stated",operating,2023.0,E-quator Energy SA,,-19.71872,28.795676,"gem_gspt, osm"
+22309,Golden Quarry,Solar PV,1.5,"MW, basis not stated",,,,Equator Energy,-19.613278,29.983614,osm
+22312,Cross Mabale Power Plant solar project,Solar PV,5.0,"MW, basis not stated",operating,2021.0,Solgas (Private) Limited,Solgas (Private) Limited,-18.567886,27.031518,"gem_gspt, osm"
+22314,New Glovers,Solar PV,10.0,"MW, basis not stated",,,,,-18.687638,29.753715,osm
+22323,Nyanyana South Solar Plant,Solar PV,1.2,"MW, basis not stated",operating,2020.0,,Padenga Holdings Limited,-16.538486,28.875668,"gem_gspt, osm"
+22553,Unki Mine,Solar PV,10.0,"MW, basis not stated",,,,,-19.635286,30.075405,osm
+22555,Bikitia Minerals,Solar PV,12.0,"MW, basis not stated",,2024.0,,,-19.943996,31.42445,osm
+22556,Jersey Estates Solar Plant,Solar PV,1.4,"MW, basis not stated",operating,2020.0,Blockpower,Tanganda Tea Company Limited,-20.52518,32.674749,"gem_gspt, osm"
+22557,Tanganda- Ratelshoek Solar Plant,Solar PV,1.8,"MW, basis not stated",operating,2022.0,Taganda Tea Company,Tanganda Tea Company Limited,-20.24811,32.806769,"gem_gspt, osm"
+22559,Tingamira Estates solar project,Solar PV,1.2,"MW, basis not stated",operating,2021.0,Blockpower,Tanganda Tea Company Limited,-20.15918,32.787294,"gem_gspt, osm"
+22561,Orange Grove,Solar PV,5.9,"MW, basis not stated",,,,,-18.981396,32.548073,osm
+22571,Selous,Solar PV,35.0,"MW, basis not stated",,,,Zimplats,-18.040658,30.423035,osm
+22577,Nyabira solar farm,Solar PV,27.5,"MW, basis not stated",operating,2019.0,Old Mutual Ltd; National Social Security Authority (Zimbabwe),Centragrid,-17.668741,30.784669,"gem_gspt, osm"
+22582,Durlstone Farm Solar Plant,Solar PV,1.0,"MW, basis not stated",operating,2023.0,Hazedale Enterprises (Private) Limited,,-18.015716,31.874934,"gem_gspt, osm"
+22584,Riverside Power Station solar project,Solar PV,2.5,"MW, basis not stated",operating,,Riverside Power Station (Private) Limited,Riverside Power Station (Private) Limited,-17.410713,32.191248,"gem_gspt, osm"
+22588,Guruve solar farm,Solar PV,5.0,"MW, basis not stated",operating,2021.0,New Sahara Ventures,New Sahara Ventures,-16.624446,30.72471,"gem_gspt, osm"
+22589,Guruve Solar Park,Solar PV,1.2,"MW, basis not stated",operating,,,Guruve Solar Park (Pvt),-16.626092,30.725771,"gem_gspt, osm"
+152453,Hwange power station,Coal,1590.0,"MW, basis not stated",operating,1983.0,Zimbabwe Power Company Ltd [100%],,-18.3835,26.47,"gem_coal, gppd"
+172342,Falcon College,Solar PV,1.0,"MW, basis not stated",,,,,-20.217151,28.96842,osm
+175023,Unki Mine,Solar PV,10.0,"MW, basis not stated",,,,,-19.635286,30.075405,osm
+248150,Aspindale solar project,Solar PV,5.0,MWac,operating,2023.0,,,-17.872,30.951,gem_gspt
+248152,Centragrid Power Station solar project,Solar PV,2.0,"MW, basis not stated",operating,2019.0,Centragrid (Private) Limited,Centragrid,-17.6796,30.805,gem_gspt
+248153,Chidobe-Mizpah solar farm,Solar PV,25.0,MWdc,construction,,Power Ventures [100%],Plum Solar,-18.4555,29.7468,gem_gspt
+248155,Dpa – Varun Beverages Solar Plant,Solar PV,3.5,"MW, basis not stated",operating,2023.0,Distributed Power Africa (DPA),,-17.8318,31.0457,gem_gspt
+248157,Goromonzi (PLZ) solar farm,Solar PV,70.0,"MW, basis not stated",construction,,Zhejiang Huayou Cobalt Co,,-17.8538,31.3772,gem_gspt
+248159,Guruve Solar Park II,Solar PV,10.5,"MW, basis not stated",operating,,New Sahara Ventures,,-16.7429,31.2952,gem_gspt
+248161,Harava solar farm,Solar PV,40.0,MWac,construction,,Harava Solar [100%],InvestSolar,-18.1101,31.2449,gem_gspt
+248163,Karo Platinum Mine solar farm,Solar PV,300.0,MWdc,construction,,Total Eren SA; Chariot Ltd,Total Eren; Chariot,-18.3952,30.4506,gem_gspt
+248164,Masvingo Solar PV Power Plant,Solar PV,12.0,"MW, basis not stated",operating,2024.0,Masvingo Solar Photovoltaic Company (Private) Limited,,-20.7454,31.3341,gem_gspt
+248165,Mhondoro-Ngezi solar farm,Solar PV,80.0,"MW, basis not stated",construction,2027.0,Zimplats [100%],Zimplats,-18.0755,30.448,gem_gspt
+248166,Munyati solar farm,Solar PV,100.0,MWac,construction,,Zimbabwe Power Company Ltd [100%],,-19.2785,29.8791,gem_gspt
+248167,Nottingham Estates Solar/ Diesel Power Plant,Solar PV,2.2,"MW, basis not stated",operating,2016.0,Nottingham Estates (Private) Limited,,-22.1128,29.6439,gem_gspt
+248170,Ppc Colleen Bawn solar farm,Solar PV,30.0,"MW, basis not stated",construction,,PPC Ltd [100%],PPC,-20.7365,28.9396,gem_gspt
+248173,Schweppes Harare Solar Plant,Solar PV,1.0,"MW, basis not stated",operating,2019.0,Distributed Power Africa (DPA),Schweppes Limited,-17.8767,30.9827,gem_gspt
+248174,Sunset Technologies Solar Park,Solar PV,5.0,"MW, basis not stated",operating,,,,-21.0069,29.1032,gem_gspt
+248178,Vungu solar farm,Solar PV,30.0,MWac,construction,,Xago Africa [100%],,-19.4701,29.7681,gem_gspt
+271932,Hippo Valley Estate power station,"Other (biomass, waste, geothermal, ...)",39.0,"MW, basis not stated",operating,,Hippo Valley Estates Ltd [100%],,-21.0708,31.6471,gem_bioenergy
+272913,Pomona power station,"Other (biomass, waste, geothermal, ...)",22.0,"MW, basis not stated",operating,,Geo Pomona Waste Management Pvt Ltd [100%],,-17.7286541,31.075255,gem_bioenergy
+273621,Triangle power station,"Other (biomass, waste, geothermal, ...)",35.0,"MW, basis not stated",operating,,Triangle Pvt Ltd [100%],,-21.0223,31.4423,gem_bioenergy
+276585,Dinson Manhize thermal power station,Coal,50.0,"MW, basis not stated",operating,,Dinson Iron & Steel Company Pvt Ltd [100%],,-18.940382,30.607236,gem_coal
+276587,Prestige power station,Coal,100.0,"MW, basis not stated",construction,,Prestige Massive Pvt Ltd [100%],,-22.121243,29.863446,gem_coal
+276588,Sunny Yi Feng thermal power station,Coal,210.0,"MW, basis not stated",construction,,Sunny Jin Long Energy Pvt Ltd [100%],,-17.883607,30.748629,gem_coal
+276589,Zhongjin Heli Energy power station,Coal,100.0,"MW, basis not stated",operating,2025.0,Zhongjin Heli Energy Pvt Ltd [100%],,-18.366733,26.575059,gem_coal
+276590,ZhongXin power station,Coal,50.0,"MW, basis not stated",operating,2022.0,Zimbabwe ZhongXin Electric Energy Pvt Ltd [100%],,-18.328292,26.404754,gem_coal

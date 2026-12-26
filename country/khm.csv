@@ -1,0 +1,50 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+6783,Bavet City Solar PV Plant,Solar PV,10.0,MWac,operating,2017.0,,"Sunseap Asset (Cambodia) Co., Ltd",11.075675,106.061096,"gem_gspt, gppd, osm"
+6784,Bavet solar project II,Solar PV,4.7,"MW, basis not stated",,,,,11.06916,106.114465,"gppd, osm"
+6785,CMIP,Solar PV,9.8,"MW, basis not stated",,,,,10.6347,104.5243,gppd
+32127,Rotonak Mondol District solar project,Solar PV,10.0,"MW, basis not stated",,,,,12.864321,103.006992,osm
+32139,,Solar PV,2.835,MWdc,,,,,10.634763,104.524123,osm
+32179,Green Sustainable Ventures Solar Power Plant,Solar PV,20.0,"MW, basis not stated",,,,"Green Sustainable Ventures (Cambodia) Co., Ltd.",11.09224,106.045613,osm
+32271,Samraong Tong solar project,Solar PV,2.6,"MW, basis not stated",,,,,11.50967,104.639543,osm
+32272,Phnom Penh solar project,Solar PV,1.4,MWac,operating,2017.0,,,11.477397,104.785304,"gem_gspt, osm"
+32273,Trina Solar,Solar PV,40.0,"MW, basis not stated",,,,,11.81225,104.38256,osm
+32274,Kampong Chhnang solar farm,Solar PV,60.0,MWac,operating,2020.0,SchneiTec Renewable Co Ltd [100%],SchneiTec Renewable,12.087813,104.516637,"gem_gspt, osm"
+32275,Krong Ta Khmau solar project,Solar PV,1.5,"MW, basis not stated",,,,,11.451949,104.957041,osm
+32276,Kampong Cham solar project,Solar PV,3.6,"MW, basis not stated",,,,,12.06672,105.33058,osm
+32278,SchneiTec Sustainable Solar Park,Solar PV,60.0,"MW, basis not stated",,,,"Schneitec Sustainable Co., Ltd.",12.489878,104.154962,osm
+32279,SchneiTec Infinite Solar Park,Solar PV,30.0,"MW, basis not stated",,,,"Schneitec Infinite Co., Ltd",12.484238,104.15405,osm
+32471,Battambang solar farm,Solar PV,60.0,MWac,operating,2021.0,Total Eren SA [100%],Risen Energy,13.15877,102.975181,"gem_gspt, osm"
+32474,Serie Saophoan solar farm,Solar PV,39.0,MWdc,operating,2020.0,B.Grimm Solar Power [100%],"Ray Power Supply Co., Ltd",13.63324,103.069339,"gem_gspt, osm"
+32537,Ratanakiri,Solar PV,2.4,"MW, basis not stated",,,,,13.435242,106.676109,osm
+36234,Kampong Speu solar farm,Solar PV,80.0,MWdc,operating,2020.0,JinkoSolar Co Ltd; SchneiTec Renewable Co Ltd; SchneiTec Renewable Co Ltd [100%],"Schneitec Renewable Co.,Ltd",11.640727,104.674642,"gem_gspt, osm"
+36235,Prime Road Power,Solar PV,60.0,"MW, basis not stated",,,,"Prime Road Alternative (Cambodia) Co.,Ltd.",11.792565,104.394492,osm
+131583,Angkor Biomass,"Other (biomass, waste, geothermal, ...)",2.0,"MW, basis not stated",,2014.0,,,11.5123,104.7165,gppd
+131584,Kamchay hydroelectric plant,Hydro,194.0,"MW, basis not stated",operating,2011.0,Sinohydro Corp Ltd [100%],Sinohydro Kamchay Hydroelectric Project,10.703,104.1187,"gem_hydro, gppd"
+131585,Khmer Electric Power Diesel Power Plant,Oil,30.0,"MW, basis not stated",,2005.0,Khmer Electrical Power Co Ltd,,11.5238,104.873,gppd
+131586,Kirirom I,Hydro,12.0,"MW, basis not stated",,2002.0,,,11.2377,104.0343,gppd
+131587,Lower Russei Chrum,Hydro,338.0,"MW, basis not stated",,2014.0,,,11.7818,103.0854,gppd
+131588,MH Bio-Ethanol Distillery,"Other (biomass, waste, geothermal, ...)",23.2,"MW, basis not stated",,2014.0,,,11.7594,104.8242,gppd
+131589,Phnom Penh Diesel,Oil,18.6,"MW, basis not stated",,1996.0,Electricité du Cambodge,,11.5904,104.9153,gppd
+131590,Siang Phong,"Other (biomass, waste, geothermal, ...)",2.0,"MW, basis not stated",,2014.0,Siang Phong Agriculture Development Co,,11.7946,105.8926,gppd
+131591,Sihanoukville CEL power station,Coal,250.0,"MW, basis not stated",operating,2014.0,Cambodian Energy Ltd [100%]; Cambodian Energy II Co Ltd [100%],,10.740213,103.580827,"gem_coal, gppd"
+131592,Sihanoukville CIIDG power station,Coal,405.0,"MW, basis not stated",operating,2014.0,CIIDG Erdos Hongjun Electric Power Co Ltd [100%],,10.732557,103.58347,"gem_coal, gppd"
+131593,Sihanoukville Diesel,Oil,5.0,"MW, basis not stated",,1998.0,Electricité du Cambodge,,10.6124,103.6287,gppd
+131594,Stung Atai,Hydro,120.0,"MW, basis not stated",,2013.0,,,12.0752,103.1899,gppd
+131595,Stung Tatay hydroelectric plant,Hydro,246.0,"MW, basis not stated",operating,2015.0,China National Heavy Machinery CORP (CHMC) [100%],Cambodian Tatay Hydropower LTD (CTHL),11.5897,103.1697,"gem_hydro, gppd"
+190522,Cambodia National Solar Park,Solar PV,100.0,MWac,operating,2022.0,Prime Road Power PCL (PRIME ROAD) [100%]; Trina Solar Co Ltd [100%],Prime Road Alternative (Cambodia) CO LTD (PRAC); Trina Solar,11.7916,104.4047,gem_gspt
+190528,Soma Energy 5MW solar project,Solar PV,5.0,"MW, basis not stated",operating,2020.0,,,12.7117,104.8886,gem_gspt
+265465,Lower Sesan 2 hydroelectric plant,Hydro,400.0,"MW, basis not stated",operating,2017.0,Hydro Lancang International Energy [51%]; Electricity Vietnam International [10%]; Royal Group [39%],Hydropower Lower Sesan 2,13.5531,106.256,gem_hydro
+265466,Russei Chrum Krom Lower hydroelectric plant,Hydro,132.0,"MW, basis not stated",operating,2015.0,China Huadian Group Co Ltd [100%],,11.8244,103.109,gem_hydro
+265467,Russei Chrum Krom Upper hydroelectric plant,Hydro,206.0,"MW, basis not stated",operating,2013.0,China Huadian Group Co Ltd [100%],,11.8574,103.1027,gem_hydro
+265468,Stung Atay hydroelectric plant,Hydro,120.0,"MW, basis not stated",operating,2013.0,China Datang Corp Ltd [100%],Cambodia Hydropower Development,11.9722,103.1453,gem_hydro
+265469,Stung Pursat hydroelectric plant,Hydro,80.0,"MW, basis not stated",construction,2026.0,SPHP Cambodia Co Ltd [100%],,12.542,103.9197,gem_hydro
+265470,Stung Tatai Leu hydroelectric plant,Hydro,150.0,"MW, basis not stated",construction,2026.0,China National Heavy Machinery CORP (CHMC) [100%],,12.5433,104.8145,gem_hydro
+270836,BECIS power station,"Other (biomass, waste, geothermal, ...)",9.0,"MW, basis not stated",operating,2022.0,Heineken NV [50%]; BE C&I Solutions Holding Pte Ltd [50%],,11.503076,104.9927501,gem_bioenergy
+272369,Kampong Speu Sugar power station,"Other (biomass, waste, geothermal, ...)",52.0,"MW, basis not stated",operating,,Kampong Speu Sugar Ltd [100%],Kampong Speu Sugar,11.8079317,104.2419273,gem_bioenergy
+274148,Han Seng power station,Coal,265.0,"MW, basis not stated",construction,2023.0,Oddormeanchey Power Industrial Co Ltd [100%],,14.23008,104.26931,gem_coal
+274151,Sihanoukville CIIDG power station 2,Coal,700.0,"MW, basis not stated",operating,2022.0,Huadian Sihanoukville Power Generation Co Ltd [100%],,10.73381,103.596159,gem_coal
+274152,Sihanoukville SEZ power station,Coal,100.0,"MW, basis not stated",operating,2021.0,Sihanoukville Special Economic Zone Co Ltd [100%],,10.62902,103.63363,gem_coal
+277065,Botum Sakor power station,Gas,900.0,"MW, basis not stated",construction,2026.0,Botum Sakor Energy Co Ltd [100%],,10.892928,103.389776,gem_gogpt
+277066,C7 power station,Oil,200.3,"MW, basis not stated",operating,2020.0,Electricite du Cambodge [100%],SchneiTec,11.536769,105.082925,gem_gogpt
+277067,Kandal power station,Oil,400.0,"MW, basis not stated",operating,2020.0,Electricite du Cambodge [100%],,11.536769,105.082925,gem_gogpt
+277068,Phom Penh power sation,Oil,200.2,"MW, basis not stated",operating,2021.0,Electricite du Cambodge [100%],SchneiTec,11.535117,105.081774,gem_gogpt

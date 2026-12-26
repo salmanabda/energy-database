@@ -1,0 +1,1057 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+6930,Aguas Blancas 1,Solar PV,8.8,"MW, basis not stated",,,,,-24.155,-69.825,gppd
+6931,Arica I,Solar PV,18.0,"MW, basis not stated",,,,,-18.495,-70.12,gppd
+6932,Arica I p2,Solar PV,8.0,"MW, basis not stated",,,,,-18.495,-70.12,gppd
+6933,Arica I p3,Solar PV,14.0,"MW, basis not stated",,,,,-18.495,-70.12,gppd
+6934,Parque Fotovoltaico Crucero Este,Solar PV,128.0,"MW, basis not stated",,,,Enel Green Power Chile Ltda.,-22.339068,-69.50897,"gppd, osm"
+6935,Bolero solar farm,Solar PV,146.0,MWac,operating,2016.0,AES Corp [100%],Helio Atacama Tres,-23.482331,-69.413246,"gem_gspt, gppd, osm"
+6936,Boléro East,Solar PV,76.7,"MW, basis not stated",,,,,-23.48,-69.419,gppd
+6937,Boléro West,Solar PV,69.8,"MW, basis not stated",,,,,-23.48,-69.419,gppd
+6938,Chañares Solar Plant,Solar PV,40.0,MWdc,operating,2014.0,Enel Chile SA [100%],Enel Chile,-26.37409,-70.080173,"gem_gspt, gppd, osm"
+6939,Cachiyuyo,Solar PV,50.0,"MW, basis not stated",,,,,-26.41,-69.37,gppd
+6940,Calama 1 solar project,Solar PV,9.0,MWac,operating,2017.0,Calama Solar I,Calama Solar 1 SpA,-22.444206,-68.870042,"gem_gspt, gppd, osm"
+6942,Cardones I,Solar PV,29.2,"MW, basis not stated",,,,,-27.35,-70.395,gppd
+6943,Carrera Pinto solar farm,Solar PV,97.0,MWac,operating,2016.0,Sonnedix,Arcadia Generación Solar,-27.004681,-69.867356,"gem_gspt, gppd, osm"
+6946,Cerro Dominador CSP,Solar thermal (CSP),110.0,"MW, basis not stated",,,,,-22.782,-69.485,gppd
+6948,Conejo solar farm,Solar PV,122.0,MWdc,operating,2016.0,Pattern Energy Group LP [100%],Pattern Energy Group,-25.512639,-70.166317,"gem_gspt, gppd, osm"
+6949,PFV Antay,Solar PV,9.0,"MW, basis not stated",,2017.0,,Generadora del Pacífico SpA,-27.494173,-70.381508,"gppd, osm"
+6950,Coya PV Solar Project,Solar PV,180.0,MWac,operating,2023.0,ENGIE SA [100%],Solventus Chile,-22.220404,-69.576746,"gem_gspt, gppd, osm"
+6951,Diego De Almagro Photovoltaic Solar Plant,Solar PV,36.0,MWdc,operating,2014.0,Sonnedix [100%],Arcadia Generación Solar,-26.3711,-70.0779,"gem_gspt, gppd"
+6952,Doña Carmen PV solar farm,Solar PV,40.0,MWdc,operating,2017.0,,Energía Cerro El Morado,-32.481846,-71.250563,"gem_gspt, gppd, osm"
+6953,María Elena solar farm,Solar PV,110.0,MWdc,operating,2017.0,WEG Capital [100%],El Pelícano Solar Company SpA,-29.14539,-70.867641,"gem_gspt, gppd, osm"
+6954,El Romero PV solar farm,Solar PV,246.0,MWdc,operating,2016.0,Acciona SA [100%],Acciona Energía Chile,-29.119301,-70.902933,"gem_gspt, gppd, osm"
+6955,Finis Terrae Photovoltaic Solar Plant,Solar PV,304.0,"MW, basis not stated",operating,2016.0,Enel Chile SA [100%],Enel Chile,-22.341831,-69.521537,"gem_gspt, gppd, osm"
+6957,Flor del Desierto,Solar PV,50.0,"MW, basis not stated",,,,,-23.5,-69.75,gppd
+6958,Jama Solar Plant,Solar PV,57.0,MWdc,operating,2015.0,Rijn Capital BV [100%],Rijn Capital,-22.577021,-68.694659,"gem_gspt, gppd, osm"
+6960,Lalackama Solar Complex,Solar PV,60.0,MWac,operating,2014.0,Enel Chile SA [100%],Enel Chile,-25.120393,-70.304579,"gem_gspt, gppd, osm"
+6961,Amanecer Solar Cap Power Plant,Solar PV,100.0,MWac,operating,2014.0,SunEdison Inc [100%],SunEdison,-27.11833,-70.171465,"gem_gspt, gppd, osm"
+6963,La Huayca solar farm,Solar PV,60.0,MWdc,operating,2013.0,Saferay Holding GmbH [100%],Saferay Holding,-20.454699,-69.533085,"gem_gspt, gppd, osm"
+6966,Lascar I,Solar PV,32.1,"MW, basis not stated",,,,,-22.555,-68.58,gppd
+6967,Lascar II,Solar PV,30.0,"MW, basis not stated",,,,,-22.555,-68.58,gppd
+6968,Andes Solar Park,Solar PV,494.0,"MW, basis not stated",operating,2020.0,AES Corp [100%],AES; AES Andes,-24.010753,-68.584921,"gem_gspt, gppd, osm"
+6970,Los Loros PV Solar Park,Solar PV,55.0,MWdc,operating,2016.0,ENGIE SA [100%],ENGIE,-27.85618,-70.173261,"gem_gspt, gppd, osm"
+6971,Luz Del Norte Solar Project,Solar PV,141.0,MWac,operating,2016.0,Toesca SA,Toesca,-27.027306,-69.891127,"gem_gspt, gppd, osm"
+6974,MARIA ELENA,Solar PV,68.0,"MW, basis not stated",,,,,-40.7719,-72.4875,gppd
+6975,La Esperanza II solar project,Solar PV,9.0,MWac,operating,2016.0,,GR Araucania,-34.335953,-71.538082,"gem_gspt, gppd, osm"
+6976,Marchigue II solar project,Solar PV,9.0,MWac,operating,2017.0,,GR Canelo,-34.406576,-71.665942,"gem_gspt, gppd, osm"
+6977,Minera El Tesoro CSP,Solar thermal (CSP),8.0,"MW, basis not stated",,,,,-22.9296,-69.0955,gppd
+6978,Pozo Almonte 2 solar project,Solar PV,7.5,MWac,operating,2014.0,,Pozo Almonte Solar 2,-20.273988,-69.752245,"gem_gspt, gppd, osm"
+6979,Pozo Almonte 3 solar project,Solar PV,16.0,MWac,operating,2014.0,,Pozo Almonte Solar 3,-20.248772,-69.75019,"gem_gspt, gppd, osm"
+6980,Salvador PV Solar Project,Solar PV,68.0,MWac,operating,2022.0,Innergex Renewable Energy [100%],Innergex Renewable Energy,-26.310937,-69.867233,"gem_gspt, gppd, osm"
+6981,Pampa Camarones 1 solar farm,Solar PV,6.2,MWdc,operating,2014.0,ENGIE SA [100%],ENGIE,-18.886061,-70.112571,"gem_gspt, gppd, osm"
+6982,Pampa Norte PV Solar Plant,Solar PV,85.3,MWdc,operating,2015.0,Sonnedix [100%],Arcadia Generación Solar,-25.511,-70.166,"gem_gspt, gppd"
+6983,Pampa Sur PV Solar Plant,Solar PV,86.0,MWac,operating,2016.0,,Enel Green Power Chile Ltda.,-25.535364,-70.177478,"gem_gspt, gppd, osm"
+6984,Paruma,Solar PV,21.4,"MW, basis not stated",,,,,-22.555,-68.755,gppd
+6985,Esperanza solar project,Solar PV,2.9,MWac,operating,2013.0,,RTS Energía S.A.,-26.293482,-69.627591,"gem_gspt, gppd, osm"
+6986,Pozo Almonte 1 solar project,Solar PV,9.0,MWac,operating,2015.0,,Pozo Almonte Solar 1,-20.268567,-69.752208,"gem_gspt, gppd, osm"
+6988,San Pedro Solar Photovoltaic Farm,Solar PV,110.0,"MW, basis not stated",operating,2020.0,Global Power Generation [100%],Global Power Generation,-22.554971,-68.760382,"gem_gspt, gppd, osm"
+6989,Quilapilun Solar Plant,Solar PV,127.0,MWdc,operating,2017.0,Actis LLP [100%],Atlas Renewable Energy,-33.102427,-70.660317,"gem_gspt, gppd, osm"
+6990,Santa Cecilia solar project,Solar PV,3.0,MWac,operating,2013.0,,Commonplace Energy SpA,-29.117279,-70.913222,"gem_gspt, gppd, osm"
+6991,Sdgx01 solar project,Solar PV,1.3,MWac,operating,2013.0,SDGx01,Engie Energía Chile S.A.,-30.227135,-71.092494,"gem_gspt, gppd, osm"
+6993,Javiera Solar Plant,Solar PV,70.0,MWdc,operating,2015.0,Atlas Renewable Energy [100%],Atlas Renewable Energy,-26.303142,-70.219319,"gem_gspt, gppd, osm"
+6994,Las Terrazas solar project,Solar PV,3.0,MWac,operating,2014.0,,Energía Atacama S.A.,-27.628476,-70.340772,"gem_gspt, gppd, osm"
+6995,Pama solar project,Solar PV,2.0,MWac,operating,2014.0,,PSF Pama S.A.,-31.194911,-71.031136,"gem_gspt, gppd, osm"
+6996,Lomas Coloradas solar project,Solar PV,2.0,MWac,operating,2014.0,,PSF Lomas Coloradas S.A.,-31.186154,-71.022838,"gem_gspt, gppd, osm"
+6997,PFV San Andrés,Solar PV,50.6,"MW, basis not stated",,2014.0,,San Andrés SpA,-27.252637,-70.111187,"gppd, osm"
+6998,Salar de Huasco,Solar PV,30.0,"MW, basis not stated",,,,,-20.268,-69.425,gppd
+7000,San Andres Solar Park,Solar PV,50.0,MWac,operating,2015.0,Innergex Renewable Energy [100%],Innergex Renewable Energy,-26.8802,-69.5049,"gem_gspt, gppd"
+7001,Sol De Los Andes PV Solar Plant,Solar PV,104.0,MWdc,operating,,Opdenergy SA [100%],Opdenergy,-26.3853,-70.0478,"gem_gspt, gppd"
+7002,Tambo Real solar project,Solar PV,2.9,MWac,operating,2012.0,,Generadora Eléctrica Kaltemp Limitada,-30.047119,-70.770523,"gem_gspt, gppd, osm"
+7003,Santiago Solar Plant,Solar PV,115.0,MWdc,operating,2018.0,AME Group [100%],AME Group,-33.093,-70.862289,"gem_gspt, gppd, osm"
+7004,Uribe Solar Power Plant,Solar PV,57.0,MWdc,operating,2017.0,X-Elio [100%],X-Elio,-23.562471,-70.21641,"gem_gspt, gppd, osm"
+7005,Usya Photovoltaic Solar Plant,Solar PV,64.0,MWdc,operating,2020.0,Acciona SA [100%],Acciona Energía Chile,-22.486478,-68.847016,"gem_gspt, gppd, osm"
+7006,Valleland II+III,Solar PV,60.0,"MW, basis not stated",,,,,-28.155,-70.685,gppd
+17280,Central de generación El Blanco,Solar PV,2.96,"MW, basis not stated",,,,Edelaysen,-45.785175,-71.937139,osm
+17293,Parque Fotovoltaico Sauce 7 Soles,Solar PV,3.0,"MW, basis not stated",,,,Parque Solar el Dorado,-37.963017,-72.855807,osm
+17294,Ren - Ampliacion solar project,Solar PV,3.0,MWac,operating,2024.0,,,-37.696551,-72.599878,"gem_gspt, osm"
+17295,Ren solar project,Solar PV,3.0,MWac,operating,2023.0,,,-37.695195,-72.596825,"gem_gspt, osm"
+17296,Espiga De Oro solar project,Solar PV,2.8,MWac,operating,2025.0,,,-37.600468,-72.534117,"gem_gspt, osm"
+17297,Chacaico solar project,Solar PV,1.1,MWac,operating,2024.0,,,-37.528155,-72.539125,"gem_gspt, osm"
+17300,Sdsi solar project,Solar PV,2.6,MWac,operating,2021.0,,Sanbar Solar,-37.536066,-72.30577,"gem_gspt, osm"
+17301,Dona Regina solar project,Solar PV,3.0,MWac,operating,2024.0,,,-37.539276,-72.298139,"gem_gspt, osm"
+17302,Duqueco solar project,Solar PV,9.0,MWac,operating,2022.0,,,-37.539542,-72.301609,"gem_gspt, osm"
+17303,San Eugenio solar project,Solar PV,6.1,MWac,operating,2023.0,,,-37.540926,-72.276392,"gem_gspt, osm"
+17304,Albor solar project,Solar PV,5.2,MWac,operating,2023.0,,,-37.596559,-72.209558,"gem_gspt, osm"
+17305,Velasco solar project,Solar PV,1.0,MWac,operating,2024.0,,,-37.44482,-72.418044,"gem_gspt, osm"
+17306,Lenga solar project,Solar PV,4.0,MWac,operating,2024.0,,,-37.447159,-72.421571,"gem_gspt, osm"
+17307,Canquen solar project,Solar PV,2.9,MWac,operating,2025.0,,,-37.450256,-72.410085,"gem_gspt, osm"
+17308,Parque Solar El Olivar solar project,Solar PV,9.0,MWac,operating,2022.0,,,-37.429737,-72.411428,"gem_gspt, osm"
+17310,Puelche solar farm,Solar PV,3.0,MWdc,operating,2022.0,COPEC SA [100%],Flux Solar,-37.520179,-72.333063,"gem_gspt, osm"
+17311,Santa Pamela solar project,Solar PV,7.7,MWac,operating,2024.0,,,-37.502522,-72.277704,"gem_gspt, osm"
+17313,Avellano solar project,Solar PV,6.0,MWac,operating,2023.0,,,-37.402074,-72.335755,"gem_gspt, osm"
+17314,Coyunche solar project,Solar PV,2.7,MWac,operating,2023.0,,,-37.404312,-72.270256,"gem_gspt, osm"
+17318,Laja Andino solar project,Solar PV,9.0,MWac,operating,2023.0,,,-37.28049,-72.648504,"gem_gspt, osm"
+17321,Quintacabrero solar project,Solar PV,9.0,MWac,operating,2024.0,,,-37.060477,-72.372914,"gem_gspt, osm"
+17322,Cabrero solar project,Solar PV,9.5,MWac,operating,2023.0,,BN America,-37.041134,-72.418701,"gem_gspt, osm"
+17323,El Resplandor solar project,Solar PV,2.6,MWac,operating,2020.0,,,-37.039226,-72.383029,"gem_gspt, osm"
+17324,Las Tortolas solar project,Solar PV,3.0,MWac,operating,2021.0,,,-36.768067,-72.395747,"gem_gspt, osm"
+17325,Bulnes Los Barones solar project,Solar PV,2.9,MWac,operating,2022.0,,,-36.823178,-72.200236,"gem_gspt, osm"
+17327,Bulnes solar project,Solar PV,9.0,MWac,operating,2024.0,,,-36.733456,-72.260124,"gem_gspt, osm"
+17328,El Piuquen solar project,Solar PV,3.0,MWac,operating,2021.0,,,-36.772997,-72.224053,"gem_gspt, osm"
+17329,Las Palomas solar project,Solar PV,3.0,MWac,operating,2018.0,,Las Palomas,-36.780743,-72.206414,"gem_gspt, osm"
+17330,Tes solar project,Solar PV,2.6,MWac,operating,2025.0,,,-36.782358,-72.20008,"gem_gspt, osm"
+17332,Chillan Huambali Hiper solar project,Solar PV,1.1,MWac,operating,2024.0,,,-36.676089,-72.262862,"gem_gspt, osm"
+17333,Huape solar project,Solar PV,3.0,MWac,operating,2021.0,,,-36.604084,-72.251379,"gem_gspt, osm"
+17335,,Solar PV,18.0,"MW, basis not stated",,,,,-36.671386,-72.140201,osm
+17336,Centauro solar project,Solar PV,8.4,MWac,operating,2023.0,,,-36.602198,-72.153142,"gem_gspt, osm"
+17338,La Palma solar project,Solar PV,9.0,MWac,operating,2021.0,,,-36.596345,-72.14487,"gem_gspt, osm"
+17340,PMGD PFV Alcaldesa,Solar PV,6.0,"MW, basis not stated",,,,Parque Fotovoltaico Alcaldesa,-36.244655,-72.55095,osm
+17341,Parque Solar El Reconquistador solar project,Solar PV,2.5,MWac,operating,2023.0,,,-36.217253,-72.528484,"gem_gspt, osm"
+17342,Pocillas solar project,Solar PV,3.0,MWac,operating,2023.0,,,-35.969154,-72.375241,"gem_gspt, osm"
+17344,Playeron solar project,Solar PV,3.0,MWac,operating,2022.0,,Playero,-35.876072,-72.449696,"gem_gspt, osm"
+17345,La Vendimia solar project,Solar PV,9.0,MWac,operating,2024.0,,,-35.991773,-72.293359,"gem_gspt, osm"
+17346,Tutuven solar project,Solar PV,9.3,MWac,operating,2025.0,,,-35.961025,-72.279129,"gem_gspt, osm"
+17347,Ratulemus solar project,Solar PV,3.2,MWac,operating,2022.0,,,-35.938761,-72.345615,"gem_gspt, osm"
+17348,Pmg Parque Cauquenes solar project,Solar PV,8.8,MWac,operating,2025.0,,,-35.928743,-72.318138,"gem_gspt, osm"
+17350,Pellin solar project,Solar PV,9.0,MWac,operating,2023.0,,,-37.145379,-72.089313,"gem_gspt, osm"
+17351,Los Banos solar project,Solar PV,6.0,MWac,operating,2024.0,,,-37.13793,-72.09749,"gem_gspt, osm"
+17356,Parque Pueblo Seco solar project,Solar PV,9.0,MWac,operating,2023.0,,,-36.888852,-72.117671,"gem_gspt, osm"
+17357,PMGD Parque Fotovoltaico Meco Chillán,Solar PV,6.0,"MW, basis not stated",,2021.0,,Parque Solar Meco Chillan,-36.749277,-72.136,osm
+17358,Quilmo solar project I,Solar PV,9.2,MWac,operating,2024.0,,,-36.710891,-72.128147,"gem_gspt, osm"
+17359,Quilmo solar project II,Solar PV,5.2,MWac,operating,2024.0,,,-36.646423,-72.081688,"gem_gspt, osm"
+17361,Blu solar project,Solar PV,2.3,MWac,operating,2023.0,,,-36.657834,-72.010458,"gem_gspt, osm"
+17363,Pegasus solar project,Solar PV,3.0,MWac,operating,2021.0,,,-36.605452,-72.019277,"gem_gspt, osm"
+17364,Orion solar project,Solar PV,3.0,MWac,operating,2021.0,,,-36.596584,-72.031333,"gem_gspt, osm"
+17365,Tortuga solar project,Solar PV,3.0,MWac,operating,2024.0,,,-36.553843,-72.116675,"gem_gspt, osm"
+17366,San Alberto solar project,Solar PV,3.7,MWac,operating,2024.0,,,-36.556423,-72.108512,"gem_gspt, osm"
+17367,Cocharcas solar project,Solar PV,2.8,MWac,operating,2020.0,,,-36.52672,-72.094574,"gem_gspt, osm"
+17368,Dadinco solar project,Solar PV,3.0,MWac,operating,2021.0,,,-36.526466,-72.090994,"gem_gspt, osm"
+17370,Las Lechuzas solar project,Solar PV,3.0,MWac,operating,2019.0,,Las Lechuzas,-36.496691,-72.057114,"gem_gspt, osm"
+17371,Santa Ester solar project,Solar PV,3.0,MWac,operating,2021.0,,,-36.487982,-71.985497,"gem_gspt, osm"
+17372,San Jose II solar project,Solar PV,3.0,MWac,operating,2022.0,,,-36.490588,-71.983502,"gem_gspt, osm"
+17373,Santa Rita solar project,Solar PV,2.7,MWac,operating,2021.0,,,-36.545639,-71.908645,"gem_gspt, osm"
+17374,Las Codornices solar project,Solar PV,3.0,MWac,operating,2019.0,,PFV Las Codornices,-36.452223,-72.018162,"gem_gspt, osm"
+17375,Santa Luisa solar project,Solar PV,2.6,MWac,operating,2021.0,,,-36.455579,-71.967569,"gem_gspt, osm"
+17376,Parque Itihue solar project,Solar PV,9.0,MWac,operating,2023.0,,,-36.452032,-71.939886,"gem_gspt, osm"
+17377,San Carlos solar project,Solar PV,2.6,MWac,operating,2022.0,,,-36.403505,-71.938518,"gem_gspt, osm"
+17378,Pomuyeto solar project,Solar PV,3.1,MWac,operating,2023.0,,,-36.437103,-71.875039,"gem_gspt, osm"
+17379,El Chincol solar project,Solar PV,3.0,MWac,operating,2018.0,,Sybac Solar Project Company x,-36.284477,-71.860624,"gem_gspt, osm"
+17380,Niquen solar project,Solar PV,3.0,MWac,operating,2020.0,,,-36.304135,-71.782371,"gem_gspt, osm"
+17381,Esmeralda solar project,Solar PV,3.0,MWac,operating,2025.0,,,-36.140338,-71.847998,"gem_gspt, osm"
+17382,Tamango solar farm,Solar PV,40.0,MWac,operating,2024.0,Grenergy [100%],Grenergy,-36.028556,-71.927252,"gem_gspt, osm"
+17383,El Chucao solar project,Solar PV,3.0,MWac,operating,2020.0,,,-36.016536,-71.927335,"gem_gspt, osm"
+17384,Parque San Francisco Parral solar project,Solar PV,1.0,MWac,operating,2024.0,,,-36.007535,-71.801487,"gem_gspt, osm"
+17385,Los Gorriones solar project,Solar PV,3.0,MWac,operating,2018.0,,Sybac Solar Project Company I,-36.033747,-71.761209,"gem_gspt, osm"
+17386,El Pichon solar project,Solar PV,3.0,MWac,operating,2023.0,,,-36.034999,-71.760704,"gem_gspt, osm"
+17387,El Caiquen solar project,Solar PV,9.0,MWac,operating,2024.0,,,-35.928172,-71.749735,"gem_gspt, osm"
+17388,Villa Seca solar project,Solar PV,3.0,MWac,operating,2019.0,,Parque Solar Villa Seca,-35.86538,-71.819748,"gem_gspt, osm"
+17390,El Pitio solar project,Solar PV,3.0,MWac,operating,2018.0,,Sybac Solar Project Company VII,-35.976181,-71.695369,"gem_gspt, osm"
+17393,Fotovolt Lin solar project,Solar PV,4.6,MWac,operating,2023.0,,,-35.823319,-71.656559,"gem_gspt, osm"
+17394,Chilener solar project,Solar PV,2.8,MWac,operating,2023.0,,,-35.817817,-71.646631,"gem_gspt, osm"
+17395,Granada solar project,Solar PV,9.0,MWac,operating,2020.0,,Granada,-35.810126,-71.634146,"gem_gspt, osm"
+17396,Cipres solar project,Solar PV,9.0,MWac,operating,2021.0,,Cipres,-35.814406,-71.630925,"gem_gspt, osm"
+17397,Las Catitas solar project,Solar PV,9.0,MWac,operating,2022.0,,,-35.80324,-71.632488,"gem_gspt, osm"
+17398,El Trile solar project,Solar PV,9.1,MWac,operating,2024.0,,,-35.714113,-71.620691,"gem_gspt, osm"
+17401,Mercurio Sur solar project,Solar PV,3.0,MWac,operating,2021.0,,,-35.750199,-71.403511,"gem_gspt, osm"
+17402,Caracoles solar project,Solar PV,2.7,MWac,operating,2023.0,,,-35.690993,-71.488203,"gem_gspt, osm"
+17403,Machicura solar project,Solar PV,9.2,MWac,operating,2022.0,,Colbún,-35.731008,-71.40527,"gem_gspt, osm"
+17404,Las Golondrinas solar project,Solar PV,9.0,MWac,operating,2023.0,,,-35.719476,-71.411635,"gem_gspt, osm"
+17406,Villa Cruz solar project,Solar PV,3.0,MWac,operating,2020.0,,Villa Cruz,-35.591807,-71.883016,"gem_gspt, osm"
+17407,PMGD Parque Fotovoltaico Lemu,Solar PV,5.0,"MW, basis not stated",,2020.0,,GR Alerce,-35.61599,-71.793572,osm
+17408,Millahue solar project,Solar PV,9.0,MWac,operating,2025.0,,,-35.612163,-71.787978,"gem_gspt, osm"
+17409,Parque Pencahue Este solar project,Solar PV,3.0,MWac,operating,2021.0,,,-35.404526,-71.74294,"gem_gspt, osm"
+17410,Parque Fotovoltaico Santa Fé,Solar PV,9.0,"MW, basis not stated",,,,Parque Solar Santa Fé,-35.623132,-71.711256,osm
+17413,Sol Del Maule solar project,Solar PV,2.5,MWac,operating,2023.0,,,-35.560491,-71.706816,"gem_gspt, osm"
+17414,Trica-dos solar project,Solar PV,2.8,MWac,operating,2020.0,,,-35.599666,-71.579046,"gem_gspt, osm"
+17416,PMGD Cabimas solar farm,Solar PV,10.0,MWdc,operating,,Enel Chile SA [100%],,-35.511879,-71.678578,"gem_gspt, osm"
+17417,Piduco solar project,Solar PV,3.0,MWac,operating,2022.0,,,-35.42503,-71.71261,"gem_gspt, osm"
+17418,PMGD Don Rodrigo solar farm,Solar PV,5.4,MWdc,operating,,Enel Chile SA [100%],,-35.528112,-71.574837,"gem_gspt, osm"
+17419,Parque Fotovoltaico Quinantu Solar,Solar PV,9.0,"MW, basis not stated",,2021.0,,Taltal Solar,-35.499443,-71.580382,osm
+17421,Parque Fotovoltaico Talca,Solar PV,9.0,"MW, basis not stated",,,,Santa Catalina Solar,-35.46123,-71.555539,osm
+17423,Los Robles solar project,Solar PV,3.0,MWac,operating,2024.0,,,-35.374083,-71.593318,"gem_gspt, osm"
+17424,Las Perdices solar project,Solar PV,3.0,MWac,operating,2019.0,,PFV Las Perdices,-35.357498,-71.587645,"gem_gspt, osm"
+17425,Los Patos solar project,Solar PV,3.0,MWac,operating,2018.0,,PV Los Patos,-35.333076,-71.612458,"gem_gspt, osm"
+17427,El Zorzal solar project,Solar PV,3.0,MWac,operating,2022.0,,,-35.300035,-71.529407,"gem_gspt, osm"
+17428,El Cuervo solar project,Solar PV,3.0,MWac,operating,2023.0,,,-35.013566,-72.030336,"gem_gspt, osm"
+17430,La Foresta solar project,Solar PV,2.8,MWac,operating,2021.0,,Sociedad de Energías Renovables Los Lirios SpA.,-34.959505,-71.795118,"gem_gspt, osm"
+17431,PMGD PFV La Frontera,Solar PV,4.8,"MW, basis not stated",,2017.0,,PV La Frontera,-34.82634,-71.767239,osm
+17432,Ranguil solar farm,Solar PV,3.2,"MW, basis not stated",operating,2019.0,CarbonFree Technology [100%],Ranguil Sur,-34.806775,-71.764185,"gem_gspt, osm"
+17433,Villa Prat solar project,Solar PV,3.0,MWac,operating,2018.0,,Villa Prat Energy,-35.113083,-71.626538,"gem_gspt, osm"
+17434,Villa solar project,Solar PV,2.8,MWac,operating,2021.0,,,-35.108232,-71.624187,"gem_gspt, osm"
+17435,La Huerta solar project,Solar PV,3.0,MWac,operating,2024.0,,,-35.050027,-71.71387,"gem_gspt, osm"
+17436,Peralillo solar project,Solar PV,3.0,MWac,operating,2018.0,,Parronal Energy,-35.036811,-71.709564,"gem_gspt, osm"
+17438,PMGD Parque Fotovoltaico Paraguay,Solar PV,9.0,"MW, basis not stated",,,,SPV P4,-35.113628,-71.327513,osm
+17439,San Camilo solar project,Solar PV,3.0,MWac,operating,2021.0,,Enel Green Power Chile,-35.121132,-71.32586,"gem_gspt, osm"
+17440,El Chercan solar project,Solar PV,9.0,MWac,operating,2023.0,,,-34.977448,-71.316523,"gem_gspt, osm"
+17442,Las Bandurrias solar project,Solar PV,3.0,MWac,operating,2023.0,,,-35.167254,-71.128431,"gem_gspt, osm"
+17443,Cordillerilla solar project,Solar PV,1.3,MWac,operating,2017.0,,Teatinos Energia Solar,-35.162662,-71.132682,"gem_gspt, osm"
+17448,Barcelona solar project,Solar PV,9.0,MWac,operating,2024.0,,,-34.965939,-71.167548,"gem_gspt, osm"
+17449,Belloto B Xxvii solar project,Solar PV,3.0,MWac,operating,2025.0,,,-34.965197,-71.161599,"gem_gspt, osm"
+17450,Rauquen solar project,Solar PV,9.0,MWac,operating,2020.0,,GR Palma,-34.91455,-71.144425,"gem_gspt, osm"
+17452,Torino CL solar project,Solar PV,9.0,MWac,operating,2022.0,,,-34.873249,-71.144462,"gem_gspt, osm"
+17455,Venezia solar project,Solar PV,9.1,MWac,operating,2025.0,,,-34.869434,-71.151964,"gem_gspt, osm"
+17458,Pequen solar project,Solar PV,2.9,MWac,operating,2022.0,,,-34.851501,-71.161699,"gem_gspt, osm"
+17459,Rcu (rtn) solar project,Solar PV,6.0,MWac,operating,2024.0,,,-34.874904,-71.129269,"gem_gspt, osm"
+17460,Teno solar farm,Solar PV,9.0,"MW, basis not stated",operating,,Eurus Energy [100%],,-34.870456,-71.139636,"gem_gspt, osm"
+17461,Bergamo solar project,Solar PV,4.0,MWac,operating,2022.0,,,-34.846199,-71.124033,"gem_gspt, osm"
+17463,Teno Uno solar project,Solar PV,9.0,MWac,operating,2021.0,,GR Pitao SpA,-34.82471,-71.139304,"gem_gspt, osm"
+17465,Parque Romeria solar project,Solar PV,9.0,MWac,operating,2022.0,,,-34.986442,-71.061518,"gem_gspt, osm"
+17466,El Condor solar project,Solar PV,1.3,MWac,operating,2020.0,,,-34.87795,-71.030205,"gem_gspt, osm"
+17467,Encina III solar project,Solar PV,6.0,MWac,operating,2025.0,,,-34.832088,-71.082265,"gem_gspt, osm"
+17468,El Picurio solar project,Solar PV,3.0,MWac,operating,2018.0,,PV El Picurio,-34.799667,-71.061929,"gem_gspt, osm"
+17469,Chimbarongo solar project,Solar PV,3.0,MWac,operating,2017.0,,GR Tineo,-34.823315,-70.968297,"gem_gspt, osm"
+17470,Gr Alcon solar project,Solar PV,9.1,MWac,operating,2022.0,,Enel Green Power Chile,-34.381638,-71.739588,"gem_gspt, osm"
+17472,Condor Chepica solar project,Solar PV,3.0,MWac,operating,2022.0,,Parque Fotovoltaico Chépica,-34.727273,-71.316161,"gem_gspt, osm"
+17473,PMGD PFV La Lajuela,Solar PV,6.9,"MW, basis not stated",,2019.0,,Rigel,-34.64951,-71.389136,osm
+17474,PMGD PFV Parque Santa Cruz,Solar PV,9.0,"MW, basis not stated",,2022.0,,Parque Solar Lo Chacón,-34.596024,-71.343966,osm
+17476,Marchihue solar farm,Solar PV,3.0,"MW, basis not stated",operating,2019.0,CarbonFree Technology [100%],Marchihue VII,-34.407304,-71.616386,"gem_gspt, osm"
+17477,PMGD PFV Población,Solar PV,2.95,"MW, basis not stated",,2019.0,,Población Solar,-34.457394,-71.556546,osm
+17478,Santa Margarita solar project,Solar PV,3.0,MWac,operating,2021.0,,Fotovoltaica Peumo,-34.459511,-71.522593,"gem_gspt, osm"
+17479,Don Jorge (ex Peralillo) solar project,Solar PV,3.0,MWac,operating,2020.0,,Betel,-34.485247,-71.492064,"gem_gspt, osm"
+17480,Colchagua solar project,Solar PV,2.7,MWac,operating,2023.0,,Parque Solar Lo Prado,-34.518074,-71.438734,"gem_gspt, osm"
+17481,Newentun solar project,Solar PV,6.0,MWac,operating,2023.0,,Newentun,-34.493335,-71.450461,"gem_gspt, osm"
+17482,Crucero (Sonnedix) solar farm,Solar PV,3.0,"MW, basis not stated",operating,2021.0,Sonnedix [100%],Crucero,-34.474436,-71.501447,"gem_gspt, osm"
+17483,Santa Amelia solar project,Solar PV,3.0,MWac,operating,2020.0,,Orion Power,-34.424132,-71.30874,"gem_gspt, osm"
+17485,Pilpilen solar project,Solar PV,2.8,MWac,operating,2019.0,,Pilpilén,-34.153006,-71.755022,"gem_gspt, osm"
+17486,PMGD PFV Las Torcazas,Solar PV,3.0,"MW, basis not stated",,2021.0,,PFV Las Torcazas,-34.345755,-71.616456,osm
+17487,Vituco 2b solar project,Solar PV,3.0,MWac,operating,2019.0,,Vituco 2B,-34.291087,-71.624607,"gem_gspt, osm"
+17489,Trinidad solar project,Solar PV,3.0,MWac,operating,2021.0,,SPV P4,-34.337765,-71.56551,"gem_gspt, osm"
+17491,Portezuelo solar project,Solar PV,3.0,MWac,operating,2018.0,,PV Portezuelo,-34.269213,-71.580943,"gem_gspt, osm"
+17492,El Trebol solar project,Solar PV,3.0,MWac,operating,2025.0,,,-34.280539,-71.519873,"gem_gspt, osm"
+17493,Guadalao solar project,Solar PV,3.0,MWac,operating,2020.0,,Fotovoltaica Mañio,-34.253157,-71.571996,"gem_gspt, osm"
+17494,El Castano solar project,Solar PV,8.6,MWac,operating,2021.0,,El Castaño,-34.348921,-71.320692,"gem_gspt, osm"
+17495,Luna solar project,Solar PV,3.0,MWac,operating,2019.0,,Luna Energy,-34.214826,-71.408797,"gem_gspt, osm"
+17496,Don Eugenio solar project,Solar PV,3.0,MWac,operating,2017.0,,GR Tiaca SpA,-34.264876,-71.385894,"gem_gspt, osm"
+17497,Los Lagos solar project,Solar PV,2.2,MWac,operating,2021.0,,Los Lagos,-34.255139,-71.377039,"gem_gspt, osm"
+17499,El Estero solar project,Solar PV,2.7,MWac,operating,2019.0,,Fotovoltaica El Manzano,-34.2203,-71.401435,"gem_gspt, osm"
+17500,Guarana solar project,Solar PV,1.1,MWac,operating,2022.0,,Solar TI Dieciseis,-34.073137,-71.630913,"gem_gspt, osm"
+17501,Nihue solar farm,Solar PV,3.0,"MW, basis not stated",operating,2022.0,CarbonFree Technology [100%],NIhue Solar SpA,-33.962351,-71.565012,"gem_gspt, osm"
+17503,El Sauce solar project,Solar PV,3.0,MWac,operating,2018.0,,Chester Solar V,-34.080323,-71.372972,"gem_gspt, osm"
+17504,PMGD El Sharon solar farm,Solar PV,3.0,MWdc,operating,2023.0,Enel Chile SA [100%],Enel Green Power Chile,-34.070224,-71.331936,"gem_gspt, osm"
+17505,PMGD Parque Fotovoltaico El Roble,Solar PV,8.88,"MW, basis not stated",,2017.0,,Chester Solar IV SpA,-34.035534,-71.388714,osm
+17507,Pmg Solar Palermo solar project,Solar PV,9.0,MWac,operating,2025.0,,Palermo Solar SpA,-33.996339,-71.399586,"gem_gspt, osm"
+17508,Lo Sierra solar project,Solar PV,3.0,MWac,operating,2019.0,,Parque Solar H6 SpA,-33.984321,-71.328713,"gem_gspt, osm"
+17509,Don Andronico solar project,Solar PV,2.8,MWac,operating,2021.0,,Parque Solar Cancha SpA,-33.990809,-71.322715,"gem_gspt, osm"
+17510,Lo Chacon solar project,Solar PV,3.0,MWac,operating,2022.0,,PFV Lo Chacón SpA,-33.985725,-71.315295,"gem_gspt, osm"
+17512,Parque Solar Nancagua solar project,Solar PV,6.0,MWac,operating,2023.0,,Parque Solar La Muralla II,-34.664269,-71.229879,"gem_gspt, osm"
+17514,Placilla solar farm,Solar PV,10.8,"MW, basis not stated",operating,2020.0,CarbonFree Technology [100%],GR Lilen,-34.60626,-71.094349,"gem_gspt, osm"
+17515,Parque Solar Membrillo solar project,Solar PV,3.0,MWac,operating,2021.0,,Fotovoltaica Avellano,-34.784803,-70.992089,"gem_gspt, osm"
+17517,Romeral solar farm,Solar PV,9.2,"MW, basis not stated",operating,2020.0,CarbonFree Technology [100%],GR Ulmo,-34.731153,-71.032775,"gem_gspt, osm"
+17519,Santa Carolina solar project,Solar PV,3.0,MWac,operating,2020.0,,GR Roble,-34.683524,-70.89886,"gem_gspt, osm"
+17520,Mayos solar project,Solar PV,1.0,MWac,operating,2024.0,,,-34.511611,-71.173054,"gem_gspt, osm"
+17523,La Rosa solar project,Solar PV,6.0,MWac,operating,2024.0,,,-34.469035,-71.196436,"gem_gspt, osm"
+17526,Parque Solar La Muralla solar project,Solar PV,3.0,MWac,operating,2021.0,,Parque Solar La Muralla,-34.450287,-71.111954,"gem_gspt, osm"
+17527,PMGD PMF GR Peumo,Solar PV,8.0,"MW, basis not stated",,2021.0,,GR Ciprés,-34.416043,-71.12712,osm
+17528,PMGD Parque Fotovoltaico Las Tencas,Solar PV,9.0,"MW, basis not stated",,2021.0,,,-34.42004,-71.092977,osm
+17529,PMGD PFV La Acacia,Solar PV,8.45,"MW, basis not stated",,2018.0,,La Acacia,-34.485374,-71.083678,osm
+17530,Las Cachanas solar project,Solar PV,9.0,MWac,operating,2022.0,,PFV Las Cachañas,-34.583708,-70.963164,"gem_gspt, osm"
+17532,Roma solar project,Solar PV,2.8,MWac,operating,2024.0,,Parque Solar Roma,-34.577949,-70.919337,"gem_gspt, osm"
+17534,El Cardenal solar project,Solar PV,3.0,MWac,operating,2023.0,,El Cardenal,-34.424044,-71.089375,"gem_gspt, osm"
+17535,Solarpark Malloa solar project,Solar PV,2.6,MWac,operating,2023.0,,Chronos Solar,-34.475204,-70.958319,"gem_gspt, osm"
+17536,Sunray solar project,Solar PV,9.0,MWac,operating,2025.0,,,-34.459342,-70.942354,"gem_gspt, osm"
+17537,Antonia solar project,Solar PV,3.0,MWac,operating,2020.0,,Fotovoltaica Delta,-34.395533,-70.955227,"gem_gspt, osm"
+17538,Pitotoy solar project,Solar PV,3.0,MWac,operating,2020.0,,Fotovoltaica El Alerce SpA,-34.387366,-70.95321,"gem_gspt, osm"
+17540,Don Matias solar project,Solar PV,2.7,MWac,operating,2023.0,,Parque Fotovoltaico Don Matías,-34.698527,-70.866178,"gem_gspt, osm"
+17541,Don Mariano solar project,Solar PV,3.0,MWac,operating,2020.0,,Don Mariano Energy,-34.493913,-70.82268,"gem_gspt, osm"
+17542,PMGD PFV El Mirlo,Solar PV,6.22,"MW, basis not stated",,2023.0,,PFV El Mirlo,-34.450716,-70.862197,osm
+17544,PMGD Parque Fotovoltaico Rinconada,Solar PV,8.0,"MW, basis not stated",,2019.0,,GR Tamarugo,-34.407046,-70.816252,osm
+17545,Lo Miguel solar project,Solar PV,3.4,MWac,operating,2023.0,,Planta Solar Lo Miguel II,-34.390407,-70.824892,"gem_gspt, osm"
+17546,PMGD Parque Solar Fotovoltaico El Castaño,Solar PV,8.6,"MW, basis not stated",,2021.0,,Matrix Renewables Chile Spa,-34.296667,-71.29241,osm
+17547,San Vicente Tt solar project,Solar PV,9.0,MWac,operating,2024.0,,,-34.348425,-71.128992,"gem_gspt, osm"
+17548,Idahue Del Verano solar project,Solar PV,3.0,MWac,operating,2022.0,,Palpana de Verano,-34.309026,-71.116057,"gem_gspt, osm"
+17549,El Interlocutor solar project,Solar PV,2.7,MWac,operating,2024.0,,,-34.311531,-71.11326,"gem_gspt, osm"
+17550,PMGD PFV Argomedo,Solar PV,8.0,"MW, basis not stated",,2020.0,,GR Guindo,-34.3572,-71.005219,osm
+17551,Cara De Gallo solar project,Solar PV,2.7,MWac,operating,2023.0,,Parque Fotovoltaico El Loreto,-34.275997,-71.009913,"gem_gspt, osm"
+17553,Donihue solar project,Solar PV,7.5,MWac,operating,2019.0,,PV Doñihue,-34.283109,-70.955041,"gem_gspt, osm"
+17554,PMGD PFV Santa Elizabeth,Solar PV,9.0,"MW, basis not stated",,2023.0,,PSF Santa Isabel SpA,-34.313149,-70.907314,osm
+17555,Coltauco Almendro solar project,Solar PV,2.9,MWac,operating,2023.0,,Acuario Solar SpA,-34.269996,-71.046401,"gem_gspt, osm"
+17556,Loreto (Chile) solar project,Solar PV,3.0,MWac,operating,2019.0,,Fotovoltaica Acacia,-34.243174,-71.063509,"gem_gspt, osm"
+17557,PMGD Coinco solar farm,Solar PV,3.0,MWdc,operating,,Enel Chile SA [100%],,-34.253839,-70.956667,"gem_gspt, osm"
+17559,Planta Solar Flotante Quilamuta,Solar PV,1.099,MWdc,,2023.0,,Verfrut & Solarity,-34.069725,-71.297291,osm
+17560,PMGD PFV GR Santa Rosa,Solar PV,8.88,"MW, basis not stated",,2019.0,,GR Chaquihue SpA,-34.001366,-71.290842,osm
+17561,PMGD PFV Parque Alhué,Solar PV,6.0,"MW, basis not stated",,2021.0,,Membrillo Solar SpA,-34.002226,-71.28033,osm
+17562,Faramalla solar project,Solar PV,3.0,MWac,operating,2022.0,,Parque Fotovoltaico Faramalla SpA,-34.043619,-71.069863,"gem_gspt, osm"
+17564,La Estancia solar farm,Solar PV,3.0,"MW, basis not stated",operating,2020.0,CarbonFree Technology [100%],GR Meli SpA,-34.029166,-71.076732,"gem_gspt, osm"
+17565,Ahe Buenas Yerbas solar project,Solar PV,9.0,MWac,operating,2024.0,,SETF Energías Renovables SpA,-34.027272,-71.074674,"gem_gspt, osm"
+17566,Pueblo Hundido solar project,Solar PV,2.8,MWac,operating,2024.0,,Fotovoltaica Pueblo Hundido,-34.370771,-70.872919,"gem_gspt, osm"
+17567,Parque Fotovoltaico Tricahue 2,Solar PV,9.0,"MW, basis not stated",,2019.0,,Tricahue Solar,-34.357655,-70.823223,osm
+17569,PMGD PFV San Isidro,Solar PV,2.73,"MW, basis not stated",,2019.0,,Fotovoltaica San Isidro,-34.280338,-70.798565,osm
+17570,PMGD PFV Las Mercedes,Solar PV,3.0,"MW, basis not stated",,2019.0,,Fotovoltaica Algarrobo,-34.279421,-70.80127,osm
+17571,Alto Bellavista Sunlight solar project,Solar PV,8.0,MWac,operating,2024.0,,Colbún,-34.312946,-70.754178,"gem_gspt, osm"
+17572,Encino solar project,Solar PV,1.9,MWac,operating,2022.0,,Energía Renovable Encino,-34.28115,-70.744336,"gem_gspt, osm"
+17573,Los Lirios solar project,Solar PV,4.8,MWac,operating,2022.0,,,-34.235268,-70.801269,"gem_gspt, osm"
+17574,Aromo Del Verano solar project,Solar PV,3.0,MWac,operating,2022.0,,Miscanti de Verano,-34.210221,-70.873134,"gem_gspt, osm"
+17575,PMGD PFV Lo Miranda,Solar PV,6.0,"MW, basis not stated",,2019.0,,SPV P4,-34.200542,-70.879986,osm
+17576,Don Simon solar project,Solar PV,7.0,MWac,operating,2024.0,,Solar TI Treinta y Seis,-34.206231,-70.67724,"gem_gspt, osm"
+17577,Ea Sf Graneros solar project,Solar PV,3.0,MWac,operating,2023.0,,,-34.125812,-70.812579,"gem_gspt, osm"
+17578,La Gonzalina De Tuniche Sunlight solar project,Solar PV,9.0,MWac,operating,2025.0,,,-34.129196,-70.801911,"gem_gspt, osm"
+17580,Chancon solar project,Solar PV,3.0,MWac,operating,2018.0,,PV Chancón,-34.090676,-70.822102,"gem_gspt, osm"
+17581,Parque Fotovoltaico Los Libertadores,Solar PV,8.0,"MW, basis not stated",,2018.0,,PV Libertadores,-34.090816,-70.782819,osm
+17582,Ayla solar project,Solar PV,9.0,MWac,operating,2023.0,,PFV Ayla Solar,-34.125083,-70.745999,"gem_gspt, osm"
+17583,La Gamboina solar project,Solar PV,5.0,MWac,operating,2023.0,,PSF La Gamboína,-34.152994,-70.688406,"gem_gspt, osm"
+17585,Alameda solar project,Solar PV,9.0,MWac,operating,2023.0,,,-34.10365,-70.718627,"gem_gspt, osm"
+17587,PMGD PFV Meli,Solar PV,9.0,"MW, basis not stated",,2022.0,,Meli,-34.051502,-70.765229,osm
+17588,Nan solar project,Solar PV,6.8,MWac,operating,2022.0,,GR Hornopirén,-34.050003,-70.741849,"gem_gspt, osm"
+17589,Curaco solar project,Solar PV,9.0,MWac,operating,2024.0,,,-34.043431,-70.679554,"gem_gspt, osm"
+17590,PMGD PFV Picunche,Solar PV,9.0,"MW, basis not stated",,2022.0,,GR Tolhuaca,-34.000648,-70.676462,osm
+17591,Parque Fotovoltaico Mostazal,Solar PV,9.0,"MW, basis not stated",,2018.0,,GR Litre,-33.983684,-70.672937,osm
+17593,Parque Fotovoltaico La Blanquina,Solar PV,9.0,"MW, basis not stated",,2019.0,,Solar La Blanquina,-34.064696,-70.649485,osm
+17594,Candelaria solar project,Solar PV,2.8,MWac,operating,2020.0,,Candelaria Solar,-34.019778,-70.628692,"gem_gspt, osm"
+17595,Francisco solar project,Solar PV,3.0,MWac,operating,2017.0,,GR Boldo,-33.999989,-70.631153,"gem_gspt, osm"
+17596,Luders solar project,Solar PV,3.0,MWac,operating,2018.0,,GR Laurel,-33.994628,-70.63185,"gem_gspt, osm"
+17597,Homero solar project,Solar PV,3.0,MWac,operating,2017.0,,GR Espino,-33.964418,-70.640057,"gem_gspt, osm"
+17598,Luce solar project,Solar PV,2.7,MWac,operating,2019.0,,Luce Solar SpA,-33.912649,-71.587909,"gem_gspt, osm"
+17599,La Manga solar project,Solar PV,3.0,MWac,operating,2017.0,,La Manga Energy SpA,-33.913151,-71.573059,"gem_gspt, osm"
+17600,Alto solar project,Solar PV,3.0,MWac,operating,2018.0,,Altos de la Manga Energy SpA,-33.899884,-71.602632,"gem_gspt, osm"
+17601,Maitenlahue solar project,Solar PV,2.9,MWac,operating,2023.0,,Fotovoltaica Santa Rosario SpA,-33.891299,-71.591371,"gem_gspt, osm"
+17602,Cantera solar project,Solar PV,3.0,MWac,operating,2022.0,,GPG Generación Distribuida SpA,-33.903711,-71.519053,"gem_gspt, osm"
+17603,Aviles solar project,Solar PV,8.3,MWac,operating,2022.0,,Avilés SpA,-33.926804,-71.472643,"gem_gspt, osm"
+17604,Eclipse solar project,Solar PV,9.0,MWac,operating,2020.0,,Eclipse Solar SpA,-33.906255,-71.426588,"gem_gspt, osm"
+17606,San Pedro solar project,Solar PV,3.0,MWac,operating,2016.0,,GR Coigüe SpA,-33.901823,-71.441308,"gem_gspt, osm"
+17607,Salerno solar project,Solar PV,2.8,MWac,operating,2022.0,,PMGD Salerno SpA,-33.901411,-71.431946,"gem_gspt, osm"
+17608,Rla solar project,Solar PV,2.7,MWac,operating,2019.0,,RLA Solar SpA,-33.900957,-71.425672,"gem_gspt, osm"
+17610,Rimini solar project,Solar PV,9.0,MWac,operating,2023.0,,,-33.627709,-71.577605,"gem_gspt, osm"
+17611,Pesaro solar project,Solar PV,3.0,MWac,operating,2024.0,,,-33.630097,-71.587236,"gem_gspt, osm"
+17612,Trebo solar project,Solar PV,3.0,MWac,operating,2022.0,,,-33.65989,-71.3609,"gem_gspt, osm"
+17613,Puangue solar farm,Solar PV,5.1,"MW, basis not stated",operating,2022.0,CarbonFree Technology [100%],,-33.655636,-71.32947,"gem_gspt, osm"
+17614,Lumbreras solar project,Solar PV,3.0,MWac,operating,2021.0,,,-33.647126,-71.315212,"gem_gspt, osm"
+17615,Leyda solar farm,Solar PV,95.2,MWdc,operating,2025.0,Solek [100%],Solek Chile Services SpA,-33.614974,-71.47814,"gem_gspt, osm"
+17616,Las Palmas Del Verano solar project,Solar PV,2.8,MWac,operating,2022.0,,,-33.625057,-71.494865,"gem_gspt, osm"
+17617,Malvilla solar project,Solar PV,3.0,MWac,operating,2023.0,,,-33.638886,-71.458729,"gem_gspt, osm"
+17619,PMGD PFV Litoral Sunlight,Solar PV,9.0,"MW, basis not stated",,2022.0,,Litoral Solar SpA,-33.418002,-71.602775,osm
+17620,Fardela Negra solar project,Solar PV,3.0,MWac,operating,2022.0,,Fardela Negra SpA,-33.362064,-71.607747,"gem_gspt, osm"
+17621,Pitra solar project,Solar PV,3.0,MWac,operating,2020.0,,Pitra SpA,-33.36631,-71.591011,"gem_gspt, osm"
+17622,Los Magnolios solar project,Solar PV,3.0,MWac,operating,2021.0,,Litre SpA,-33.3918,-71.442906,"gem_gspt, osm"
+17623,PMGD PFV Taranto,Solar PV,9.0,"MW, basis not stated",,2022.0,,Sonnedix Taranto SpA,-33.376154,-71.418998,osm
+17624,Lingue solar project,Solar PV,3.0,MWac,operating,2021.0,,Lingue SpA,-33.382971,-71.392616,"gem_gspt, osm"
+17625,PMGD PFV Viñas del Sol,Solar PV,6.0,"MW, basis not stated",,2024.0,,Andina Solar 1 SpA,-33.307239,-71.438867,osm
+17627,PMGD PFV Piquero,Solar PV,9.0,"MW, basis not stated",,2018.0,,Piquero SpA,-33.297292,-71.446668,osm
+17628,PMGD PFV Olivillo,Solar PV,9.0,"MW, basis not stated",,2018.0,,Solar E SpA,-33.289587,-71.392106,osm
+17629,Las Turcas solar project,Solar PV,3.0,MWac,operating,2017.0,,PV Las Turcas SPA,-33.803159,-71.28059,"gem_gspt, osm"
+17630,PMGD PFV Mandinga,Solar PV,9.0,"MW, basis not stated",,2022.0,,Mandinga Solar SpA,-33.801971,-71.267129,osm
+17631,Malinke solar project,Solar PV,3.0,MWac,operating,2021.0,,,-33.774692,-71.287258,"gem_gspt, osm"
+17632,Parque Solar Marambio solar project,Solar PV,2.7,MWac,operating,2021.0,,Parque Solar Colina SpA,-33.768073,-71.235221,"gem_gspt, osm"
+17633,Nahuen solar project,Solar PV,9.2,MWac,operating,2021.0,,GR Pilo SpA,-33.750194,-71.187324,"gem_gspt, osm"
+17634,PMGD Patagua solar farm,Solar PV,10.0,MWdc,operating,2024.0,Enel Chile SA [100%],Enel Green Power Chile S.A.,-33.658564,-71.27382,"gem_gspt, osm"
+17635,Quillay solar project,Solar PV,3.0,MWac,operating,2020.0,,Quillay Solar SpA,-33.640942,-71.166082,"gem_gspt, osm"
+17637,Dona Igna solar project,Solar PV,2.2,MWac,operating,2023.0,,Parque Fotovoltaico Doña Igna SpA,-33.59017,-71.213636,"gem_gspt, osm"
+17639,El Pilpen solar project,Solar PV,3.0,MWac,operating,2017.0,,PV El Pilpén SpA,-33.558812,-71.242653,"gem_gspt, osm"
+17640,Los Cisnes solar project,Solar PV,6.0,MWac,operating,2023.0,,PFV Los Cisnes,-33.556728,-71.245467,"gem_gspt, osm"
+17641,El Queltehue solar project,Solar PV,3.0,MWac,operating,2017.0,,PV El Queltehue,-33.560766,-71.214594,"gem_gspt, osm"
+17642,Lirio Del Campo solar project,Solar PV,2.8,MWac,operating,2020.0,,Lirio del Campo Solar SpA,-33.595576,-71.162887,"gem_gspt, osm"
+17643,Altos Del Paico solar project,Solar PV,2.1,MWac,operating,2017.0,,SunEnergreen S.A.,-33.652492,-71.053993,"gem_gspt, osm"
+17644,PMGD Parque Fotovoltaico Laurel,Solar PV,7.31,"MW, basis not stated",,2019.0,,Laurel SpA,-33.67727,-71.021647,osm
+17645,El Monte solar project,Solar PV,3.0,MWac,operating,2022.0,,Callaqui de Verano SpA,-33.670582,-71.012426,"gem_gspt, osm"
+17646,San Antonio Del Monte Sunlight solar project,Solar PV,7.2,MWac,operating,2023.0,,San Antonio SpA,-33.668905,-70.985402,"gem_gspt, osm"
+17647,Patricia Del Verano solar project,Solar PV,9.0,MWac,operating,2023.0,,Pomerape SpA,-33.702652,-70.951323,"gem_gspt, osm"
+17648,Liebre De Verano solar project,Solar PV,9.0,MWac,operating,2024.0,,Guallatiri SpA,-33.733219,-70.901381,"gem_gspt, osm"
+17649,Macao solar project,Solar PV,9.0,MWac,operating,2024.0,,Macao Solar SpA,-33.696301,-70.886566,"gem_gspt, osm"
+17650,Santa Adriana solar project,Solar PV,3.0,MWac,operating,2019.0,,Parque Fotovoltaico Santa Adriana SpA,-33.69294,-70.971411,"gem_gspt, osm"
+17651,Condor Pelvin solar project,Solar PV,3.0,MWac,operating,2022.0,,Parque Fotovoltaico Peñaflor SpA,-33.621236,-70.927348,"gem_gspt, osm"
+17652,Malloco solar project,Solar PV,2.6,MWac,operating,2023.0,,Planta Solar Peñaflor II SpA,-33.625294,-70.892494,"gem_gspt, osm"
+17653,Pataguilla solar project,Solar PV,9.0,MWac,operating,2025.0,,,-33.534874,-70.950518,"gem_gspt, osm"
+17654,Penaflor I solar project,Solar PV,9.0,MWac,operating,2022.0,,Peteroa Energy SpA,-33.566193,-70.907267,"gem_gspt, osm"
+17655,Citrino solar project,Solar PV,2.8,MWac,operating,2019.0,,Solar Ti Once SpA,-33.562382,-70.901301,"gem_gspt, osm"
+17656,Los Corrales Del Verano solar project,Solar PV,9.0,MWac,operating,2025.0,,,-33.560941,-70.903796,"gem_gspt, osm"
+17658,Violeta solar project,Solar PV,7.4,MWac,operating,2023.0,,GR Queulat SpA,-33.545079,-70.883087,"gem_gspt, osm"
+17659,Parque Solar Rio Peuco solar project,Solar PV,2.8,MWac,operating,2022.0,,Nueva Esperanza Solar SpA,-33.940209,-70.701308,"gem_gspt, osm"
+17660,Parque Solar Cantillana solar project,Solar PV,9.0,MWac,operating,2023.0,,Parque Solar Cantillana SpA,-33.833139,-70.824515,"gem_gspt, osm"
+17661,PMGD PFV PSF Champa,Solar PV,1.75,"MW, basis not stated",,2023.0,,Energía Renovable Champa SpA,-33.830134,-70.784598,osm
+17662,Rucapaine solar project,Solar PV,9.0,MWac,operating,2023.0,,Enel Green Power Chile S.A.,-33.820546,-70.782435,"gem_gspt, osm"
+17663,PMGD Parque Fotovoltaico Darlin Solar,Solar PV,9.0,"MW, basis not stated",,2020.0,,PMGD Darlin SpA,-33.752838,-70.849277,osm
+17664,PMGD PFV Pepa Solar,Solar PV,9.0,"MW, basis not stated",,2020.0,,PMGD Pepa SpA,-33.754453,-70.830293,osm
+17665,Horizonte solar farm,Solar PV,7.4,"MW, basis not stated",operating,2022.0,CarbonFree Technology [100%],PSF Paine SpA,-33.841804,-70.734238,"gem_gspt, osm"
+17666,Parque Fotovoltaico Fotovolt Solar 1,Solar PV,1.5,"MW, basis not stated",,2019.0,,Fotovolt Energia,-33.78093,-70.740034,osm
+17667,PMGD Planta Fotovoltaica Javiera Carrera,Solar PV,9.0,"MW, basis not stated",,2022.0,,GR Torres del Paine SpA,-33.751635,-70.72806,osm
+17668,El Peral solar project,Solar PV,9.0,MWac,operating,2023.0,,PSF El Peral SpA,-33.748418,-70.694869,"gem_gspt, osm"
+17670,Talagante solar project,Solar PV,2.6,MWac,operating,2024.0,,Tedlar Júpiter S.A.,-33.635974,-70.868402,"gem_gspt, osm"
+17671,Huingan solar project,Solar PV,9.0,MWac,operating,2024.0,,Malloco Solar SpA,-33.58555,-70.857058,"gem_gspt, osm"
+17672,El Guanaco solar project,Solar PV,9.0,MWac,operating,2020.0,,Incahuasi Energy SpA,-33.561806,-70.859022,"gem_gspt, osm"
+17673,Puente solar project,Solar PV,3.0,MWac,operating,2020.0,,PMGD Puente SpA,-33.549364,-70.839627,"gem_gspt, osm"
+17677,Pirque solar project,Solar PV,2.8,MWac,operating,2019.0,,Solar TI Cuatro SpA,-33.681352,-70.621856,"gem_gspt, osm"
+17678,Los Morros I solar project,Solar PV,2.6,MWac,operating,2025.0,,,-33.647152,-70.655862,"gem_gspt, osm"
+17679,Vicente solar project,Solar PV,2.8,MWac,operating,2021.0,,Solar Ti Dos SpA,-33.67917,-70.61816,"gem_gspt, osm"
+17680,Maria Pinto solar project,Solar PV,3.0,MWac,operating,2020.0,,PFV María Pinto SpA,-33.512013,-71.202262,"gem_gspt, osm"
+17681,Curacavi solar project,Solar PV,2.7,MWac,operating,2021.0,,Parque Fotovoltaico Curacaví SpA,-33.339062,-71.14085,"gem_gspt, osm"
+17682,Casabermeja solar project,Solar PV,6.9,MWac,operating,2021.0,,Casa Bermeja SpA,-33.515967,-70.96849,"gem_gspt, osm"
+17684,Girasoles solar project,Solar PV,2.6,MWac,operating,2020.0,,Solar E SpA,-33.426782,-71.08236,"gem_gspt, osm"
+17685,Lipangue solar project,Solar PV,3.0,MWac,operating,2019.0,,Espinos S.A.,-33.338683,-70.917091,"gem_gspt, osm"
+17686,Los Perales solar project,Solar PV,3.0,MWac,operating,2020.0,,PMGD Solar Los Perales I SpA,-33.146427,-71.30106,"gem_gspt, osm"
+17687,Fuster Del Verano solar project,Solar PV,9.0,MWac,operating,2023.0,,Láscar Energy SpA,-33.262901,-70.920173,"gem_gspt, osm"
+17688,Independencia solar project,Solar PV,2.7,MWac,operating,2023.0,,La Independencia Solar SpA,-33.145989,-70.889147,"gem_gspt, osm"
+17689,Trebal solar project,Solar PV,3.0,MWac,operating,2020.0,,El Roble Solar SpA,-33.509724,-70.857978,"gem_gspt, osm"
+17690,Plomo De Verano solar project,Solar PV,2.4,MWac,operating,2023.0,,Linzor del Verano SpA,-33.509479,-70.851106,"gem_gspt, osm"
+17692,Cintac solar project,Solar PV,2.8,MWac,operating,2017.0,,Laboratorio Chile,-33.516033,-70.733821,"gem_gspt, osm"
+17694,Santa Teresita solar project,Solar PV,9.2,MWac,operating,2024.0,,,-33.360575,-70.809599,"gem_gspt, osm"
+17695,La Paz solar project,Solar PV,9.1,MWac,operating,2023.0,,Planta Solar La Paz SpA,-33.365446,-70.790492,"gem_gspt, osm"
+17698,PMGD PFV Sol de Septiembre,Solar PV,8.97,"MW, basis not stated",,2020.0,,Sol de Septiembre SpA,-33.300591,-70.863706,osm
+17699,Valle De La Luna II solar project,Solar PV,3.0,MWac,operating,2017.0,,Valle de La Luna II SpA,-33.28569,-70.845187,"gem_gspt, osm"
+17700,Chequen solar project,Solar PV,9.5,MWac,operating,2024.0,,Chequen Solar SpA,-33.281496,-70.824178,"gem_gspt, osm"
+17701,PMGD PFV Santa Teresita,Solar PV,9.0,"MW, basis not stated",,2024.0,,Planta Solar Santa Teresita II SpA,-33.268102,-70.786165,osm
+17703,Santa Ines solar project,Solar PV,3.0,MWac,operating,2020.0,,CVE Proyecto Seis SpA,-33.125479,-70.865335,"gem_gspt, osm"
+17704,Clementina solar project,Solar PV,6.0,MWac,operating,2023.0,,CVE Proyecto Veintiuno SpA,-33.121262,-70.8639,"gem_gspt, osm"
+17707,Belenos Til Til solar project,Solar PV,9.1,MWac,operating,2024.0,,Parsosy Belenos SspA,-33.120503,-70.811546,"gem_gspt, osm"
+17710,Villa Moscoso solar project,Solar PV,3.0,MWac,operating,2022.0,,CFT Villa Alemana SpA,-33.091607,-71.364899,"gem_gspt, osm"
+17712,Tabolango solar project,Solar PV,9.0,MWac,operating,2024.0,,,-32.92238,-71.381189,"gem_gspt, osm"
+17714,Maikono solar project,Solar PV,3.0,MWac,operating,2023.0,,,-32.817361,-71.43895,"gem_gspt, osm"
+17715,Central Lliu Lliu (foster) solar project,Solar PV,3.0,MWac,operating,2022.0,,Andina Solar 6 SpA,-32.88726,-71.396093,"gem_gspt, osm"
+17716,Loncura solar project,Solar PV,9.0,MWac,operating,2024.0,,Tedlar Diemos SpA,-32.788246,-71.496758,"gem_gspt, osm"
+17717,Sgt Catapilco solar project,Solar PV,9.0,MWac,operating,2024.0,,San Marino Solar SpA,-32.591406,-71.36263,"gem_gspt, osm"
+17722,PMGD PFV Pelumpen Solar,Solar PV,2.9,"MW, basis not stated",,2023.0,,CVE Proyecto Dieciocho SpA,-33.035172,-71.153086,osm
+17723,PMGD PFV Palto Sunlight,Solar PV,9.0,"MW, basis not stated",,2022.0,,Palto Sunlight SpA,-32.960437,-71.22943,osm
+17724,Altos De Tiltil solar project,Solar PV,3.0,MWac,operating,2019.0,,Electrica Altos del Tiltil,-33.096318,-70.889051,"gem_gspt, osm"
+17725,PMGD Parque Fotovoltaico El Bosco,Solar PV,7.67,"MW, basis not stated",,2017.0,,Sociedad Boco Solar SpA,-32.852522,-71.244389,osm
+17726,Canones Sunlight solar project,Solar PV,9.0,MWac,operating,2022.0,,Los Cañones Sunlight SpA,-32.76242,-71.178508,"gem_gspt, osm"
+17727,Tranque Del Sol solar project,Solar PV,9.0,MWac,operating,2023.0,,Andina Solar 13 SpA,-32.722172,-71.187359,"gem_gspt, osm"
+17728,Manao solar project,Solar PV,3.0,MWac,operating,2022.0,,,-32.863008,-70.987392,"gem_gspt, osm"
+17730,PMGD PFV Parque Valparaíso,Solar PV,6.01,"MW, basis not stated",,2022.0,,Parque Solar La Rosa SpA,-32.838223,-70.995849,osm
+17731,Helios solar farm,Solar PV,3.0,"MW, basis not stated",operating,2022.0,CarbonFree Technology [100%],Parsosy Helios SpA,-32.843544,-70.97343,"gem_gspt, osm"
+17732,PMGD Parque Solar Fotovoltaico Llay-Llay,Solar PV,9.0,"MW, basis not stated",,2021.0,,Xue Solar SpA,-32.852386,-70.958587,osm
+17733,Ocoa solar project,Solar PV,3.0,MWac,operating,2018.0,,Parque Fotovoltaico Ocoa,-32.796263,-71.058927,"gem_gspt, osm"
+17734,Los Tilos solar project,Solar PV,3.6,MWac,operating,2020.0,,Parque Fotovoltaico Ocoa II SpA,-32.794285,-71.06077,"gem_gspt, osm"
+17735,Tucuquere solar project,Solar PV,3.0,MWac,operating,2019.0,,Tucuquere SpA,-32.78432,-70.970838,"gem_gspt, osm"
+17736,El Huaso solar project,Solar PV,2.7,MWac,operating,2022.0,,Parque Solar Salamanca SpA,-32.764433,-70.980395,"gem_gspt, osm"
+17737,Rodeo solar project,Solar PV,3.0,MWac,operating,2018.0,,PV Rodeo SpA,-32.770149,-70.962029,"gem_gspt, osm"
+17738,Enami solar project,Solar PV,5.4,MWac,operating,2024.0,,Enami Solar SpA,-32.764707,-70.962488,"gem_gspt, osm"
+17739,Pedreros solar project,Solar PV,3.0,MWac,operating,2019.0,,Isabel Solar SpA,-32.802366,-70.910523,"gem_gspt, osm"
+17740,Catemu solar project,Solar PV,2.0,MWac,operating,2020.0,,Parque Solar Catemu SpA,-32.733905,-70.964531,"gem_gspt, osm"
+17741,Nilhue solar project,Solar PV,1.1,MWac,operating,2016.0,,Gestel Ingeniería Limitada,-32.710638,-70.926215,"gem_gspt, osm"
+17744,El Manzano solar farm,Solar PV,99.0,"MW, basis not stated",operating,2024.0,Enel Chile SA [100%],Enel Chile,-33.101073,-70.789544,"gem_gspt, osm"
+17745,PMGD PFV Doña Rubena,Solar PV,2.97,"MW, basis not stated",,,,Enel Green Power Chile S.A.,-33.028467,-70.881723,osm
+17746,Ovejeria solar project,Solar PV,9.0,MWac,operating,2018.0,,Colbún,-33.094937,-70.768889,"gem_gspt, osm"
+17748,San Francisco solar project,Solar PV,3.0,MWac,operating,2017.0,,San Francisco Solar SpA,-33.040568,-70.703806,"gem_gspt, osm"
+17749,Colina solar project,Solar PV,9.0,MWac,operating,2023.0,,Chacabuco Solar SpA,-33.032669,-70.713284,"gem_gspt, osm"
+17751,Los Tauretes solar project,Solar PV,2.9,MWac,operating,2023.0,,CVE Proyecto Dieciocho SpA,-33.027657,-70.698691,"gem_gspt, osm"
+17752,Rucasol solar project,Solar PV,10.1,MWac,operating,2025.0,,Rucasol SpA,-32.959618,-70.810174,"gem_gspt, osm"
+17753,Tiltil solar project,Solar PV,2.5,MWac,operating,2016.0,,Hanwha Q Cells Tiltil Uno SPA,-32.95777,-70.820062,"gem_gspt, osm"
+17754,Parque Fovoltaico Solar Loma Los Colarados,Solar PV,1.07,"MW, basis not stated",,,,KDM,-32.951809,-70.799376,osm
+17755,PMGD PFV Chacabuco,Solar PV,9.0,"MW, basis not stated",,2020.0,,Inversiones Chacabuco SpA,-32.9535,-70.710102,osm
+17756,PFV Meseta de Los Andes,Solar PV,149.0,"MW, basis not stated",,2023.0,,Tercera Región Solar SpA,-32.906953,-70.537568,osm
+17757,Santuario solar project,Solar PV,3.0,MWac,operating,2017.0,,Solar E SpA,-32.891897,-70.68824,"gem_gspt, osm"
+17758,Casuto solar project,Solar PV,2.8,MWac,operating,2019.0,,Solar TI Diez SpA,-32.8516,-70.711767,"gem_gspt, osm"
+17759,Cruz solar project,Solar PV,3.0,MWac,operating,2019.0,,PMGD Cruz SpA,-32.793937,-70.865886,"gem_gspt, osm"
+17760,PMGD Parque Fotovoltaico Panquehue 2,Solar PV,6.0,"MW, basis not stated",,2017.0,,GR Lingue SpA,-32.777509,-70.812738,osm
+17761,Escorial Del Verano solar project,Solar PV,3.0,MWac,operating,2021.0,,Corcovado de Verano SpA,-32.740242,-70.778638,"gem_gspt, osm"
+17763,Anunuca Del Verano solar project,Solar PV,3.0,MWac,operating,2023.0,,Pacana del Verano SpA,-32.751087,-70.774453,"gem_gspt, osm"
+17764,Konda solar project,Solar PV,3.0,MWac,operating,2020.0,,Konda Solar SpA,-32.783224,-70.714878,"gem_gspt, osm"
+17765,Encon solar farm,Solar PV,9.6,"MW, basis not stated",operating,2018.0,CarbonFree Technology [100%],Loa Solar SpA,-32.729513,-70.747689,"gem_gspt, osm"
+17766,Hormiga solar project,Solar PV,2.5,MWac,operating,2016.0,,Hormiga Solar SpA,-32.715936,-70.720276,"gem_gspt, osm"
+17767,Calle Larga solar project,Solar PV,3.0,MWac,operating,2019.0,,PMGD Calle Larga SpA.,-32.883798,-70.61162,"gem_gspt, osm"
+17768,Las Tortolas Del Verano solar project,Solar PV,3.0,MWac,operating,2022.0,,Calbuco de Verano SpA,-32.881682,-70.526784,"gem_gspt, osm"
+17774,Liquidambar solar project,Solar PV,9.0,MWac,operating,2023.0,,CVE Proyecto Siete SpA,-32.824206,-70.537147,"gem_gspt, osm"
+17779,Catan solar project,Solar PV,3.0,MWac,operating,2018.0,,Planeta Investment SpA,-32.7286,-70.603838,"gem_gspt, osm"
+17781,El Ingenio solar farm,Solar PV,9.0,MWac,operating,2022.0,SunGrow New Energy Development Co Ltd,Parque Solar Altos Lao SpA,-32.492605,-71.147854,"gem_gspt, osm"
+17782,Condor La Ligua solar project,Solar PV,2.6,MWac,operating,2024.0,,,-32.484166,-71.253049,"gem_gspt, osm"
+17783,Pullalli solar project,Solar PV,3.0,MWac,operating,2020.0,,Fotovoltaica La Ligua SpA,-32.454187,-71.276741,"gem_gspt, osm"
+17784,Jaururo solar project,Solar PV,2.7,MWac,operating,2019.0,,Fotovoltaica Jaururo SpA,-32.453837,-71.271277,"gem_gspt, osm"
+17785,La Ligua solar project,Solar PV,3.0,MWac,operating,2019.0,,Illalolén S.A.,-32.429519,-71.231495,"gem_gspt, osm"
+17786,Cabilsol solar project,Solar PV,3.0,MWac,operating,2017.0,,GR Guayacan SpA,-32.467395,-71.103101,"gem_gspt, osm"
+17787,Los Jotes solar project,Solar PV,3.0,MWac,operating,2023.0,,PFV Los Jotes SpA,-32.460664,-71.095684,"gem_gspt, osm"
+17789,Ariztia solar project,Solar PV,3.0,MWac,operating,2019.0,,Fotovoltaica Ariztía SpA,-32.318714,-71.273041,"gem_gspt, osm"
+17790,Santa Julia solar project,Solar PV,3.0,MWac,operating,2016.0,,SPV P4,-32.302136,-71.103632,"gem_gspt, osm"
+17791,El Quemado solar project,Solar PV,3.0,MWac,operating,2018.0,,Reden Cabildo Solar SpA,-32.436409,-71.017922,"gem_gspt, osm"
+17793,Santa Laura solar project,Solar PV,3.0,MWac,operating,2018.0,,Parque Solar Santa Laura SpA,-32.399798,-71.032135,"gem_gspt, osm"
+17794,Alicahue solar project,Solar PV,3.0,MWac,operating,2019.0,,Parque Fotovoltaico Alicahue Solar SpA,-32.417157,-70.898909,"gem_gspt, osm"
+17795,Tijeral solar project,Solar PV,3.0,MWac,operating,2023.0,,,-32.331283,-71.079806,"gem_gspt, osm"
+17796,Montt solar project,Solar PV,3.0,MWac,operating,2019.0,,Canencia Energia,-32.324287,-71.06904,"gem_gspt, osm"
+17797,Slk Cb Nueve solar project,Solar PV,3.0,MWac,operating,2022.0,,SLK CB Nueve SpA,-32.662023,-70.68722,"gem_gspt, osm"
+17798,Rinconada Norte (slk 808) solar project,Solar PV,3.0,MWac,operating,2021.0,,FV Rinconada SpA,-32.658192,-70.689672,"gem_gspt, osm"
+17799,PMGD PFV Jahuel,Solar PV,5.6,"MW, basis not stated",,2020.0,,Chester Solar I SpA,-32.682601,-70.61983,osm
+17800,Maimalican solar project,Solar PV,9.0,MWac,operating,2023.0,,PS Maimalican SpA,-32.142797,-71.351871,"gem_gspt, osm"
+17802,Florencia solar project,Solar PV,9.5,MWac,operating,2022.0,,Generadora Sol Soliv SpA,-31.880113,-71.438113,"gem_gspt, osm"
+17804,Norte Chico solar project,Solar PV,2.0,MWac,operating,2019.0,,Acotango de Verano,-32.099019,-71.165257,"gem_gspt, osm"
+17806,PMGD PV Esfena,Solar PV,6.0,"MW, basis not stated",,2021.0,,CVE,-32.236486,-70.810291,osm
+17807,Canelillo solar project,Solar PV,2.8,MWac,operating,2020.0,,Agrosolar V SpA,-31.702575,-71.267764,"gem_gspt, osm"
+17808,Cuz Cuz solar project,Solar PV,3.0,MWac,operating,2017.0,,Parque Solar Cuz Cuz SpA,-31.663233,-71.215333,"gem_gspt, osm"
+17809,Bellavista solar project,Solar PV,3.0,MWac,operating,2016.0,,Parque Solar Bellavista SpA,-31.665528,-71.221781,"gem_gspt, osm"
+17810,Canesa solar project,Solar PV,3.0,MWac,operating,2019.0,,Ángela Solar SpA,-31.7204,-71.129155,"gem_gspt, osm"
+17811,Chalinga solar project,Solar PV,3.0,MWac,operating,2019.0,,Joaquín Solar SpA,-31.761006,-70.972701,"gem_gspt, osm"
+17812,Chuchini solar project,Solar PV,2.9,MWac,operating,2016.0,,SPV P4 SpA,-31.74685,-71.077808,"gem_gspt, osm"
+17813,Siete Colores solar project,Solar PV,9.0,MWac,operating,2023.0,,Siete Colores SpA,-31.627386,-71.181514,"gem_gspt, osm"
+17814,Cocinillas solar project,Solar PV,2.8,MWac,operating,2020.0,,AgroSolar IV SpA,-31.630605,-71.133292,"gem_gspt, osm"
+17815,Illapel 5x solar project,Solar PV,3.0,MWac,operating,2019.0,,Parsosy Illapel 5 S.A.,-31.612867,-71.142838,"gem_gspt, osm"
+17817,Los Nogales solar project,Solar PV,2.2,MWac,operating,2023.0,,GPG Generación Distribuida SpA,-30.741424,-71.343869,"gem_gspt, osm"
+17818,Santa Clara solar project,Solar PV,2.8,MWac,operating,2019.0,,Impulso Solar las Lloysas SpA,-30.608727,-71.416132,"gem_gspt, osm"
+17819,Pretty Field solar project,Solar PV,2.8,MWac,operating,2021.0,,Campo Lindo SpA,-30.696515,-71.307209,"gem_gspt, osm"
+17820,Amparo Del Sol solar project,Solar PV,3.0,MWac,operating,2018.0,,Parque Solar Amparo del Sol SpA,-30.612363,-71.328763,"gem_gspt, osm"
+17824,Emilia solar project,Solar PV,3.8,MWac,operating,2024.0,,Fontus Prime Solar SpA,-31.141758,-71.086059,"gem_gspt, osm"
+17825,PMGD PFV Don Enrique,Solar PV,9.0,"MW, basis not stated",,2022.0,,Don Enrique SpA,-30.809004,-71.288509,osm
+17826,Huaquelon solar project,Solar PV,9.2,MWac,operating,2022.0,,Nueva Gales SpA,-30.82809,-71.240634,"gem_gspt, osm"
+17827,El Divisadero solar project,Solar PV,3.0,MWac,operating,2016.0,,Divisadero S.A.,-30.845782,-71.128305,"gem_gspt, osm"
+17829,Las Mollacas solar project,Solar PV,2.9,MWac,operating,2016.0,,Las Mollacas SpA,-30.676219,-71.225411,"gem_gspt, osm"
+17830,La Chimba Bis solar project,Solar PV,2.8,MWac,operating,2020.0,,La Chimba Bis SpA,-30.652754,-71.234919,"gem_gspt, osm"
+17831,Pastran solar project,Solar PV,9.0,MWac,operating,2022.0,,Pastrán SPA,-30.638528,-71.143238,"gem_gspt, osm"
+17832,Santa Lucia solar project,Solar PV,6.9,MWac,operating,2023.0,,Santa Luisa Energy SpA,-30.633552,-71.145423,"gem_gspt, osm"
+17853,PMGD PFV Granate,Solar PV,9.0,"MW, basis not stated",,2022.0,,Granate SpA,-30.589398,-71.262604,osm
+17854,Talhuen solar project,Solar PV,3.0,MWac,operating,2018.0,,Reden Talhuen Solar SpA,-30.560472,-71.252322,"gem_gspt, osm"
+17855,PMGD Parque Fotovoltaico Ovalle Norte,Solar PV,9.0,"MW, basis not stated",,2021.0,,Parque Solar Ovalle Norte SpA,-30.569364,-71.239335,osm
+17858,Orquidea solar project,Solar PV,3.0,MWac,operating,2023.0,,CVE Proyecto Quince SpA,-30.546593,-71.215399,"gem_gspt, osm"
+17859,Parque Fotovoltaico Sunhunter,Solar PV,9.0,"MW, basis not stated",,2022.0,,SunHunter SpA,-30.542062,-71.218292,osm
+17860,Samo Bajo solar project,Solar PV,2.8,MWac,operating,2023.0,,Samo Bajo SpA,-30.553109,-71.148019,"gem_gspt, osm"
+17861,Parque Solar Recoleta,Solar PV,9.0,"MW, basis not stated",,2022.0,,Diego Almagro Solar 3 S.A,-30.512778,-71.133269,osm
+17862,Parque Solar Recoleta,Solar PV,9.0,"MW, basis not stated",,2022.0,,Diego Almagro Solar 3 S.A,-30.509494,-71.130069,osm
+17863,La Chapeana solar project,Solar PV,2.9,MWac,operating,2016.0,,La Chapeana SpA,-30.516425,-71.11221,"gem_gspt, osm"
+17864,Lagunilla solar project,Solar PV,3.0,MWac,operating,2016.0,,GR Pacific Pan de Azúcar SpA,-30.507105,-71.111706,"gem_gspt, osm"
+17865,Planta Solar Fotovoltaica Doña Antonia,Solar PV,85.6,"MW, basis not stated",,,,Metka,-30.472035,-71.17855,osm
+17866,Planta Solar Fotovoltaica Doña Antonia,Solar PV,85.6,"MW, basis not stated",,,,Metka,-30.476012,-71.176961,osm
+17868,Soy solar project,Solar PV,3.2,MWac,operating,2023.0,,GPG Generación Distribuida SpA,-30.219118,-71.287409,"gem_gspt, osm"
+17871,Lucas solar project,Solar PV,9.1,MWac,operating,2024.0,,Don Arturo SpA.,-30.147893,-71.225708,"gem_gspt, osm"
+17872,Chercan solar project,Solar PV,9.1,MWac,operating,2023.0,,Enlasa Generación Chile S.A.,-30.139213,-71.233642,"gem_gspt, osm"
+17873,Axel solar project,Solar PV,2.7,MWac,operating,2024.0,,Quebrada del Sol SpA,-30.148005,-71.218306,"gem_gspt, osm"
+17875,Olivia solar project,Solar PV,3.2,MWac,operating,2023.0,,GPG Generación Distribuida SPA,-30.052795,-70.712733,"gem_gspt, osm"
+17876,Sofia (Chile) solar project,Solar PV,2.6,MWac,operating,2024.0,,GPG Generación Distribuida SpA,-30.054074,-70.716605,"gem_gspt, osm"
+17878,Sol Del Norte solar project II,Solar PV,3.0,MWac,operating,2015.0,,Parque Solar Sol del Norte SPA.,-30.04044,-70.683799,"gem_gspt, osm"
+17879,Olivier solar project,Solar PV,2.6,MWac,operating,2023.0,,GPG Generación Distribuida SPA,-30.035155,-70.688624,"gem_gspt, osm"
+17880,PMGD PFV Santa Francisca,Solar PV,6.0,"MW, basis not stated",,2023.0,,CVE Proyecto Diecisiete SpA,-30.017791,-70.613792,osm
+17906,PMGD PFV Piquero,Solar PV,9.0,"MW, basis not stated",,2018.0,,Piquero SpA,-33.297292,-71.446668,osm
+17907,Nazarino Del Verano solar project,Solar PV,3.0,MWac,operating,2021.0,,Socompa de Verano SpA,-33.714236,-71.06161,"gem_gspt, osm"
+17908,Fv Chicauma Del Verano solar project,Solar PV,9.0,MWac,operating,2024.0,,Puntiagudo Energy SpA,-33.266866,-70.922844,"gem_gspt, osm"
+17910,Don Humberto Solar Park,Solar PV,79.0,"MW, basis not stated",operating,2024.0,Enel Chile SA [100%],EBCO,-33.11586,-70.817823,"gem_gspt, osm"
+17911,Solarpark Villa Alemana solar project,Solar PV,3.0,MWac,operating,2021.0,,Anumar Energía del Sol 1 SpA,-33.047586,-71.294794,"gem_gspt, osm"
+17912,PMGD PFV RDCL San Alfonso Solar,Solar PV,7.5,"MW, basis not stated",,2022.0,,San Alfonso Solar SpA,-33.034779,-71.271947,osm
+17913,Yahutela solar project,Solar PV,6.0,MWac,operating,2023.0,,Catemu Solar SpA,-32.786859,-70.971981,"gem_gspt, osm"
+17915,PMGD PFV Guadalupe,Solar PV,5.6,"MW, basis not stated",,2021.0,,Guadalupe Solar SpA,-32.850119,-70.53123,osm
+17916,Filomena solar project,Solar PV,3.0,MWac,operating,2020.0,,Cedars Solar SpA,-32.708142,-70.615104,"gem_gspt, osm"
+17918,PMGD PFV Las Majadas,Solar PV,9.0,"MW, basis not stated",,2021.0,,Don Pedro SpA,-30.670199,-70.937712,osm
+17920,Quebrada De Talca solar project,Solar PV,1.0,MWac,operating,2024.0,,Quebrada de Talca Solar SpA,-30.027125,-71.031594,"gem_gspt, osm"
+18641,El Rayador solar project,Solar PV,9.0,MWac,operating,2023.0,,PFV El Rayador SpA,-29.856377,-71.226349,"gem_gspt, osm"
+18642,El Gaviotin solar project,Solar PV,9.0,MWac,operating,2023.0,,PFV El Gaviotin SpA,-29.843336,-71.232094,"gem_gspt, osm"
+18643,Las Taguas solar project,Solar PV,9.0,MWac,operating,2023.0,,PFV Las Taguas SpA,-29.834755,-71.235699,"gem_gspt, osm"
+18644,Las Rojas solar project,Solar PV,3.0,MWac,operating,2019.0,,Marquesa Solar SpA,-29.84308,-71.108318,"gem_gspt, osm"
+18645,PMGD PFV Gabriela,Solar PV,9.0,"MW, basis not stated",,2022.0,,Bronte SpA,-29.982171,-70.694891,osm
+18646,PMGD PFV Punta Baja Solar,Solar PV,2.0,"MW, basis not stated",,2019.0,,Parque Solar,-29.358021,-71.047316,osm
+18647,Huella solar farm,Solar PV,87.0,MWdc,operating,2021.0,Clean Capital Energy (CCE) [100%],Clean Capital Energy (CCE),-29.144237,-70.897398,"gem_gspt, osm"
+18648,Pmg North West solar project,Solar PV,9.1,MWac,operating,2024.0,,Generadora North West SpA,-29.123932,-70.917416,"gem_gspt, osm"
+18651,La Silla solar project,Solar PV,1.5,MWac,operating,2016.0,Parque Eólico Renaico,Enel Green Power Chile S.A.,-29.211579,-70.743846,"gem_gspt, osm"
+18652,PMGD PFV Astillas,Solar PV,9.0,"MW, basis not stated",,2022.0,,GR Carza SpA,-28.559223,-70.888671,osm
+18653,Parque Fotovoltaico Tamarama,Solar PV,9.0,"MW, basis not stated",,2023.0,,Tamarama SpA,-28.603997,-70.790907,osm
+18654,Maranon solar project,Solar PV,9.0,MWac,operating,2023.0,,PSF Santa Isabel SpA,-28.583237,-70.711988,"gem_gspt, osm"
+18655,Tamarico solar farm,Solar PV,167.0,"MW, basis not stated",operating,2024.0,Metlen Energy & Metals SA [100%],Tamarico Solar Dos SpA,-28.435376,-70.775779,"gem_gspt, osm"
+18656,Castilla solar project,Solar PV,2.8,MWac,operating,2022.0,,Santa Ester Solar SpA,-27.897522,-70.545052,"gem_gspt, osm"
+18658,Rio Escondido Solar Park,Solar PV,145.0,MWac,operating,2021.0,Mainstream Renewable Power [100%],Mainstream Renewable Power,-27.87896,-70.195917,"gem_gspt, osm"
+18659,Cachiyuyo Solar II solar project,Solar PV,9.0,MWac,operating,2019.0,,Nuovosol SpA,-27.838013,-70.214742,"gem_gspt, osm"
+18661,Malaquita Solar II solar project,Solar PV,9.0,MWac,operating,2019.0,,Apolo del Norte SpA,-27.839584,-70.18179,"gem_gspt, osm"
+18667,Tierra solar project,Solar PV,4.0,MWac,operating,2022.0,,GR Alerce Andino SpA,-27.529419,-70.265964,"gem_gspt, osm"
+18668,Parque Solar Planta San José,Solar PV,3.0,"MW, basis not stated",,2022.0,,Sociedad Punta del Cobre S.A.,-27.481408,-70.287182,osm
+18670,Parque La Travesia solar project,Solar PV,1.4,MWac,operating,2022.0,,Parque Solar Tabolango SpA,-27.445533,-70.36021,"gem_gspt, osm"
+18671,Valle Solar Oeste solar farm,Solar PV,11.5,"MW, basis not stated",operating,2019.0,CarbonFree Technology [100%],Solar Brothers,-27.353468,-70.39797,"gem_gspt, osm"
+18672,Valle Solar Este solar farm,Solar PV,11.5,"MW, basis not stated",operating,2019.0,CarbonFree Technology [100%],Sinergia Solar SpA,-27.353912,-70.389167,"gem_gspt, osm"
+18674,Chamonate solar project,Solar PV,9.0,MWac,operating,2025.0,,Toledo Solar SpA,-27.284187,-70.404226,"gem_gspt, osm"
+18678,Ce Caldera solar project,Solar PV,8.3,MWac,operating,2024.0,,Caldera Solar SpA,-27.090553,-70.736686,"gem_gspt, osm"
+18682,PMGD PFV Covadonga,Solar PV,9.0,"MW, basis not stated",,2020.0,,Chungungo Solar SpA,-26.433547,-70.307608,osm
+18683,Parque Fotovoltaico Guanchoi,Solar PV,184.8,"MW, basis not stated",,2023.0,,Enel,-26.699023,-69.939157,osm
+18684,Parque Fotovoltaico Guanchoi,Solar PV,184.0,"MW, basis not stated",,2023.0,,Enel,-26.653616,-69.959743,osm
+18685,Diego De Almagro Sur Solar Project,Solar PV,230.0,"MW, basis not stated",operating,2022.0,ENGIE SA [100%],Colbun,-26.585759,-69.97201,"gem_gspt, osm"
+18688,Almeyda Solar Plant,Solar PV,62.0,MWdc,operating,2019.0,Acciona SA [100%],Acciona Energía Chile,-26.19116,-70.097765,"gem_gspt, osm"
+18691,Malgarida PV Solar Project,Solar PV,238.0,MWdc,operating,2021.0,Acciona SA [100%],Acciona Energía Chile,-26.27833,-69.955292,"gem_gspt, osm"
+18692,Pilar Los Amarillos solar project,Solar PV,3.0,MWac,operating,2021.0,,RTS Energía S.A.,-26.316251,-69.748262,"gem_gspt, osm"
+18704,Proyecto Fotovoltaico Sol de Lila,Solar PV,163.0,"MW, basis not stated",,2021.0,,Enel Green Power,-24.033277,-68.574979,osm
+18705,Los Andes solar project,Solar PV,9.0,MWac,operating,2022.0,,Fotovoltaica de Los Andes SpA,-24.023428,-68.597865,"gem_gspt, osm"
+18706,Del Desierto solar project,Solar PV,9.0,MWac,operating,2022.0,,Fotovoltaica del Desierto SpA,-24.018267,-68.598165,"gem_gspt, osm"
+18707,Huerta solar project,Solar PV,8.0,MWac,operating,2020.0,,Fotovoltaica Sol del Norte SpA,-24.017816,-68.594557,"gem_gspt, osm"
+18722,PMGD PFV Ckilir,Solar PV,9.0,"MW, basis not stated",,2022.0,,CE Uribe de Antofagasta Solar SpA,-23.607888,-70.275142,osm
+18723,PMGD PFV Lockma,Solar PV,9.0,"MW, basis not stated",,2023.0,,CE Centinela Solar SpA,-23.601296,-70.25849,osm
+18726,PFV Pampa Tigre,Solar PV,102.0,"MW, basis not stated",,2022.0,,AR Pampa SpA,-23.853986,-69.801797,osm
+18727,Capricornio PV Solar Park,Solar PV,97.0,MWdc,operating,2022.0,ENGIE SA [100%],ENGIE,-23.418553,-70.178927,"gem_gspt, osm"
+18729,Tallado solar project,Solar PV,9.0,MWac,operating,2023.0,,Angamos Solar SpA,-23.141733,-70.424864,"gem_gspt, osm"
+18730,PMGD PFV Mitchi,Solar PV,9.0,"MW, basis not stated",,2022.0,,Gr Ruil SpA,-23.44028,-70.005558,osm
+18731,Complejo Solar Cerro Dominador,Solar PV,210.0,"MW, basis not stated",,,,Atacama Generación Chile,-22.776554,-69.479191,osm
+18732,CEME 1 solar farm,Solar PV,480.0,MWdc,operating,2024.0,EDF Energies Nouvelles [100%],Generadora Metropolitana,-22.364097,-69.593449,"gem_gspt, osm"
+18733,Valle del Sol solar farm,Solar PV,160.0,MWdc,operating,2023.0,Enel Chile SA [100%],Enel Chile,-22.333635,-69.578562,"gem_gspt, osm"
+18736,Tocopilla solar farm,Solar PV,227.0,"MW, basis not stated",operating,2024.0,Metlen Energy & Metals SA,Siemens Energy SpA,-22.259087,-69.535452,"gem_gspt, osm"
+18737,PFV Coya,Solar PV,181.0,"MW, basis not stated",,2023.0,,Engie Energía Chile S.A.,-22.26112,-69.4761,osm
+18739,San Juan I solar project,Solar PV,9.0,MWac,operating,2020.0,,Victoria Solar SPA,-22.479056,-68.975267,"gem_gspt, osm"
+18740,San Juan II solar project,Solar PV,9.0,MWac,operating,2021.0,,Paine Energy SpA,-22.480862,-68.972438,"gem_gspt, osm"
+18741,PMGD PFV Chañar del Verano,Solar PV,3.0,"MW, basis not stated",,2024.0,,Isluga de Verano SpA,-22.482746,-68.980226,osm
+18742,Calama 1,Solar PV,1.0,"MW, basis not stated",,2015.0,,Tratacal S.A.,-22.456866,-68.959651,osm
+18743,PMGD PFV Quetena,Solar PV,9.0,"MW, basis not stated",,2021.0,,Parque Solar Quetena S.A.,-22.455545,-68.961604,osm
+18745,Puerto Seco solar project,Solar PV,9.0,MWac,operating,2017.0,Puerto Seco Solar,Calama Solar 2 SpA,-22.451214,-68.869353,"gem_gspt, osm"
+18748,Planta Fotovoltaica CESPA,Solar PV,2.0,"MW, basis not stated",,,,Cespa,-22.976258,-68.161665,osm
+18752,Tamaya solar farm,Solar PV,120.0,MWdc,operating,2022.0,ENGIE SA [100%],ENGIE,-22.172832,-70.090556,"gem_gspt, osm"
+18753,Sol Del Desierto Solar Plant,Solar PV,244.0,MWdc,operating,2022.0,Actis LLP [100%],Atlas Renewable Energy,-22.177628,-69.566371,"gem_gspt, osm"
+18754,Elena PV solar farm,Solar PV,67.5,MWac,operating,2023.0,Repsol Ibereólica Renovables Chile SpA [100%],Solar Elena,-22.162146,-69.490621,"gem_gspt, osm"
+18755,Santa Isabel solar farm (Chile),Solar PV,150.0,MWac,operating,2021.0,SunPower Co [50%]; Total Eren SA [50%],Total Eren,-22.052954,-69.597758,"gem_gspt, osm"
+18759,PMGD Parque Fotovoltaico Bellavista 1,Solar PV,9.0,"MW, basis not stated",,2019.0,,Tamarugal Solar 1 SpA,-20.797833,-69.692405,osm
+18760,S4 Solar Power Plant,Solar PV,98.0,MWdc,operating,2019.0,Sojitz Corp [100%],Sojitz,-21.134524,-69.465587,"gem_gspt, osm"
+18761,Parque Fotovoltaico Granja Solar,Solar PV,105.0,"MW, basis not stated",,2020.0,,María Elena Solar S.A.,-20.808946,-69.484513,osm
+18767,Parque Fotovoltaico Andrómeda,Solar PV,9.0,"MW, basis not stated",,,,Andrómeda Solar SpA.,-20.168376,-70.053673,osm
+18769,Tamarugo solar project,Solar PV,3.0,MWac,operating,2021.0,,Baobab Energías Renovables SpA,-20.368005,-69.643217,"gem_gspt, osm"
+18775,Los Puquios solar project,Solar PV,3.0,MWac,operating,2015.0,,Parque Solar Los Puquios SpA,-20.437209,-69.545568,"gem_gspt, osm"
+18777,Atacama Solar Project,Solar PV,171.0,MWdc,operating,2021.0,AES Pacíﬁco Chile SpA [100%],Atacama Solar S.A.,-20.507554,-69.457451,"gem_gspt, osm"
+18779,Parque Fotovoltaico Celda Solar,Solar PV,228.0,"MW, basis not stated",,2026.0,,Colbún,-18.882163,-70.161332,osm
+18781,Parque Solar Fotovoltaico San Marcos,Solar PV,9.0,"MW, basis not stated",,,,Solarpack Chile Ltda,-18.479007,-70.255431,osm
+18782,Willka PV Solar Park,Solar PV,109.0,MWdc,operating,2023.0,Metlen Energy & Metals SA,Metlen Energy & Metals,-18.498251,-70.098237,"gem_gspt, osm"
+18783,El Aguila solar project,Solar PV,2.0,MWac,operating,2018.0,,Engie,-18.445193,-69.886353,"gem_gspt, osm"
+18785,Arica solar project,Solar PV,4.0,MWac,operating,2023.0,,Chapiquiña Solar SpA,-18.351009,-70.25356,"gem_gspt, osm"
+18786,Lluta solar project,Solar PV,2.7,MWac,operating,2024.0,,El Peral SpA,-18.409415,-70.245469,"gem_gspt, osm"
+18848,PMGD PFV Llanos de Potroso,Solar PV,9.0,"MW, basis not stated",,2020.0,,Llanos de Potroso SpA,-29.754682,-70.861076,osm
+18850,Valle Escondido Solar PV Farm,Solar PV,105.0,"MW, basis not stated",operating,2021.0,Mainstream Renewable Power [100%],Mainstream Renewable Power,-27.810192,-70.274829,"gem_gspt, osm"
+18852,Campos Del Sol Photovoltaic Solar Plant,Solar PV,393.0,MWac,operating,2023.0,Enel Chile SA [100%],Enel Chile,-27.068432,-69.909642,"gem_gspt, osm"
+18855,PFV Domeyko,Solar PV,202.0,"MW, basis not stated",,2022.0,,Arcadia Generación Solar SpA,-24.060587,-69.577477,osm
+18858,La Cruz solar farm,Solar PV,58.0,MWdc,operating,2021.0,,X-Elio,-22.257241,-69.611601,"gem_gspt, osm"
+132625,Abanico hydroelectric plant (Chile),Hydro,136.0,"MW, basis not stated",operating,1948.0,Enel Generación Chile SA [100%],Enel Generación Chile,-37.3646,-71.4894,"gem_hydro, gppd"
+132626,AGUAS BLANCAS,Oil,2.0,"MW, basis not stated",,,INGENOVA,,-24.1355,-69.8649,gppd
+132627,Alfalfal hydroelectric plant,Hydro,187.0,"MW, basis not stated",operating,1991.0,AES Chile [100%],AES Chile,-33.5012,-70.1927,"gem_hydro, gppd"
+132628,ALLIPEN,Hydro,3.0,"MW, basis not stated",,,HIDROELECTRICA ALLIPEN S.A.,,-38.9987,-72.223,gppd
+132629,ALTO BAGUALES,Wind,1.98,"MW, basis not stated",,,EMPRESA ELECTRICA DE AYSEN S.A.,,-45.526,-72.1046,gppd
+132630,ANGOL (LOS SAUCES),Oil,1.5,"MW, basis not stated",,,SAGESA,,-37.9658,-72.8269,gppd
+132631,Angostura hydroelectric plant (Chile),Hydro,328.0,"MW, basis not stated",operating,2014.0,Colbún SA [100%],Colbún,-37.7103,-71.8169,"gem_hydro, gppd"
+132632,Antilhue power station,Oil,102.0,"MW, basis not stated",operating,2005.0,EnfraGen Chile SpA [100%],,-39.800668,-73.185199,"gem_gogpt, gppd"
+132633,Antuco hydroelectric plant,Hydro,320.0,"MW, basis not stated",operating,1981.0,Enel Generación Chile SA [100%],Enel Generación Chile,-37.3103,-71.6264,"gem_hydro, gppd"
+132634,Atacama power station,Gas,716.0,"MW, basis not stated",operating,1999.0,Enel Generación Chile SA [100%],Gasatacama Chile,-23.0898,-70.4168,"gem_gogpt, gppd"
+132635,AUXILIAR DEL MAIPO (CAEMSA),Hydro,5.0,"MW, basis not stated",,,CARBOMET ENERGIA S.A.,,-33.6427,-70.6331,gppd
+132637,BIO CRUZ,Gas,2.8,"MW, basis not stated",,,BIO CRUZ GENERACION,,-32.8489,-71.2267,gppd
+132638,BIOMAR,Oil,2.4,"MW, basis not stated",,,SAGESA,,-41.782,-73.4319,gppd
+132639,Blanco hydroelectric plant,Hydro,53.0,"MW, basis not stated",operating,1993.0,Colbun SA,,-32.917,-70.3289,"gem_hydro, gppd"
+132640,BOCAMINA (I-II),Coal,478.0,"MW, basis not stated",retired,,ENDESA,,-37.0215,-73.1673,gppd
+132641,BOQUIAMARGO,Hydro,1.0,"MW, basis not stated",,,ELECTRICA SAN MIGUEL,,-37.8676,-71.6138,gppd
+132642,CALLAO,Hydro,3.0,"MW, basis not stated",,,HIDROCALLAO S.A.,,-40.8878,-72.3382,gppd
+132643,CALLE CALLE,Oil,13.0,"MW, basis not stated",,,SAGESA,,-39.7999,-73.1891,gppd
+132645,Candelaria power station,Gas,254.0,"MW, basis not stated",operating,2005.0,Colbun SA [100%],,-34.0339,-70.6138,"gem_gogpt, gppd"
+132646,Canela wind farm,Wind,78.0,"MW, basis not stated",operating,2007.0,Enel Green Power SpA [100%],Enel Chile,-31.2866,-71.6153,"gem_wind, gppd"
+132648,CANETE,Oil,4.0,"MW, basis not stated",,,SAGESA,,-37.7308,-73.3828,gppd
+132649,Canutillar hydroelectric plant,Hydro,172.0,"MW, basis not stated",operating,1990.0,Colbún SA [100%],Colbún,-41.5281,-72.3417,"gem_hydro, gppd"
+132650,CAPULLO,Hydro,12.0,"MW, basis not stated",,,EMPRESA ELECTRICA CAPULLO S.A.,,-40.8192,-72.3999,gppd
+132651,Cardones power station,Oil,154.2,"MW, basis not stated",operating,2009.0,Nautilus Inkia Holdings LLC [100%],,-27.487975,-70.3854,"gem_gogpt, gppd"
+132652,CARENA,Hydro,10.0,"MW, basis not stated",,,EMPRESA ELECTRICA INDUSTRIAL S.A.,,-33.5286,-70.9528,gppd
+132653,CASABLANCA,Oil,2.5,"MW, basis not stated",,,TECNORED,,-33.3263,-71.3923,gppd
+132654,CBB-CENTRO,Oil,13.532,"MW, basis not stated",,,EQUIPOS GENERACION S.A.,,-34.8666,-71.1432,gppd
+132655,CENIZAS,Oil,13.9,"MW, basis not stated",,,ELECTRICA CENIZAS S.A.,,-27.4809,-70.3897,gppd
+132656,CHACABUQUITO,Hydro,26.0,"MW, basis not stated",,,COLBUN S.A.,,-32.8535,-70.5061,gppd
+132657,Chacayes hydroelectric plant,Hydro,112.0,"MW, basis not stated",operating,2011.0,Pacific Hydro [100%],Pacific Hydro,-34.2756,-70.4523,"gem_hydro, gppd"
+132658,CHAPIQUINA,Hydro,10.0,"MW, basis not stated",,,E-CL S.A.,,-18.3695,-69.5469,gppd
+132659,CHIBURGO,Hydro,19.0,"MW, basis not stated",,,COLBUN S.A.,,-35.6615,-71.3551,gppd
+132660,CHILOE,Oil,9.0,"MW, basis not stated",,,ELEKTRAGEN,,-43.0914,-73.6155,gppd
+132661,CHUFKEN (TRAIGUEN),Oil,1.6,"MW, basis not stated",,,SAGESA,,-38.2624,-72.6165,gppd
+132662,CHUYACA,Oil,11.3,"MW, basis not stated",,,SAGESA,,-40.5786,-73.0884,gppd
+132663,Cipreses hydroelectric plant,Hydro,106.0,"MW, basis not stated",operating,1955.0,Enel Generación Chile SA [100%],Enel Generación Chile,-35.7872,-70.8084,"gem_hydro, gppd"
+132664,CMPC Pacífico power station,"Other (biomass, waste, geothermal, ...)",33.0,"MW, basis not stated",operating,,CMPC CELULOSA S.A.,,-37.7896496,-72.4849314,"gem_bioenergy, gppd"
+132666,CMPC Laja power station,"Other (biomass, waste, geothermal, ...)",108.0,"MW, basis not stated",operating,2013.0,Bioenergías Forestales SpA [100%],Bioenergías Forestales,-37.2889,-72.7122,"gem_bioenergy, gppd"
+132667,Colbún hydroelectric plant,Hydro,474.0,"MW, basis not stated",operating,1985.0,Colbún SA [100%],Colbún,-35.6853,-71.3699,"gem_hydro, gppd"
+132668,COLIHUES,Oil,21.2,"MW, basis not stated",,,MVC GENERACION,,-34.2425,-70.6744,gppd
+132669,COLLIL,Hydro,7.0,"MW, basis not stated",,,ENERGIA COLLIL S.A.,,-42.5976,-73.958,gppd
+132670,Colmito power station,Oil,58.0,"MW, basis not stated",operating,2008.0,Nautilus Inkia Holdings LLC [100%],,-32.929976,-71.473549,"gem_gogpt, gppd"
+132671,CONCON,Oil,2.3,"MW, basis not stated",,,TECNORED,,-32.9331,-71.4742,gppd
+132672,CONSTITUCION,Oil,9.0,"MW, basis not stated",,,ELEKTRAGEN,,-35.3604,-72.4069,gppd
+132673,CORONEL,Gas,46.81,"MW, basis not stated",,,SAGESA,,-36.9676,-73.1686,gppd
+132675,CURACAUTIN,Oil,2.4,"MW, basis not stated",,,SAGESA,,-38.4528,-71.8194,gppd
+132676,CURAUMA,Oil,2.5,"MW, basis not stated",,,TECNORED,,-33.1291,-71.557,gppd
+132677,Curillinque hydroelectric plant,Hydro,90.0,"MW, basis not stated",operating,1993.0,Empresa Eléctrica Pehuenche SA [100%],Empresa Eléctrica Pehuenche,-35.8053,-70.9428,"gem_hydro, gppd"
+132678,Celco Constitución power station,"Other (biomass, waste, geothermal, ...)",8.0,"MW, basis not stated",operating,1996.0,Arauco Bioenergía SA [100%],Arauco Bioenergía,-35.3253,-72.4183,"gem_bioenergy, gppd"
+132679,Cholguán-Trupán power station,"Other (biomass, waste, geothermal, ...)",30.0,"MW, basis not stated",operating,2003.0,Arauco Bioenergía SA [100%],Arauco Bioenergía,-37.164,-72.0699,"gem_bioenergy, gppd"
+132680,Coelemu,"Other (biomass, waste, geothermal, ...)",7.1,"MW, basis not stated",,,ENERGIA LEON S.A.,,-36.5108,-72.7369,gppd
+132681,DEGAN,Oil,36.0,"MW, basis not stated",,,GENERACION DE ENERGIA NUEVA DEGAN S.A.,,-42.1482,-73.7155,gppd
+132682,DIEGO DE ALMAGRO (U1-U2),Oil,46.8,"MW, basis not stated",,,ENDESA,,-26.3984,-70.0387,gppd
+132683,DIESEL ARICA(GMAR_M1AR),Oil,14.2,"MW, basis not stated",,,E-CL,,-18.5287,-70.2989,gppd
+132684,DIESEL ENAEX (CUMMINS-DEUTZ),Oil,2.7,"MW, basis not stated",,,ENAEX,,-23.097,-70.4319,gppd
+132685,DIESEL IQUIQUE(MSIQ_TGIQ),Coal,43.0,"MW, basis not stated",,,E-CL,,-20.258,-70.1273,gppd
+132686,DIESEL TAMAYA (SUTA),Oil,99.0,"MW, basis not stated",retired,,E-CL,,-22.1591,-70.0894,gppd
+132687,DIESEL ZOFRI (ZOFRI 1-6_ZOFRI 1-5),Oil,6.06,"MW, basis not stated",,,ENORCHILE,,-20.2062,-70.1294,gppd
+132688,DON WALTERIO,Hydro,3.0,"MW, basis not stated",,,GENERADORA ELECTRICA RHOM LTDA.,,-40.5568,-72.5159,gppd
+132689,DONGO,Hydro,6.0,"MW, basis not stated",,,HIDROELECTRICA DONGO SPA,,-42.5678,-73.8945,gppd
+132690,EAGON,Oil,2.4,"MW, basis not stated",,,SAGESA,,-38.5377,-72.4608,gppd
+132691,El Arrayan wind farm,Wind,115.0,"MW, basis not stated",operating,2014.0,Antofagasta Minerals; Pattern Energy,Pattern Energy,-30.5888,-71.6995,"gem_wind, gppd"
+132692,EL CANELO,Hydro,6.0,"MW, basis not stated",,,HIDROCANELO,,-33.6031,-70.3597,gppd
+132693,EL DIUTO,Hydro,3.0,"MW, basis not stated",,,HIDROELECTRICA DIUTO,,-37.4229,-72.0818,gppd
+132694,EL LLANO,Hydro,2.0,"MW, basis not stated",,,ELECTRICA PUNTILLA S.A.,,-33.6212,-70.5351,gppd
+132695,EL MANZANO,Hydro,5.0,"MW, basis not stated",,,HIDROELECTRICA EL MANZANO S.A.,,-38.8392,-71.7633,gppd
+132696,El Peñón power station,Oil,81.0,"MW, basis not stated",operating,2009.0,Enlasa Generación Chile SA [100%],,-30.142199,-71.22993,"gem_gogpt, gppd"
+132697,EL SALVADOR,Oil,23.669,"MW, basis not stated",,,SWC,,-26.3923,-70.0396,gppd
+132698,El Toro hydroelectric plant,Hydro,450.0,"MW, basis not stated",operating,1973.0,Enel Generación Chile SA [100%],Enel Generación Chile,-37.2934,-71.4924,"gem_hydro, gppd"
+132699,EL TOTORAL,Oil,3.0,"MW, basis not stated",,,TECNORED,,-33.4274,-71.6369,gppd
+132700,EMELDA,Oil,68.7,"MW, basis not stated",,,EMELDA S.A.,,-26.3803,-70.0222,gppd
+132701,ENSENADA RIO BLANCO,Hydro,1.0,"MW, basis not stated",,,HIDROELECTRICA ENSENADA S.A.,,-41.2719,-72.5408,gppd
+132702,Cuel wind farm,Wind,33.0,"MW, basis not stated",operating,2014.0,Innergex Renewable Energy [100%],Innergex Renewable Energy,-37.5129,-72.4766,"gem_wind, gppd"
+132704,ESPERANZA 1 2 Y 3,Oil,22.2,"MW, basis not stated",,,ENORCHILE S.A.,,-34.2421,-70.6741,gppd
+132705,ESTANCILLA,Oil,3.0,"MW, basis not stated",,,GENERADORA ESTANCILLA SPA,,-33.6598,-70.7125,gppd
+132706,ESTANDARTES (ZOFRI_7-12_ZOFRI 13),Oil,6.4,"MW, basis not stated",,,ENORCHILE,,-20.2065,-70.1293,gppd
+132707,EYZAGUIRRE,Hydro,2.0,"MW, basis not stated",,,ASOC. DE CANAL. SOCIEDAD CANALISTAS DEL MAIPO,,-33.6079,-70.5106,gppd
+132708,Energía BíoBío,"Other (biomass, waste, geothermal, ...)",7.2,"MW, basis not stated",,,ENERGIA BIOBIO LTDA.,,-36.8348,-73.0961,gppd
+132709,Energía Pacífico Paper power station,"Other (biomass, waste, geothermal, ...)",14.0,"MW, basis not stated",operating,2010.0,Compania Papelera del Pacifico SA [100%],Compania Papelera del Pacifico,-33.980666,-70.713627,"gem_bioenergy, gppd"
+132710,Escuadrón power station,"Other (biomass, waste, geothermal, ...)",12.5,"MW, basis not stated",operating,,Eléctrica Nueva Energía SA [100%],Eléctrica Nueva Energía,-36.9351451,-73.1560621,"gem_bioenergy, gppd"
+132711,FLORIDA,Hydro,28.0,"MW, basis not stated",,,ASOC. DE CANAL. SOCIEDAD CANALISTAS DEL MAIPO,,-33.5476,-70.5454,gppd
+132712,Guacolda power station,Coal,760.0,"MW, basis not stated",operating,1995.0,Guacolda Energía SpA [100%],,-28.465013,-71.256541,"gem_coal, gppd"
+132713,GUAYACAN,Hydro,12.0,"MW, basis not stated",,,ENERGIA COYANCO S.A.,,-33.6027,-70.3597,gppd
+132714,HBS,"Other (biomass, waste, geothermal, ...)",2.2,"MW, basis not stated",,,HBS ENERGIA S.A.,,-37.2864,-72.351,gppd
+132715,HIDROBONITO MC1,Hydro,9.0,"MW, basis not stated",,,HIDROBONITO S.A.,,-40.9178,-72.4036,gppd
+132716,HIDROBONITO MC2,Hydro,3.0,"MW, basis not stated",,,HIDROBONITO S.A.,,-40.9178,-72.4036,gppd
+132717,HORCONES TG,Oil,24.3,"MW, basis not stated",,,ARAUCO BIOENERGIA,,-37.2118,-73.2167,gppd
+132718,HUASCO,Oil,57.7,"MW, basis not stated",,,EMPRESA NACIONAL DE ELECTRICIDAD S.A.,,-28.4707,-71.2526,gppd
+132719,INACAL,Oil,6.6,"MW, basis not stated",,,EQUIPOS DE GENERACION S.A.,,-23.7819,-70.3202,gppd
+132720,Isla hydroelectric plant,Hydro,70.0,"MW, basis not stated",operating,1963.0,Enel Generación Chile SA,,-35.8104,-70.8357,"gem_hydro, gppd"
+132722,JUNCALITO,Hydro,1.0,"MW, basis not stated",,,COLBUN S.A.,,-32.9011,-70.2697,gppd
+132723,LA ARENA,Hydro,7.0,"MW, basis not stated",,,EMPRESA ELECTRICA LA ARENA SPA,,-41.6813,-72.6455,gppd
+132724,La Confluencia hydroelectric plant,Hydro,163.0,"MW, basis not stated",operating,2010.0,Stratkraft [50%]; Pacific Hydro [50%],Stratkraft [50%]; Pacific Hydro [50%],-34.8335,-70.5537,"gem_hydro, gppd"
+132725,La Higuera hydroelectric plant,Hydro,155.0,"MW, basis not stated",operating,2010.0,Stratkraft [50%]; Pacific Hydro [50%],Stratkraft [50%]; Pacific Hydro [50%],-34.7515,-70.7143,"gem_hydro, gppd"
+132726,LA PALOMA,Hydro,5.0,"MW, basis not stated",,,HIDROPALOMA S.A.,,-30.7004,-71.0373,gppd
+132727,LAGUNA VERDE (U1  U2  TG),Oil,65.0,"MW, basis not stated",,,AES GENER S.A.,,-33.1032,-71.6772,gppd
+132728,Laja 1 hydroelectric plant,Hydro,34.0,"MW, basis not stated",operating,,ENGIE SA,,-37.2441,-72.5302,"gem_hydro, gppd"
+132729,LAS FLORES,Hydro,2.0,"MW, basis not stated",,,HIDROELECTRICA LAS FLORES S.A.,,-40.1363,-72.3961,gppd
+132731,LAS VERTIENTES,Hydro,2.0,"MW, basis not stated",,,ELECTRICA PUNTILLA S.A.,,-33.5927,-70.4696,gppd
+132732,Lebu-Toro wind farm,Wind,10.0,"MW, basis not stated",operating,2014.0,Cristalerias Toro SpA [100%],,-37.6793,-73.644,"gem_wind, gppd"
+132733,LEBU,Oil,2.4,"MW, basis not stated",,,SAGESA,,-37.6154,-73.6694,gppd
+132734,LICAN,Hydro,18.0,"MW, basis not stated",,,EMPRESA ELECTRICA LICAN S.A.,,-40.618,-72.4014,gppd
+132735,LIRCAY,Hydro,19.0,"MW, basis not stated",,,HIDROMAULE S.A.,,-35.5373,-71.2614,gppd
+132736,LLEUQUEREO,Hydro,2.0,"MW, basis not stated",,,HIDROELECTRICA LLEUQUEREO S.A.,,-37.5667,-71.5241,gppd
+132737,Loma Alta hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,,Enel Chile SA,,-35.7909,-70.9822,"gem_hydro, gppd"
+132738,LONQUIMAY,Oil,1.2,"MW, basis not stated",,,SAGESA,,-38.5528,-71.4293,gppd
+132739,LOS BAJOS,Hydro,6.0,"MW, basis not stated",,,CARBOMET ENERGIA S.A.,,-33.6352,-70.5947,gppd
+132740,LOS COLONOS,Hydro,1.0,"MW, basis not stated",,,EMPRESA ELECTRICA RIO PUMA SPA.,,-40.9849,-72.8861,gppd
+132743,LOS CURUROS,Wind,109.6,"MW, basis not stated",,,PARQUE EOLICO LOS CURUROS LTDA.,,-31.0299,-71.6571,gppd
+132744,Los Espinos power station,Oil,128.0,"MW, basis not stated",operating,2009.0,Potencia Chile SA [100%],Termolectrica Los Espinos,-31.883341,-71.450353,"gem_gogpt, gppd"
+132745,LOS HIERROS,Hydro,25.0,"MW, basis not stated",,,EMPRESA ELECTRICAS AGUAS DEL MELADO S.A.,,-35.8578,-71.0639,gppd
+132746,LOS HIERROS 2,Hydro,6.0,"MW, basis not stated",,,EMPRESA ELECTRICA PORTEZUELO SPA.,,-35.8398,-71.0789,gppd
+132747,LOS MOLLES,Hydro,18.0,"MW, basis not stated",,,ENDESA,,-30.7447,-70.5875,gppd
+132748,LOS MORROS,Hydro,3.0,"MW, basis not stated",,,CIA. EMPRESA LOS MORROS S.A.,,-33.6482,-70.6566,gppd
+132749,LOS PADRES,Hydro,2.0,"MW, basis not stated",,,LOS PADRES HIDRO S.A.,,-37.5283,-71.7059,gppd
+132750,Los Pinos power station,Oil,108.0,"MW, basis not stated",operating,2009.0,Colbun SA [100%],,-37.086073,-72.324186,"gem_gogpt, gppd"
+132751,Los Quilos hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,1943.0,Colbun SA,,-32.8665,-70.408,"gem_hydro, gppd"
+132752,LOS SAUCES II,Oil,1.5,"MW, basis not stated",,,SAGESA,,-37.9658,-72.8269,gppd
+132753,Los Vientos power station,Oil,132.0,"MW, basis not stated",operating,2007.0,Generadora Metropolitana SpA [100%],,-32.843488,-71.01233,"gem_gogpt, gppd"
+132754,LOUSIANA PACIFIC,Oil,2.9,"MW, basis not stated",,,SAGESA,,-39.561,-72.4743,gppd
+132755,LOUSIANA PACIFIC II,Oil,3.2,"MW, basis not stated",,,SAGESA,,-38.5418,-72.4699,gppd
+132756,Laja power station,"Other (biomass, waste, geothermal, ...)",11.5,"MW, basis not stated",operating,1995.0,AES Andes SA [100%],,-37.1694167,-72.4097797,"gem_bioenergy, gppd"
+132757,Lautaro Biomass power station,"Other (biomass, waste, geothermal, ...)",44.0,"MW, basis not stated",operating,2011.0,COMASA S.A.,,-38.5429875,-72.4683044,"gem_bioenergy, gppd"
+132759,Licanten,"Other (biomass, waste, geothermal, ...)",6.0,"MW, basis not stated",,,ARAUCO BIOENERGIA S.A.,,-34.9882,-72.0199,gppd
+132761,Loma Los Colorados power station,"Other (biomass, waste, geothermal, ...)",18.0,"MW, basis not stated",operating,2024.0,KDM Energia SA [100%],,-32.9533003,-70.8081238,"gem_bioenergy, gppd"
+132762,Machicura hydroelectric plant,Hydro,95.0,"MW, basis not stated",operating,1985.0,Colbún SA [100%],Colbún,-35.7323,-71.3976,"gem_hydro, gppd"
+132763,MAISAN,Hydro,1.0,"MW, basis not stated",,,HIDROELECTRICA MAISAN SPA.,,-38.974,-72.647,gppd
+132764,Maitenes hydroelectric plant,Hydro,31.0,"MW, basis not stated",operating,1923.0,AES Andes SA,,-33.5307,-70.2617,"gem_hydro, gppd"
+132765,MALLARAUCO,Hydro,3.0,"MW, basis not stated",,,HIDROELECTRICA MALLARAUCO S.A.,,-33.5874,-71.0044,gppd
+132766,Mampil hydroelectric plant,Hydro,55.0,"MW, basis not stated",operating,2001.0,Innergex,,-37.5404,-71.7098,"gem_hydro, gppd"
+132767,MANTOS BLANCOS,Oil,27.9,"MW, basis not stated",,,MINERA MANTOS BLANCOS,,-23.445,-70.0758,gppd
+132768,MARIPOSAS,Hydro,6.0,"MW, basis not stated",,,HIDROLIRCAY,,-35.5961,-71.2642,gppd
+132769,MAULE,Oil,6.0,"MW, basis not stated",,,ELEKTRAGEN,,-35.3602,-72.4066,gppd
+132770,MONTE PATRIA,Oil,9.0,"MW, basis not stated",,,ELEKTRAGEN,,-30.6968,-70.9491,gppd
+132771,Monte Redondo wind farm (Chile),Wind,48.0,"MW, basis not stated",operating,2010.0,ENGIE SA [100%],ENGIE Energía Chile,-31.0708,-71.6293,"gem_wind, gppd"
+132772,MUCHI,Hydro,1.0,"MW, basis not stated",,,HIDROMUCHI S.A.,,-40.3168,-72.2273,gppd
+132773,MULTIEXPORT (I-II),Oil,3.0,"MW, basis not stated",,,SAGESA,,-41.4678,-72.9738,gppd
+132774,Masisa power station,"Other (biomass, waste, geothermal, ...)",11.0,"MW, basis not stated",operating,2011.0,Masisa SA [100%],Masisa,-37.047528,-72.3973135,"gem_bioenergy, gppd"
+132775,NALCAS,Hydro,7.0,"MW, basis not stated",,,HIDRONALCAS S.A.,,-40.8952,-72.3401,gppd
+132776,Nehuenco power station,Gas,855.0,"MW, basis not stated",operating,1999.0,Colbun SA [100%],,-32.9366,-71.3231,"gem_gogpt, gppd"
+132777,NEWEN,Gas,14.348,"MW, basis not stated",,,GAS SUR S.A.,,-36.7755,-73.1127,gppd
+132778,NUEVA ALDEA II,Oil,10.0,"MW, basis not stated",,,ARAUCO BIOENERGIAS,,-36.6598,-72.4794,gppd
+132780,Ventanas power station,Coal,544.0,"MW, basis not stated",operating,2010.0,Quintero Energía SpA [100%],,-32.7512,-71.4825,"gem_coal, gppd"
+132781,Nueva Aldea I (ex Itata),"Other (biomass, waste, geothermal, ...)",14.0,"MW, basis not stated",,,PANELES ARAUCO S.A.,,-36.6597,-72.4731,gppd
+132782,Nueva Aldea III,"Other (biomass, waste, geothermal, ...)",37.0,"MW, basis not stated",,,ARAUCO BIOENERGIA S.A.,,-36.662,-72.4822,gppd
+132784,Olivos power station,Oil,115.2,"MW, basis not stated",operating,2008.0,Potencia Chile SA [100%],,-31.941689,-71.477466,"gem_gogpt, gppd"
+132785,Palmucho hydroelectric plant,Hydro,32.0,"MW, basis not stated",operating,2008.0,Enel Chile SA,,-38.0452,-71.4713,"gem_hydro, gppd"
+132786,Pangue hydroelectric plant,Hydro,467.0,"MW, basis not stated",operating,1996.0,Enel Generación Chile SA [100%],Enel Generación Chile,-37.9099,-71.6087,"gem_hydro, gppd"
+132787,Pehuenche hydroelectric plant,Hydro,570.0,"MW, basis not stated",operating,1991.0,Enel Generación Chile SA [100%],Enel Generación Chile,-35.7338,-71.1555,"gem_hydro, gppd"
+132788,PEHUI,Hydro,1.0,"MW, basis not stated",,,GENERADORA ELECTRICA RHOM LTDA,,-40.5567,-72.5161,gppd
+132789,PETROPOWER,"Other (biomass, waste, geothermal, ...)",62.977,"MW, basis not stated",,,PETROPOWER S.A.,,-36.7873,-73.1217,gppd
+132790,Peuchén hydroelectric plant,Hydro,85.0,"MW, basis not stated",operating,2000.0,Duqueco [100%],,-37.5404,-71.5965,"gem_hydro, gppd"
+132791,PICHILONCO,Hydro,1.0,"MW, basis not stated",,,HIDROELECTRICA PICHILONCO S.A.,,-40.329,-72.3226,gppd
+132792,Pilmaiquen hydroelectric plant,Hydro,41.0,"MW, basis not stated",operating,1944.0,Empresa Eléctrica Pilmaiquén SA,,-40.6381,-72.6497,"gem_hydro, gppd"
+132793,PLACILLA,Oil,3.0,"MW, basis not stated",,,TECNORED,,-33.1085,-71.5591,gppd
+132794,PLANTA CURICO,Coal,2.0,"MW, basis not stated",,,CGI IANSA,,-35.0207,-71.2436,gppd
+132795,PROVIDENCIA,Hydro,14.0,"MW, basis not stated",,,HIDROELECTRICA PROVIDENCIA S.A.,,-35.4697,-71.2729,gppd
+132796,PUCLARO,Hydro,6.0,"MW, basis not stated",,,HIDROELECTRICA PUCLARO S.A.,,-29.9961,-70.8638,gppd
+132797,Pullinque hydroelectric plant,Hydro,51.0,"MW, basis not stated",operating,1958.0,Enel Chile SA,,-39.5957,-72.2175,"gem_hydro, gppd"
+132798,PUNITAQUI,Oil,9.0,"MW, basis not stated",,,ELEKTRAGEN,,-30.858,-71.2406,gppd
+132799,Punta Colorada wind farm,Wind,20.0,"MW, basis not stated",operating,2012.0,Barrick Mining Corp [100%],,-29.3677,-71.0495,"gem_wind, gppd"
+132800,PUNTA COLORADA,Oil,16.609,"MW, basis not stated",,,CIA. BARRICK CHILE GENERACION LTDA,,-29.3668,-71.0429,gppd
+132801,Punta Palmeras wind farm,Wind,45.0,"MW, basis not stated",operating,2014.0,Acciona Energía SAU [100%],Acciona Energía Chile,-31.2362,-71.6271,"gem_wind, gppd"
+132802,PUNTILLA,Hydro,22.0,"MW, basis not stated",,,ELECTRICA PUNTILLA S.A.,,-33.6187,-70.5352,gppd
+132803,QUELLON II,Oil,7.0,"MW, basis not stated",,,SAGESA,,-43.0913,-73.6143,gppd
+132804,Queltehues hydroelectric plant,Hydro,49.0,"MW, basis not stated",operating,1928.0,AES Chile,,-33.8128,-70.2193,"gem_hydro, gppd"
+132805,QUILLAILEO,Hydro,1.0,"MW, basis not stated",,,EBCO ENERGIA,,-37.693,-71.8082,gppd
+132806,Quilleco hydroelectric plant,Hydro,71.0,"MW, basis not stated",operating,2007.0,Colbun SA,,-37.336,-71.9567,"gem_hydro, gppd"
+132807,QUINTAY,Oil,3.0,"MW, basis not stated",,,TECNORED,,-33.2007,-71.6592,gppd
+132808,QUINTERO,Oil,255.2,"MW, basis not stated",,,ENDESA,,-32.7871,-71.4855,gppd
+132809,Ralco hydroelectric plant,Hydro,690.0,"MW, basis not stated",operating,2004.0,Enel Generación Chile SA [100%],Enel Generación Chile,-37.9969,-71.5199,"gem_hydro, gppd"
+132810,Rapel hydroelectric plant,Hydro,377.0,"MW, basis not stated",operating,1968.0,Enel Generación Chile SA [100%],Enel Generación Chile,-34.0409,-71.5902,"gem_hydro, gppd"
+132811,RECA,Hydro,2.0,"MW, basis not stated",,,ENERBOSCH S.A.,,-39.7834,-72.1159,gppd
+132812,RENAICO,Hydro,6.0,"MW, basis not stated",,,MAINCO S.A.,,-37.8138,-72.4155,gppd
+132813,Renca power station,Oil,50.0,"MW, basis not stated",operating,1962.0,Generadora Metropolitana SpA [100%],,-33.417935,-70.68764,"gem_gogpt, gppd"
+132814,RIO HUASCO,Hydro,5.0,"MW, basis not stated",,,HIDROELECTRICA RIO HUASCO S.A.,,-28.6762,-70.6451,gppd
+132815,RIO PICOIQUEN,Hydro,20.0,"MW, basis not stated",,,HIDROANGOL S.A.,,-37.8096,-72.8336,gppd
+132816,RIO TRUENO,Hydro,6.0,"MW, basis not stated",,,HIDROELECTRICA TRUENO S.A.,,-38.6009,-72.0473,gppd
+132817,ROBLERIA,Hydro,4.0,"MW, basis not stated",,,GENERADORA ELECTRICA ROBLERIA LTDA.,,-35.8503,-71.2806,gppd
+132818,Rucatayo hydroelectric plant,Hydro,53.0,"MW, basis not stated",operating,2012.0,Statkraft AS [99%],,-40.6191,-72.7038,"gem_hydro, gppd"
+132819,Rucúe hydroelectric plant,Hydro,178.0,"MW, basis not stated",operating,1998.0,Colbún SA [100%],Colbún,-37.3603,-71.8657,"gem_hydro, gppd"
+132820,SALMOFOOD I,Oil,1.6,"MW, basis not stated",,,SAGESA,,-42.4804,-73.7721,gppd
+132821,SALMOFOOD II,Oil,1.6,"MW, basis not stated",,,SAGESA,,-42.4804,-73.7721,gppd
+132822,San Andres hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,2015.0,Anpac SpA,Anpac,-34.7347,-70.3825,"gem_hydro, gppd"
+132823,SAN CLEMENTE,Hydro,6.0,"MW, basis not stated",,,COLBUN S.A.,,-35.5982,-71.3556,gppd
+132824,San Ignacio hydroelectric plant,Hydro,37.0,"MW, basis not stated",operating,1997.0,Colbun SA,,-35.6146,-71.5413,"gem_hydro, gppd"
+132825,San Isidro power station (Chile),Gas,751.0,"MW, basis not stated",operating,1998.0,Enel Generación Chile SA [100%],,-32.936,-71.315,"gem_gogpt, gppd"
+132827,SAN LORENZO DE DIEGO DE ALMAGRO (U1-U2-U3),Oil,62.2,"MW, basis not stated",,,ENLASA,,-26.4004,-70.038,gppd
+132828,Santa Lidia power station,Oil,140.9,"MW, basis not stated",operating,2009.0,Generadora Metropolitana SpA [100%],,-37.09249,-72.316231,"gem_gogpt, gppd"
+132829,Santa María power station,Coal,350.0,"MW, basis not stated",operating,2012.0,Colbun SA [100%],,-37.0421,-73.1308,"gem_coal, gppd"
+132830,SAUCE ANDES,Hydro,1.0,"MW, basis not stated",,,GENERADORA ELECTRICA SAUCE LOS ANDES S.A.,,-32.8323,-70.539,gppd
+132831,Sauzal hydroelectric plant,Hydro,80.0,"MW, basis not stated",operating,1948.0,Enel Generación Chile SA [100%],,-34.2526,-70.6313,"gem_hydro, gppd"
+132832,SAUZALITO,Hydro,12.0,"MW, basis not stated",,,ENDESA,,-34.2367,-70.5474,gppd
+132833,SKRETTING,Oil,2.7,"MW, basis not stated",,,NUTRECO,,-40.5875,-73.0989,gppd
+132834,SKRETTING OSORNO,Oil,3.0,"MW, basis not stated",,,SAGESA,,-40.5875,-73.0989,gppd
+132835,CMPC Santa Fe power station,"Other (biomass, waste, geothermal, ...)",92.0,"MW, basis not stated",operating,2012.0,Bioenergías Forestales SpA [100%],Bioenergías Forestales,-37.513,-72.6544,"gem_bioenergy, gppd"
+132836,Santa Marta Biogas power station,"Other (biomass, waste, geothermal, ...)",14.0,"MW, basis not stated",operating,2013.0,Consorcio Santa Marta SA [100%],Consorcio Santa Marta,-33.7004189,-70.7976669,"gem_bioenergy, gppd"
+132837,Talinay Oriente wind farm,Wind,90.0,"MW, basis not stated",operating,2013.0,Enel Green Power SpA [100%],Enel Chile,-30.8431,-71.5734,"gem_wind, gppd"
+132838,Talinay Poniente wind farm,Wind,61.0,"MW, basis not stated",operating,2015.0,Enel Green Power SpA [100%],Enel Chile,-30.8535,-71.5801,"gem_wind, gppd"
+132839,TALTAL,Wind,99.0,"MW, basis not stated",,,PARQUE EOLICO TAL TAL S.A.,,-25.0595,-69.8485,gppd
+132840,Taltal power station,Gas,240.0,"MW, basis not stated",operating,2000.0,Enel Generación Chile SA [100%],,-24.9888,-70.466,"gem_gogpt, gppd"
+132841,TAPIHUE,Gas,6.4,"MW, basis not stated",,,TECNORED,,-33.3327,-71.3899,gppd
+132842,Teno power station,Oil,58.3,"MW, basis not stated",operating,2009.0,Enlasa Generación Chile SA [100%],,-34.868545,-71.142284,"gem_gogpt, gppd"
+132843,Angamos power station,Coal,558.0,"MW, basis not stated",operating,2011.0,AES Andes SA [100%],,-23.066268,-70.370119,"gem_coal, gppd"
+132844,TERMOELECTRICA HORNITOS (CTH),Coal,153.9,"MW, basis not stated",,,HORNITOS,,-32.9006,-70.2633,gppd
+132845,Andina-Hornitos power station,Coal,355.0,"MW, basis not stated",operating,2011.0,ENGIE Energía Chile SA [100%],,-23.087707,-70.407472,"gem_coal, gppd"
+132846,TERMOELECTRICA NORGENER (NTO2),Coal,259.3,"MW, basis not stated",,,AES GENER,,-22.097,-70.2109,gppd
+132847,TERMOELECTRICA TARAPACA,Coal,172.2,"MW, basis not stated",,,CELTA,,-20.8057,-70.1928,gppd
+132848,TERMOELECTRICA TOCOPILLA (U12),Coal,1001.7,"MW, basis not stated",,,E-CL,,-22.091,-70.2126,gppd
+132849,Termopacífico power station,Oil,96.0,"MW, basis not stated",operating,2009.0,EnfraGen Chile SpA [100%],Generadora del Pacífico,-27.49251,-70.382346,"gem_gogpt, gppd"
+132850,TOMAVAL 1,Oil,1.0,"MW, basis not stated",,,TOMAVAL GENERACION,,-32.8489,-71.2267,gppd
+132851,TOMAVAL 2,Gas,1.6,"MW, basis not stated",,,TOMAVAL GENERACION,,-32.8489,-71.2267,gppd
+132852,Totoral wind farm,Wind,46.0,"MW, basis not stated",operating,2010.0,Colbun SA [100%],Latin America Power (LAP),-31.3484,-71.6033,"gem_wind, gppd"
+132853,Trapén power station,Oil,81.0,"MW, basis not stated",operating,2009.0,Enlasa Generación Chile SA [100%],,-41.517859,-73.07745,"gem_gogpt, gppd"
+132854,TRONGOL-CURANILAHUE,Oil,2.8,"MW, basis not stated",,,SAGESA,,-37.4914,-73.3208,gppd
+132855,TRUFULTRUFUL,Hydro,1.0,"MW, basis not stated",,,HIDROELEC S.A.,,-38.8403,-71.6608,gppd
+132856,Ucuquer wind farm,Wind,10.0,"MW, basis not stated",operating,2014.0,Coener [100%],Coener,-34.043,-71.6181,"gem_wind, gppd"
+132858,Valle De Los Vientos wind farm,Wind,90.0,"MW, basis not stated",operating,2013.0,Enel Green Power SpA [100%],Enel Chile,-22.5265,-68.8145,"gem_wind, gppd"
+132860,VOLCAN,Hydro,13.0,"MW, basis not stated",,,AES GENER S.A.,,-33.8206,-70.2148,gppd
+132861,WATT (1-2),Oil,3.0,"MW, basis not stated",,,SAGESA,,-40.591,-73.0973,gppd
+132862,Yungay power station,Oil,220.0,"MW, basis not stated",operating,2007.0,Nautilus Inkia Holdings LLC [100%],,-37.106303,-72.292882,"gem_gogpt, gppd"
+152455,BESS Don Humberto,Storage (BESS),67.0,"MW, basis not stated",,,,Enel Greeen Power Chile S.A.,-33.116608,-70.830047,osm
+153890,BESS Diego de Almagro Sur,Storage (BESS),8.0,"MW, basis not stated",,,,Colbún,-26.585817,-69.960548,osm
+153891,BESS Los Andes,Storage (BESS),12.0,"MW, basis not stated",,2009.0,,Aes Andes,-24.01596,-68.585296,osm
+153892,BESS Angamos,Storage (BESS),20.0,"MW, basis not stated",,2012.0,,,-23.068404,-70.368681,osm
+153893,BESS Cochrane,Storage (BESS),20.0,"MW, basis not stated",,,,AES Andes,-23.066031,-70.364017,osm
+172410,Erinome solar project,Solar PV,2.8,MWac,operating,2021.0,,,-35.435644,-71.718074,"gem_gspt, osm"
+172752,Margarita X solar project,Solar PV,3.9,MWac,operating,2025.0,,Margarita Solar SpA,-34.287263,-71.322486,"gem_gspt, osm"
+181138,Servicio Televisión por Cable,Data center,,,,,,,-32.996325,-71.507912,osm_dc
+179706,Equinix Data Center - ST3,Data center,,,,,,Equinix,-33.444186,-70.656155,osm_dc
+177660,Data Center IFX Networks,Data center,,,,,,IFX Networks,-33.418763,-70.600067,osm_dc
+181738,Datacenter Conavicoop,Data center,,,,,,,-33.445183,-70.648169,osm_dc
+181834,Amazon Web Services,Data center,,,,,,Amazon Web Services,-33.417081,-70.606626,osm_dc
+177680,Nextstream Data Center,Data center,,,,,,,-33.443781,-70.657966,osm_dc
+182317,NextStream Data Center,Data center,,,,,,Actis,-33.812057,-70.748865,osm_dc
+182698,Google Data Center,Data center,,,,,,Google,-33.35838,-70.694855,osm_dc
+182778,Central de Transmisiones,Data center,,,,,,,-33.424622,-70.63259,osm_dc
+177641,ST2,Data center,,,,,,,-33.448134,-70.851132,osm_dc
+183470,Nextstream Data Center,Data center,,,,,,,-33.408095,-70.557131,osm_dc
+183508,Datacenter Claro - Liray,Data center,,,,,,,-33.242721,-70.737515,osm_dc
+183610,Equinix data center - ST4,Data center,,,,,,Equinix,-33.95616,-71.399708,osm_dc
+179022,,Data center,,,,,,,-33.358279,-70.69711,osm_dc
+183749,,Data center,,,,,,,-33.448249,-70.851817,osm_dc
+183750,ST1,Data center,,,,,,,-33.44759,-70.851593,osm_dc
+183967,,Data center,,,,,,,-33.358589,-70.694378,osm_dc
+179772,Data Center GTD,Data center,,,,,,GTD,-33.397402,-70.683791,osm_dc
+184454,Odata Data Center,Data center,,,,,,,-33.307455,-70.728697,osm_dc
+176442,Cirion,Data center,,,,,,,-33.358235,-70.675881,osm_dc
+184605,AWS,Data center,,,,,,Amazon Web Services,-52.942157,-70.850087,osm_dc
+184621,Amazon Web Services,Data center,,,,,,Amazon Web Services,-52.941619,-70.848613,osm_dc
+179021,Sonda data center,Data center,,,,,,,-33.356219,-70.699393,osm_dc
+179300,SCL02,Data center,,,,,,,-33.336765,-70.706307,osm_dc
+184953,SCL03,Data center,,,,,,,-33.336119,-70.706676,osm_dc
+178269,SCL01,Data center,,,,,,,-33.334474,-70.706648,osm_dc
+180242,Scala Data Center,Data center,,,,,,,-33.137963,-71.559661,osm_dc
+184956,COLO 2,Data center,,,,,,Microsoft,-33.338091,-70.698608,osm_dc
+184957,COLO 1,Data center,,,,,,Microsoft,-33.337779,-70.697781,osm_dc
+184958,DC STO2,Data center,,,,,,,-33.531801,-70.709126,osm_dc
+184959,IBM data center / Centro Tecnológico San Bernardo,Data center,,,,,,,-33.553486,-70.711743,osm_dc
+184963,Amazon Web Services,Data center,,,,,,Amazon Web Services,-33.556565,-70.81282,osm_dc
+185170,DC STO1,Data center,,,,,,,-33.531195,-70.710386,osm_dc
+185258,Data Center L7,Data center,,,,,,,-33.41024,-70.75238,osm_dc
+190739,Albatros solar project,Solar PV,1.3,MWac,operating,2024.0,,,-34.9825,-71.2982,gem_gspt
+190741,Alcazar solar project,Solar PV,9.1,MWac,operating,2025.0,,,-37.4453,-72.3659,gem_gspt
+190742,Aldebaran solar project,Solar PV,6.0,MWac,operating,2024.0,,,-34.5819,-70.9605,gem_gspt
+190743,Algarrobo solar project,Solar PV,3.0,MWac,operating,2025.0,,,-34.9653,-71.1135,gem_gspt
+190744,Alianza solar project,Solar PV,4.5,MWac,operating,2024.0,,,-27.562,-70.2679,gem_gspt
+190751,Amanecer (Chile) solar project,Solar PV,7.0,MWac,operating,2025.0,,,-22.8985,-69.2603,gem_gspt
+190754,Ancahual solar project,Solar PV,9.0,MWac,operating,2024.0,,,-39.3275,-72.5078,gem_gspt
+190756,Antonia solar farm,Solar PV,3.2,"MW, basis not stated",operating,2020.0,CarbonFree Technology [100%],,-34.3077,-70.4269,gem_gspt
+190762,Armazones solar project,Solar PV,5.0,MWac,operating,2022.0,,,-24.6346,-70.2974,gem_gspt
+190764,Atacama Desert (Pacific Hydro) Solar Park,Solar PV,293.0,MWdc,operating,2026.0,Pacific Hydro [100%],Pacific Hydro,-27.865,-70.1853,gem_gspt
+190766,Aurora solar farm (Chile),Solar PV,187.0,MWac,construction,2026.0,Tamarugal Solar SpA [100%],,-20.7981,-69.4502,gem_gspt
+190771,Azabache Photovoltaic Solar Park,Solar PV,77.0,MWac,operating,2021.0,Enel Chile SA [100%],Enel Chile,-22.487,-68.822,gem_gspt
+190772,BLB solar farm,Solar PV,3.0,"MW, basis not stated",operating,2022.0,CarbonFree Technology [100%],,-36.7473,-72.294,gem_gspt
+190774,Belen solar project,Solar PV,6.1,MWac,operating,2024.0,,,-33.3406,-70.8138,gem_gspt
+190789,Cachiyuyo solar farm,Solar PV,50.0,"MW, basis not stated",operating,2026.0,Parque Solar Cachiyuyo SpA [100%],,-27.8364,-70.2137,gem_gspt
+190803,Caranca solar project,Solar PV,3.0,MWac,operating,2024.0,,,-27.5739,-70.251,gem_gspt
+190805,Casa Bermeja solar farm,Solar PV,7.5,"MW, basis not stated",operating,2021.0,CarbonFree Technology [100%],,-33.4047,-71.1306,gem_gspt
+190811,Cato solar project,Solar PV,2.6,MWac,operating,2024.0,,,-36.5436,-72.0576,gem_gspt
+190812,Cauce solar project,Solar PV,9.0,MWac,operating,2025.0,,,-22.4622,-68.8237,gem_gspt
+190814,Cefalu solar project,Solar PV,2.4,MWac,operating,2024.0,,,-33.9184,-71.4834,gem_gspt
+190818,Cerro Paranal solar project,Solar PV,9.0,MWac,operating,2022.0,,,-24.649,-70.345,gem_gspt
+190829,Chillán 1 solar farm,Solar PV,10.3,"MW, basis not stated",operating,2021.0,CarbonFree Technology [100%],,-36.6106,-72.1072,gem_gspt
+190830,Chillán 2 solar farm,Solar PV,10.2,"MW, basis not stated",operating,2021.0,CarbonFree Technology [100%],,-36.6106,-72.1072,gem_gspt
+190832,Chinchorro solar project,Solar PV,9.0,MWac,operating,2025.0,,,-18.4383,-70.2487,gem_gspt
+190833,Cholguan solar project,Solar PV,2.2,MWac,operating,2024.0,,,-37.1413,-72.0906,gem_gspt
+190842,Colibri solar project,Solar PV,3.0,MWac,operating,2024.0,,,-37.5474,-72.4842,gem_gspt
+190850,Corso solar project,Solar PV,2.2,MWac,operating,2023.0,,,-27.2997,-70.384,gem_gspt
+190853,Crucero (Carbon Free) solar farm,Solar PV,3.2,"MW, basis not stated",operating,2019.0,CarbonFree Technology [100%],,-34.0958,-71.7987,gem_gspt
+190863,Dinamo solar project,Solar PV,2.9,MWac,operating,2025.0,,,-33.4561,-71.3004,gem_gspt
+190864,Dolores solar farm,Solar PV,10.6,MWdc,construction,,CNMV [100%],,-37.4711,-72.3595,gem_gspt
+190865,Domeyko Solar Park,Solar PV,205.0,MWac,operating,2023.0,Sonnedix [100%],Arcadia Generación Solar,-33.4665,-70.673,gem_gspt
+190871,Don Martin solar project,Solar PV,2.8,MWac,operating,2022.0,,,-37.5985,-72.2089,gem_gspt
+190873,Don Oscar solar project,Solar PV,9.1,MWac,operating,2024.0,,,-30.1521,-71.2018,gem_gspt
+190878,Doña Antonia solar farm,Solar PV,89.0,MWdc,operating,2024.0,Metlen Energy & Metals SA,,-30.0016,-71.2192,gem_gspt
+190884,El Blanco solar project,Solar PV,3.0,MWac,operating,2021.0,,,-44.4482,-71.8694,gem_gspt
+190888,El Cernicalo II solar project,Solar PV,1.5,MWac,operating,2017.0,,,-36.4313,-72.3744,gem_gspt
+190889,El Cernicalo solar project,Solar PV,1.5,MWac,operating,2017.0,,,-36.4321,-72.3748,gem_gspt
+190902,El Loro Choroy solar project,Solar PV,9.0,MWac,operating,2024.0,,,-34.9809,-71.2817,gem_gspt
+190905,El Nandu solar project,Solar PV,3.0,MWac,operating,2025.0,,,-27.3297,-70.3637,gem_gspt
+190919,El Tiuque solar project,Solar PV,1.5,MWac,operating,2022.0,,,-35.6121,-71.6897,gem_gspt
+190922,El Triunfo solar project,Solar PV,9.0,MWac,operating,2024.0,,,-32.7491,-70.5633,gem_gspt
+190923,El Turpial solar project,Solar PV,3.0,MWac,operating,2024.0,,,-27.5693,-70.2276,gem_gspt
+190936,Falcon solar project,Solar PV,2.9,MWac,operating,2025.0,,,-33.4547,-71.3042,gem_gspt
+190943,Fragata solar project,Solar PV,3.0,MWac,operating,2025.0,,,-32.5796,-71.2682,gem_gspt
+190945,Fulgor solar project,Solar PV,2.7,MWac,operating,2022.0,,,-37.6586,-72.6206,gem_gspt
+190948,Gabardo Del Verano solar project,Solar PV,6.0,MWac,operating,2022.0,,,-33.8243,-70.6057,gem_gspt
+190949,Gabriela Photovoltaic Solar Park,Solar PV,269.0,MWac,construction,2026.0,Grenergy [100%],Grenergy,-23.2517,-68.784,gem_gspt
+190950,Genova solar project,Solar PV,9.0,MWac,operating,2024.0,,,-35.831,-71.6995,gem_gspt
+190953,Gran Teno solar farm,Solar PV,240.0,MWdc,operating,2023.0,Grenergy Renovables [100%],Grenergy Renovables,-33.457,-70.7268,gem_gspt
+190955,Granja Solar PV solar farm,Solar PV,123.0,MWdc,operating,2020.0,Maria Elena Solar SA [100%],,-20.1047,-69.4841,gem_gspt
+190957,Guanchoi solar farm,Solar PV,398.0,"MW, basis not stated",operating,2023.0,Enel SpA,,-26.3431,-70.6086,gem_gspt
+190968,Hurtado solar project,Solar PV,2.7,MWac,operating,2024.0,,,-37.4441,-72.3629,gem_gspt
+190972,Isidro solar project,Solar PV,9.0,MWac,operating,2025.0,,,-32.9319,-71.2646,gem_gspt
+190973,Itahue solar project,Solar PV,2.3,MWac,operating,2022.0,,,-35.1594,-71.3609,gem_gspt
+190977,Jilguero solar project,Solar PV,1.7,MWac,operating,2024.0,,,-35.0762,-71.1623,gem_gspt
+190978,Jose Soler Mallafre solar project,Solar PV,1.3,MWac,operating,2019.0,,,-34.8985,-71.0329,gem_gspt
+190983,La Cosecha solar project,Solar PV,9.9,MWac,operating,2025.0,,,-33.4952,-70.5921,gem_gspt
+190997,La Perla solar project,Solar PV,1.0,MWac,operating,2024.0,,,-37.5182,-72.2121,gem_gspt
+190998,La Rosa De Sharon solar project,Solar PV,6.0,MWac,operating,2025.0,,,-33.4717,-71.1092,gem_gspt
+191006,Las Cabras solar project,Solar PV,3.0,MWac,operating,2021.0,,,-34.3485,-71.3214,gem_gspt
+191009,Las Chacras solar project,Solar PV,3.0,MWac,operating,2020.0,,,-32.4538,-71.2712,gem_gspt
+191012,Las Guindillas solar project,Solar PV,9.0,MWac,operating,2025.0,,,-34.56,-70.9954,gem_gspt
+191019,Las Salinas (Chile) solar farm,Solar PV,204.0,"MW, basis not stated",operating,2024.0,Enel Green Power Chile SA [100%],,-22.8484,-68.9444,gem_gspt
+191028,Libertad solar farm,Solar PV,244.0,MWac,construction,2026.0,Grupo Fotones [100%],,-28.5387,-70.9292,gem_gspt
+191031,Lima (Chile) solar project,Solar PV,3.0,MWac,operating,2022.0,,,-34.7262,-71.3145,gem_gspt
+191032,Linares solar farm (Chile),Solar PV,10.8,"MW, basis not stated",operating,2021.0,CarbonFree Technology [100%],,-35.8469,-71.5942,gem_gspt
+191037,Lloica solar project,Solar PV,3.0,MWac,operating,2024.0,,,-27.4219,-70.2733,gem_gspt
+191042,Loma Tendida Del Verano solar project,Solar PV,3.0,MWac,operating,2024.0,,,-33.7443,-70.5695,gem_gspt
+191058,Los Paltos solar farm,Solar PV,3.0,"MW, basis not stated",operating,2020.0,CarbonFree Technology [100%],,-32.4306,-71.0699,gem_gspt
+191069,Lumilla solar project,Solar PV,9.1,MWac,operating,2025.0,,,-22.4741,-68.9978,gem_gspt
+191088,Maria Elena PV Solar Park,Solar PV,73.0,"MW, basis not stated",operating,2015.0,WEG Capital [100%],,-33.4665,-70.673,gem_gspt
+191089,Maria José solar farm,Solar PV,88.0,MWac,operating,2021.0,,,-18.6029,-70.1033,gem_gspt
+191091,Marin solar project,Solar PV,6.0,MWac,operating,2019.0,,,-32.7873,-70.7348,gem_gspt
+191097,Minera El Tesoro CSP solar project,Solar PV,8.0,MWac,operating,2012.0,,,-22.9296,-69.0955,gem_gspt
+191099,Montt solar farm,Solar PV,34.0,"MW, basis not stated",operating,2019.0,CarbonFree Technology [100%],,-32.2532,-70.9314,gem_gspt
+191101,Mutupin solar farm,Solar PV,11.1,"MW, basis not stated",operating,2021.0,CarbonFree Technology [100%],,-36.4296,-71.9639,gem_gspt
+191110,Observatorio Paranal solar farm,Solar PV,9.0,MWdc,operating,2022.0,Observatorio Paranal [100%],,-24.6273,-70.4044,gem_gspt
+191114,Orion solar farm (Chile),Solar PV,3.0,"MW, basis not stated",operating,2021.0,CarbonFree Technology [100%],,-36.627,-71.8322,gem_gspt
+191124,PMGD Rinconada de Alcones solar farm,Solar PV,10.5,MWdc,operating,2024.0,Enel Chile SA [100%],,-34.3561,-71.7348,gem_gspt
+191125,Pachira solar farm,Solar PV,11.1,"MW, basis not stated",operating,2021.0,CarbonFree Technology [100%],,-35.8472,-71.5948,gem_gspt
+191126,Paillihue solar project,Solar PV,9.0,MWac,operating,2023.0,,,-37.5097,-72.3762,gem_gspt
+191129,Pampa Camarones solar project,Solar PV,6.2,MWac,operating,2016.0,,,-22.1652,-70.09,gem_gspt
+191132,Pampa Tigre Solar PV Project,Solar PV,100.0,MWac,operating,2022.0,Mainstream Renewable Power [100%],Mainstream Renewable Power,-22.4559,-68.9275,gem_gspt
+191133,Parque Dona Berta solar project,Solar PV,2.9,MWac,operating,2025.0,,,-32.8564,-74.0402,gem_gspt
+191134,Parque El Trigal solar project,Solar PV,9.0,MWac,operating,2023.0,,,-36.8869,-72.1154,gem_gspt
+191135,Parque Farol solar project,Solar PV,9.0,MWac,operating,2023.0,,,-23.174,-70.4118,gem_gspt
+191144,Parque Solar El Palqui solar project,Solar PV,2.8,MWac,operating,2024.0,,,-30.7364,-70.9667,gem_gspt
+191146,Parque Solar Jotabeche solar project,Solar PV,9.0,MWac,operating,2022.0,,,-27.5988,-70.2519,gem_gspt
+191152,Parque Unihue solar project,Solar PV,2.7,MWac,operating,2024.0,,,-35.4856,-71.6705,gem_gspt
+191158,Pegasus solar farm,Solar PV,3.0,"MW, basis not stated",operating,2021.0,CarbonFree Technology [100%],,-36.6269,-71.8335,gem_gspt
+191160,Peldehue solar farm,Solar PV,109.7,MWac,construction,2027.0,EDF Energie Nouvelles [100%],Peldehue Solar,-33.1693,-70.635,gem_gspt
+191163,Pencahue solar project,Solar PV,4.0,MWac,operating,2023.0,,,-35.4194,-71.8169,gem_gspt
+191166,Perla Del Norte solar project,Solar PV,9.0,MWac,operating,2025.0,,,-23.7782,-70.3201,gem_gspt
+191167,Persefone solar project,Solar PV,4.1,MWac,operating,2025.0,,,-31.8316,-71.0083,gem_gspt
+191172,Pirincho solar project,Solar PV,2.9,MWac,operating,2025.0,,,-33.8635,-70.6137,gem_gspt
+191174,Pitotoy solar farm,Solar PV,3.0,"MW, basis not stated",operating,2020.0,CarbonFree Technology [100%],,-34.3077,-70.4271,gem_gspt
+191178,Playerito solar project,Solar PV,3.0,MWac,operating,2020.0,,,-35.8773,-72.4504,gem_gspt
+191179,Playero solar project,Solar PV,3.0,MWac,operating,2020.0,,,-35.8773,-72.4504,gem_gspt
+191181,Plaza Sunlight solar project,Solar PV,10.0,MWac,operating,2024.0,,,-31.813,-70.9219,gem_gspt
+191196,Pucobre Mine solar farm,Solar PV,3.0,"MW, basis not stated",operating,2022.0,Sociedad Punta del Cobre SA [100%],,-27.3764,-70.2444,gem_gspt
+191201,Puig Sunlight solar project,Solar PV,9.0,MWac,operating,2025.0,,,-34.4473,-70.9335,gem_gspt
+191203,Pumas solar project,Solar PV,2.9,MWac,operating,2025.0,,,-34.5247,-70.9334,gem_gspt
+191204,Qanqiña solar farm,Solar PV,80.0,MWdc,construction,2026.0,Qanqiña SpA [100%],,-20.2364,-69.6714,gem_gspt
+191206,Queltehue solar farm,Solar PV,3.0,"MW, basis not stated",operating,2020.0,CarbonFree Technology [100%],,-34.3077,-70.4271,gem_gspt
+191208,Quillagua solar farm,Solar PV,213.1,"MW, basis not stated",operating,2024.0,ContourGlobal Ltd [100%],,-21.657,-69.483,gem_gspt
+191213,Ramirez Del Verano solar project,Solar PV,3.0,MWac,operating,2025.0,,,-30.6252,-71.4842,gem_gspt
+191216,Rauquen solar farm,Solar PV,11.0,"MW, basis not stated",operating,2020.0,CarbonFree Technology [100%],,-34.9457,-71.6497,gem_gspt
+191228,Rosario solar project,Solar PV,5.5,MWac,operating,2023.0,,,-34.3593,-70.8903,gem_gspt
+191232,Sagrada Familia La Fortuna 15 solar project,Solar PV,3.0,MWac,operating,2024.0,,,-35.0204,-71.2897,gem_gspt
+191241,San Clemente Flor Del Llano solar project,Solar PV,5.0,MWac,operating,2024.0,,,-35.5206,-71.5212,gem_gspt
+191250,San Rafael solar project,Solar PV,3.0,MWac,operating,2024.0,,,-35.335489,-71.593268,"gem_gspt, osm"
+191252,Sand solar project,Solar PV,9.0,MWac,operating,2025.0,,,-33.7096,-71.3457,gem_gspt
+191255,Santa Blanca De Isla De Maipo Sunlight solar project,Solar PV,2.4,MWac,operating,2024.0,,,-33.7101,-70.9295,gem_gspt
+191256,Santa Carolina solar farm,Solar PV,3.0,"MW, basis not stated",operating,2020.0,CarbonFree Technology [100%],,-32.8346,-70.6884,gem_gspt
+191274,Saturno Norte solar project,Solar PV,4.5,MWac,operating,2021.0,,,-35.7471,-71.4022,gem_gspt
+191278,Sgt Tucapel solar project,Solar PV,6.8,MWac,operating,2024.0,,,-37.1413,-72.0906,gem_gspt
+191279,Sierra Gorda solar farm,Solar PV,205.4,"MW, basis not stated",operating,2024.0,Enel Chile SA [100%],,-22.8601,-68.9543,gem_gspt
+191281,Sirimavo solar project,Solar PV,3.0,MWac,operating,2025.0,,,-30.7177,-70.9645,gem_gspt
+191284,Sol De Lila Photovoltaic Solar Project,Solar PV,163.0,MWac,operating,2021.0,Enel Chile SA [100%],Enel Chile,-33.4665,-70.673,gem_gspt
+191289,Sol de Vallenar solar farm,Solar PV,308.0,MWdc,construction,,Cox Energy SAB de CV [100%],Sol de Vallenar,-28.1971,-70.7979,gem_gspt
+191290,Solar Del Bueno solar project,Solar PV,3.0,MWac,operating,2024.0,,,-40.3201,-72.957,gem_gspt
+191304,Taruca solar project,Solar PV,9.0,MWac,operating,2025.0,,,-18.5042,-70.1508,gem_gspt
+191307,Ter Aromos solar project,Solar PV,3.0,MWac,operating,2020.0,,,-37.9838,-72.8293,gem_gspt
+191308,Ter Diesel Colaco Pargua solar project,Solar PV,3.0,MWac,operating,2024.0,,,-41.764,-73.4243,gem_gspt
+191309,Ter Mayor Power solar project,Solar PV,3.0,MWac,operating,2024.0,,,-33.6905,-70.6774,gem_gspt
+191316,Topacio solar project,Solar PV,3.0,MWac,operating,2024.0,,,-37.1391,-72.0953,gem_gspt
+191325,Turquia solar project,Solar PV,1.5,MWac,operating,2024.0,,,-37.2377,-72.663,gem_gspt
+191329,Valle Alegre solar project,Solar PV,3.3,MWac,operating,2025.0,,,-32.8155,-71.4077,gem_gspt
+191343,Villa Longavi solar project,Solar PV,9.0,MWac,operating,2025.0,,,-35.9623,-71.6964,gem_gspt
+191346,Villa Seca solar farm,Solar PV,3.0,"MW, basis not stated",operating,2019.0,CarbonFree Technology [100%],,-35.1411,-71.3678,gem_gspt
+191352,Víctor Jara solar farm,Solar PV,230.0,MWdc,construction,2026.0,ContourGlobal Ltd [100%],,-20.253,-69.6201,gem_gspt
+191355,Yungay solar farm,Solar PV,9.0,"MW, basis not stated",construction,,Eurus Energy [100%],,-37.0921,-71.9958,gem_gspt
+191356,Zaturno solar farm,Solar PV,10.8,MWdc,construction,,CNMV [100%],,-23.4742,-70.2153,gem_gspt
+249001,Alena wind farm,Wind,86.0,"MW, basis not stated",operating,2021.0,Mainstream Renewable Power [100%],Nordex,-37.311,-72.337,gem_wind
+249002,Antofagasta wind farm,Wind,364.0,"MW, basis not stated",operating,2025.0,Repsol SA [100%],,-24.841,-69.771,gem_wind
+249003,Atacama wind farm,Wind,180.0,"MW, basis not stated",operating,2023.0,Grupo Ibereólica Renovables [50%]; Repsol SA [50%],Repsol Ibereólica Renovables,-28.5084,-71.078,gem_wind
+249004,Aurora wind farm (Chile),Wind,129.0,"MW, basis not stated",operating,2020.0,Innergex Renewable Energy [100%],Innergex Renewable Energy,-41.2345,-73.1589,gem_wind
+249005,Cabo Leones wind farm,Wind,431.0,"MW, basis not stated",operating,2017.0,Grupo Ibereólica Renovables; EDF Renewables; Grupo Ibereólica Renovables [50%]; Repsol SA [50%],Global Power Generation; Repsol Ibereólica Renovables,-28.9768,-71.4452,gem_wind
+249006,Calama wind farm,Wind,151.0,"MW, basis not stated",operating,2022.0,ENGIE SA [100%],ENGIE Energía Chile,-22.4979,-68.8537,gem_wind
+249007,Camán wind farm,Wind,148.5,"MW, basis not stated",construction,,Mainstream Renewable Power [100%],Mainstream Renewable Power,-39.9704,-72.9988,gem_wind
+249008,Campo Lindo wind farm,Wind,73.0,"MW, basis not stated",operating,2023.0,AES Corp [100%],AES,-38.0242,-72.2239,gem_wind
+249010,Cardonal wind farm,Wind,30.0,"MW, basis not stated",operating,2024.0,Statkraft AS [100%],Statkraft,-34.0795,-71.6731,gem_wind
+249011,Carica wind farm,Wind,92.4,"MW, basis not stated",construction,,,,-30.5875,-71.6864,gem_wind
+249012,Cerro Tigre wind farm,Wind,185.0,"MW, basis not stated",operating,2021.0,Mainstream Renewable Power [100%],,-23.7635,-69.8609,gem_wind
+249013,Ckhúri wind farm,Wind,109.0,"MW, basis not stated",construction,2027.0,Mainstream Renewable Power [100%],Mainstream Renewable Power,-22.1657,-68.5936,gem_wind
+249016,El Arrebol wind farm,Wind,10.0,"MW, basis not stated",operating,2015.0,Besalco SA [100%],,-37.5404,-73.5923,gem_wind
+249017,El Maiten wind farm,Wind,18.0,"MW, basis not stated",operating,2019.0,Arroyo Energy [100%],Arroyo Energy,-37.2704,-72.5553,gem_wind
+249018,El Nogal wind farm (Chile),Wind,24.0,"MW, basis not stated",operating,2019.0,Arroyo Energy [100%],Arroyo Energy,-37.5896,-72.4205,gem_wind
+249019,Horizonte wind farm,Wind,816.0,"MW, basis not stated",operating,2025.0,Colbun SA [100%],Colbun,-24.9672,-69.9009,gem_wind
+249020,La Cabana (Enel) wind farm,Wind,105.6,"MW, basis not stated",operating,,Enel Chile SA [100%],Enel Chile,-37.8035,-72.7018,gem_wind
+249021,La Cabaña wind farm (Chile),Wind,106.0,"MW, basis not stated",operating,2024.0,Enel Green Power Chile SA [100%],Enel Green Power Chile,-37.7925,-72.5773,gem_wind
+249022,La Esperanza wind farm (Chile),Wind,10.0,"MW, basis not stated",operating,2016.0,Envision Energy [100%],Envision Energy,-37.6077,-72.5411,gem_wind
+249023,La Estrella wind farm (Chile),Wind,50.0,"MW, basis not stated",operating,2021.0,Opdenergy SA [100%],Opdenergy,-34.1529,-71.6062,gem_wind
+249024,La Flor wind farm,Wind,32.0,"MW, basis not stated",operating,2020.0,Windin’ Capital [100%],Windin’ Capital,-37.6592,-72.6069,gem_wind
+249026,Llanos Del Viento wind farm,Wind,160.0,"MW, basis not stated",operating,2022.0,Mainstream Renewable Power [100%],Mainstream Renewable Power,-23.7733,-69.9741,gem_wind
+249027,Lomas De Duqueco wind farm,Wind,59.0,"MW, basis not stated",operating,2023.0,WPD AG [100%],WPD,-37.5194,-72.3735,gem_wind
+249028,Lomas de Taltal wind farm,Wind,342.0,"MW, basis not stated",construction,2026.0,ENGIE SA [100%],ENGIE Energía Chile,-25.2602,-69.7004,gem_wind
+249029,Los Buenos Aires wind farm,Wind,24.0,"MW, basis not stated",operating,2016.0,Enel Green Power SpA [100%],Enel Chile,-37.526,-72.4975,gem_wind
+249030,Los Cerrillos wind farm,Wind,48.3,"MW, basis not stated",operating,2024.0,Statkraft AS [100%],Statkraft,-34.1247,-71.6452,gem_wind
+249031,Los Cururos wind farm,Wind,110.0,"MW, basis not stated",operating,2014.0,AES Corp [100%],AES,-30.5983,-71.2003,gem_wind
+249032,Los Morros wind farm,Wind,192.0,"MW, basis not stated",construction,,Mainstream Renewable Power [100%],Mainstream Renewable Power,-23.6057,-70.3807,gem_wind
+249033,Los Olmos wind farm,Wind,100.0,"MW, basis not stated",operating,2022.0,AES Corp [100%],AES,-37.7137,-72.1969,gem_wind
+249034,Malleco wind farm,Wind,273.0,"MW, basis not stated",operating,2021.0,WPD AG [100%],WPD,-38.0325,-72.2395,gem_wind
+249035,Manantiales wind farm,Wind,24.2,"MW, basis not stated",operating,2024.0,Statkraft AS [100%],Statkraft,-34.1046,-71.6478,gem_wind
+249036,Mesamavida wind farm,Wind,68.0,"MW, basis not stated",operating,2022.0,AES Corp [100%],AES,-37.5122,-72.4714,gem_wind
+249038,Negrete wind farm (Chile),Wind,39.0,"MW, basis not stated",operating,2021.0,WPD AG [100%],WPD,-37.5975,-72.5558,gem_wind
+249039,Pampa Fidelia wind farm,Wind,336.6,"MW, basis not stated",construction,,Engie Energía Chile  SA [100%],,-24.9444,-69.6949,gem_wind
+249040,Puelche Sur wind farm,Wind,158.0,"MW, basis not stated",operating,2022.0,Mainstream Renewable Power [100%],Mainstream Renewable Power,-41.0585,-72.9999,gem_wind
+249042,Punta de Talca wind farm,Wind,93.6,"MW, basis not stated",operating,2024.0,EDPR Renewable Energy Sources of Greece 1 Sole Proprietorship [100%],,-30.6174,-71.159,gem_wind
+249044,Punta Sierra wind farm,Wind,82.0,"MW, basis not stated",operating,2018.0,Pacific Hydro [100%],Pacific Hydro,-31.1395,-71.6299,gem_wind
+249045,Renaico wind farm,Wind,376.0,"MW, basis not stated",operating,2023.0,Enel Green Power SpA [100%],Enel Chile,-38.0932,-72.1469,gem_wind
+249046,San Gabriel wind farm,Wind,183.0,"MW, basis not stated",operating,2019.0,Acciona Energía SAU [100%],Acciona Energía Chile,-37.6727,-72.5283,gem_wind
+249047,San Juan wind farm,Wind,193.0,"MW, basis not stated",operating,2016.0,Colbun SA [100%],Latin America Power (LAP),-28.9002,-71.4698,gem_wind
+249048,San Matías wind farm,Wind,81.7,"MW, basis not stated",operating,2024.0,AES Corp [100%],AES,-37.3616,-72.4337,gem_wind
+249049,San Pedro De Dalcahue wind farm,Wind,101.0,"MW, basis not stated",operating,2015.0,ENGIE SA [100%],ENGIE,-42.2817,-73.9195,gem_wind
+249050,Sarco wind farm,Wind,170.0,"MW, basis not stated",operating,2019.0,Innergex Renewable Energy [100%],Innergex Renewable Energy,-28.8471,-71.4324,gem_wind
+249051,Sierra Gorda wind farm (Chile),Wind,112.0,"MW, basis not stated",operating,2016.0,Enel Green Power Chile SA [100%],Enel Chile,-22.886,-69.3172,gem_wind
+249054,Taltal wind farm,Wind,99.0,"MW, basis not stated",operating,2014.0,Enel Green Power SpA [100%],Enel Chile,-25.4065,-70.4803,gem_wind
+249055,Tchamma wind farm,Wind,175.0,"MW, basis not stated",operating,2021.0,Mainstream Renewable Power [100%],Mainstream Renewable Power,-22.4896,-69.0908,gem_wind
+249056,Tolpan Sur wind farm,Wind,84.0,"MW, basis not stated",operating,2021.0,Acciona Energía SAU [100%],Acciona Energía Chile,-37.6846,-72.627,gem_wind
+249060,Vientos de Renaico wind farm,Wind,30.0,"MW, basis not stated",operating,,,,-37.7092,-72.5773,gem_wind
+249061,Vientos Patagonicos wind farm,Wind,10.0,"MW, basis not stated",operating,2020.0,Empresa Nacional del Petróleo; Pecket Energy SA,Empresa Nacional del Petróleo,-52.9361,-70.8288,gem_wind
+264078,Haru Oni wind farm,Wind,3.4,"MW, basis not stated",operating,2021.0,unknown; Siemens AG; Enel Green Power SpA,,-52.8505,-70.9571,gem_wind
+265684,Coya and Pangal hydroelectric plant,Hydro,76.0,"MW, basis not stated",operating,,Pacific Hydro,,-34.2051,-70.5269,gem_hydro
+265686,El Paso hydroelectric plant,Hydro,60.0,"MW, basis not stated",operating,2016.0,Hydrochile SA,,-40.6754,-72.9131,gem_hydro
+265688,Guiaquivilo Melado hydroelectric plant,Hydro,316.0,"MW, basis not stated",operating,,Colbún SA [100%],Colbún,-33.4657,-70.6339,gem_hydro
+265689,Hornitos hydroelectric plant,Hydro,61.0,"MW, basis not stated",operating,2008.0,Colbún SA,Colbún,-32.9006,-70.2633,gem_hydro
+265693,La Mina hydroelectric plant,Hydro,34.0,"MW, basis not stated",operating,2017.0,Colbun SA,,-35.5371,-71.4825,gem_hydro
+265696,Los Cóndores hydroelectric plant,Hydro,153.0,"MW, basis not stated",operating,2024.0,Enel Generación Chile SA [100%],Enel Generación Chile,-35.9169,-70.6293,gem_hydro
+265697,Los Lagos hydroelectric plant,Hydro,52.0,"MW, basis not stated",construction,,Statkraft AS,,-40.6488,-72.3225,gem_hydro
+265702,Ñuble hydroelectric plant,Hydro,136.0,"MW, basis not stated",construction,2026.0,Eléctrica Puntilla [100%],Eléctrica Puntilla,-36.5193,-71.5861,gem_hydro
+270299,Cerro Pabellón geothermal power plant,"Other (biomass, waste, geothermal, ...)",81.0,"MW, basis not stated",operating,2017.0,Enel Chile [50%]; Empresa Nacional del Petróleo [50%],Geotérmica Del Norte (GDN),-21.8576,-68.1515,gem_geothermal
+270746,Arauco power station,"Other (biomass, waste, geothermal, ...)",127.0,"MW, basis not stated",operating,1996.0,Arauco Bioenergía SA [100%],Arauco Bioenergía,-37.2074,-73.2275,gem_bioenergy
+272611,MAPA power station,"Other (biomass, waste, geothermal, ...)",166.0,"MW, basis not stated",operating,2023.0,Arauco Bioenergía SA [100%],Arauco Bioenergía,-37.2117,-73.2264,gem_bioenergy
+272799,Nueva Aldea power station,"Other (biomass, waste, geothermal, ...)",67.0,"MW, basis not stated",operating,2005.0,Arauco Bioenergía SA [100%],Arauco Bioenergía,-37.4749604,-72.3581659,gem_bioenergy
+273690,Valdivia power station,"Other (biomass, waste, geothermal, ...)",140.0,"MW, basis not stated",operating,2004.0,Arauco Bioenergía SA [100%],Arauco Bioenergía,-39.5655,-72.9,gem_bioenergy
+273734,Viñales power station,"Other (biomass, waste, geothermal, ...)",41.0,"MW, basis not stated",operating,2013.0,Arauco Bioenergía SA [100%],Arauco Bioenergía,-35.3738,-72.4148,gem_bioenergy
+274163,Cochrane power station,Coal,550.0,"MW, basis not stated",operating,2016.0,Empresa Eléctrica Cochrane SpA [100%],,-23.0630274,-70.3661289,gem_coal
+277162,CMPC Cordillera power station,Gas,51.9,"MW, basis not stated",operating,2016.0,Bioenergías Forestales SpA [100%],,-33.611191,-70.565298,gem_gogpt
+277163,Cala Morritos power station,Oil,204.0,"MW, basis not stated",construction,2026.0,Cala Morritos Power SpA [100%],,-31.108632,-71.614302,gem_gogpt
+277166,Chagual power station,Oil,100.8,"MW, basis not stated",operating,2021.0,EnfraGen Chile SpA [100%],,-31.935705,-71.476667,gem_gogpt
+277167,Cogeneradora Aconcagua power station,Gas,77.0,"MW, basis not stated",operating,2020.0,Empresa Nacional del Petróleo [100%],,-32.927668,-71.494412,gem_gogpt
+277169,Combarbalá power station,Oil,79.8,"MW, basis not stated",operating,2021.0,EnfraGen Chile SpA [100%],,-31.142381,-71.086316,gem_gogpt
+277170,Degañ power station,Oil,50.7,"MW, basis not stated",operating,2018.0,EnfraGen Chile SpA [100%],,-41.877152,-73.821783,gem_gogpt
+277172,Kelar power station,Gas,517.4,"MW, basis not stated",operating,2016.0,Tamakaya SpA [100%],Kelar,-23.035092,-70.339933,gem_gogpt
+277173,Llanos Blancos power station,Oil,149.4,"MW, basis not stated",operating,2021.0,EnfraGen Chile SpA [100%],,-30.149815,-71.219205,gem_gogpt
+277175,Los Guindos power station,Gas,271.0,"MW, basis not stated",operating,2015.0,GE Energy Financial Services Inc [75%]; TIG Energy SpA [25%],Los Guindos Generación,-37.1019,-72.291646,gem_gogpt
+277178,Maitencillo power station,Oil,68.4,"MW, basis not stated",operating,2024.0,Empresa Eléctrica de Vallenar SA [100%],,-28.507668,-70.91894,gem_gogpt
+277179,Mejillones power station,Gas,245.0,"MW, basis not stated",operating,2000.0,ENGIE Energía Chile SA [100%],,-23.0892,-70.4103,gem_gogpt
+277181,Nueva Renca power station,Gas,379.0,"MW, basis not stated",operating,1997.0,Generadora Metropolitana SpA [100%],,-33.4184,-70.687,gem_gogpt
+277183,Pajonales power station,Oil,100.8,"MW, basis not stated",operating,2021.0,EnfraGen Chile SpA [100%],,-29.113888,-70.914304,gem_gogpt
+277184,Quintero power station,Gas,248.4,"MW, basis not stated",operating,2009.0,Enel Generación Chile SA [100%],,-32.7875,-71.4858,gem_gogpt
+277187,San Javier power station,Oil,50.4,"MW, basis not stated",operating,2022.0,EnfraGen Chile SpA [100%],,-35.389613,-72.376838,gem_gogpt
+277191,Tocopilla power station,Gas,394.0,"MW, basis not stated",operating,2001.0,ENGIE Energía Chile SA [100%],,-22.096386,-70.211759,gem_gogpt

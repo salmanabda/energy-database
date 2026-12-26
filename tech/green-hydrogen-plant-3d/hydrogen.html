@@ -1,0 +1,1208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Green hydrogen plant in 3D | Joule Intelligence</title>
+<style>
+:root {
+  --bg: #f4f5f7;
+  --card: #fbfbfa;
+  --border: #d8dde6;
+  --border-strong: #94a3b8;
+  --text: #181c24;
+  --muted: #5a6475;
+  --accent: #0f766e;
+  --accent-soft: #ccfbf1;
+  --power: #d97706;
+  --water: #2563eb;
+  --h2: #059669;
+  --o2: #e11d48;
+  --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0;
+  background: var(--bg); color: var(--text);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+.h2-page {
+  width: min(1160px, 100% - 20px);
+  margin: 12px auto 28px;
+  display: flex; flex-direction: column; gap: 10px;
+}
+.h2-header {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;
+}
+.h2-title-block { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.h2-fig {
+  font-family: var(--mono); font-size: 11px; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--muted);
+}
+.h2-title { margin: 0; font-size: 15px; font-weight: 600; letter-spacing: -0.01em; }
+.h2-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.h2-btn {
+  appearance: none; border: 1px solid var(--border); background: #ffffff; color: var(--text);
+  font-family: var(--sans); font-size: 12px; font-weight: 500; padding: 5px 10px;
+  border-radius: 6px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+.h2-btn:hover { background: #f1f5f9; border-color: var(--border-strong); }
+.h2-btn.active { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+.h2-dot { width: 7px; height: 7px; border-radius: 999px; background: #10b981; }
+.h2-btn.paused .h2-dot { background: #94a3b8; }
+
+.h2-card {
+  position: relative; background: var(--card); border: 1px solid var(--border);
+  border-radius: 8px; box-shadow: 0 1px 2px rgba(15,23,42,0.04), 0 8px 24px rgba(15,23,42,0.04);
+  overflow: hidden;
+}
+#viewport {
+  position: relative; width: 100%; aspect-ratio: 2250 / 1275; max-height: 76vh; min-height: 290px;
+  background: linear-gradient(180deg, #fcfdff 0%, #f1f5f9 100%);
+  overflow: hidden;
+}
+#gl { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+#gl:active { cursor: grabbing; }
+#pins-svg {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  pointer-events: none; overflow: visible;
+}
+.pin-item { pointer-events: auto; cursor: pointer; outline: none; }
+.pin-item:hover .pin-bg, .pin-item:focus-visible .pin-bg { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 1.8; }
+.pin-item.selected .pin-bg { fill: var(--accent); stroke: #134e4a; stroke-width: 1.8; }
+.pin-item.selected text { fill: #ffffff; }
+
+.hud-tl {
+  pointer-events: none; position: absolute; top: 10px; left: 12px;
+  font-family: var(--mono); font-size: 11px; color: var(--muted);
+  background: rgba(255,255,255,0.88); backdrop-filter: blur(4px);
+  border: 1px solid var(--border); border-radius: 6px; padding: 4px 8px;
+}
+
+.h2-legend {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 14px;
+  padding: 6px 14px; border-top: 1px solid var(--border); background: #f8fafc;
+  font-size: 11.5px; color: var(--muted);
+}
+.h2-legend-item { display: inline-flex; align-items: center; gap: 6px; font-weight: 500; }
+.h2-swatch { width: 14px; height: 4px; border-radius: 999px; display: inline-block; }
+
+.h2-info-bar {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 9px 14px; border-top: 1px solid var(--border); background: #ffffff;
+  font-size: 13px; min-height: 40px;
+}
+.h2-info-text { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.h2-info-num {
+  font-family: var(--mono); font-size: 11px; font-weight: 700;
+  background: var(--accent); color: #ffffff; padding: 1px 6px; border-radius: 999px;
+}
+.h2-info-name { font-weight: 600; color: var(--text); }
+.h2-info-fn { color: var(--muted); }
+.h2-status { font-family: var(--mono); font-size: 11px; color: var(--muted); white-space: nowrap; }
+
+.h2-parts-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 6px;
+}
+.h2-part-btn {
+  appearance: none; border: 1px solid var(--border); background: #ffffff; color: var(--text);
+  border-radius: 6px; padding: 6px 8px; font-size: 12px; text-align: left; cursor: pointer;
+  display: flex; align-items: center; gap: 7px; transition: background 0.14s, border-color 0.14s;
+}
+.h2-part-btn:hover { background: #f1f5f9; border-color: var(--border-strong); }
+.h2-part-btn.selected { background: var(--accent-soft); border-color: var(--accent); color: #134e4a; font-weight: 600; }
+.h2-part-badge {
+  flex: none; width: 20px; height: 20px; border-radius: 999px; background: #f1f5f9;
+  border: 1px solid var(--border); font-family: var(--mono); font-size: 10.5px; font-weight: 700;
+  display: inline-flex; align-items: center; justify-content: center; color: var(--text);
+}
+.h2-part-btn.selected .h2-part-badge { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+
+.h2-notes {
+  background: #ffffff; border: 1px solid var(--border); border-radius: 8px;
+  padding: 10px 14px; font-size: 12px; color: var(--muted);
+  display: grid; grid-template-columns: 1fr 1fr; gap: 14px;
+}
+.h2-notes h3 {
+  margin: 0 0 5px; font-size: 11px; font-family: var(--mono);
+  text-transform: uppercase; letter-spacing: 0.06em; color: var(--text);
+}
+.h2-notes ul { margin: 0; padding-left: 16px; line-height: 1.45; }
+
+@media (max-width: 640px) {
+  .h2-page { width: calc(100% - 10px); margin: 6px auto 18px; gap: 6px; }
+  .h2-title { font-size: 13px; }
+  .h2-fig { font-size: 10px; }
+  .h2-btn { padding: 4px 7px; font-size: 11px; }
+  #viewport { aspect-ratio: 4 / 3; min-height: 270px; }
+  .hud-tl { font-size: 9.5px; padding: 3px 6px; top: 6px; left: 6px; }
+  .h2-legend { padding: 5px 9px; gap: 8px; font-size: 10.5px; }
+  .h2-info-bar { flex-direction: column; align-items: flex-start; gap: 3px; padding: 7px 9px; font-size: 11.5px; }
+  .h2-status { white-space: normal; font-size: 10px; }
+  .h2-parts-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px; }
+  .h2-part-btn { padding: 5px 6px; font-size: 10.5px; }
+  .h2-notes { grid-template-columns: 1fr; gap: 8px; font-size: 11.5px; }
+}
+</style>
+<!-- joule-anatomy-brand -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+body.iso[data-theme="light"]{--anatomy-page:#ffffff;--anatomy-card:#fbfcfd;--anatomy-paper:#fbfcfd;
+  --anatomy-text:#4a5b74;--anatomy-strong:#0e2240;--anatomy-muted:#6b7b91;--anatomy-blue:#1450a3}
+body.iso{font-family:Inter,system-ui,sans-serif;font-size:15px}
+body.iso .iso-page{margin-top:36px}
+.ja-hero{background:#0e2240;color:#fff;padding:clamp(28px,4vw,52px) max(5vw,16px)}
+.ja-hero .ja-wrap{max-width:1100px;margin:0 auto}
+.ja-hero .ja-kicker{font:600 12.5px/1 Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#f2a93b;margin:0 0 12px}
+.ja-hero h1{font:600 clamp(30px,4.6vw,48px)/1.08 "Source Serif 4",Georgia,serif;letter-spacing:-.02em;margin:0;color:#fff;text-wrap:balance}
+.ja-hero p.ja-lead{color:#c9d6e6;max-width:66ch;font:17px/1.55 Inter,system-ui,sans-serif;margin:14px 0 0}
+.ja-hero p.ja-tip{color:#9fb2c9;max-width:80ch;font:13.5px/1.5 Inter,system-ui,sans-serif;margin:12px 0 0}
+</style>
+<script>document.documentElement.classList.add("light");document.documentElement.classList.remove("dark");</script><style>
+body.m3d{margin:0;padding:0;background:#fff}
+.m3d-wrap{max-width:1100px;margin:32px auto 72px;padding:0 16px}
+</style><style>:root{--bg:#fff}.h2-title-block{display:none}.h2-page{margin-top:32px}</style><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512' width='512' height='512'%3E%3Crect width='512' height='512' rx='96' fill='%230e2240'/%3E%3Cg transform='translate(76,60) scale(3.6)'%3E%3Ccircle cx='50' cy='13' r='8' fill='%23f2a93b'/%3E%3Cpath d='M20 57 A30 30 0 0 1 80 57 Z' fill='%23ffffff'/%3E%3Cpath d='M44.6 27.5 A30 30 0 0 1 55.4 27.5 L55.4 57 L44.6 57 Z' fill='%232b8fd6'/%3E%3Crect x='24' y='61' width='52' height='20' fill='%23ffffff'/%3E%3Crect x='14' y='85' width='72' height='7' rx='2' fill='%23ffffff'/%3E%3C/g%3E%3C/svg%3E"><style>@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap");
+.gs-top{background:#0e2240;color:#c9d6e6;font:12.5px/1 "Inter",system-ui,sans-serif;padding:8px 24px;display:flex;gap:18px;
+  justify-content:space-between;flex-wrap:wrap}
+.gs-top a{color:#fff;text-decoration:none}.gs-top a:hover{text-decoration:underline}
+.gs-head{background:#fff;color:#0e2240;display:flex;align-items:center;gap:22px;padding:0 24px;min-height:64px;flex-wrap:wrap;
+  font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;position:relative;z-index:1000;border-bottom:1px solid #d9e1ea}
+.gs-brand{display:flex;align-items:center;gap:11px;color:#0e2240;text-decoration:none;font:600 19px/1 "Source Serif 4",Georgia,serif}
+.gs-brand .jo-logo{display:block;height:36px;width:auto}
+.gs-brand b{font:400 13px/1 "Inter",system-ui,sans-serif;color:#5b6b80;margin-left:2px}
+.gs-nav{display:flex;flex-wrap:wrap;gap:0;margin-left:auto;align-self:stretch}
+.gs-nav a{color:#0e2240;text-decoration:none;padding:0 11px;font-size:14px;font-weight:500;display:flex;align-items:center;
+  border-bottom:2px solid transparent;margin-bottom:-1px}
+.gs-nav a:hover{color:#1450a3}
+.gs-nav a.on{color:#1450a3;border-bottom-color:#1450a3}
+.gs-nav a:focus-visible,.gs-brand:focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+.gs-menu{display:none;margin-left:auto;background:none;border:1px solid #d9e1ea;color:#0e2240;border-radius:4px;
+  padding:4px 10px;font-size:18px;cursor:pointer}
+.gs-dd{position:relative;display:flex;align-items:stretch}
+.gs-dd>button{background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;color:#0e2240;font:500 14px "Inter",system-ui,sans-serif;
+  padding:0 11px;cursor:pointer;display:flex;align-items:center;gap:4px}
+.gs-dd>button:after{content:"";border:4px solid transparent;border-top-color:currentColor;margin-top:4px}
+.gs-dd.on>button{color:#1450a3;border-bottom-color:#1450a3}.gs-dd>button:hover{color:#1450a3}
+.gs-dd>button:focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+.gs-sub{display:none;position:absolute;top:100%;left:0;min-width:230px;background:#fff;border:1px solid #d9e1ea;border-radius:0 0 6px 6px;
+  box-shadow:0 8px 20px rgba(14,34,64,.12);padding:6px 0;z-index:1001}
+.gs-dd:hover .gs-sub,.gs-dd:focus-within .gs-sub{display:block}
+.gs-sub a{display:block;padding:8px 16px;border:0;margin:0;font-weight:400}.gs-sub a.on{color:#1450a3;font-weight:600;border:0}
+.gs-sub a small{display:block;color:#5b6b80;font-size:12px}
+.gs-sub.wide{columns:2;column-gap:0;min-width:520px;left:auto;right:0}.gs-dd:last-child .gs-sub{left:auto;right:0}.gs-sub.wide a{break-inside:avoid}
+.gs-sub b.gs-sh{display:block;padding:8px 16px 2px;font:600 11px "Inter",system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#5b6b80;break-after:avoid}
+@media(max-width:1020px){.gs-menu{display:block}.gs-nav{display:none;width:100%;padding-bottom:10px;flex-direction:column}
+  .gs-nav.open{display:flex}.gs-nav a{padding:9px 4px;border-bottom:0}
+  .gs-dd{flex-direction:column;align-items:stretch}.gs-dd>button{padding:9px 4px;border:0;justify-content:flex-start}
+  .gs-sub{display:block;position:static;box-shadow:none;border:0;padding:0 0 4px 14px;min-width:0}.gs-sub a{padding:7px 4px}
+  .gs-sub.wide{columns:1;min-width:0}.gs-sub b.gs-sh{padding:8px 4px 2px}}
+.gs-foot{border-top:3px solid #f2a93b;background:#0e2240;color:#a9bbd0;font:13.5px/1.7 "Inter",system-ui,sans-serif;padding:40px 24px 30px;margin-top:64px}
+.gs-foot a{color:#e3ebf5;text-decoration:none}.gs-foot a:hover{text-decoration:underline}
+.gs-foot .in{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:24px 40px}
+.gs-foot h4{color:#fff;font:600 14px/1.3 "Inter",sans-serif;margin:0 0 8px}
+.gs-foot .nm{color:#fff;font:600 18px/1.3 "Source Serif 4",Georgia,serif;margin-bottom:6px}
+.gs-foot .legal{max-width:1200px;margin:28px auto 0;padding-top:16px;border-top:1px solid rgba(255,255,255,.12);font-size:12.5px}
+@media(max-width:760px){.gs-foot .in{grid-template-columns:1fr 1fr}.gs-top>span:first-child{display:none}.gs-top>span+span{margin-left:auto}}
+</style><style>
+.th-tabs{display:flex;flex-wrap:wrap;gap:0;margin:0 0 18px;border-bottom:1px solid #d9e1ea;font:500 14.5px/1 "Inter",system-ui,sans-serif}
+.th-tabs a{padding:11px 14px;color:#33465f;text-decoration:none;border-bottom:2px solid transparent;margin-bottom:-1px}
+.th-tabs a:hover{color:#1450a3}.th-tabs a.on{color:#1450a3;border-bottom-color:#1450a3;font-weight:600}
+.th-tabs a:focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+.th-tabbar{background:#fff;border-bottom:1px solid #d9e1ea;padding:0 max(5vw,16px)}
+.th-tabbar .th-tabs{margin:0;border-bottom:0;max-width:1280px}
+</style></head>
+<body class="m3d">
+<div class="gs-top" data-ji="1"><span>Energy data, sourced value by value</span><span><span id="ji-member"><a href="/research/login" style="font-weight:600">Members sign in</a> <span style="opacity:.5">|</span></span> <a href="../../contact.html">Contact</a></span></div><script>(function(){var s=document.getElementById('ji-member');if(!s||location.protocol!=='https:')return;var a=s.querySelector('a');if(a)a.href='/research/login?next='+encodeURIComponent(location.pathname);if(document.cookie.indexOf('ji_in=')<0)return;fetch('/research/me',{credentials:'same-origin'}).then(function(r){return r.json()}).then(function(m){if(!m.name)return;var n=document.createElement('span');n.textContent=m.name;s.innerHTML='&#128100; '+n.innerHTML+' &middot; <a href="/research/logout" style="font-weight:600">Sign out</a> <span style="opacity:.5">|</span> ';}).catch(function(){});})();</script><header class="gs-head"><a class="gs-brand" href="../../index.html"><svg class="jo-logo" role="img" aria-label="Joule Intelligence" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 312 56" width="201" height="36"><g transform="translate(4,4) scale(0.48)"><circle cx="50" cy="13" r="8" fill="#f2a93b"/><path d="M20 57 A30 30 0 0 1 80 57 Z" fill="#0e2240"/><path d="M44.6 27.5 A30 30 0 0 1 55.4 27.5 L55.4 57 L44.6 57 Z" fill="#2b8fd6"/><rect x="24" y="61" width="52" height="20" fill="#0e2240"/><rect x="14" y="85" width="72" height="7" rx="2" fill="#0e2240"/></g><path d="M65.23 21.490000000000002 68.23 21.79C68.32 32.8 68.35 33.43 68.35 35.71C68.35 38.89 68.29 40.72 67.96 42.31L67.3 41.8C66.37 41.08 65.83 40.84 64.93 40.84C63.97 40.84 63.22 41.23 63.01 42.46C63.25 43.72 64.45 44.17 66.07 44.17C67.54 44.17 68.95 43.66 70.18 42.13C71.59 40.42 71.98 38.65 71.98 33.85V29.259999999999998C71.98 26.71 71.98 24.22 72.03999999999999 21.76L74.59 21.490000000000002V20.080000000000002H65.23ZM83.86 40.42C87.88 40.42 91.09 37.66 91.09 32.83C91.09 28.0 87.69999999999999 25.21 83.86 25.21C79.99 25.21 76.63 28.03 76.63 32.83C76.63 37.63 79.81 40.42 83.86 40.42ZM83.86 38.98C81.67 38.98 80.53 37.0 80.53 32.86C80.53 28.72 81.67 26.68 83.86 26.68C86.02 26.68 87.22 28.72 87.22 32.86C87.22 37.0 86.02 38.98 83.86 38.98ZM104.14 40.27 109.24000000000001 40.0V38.77L107.41 38.41V29.740000000000002L107.5 25.72L107.11 25.39L102.01 26.08V27.19L103.93 27.58L103.81 36.22C102.73 37.27 101.5 37.93 100.39 37.93C99.04 37.93 98.32000000000001 37.15 98.32000000000001 34.9V29.740000000000002L98.47 25.72L98.11 25.39L92.89 26.020000000000003V27.19L94.84 27.61L94.75 35.02C94.69 38.98 96.31 40.42 98.8 40.42C100.69 40.42 102.43 39.49 103.9 37.63ZM110.83 40.0H118.63V38.77L116.56 38.38C116.53 36.82 116.5 35.26 116.5 33.7V22.51L116.61999999999999 18.25L116.17 17.98L110.74 19.330000000000002V20.5L112.92999999999999 20.8V33.7C112.92999999999999 35.26 112.89999999999999 36.82 112.86999999999999 38.38L110.83 38.77ZM127.63 26.68C129.16 26.68 130.20999999999998 27.700000000000003 130.20999999999998 29.77C130.20999999999998 30.85 129.85 31.48 128.29 31.48H124.24C124.47999999999999 27.91 126.07 26.68 127.63 26.68ZM127.78 40.42C130.87 40.42 132.51999999999998 39.13 133.78 36.94L132.97 36.28C131.89 37.51 130.63 38.05 128.92 38.05C126.25 38.05 124.36 36.31 124.21 32.89H133.45C133.57 32.44 133.63 31.9 133.63 31.240000000000002C133.63 27.61 131.2 25.21 127.63 25.21C123.64 25.21 120.46 28.21 120.46 32.980000000000004C120.46 37.72 123.39999999999999 40.42 127.78 40.42Z" fill="#0e2240"/><path d="M144.97 40V38.59L149.08 38.14H149.83L154 38.59V40ZM147.46 40Q147.52 38.47 147.535 36.94Q147.55 35.41 147.55 33.835Q147.55 32.26 147.55 30.7V29.41Q147.55 27.85 147.55 26.29Q147.55 24.73 147.535 23.17Q147.52 21.61 147.46 20.08H151.51Q151.48 21.58 151.45 23.14Q151.42 24.7 151.42 26.26Q151.42 27.82 151.42 29.41V30.7Q151.42 32.23 151.42 33.79Q151.42 35.35 151.45 36.895Q151.48 38.44 151.51 40ZM144.97 21.49V20.08H154V21.49L149.83 21.94H149.08ZM156.19 40V38.77L159.25 38.17H160.69L163.6 38.77V40ZM158.11 40Q158.14 39.31 158.155 38.185Q158.17 37.06 158.185 35.845Q158.2 34.63 158.2 33.7V32.11Q158.2 31.27 158.185 30.7Q158.17 30.13 158.155 29.62Q158.14 29.11 158.11 28.51L155.98 28.24V27.13L160.99 25.21L161.47 25.51L161.77 28.93V28.99V33.7Q161.77 34.63 161.785 35.845Q161.8 37.06 161.815 38.185Q161.83 39.31 161.86 40ZM165.31 40V38.77L168.31 38.17H169.75L172.72 38.77V40ZM167.17 40Q167.2 39.31 167.215 38.2Q167.23 37.09 167.245 35.875Q167.26 34.66 167.26 33.7V30.88Q167.26 29.08 166.765 28.405Q166.27 27.73 165.16 27.73Q164.53 27.73 163.87 27.955Q163.21 28.18 162.52 28.645Q161.83 29.11 161.08 29.86L160.84 28.3H161.26Q162.07 27.28 162.97 26.605Q163.87 25.93 164.845 25.57Q165.82 25.21 166.78 25.21Q168.73 25.21 169.78 26.5Q170.83 27.79 170.83 30.58V33.7Q170.83 34.66 170.845 35.875Q170.86 37.09 170.875 38.2Q170.89 39.31 170.92 40ZM177.67 27.43V25.63H183.13V27.43ZM179.68 40.42Q177.91 40.42 176.875 39.52Q175.84 38.62 175.84 36.64Q175.84 35.98 175.855 35.365Q175.87 34.75 175.87 33.88V27.43H173.65V25.9L177.28 25.45L175.84 26.53L177.22 21.49H179.62L179.47 26.23V26.83V36.31Q179.47 37.42 179.905 37.93Q180.34 38.44 181.06 38.44Q181.54 38.44 181.96 38.245Q182.38 38.05 182.89 37.69L183.61 38.44Q183.22 39.07 182.65 39.52Q182.08 39.97 181.345 40.195Q180.61 40.42 179.68 40.42ZM191.95 40.42Q189.76 40.42 188.11 39.55Q186.46 38.68 185.545 37.015Q184.63 35.35 184.63 32.98Q184.63 30.58 185.59 28.84Q186.55 27.1 188.185 26.155Q189.82 25.21 191.8 25.21Q193.6 25.21 194.935 25.96Q196.27 26.71 197.035 28.06Q197.8 29.41 197.8 31.24Q197.8 31.75 197.755 32.155Q197.71 32.56 197.62 32.89H186.22V31.48H192.46Q193.66 31.48 194.02 31.03Q194.38 30.58 194.38 29.77Q194.38 28.72 194.05 28.03Q193.72 27.34 193.135 27.01Q192.55 26.68 191.8 26.68Q190.96 26.68 190.165 27.235Q189.37 27.79 188.875 29.05Q188.38 30.31 188.38 32.5Q188.38 34.33 188.98 35.575Q189.58 36.82 190.645 37.435Q191.71 38.05 193.09 38.05Q194.38 38.05 195.355 37.615Q196.33 37.18 197.14 36.28L197.95 36.94Q197.32 38.02 196.51 38.8Q195.7 39.58 194.59 40Q193.48 40.42 191.95 40.42ZM199.36 40V38.77L202.48 38.17H203.89L207.16 38.77V40ZM201.37 40Q201.4 38.95 201.415 37.9Q201.43 36.85 201.445 35.8Q201.46 34.75 201.46 33.7V20.8L199.27 20.5V19.33L204.7 17.98L205.15 18.25L205.03 22.51V33.7Q205.03 34.75 205.045 35.8Q205.06 36.85 205.075 37.9Q205.09 38.95 205.12 40ZM208.66 40V38.77L211.78 38.17H213.19L216.46 38.77V40ZM210.67 40Q210.7 38.95 210.715 37.9Q210.73 36.85 210.745 35.8Q210.76 34.75 210.76 33.7V20.8L208.57 20.5V19.33L214 17.98L214.45 18.25L214.33 22.51V33.7Q214.33 34.75 214.345 35.8Q214.36 36.85 214.375 37.9Q214.39 38.95 214.42 40ZM218.17 40V38.77L221.2 38.17H222.64L225.58 38.77V40ZM220.06 40Q220.09 39.31 220.105 38.185Q220.12 37.06 220.135 35.845Q220.15 34.63 220.15 33.7V32.29Q220.15 31.06 220.135 30.235Q220.12 29.41 220.06 28.51L217.93 28.24V27.13L223.33 25.21L223.81 25.51L223.72 29.74V33.7Q223.72 34.63 223.735 35.845Q223.75 37.06 223.765 38.185Q223.78 39.31 223.81 40ZM221.8 22.6Q220.84 22.6 220.195 22Q219.55 21.4 219.55 20.47Q219.55 19.51 220.195 18.91Q220.84 18.31 221.8 18.31Q222.73 18.31 223.39 18.91Q224.05 19.51 224.05 20.47Q224.05 21.4 223.39 22Q222.73 22.6 221.8 22.6ZM232.99 47.02Q230.89 47.02 229.615 46.54Q228.34 46.06 227.755 45.265Q227.17 44.47 227.17 43.51Q227.17 42.73 227.575 42.07Q227.98 41.41 228.88 40.84Q229.78 40.27 231.22 39.82L231.52 40.06Q230.98 40.48 230.635 40.915Q230.29 41.35 230.14 41.8Q229.99 42.25 229.99 42.82Q229.99 43.69 230.41 44.275Q230.83 44.86 231.655 45.145Q232.48 45.43 233.71 45.43Q235.36 45.43 236.44 45.085Q237.52 44.74 238.06 44.125Q238.6 43.51 238.6 42.76Q238.6 41.8 237.97 41.185Q237.34 40.57 235.84 40.57H232.63Q231.97 40.57 231.4 40.525Q230.83 40.48 230.38 40.39V40.27Q229.24 39.97 228.64 39.325Q228.04 38.68 228.04 37.69Q228.04 36.79 228.655 35.89Q229.27 34.99 230.59 33.94V33.61L231.67 34.12Q231.13 34.69 230.875 35.14Q230.62 35.59 230.62 36.07Q230.62 36.85 231.1 37.21Q231.58 37.57 232.6 37.57H236.11Q238.06 37.57 239.26 38.065Q240.46 38.56 241.015 39.445Q241.57 40.33 241.57 41.56Q241.57 42.61 241 43.585Q240.43 44.56 239.35 45.34Q238.27 46.12 236.665 46.57Q235.06 47.02 232.99 47.02ZM233.65 34.96Q231.82 34.96 230.515 34.375Q229.21 33.79 228.535 32.695Q227.86 31.6 227.86 30.1Q227.86 28.6 228.55 27.505Q229.24 26.41 230.545 25.81Q231.85 25.21 233.68 25.21Q234.73 25.21 235.6 25.405Q236.47 25.6 237.145 25.975Q237.82 26.35 238.33 26.86L238.42 26.95Q238.93 27.55 239.215 28.345Q239.5 29.14 239.5 30.1Q239.5 31.57 238.795 32.665Q238.09 33.76 236.785 34.36Q235.48 34.96 233.65 34.96ZM233.62 33.7Q234.46 33.7 235.045 33.235Q235.63 32.77 235.93 31.945Q236.23 31.12 236.23 30.01Q236.23 28.93 235.93 28.135Q235.63 27.34 235.075 26.92Q234.52 26.5 233.71 26.5Q232.9 26.5 232.315 26.95Q231.73 27.4 231.43 28.195Q231.13 28.99 231.13 30.1Q231.13 31.18 231.415 31.99Q231.7 32.8 232.255 33.25Q232.81 33.7 233.62 33.7ZM237.28 27.58V26.68H237.49L241.3 25.18L241.75 25.48V27.58ZM250.33 40.42Q248.14 40.42 246.49 39.55Q244.84 38.68 243.925 37.015Q243.01 35.35 243.01 32.98Q243.01 30.58 243.97 28.84Q244.93 27.1 246.565 26.155Q248.2 25.21 250.18 25.21Q251.98 25.21 253.315 25.96Q254.65 26.71 255.415 28.06Q256.18 29.41 256.18 31.24Q256.18 31.75 256.135 32.155Q256.09 32.56 256 32.89H244.6V31.48H250.84Q252.04 31.48 252.4 31.03Q252.76 30.58 252.76 29.77Q252.76 28.72 252.43 28.03Q252.1 27.34 251.515 27.01Q250.93 26.68 250.18 26.68Q249.34 26.68 248.545 27.235Q247.75 27.79 247.255 29.05Q246.76 30.31 246.76 32.5Q246.76 34.33 247.36 35.575Q247.96 36.82 249.025 37.435Q250.09 38.05 251.47 38.05Q252.76 38.05 253.735 37.615Q254.71 37.18 255.52 36.28L256.33 36.94Q255.7 38.02 254.89 38.8Q254.08 39.58 252.97 40Q251.86 40.42 250.33 40.42ZM258.37 40V38.77L261.43 38.17H262.87L265.78 38.77V40ZM260.29 40Q260.32 39.31 260.335 38.185Q260.35 37.06 260.365 35.845Q260.38 34.63 260.38 33.7V32.11Q260.38 31.27 260.365 30.7Q260.35 30.13 260.335 29.62Q260.32 29.11 260.29 28.51L258.16 28.24V27.13L263.17 25.21L263.65 25.51L263.95 28.93V28.99V33.7Q263.95 34.63 263.965 35.845Q263.98 37.06 263.995 38.185Q264.01 39.31 264.04 40ZM267.49 40V38.77L270.49 38.17H271.93L274.9 38.77V40ZM269.35 40Q269.38 39.31 269.395 38.2Q269.41 37.09 269.425 35.875Q269.44 34.66 269.44 33.7V30.88Q269.44 29.08 268.945 28.405Q268.45 27.73 267.34 27.73Q266.71 27.73 266.05 27.955Q265.39 28.18 264.7 28.645Q264.01 29.11 263.26 29.86L263.02 28.3H263.44Q264.25 27.28 265.15 26.605Q266.05 25.93 267.025 25.57Q268 25.21 268.96 25.21Q270.91 25.21 271.96 26.5Q273.01 27.79 273.01 30.58V33.7Q273.01 34.66 273.025 35.875Q273.04 37.09 273.055 38.2Q273.07 39.31 273.1 40ZM284.02 40.42Q281.8 40.42 280.18 39.52Q278.56 38.62 277.675 36.955Q276.79 35.29 276.79 32.95Q276.79 30.49 277.78 28.765Q278.77 27.04 280.45 26.125Q282.13 25.21 284.17 25.21Q285.64 25.21 286.84 25.765Q288.04 26.32 288.82 27.25Q289.6 28.18 289.72 29.32Q289.54 30.01 289.135 30.34Q288.73 30.67 288.04 30.67Q287.23 30.67 286.72 30.16Q286.21 29.65 286.09 28.57L285.58 26.17L287.38 27.37Q286.66 26.98 285.955 26.83Q285.25 26.68 284.59 26.68Q283.51 26.68 282.58 27.295Q281.65 27.91 281.095 29.2Q280.54 30.49 280.54 32.44Q280.54 34.39 281.155 35.62Q281.77 36.85 282.805 37.45Q283.84 38.05 285.1 38.05Q285.82 38.05 286.495 37.885Q287.17 37.72 287.785 37.33Q288.4 36.94 288.97 36.25L289.81 36.94Q289.24 38.05 288.43 38.83Q287.62 39.61 286.54 40.015Q285.46 40.42 284.02 40.42ZM299.02 40.42Q296.83 40.42 295.18 39.55Q293.53 38.68 292.615 37.015Q291.7 35.35 291.7 32.98Q291.7 30.58 292.66 28.84Q293.62 27.1 295.255 26.155Q296.89 25.21 298.87 25.21Q300.67 25.21 302.005 25.96Q303.34 26.71 304.105 28.06Q304.87 29.41 304.87 31.24Q304.87 31.75 304.825 32.155Q304.78 32.56 304.69 32.89H293.29V31.48H299.53Q300.73 31.48 301.09 31.03Q301.45 30.58 301.45 29.77Q301.45 28.72 301.12 28.03Q300.79 27.34 300.205 27.01Q299.62 26.68 298.87 26.68Q298.03 26.68 297.235 27.235Q296.44 27.79 295.945 29.05Q295.45 30.31 295.45 32.5Q295.45 34.33 296.05 35.575Q296.65 36.82 297.715 37.435Q298.78 38.05 300.16 38.05Q301.45 38.05 302.425 37.615Q303.4 37.18 304.21 36.28L305.02 36.94Q304.39 38.02 303.58 38.8Q302.77 39.58 301.66 40Q300.55 40.42 299.02 40.42Z" fill="#1450a3"/></svg></a><button class="gs-menu" aria-label="Menu" aria-expanded="false" onclick="var n=this.nextElementSibling;n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button><nav class="gs-nav" aria-label="Main"><div class="gs-dd on"><button type="button" aria-haspopup="true">Technologies</button><div class="gs-sub"><a href="../../technologies.html" class=on>All technologies<small>Reports, concept maps and explainers for 21 technologies</small></a><a href="../../tech/solar-pv.html">Solar PV</a><a href="../../tech/onshore-wind.html">Onshore wind</a><a href="../../tech/offshore-wind.html">Offshore wind</a><a href="../../tech/battery-storage.html">Battery storage</a><a href="../../tech/hydropower.html">Hydropower</a><a href="../../tech/nuclear.html">Nuclear</a><a href="../../tech/gas-power.html">Gas power</a><a href="../../tech/hydrogen.html">Hydrogen</a><a href="../../tech/transmission.html">Transmission</a></div></div><div class="gs-dd"><button type="button" aria-haspopup="true">Data</button><div class="gs-sub wide"><b class="gs-sh">Maps</b><a href="../../map.html">Power plants<small>Every plant on one map, with sources</small></a><a href="../../datacenters.html">Data centers<small>Data-centre sites worldwide</small></a><a href="../../infra-map.html">Energy infrastructure<small>Lines, substations and pipelines</small></a><a href="../../ogim.html">Oil and gas<small>Wells, pipelines and terminals worldwide</small></a><a href="../../geothermal-map.html">Geothermal potential<small>Heat flow, depth to heat and plants by type</small></a><b class="gs-sh">Markets and grids</b><a href="../../electricity.html">Electricity by country<small>Generation, demand and mix</small></a><a href="../../fuel-prices.html">Fuel prices<small>Gas, oil and coal prices</small></a><a href="../../uk-carbon.html">UK grid carbon<small>Carbon intensity, updated nightly</small></a><a href="../../grid-hours.html">Grid carbon by hour</a><a href="../../ev-market.html">EV market</a><a href="../../energy-explorer.html">Energy explorer</a><b class="gs-sh">Files</b><a href="../../tables.html">Tables and downloads<small>The same records as tables and CSV</small></a><a href="../../sources.html">Sources and licences</a></div></div><div class="gs-dd"><button type="button" aria-haspopup="true">Research</button><div class="gs-sub"><a href="../../reports-library.html">Reports<small>Technology, grid and country reports</small></a><a href="../../reports.html">Cost intelligence<small>Global prices, regions and countries</small></a><a href="../../research/index.html">Research studies<small>Pre-registered studies</small></a></div></div><div class="gs-dd"><button type="button" aria-haspopup="true">Tools</button><div class="gs-sub"><a href="../../tools.html">All tools<small>Calculators and explorers, grouped by technology</small></a><a href="../../tools.html#h-solar-pv">Solar PV tools</a><a href="../../tools.html#h-battery-storage">Battery storage tools</a><a href="../../tools.html#h-electric-vehicles">Electric vehicle tools</a><a href="../../tools.html#h-power-grids">Power grid tools</a><a href="../../tools.html#h-oil-gas-coal">Oil, gas and coal tools</a><a href="../../tools.html#h-all-energy">All-energy tools</a></div></div><div class="gs-dd"><button type="button" aria-haspopup="true">Media</button><div class="gs-sub"><a href="../../news.html">News<small>Energy news and research, by technology</small></a><a href="../../podcast.html">Podcast<small>Monthly episodes, with chapters and transcripts</small></a><a href="../../video.html">Video<small>Short explainers</small></a></div></div><div class="gs-dd"><button type="button" aria-haspopup="true">About</button><div class="gs-sub"><a href="../../services.html">Services</a><a href="../../about.html">About</a><a href="../../methodology.html">Methodology<small>How every value is checked</small></a><a href="../../contact.html">Contact</a></div></div></nav></header><div class="th-tabbar"><nav class="th-tabs" aria-label="Hydrogen and fuel cells pages"><a href="../hydrogen.html">Report</a><a href="../green-hydrogen-plant/hydrogen.html">Electrolysis plant anatomy</a><a href="../green-hydrogen-plant-3d/hydrogen.html" class=on aria-current=page>Electrolysis plant in 3D</a></nav></div><header class="ja-hero"><div class="ja-wrap"><p class="ja-kicker">Hydrogen · PEM electrolysis</p><h1>Green hydrogen plant in 3D</h1><p class="ja-lead">The same plant as a model you can turn: the power supply and rectifiers, the electrolyser hall, the gas separators, the purification, compression and storage of the hydrogen, and the truck and pipeline connection. The part numbers are the same as in the anatomy drawing.</p><p class="ja-tip">Drag to orbit and scroll to zoom. The buttons jump to the whole plant, the exploded stack or the section through one cell; Running pauses the flows, and the numbered pins and buttons pick out each part. The model is schematic: distances are shortened and the cell layers are enlarged.</p></div></header><div class="m3d-wrap">
+<main class="h2-page">
+  <header class="h2-header">
+    <div class="h2-title-block">
+      <span class="h2-fig">Fig 2 · Interactive WebGL 3D</span>
+      <h1 class="h2-title">Generic Green Hydrogen Plant (PEM Electrolysis)</h1>
+    </div>
+    <div class="h2-controls">
+      <button id="btn-plant" type="button" class="h2-btn active">Plant 3D</button>
+      <button id="btn-explode" type="button" class="h2-btn">Explode Stack</button>
+      <button id="btn-section" type="button" class="h2-btn">Cell Section</button>
+      <button id="btn-run" type="button" class="h2-btn"><span class="h2-dot"></span><span id="run-label">Running</span></button>
+      <button id="btn-reset" type="button" class="h2-btn">Reset View</button>
+    </div>
+  </header>
+
+  <section class="h2-card">
+    <div id="viewport">
+      <canvas id="gl"></canvas>
+      <svg id="pins-svg" xmlns="http://www.w3.org/2000/svg" aria-label="Interactive numbered component pins"></svg>
+      <div class="hud-tl" id="hud-hint">Drag to orbit · Scroll/pinch to zoom · Click pins 1–14</div>
+    </div>
+    <div class="h2-legend" aria-label="Process flow colour legend">
+      <span class="h2-legend-item"><span class="h2-swatch" style="background:#d97706"></span>Power (AC / DC)</span>
+      <span class="h2-legend-item"><span class="h2-swatch" style="background:#2563eb"></span>Water (Deionized / Cooling)</span>
+      <span class="h2-legend-item"><span class="h2-swatch" style="background:#059669"></span>Hydrogen (H₂)</span>
+      <span class="h2-legend-item"><span class="h2-swatch" style="background:#e11d48"></span>Oxygen (O₂)</span>
+    </div>
+    <div class="h2-info-bar">
+      <div id="h2-info-text" class="h2-info-text">
+        <span class="h2-info-fn">Click any numbered pin (1–14) or part button below to inspect its function.</span>
+      </div>
+      <div id="h2-status" class="h2-status">WEBGL 3D PLANT · FLOWS ACTIVE</div>
+    </div>
+  </section>
+
+  <section class="h2-parts-grid" aria-label="Numbered green hydrogen plant components">
+    <button type="button" class="h2-part-btn" data-part="substation"><span class="h2-part-badge">1</span><span>Electricity supply and substation</span></button><button type="button" class="h2-part-btn" data-part="rectifiers"><span class="h2-part-badge">2</span><span>Transformers and rectifiers</span></button><button type="button" class="h2-part-btn" data-part="water_treatment"><span class="h2-part-badge">3</span><span>Water treatment</span></button><button type="button" class="h2-part-btn" data-part="pem_stack"><span class="h2-part-badge">4</span><span>PEM electrolyser stack</span></button><button type="button" class="h2-part-btn" data-part="cell_layers"><span class="h2-part-badge">5</span><span>Cell layers (membrane, electrodes, bipolar plates)</span></button><button type="button" class="h2-part-btn" data-part="h2_separator"><span class="h2-part-badge">6</span><span>Hydrogen gas-liquid separator</span></button><button type="button" class="h2-part-btn" data-part="o2_separator"><span class="h2-part-badge">7</span><span>Oxygen separator and vent</span></button><button type="button" class="h2-part-btn" data-part="cooling_system"><span class="h2-part-badge">8</span><span>Cooling system</span></button><button type="button" class="h2-part-btn" data-part="purification"><span class="h2-part-badge">9</span><span>Hydrogen purification and drying</span></button><button type="button" class="h2-part-btn" data-part="compressors"><span class="h2-part-badge">10</span><span>Compressors</span></button><button type="button" class="h2-part-btn" data-part="storage_vessels"><span class="h2-part-badge">11</span><span>Hydrogen storage vessels</span></button><button type="button" class="h2-part-btn" data-part="dispatch"><span class="h2-part-badge">12</span><span>Truck loading and pipeline connection</span></button><button type="button" class="h2-part-btn" data-part="flare_vent"><span class="h2-part-badge">13</span><span>Flare and safety vent</span></button><button type="button" class="h2-part-btn" data-part="control_building"><span class="h2-part-badge">14</span><span>Control building</span></button>
+  </section>
+
+  <section class="h2-notes" aria-label="Assumed dimensions and scale notes">
+    <div>
+      <h3>Assumed Representative Sizes</h3>
+      <ul><li>Plant layout: generic multi-megawatt modular PEM green hydrogen facility arranged left-to-right from power intake to hydrogen dispatch</li><li>Electrolyser hall: industrial steel-framed hall (~24 m × 14 m × 9 m representative envelope) housing twin modular PEM stack skids</li><li>PEM cell stack: compressed frame of repeating cells (~0.6–1.2 m active plate width class) clamped between heavy end plates by tie rods</li><li>Process train: vertical gas-liquid separators (~3–4 m vessel height class), twin PSA dryer columns, multi-stage compressor skid, and horizontal high-pressure storage cylinders</li></ul>
+    </div>
+    <div>
+      <h3>Not to Scale</h3>
+      <ul><li>Overall site footprint and hazardous-area safety setbacks (between substation, electrolyser hall, storage bank, truck bay, and flare stack) are compressed so the entire plant fits one view.</li><li>Pipe diameters, DC busbars, cooling fan blades, and storage vessel walls are thickened for visual clarity at overview scale.</li><li>In the exploded stack and single-cell section views, the polymer membrane, catalyst layers, porous transport layers, and bipolar plate flow channels are magnified by orders of magnitude relative to actual micrometre-to-millimetre thicknesses.</li></ul>
+    </div>
+  </section>
+</main>
+
+<script>
+(() => {
+  const PARTS = [{"num":1,"id":"substation","name":"Electricity supply and substation","fn":"Renewable power intake and high-voltage switchyard delivering grid or dedicated wind/solar power to the plant.","group":"power"},{"num":2,"id":"rectifiers","name":"Transformers and rectifiers","fn":"Step-down transformers and power rectifiers converting medium-voltage AC into controlled low-voltage DC for electrolysis.","group":"power"},{"num":3,"id":"water_treatment","name":"Water treatment","fn":"Reverse-osmosis and electrodeionization skid producing ultra-pure deionized feed water for the PEM stacks.","group":"water"},{"num":4,"id":"pem_stack","name":"PEM electrolyser stack","fn":"Series-connected proton-exchange-membrane cell stacks housed in the electrolyser hall splitting water with DC power.","group":"electrolysis"},{"num":5,"id":"cell_layers","name":"Cell layers (membrane, electrodes, bipolar plates)","fn":"Repeating PEM cell assembly of solid polymer membrane, anode/cathode catalyst layers, porous transport layers, and bipolar plates.","group":"electrolysis"},{"num":6,"id":"h2_separator","name":"Hydrogen gas-liquid separator","fn":"Vertical knock-out vessel separating wet cathode hydrogen gas from entrained process water.","group":"h2"},{"num":7,"id":"o2_separator","name":"Oxygen separator and vent","fn":"Anode gas-liquid separator returning recirculated water to the stack while safely venting oxygen to atmosphere.","group":"o2"},{"num":8,"id":"cooling_system","name":"Cooling system","fn":"Closed-loop heat exchangers and dry coolers rejecting waste heat from the stacks, rectifiers, and compressors.","group":"cooling"},{"num":9,"id":"purification","name":"Hydrogen purification and drying","fn":"Catalytic deoxidizer (DeOxo) and twin-bed PSA/desiccant dryers removing residual oxygen and moisture to high purity.","group":"h2"},{"num":10,"id":"compressors","name":"Compressors","fn":"Multi-stage diaphragm or reciprocating compressors raising dry hydrogen from electrolyser pressure to storage and export pressure.","group":"h2"},{"num":11,"id":"storage_vessels","name":"Hydrogen storage vessels","fn":"Bank of high-pressure cylindrical buffer vessels storing compressed green hydrogen between production and dispatch.","group":"h2"},{"num":12,"id":"dispatch","name":"Truck loading and pipeline connection","fn":"Metered export manifold feeding both tube-trailer loading bays and an industrial hydrogen pipeline tie-in.","group":"h2"},{"num":13,"id":"flare_vent","name":"Flare and safety vent","fn":"Elevated relief vent and safety flare stack for safe depressurization and emergency hydrogen disposal.","group":"safety"},{"num":14,"id":"control_building","name":"Control building","fn":"Operations room housing SCADA, safety PLC, gas-detection panels, and power/process dispatch controls.","group":"control"}];
+  const WORLD = {"ground":{"x":-210,"y":-102,"w":420,"d":204},"slabBottom":-10,"groundZ":0,"substation":{"x":-198,"y":-88,"w":54,"d":52},"rectifiers":{"x":-146,"y":-22,"w":42,"d":58},"waterTreatment":{"x":-196,"y":28,"w":44,"d":56},"hall":{"x":-88,"y":-42,"w":94,"d":68,"h":40},"stacks":[{"x":-74,"y":-24,"w":30,"d":18,"h":16,"hero":false},{"x":-34,"y":-24,"w":30,"d":18,"h":16,"hero":true}],"cooling":{"x":-74,"y":-92,"w":72,"d":34},"o2Separator":{"x":24,"y":-62,"r":9.5,"h":28,"ventH":52},"h2Separator":{"x":26,"y":-14,"r":9.5,"h":28},"purification":{"x":56,"y":-38,"w":34,"d":36},"compressors":{"x":64,"y":20,"w":44,"d":34},"storage":{"x":118,"y":-56,"w":68,"d":44},"dispatch":{"x":122,"y":22,"w":76,"d":58},"flare":{"x":188,"y":-82,"baseR":6,"topR":2.2,"h":74},"controlBuilding":{"x":-36,"y":50,"w":62,"d":34,"h":20}};
+  const byId = Object.fromEntries(PARTS.map((p) => [p.id, p]));
+
+  const canvas = document.getElementById("gl");
+  const pinsSvg = document.getElementById("pins-svg");
+  const viewport = document.getElementById("viewport");
+  const infoText = document.getElementById("h2-info-text");
+  const statusEl = document.getElementById("h2-status");
+  const btnPlant = document.getElementById("btn-plant");
+  const btnExplode = document.getElementById("btn-explode");
+  const btnSection = document.getElementById("btn-section");
+  const btnRun = document.getElementById("btn-run");
+  const btnReset = document.getElementById("btn-reset");
+  const runLabel = document.getElementById("run-label");
+
+  const gl = canvas.getContext("webgl", { antialias: true, alpha: false, preserveDrawingBuffer: true });
+  if (!gl) {
+    document.getElementById("hud-hint").textContent = "WebGL unavailable in this browser.";
+    return;
+  }
+
+  // ---- Minimal Matrix & Vector Math (Z-up world -> Y-up camera) ----
+  const M4 = {
+    identity() { return new Float32Array([1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1]); },
+    mul(a, b) {
+      const o = new Float32Array(16);
+      for (let c = 0; c < 4; c++) {
+        for (let r = 0; r < 4; r++) {
+          o[c*4+r] = a[r]*b[c*4] + a[4+r]*b[c*4+1] + a[8+r]*b[c*4+2] + a[12+r]*b[c*4+3];
+        }
+      }
+      return o;
+    },
+    perspective(fovRad, aspect, near, far) {
+      const f = 1 / Math.tan(fovRad / 2);
+      const nf = 1 / (near - far);
+      return new Float32Array([
+        -f / aspect, 0, 0, 0, // x east, y south, z up is left-handed: mirrored so the view matches the drawing
+        0, f, 0, 0,
+        0, 0, (far + near) * nf, -1,
+        0, 0, 2 * far * near * nf, 0,
+      ]);
+    },
+    lookAt(eye, target, up) {
+      let zx = eye[0] - target[0], zy = eye[1] - target[1], zz = eye[2] - target[2];
+      let rl = 1 / Math.hypot(zx, zy, zz); zx *= rl; zy *= rl; zz *= rl;
+      let xx = up[1]*zz - up[2]*zy, xy = up[2]*zx - up[0]*zz, xz = up[0]*zy - up[1]*zx;
+      rl = 1 / Math.hypot(xx, xy, xz); xx *= rl; xy *= rl; xz *= rl;
+      let yx = zy*xz - zz*xy, yy = zz*xx - zx*xz, yz = zx*xy - zy*xx;
+      return new Float32Array([
+        xx, yx, zx, 0,
+        xy, yy, zy, 0,
+        xz, yz, zz, 0,
+        -(xx*eye[0] + xy*eye[1] + xz*eye[2]),
+        -(yx*eye[0] + yy*eye[1] + yz*eye[2]),
+        -(zx*eye[0] + zy*eye[1] + zz*eye[2]),
+        1,
+      ]);
+    },
+    project(pt, vp, w, h) {
+      const x = pt[0], y = pt[1], z = pt[2];
+      const cx = vp[0]*x + vp[4]*y + vp[8]*z + vp[12];
+      const cy = vp[1]*x + vp[5]*y + vp[9]*z + vp[13];
+      const cw = vp[3]*x + vp[7]*y + vp[11]*z + vp[15];
+      if (cw <= 0.001) return null;
+      return [
+        ((cx / cw) * 0.5 + 0.5) * w,
+        (0.5 - (cy / cw) * 0.5) * h,
+        cw,
+      ];
+    },
+  };
+
+  // ---- Clean Architectural Light-Theme Shaders ----
+  const VS = `
+    attribute vec3 aPos;
+    attribute vec3 aNorm;
+    attribute vec3 aCol;
+    uniform mat4 uVP;
+    uniform mat4 uModel;
+    varying vec3 vNorm;
+    varying vec3 vCol;
+    varying vec3 vPos;
+    void main() {
+      vec4 wp = uModel * vec4(aPos, 1.0);
+      vPos = wp.xyz;
+      vNorm = normalize(mat3(uModel) * aNorm);
+      vCol = aCol;
+      gl_Position = uVP * wp;
+    }
+  `;
+  const FS = `
+    precision mediump float;
+    varying vec3 vNorm;
+    varying vec3 vCol;
+    varying vec3 vPos;
+    uniform float uDim;
+    uniform float uHighlight;
+    uniform float uShadowPass;
+    void main() {
+      if (uShadowPass > 0.5) {
+        gl_FragColor = vec4(0.10, 0.16, 0.26, 0.11);
+        return;
+      }
+      vec3 n = normalize(vNorm);
+      vec3 keyDir = normalize(vec3(0.30, 0.62, 0.74));
+      vec3 fillDir = normalize(vec3(0.80, 0.10, 0.42));
+      float key = max(dot(n, keyDir), 0.0);
+      float fill = max(dot(n, fillDir), 0.0);
+      float hemi = 0.5 + 0.5 * n.z;
+      vec3 lit = vCol * (0.50 + 0.38 * key + 0.14 * fill + 0.10 * hemi);
+      if (uHighlight > 0.5) {
+        lit = mix(lit, vec3(0.06, 0.55, 0.48), 0.22);
+      }
+      if (uDim > 0.5) {
+        lit = mix(lit, vec3(0.92, 0.94, 0.97), 0.58);
+      }
+      gl_FragColor = vec4(clamp(lit, 0.0, 1.0), 1.0);
+    }
+  `;
+
+  function compile(type, src) {
+    const s = gl.createShader(type);
+    gl.shaderSource(s, src);
+    gl.compileShader(s);
+    return s;
+  }
+  const prog = gl.createProgram();
+  gl.attachShader(prog, compile(gl.VERTEX_SHADER, VS));
+  gl.attachShader(prog, compile(gl.FRAGMENT_SHADER, FS));
+  gl.linkProgram(prog);
+  gl.useProgram(prog);
+
+  const loc = {
+    aPos: gl.getAttribLocation(prog, "aPos"),
+    aNorm: gl.getAttribLocation(prog, "aNorm"),
+    aCol: gl.getAttribLocation(prog, "aCol"),
+    uVP: gl.getUniformLocation(prog, "uVP"),
+    uModel: gl.getUniformLocation(prog, "uModel"),
+    uDim: gl.getUniformLocation(prog, "uDim"),
+    uHighlight: gl.getUniformLocation(prog, "uHighlight"),
+    uShadowPass: gl.getUniformLocation(prog, "uShadowPass"),
+  };
+
+  // ---- Geometry Builder (Z-up world coordinates) ----
+  function hexRgb(hex) {
+    const v = parseInt(hex.slice(1), 16);
+    return [((v >> 16) & 255) / 255, ((v >> 8) & 255) / 255, (v & 255) / 255];
+  }
+
+  class MeshBuilder {
+    constructor() { this.pos = []; this.norm = []; this.col = []; }
+    tri(a, b, c, n, rgb) {
+      this.pos.push(...a, ...b, ...c);
+      this.norm.push(...n, ...n, ...n);
+      this.col.push(...rgb, ...rgb, ...rgb);
+    }
+    quad(a, b, c, d, n, rgb) {
+      this.tri(a, b, c, n, rgb);
+      this.tri(a, c, d, n, rgb);
+    }
+    box(x, y, z, w, d, h, hex) {
+      const rgb = hexRgb(hex);
+      const x1 = x + w, y1 = y + d, z1 = z + h;
+      this.quad([x,y,z1],[x1,y,z1],[x1,y1,z1],[x,y1,z1],[0,0,1], rgb);
+      this.quad([x,y1,z],[x1,y1,z],[x1,y,z],[x,y,z],[0,0,-1], rgb);
+      this.quad([x,y1,z],[x,y1,z1],[x1,y1,z1],[x1,y1,z],[0,1,0], rgb);
+      this.quad([x1,y,z],[x1,y,z1],[x,y,z1],[x,y,z],[0,-1,0], rgb);
+      this.quad([x1,y,z],[x1,y1,z],[x1,y1,z1],[x1,y,z1],[1,0,0], rgb);
+      this.quad([x,y1,z],[x,y,z],[x,y,z1],[x,y1,z1],[-1,0,0], rgb);
+    }
+    cylZ(cx, cy, z0, z1, r0, r1, hex, segs = 18) {
+      const rgb = hexRgb(hex);
+      for (let i = 0; i < segs; i++) {
+        const a0 = (i / segs) * Math.PI * 2;
+        const a1 = ((i + 1) / segs) * Math.PI * 2;
+        const c0 = Math.cos(a0), s0 = Math.sin(a0), c1 = Math.cos(a1), s1 = Math.sin(a1);
+        const p00 = [cx + c0*r0, cy + s0*r0, z0];
+        const p10 = [cx + c1*r0, cy + s1*r0, z0];
+        const p11 = [cx + c1*r1, cy + s1*r1, z1];
+        const p01 = [cx + c0*r1, cy + s0*r1, z1];
+        const am = (a0 + a1) * 0.5;
+        const n = [Math.cos(am), Math.sin(am), 0];
+        this.quad(p00, p10, p11, p01, n, rgb);
+        this.tri([cx, cy, z1], p01, p11, [0,0,1], rgb);
+        this.tri([cx, cy, z0], p10, p00, [0,0,-1], rgb);
+      }
+    }
+    cylAxis(origin, dir, len, r, hex, segs = 16) {
+      const rgb = hexRgb(hex);
+      const dl = Math.hypot(dir[0], dir[1], dir[2]) || 1;
+      const w = [dir[0]/dl, dir[1]/dl, dir[2]/dl];
+      const ref = Math.abs(w[2]) < 0.9 ? [0,0,1] : [1,0,0];
+      let u = [w[1]*ref[2]-w[2]*ref[1], w[2]*ref[0]-w[0]*ref[2], w[0]*ref[1]-w[1]*ref[0]];
+      const ul = Math.hypot(...u) || 1; u = u.map(v => v/ul);
+      const v = [w[1]*u[2]-w[2]*u[1], w[2]*u[0]-w[0]*u[2], w[0]*u[1]-w[1]*u[0]];
+      const end = [origin[0]+w[0]*len, origin[1]+w[1]*len, origin[2]+w[2]*len];
+      for (let i = 0; i < segs; i++) {
+        const a0 = (i / segs) * Math.PI * 2;
+        const a1 = ((i + 1) / segs) * Math.PI * 2;
+        const c0 = Math.cos(a0), s0 = Math.sin(a0), c1 = Math.cos(a1), s1 = Math.sin(a1);
+        const n0 = [u[0]*c0+v[0]*s0, u[1]*c0+v[1]*s0, u[2]*c0+v[2]*s0];
+        const n1 = [u[0]*c1+v[0]*s1, u[1]*c1+v[1]*s1, u[2]*c1+v[2]*s1];
+        const nm = [(n0[0]+n1[0])*0.5, (n0[1]+n1[1])*0.5, (n0[2]+n1[2])*0.5];
+        const p00 = [origin[0]+n0[0]*r, origin[1]+n0[1]*r, origin[2]+n0[2]*r];
+        const p10 = [origin[0]+n1[0]*r, origin[1]+n1[1]*r, origin[2]+n1[2]*r];
+        const p11 = [end[0]+n1[0]*r, end[1]+n1[1]*r, end[2]+n1[2]*r];
+        const p01 = [end[0]+n0[0]*r, end[1]+n0[1]*r, end[2]+n0[2]*r];
+        this.quad(p00, p10, p11, p01, nm, rgb);
+        this.tri(end, p01, p11, w, rgb);
+        this.tri(origin, p10, p00, [-w[0],-w[1],-w[2]], rgb);
+      }
+    }
+    pipe(pts, r, hex) {
+      for (let i = 0; i < pts.length - 1; i++) {
+        const a = pts[i], b = pts[i+1];
+        const d = [b[0]-a[0], b[1]-a[1], b[2]-a[2]];
+        const len = Math.hypot(...d);
+        if (len > 0.01) this.cylAxis(a, d, len, r, hex, 10);
+      }
+    }
+    upload() {
+      const makeBuf = (arr) => {
+        const b = gl.createBuffer();
+        gl.bindBuffer(gl.ARRAY_BUFFER, b);
+        gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(arr), gl.STATIC_DRAW);
+        return b;
+      };
+      return {
+        pos: makeBuf(this.pos),
+        norm: makeBuf(this.norm),
+        col: makeBuf(this.col),
+        count: this.pos.length / 3,
+      };
+    }
+  }
+
+  function makePartGroup(id, fn, castShadow = true) {
+    const mb = new MeshBuilder();
+    fn(mb);
+    return { id, mesh: mb.upload(), castShadow };
+  }
+
+  // ---- Build Scene 1: Full 3D Green Hydrogen Plant ----
+  const plantGroups = [];
+  const plantFlows = []; // { pts, color, speed, r, part }
+  const fanCenters = [];
+
+  // Ground pad
+  plantGroups.push(makePartGroup("_ground", (m) => {
+    const g = WORLD.ground;
+    m.box(g.x, g.y, -10, g.w, g.d, 10, "#dde3ec");
+    m.box(g.x + 2, g.y + 2, 0, g.w - 4, g.d - 4, 0.3, "#f1f4f8");
+    m.box(96, 20, 0.3, 108, 76, 0.2, "#e2e8f0");
+    m.box(-156, 36, 0.3, 254, 10, 0.2, "#e5ebf2");
+  }, false));
+
+  // 1. Electricity supply and substation
+  plantGroups.push(makePartGroup("substation", (m) => {
+    const s = WORLD.substation;
+    m.box(s.x, s.y, 0.3, s.w, s.d, 1.4, "#e2e8f0");
+    for (const py of [s.y + 8, s.y + 40]) m.box(s.x + 8, py, 1.7, 3, 3, 34, "#94a3b8");
+    m.box(s.x + 7, s.y + 6, 33.5, 4.5, 39, 2.8, "#94a3b8");
+    for (const iy of [s.y + 13, s.y + 25, s.y + 37]) {
+      m.cylZ(s.x + 9.2, iy, 28, 33.5, 1.3, 1.3, "#f8fafc", 12);
+      m.box(s.x + 22, iy - 2.2, 1.7, 5, 4.4, 11, "#cbd5e1");
+      m.cylZ(s.x + 24.5, iy, 12.7, 17, 1.1, 0.9, "#d97706", 10);
+      const line = [[-210, iy, 41], [s.x + 9.2, iy, 31], [s.x + 24.5, iy, 16]];
+      m.pipe(line, 0.65, "#78350f");
+      plantFlows.push({ pts: line, color: "#f59e0b", speed: 34, r: 0.95, part: "substation" });
+    }
+    m.box(s.x + 33, s.y + 12, 1.7, 16, 26, 15, "#94a3b8");
+    m.cylAxis([s.x + 36, s.y + 16, 19.5], [0, 1, 0], 18, 2.3, "#e2e8f0", 14);
+    const mvLine = [[s.x + 41, s.y + 38, 12], [s.x + 41, -30, 12], [-134, -30, 12], [-134, -18, 12]];
+    m.pipe(mvLine, 1.0, "#78350f");
+    plantFlows.push({ pts: mvLine, color: "#f59e0b", speed: 30, r: 1.35, part: "substation" });
+  }));
+
+  // 2. Transformers and rectifiers
+  plantGroups.push(makePartGroup("rectifiers", (m) => {
+    const r = WORLD.rectifiers;
+    m.box(r.x, r.y, 0.3, r.w, r.d, 1.4, "#e2e8f0");
+    for (const ty of [r.y + 5, r.y + 32]) {
+      m.box(r.x + 3, ty, 1.7, 15, 20, 14, "#94a3b8");
+      m.box(r.x + 21, ty, 1.7, 16, 20, 16.5, "#fde68a");
+    }
+    const dc1 = [[r.x + 37, r.y + 15, 13], [-86, r.y + 15, 13], [-74, -15, 13]];
+    const dc2 = [[r.x + 37, r.y + 42, 11], [-86, r.y + 42, 11], [-34, -15, 11]];
+    m.pipe(dc1, 1.3, "#b45309");
+    m.pipe(dc2, 1.3, "#b45309");
+    plantFlows.push({ pts: dc1, color: "#fbbf24", speed: 32, r: 1.65, part: "rectifiers" });
+    plantFlows.push({ pts: dc2, color: "#fbbf24", speed: 32, r: 1.65, part: "rectifiers" });
+  }));
+
+  // 3. Water treatment
+  plantGroups.push(makePartGroup("water_treatment", (m) => {
+    const w = WORLD.waterTreatment;
+    m.box(w.x, w.y, 0.3, w.w, w.d, 1.4, "#e2e8f0");
+    m.cylZ(w.x + 13, w.y + 16, 1.7, 24, 9.5, 9.5, "#60a5fa", 20);
+    m.box(w.x + 26, w.y + 8, 1.7, 14, 26, 2.2, "#94a3b8");
+    for (const rz of [6, 11.5, 17]) m.cylAxis([w.x + 27, w.y + 10, rz], [0, 1, 0], 22, 2.1, "#e2e8f0", 12);
+    m.box(w.x + 6, w.y + 34, 1.7, 20, 16, 11, "#bae6fd");
+    const wLine = [[w.x + 22, w.y + 16, 5], [-132, w.y + 16, 5], [-100, 12, 5], [-74, -8, 5]];
+    m.pipe(wLine, 1.1, "#1d4ed8");
+    plantFlows.push({ pts: wLine, color: "#38bdf8", speed: 24, r: 1.45, part: "water_treatment" });
+  }));
+
+  // Electrolyser Hall cutaway shell (neutral)
+  plantGroups.push(makePartGroup("_hall", (m) => {
+    const h = WORLD.hall;
+    m.box(h.x, h.y, 0.3, h.w, h.d, 1.6, "#e2e8f0");
+    m.box(h.x, h.y, 1.9, h.w, 3, h.h, "#e8edf3");
+    m.box(h.x, h.y + 3, 1.9, 3, h.d - 3, h.h * 0.55, "#e8edf3");
+    for (const cx of [h.x + 3, h.x + 46, h.x + h.w - 5]) {
+      m.box(cx, h.y + 2.5, 1.9, 2.8, 2.8, h.h, "#64748b");
+      m.box(cx, h.y + h.d - 4.5, 1.9, 2.8, 2.8, 12, "#64748b");
+    }
+    m.box(h.x - 1, h.y - 1, h.h + 1.9, h.w + 2, 22, 2.2, "#cbd5e1");
+    m.box(h.x + 3, h.y + 22, h.h - 4, h.w - 6, 3.2, 2.4, "#d97706");
+  }));
+
+  // 4. PEM electrolyser stack & 5. Cell layers
+  plantGroups.push(makePartGroup("pem_stack", (m) => {
+    WORLD.stacks.forEach((st) => {
+      m.box(st.x - 3, st.y - 3, 1.9, st.w + 6, st.d + 6, 3.2, "#475569");
+      m.box(st.x, st.y, 5.1, 3.4, st.d, st.h, "#94a3b8");
+      m.box(st.x + st.w - 3.4, st.y, 5.1, 3.4, st.d, st.h, "#94a3b8");
+      const n = 10, step = (st.w - 6.8) / n;
+      for (let i = 0; i < n; i++) {
+        if (st.hero && i >= 3 && i <= 6) continue;
+        m.box(st.x + 3.4 + i * step, st.y + 1, 5.8, step - 0.4, st.d - 2, st.h - 1.6, i % 2 === 0 ? "#6ee7b7" : "#e2e8f0");
+      }
+      const wMan = [[st.x + 3, st.y + st.d + 2, 7], [st.x + st.w - 3, st.y + st.d + 2, 7]];
+      const hMan = [[st.x + 4, st.y + st.d / 2, st.h + 6], [st.x + st.w - 2, st.y + st.d / 2, st.h + 6]];
+      m.pipe(wMan, 0.85, "#1d4ed8");
+      m.pipe(hMan, 0.95, "#047857");
+      plantFlows.push({ pts: wMan, color: "#38bdf8", speed: 20, r: 1.15, part: "pem_stack" });
+      plantFlows.push({ pts: hMan, color: "#10b981", speed: 28, r: 1.25, part: "pem_stack" });
+    });
+  }));
+
+  plantGroups.push(makePartGroup("cell_layers", (m) => {
+    const st = WORLD.stacks[1];
+    const n = 10, step = (st.w - 6.8) / n;
+    for (let i = 3; i <= 6; i++) {
+      m.box(st.x + 3.4 + i * step, st.y + 0.8, 5.6, step - 0.35, st.d - 1.6, st.h - 1.2, i % 2 === 0 ? "#34d399" : "#f59e0b");
+    }
+  }));
+
+  // 6. Hydrogen gas-liquid separator
+  plantGroups.push(makePartGroup("h2_separator", (m) => {
+    const h2s = WORLD.h2Separator;
+    m.box(h2s.x - 13, h2s.y - 12, 0.3, 26, 24, 1.4, "#e2e8f0");
+    m.cylZ(h2s.x, h2s.y, 1.7, 6, h2s.r * 0.85, h2s.r * 0.85, "#94a3b8", 16);
+    m.cylZ(h2s.x, h2s.y, 6, 6 + h2s.h, h2s.r, h2s.r, "#6ee7b7", 20);
+    const inL = [[-4, -15, 22], [10, -15, 22], [10, h2s.y, 22], [h2s.x - h2s.r, h2s.y, 22]];
+    const outL = [[h2s.x, h2s.y, 6 + h2s.h], [h2s.x, h2s.y, 38], [62, h2s.y, 38], [62, -26, 26]];
+    m.pipe(inL, 1.1, "#047857");
+    m.pipe(outL, 1.0, "#047857");
+    plantFlows.push({ pts: inL, color: "#10b981", speed: 30, r: 1.45, part: "h2_separator" });
+    plantFlows.push({ pts: outL, color: "#10b981", speed: 32, r: 1.35, part: "h2_separator" });
+  }));
+
+  // 7. Oxygen separator and vent
+  plantGroups.push(makePartGroup("o2_separator", (m) => {
+    const o2 = WORLD.o2Separator;
+    m.box(o2.x - 13, o2.y - 12, 0.3, 26, 24, 1.4, "#e2e8f0");
+    m.cylZ(o2.x, o2.y, 1.7, 6, o2.r * 0.85, o2.r * 0.85, "#94a3b8", 16);
+    m.cylZ(o2.x, o2.y, 6, 6 + o2.h, o2.r, o2.r, "#fda4af", 20);
+    m.cylZ(o2.x, o2.y, 6 + o2.h, o2.ventH, 2.2, 2.2, "#e2e8f0", 14);
+    m.cylZ(o2.x, o2.y, o2.ventH, o2.ventH + 4.5, 3.4, 3.4, "#fb7185", 14);
+    const inL = [[-4, -22, 18], [10, -22, 18], [10, o2.y, 18], [o2.x - o2.r, o2.y, 18]];
+    const ventL = [[o2.x, o2.y, 6 + o2.h], [o2.x, o2.y, o2.ventH + 2]];
+    const retW = [[o2.x - 4, o2.y + 6, 4.5], [4, o2.y + 6, 4.5], [4, -30, 4.5], [-10, -30, 4.5]];
+    m.pipe(inL, 1.1, "#be123c");
+    m.pipe(retW, 0.9, "#1d4ed8");
+    plantFlows.push({ pts: inL, color: "#fb7185", speed: 26, r: 1.45, part: "o2_separator" });
+    plantFlows.push({ pts: ventL, color: "#fb7185", speed: 22, r: 1.25, part: "o2_separator" });
+    plantFlows.push({ pts: retW, color: "#38bdf8", speed: 20, r: 1.2, part: "o2_separator" });
+  }));
+
+  // 8. Cooling system
+  plantGroups.push(makePartGroup("cooling_system", (m) => {
+    const c = WORLD.cooling;
+    m.box(c.x, c.y, 0.3, c.w, c.d, 1.4, "#e2e8f0");
+    m.box(c.x + 2, c.y + 3, 10, c.w - 4, c.d - 6, 7, "#bae6fd");
+    for (const [lx, ly] of [[c.x+4, c.y+5],[c.x+c.w-8, c.y+5],[c.x+4, c.y+c.d-9],[c.x+c.w-8, c.y+c.d-9]]) {
+      m.box(lx, ly, 1.7, 4, 4, 8.5, "#64748b");
+    }
+    for (let i = 0; i < 3; i++) {
+      const fx = c.x + 14 + i * 22, fy = c.y + c.d / 2;
+      m.cylZ(fx, fy, 17, 20, 8.2, 8.2, "#f1f5f9", 18);
+      fanCenters.push([fx, fy, 19.2]);
+    }
+    const c1 = [[c.x + 20, c.y + c.d - 2, 7], [c.x + 20, -42, 7], [c.x + 20, -28, 7]];
+    const c2 = [[c.x + 48, -28, 7], [c.x + 48, -42, 7], [c.x + 48, c.y + c.d - 2, 7]];
+    m.pipe(c1, 0.95, "#1d4ed8");
+    m.pipe(c2, 0.95, "#1e40af");
+    plantFlows.push({ pts: c1, color: "#38bdf8", speed: 22, r: 1.25, part: "cooling_system" });
+    plantFlows.push({ pts: c2, color: "#60a5fa", speed: 22, r: 1.25, part: "cooling_system" });
+  }));
+
+  // 9. Hydrogen purification and drying
+  plantGroups.push(makePartGroup("purification", (m) => {
+    const pu = WORLD.purification;
+    m.box(pu.x, pu.y, 0.3, pu.w, pu.d, 1.6, "#e2e8f0");
+    m.cylZ(pu.x + 9, pu.y + 11, 1.9, 24, 5.2, 5.2, "#e2e8f0", 16);
+    m.cylZ(pu.x + 23, pu.y + 11, 1.9, 30, 5.8, 5.8, "#5eead4", 18);
+    m.cylZ(pu.x + 23, pu.y + 26, 1.9, 30, 5.8, 5.8, "#5eead4", 18);
+    m.box(pu.x + 5, pu.y + 22, 1.9, 10, 10, 8, "#94a3b8");
+    const outL = [[pu.x + 23, pu.y + 32, 10], [pu.x + 23, 10, 10], [74, 10, 10], [74, 24, 10]];
+    m.pipe(outL, 1.0, "#047857");
+    plantFlows.push({ pts: outL, color: "#10b981", speed: 32, r: 1.35, part: "purification" });
+  }));
+
+  // 10. Compressors
+  plantGroups.push(makePartGroup("compressors", (m) => {
+    const co = WORLD.compressors;
+    m.box(co.x, co.y, 0.3, co.w, co.d, 1.8, "#e2e8f0");
+    m.box(co.x + 2, co.y + 2, 2.1, 2.6, 2.6, 20, "#64748b");
+    m.box(co.x + co.w - 4.6, co.y + 2, 2.1, 2.6, 2.6, 20, "#64748b");
+    m.box(co.x + 1, co.y + 1, 21.2, co.w - 2, 14, 2.2, "#cbd5e1");
+    m.cylAxis([co.x + 6, co.y + 15, 7.5], [1, 0, 0], 14, 4.4, "#475569", 14);
+    m.box(co.x + 21, co.y + 9, 2.2, 14, 15, 11, "#cbd5e1");
+    m.cylZ(co.x + 26, co.y + 16, 13.2, 19, 3.2, 3.2, "#6ee7b7", 14);
+    m.cylZ(co.x + 33, co.y + 16, 13.2, 18.5, 2.8, 2.8, "#6ee7b7", 14);
+    const outL = [[co.x + 35, co.y + 16, 14], [112, co.y + 16, 14], [112, -22, 14], [122, -22, 14]];
+    m.pipe(outL, 1.1, "#047857");
+    plantFlows.push({ pts: outL, color: "#10b981", speed: 36, r: 1.45, part: "compressors" });
+  }));
+
+  // 11. Hydrogen storage vessels
+  plantGroups.push(makePartGroup("storage_vessels", (m) => {
+    const st = WORLD.storage;
+    m.box(st.x, st.y, 0.3, st.w, st.d, 1.6, "#e2e8f0");
+    for (const sx of [st.x + 12, st.x + st.w - 14]) m.box(sx, st.y + 4, 1.9, 3.2, st.d - 8, 17, "#64748b");
+    for (const tz of [7.5, 16.5]) {
+      for (const ty of [st.y + 10, st.y + 22, st.y + 34]) {
+        m.cylAxis([st.x + 4, ty, tz], [1, 0, 0], st.w - 8, 4.1, "#34d399", 14);
+      }
+    }
+    const expL = [[st.x + st.w - 6, st.y + st.d - 4, 11], [st.x + st.w - 6, 26, 11], [150, 26, 11]];
+    m.pipe(expL, 1.1, "#047857");
+    plantFlows.push({ pts: expL, color: "#10b981", speed: 34, r: 1.45, part: "storage_vessels" });
+  }));
+
+  // 12. Truck loading and pipeline connection
+  plantGroups.push(makePartGroup("dispatch", (m) => {
+    const dp = WORLD.dispatch;
+    m.box(dp.x + 2, dp.y + 2, 0.3, 14, 20, 1.6, "#e2e8f0");
+    m.box(dp.x + 5, dp.y + 6, 1.9, 8, 10, 13, "#6ee7b7");
+    m.box(dp.x + 4, dp.y + 2, 1.9, 2.4, 2.4, 24, "#64748b");
+    m.box(dp.x + 62, dp.y + 2, 1.9, 2.4, 2.4, 24, "#64748b");
+    m.box(dp.x + 2, dp.y + 1, 25, 64, 18, 2.2, "#cbd5e1");
+    const tx = dp.x + 20, ty = dp.y + 14;
+    m.box(tx, ty, 3.2, 34, 14, 2.5, "#475569");
+    for (const tz of [8.2, 12.6]) for (const tty of [ty + 4, ty + 10]) m.cylAxis([tx + 2, tty, tz], [1, 0, 0], 30, 2.1, "#34d399", 12);
+    m.box(tx + 35, ty + 1, 3.2, 13, 12, 12, "#f1f5f9");
+    m.box(dp.x + 8, dp.y + 36, 0.3, 24, 16, 1.6, "#e2e8f0");
+    const pipeOut = [[dp.x + 12, dp.y + 12, 8], [dp.x + 12, dp.y + 44, 8], [210, dp.y + 44, 8]];
+    m.pipe(pipeOut, 1.2, "#047857");
+    plantFlows.push({ pts: pipeOut, color: "#10b981", speed: 34, r: 1.55, part: "dispatch" });
+  }));
+
+  // 13. Flare and safety vent
+  plantGroups.push(makePartGroup("flare_vent", (m) => {
+    const f = WORLD.flare;
+    m.box(f.x - 12, f.y - 10, 0.3, 24, 20, 1.8, "#e2e8f0");
+    m.cylAxis([f.x - 10, f.y + 4, 5.5], [1, 0, 0], 11, 3.2, "#e2e8f0", 12);
+    m.cylZ(f.x, f.y, 2.1, f.h, f.baseR, f.topR, "#94a3b8", 18);
+    m.cylZ(f.x, f.y, f.h, f.h + 4.5, f.topR + 0.6, f.topR + 0.9, "#475569", 14);
+    const relL = [[154, -56, 8], [154, -76, 8], [f.x - 8, -76, 8], [f.x - 8, f.y + 4, 8]];
+    m.pipe(relL, 0.85, "#047857");
+    plantFlows.push({ pts: relL, color: "#10b981", speed: 24, r: 1.15, part: "flare_vent" });
+  }));
+
+  // 14. Control building
+  plantGroups.push(makePartGroup("control_building", (m) => {
+    const cb = WORLD.controlBuilding;
+    m.box(cb.x, cb.y, 0.3, cb.w, cb.d, 1.8, "#e2e8f0");
+    m.box(cb.x, cb.y, 2.1, cb.w, 2.6, cb.h, "#f1f5f9");
+    m.box(cb.x, cb.y + 2.6, 2.1, 2.6, cb.d - 2.6, cb.h, "#f1f5f9");
+    m.box(cb.x + cb.w - 2.6, cb.y + 2.6, 2.1, 2.6, cb.d - 2.6, cb.h * 0.55, "#f1f5f9");
+    m.box(cb.x + 8, cb.y + 6, 2.1, 12, 6, 12, "#475569");
+    m.box(cb.x + 25, cb.y + 14, 2.1, 26, 8, 5.2, "#94a3b8");
+    for (const mx of [cb.x + 28, cb.x + 36, cb.x + 44]) m.box(mx, cb.y + 15.5, 7.5, 5.5, 1.2, 3.8, "#7dd3fc");
+    m.box(cb.x - 1, cb.y - 1, cb.h + 2.1, cb.w + 2, 14, 2.0, "#cbd5e1");
+    m.box(cb.x + 12, cb.y + 2, cb.h + 4.1, 12, 8, 4.5, "#e2e8f0");
+  }));
+
+  // ---- Build Scene 2: Exploded PEM Stack -> One Cell (3D) ----
+  const explodeGroups = [];
+  const explodeFlows = [];
+  {
+    const layers = [
+      { x: -120, w: 10, hex: "#94a3b8", part: "pem_stack" },
+      { x: -102, w: 4,  hex: "#f59e0b", part: "rectifiers" },
+      { x: -88,  w: 30, hex: "#6ee7b7", part: "pem_stack" },
+      { x: -42,  w: 6,  hex: "#cbd5e1", part: "cell_layers" },
+      { x: -24,  w: 4,  hex: "#bae6fd", part: "cell_layers" },
+      { x: -10,  w: 2.5,hex: "#fda4af", part: "cell_layers" },
+      { x: 4,    w: 3.5,hex: "#fde047", part: "cell_layers" },
+      { x: 18,   w: 2.5,hex: "#6ee7b7", part: "cell_layers" },
+      { x: 32,   w: 4,  hex: "#64748b", part: "cell_layers" },
+      { x: 48,   w: 6,  hex: "#cbd5e1", part: "cell_layers" },
+      { x: 70,   w: 4,  hex: "#f59e0b", part: "rectifiers" },
+      { x: 86,   w: 10, hex: "#94a3b8", part: "pem_stack" },
+    ];
+    const byPart = {};
+    layers.forEach((L) => {
+      if (!byPart[L.part]) byPart[L.part] = new MeshBuilder();
+      byPart[L.part].box(L.x, -26, 4, L.w, 52, 52, L.hex);
+    });
+    // Tie rods on pem_stack
+    for (const [ry, rz] of [[-21, 9],[21, 9],[-21, 51],[21, 51]]) {
+      byPart.pem_stack.cylAxis([-126, ry, rz], [1, 0, 0], 232, 0.9, "#64748b", 8);
+    }
+    // Manifold ports on rear plate
+    const wIn = [[96, -14, 14], [134, -14, 14]];
+    const oOut = [[96, -14, 46], [134, -14, 46]];
+    const hOut = [[96, 14, 46], [134, 14, 46]];
+    const pIn = [[-100, 0, 56], [-100, 0, 70], [-70, 0, 70]];
+    byPart.water_treatment = new MeshBuilder(); byPart.water_treatment.pipe(wIn, 1.8, "#1d4ed8");
+    byPart.o2_separator = new MeshBuilder(); byPart.o2_separator.pipe(oOut, 1.8, "#be123c");
+    byPart.h2_separator = new MeshBuilder(); byPart.h2_separator.pipe(hOut, 1.8, "#047857");
+    byPart.rectifiers.pipe(pIn, 1.6, "#b45309");
+
+    explodeFlows.push({ pts: wIn, color: "#38bdf8", speed: 24, r: 2.3, part: "water_treatment" });
+    explodeFlows.push({ pts: oOut, color: "#fb7185", speed: 26, r: 2.3, part: "o2_separator" });
+    explodeFlows.push({ pts: hOut, color: "#10b981", speed: 30, r: 2.3, part: "h2_separator" });
+    explodeFlows.push({ pts: pIn, color: "#fbbf24", speed: 28, r: 2.1, part: "rectifiers" });
+
+    Object.entries(byPart).forEach(([id, mb]) => explodeGroups.push({ id, mesh: mb.upload(), castShadow: true }));
+    explodeGroups.push(makePartGroup("_floor", (m) => m.box(-152, -46, -2, 294, 88, 2, "#eef2f7"), false));
+  }
+
+  // ---- Build Scene 3: Single-Cell 3D Section (Water, H2, O2, Current) ----
+  const sectionGroups = [];
+  const sectionFlows = [];
+  {
+    sectionGroups.push(makePartGroup("_floor", (m) => m.box(-146, -46, -2, 270, 88, 2, "#eef2f7"), false));
+    sectionGroups.push(makePartGroup("cell_layers", (m) => {
+      // Anode bipolar plate, PTL, catalyst, PEM membrane, cathode catalyst, GDL, cathode BP
+      m.box(-76, -16, 4, 24, 32, 66, "#cbd5e1");
+      m.box(-52, -16, 4, 18, 32, 66, "#bae6fd");
+      m.box(-34, -16, 4, 7,  32, 66, "#fda4af");
+      m.box(-27, -18, 2, 54, 36, 70, "#fef08a"); // PEM membrane
+      m.box(27,  -16, 4, 7,  32, 66, "#6ee7b7");
+      m.box(34,  -16, 4, 18, 32, 66, "#94a3b8");
+      m.box(52,  -16, 4, 24, 32, 66, "#cbd5e1");
+    }));
+    sectionGroups.push(makePartGroup("rectifiers", (m) => {
+      const dcBus = [[-64, 0, 70], [-64, 0, 92], [64, 0, 92], [64, 0, 70]];
+      m.pipe(dcBus, 2.2, "#b45309");
+      m.box(-14, -6, 86, 28, 12, 12, "#fde68a");
+      sectionFlows.push({ pts: dcBus, color: "#fbbf24", speed: 34, r: 2.8, part: "rectifiers" });
+    }));
+    sectionGroups.push(makePartGroup("water_treatment", (m) => {
+      const wIn = [[-116, 0, 14], [-64, 0, 14], [-64, 0, 44]];
+      m.pipe(wIn, 2.2, "#1d4ed8");
+      sectionFlows.push({ pts: wIn, color: "#38bdf8", speed: 24, r: 2.8, part: "water_treatment" });
+    }));
+    sectionGroups.push(makePartGroup("o2_separator", (m) => {
+      const oOut = [[-58, 0, 32], [-58, 0, 62], [-116, 0, 62]];
+      m.pipe(oOut, 2.2, "#be123c");
+      sectionFlows.push({ pts: oOut, color: "#fb7185", speed: 26, r: 2.8, part: "o2_separator" });
+    }));
+    sectionGroups.push(makePartGroup("h2_separator", (m) => {
+      const hOut = [[64, 0, 16], [64, 0, 62], [116, 0, 62]];
+      m.pipe(hOut, 2.2, "#047857");
+      sectionFlows.push({ pts: hOut, color: "#10b981", speed: 32, r: 2.8, part: "h2_separator" });
+    }));
+    // H+ proton pulses strictly inside the PEM membrane
+    for (const pz of [22, 38, 54]) {
+      sectionFlows.push({ pts: [[-22, 18.5, pz], [22, 18.5, pz]], color: "#d97706", speed: 20, r: 2.0, part: "cell_layers" });
+    }
+  }
+
+  // Shared unit cube mesh for animated flow pulses & cooling fan blades
+  const unitPulse = (() => {
+    const mb = new MeshBuilder();
+    mb.box(-0.5, -0.5, -0.5, 1, 1, 1, "#ffffff");
+    return mb.upload();
+  })();
+  const fanBladeMesh = (() => {
+    const mb = new MeshBuilder();
+    mb.box(-6.8, -0.9, -0.3, 13.6, 1.8, 0.6, "#334155");
+    mb.box(-0.9, -6.8, -0.3, 1.8, 13.6, 0.6, "#334155");
+    return mb.upload();
+  })();
+
+  // ---- Pin Anchors per View ----
+  const PLANT_PINS = [
+    { num: 1,  id: "substation",       pos: [-184, -64, 36] },
+    { num: 2,  id: "rectifiers",       pos: [-122, 6, 19] },
+    { num: 3,  id: "water_treatment",  pos: [-182, 48, 25] },
+    { num: 4,  id: "pem_stack",        pos: [-60, -15, 24] },
+    { num: 5,  id: "cell_layers",      pos: [-18, -14, 21] },
+    { num: 6,  id: "h2_separator",     pos: [26, -14, 36] },
+    { num: 7,  id: "o2_separator",     pos: [24, -62, 54] },
+    { num: 8,  id: "cooling_system",   pos: [-12, -75, 20] },
+    { num: 9,  id: "purification",     pos: [78, -22, 32] },
+    { num: 10, id: "compressors",      pos: [86, 36, 23] },
+    { num: 11, id: "storage_vessels",  pos: [152, -34, 22] },
+    { num: 12, id: "dispatch",         pos: [164, 48, 26] },
+    { num: 13, id: "flare_vent",       pos: [188, -82, 76] },
+    { num: 14, id: "control_building", pos: [-6, 68, 24] },
+  ];
+  const EXPLODE_PINS = [
+    { num: 4, id: "pem_stack",       pos: [-75, 0, 58] },
+    { num: 2, id: "rectifiers",      pos: [-100, 0, 72] },
+    { num: 5, id: "cell_layers",     pos: [6, 0, 58] },
+    { num: 7, id: "o2_separator",    pos: [130, -14, 48] },
+    { num: 6, id: "h2_separator",    pos: [130, 14, 48] },
+    { num: 3, id: "water_treatment", pos: [130, -14, 14] },
+  ];
+  const SECTION_PINS = [
+    { num: 2, id: "rectifiers",      pos: [0, 0, 98] },
+    { num: 7, id: "o2_separator",    pos: [-110, 0, 64] },
+    { num: 3, id: "water_treatment", pos: [-110, 0, 14] },
+    { num: 5, id: "cell_layers",     pos: [0, 0, 72] },
+    { num: 6, id: "h2_separator",    pos: [110, 0, 64] },
+    { num: 4, id: "pem_stack",       pos: [74, 0, 38] },
+  ];
+
+  // ---- Interactive Camera & State ----
+  let mode = "plant";
+  let selectedId = null;
+  let running = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!running) { btnRun.classList.add("paused"); runLabel.textContent = "Paused"; }
+
+  const cam = { yaw: 0.72, pitch: 0.44, dist: 500, target: [0, 0, 12] };
+
+  function resetCameraForMode(m) {
+    const isNarrow = viewport.clientWidth < 640;
+    if (m === "plant") {
+      cam.yaw = 0.72; cam.pitch = 0.5;
+      cam.dist = isNarrow ? 600 : 520;
+      cam.target = [10, 8, 4];
+    } else if (m === "explode") {
+      cam.yaw = 0.62; cam.pitch = 0.36;
+      cam.dist = isNarrow ? 410 : 340;
+      cam.target = [4, 0, 30];
+    } else {
+      cam.yaw = 0.2; cam.pitch = 0.24;
+      cam.dist = isNarrow ? 340 : 275;
+      cam.target = [0, 0, 44];
+    }
+  }
+
+  function selectPart(id) {
+    selectedId = selectedId === id ? null : id;
+    document.querySelectorAll("[data-part]").forEach((el) => {
+      el.classList.toggle("selected", el.getAttribute("data-part") === selectedId);
+    });
+    if (selectedId && byId[selectedId]) {
+      const p = byId[selectedId];
+      infoText.innerHTML = `<span class="h2-info-num">${p.num}</span><span class="h2-info-name">${p.name}</span><span class="h2-info-fn">— ${p.fn}</span>`;
+    } else {
+      infoText.innerHTML = `<span class="h2-info-fn">Click any numbered pin (1–14) or part button below to inspect its function.</span>`;
+    }
+  }
+
+  function setMode(m) {
+    mode = m;
+    btnPlant.classList.toggle("active", m === "plant");
+    btnExplode.classList.toggle("active", m === "explode");
+    btnSection.classList.toggle("active", m === "section");
+    resetCameraForMode(m);
+    updateStatus();
+  }
+
+  function updateStatus() {
+    const lbl = mode === "plant" ? "WEBGL 3D PLANT" : mode === "explode" ? "WEBGL 3D EXPLODED STACK" : "WEBGL 3D CELL SECTION";
+    statusEl.textContent = `${lbl} · ${running ? "FLOWS ACTIVE" : "PAUSED"}`;
+  }
+
+  btnPlant.addEventListener("click", () => setMode("plant"));
+  btnExplode.addEventListener("click", () => setMode("explode"));
+  btnSection.addEventListener("click", () => setMode("section"));
+  btnReset.addEventListener("click", () => resetCameraForMode(mode));
+  btnRun.addEventListener("click", () => {
+    running = !running;
+    btnRun.classList.toggle("paused", !running);
+    runLabel.textContent = running ? "Running" : "Paused";
+    updateStatus();
+  });
+  document.querySelectorAll(".h2-part-btn").forEach((b) => {
+    b.addEventListener("click", () => selectPart(b.getAttribute("data-part")));
+  });
+
+  // Orbit / zoom pointer handling
+  const touches = new Map(); // two fingers: pinch to zoom
+  const spread = () => { const [a, b] = [...touches.values()]; return Math.hypot(a[0] - b[0], a[1] - b[1]) || 1; };
+  let dragging = false, lx = 0, ly = 0;
+  canvas.addEventListener("pointerdown", (e) => {
+    touches.set(e.pointerId, [e.clientX, e.clientY]);
+    dragging = true; lx = e.clientX; ly = e.clientY;
+    canvas.setPointerCapture(e.pointerId);
+  });
+  canvas.addEventListener("pointermove", (e) => {
+    if (!dragging) return;
+    if (touches.size === 2) {
+      const before = spread(); touches.set(e.pointerId, [e.clientX, e.clientY]);
+      cam.dist = Math.max(150, Math.min(980, cam.dist * before / spread()));
+      lx = e.clientX; ly = e.clientY; return;
+    }
+    touches.set(e.pointerId, [e.clientX, e.clientY]);
+    const dx = e.clientX - lx, dy = e.clientY - ly;
+    lx = e.clientX; ly = e.clientY;
+    cam.yaw -= dx * 0.006;
+    cam.pitch = Math.max(0.14, Math.min(1.28, cam.pitch + dy * 0.005));
+  });
+  for (const end of ["pointerup", "pointercancel"]) canvas.addEventListener(end, (e) => { touches.delete(e.pointerId); dragging = false; });
+  canvas.addEventListener("wheel", (e) => {
+    e.preventDefault();
+    cam.dist = Math.max(150, Math.min(820, cam.dist * (1 + e.deltaY * 0.001)));
+  }, { passive: false });
+
+  // ---- Rendering Helpers ----
+  const SHADOW_MAT = new Float32Array([
+    1, 0, 0, 0,
+    0, 1, 0, 0,
+    -0.30, -0.18, 0.001, 0,
+    0, 0, 0.35, 1,
+  ]);
+  const IDENT = M4.identity();
+
+  function drawMesh(mesh, modelMat, dim, highlight, shadowPass) {
+    gl.uniformMatrix4fv(loc.uModel, false, modelMat);
+    gl.uniform1f(loc.uDim, dim ? 1 : 0);
+    gl.uniform1f(loc.uHighlight, highlight ? 1 : 0);
+    gl.uniform1f(loc.uShadowPass, shadowPass ? 1 : 0);
+
+    gl.bindBuffer(gl.ARRAY_BUFFER, mesh.pos);
+    gl.enableVertexAttribArray(loc.aPos);
+    gl.vertexAttribPointer(loc.aPos, 3, gl.FLOAT, false, 0, 0);
+
+    gl.bindBuffer(gl.ARRAY_BUFFER, mesh.norm);
+    gl.enableVertexAttribArray(loc.aNorm);
+    gl.vertexAttribPointer(loc.aNorm, 3, gl.FLOAT, false, 0, 0);
+
+    gl.bindBuffer(gl.ARRAY_BUFFER, mesh.col);
+    gl.enableVertexAttribArray(loc.aCol);
+    gl.vertexAttribPointer(loc.aCol, 3, gl.FLOAT, false, 0, 0);
+
+    gl.drawArrays(gl.TRIANGLES, 0, mesh.count);
+  }
+
+  function samplePolyline(pts, dist) {
+    let acc = 0;
+    for (let i = 0; i < pts.length - 1; i++) {
+      const a = pts[i], b = pts[i + 1];
+      const len = Math.hypot(b[0]-a[0], b[1]-a[1], b[2]-a[2]);
+      if (acc + len >= dist) {
+        const t = len > 0 ? (dist - acc) / len : 0;
+        return [a[0] + (b[0]-a[0])*t, a[1] + (b[1]-a[1])*t, a[2] + (b[2]-a[2])*t];
+      }
+      acc += len;
+    }
+    return pts[pts.length - 1];
+  }
+
+  function polylineLen(pts) {
+    let s = 0;
+    for (let i = 0; i < pts.length - 1; i++) {
+      s += Math.hypot(pts[i+1][0]-pts[i][0], pts[i+1][1]-pts[i][1], pts[i+1][2]-pts[i][2]);
+    }
+    return s;
+  }
+
+  // Screen-space non-overlapping pin layout solver
+  function updatePins(vp, cssW, cssH) {
+    const raw = mode === "plant" ? PLANT_PINS : mode === "explode" ? EXPLODE_PINS : SECTION_PINS;
+    const projected = [];
+    for (const p of raw) {
+      const s = M4.project(p.pos, vp, cssW, cssH);
+      if (!s) continue;
+      projected.push({
+        num: p.num, id: p.id,
+        tx: s[0], ty: s[1],
+        px: Math.max(16, Math.min(cssW - 16, s[0])),
+        py: Math.max(16, Math.min(cssH - 16, s[1] - 18)),
+      });
+    }
+    // Iterative pairwise repulsion so NO two pins ever overlap or touch
+    const minDist = cssW < 520 ? 26 : 30;
+    for (let iter = 0; iter < 70; iter++) {
+      for (let i = 0; i < projected.length; i++) {
+        for (let j = i + 1; j < projected.length; j++) {
+          const a = projected[i], b = projected[j];
+          let dx = b.px - a.px, dy = b.py - a.py;
+          let d = Math.hypot(dx, dy);
+          if (d < 0.01) { dx = 1; dy = 0; d = 1; }
+          if (d < minDist) {
+            const push = (minDist - d) * 0.55;
+            a.px -= (dx / d) * push; a.py -= (dy / d) * push;
+            b.px += (dx / d) * push; b.py += (dy / d) * push;
+          }
+        }
+
+        for (const o of projected) { // keep badges off the marker dots of the other pins
+          if (o === projected[i] || false) continue;
+          const ox = projected[i].px - o.tx, oy = projected[i].py - o.ty, od = Math.hypot(ox, oy) || 0.1, lim = (cssW < 520 ? 9 : 10.5) + 4;
+          if (od < lim) { projected[i].px += (ox / od) * (lim - od) * 0.6; projected[i].py += (oy / od) * (lim - od) * 0.6; }
+        }
+        projected[i].px = Math.max(14, Math.min(cssW - 14, projected[i].px));
+        projected[i].py = Math.max(14, Math.min(cssH - 14, projected[i].py));
+      }
+    }
+
+    const rPin = cssW < 520 ? 9 : 10.5;
+    const fSize = cssW < 520 ? 9 : 10;
+    pinsSvg.innerHTML = projected.map((p) => {
+      const sel = p.id === selectedId ? " selected" : "";
+      return `<g class="pin-item${sel}" data-part="${p.id}" data-num="${p.num}">
+        <line x1="${p.px.toFixed(1)}" y1="${p.py.toFixed(1)}" x2="${p.tx.toFixed(1)}" y2="${p.ty.toFixed(1)}" stroke="#334155" stroke-width="1.15"/>
+        <circle cx="${p.tx.toFixed(1)}" cy="${p.ty.toFixed(1)}" r="2.3" fill="#0f766e" stroke="#ffffff" stroke-width="0.9"/>
+        <circle class="pin-bg" cx="${p.px.toFixed(1)}" cy="${p.py.toFixed(1)}" r="${rPin}" fill="#ffffff" stroke="#1e293b" stroke-width="1.35"/>
+        <text x="${p.px.toFixed(1)}" y="${(p.py + 3.4).toFixed(1)}" text-anchor="middle" font-family="ui-monospace, monospace" font-size="${fSize}" font-weight="700" fill="#0f172a">${p.num}</text>
+      </g>`;
+    }).join("");
+  }
+
+  pinsSvg.addEventListener("click", (e) => {
+    const g = e.target.closest(".pin-item");
+    if (g) selectPart(g.getAttribute("data-part"));
+  });
+
+  // Color-tinted pulse meshes (one per flow color)
+  const pulseByColor = {};
+  function getPulseMesh(hex) {
+    if (!pulseByColor[hex]) {
+      const mb = new MeshBuilder();
+      mb.box(-0.5, -0.5, -0.5, 1, 1, 1, hex);
+      pulseByColor[hex] = mb.upload();
+    }
+    return pulseByColor[hex];
+  }
+
+  let phase = 0;
+  let lastTs = performance.now();
+  resetCameraForMode("plant");
+  updateStatus();
+
+  function frame(ts) {
+    const dt = Math.min(0.05, (ts - lastTs) / 1000);
+    lastTs = ts;
+    if (running) phase += dt;
+
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const cssW = viewport.clientWidth || 800;
+    const cssH = viewport.clientHeight || 450;
+    const pw = Math.round(cssW * dpr), ph = Math.round(cssH * dpr);
+    if (canvas.width !== pw || canvas.height !== ph) {
+      canvas.width = pw; canvas.height = ph;
+    }
+
+    gl.viewport(0, 0, pw, ph);
+    gl.clearColor(0.965, 0.973, 0.985, 1.0);
+    gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+    gl.enable(gl.DEPTH_TEST);
+
+    const ex = cam.target[0] + cam.dist * Math.cos(cam.pitch) * Math.sin(cam.yaw);
+    const ey = cam.target[1] + cam.dist * Math.cos(cam.pitch) * Math.cos(cam.yaw);
+    const ez = cam.target[2] + cam.dist * Math.sin(cam.pitch);
+    const view = M4.lookAt([ex, ey, ez], cam.target, [0, 0, 1]);
+    const proj = M4.perspective((38 * Math.PI) / 180, cssW / cssH, 4, 2400);
+    const vp = M4.mul(proj, view);
+    gl.uniformMatrix4fv(loc.uVP, false, vp);
+
+    const groups = mode === "plant" ? plantGroups : mode === "explode" ? explodeGroups : sectionGroups;
+    const flows = mode === "plant" ? plantFlows : mode === "explode" ? explodeFlows : sectionFlows;
+
+    // 1. Soft projected ground shadows
+    gl.enable(gl.BLEND);
+    gl.blendFuncSeparate(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA, gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
+    gl.depthMask(false);
+    for (const g of groups) {
+      if (g.castShadow) drawMesh(g.mesh, SHADOW_MAT, false, false, true);
+    }
+    gl.depthMask(true);
+    gl.disable(gl.BLEND);
+
+    // 2. Main solid geometry
+    for (const g of groups) {
+      const isSelected = selectedId && g.id === selectedId;
+      const isDim = selectedId && g.id !== selectedId && !g.id.startsWith("_");
+      drawMesh(g.mesh, IDENT, isDim, isSelected, false);
+    }
+
+    // 3. Rotating cooling fans strictly inside shrouds (Plant mode)
+    if (mode === "plant") {
+      const ang = phase * 3.2;
+      const ca = Math.cos(ang), sa = Math.sin(ang);
+      for (const fc of fanCenters) {
+        const fm = new Float32Array([
+          ca, sa, 0, 0,
+          -sa, ca, 0, 0,
+          0, 0, 1, 0,
+          fc[0], fc[1], fc[2], 1,
+        ]);
+        drawMesh(fanBladeMesh, fm, selectedId && selectedId !== "cooling_system", selectedId === "cooling_system", false);
+      }
+    }
+
+    // 4. Animated flow pulses strictly inside pipes/busbars/channels
+    for (const fl of flows) {
+      const total = polylineLen(fl.pts);
+      const spacing = 18;
+      const count = Math.max(1, Math.floor(total / spacing));
+      const mesh = getPulseMesh(fl.color);
+      for (let i = 0; i < count; i++) {
+        const dist = ((i * spacing) + phase * fl.speed) % total;
+        const pt = samplePolyline(fl.pts, dist);
+        const s = fl.r * 1.45;
+        const mm = new Float32Array([
+          s, 0, 0, 0,
+          0, s, 0, 0,
+          0, 0, s, 0,
+          pt[0], pt[1], pt[2], 1,
+        ]);
+        drawMesh(mesh, mm, false, false, false);
+      }
+    }
+
+    updatePins(vp, cssW, cssH);
+    requestAnimationFrame(frame);
+  }
+
+  requestAnimationFrame(frame);
+})();
+</script>
+</div></body>
+</html>

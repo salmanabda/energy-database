@@ -1,0 +1,61 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+8793,Providencia Solar Park,Solar PV,75.0,MWac,operating,2017.0,Inter-American Investment Corporation (IIC); Proparco; Neoen SA,Neoen,13.452766,-89.010365,"gem_gspt, gppd, osm"
+8794,Planta solar Bosphore I de El Carmen,Solar PV,10.0,"MW, basis not stated",,,,AES,13.365555,-88.011544,"gppd, osm"
+8795,La Union,Solar PV,10.0,"MW, basis not stated",,,,,13.34,-87.885,gppd
+8796,Los Remedios solar farm,Solar PV,25.0,MWdc,operating,2019.0,REAL Infrastructure Capital Partners LLC [100%],,13.583432,-89.814853,"gem_gspt, gppd, osm"
+8797,Planta solar Bosphore I de Pasaquina,Solar PV,10.0,"MW, basis not stated",,,,AES,13.549153,-87.822619,"gppd, osm"
+8800,Márquez solar farm,Solar PV,9.0,"MW, basis not stated",operating,2019.0,REAL Infrastructure Capital Partners LLC [100%],,13.578693,-89.79722,"gem_gspt, gppd, osm"
+23508,La Trinidad solar farm (El Salvador),Solar PV,9.0,"MW, basis not stated",operating,2019.0,REAL Infrastructure Capital Partners LLC [100%],,13.579405,-89.796097,"gem_gspt, osm"
+23509,EDESOLAR,Solar PV,2.7,"MW, basis not stated",,2020.0,,Grupo EDECSA,13.62173,-89.803268,osm
+23510,Planta solar Bosphore II de Sonsonate,Solar PV,10.0,"MW, basis not stated",,,,AES,13.636019,-89.761031,osm
+23513,La Independencia solar farm,Solar PV,10.0,MWac,operating,2017.0,,Potenza,13.712678,-89.416461,"gem_gspt, osm"
+23515,Sonsonate solar farm,Solar PV,13.0,MWac,operating,2020.0,REAL Infrastructure Capital Partners LLC [100%],,13.766654,-89.511169,"gem_gspt, osm"
+23516,Opico Power solar farm,Solar PV,5.2,MWdc,operating,2020.0,AES Corp [100%],AES El Salvador,13.773063,-89.476637,"gem_gspt, osm"
+23517,Cangrejera solar farm,Solar PV,1.2,MWac,operating,2016.0,,Gransolar Group (GRS),13.47614,-89.201335,"gem_gspt, osm"
+23524,Ilopango solar farm,Solar PV,4.1,"MW, basis not stated",operating,2023.0,Green Planet Energy [100%],,13.712948,-89.159573,"gem_gspt, osm"
+23525,MPC Santa Rosa solar farm,Solar PV,10.7,"MW, basis not stated",operating,2023.0,MPC Energy Solutions [100%],MPC Energy Solutions,13.831529,-89.254813,"gem_gspt, osm"
+23526,Villa Sol (MPC) solar farm,Solar PV,10.7,"MW, basis not stated",operating,2023.0,MPC Energy Solutions [100%],MPC Energy Solutions,13.835964,-89.25233,"gem_gspt, osm"
+23528,Bósforo 3 Solar Project,Solar PV,30.0,"MW, basis not stated",operating,2019.0,AES Corp [100%],AES El Salvador,13.79477,-89.196762,"gem_gspt, osm"
+23532,Planta Solar Bosphore II de Santa Ana II - San Sebastián Salitrillo,Solar PV,10.0,"MW, basis not stated",,,,AES,14.000044,-89.65032,osm
+23537,Planta solar Bosphore II de Santa Ana I,Solar PV,10.0,"MW, basis not stated",,,,AES,14.017586,-89.505956,osm
+23538,Planta solar Bosphore III de Guazapa,Solar PV,10.0,"MW, basis not stated",,,,AES,13.936479,-89.182884,osm
+23546,Capella Solar Park,Solar PV,140.0,MWdc,operating,2020.0,Neoen SA [100%],Neoen El Salvador,13.302701,-88.54466,"gem_gspt, osm"
+23547,Planta solar Bosphore II de Jiquilisco,Solar PV,10.0,"MW, basis not stated",,,,AES,13.339612,-88.530646,osm
+23548,San Miguel solar project I,Solar PV,1.8,MWac,operating,2025.0,,,13.436552,-88.098126,"gem_gspt, osm"
+23549,15 de Septiembre (El Salvador) solar farm,Solar PV,21.1,MWdc,operating,2025.0,,,13.620874,-88.549227,"gem_gspt, osm"
+23550,Moncagua solar farm,Solar PV,2.5,"MW, basis not stated",operating,2015.0,AES Corp [100%],AES El Salvador,13.51718,-88.261172,"gem_gspt, osm"
+23551,Las Mesas solar farm,Solar PV,16.0,MWdc,operating,2019.0,,,13.531709,-88.168236,"gem_gspt, osm"
+23552,Bósforo 1 Solar Project,Solar PV,10.0,MWac,operating,2019.0,AES Corp [100%],AES El Salvador,13.199039,-87.952502,"gem_gspt, osm"
+136045,15 De Septiembre hydroelectric plant,Hydro,180.0,"MW, basis not stated",operating,1983.0,Comisión Ejecutiva Hidroeléctrica del Río Lempa [100%],Comisión Ejecutiva Hidroeléctrica del Río Lempa,13.6231,-88.5602,"gem_hydro, gppd"
+136046,Orazul Acajutla power station,Oil,232.0,"MW, basis not stated",operating,1999.0,Orazul Energy El Salvador S en C de CV [100%],,13.582685,-89.824761,"gem_gogpt, gppd"
+136047,Ahuachapán geothermal power plant,"Other (biomass, waste, geothermal, ...)",101.0,"MW, basis not stated",operating,1975.0,LaGeo [100%],LaGeo,13.9202,-89.8174,"gem_geothermal, gppd"
+136048,Berlín geothermal power plant,"Other (biomass, waste, geothermal, ...)",110.2,"MW, basis not stated",operating,1992.0,LaGeo [100%],LaGeo,13.5248,-88.5073,"gem_geothermal, gppd"
+136049,Cerrón Grande hydroelectric plant,Hydro,173.0,"MW, basis not stated",operating,1976.0,Comisión Ejecutiva Hidroeléctrica del Río Lempa [100%],Comisión Ejecutiva Hidroeléctrica del Río Lempa,13.9386,-88.9014,"gem_hydro, gppd"
+136050,5 De Noviembre hydroelectric plant,Hydro,179.0,"MW, basis not stated",operating,1953.0,Comisión Ejecutiva Hidroeléctrica del Río Lempa [100%],Comisión Ejecutiva Hidroeléctrica del Río Lempa,13.9908,-88.7579,"gem_hydro, gppd"
+136051,Guajoyo Hydroelectric Power Plant El Salvador,Hydro,19.7,"MW, basis not stated",,,,,14.2279,-89.4727,gppd
+136052,Nejapa Power power station,Oil,143.9,"MW, basis not stated",operating,1995.0,Nautilus Inkia Holdings LLC [100%],Nejapa Power Company,13.779224,-89.200902,"gem_gogpt, gppd"
+184494,Estacion Terrena Izalco,Data center,,,,,,,13.737859,-89.589379,osm_dc
+184643,,Data center,,,,,,,13.737971,-89.589305,osm_dc
+184666,,Data center,,,,,,,13.697489,-89.215941,osm_dc
+184667,Centro Nacional de Registros,Data center,,,,,,,13.702989,-89.213394,osm_dc
+205452,Armenia solar farm,Solar PV,28.1,MWdc,operating,,,,13.7664,-89.5124,gem_gspt
+205458,Holcim Cement Plant solar farm,Solar PV,21.4,"MW, basis not stated",construction,,AES Corp [100%],,13.6703,-89.2675,gem_gspt
+205465,Meanguera del Golfo solar farm,Solar PV,1.3,MWdc,operating,2023.0,AES Corp [100%],,13.1784,-87.7151,gem_gspt
+205468,Olocuilta solar farm,Solar PV,44.0,"MW, basis not stated",operating,,Aristos Energy,,13.5703,-89.1171,gem_gspt
+205471,San Isidro solar farm (El Salvador),Solar PV,6.5,MWdc,operating,,MPC Energy Solutions [100%],MPC Energy Solutions,13.8322,-88.7288,gem_gspt
+205472,San Miguel solar farm,Solar PV,3.6,MWdc,operating,2025.0,O&M Group,,13.4786,-88.178,gem_gspt
+205475,Talnique solar farm,Solar PV,17.0,MWdc,operating,2023.0,Comisión Ejecutiva Hidroeléctrica del Río Lempa [100%],,13.7236,-89.4202,gem_gspt
+205476,Tecoluca solar farm,Solar PV,2.4,"MW, basis not stated",operating,2013.0,REAL Infrastructure Capital Partners LLC [100%],,13.518,-88.8123,gem_gspt
+254981,Ventus Wind Project,Wind,54.0,"MW, basis not stated",operating,2021.0,Tracia Network Corp; ArcVera Renewables,Tracia Network,14.3713,-89.4893,gem_wind
+266949,3 De Febrero hydroelectric plant,Hydro,67.0,"MW, basis not stated",operating,2023.0,Comisión Ejecutiva Hidroeléctrica del Río Lempa,,13.8657,-88.3564,gem_hydro
+270277,Berlin Binary geothermal power plant,"Other (biomass, waste, geothermal, ...)",7.5,"MW, basis not stated",operating,2025.0,LaGeo,,13.51422,-88.5133,gem_geothermal
+270306,Chinameca geothermal power plant,"Other (biomass, waste, geothermal, ...)",42.0,"MW, basis not stated",construction,2026.0,LaGeo [100%],LaGeo,13.513,-88.3493,gem_geothermal
+270497,San Vicente geothermal power plant,"Other (biomass, waste, geothermal, ...)",27.0,"MW, basis not stated",construction,2026.0,LaGeo [100%],LaGeo,13.6419,-88.7825,gem_geothermal
+271041,Chaparrastique power station,"Other (biomass, waste, geothermal, ...)",62.0,"MW, basis not stated",operating,2015.0,Compañía Azucarera Salvadoreña SA de CV [100%],Compañía Azucarera Salvadoreña,13.4395,-88.1517,gem_bioenergy
+272075,Ingenio El Ángel power station,"Other (biomass, waste, geothermal, ...)",62.0,"MW, basis not stated",operating,2016.0,Grupo El Ángel [100%],Grupo El Ángel,13.8003,-89.1991,gem_bioenergy
+272076,Ingenio Jiboa power station,"Other (biomass, waste, geothermal, ...)",45.0,"MW, basis not stated",operating,2015.0,Ingenio Central Azucarero Jiboa SA [100%],Ingenio Central Azucarero Jiboa,13.584,-88.7822,gem_bioenergy
+272077,Ingenio La Cabaña power station,"Other (biomass, waste, geothermal, ...)",30.0,"MW, basis not stated",operating,,,,14.0166376,-89.1901725,gem_bioenergy
+272149,Izalco power station,"Other (biomass, waste, geothermal, ...)",45.0,"MW, basis not stated",operating,2005.0,Compañía Azucarera Salvadoreña SA de CV [100%],Compañía Azucarera Salvadoreña,13.7276,-89.7055,gem_bioenergy
+277747,Pacífico Acajutla power station,Gas,378.0,"MW, basis not stated",operating,2022.0,Energía del Pacífico Ltda [100%],,13.583385,-89.828073,gem_gogpt
+277748,Talnique power station,Oil,102.0,"MW, basis not stated",operating,2006.0,Inversiones Energéticas SA de CV [100%],,13.72448,-89.418638,gem_gogpt
+277749,Termopuerto power station,Oil,73.6,"MW, basis not stated",operating,2013.0,Termopuerto SA de CV [100%],,13.563753,-89.824371,gem_gogpt

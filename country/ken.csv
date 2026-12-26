@@ -1,0 +1,48 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11890,Garissa solar farm,Solar PV,54.0,MWdc,operating,2018.0,Rural Energy Authority of Kenya [100%],Kenya Electricity Generating Company,-0.335011,39.605856,"gem_gspt, gppd, osm"
+22853,Malindi solar farm,Solar PV,40.0,MWac,operating,2022.0,Africa Energy Development Corp [10%]; Globeleq Africa Investments Ltd [90%],,-3.201672,39.752034,"gem_gspt, osm"
+22855,,Solar PV,5.0,"MW, basis not stated",,,,,-1.423361,36.949444,osm
+24898,Radiant solar farm,Solar PV,40.0,"MW, basis not stated",operating,2021.0,Cedate Ltd; Selenkei Investment Ltd; Paramount Universal Bank; Frontier Investment Management ApS,,0.419765,35.361177,"gem_gspt, osm"
+24899,Cedata solar farm,Solar PV,40.0,MWdc,operating,,Cedate Ltd; Selenkei Investment Ltd; Paramount Universal Bank; Frontier Investment Management ApS,,0.414006,35.359917,"gem_gspt, osm"
+139972,Gitaru hydroelectric plant,Hydro,225.0,"MW, basis not stated",operating,1978.0,Kenya Electricity Generating Company PLC [100%],,-0.7942,37.7523,"gem_hydro, gppd"
+139973,Iberafrica I & II (Nairobi south diesel PP),Oil,109.0,"MW, basis not stated",,,Iberafrica Power Ltd.,,-1.2431,36.8905,gppd
+139974,Kamburu hydroelectric plant,Hydro,94.0,"MW, basis not stated",operating,1974.0,Kenya Electricity Generating Company PLC [100%],,-0.8064,37.6861,"gem_hydro, gppd"
+139975,Kiambere hydroelectric plant,Hydro,168.0,"MW, basis not stated",operating,1988.0,Kenya Electricity Generating Company PLC [100%],,-0.6404,37.9094,"gem_hydro, gppd"
+139976,Kindaruma hydroelectric plant,Hydro,72.0,"MW, basis not stated",operating,2013.0,Kenya Electricity Generating Company PLC,,-0.806,37.811,"gem_hydro, gppd"
+139977,Kipevu III power station,Oil,116.9,"MW, basis not stated",operating,2010.0,Kenya Electricity Generating Company PLC [100%],,-4.038673,39.636099,"gem_gogpt, gppd"
+139980,Lake Turkana wind farm,Wind,310.0,"MW, basis not stated",operating,2019.0,Sandpiper Ltd; Anergi Turkana Investments Ltd; Danish Climate Investment Fund (DCIF); Blackrock Alternatives; KP&P Africa BV; Finnfund,Lake Turkana Wind Power,2.4891,36.7932,"gem_wind, gppd"
+139981,Masinga hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,1981.0,Kenya Electric Generating Company,,-0.879,37.588,"gem_hydro, gppd"
+139982,Ngong wind farm,Wind,36.5,"MW, basis not stated",operating,2013.0,Kenya Electricity Generating Company PLC [100%],Kenya Electricity Generating Company,-1.3803,36.638,"gem_wind, gppd"
+139983,Olkaria 1 geothermal power plant,"Other (biomass, waste, geothermal, ...)",223.0,"MW, basis not stated",operating,2015.0,Kenya Electricity Generating Company PLC,Kenya Electricity Generating Company,-0.8893,36.2557,"gem_geothermal, gppd"
+139984,Kaishan Olkaria geothermal power plant,"Other (biomass, waste, geothermal, ...)",165.0,"MW, basis not stated",construction,1981.0,Kaishan Holding Group Co Ltd,Kaishan Holding Group,-0.89539,36.3261804426456,"gem_geothermal, gppd"
+139985,Olkaria 5 geothermal power plant,"Other (biomass, waste, geothermal, ...)",164.0,"MW, basis not stated",operating,2019.0,Kenya Electricity Generating Company PLC,Kenya Electricity Generating Company,-0.907,36.3232,"gem_geothermal, gppd"
+139986,Olkaria 2 geothermal power plant,"Other (biomass, waste, geothermal, ...)",105.0,"MW, basis not stated",operating,2003.0,Kenya Electricity Generating Company PLC,Kenya Electricity Generating Company,-0.8644,36.2985,"gem_geothermal, gppd"
+139987,Olkaria 3 geothermal power plant,"Other (biomass, waste, geothermal, ...)",147.0,"MW, basis not stated",operating,2000.0,Ormat Technology Inc [100%],Ormat Technology,-0.889,36.2562,"gem_geothermal, gppd"
+139988,Olkaria 4 geothermal power plant,"Other (biomass, waste, geothermal, ...)",140.0,"MW, basis not stated",operating,2014.0,Kenya Electricity Generating Company PLC,Kenya Electricity Generating Company,-0.9186,36.3338,"gem_geothermal, gppd"
+139989,Rabai,Oil,90.0,"MW, basis not stated",,2009.0,Rabai Power Ltd.,,-3.9334,39.5626,gppd
+139990,Sondu Miriu hydroelectric plant,Hydro,60.0,"MW, basis not stated",operating,2008.0,Kenya Electricity Generating Company PLC,,-0.3426,34.8521,"gem_hydro, gppd"
+139991,Tana,Hydro,20.0,"MW, basis not stated",,2011.0,Kenya Electric Generating Company,,-0.7854,37.2654,gppd
+139992,Thika,Oil,88.0,"MW, basis not stated",,2012.0,Thika Power Limited,,1.0605,37.0508,gppd
+139993,Turkwel hydroelectric plant,Hydro,103.0,"MW, basis not stated",operating,1991.0,Kenya Electricity Generating Company PLC [100%],,1.8981,35.334,"gem_hydro, gppd"
+181555,Server Room,Data center,,,,,,,-2.800132,37.53857,osm_dc
+177960,,Data center,,,,,,,-1.349869,36.748959,osm_dc
+232061,Kabariange solar farm,Solar PV,32.0,MWac,operating,2022.0,,,-0.2801,37.8101,gem_gspt
+232062,Kesses solar farm,Solar PV,40.0,MWdc,operating,2022.0,Alten Energías Renovables [100%],,0.4304,35.4032,gem_gspt
+232063,Kisumu solar farm,Solar PV,40.0,MWdc,construction,,Ergon Solair [100%],,-0.1971,34.7779,gem_gspt
+232065,Mombasa Cement solar farm,Solar PV,10.0,"MW, basis not stated",operating,2025.0,Equator Energy,,-3.7383,39.8423,gem_gspt
+232066,Mwale Mtc solar farm,Solar PV,11.0,MWdc,operating,2021.0,Mcx Environmental Energy Corp [100%],,0.2597,34.5514,gem_gspt
+259980,Chania Green Wind Project,Wind,50.0,"MW, basis not stated",operating,2021.0,Chania Green Limited (CGEL) [100%],,-2.5462,36.7916,gem_wind
+259981,Kajiado wind farm,Wind,100.0,"MW, basis not stated",operating,2021.0,Kenya Craftskills Energy International Ltd [100%],,-2.5462,36.7916,gem_wind
+259982,Kilifi wind farm,Wind,36.0,"MW, basis not stated",operating,2021.0,Mombasa Cement Ltd [100%],,-3.627,39.8518,gem_wind
+259983,Kipeto wind farm,Wind,100.0,"MW, basis not stated",operating,2021.0,BTE Renewables; Kenya Craftskills Energy International Ltd,,-1.7196,36.6945,gem_wind
+270327,Eburru geothermal power plant,"Other (biomass, waste, geothermal, ...)",2.5,"MW, basis not stated",operating,2012.0,Kenya Electricity Generating Company PLC,Kenya Electricity Generating Company,-0.64075,36.24887,gem_geothermal
+270406,Menengai 1 geothermal power plant,"Other (biomass, waste, geothermal, ...)",70.0,"MW, basis not stated",operating,2023.0,Geothermal Development Company (GDC) [100%],Orpower Twenty Two; Sosian Energy,-0.2137,36.0591,gem_geothermal
+271186,Dandora Waste-to-Energy power station,"Other (biomass, waste, geothermal, ...)",45.0,"MW, basis not stated",operating,2026.0,Kenya Electricity Generating Company PLC [100%],,-1.2428,37.0157,gem_bioenergy
+272355,Kakamega power station,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",construction,,,,0.2809009,34.7526504,gem_bioenergy
+272700,Mumias Sugar Company power station,"Other (biomass, waste, geothermal, ...)",51.7,"MW, basis not stated",operating,1971.0,Sarrai Group Ltd [100%],,0.3643,34.5052,gem_bioenergy
+278716,Athi River power station,Oil,80.0,"MW, basis not stated",operating,2014.0,Gulf Energy Ltd [100%],,-1.453087,37.005026,gem_gogpt
+278717,Athi Triumph power station,Oil,83.2,"MW, basis not stated",operating,2015.0,Triumph Power Generating Company Ltd [100%],,-1.462157,36.955511,gem_gogpt
+278718,Iberafrica power station,Oil,53.0,"MW, basis not stated",operating,2004.0,Iberafrica Power (EA) Ltd [100%],,-1.293577,36.81985,gem_gogpt
+278720,Muhoroni power station,Oil,60.0,"MW, basis not stated",operating,1987.0,Kenya Electricity Generating Company PLC [100%],,-0.207979,35.15207,gem_gogpt
+278721,Rabai power station,Oil,85.0,"MW, basis not stated",operating,2009.0,Rabai Power Ltd [100%],,-2.990681,40.113392,gem_gogpt
+278722,Thika Power Plant,Oil,87.0,"MW, basis not stated",operating,2013.0,Thika Power Ltd [100%],,-1.059973,37.050233,gem_gogpt

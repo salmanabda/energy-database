@@ -1,0 +1,1351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>H-class combined-cycle gas plant in 3D | Joule Intelligence</title>
+  <style>
+    :root {
+      --foreground: #181c24;
+      --muted-foreground: #5c6575;
+      --bg: #ffffff;
+      --card: #f6f7fa;
+      --card-border: #dfe3ec;
+      --border: #cfd6e3;
+      --secondary: #e8ecf4;
+      --primary: #ea580c;
+      --primary-foreground: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not(.light) {
+        --foreground: #e8ecf2;
+        --muted-foreground: #9aa3b2;
+        --bg: #0e1117;
+        --card: #141820;
+        --card-border: #262d3a;
+        --border: #2d3646;
+        --secondary: #1f2633;
+        --primary: #f97316;
+        --primary-foreground: #ffffff;
+      }
+    }
+    :root.dark {
+      --foreground: #e8ecf2;
+      --muted-foreground: #9aa3b2;
+      --bg: #0e1117;
+      --card: #141820;
+      --card-border: #262d3a;
+      --border: #2d3646;
+      --secondary: #1f2633;
+      --primary: #f97316;
+      --primary-foreground: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 8px;
+      background: var(--bg);
+      color: var(--foreground);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      user-select: none;
+    }
+    .ccgt-wrap { width: 100%; min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+    .ccgt-bar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 8px; padding-bottom: 8px; border-bottom: 1px solid var(--card-border); font-size: 12px;
+    }
+    .ccgt-row { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .ccgt-cams { display: flex; align-items: center; gap: 4px; margin-left: 4px; }
+    .ccgt-right { display: flex; align-items: center; gap: 12px; min-width: 0; }
+    .ccgt-btn {
+      padding: 4px 10px; border-radius: 6px; border: 1px solid var(--border);
+      background: var(--card); color: var(--foreground); font-size: 12px; font-weight: 500;
+      cursor: pointer; display: inline-flex; align-items: center; gap: 6px; transition: background 0.15s;
+    }
+    .ccgt-btn:hover { background: var(--secondary); }
+    .ccgt-btn.active { border-color: var(--primary); background: var(--primary); color: var(--primary-foreground); }
+    .cam-btn {
+      padding: 4px 8px; border-radius: 5px; border: 1px solid var(--border);
+      background: var(--card); color: var(--muted-foreground); font-size: 12px; cursor: pointer;
+    }
+    .cam-btn:hover { color: var(--foreground); }
+    .cam-btn.active { background: var(--secondary); color: var(--foreground); }
+    .run-dot { display: inline-block; width: 8px; height: 8px; border-radius: 999px; background: #f97316; }
+    .run-dot.off { background: var(--muted-foreground); opacity: 0.5; }
+    .ccgt-load { display: flex; align-items: center; gap: 6px; color: var(--muted-foreground); }
+    .ccgt-load input { width: 88px; accent-color: var(--primary); cursor: pointer; }
+    .ccgt-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-variant-numeric: tabular-nums; }
+    #readout { font-weight: 500; white-space: nowrap; color: var(--foreground); }
+    #viewport {
+      position: relative; width: 100%; height: 420px; border-radius: 8px;
+      border: 1px solid var(--card-border); overflow: hidden; background: var(--card);
+    }
+    @media (max-width: 640px) { #viewport { height: 320px; } }
+    #gl { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+    #gl:active { cursor: grabbing; }
+    .hud-tl {
+      pointer-events: none; position: absolute; top: 10px; left: 12px;
+      display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--muted-foreground);
+    }
+    .hud-tr {
+      pointer-events: none; position: absolute; top: 10px; right: 12px; max-width: 62%;
+      overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: right;
+      font-size: 12px; color: var(--foreground); background: var(--card);
+      padding: 2px 8px; border-radius: 5px; border: 1px solid var(--border);
+    }
+    .hud-tr.hidden { display: none; }
+    .hud-bl {
+      pointer-events: none; position: absolute; bottom: 8px; left: 12px;
+      font-size: 12px; color: var(--muted-foreground); opacity: 0.85;
+    }
+    .hud-br { position: absolute; bottom: 8px; right: 10px; display: flex; gap: 4px; }
+    .z-btn {
+      width: 24px; height: 24px; border-radius: 5px; border: 1px solid var(--border);
+      background: var(--card); color: var(--foreground); font-size: 12px; cursor: pointer;
+    }
+    .z-btn:hover { background: var(--secondary); }
+    #parts-strip {
+      display: flex; align-items: center; gap: 6px; overflow-x: auto; padding-bottom: 2px;
+      font-size: 12px; scrollbar-width: none;
+    }
+    #parts-strip::-webkit-scrollbar { display: none; }
+    .part-pill {
+      flex-shrink: 0; padding: 4px 8px; border-radius: 5px; border: 1px solid var(--border);
+      background: var(--card); color: var(--muted-foreground); font-size: 12px;
+      cursor: pointer; display: inline-flex; align-items: center; gap: 4px;
+    }
+    .part-pill:hover { color: var(--foreground); background: var(--secondary); }
+    .part-pill.active { border-color: var(--primary); background: var(--primary); color: var(--primary-foreground); }
+    .part-num { opacity: 0.6; }
+  </style>
+<!-- joule-anatomy-brand -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+body.iso[data-theme="light"]{--anatomy-page:#ffffff;--anatomy-card:#fbfcfd;--anatomy-paper:#fbfcfd;
+  --anatomy-text:#4a5b74;--anatomy-strong:#0e2240;--anatomy-muted:#6b7b91;--anatomy-blue:#1450a3}
+body.iso{font-family:Inter,system-ui,sans-serif;font-size:15px}
+body.iso .iso-page{margin-top:36px}
+.ja-hero{background:#0e2240;color:#fff;padding:clamp(28px,4vw,52px) max(5vw,16px)}
+.ja-hero .ja-wrap{max-width:1100px;margin:0 auto}
+.ja-hero .ja-kicker{font:600 12.5px/1 Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#f2a93b;margin:0 0 12px}
+.ja-hero h1{font:600 clamp(30px,4.6vw,48px)/1.08 "Source Serif 4",Georgia,serif;letter-spacing:-.02em;margin:0;color:#fff;text-wrap:balance}
+.ja-hero p.ja-lead{color:#c9d6e6;max-width:66ch;font:17px/1.55 Inter,system-ui,sans-serif;margin:14px 0 0}
+.ja-hero p.ja-tip{color:#9fb2c9;max-width:80ch;font:13.5px/1.5 Inter,system-ui,sans-serif;margin:12px 0 0}
+</style>
+<script>document.documentElement.classList.add("light");document.documentElement.classList.remove("dark");</script><style>
+body.m3d{margin:0;padding:0;background:#fff}
+.m3d-wrap{max-width:1100px;margin:32px auto 72px;padding:0 16px}
+</style><style>#viewport{height:min(640px,72vh)}</style><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512' width='512' height='512'%3E%3Crect width='512' height='512' rx='96' fill='%230e2240'/%3E%3Cg transform='translate(76,60) scale(3.6)'%3E%3Ccircle cx='50' cy='13' r='8' fill='%23f2a93b'/%3E%3Cpath d='M20 57 A30 30 0 0 1 80 57 Z' fill='%23ffffff'/%3E%3Cpath d='M44.6 27.5 A30 30 0 0 1 55.4 27.5 L55.4 57 L44.6 57 Z' fill='%232b8fd6'/%3E%3Crect x='24' y='61' width='52' height='20' fill='%23ffffff'/%3E%3Crect x='14' y='85' width='72' height='7' rx='2' fill='%23ffffff'/%3E%3C/g%3E%3C/svg%3E"><style>@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap");
+.gs-top{background:#0e2240;color:#c9d6e6;font:12.5px/1 "Inter",system-ui,sans-serif;padding:8px 24px;display:flex;gap:18px;
+  justify-content:space-between;flex-wrap:wrap}
+.gs-top a{color:#fff;text-decoration:none}.gs-top a:hover{text-decoration:underline}
+.gs-head{background:#fff;color:#0e2240;display:flex;align-items:center;gap:22px;padding:0 24px;min-height:64px;flex-wrap:wrap;
+  font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;position:relative;z-index:1000;border-bottom:1px solid #d9e1ea}
+.gs-brand{display:flex;align-items:center;gap:11px;color:#0e2240;text-decoration:none;font:600 19px/1 "Source Serif 4",Georgia,serif}
+.gs-brand .jo-logo{display:block;height:36px;width:auto}
+.gs-brand b{font:400 13px/1 "Inter",system-ui,sans-serif;color:#5b6b80;margin-left:2px}
+.gs-nav{display:flex;flex-wrap:wrap;gap:0;margin-left:auto;align-self:stretch}
+.gs-nav a{color:#0e2240;text-decoration:none;padding:0 11px;font-size:14px;font-weight:500;display:flex;align-items:center;
+  border-bottom:2px solid transparent;margin-bottom:-1px}
+.gs-nav a:hover{color:#1450a3}
+.gs-nav a.on{color:#1450a3;border-bottom-color:#1450a3}
+.gs-nav a:focus-visible,.gs-brand:focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+.gs-menu{display:none;margin-left:auto;background:none;border:1px solid #d9e1ea;color:#0e2240;border-radius:4px;
+  padding:4px 10px;font-size:18px;cursor:pointer}
+.gs-dd{position:relative;display:flex;align-items:stretch}
+.gs-dd>button{background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;color:#0e2240;font:500 14px "Inter",system-ui,sans-serif;
+  padding:0 11px;cursor:pointer;display:flex;align-items:center;gap:4px}
+.gs-dd>button:after{content:"";border:4px solid transparent;border-top-color:currentColor;margin-top:4px}
+.gs-dd.on>button{color:#1450a3;border-bottom-color:#1450a3}.gs-dd>button:hover{color:#1450a3}
+.gs-dd>button:focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+.gs-sub{display:none;position:absolute;top:100%;left:0;min-width:230px;background:#fff;border:1px solid #d9e1ea;border-radius:0 0 6px 6px;
+  box-shadow:0 8px 20px rgba(14,34,64,.12);padding:6px 0;z-index:1001}
+.gs-dd:hover .gs-sub,.gs-dd:focus-within .gs-sub{display:block}
+.gs-sub a{display:block;padding:8px 16px;border:0;margin:0;font-weight:400}.gs-sub a.on{color:#1450a3;font-weight:600;border:0}
+.gs-sub a small{display:block;color:#5b6b80;font-size:12px}
+.gs-sub.wide{columns:2;column-gap:0;min-width:520px;left:auto;right:0}.gs-dd:last-child .gs-sub{left:auto;right:0}.gs-sub.wide a{break-inside:avoid}
+.gs-sub b.gs-sh{display:block;padding:8px 16px 2px;font:600 11px "Inter",system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#5b6b80;break-after:avoid}
+@media(max-width:1020px){.gs-menu{display:block}.gs-nav{display:none;width:100%;padding-bottom:10px;flex-direction:column}
+  .gs-nav.open{display:flex}.gs-nav a{padding:9px 4px;border-bottom:0}
+  .gs-dd{flex-direction:column;align-items:stretch}.gs-dd>button{padding:9px 4px;border:0;justify-content:flex-start}
+  .gs-sub{display:block;position:static;box-shadow:none;border:0;padding:0 0 4px 14px;min-width:0}.gs-sub a{padding:7px 4px}
+  .gs-sub.wide{columns:1;min-width:0}.gs-sub b.gs-sh{padding:8px 4px 2px}}
+.gs-foot{border-top:3px solid #f2a93b;background:#0e2240;color:#a9bbd0;font:13.5px/1.7 "Inter",system-ui,sans-serif;padding:40px 24px 30px;margin-top:64px}
+.gs-foot a{color:#e3ebf5;text-decoration:none}.gs-foot a:hover{text-decoration:underline}
+.gs-foot .in{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:24px 40px}
+.gs-foot h4{color:#fff;font:600 14px/1.3 "Inter",sans-serif;margin:0 0 8px}
+.gs-foot .nm{color:#fff;font:600 18px/1.3 "Source Serif 4",Georgia,serif;margin-bottom:6px}
+.gs-foot .legal{max-width:1200px;margin:28px auto 0;padding-top:16px;border-top:1px solid rgba(255,255,255,.12);font-size:12.5px}
+@media(max-width:760px){.gs-foot .in{grid-template-columns:1fr 1fr}.gs-top>span:first-child{display:none}.gs-top>span+span{margin-left:auto}}
+</style><style>
+.th-tabs{display:flex;flex-wrap:wrap;gap:0;margin:0 0 18px;border-bottom:1px solid #d9e1ea;font:500 14.5px/1 "Inter",system-ui,sans-serif}
+.th-tabs a{padding:11px 14px;color:#33465f;text-decoration:none;border-bottom:2px solid transparent;margin-bottom:-1px}
+.th-tabs a:hover{color:#1450a3}.th-tabs a.on{color:#1450a3;border-bottom-color:#1450a3;font-weight:600}
+.th-tabs a:focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+.th-tabbar{background:#fff;border-bottom:1px solid #d9e1ea;padding:0 max(5vw,16px)}
+.th-tabbar .th-tabs{margin:0;border-bottom:0;max-width:1280px}
+</style></head>
+<body class="m3d">
+<div class="gs-top" data-ji="1"><span>Energy data, sourced value by value</span><span><span id="ji-member"><a href="/research/login" style="font-weight:600">Members sign in</a> <span style="opacity:.5">|</span></span> <a href="../../contact.html">Contact</a></span></div><script>(function(){var s=document.getElementById('ji-member');if(!s||location.protocol!=='https:')return;var a=s.querySelector('a');if(a)a.href='/research/login?next='+encodeURIComponent(location.pathname);if(document.cookie.indexOf('ji_in=')<0)return;fetch('/research/me',{credentials:'same-origin'}).then(function(r){return r.json()}).then(function(m){if(!m.name)return;var n=document.createElement('span');n.textContent=m.name;s.innerHTML='&#128100; '+n.innerHTML+' &middot; <a href="/research/logout" style="font-weight:600">Sign out</a> <span style="opacity:.5">|</span> ';}).catch(function(){});})();</script><header class="gs-head"><a class="gs-brand" href="../../index.html"><svg class="jo-logo" role="img" aria-label="Joule Intelligence" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 312 56" width="201" height="36"><g transform="translate(4,4) scale(0.48)"><circle cx="50" cy="13" r="8" fill="#f2a93b"/><path d="M20 57 A30 30 0 0 1 80 57 Z" fill="#0e2240"/><path d="M44.6 27.5 A30 30 0 0 1 55.4 27.5 L55.4 57 L44.6 57 Z" fill="#2b8fd6"/><rect x="24" y="61" width="52" height="20" fill="#0e2240"/><rect x="14" y="85" width="72" height="7" rx="2" fill="#0e2240"/></g><path d="M65.23 21.490000000000002 68.23 21.79C68.32 32.8 68.35 33.43 68.35 35.71C68.35 38.89 68.29 40.72 67.96 42.31L67.3 41.8C66.37 41.08 65.83 40.84 64.93 40.84C63.97 40.84 63.22 41.23 63.01 42.46C63.25 43.72 64.45 44.17 66.07 44.17C67.54 44.17 68.95 43.66 70.18 42.13C71.59 40.42 71.98 38.65 71.98 33.85V29.259999999999998C71.98 26.71 71.98 24.22 72.03999999999999 21.76L74.59 21.490000000000002V20.080000000000002H65.23ZM83.86 40.42C87.88 40.42 91.09 37.66 91.09 32.83C91.09 28.0 87.69999999999999 25.21 83.86 25.21C79.99 25.21 76.63 28.03 76.63 32.83C76.63 37.63 79.81 40.42 83.86 40.42ZM83.86 38.98C81.67 38.98 80.53 37.0 80.53 32.86C80.53 28.72 81.67 26.68 83.86 26.68C86.02 26.68 87.22 28.72 87.22 32.86C87.22 37.0 86.02 38.98 83.86 38.98ZM104.14 40.27 109.24000000000001 40.0V38.77L107.41 38.41V29.740000000000002L107.5 25.72L107.11 25.39L102.01 26.08V27.19L103.93 27.58L103.81 36.22C102.73 37.27 101.5 37.93 100.39 37.93C99.04 37.93 98.32000000000001 37.15 98.32000000000001 34.9V29.740000000000002L98.47 25.72L98.11 25.39L92.89 26.020000000000003V27.19L94.84 27.61L94.75 35.02C94.69 38.98 96.31 40.42 98.8 40.42C100.69 40.42 102.43 39.49 103.9 37.63ZM110.83 40.0H118.63V38.77L116.56 38.38C116.53 36.82 116.5 35.26 116.5 33.7V22.51L116.61999999999999 18.25L116.17 17.98L110.74 19.330000000000002V20.5L112.92999999999999 20.8V33.7C112.92999999999999 35.26 112.89999999999999 36.82 112.86999999999999 38.38L110.83 38.77ZM127.63 26.68C129.16 26.68 130.20999999999998 27.700000000000003 130.20999999999998 29.77C130.20999999999998 30.85 129.85 31.48 128.29 31.48H124.24C124.47999999999999 27.91 126.07 26.68 127.63 26.68ZM127.78 40.42C130.87 40.42 132.51999999999998 39.13 133.78 36.94L132.97 36.28C131.89 37.51 130.63 38.05 128.92 38.05C126.25 38.05 124.36 36.31 124.21 32.89H133.45C133.57 32.44 133.63 31.9 133.63 31.240000000000002C133.63 27.61 131.2 25.21 127.63 25.21C123.64 25.21 120.46 28.21 120.46 32.980000000000004C120.46 37.72 123.39999999999999 40.42 127.78 40.42Z" fill="#0e2240"/><path d="M144.97 40V38.59L149.08 38.14H149.83L154 38.59V40ZM147.46 40Q147.52 38.47 147.535 36.94Q147.55 35.41 147.55 33.835Q147.55 32.26 147.55 30.7V29.41Q147.55 27.85 147.55 26.29Q147.55 24.73 147.535 23.17Q147.52 21.61 147.46 20.08H151.51Q151.48 21.58 151.45 23.14Q151.42 24.7 151.42 26.26Q151.42 27.82 151.42 29.41V30.7Q151.42 32.23 151.42 33.79Q151.42 35.35 151.45 36.895Q151.48 38.44 151.51 40ZM144.97 21.49V20.08H154V21.49L149.83 21.94H149.08ZM156.19 40V38.77L159.25 38.17H160.69L163.6 38.77V40ZM158.11 40Q158.14 39.31 158.155 38.185Q158.17 37.06 158.185 35.845Q158.2 34.63 158.2 33.7V32.11Q158.2 31.27 158.185 30.7Q158.17 30.13 158.155 29.62Q158.14 29.11 158.11 28.51L155.98 28.24V27.13L160.99 25.21L161.47 25.51L161.77 28.93V28.99V33.7Q161.77 34.63 161.785 35.845Q161.8 37.06 161.815 38.185Q161.83 39.31 161.86 40ZM165.31 40V38.77L168.31 38.17H169.75L172.72 38.77V40ZM167.17 40Q167.2 39.31 167.215 38.2Q167.23 37.09 167.245 35.875Q167.26 34.66 167.26 33.7V30.88Q167.26 29.08 166.765 28.405Q166.27 27.73 165.16 27.73Q164.53 27.73 163.87 27.955Q163.21 28.18 162.52 28.645Q161.83 29.11 161.08 29.86L160.84 28.3H161.26Q162.07 27.28 162.97 26.605Q163.87 25.93 164.845 25.57Q165.82 25.21 166.78 25.21Q168.73 25.21 169.78 26.5Q170.83 27.79 170.83 30.58V33.7Q170.83 34.66 170.845 35.875Q170.86 37.09 170.875 38.2Q170.89 39.31 170.92 40ZM177.67 27.43V25.63H183.13V27.43ZM179.68 40.42Q177.91 40.42 176.875 39.52Q175.84 38.62 175.84 36.64Q175.84 35.98 175.855 35.365Q175.87 34.75 175.87 33.88V27.43H173.65V25.9L177.28 25.45L175.84 26.53L177.22 21.49H179.62L179.47 26.23V26.83V36.31Q179.47 37.42 179.905 37.93Q180.34 38.44 181.06 38.44Q181.54 38.44 181.96 38.245Q182.38 38.05 182.89 37.69L183.61 38.44Q183.22 39.07 182.65 39.52Q182.08 39.97 181.345 40.195Q180.61 40.42 179.68 40.42ZM191.95 40.42Q189.76 40.42 188.11 39.55Q186.46 38.68 185.545 37.015Q184.63 35.35 184.63 32.98Q184.63 30.58 185.59 28.84Q186.55 27.1 188.185 26.155Q189.82 25.21 191.8 25.21Q193.6 25.21 194.935 25.96Q196.27 26.71 197.035 28.06Q197.8 29.41 197.8 31.24Q197.8 31.75 197.755 32.155Q197.71 32.56 197.62 32.89H186.22V31.48H192.46Q193.66 31.48 194.02 31.03Q194.38 30.58 194.38 29.77Q194.38 28.72 194.05 28.03Q193.72 27.34 193.135 27.01Q192.55 26.68 191.8 26.68Q190.96 26.68 190.165 27.235Q189.37 27.79 188.875 29.05Q188.38 30.31 188.38 32.5Q188.38 34.33 188.98 35.575Q189.58 36.82 190.645 37.435Q191.71 38.05 193.09 38.05Q194.38 38.05 195.355 37.615Q196.33 37.18 197.14 36.28L197.95 36.94Q197.32 38.02 196.51 38.8Q195.7 39.58 194.59 40Q193.48 40.42 191.95 40.42ZM199.36 40V38.77L202.48 38.17H203.89L207.16 38.77V40ZM201.37 40Q201.4 38.95 201.415 37.9Q201.43 36.85 201.445 35.8Q201.46 34.75 201.46 33.7V20.8L199.27 20.5V19.33L204.7 17.98L205.15 18.25L205.03 22.51V33.7Q205.03 34.75 205.045 35.8Q205.06 36.85 205.075 37.9Q205.09 38.95 205.12 40ZM208.66 40V38.77L211.78 38.17H213.19L216.46 38.77V40ZM210.67 40Q210.7 38.95 210.715 37.9Q210.73 36.85 210.745 35.8Q210.76 34.75 210.76 33.7V20.8L208.57 20.5V19.33L214 17.98L214.45 18.25L214.33 22.51V33.7Q214.33 34.75 214.345 35.8Q214.36 36.85 214.375 37.9Q214.39 38.95 214.42 40ZM218.17 40V38.77L221.2 38.17H222.64L225.58 38.77V40ZM220.06 40Q220.09 39.31 220.105 38.185Q220.12 37.06 220.135 35.845Q220.15 34.63 220.15 33.7V32.29Q220.15 31.06 220.135 30.235Q220.12 29.41 220.06 28.51L217.93 28.24V27.13L223.33 25.21L223.81 25.51L223.72 29.74V33.7Q223.72 34.63 223.735 35.845Q223.75 37.06 223.765 38.185Q223.78 39.31 223.81 40ZM221.8 22.6Q220.84 22.6 220.195 22Q219.55 21.4 219.55 20.47Q219.55 19.51 220.195 18.91Q220.84 18.31 221.8 18.31Q222.73 18.31 223.39 18.91Q224.05 19.51 224.05 20.47Q224.05 21.4 223.39 22Q222.73 22.6 221.8 22.6ZM232.99 47.02Q230.89 47.02 229.615 46.54Q228.34 46.06 227.755 45.265Q227.17 44.47 227.17 43.51Q227.17 42.73 227.575 42.07Q227.98 41.41 228.88 40.84Q229.78 40.27 231.22 39.82L231.52 40.06Q230.98 40.48 230.635 40.915Q230.29 41.35 230.14 41.8Q229.99 42.25 229.99 42.82Q229.99 43.69 230.41 44.275Q230.83 44.86 231.655 45.145Q232.48 45.43 233.71 45.43Q235.36 45.43 236.44 45.085Q237.52 44.74 238.06 44.125Q238.6 43.51 238.6 42.76Q238.6 41.8 237.97 41.185Q237.34 40.57 235.84 40.57H232.63Q231.97 40.57 231.4 40.525Q230.83 40.48 230.38 40.39V40.27Q229.24 39.97 228.64 39.325Q228.04 38.68 228.04 37.69Q228.04 36.79 228.655 35.89Q229.27 34.99 230.59 33.94V33.61L231.67 34.12Q231.13 34.69 230.875 35.14Q230.62 35.59 230.62 36.07Q230.62 36.85 231.1 37.21Q231.58 37.57 232.6 37.57H236.11Q238.06 37.57 239.26 38.065Q240.46 38.56 241.015 39.445Q241.57 40.33 241.57 41.56Q241.57 42.61 241 43.585Q240.43 44.56 239.35 45.34Q238.27 46.12 236.665 46.57Q235.06 47.02 232.99 47.02ZM233.65 34.96Q231.82 34.96 230.515 34.375Q229.21 33.79 228.535 32.695Q227.86 31.6 227.86 30.1Q227.86 28.6 228.55 27.505Q229.24 26.41 230.545 25.81Q231.85 25.21 233.68 25.21Q234.73 25.21 235.6 25.405Q236.47 25.6 237.145 25.975Q237.82 26.35 238.33 26.86L238.42 26.95Q238.93 27.55 239.215 28.345Q239.5 29.14 239.5 30.1Q239.5 31.57 238.795 32.665Q238.09 33.76 236.785 34.36Q235.48 34.96 233.65 34.96ZM233.62 33.7Q234.46 33.7 235.045 33.235Q235.63 32.77 235.93 31.945Q236.23 31.12 236.23 30.01Q236.23 28.93 235.93 28.135Q235.63 27.34 235.075 26.92Q234.52 26.5 233.71 26.5Q232.9 26.5 232.315 26.95Q231.73 27.4 231.43 28.195Q231.13 28.99 231.13 30.1Q231.13 31.18 231.415 31.99Q231.7 32.8 232.255 33.25Q232.81 33.7 233.62 33.7ZM237.28 27.58V26.68H237.49L241.3 25.18L241.75 25.48V27.58ZM250.33 40.42Q248.14 40.42 246.49 39.55Q244.84 38.68 243.925 37.015Q243.01 35.35 243.01 32.98Q243.01 30.58 243.97 28.84Q244.93 27.1 246.565 26.155Q248.2 25.21 250.18 25.21Q251.98 25.21 253.315 25.96Q254.65 26.71 255.415 28.06Q256.18 29.41 256.18 31.24Q256.18 31.75 256.135 32.155Q256.09 32.56 256 32.89H244.6V31.48H250.84Q252.04 31.48 252.4 31.03Q252.76 30.58 252.76 29.77Q252.76 28.72 252.43 28.03Q252.1 27.34 251.515 27.01Q250.93 26.68 250.18 26.68Q249.34 26.68 248.545 27.235Q247.75 27.79 247.255 29.05Q246.76 30.31 246.76 32.5Q246.76 34.33 247.36 35.575Q247.96 36.82 249.025 37.435Q250.09 38.05 251.47 38.05Q252.76 38.05 253.735 37.615Q254.71 37.18 255.52 36.28L256.33 36.94Q255.7 38.02 254.89 38.8Q254.08 39.58 252.97 40Q251.86 40.42 250.33 40.42ZM258.37 40V38.77L261.43 38.17H262.87L265.78 38.77V40ZM260.29 40Q260.32 39.31 260.335 38.185Q260.35 37.06 260.365 35.845Q260.38 34.63 260.38 33.7V32.11Q260.38 31.27 260.365 30.7Q260.35 30.13 260.335 29.62Q260.32 29.11 260.29 28.51L258.16 28.24V27.13L263.17 25.21L263.65 25.51L263.95 28.93V28.99V33.7Q263.95 34.63 263.965 35.845Q263.98 37.06 263.995 38.185Q264.01 39.31 264.04 40ZM267.49 40V38.77L270.49 38.17H271.93L274.9 38.77V40ZM269.35 40Q269.38 39.31 269.395 38.2Q269.41 37.09 269.425 35.875Q269.44 34.66 269.44 33.7V30.88Q269.44 29.08 268.945 28.405Q268.45 27.73 267.34 27.73Q266.71 27.73 266.05 27.955Q265.39 28.18 264.7 28.645Q264.01 29.11 263.26 29.86L263.02 28.3H263.44Q264.25 27.28 265.15 26.605Q266.05 25.93 267.025 25.57Q268 25.21 268.96 25.21Q270.91 25.21 271.96 26.5Q273.01 27.79 273.01 30.58V33.7Q273.01 34.66 273.025 35.875Q273.04 37.09 273.055 38.2Q273.07 39.31 273.1 40ZM284.02 40.42Q281.8 40.42 280.18 39.52Q278.56 38.62 277.675 36.955Q276.79 35.29 276.79 32.95Q276.79 30.49 277.78 28.765Q278.77 27.04 280.45 26.125Q282.13 25.21 284.17 25.21Q285.64 25.21 286.84 25.765Q288.04 26.32 288.82 27.25Q289.6 28.18 289.72 29.32Q289.54 30.01 289.135 30.34Q288.73 30.67 288.04 30.67Q287.23 30.67 286.72 30.16Q286.21 29.65 286.09 28.57L285.58 26.17L287.38 27.37Q286.66 26.98 285.955 26.83Q285.25 26.68 284.59 26.68Q283.51 26.68 282.58 27.295Q281.65 27.91 281.095 29.2Q280.54 30.49 280.54 32.44Q280.54 34.39 281.155 35.62Q281.77 36.85 282.805 37.45Q283.84 38.05 285.1 38.05Q285.82 38.05 286.495 37.885Q287.17 37.72 287.785 37.33Q288.4 36.94 288.97 36.25L289.81 36.94Q289.24 38.05 288.43 38.83Q287.62 39.61 286.54 40.015Q285.46 40.42 284.02 40.42ZM299.02 40.42Q296.83 40.42 295.18 39.55Q293.53 38.68 292.615 37.015Q291.7 35.35 291.7 32.98Q291.7 30.58 292.66 28.84Q293.62 27.1 295.255 26.155Q296.89 25.21 298.87 25.21Q300.67 25.21 302.005 25.96Q303.34 26.71 304.105 28.06Q304.87 29.41 304.87 31.24Q304.87 31.75 304.825 32.155Q304.78 32.56 304.69 32.89H293.29V31.48H299.53Q300.73 31.48 301.09 31.03Q301.45 30.58 301.45 29.77Q301.45 28.72 301.12 28.03Q300.79 27.34 300.205 27.01Q299.62 26.68 298.87 26.68Q298.03 26.68 297.235 27.235Q296.44 27.79 295.945 29.05Q295.45 30.31 295.45 32.5Q295.45 34.33 296.05 35.575Q296.65 36.82 297.715 37.435Q298.78 38.05 300.16 38.05Q301.45 38.05 302.425 37.615Q303.4 37.18 304.21 36.28L305.02 36.94Q304.39 38.02 303.58 38.8Q302.77 39.58 301.66 40Q300.55 40.42 299.02 40.42Z" fill="#1450a3"/></svg></a><button class="gs-menu" aria-label="Menu" aria-expanded="false" onclick="var n=this.nextElementSibling;n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button><nav class="gs-nav" aria-label="Main"><div class="gs-dd on"><button type="button" aria-haspopup="true">Technologies</button><div class="gs-sub"><a href="../../technologies.html" class=on>All technologies<small>Reports, concept maps and explainers for 21 technologies</small></a><a href="../../tech/solar-pv.html">Solar PV</a><a href="../../tech/onshore-wind.html">Onshore wind</a><a href="../../tech/offshore-wind.html">Offshore wind</a><a href="../../tech/battery-storage.html">Battery storage</a><a href="../../tech/hydropower.html">Hydropower</a><a href="../../tech/nuclear.html">Nuclear</a><a href="../../tech/gas-power.html">Gas power</a><a href="../../tech/hydrogen.html">Hydrogen</a><a href="../../tech/transmission.html">Transmission</a></div></div><div class="gs-dd"><button type="button" aria-haspopup="true">Data</button><div class="gs-sub wide"><b class="gs-sh">Maps</b><a href="../../map.html">Power plants<small>Every plant on one map, with sources</small></a><a href="../../datacenters.html">Data centers<small>Data-centre sites worldwide</small></a><a href="../../infra-map.html">Energy infrastructure<small>Lines, substations and pipelines</small></a><a href="../../ogim.html">Oil and gas<small>Wells, pipelines and terminals worldwide</small></a><a href="../../geothermal-map.html">Geothermal potential<small>Heat flow, depth to heat and plants by type</small></a><b class="gs-sh">Markets and grids</b><a href="../../electricity.html">Electricity by country<small>Generation, demand and mix</small></a><a href="../../fuel-prices.html">Fuel prices<small>Gas, oil and coal prices</small></a><a href="../../uk-carbon.html">UK grid carbon<small>Carbon intensity, updated nightly</small></a><a href="../../grid-hours.html">Grid carbon by hour</a><a href="../../ev-market.html">EV market</a><a href="../../energy-explorer.html">Energy explorer</a><b class="gs-sh">Files</b><a href="../../tables.html">Tables and downloads<small>The same records as tables and CSV</small></a><a href="../../sources.html">Sources and licences</a></div></div><div class="gs-dd"><button type="button" aria-haspopup="true">Research</button><div class="gs-sub"><a href="../../reports-library.html">Reports<small>Technology, grid and country reports</small></a><a href="../../reports.html">Cost intelligence<small>Global prices, regions and countries</small></a><a href="../../research/index.html">Research studies<small>Pre-registered studies</small></a></div></div><div class="gs-dd"><button type="button" aria-haspopup="true">Tools</button><div class="gs-sub"><a href="../../tools.html">All tools<small>Calculators and explorers, grouped by technology</small></a><a href="../../tools.html#h-solar-pv">Solar PV tools</a><a href="../../tools.html#h-battery-storage">Battery storage tools</a><a href="../../tools.html#h-electric-vehicles">Electric vehicle tools</a><a href="../../tools.html#h-power-grids">Power grid tools</a><a href="../../tools.html#h-oil-gas-coal">Oil, gas and coal tools</a><a href="../../tools.html#h-all-energy">All-energy tools</a></div></div><div class="gs-dd"><button type="button" aria-haspopup="true">Media</button><div class="gs-sub"><a href="../../news.html">News<small>Energy news and research, by technology</small></a><a href="../../podcast.html">Podcast<small>Monthly episodes, with chapters and transcripts</small></a><a href="../../video.html">Video<small>Short explainers</small></a></div></div><div class="gs-dd"><button type="button" aria-haspopup="true">About</button><div class="gs-sub"><a href="../../services.html">Services</a><a href="../../about.html">About</a><a href="../../methodology.html">Methodology<small>How every value is checked</small></a><a href="../../contact.html">Contact</a></div></div></nav></header><div class="th-tabbar"><nav class="th-tabs" aria-label="Gas-fired power pages"><a href="../gas-power.html">Report</a><a href="../media/gas-power.html">Watch and listen</a><a href="../ccgt-h-class/gas-power.html">CCGT anatomy</a><a href="../ccgt-h-class-3d/gas-power.html" class=on aria-current=page>CCGT in 3D</a><a href="../ccgt-sketch/gas-power.html">CCGT plant sketch</a></nav></div><header class="ja-hero"><div class="ja-wrap"><p class="ja-kicker">Gas-fired power · Combined cycle</p><h1>H-class combined-cycle gas plant in 3D</h1><p class="ja-lead">The same plant as a model you can turn: the gas turbine train with its generator, the heat recovery steam generator and stack, the steam turbine, condenser and transformer. Set the load to see output, efficiency and firing temperature change.</p><p class="ja-tip">Drag to orbit and scroll to zoom. The camera buttons jump to the gas turbine core, the HRSG or the top view; Explode pulls the assemblies apart.</p></div></header><div class="m3d-wrap">
+  <div class="ccgt-wrap">
+    <div class="ccgt-bar">
+      <div class="ccgt-row">
+        <button id="btn-explode" type="button" class="ccgt-btn">Explode</button>
+        <button id="btn-run" type="button" class="ccgt-btn">
+          <span id="run-dot" class="run-dot"></span>
+          <span id="run-label">Running</span>
+        </button>
+        <div class="ccgt-cams">
+          <button data-cam="iso" type="button" class="cam-btn active">Iso</button>
+          <button data-cam="gt" type="button" class="cam-btn">GT Core</button>
+          <button data-cam="hrsg" type="button" class="cam-btn">HRSG</button>
+          <button data-cam="top" type="button" class="cam-btn">Top</button>
+        </div>
+      </div>
+      <div class="ccgt-right">
+        <label class="ccgt-load">
+          <span>Load</span>
+          <input id="load-slider" type="range" min="0" max="100" value="100" />
+        </label>
+        <span id="readout" class="ccgt-mono">854 MW · 64.1% · 1600 °C</span>
+      </div>
+    </div>
+
+    <div id="viewport">
+      <canvas id="gl"></canvas>
+      <div class="hud-tl ccgt-mono">
+        <span>H-CLASS CCGT · 3D</span>
+        <span id="rpm-hud">3,000 RPM</span>
+      </div>
+      <div id="part-banner" class="hud-tr ccgt-mono hidden"></div>
+      <div class="hud-bl">Drag to orbit · Scroll to zoom</div>
+      <div class="hud-br">
+        <button id="btn-zin" type="button" title="Zoom in" class="z-btn ccgt-mono">+</button>
+        <button id="btn-zout" type="button" title="Zoom out" class="z-btn ccgt-mono">−</button>
+      </div>
+    </div>
+
+    <div id="parts-strip"></div>
+  </div>
+<script>
+(() => {
+  const qp = new URLSearchParams(location.search).get("theme");
+  if (qp === "light" || qp === "dark") document.documentElement.classList.add(qp);
+  // ── 1. H-CLASS CCGT THERMODYNAMIC MODEL ──
+  const clamp = (v, lo, hi) => (v < lo ? lo : v > hi ? hi : v);
+  const mix = (a, b, t) => a + (b - a) * t;
+  const smoothstep = (a, b, x) => {
+    const t = clamp((x - a) / (b - a), 0, 1);
+    return t * t * (3 - 2 * t);
+  };
+
+  function evaluatePlant(gtRaw, stRaw) {
+    const gt = clamp(gtRaw, 0, 1);
+    const st = clamp(stRaw, 0, 1);
+    const syncShare = smoothstep(0.0, 0.14, gt);
+    const powerShare = smoothstep(0.14, 1.0, gt);
+    const fireShare = smoothstep(0.04, 1.0, gt);
+    const rpm = 3000 * syncShare;
+    const pr = mix(1.0, 23.8, Math.pow(fireShare, 0.82));
+    const firingC = gt < 0.02 ? 15 : mix(680, 1600, Math.pow(smoothstep(0.02, 1.0, gt), 0.72));
+    const exhaustC = gt < 0.02 ? 15 : mix(320, 642, Math.pow(smoothstep(0.02, 0.78, gt), 0.65));
+    const gtMw = 571 * Math.pow(powerShare, 1.04);
+    const stShare = smoothstep(0.12, 1.0, st);
+    const stMw = 283 * Math.pow(stShare, 1.08);
+    const netMw = gtMw + stMw;
+    const effPct = netMw < 5 ? 0 : 64.1 * (0.62 + 0.38 * smoothstep(0.12, 0.96, gt) * (0.88 + 0.12 * stShare));
+    return {
+      rpm, pr, firingC, exhaustC, gtMw, stMw, netMw, effPct,
+      flame: smoothstep(0.02, 0.95, gt),
+      hrsgHeat: smoothstep(0.04, 0.95, 0.65 * gt + 0.35 * st),
+      plume: smoothstep(0.04, 0.92, 0.5 * gt + 0.5 * st),
+    };
+  }
+
+  // ── 2. 12 ASSEMBLIES & EXPLODE VECTORS (matching Anatomy CCGT build coordinates) ──
+  const PIECES = [
+    { id: "intake",      num: "01", label: "Air Intake",      desc: "01 Air Intake & IGV Plenum · filter house, silencer & variable IGVs (18–84°)",       move: [0, -28, 22],  focus: [-120, -68, 65] },
+    { id: "compressor",  num: "02", label: "14-Stg Comp",     desc: "02 Axial Compressor · 14 stages · 23.8:1 pressure ratio · 478 °C discharge",         move: [0, 0, 44],    focus: [-68, -26, 40] },
+    { id: "combustor",   num: "03", label: "DLN Combustor",   desc: "03 DLN Can-Annular Combustors · 10 lean-premix cans · 1,600 °C firing temp",         move: [0, 0, 50],    focus: [-11, -26, 40] },
+    { id: "turbine",     num: "04", label: "4-Stg Turbine",   desc: "04 H-Class Expansion Turbine · 4 cooled stages · 642 °C exhaust to HRSG",            move: [0, 0, 46],    focus: [38, -26, 40] },
+    { id: "gt_rotor",    num: "05", label: "GT Rotor",        desc: "05 Main GT Rotor · 3,000 rpm synchronous (50 Hz) · cold-end drive shaft",            move: [0, 0, 0],     focus: [-30, -26, 38] },
+    { id: "gt_gen",      num: "06", label: "GT Generator",    desc: "06 H₂-Cooled GT Generator · 571 MW Brayton electrical output & brushless exciter",   move: [-34, 0, 0],   focus: [-176, -26, 40] },
+    { id: "fuel",        num: "07", label: "Fuel Skid",       desc: "07 Fuel Gas Conditioning Skid · scrubber, dew-point preheater & trip valve",         move: [0, 26, 0],    focus: [-78, 84, 22] },
+    { id: "hrsg",        num: "08", label: "HRSG & Stack",    desc: "08 Triple-Pressure HRSG & Stack · HP/IP/LP tube banks, 3 steam drums & 84 °C stack", move: [0, 0, 22],    focus: [152, -36, 80] },
+    { id: "steam_pipes", num: "09", label: "Steam Headers",   desc: "09 Steam & Feedwater Headers · 168 bar/600 °C HP, 38 bar reheat & closed return",    move: [8, 10, 34],   focus: [96, 26, 78] },
+    { id: "steam_turb",  num: "10", label: "Steam Turbine",   desc: "10 HP / IP / LP Steam Turbine & ST Gen · 283 MW Rankine bottoming cycle",            move: [0, 14, 30],   focus: [54, 66, 34] },
+    { id: "condenser",   num: "11", label: "Condenser",       desc: "11 Surface Condenser & FW Pumps · vacuum condensation & boiler feedwater return",    move: [26, 12, 0],   focus: [184, 78, 28] },
+    { id: "transformer", num: "12", label: "GSU 400 kV",      desc: "12 GSU Step-Up Transformer · 3-phase IPB ducts & 400 kV HV bushings · 854 MW net",   move: [-26, 14, 0],  focus: [-175, 76, 38] },
+  ];
+  const PIECE_MAP = Object.fromEntries(PIECES.map((p) => [p.id, p]));
+  PIECE_MAP.stand = { id: "stand", move: [0, 0, 0] };
+
+  // Build component pills
+  const strip = document.getElementById("parts-strip");
+  const pillMap = {};
+  for (const p of PIECES) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "part-pill ccgt-mono";
+    btn.innerHTML = `<span class="part-num">${p.num}</span><span>${p.label}</span>`;
+    btn.addEventListener("click", () => {
+      selected = selected === p.id ? null : p.id;
+      if (selected && !apart && ["compressor", "combustor", "turbine", "gt_rotor", "steam_turb", "hrsg"].includes(selected)) {
+        setApart(true);
+      }
+      syncUI();
+    });
+    strip.appendChild(btn);
+    pillMap[p.id] = btn;
+  }
+
+  // ── 3. WEBGL SETUP ──
+  const canvas = document.getElementById("gl");
+  const gl = canvas.getContext("webgl", { antialias: true, alpha: true, powerPreference: "high-performance" });
+  if (!gl) {
+    document.getElementById("viewport").innerHTML = `<div class="p-6 text-xs text-[var(--muted-foreground)]">WebGL is unavailable in this browser context. Open ccgt-h-class-light.html for the full SVG Anatomy figure.</div>`;
+    return;
+  }
+
+  function compile(type, src) {
+    const s = gl.createShader(type);
+    gl.shaderSource(s, src);
+    gl.compileShader(s);
+    if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s));
+    return s;
+  }
+  function makeProg(vs, fs) {
+    const p = gl.createProgram();
+    gl.attachShader(p, compile(gl.VERTEX_SHADER, vs));
+    gl.attachShader(p, compile(gl.FRAGMENT_SHADER, fs));
+    gl.linkProgram(p);
+    if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(p));
+    return p;
+  }
+
+  // Solid 4-tone architectural CAD shader (with emissive thermal glow + rotor spin!)
+  const SOLID_VS = `
+    attribute vec3 aPos;
+    attribute vec3 aNorm;
+    attribute float aMat; // 0=base/lo, 1=mid, 2=hi, 3=cavity, 4=combustor-hot, 5=hrsg-hot, 6=metal-rotor
+    uniform mat4 uMvp;
+    uniform vec3 uOffset;
+    uniform vec3 uSpinAxis;
+    uniform vec3 uSpinOrigin;
+    uniform float uSpinAngle;
+    varying vec3 vNorm;
+    varying vec3 vWorld;
+    varying float vMat;
+
+    vec3 rotX(vec3 p, vec3 o, float a) {
+      vec3 q = p - o;
+      float c = cos(a), s = sin(a);
+      return o + vec3(q.x, q.y * c - q.z * s, q.y * s + q.z * c);
+    }
+
+    void main() {
+      vec3 pos = aPos;
+      vec3 n = aNorm;
+      if (abs(uSpinAngle) > 0.0001 && uSpinAxis.x > 0.5) {
+        pos = rotX(pos, uSpinOrigin, uSpinAngle);
+        n = rotX(n, vec3(0.0), uSpinAngle);
+      }
+      pos += uOffset;
+      vWorld = pos;
+      vNorm = normalize(n);
+      vMat = aMat;
+      gl_Position = uMvp * vec4(pos, 1.0);
+    }
+  `;
+
+  const SOLID_FS = `
+    precision mediump float;
+    varying vec3 vNorm;
+    varying vec3 vWorld;
+    varying float vMat;
+    uniform float uLightTheme;
+    uniform float uHighlight; // 0=normal, 1=selected/lit, -1=dimmed
+    uniform float uFlame;
+    uniform float uHrsgHeat;
+
+    void main() {
+      // Top-front-left architectural key light (bright top, sunlit +Y front-left, rich shadow +X right)
+      vec3 N = normalize(vNorm);
+      vec3 L = normalize(vec3(-0.44, 0.34, 0.83));
+      float ndl = dot(N, L) * 0.5 + 0.5;
+      float rim = pow(1.0 - abs(N.z), 2.0) * 0.06;
+      // Crisp 4-tone architectural quantization with gentle blend
+      float q = floor(ndl * 4.0) / 3.0;
+      float shade = clamp(mix(ndl, q, 0.42), 0.0, 1.0);
+      float topBoost = smoothstep(0.65, 0.96, N.z) * 0.11;
+      float t = clamp(shade + topBoost, 0.0, 1.0);
+
+      // Light vs Dark architectural CAD base palettes
+      vec3 baseL = mix(vec3(0.70, 0.72, 0.75), vec3(0.97, 0.975, 0.98), t);
+      vec3 baseD = mix(vec3(0.14, 0.16, 0.195), vec3(0.35, 0.385, 0.44), t) + rim * vec3(0.10, 0.14, 0.22);
+
+      // Material tone shifts
+      if (vMat < 0.5) { // 0: concrete foundation pad & piers
+        baseL = mix(vec3(0.66, 0.67, 0.69), vec3(0.86, 0.87, 0.88), t);
+        baseD = mix(vec3(0.10, 0.115, 0.14), vec3(0.21, 0.23, 0.265), t);
+      } else if (vMat > 0.5 && vMat < 1.5) { // 1: mid-tone structural steel / frames / flanges
+        baseL = mix(vec3(0.62, 0.65, 0.70), vec3(0.89, 0.91, 0.94), t);
+        baseD = mix(vec3(0.16, 0.185, 0.23), vec3(0.38, 0.42, 0.49), t);
+      } else if (vMat > 1.5 && vMat < 2.5) { // 2: primary casings, housings, vessels & stack
+        baseL = mix(vec3(0.74, 0.76, 0.79), vec3(0.985, 0.985, 0.98), t);
+        baseD = mix(vec3(0.20, 0.23, 0.28), vec3(0.47, 0.51, 0.58), t);
+      } else if (vMat > 2.5 && vMat < 3.5) { // 3: dark refractory cavity / interior liner
+        baseL = mix(vec3(0.22, 0.20, 0.19), vec3(0.38, 0.35, 0.33), shade);
+        baseD = mix(vec3(0.06, 0.06, 0.07), vec3(0.13, 0.125, 0.13), shade);
+      } else if (vMat > 3.5 && vMat < 4.5) { // 4: DLN combustor cans (glowing hot!)
+        vec3 warmL = mix(vec3(0.34, 0.28, 0.25), vec3(0.98, 0.44, 0.10), uFlame * 0.90);
+        vec3 warmD = mix(vec3(0.18, 0.16, 0.16), vec3(1.0, 0.50, 0.12), uFlame * 0.96);
+        baseL = mix(warmL, vec3(1.0, 0.90, 0.66), uFlame * smoothstep(-24.0, 4.0, vWorld.x) * 0.55);
+        baseD = mix(warmD, vec3(1.0, 0.92, 0.68), uFlame * smoothstep(-24.0, 4.0, vWorld.x) * 0.65);
+      } else if (vMat > 4.5 && vMat < 5.5) { // 5: HRSG finned tube banks (hot left -> cool right)
+        float hot = clamp(1.0 - (vWorld.x - 112.0) / 62.0, 0.0, 1.0) * uHrsgHeat;
+        vec3 hTint = mix(vec3(0.68, 0.22, 0.07), vec3(0.99, 0.52, 0.12), hot);
+        baseL = mix(vec3(0.34, 0.34, 0.36) * (0.72 + 0.38 * shade), hTint, hot * 0.72);
+        baseD = mix(vec3(0.14, 0.15, 0.18) * (0.75 + 0.45 * shade), hTint, hot * 0.78);
+      } else if (vMat > 5.5) { // 6: machined alloy rotor & blades
+        baseL = mix(vec3(0.64, 0.69, 0.76), vec3(0.95, 0.97, 1.0), t);
+        baseD = mix(vec3(0.28, 0.33, 0.41), vec3(0.62, 0.69, 0.78), t);
+      }
+
+      vec3 col = mix(baseD, baseL, uLightTheme);
+
+      // Selection highlight / dim
+      if (uHighlight > 0.5) {
+        vec3 accent = mix(vec3(0.36, 0.68, 1.0), vec3(0.14, 0.42, 0.88), uLightTheme);
+        col = mix(col, accent, mix(0.34, 0.24, uLightTheme));
+      } else if (uHighlight < -0.5) {
+        vec3 bg = mix(vec3(0.08, 0.10, 0.13), vec3(0.95, 0.96, 0.97), uLightTheme);
+        col = mix(col, bg, 0.40);
+      }
+      gl_FragColor = vec4(col, 1.0);
+    }
+  `;
+
+  // Crisp architectural edge line shader
+  const EDGE_VS = `
+    attribute vec3 aPos;
+    uniform mat4 uMvp;
+    uniform vec3 uOffset;
+    uniform vec3 uSpinAxis;
+    uniform vec3 uSpinOrigin;
+    uniform float uSpinAngle;
+    vec3 rotX(vec3 p, vec3 o, float a) {
+      vec3 q = p - o;
+      float c = cos(a), s = sin(a);
+      return o + vec3(q.x, q.y * c - q.z * s, q.y * s + q.z * c);
+    }
+    void main() {
+      vec3 pos = aPos;
+      if (abs(uSpinAngle) > 0.0001 && uSpinAxis.x > 0.5) {
+        pos = rotX(pos, uSpinOrigin, uSpinAngle);
+      }
+      gl_Position = uMvp * vec4(pos + uOffset, 1.0);
+    }
+  `;
+  const EDGE_FS = `
+    precision mediump float;
+    uniform vec4 uColor;
+    void main() { gl_FragColor = uColor; }
+  `;
+
+  // Soft particle shader for combustion flame, hot exhaust, intake air & stack vapor plume
+  const PART_VS = `
+    attribute vec3 aPos;
+    attribute float aSize;
+    attribute vec4 aCol;
+    uniform mat4 uMvp;
+    uniform float uScale;
+    varying vec4 vCol;
+    void main() {
+      vCol = aCol;
+      gl_Position = uMvp * vec4(aPos, 1.0);
+      gl_PointSize = clamp(aSize * uScale / max(gl_Position.w, 1.0), 2.0, 48.0);
+    }
+  `;
+  const PART_FS = `
+    precision mediump float;
+    varying vec4 vCol;
+    void main() {
+      vec2 d = gl_PointCoord - 0.5;
+      float r2 = dot(d, d);
+      if (r2 > 0.25) discard;
+      float soft = exp(-r2 * 14.0) * smoothstep(0.25, 0.08, r2);
+      gl_FragColor = vec4(vCol.rgb, vCol.a * soft);
+    }
+  `;
+
+  const solidProg = makeProg(SOLID_VS, SOLID_FS);
+  const edgeProg = makeProg(EDGE_VS, EDGE_FS);
+  const partProg = makeProg(PART_VS, PART_FS);
+
+  // ── 4. 3D MESH BUILDER ──
+  function makeGroup(pieceId, rideId = pieceId, spin = null) {
+    return { pieceId, rideId, spin, pos: [], norm: [], mat: [], edges: [] };
+  }
+
+  function addTri(g, a, b, c, mat) {
+    const ux = b[0] - a[0], uy = b[1] - a[1], uz = b[2] - a[2];
+    const vx = c[0] - a[0], vy = c[1] - a[1], vz = c[2] - a[2];
+    let nx = uy * vz - uz * vy, ny = uz * vx - ux * vz, nz = ux * vy - uy * vx;
+    const l = Math.hypot(nx, ny, nz) || 1;
+    nx /= l; ny /= l; nz /= l;
+    for (const p of [a, b, c]) {
+      g.pos.push(p[0], p[1], p[2]);
+      g.norm.push(nx, ny, nz);
+      g.mat.push(mat);
+    }
+  }
+  function addQuad(g, a, b, c, d, mat) {
+    addTri(g, a, b, c, mat);
+    addTri(g, a, c, d, mat);
+  }
+  function addEdge(g, a, b) {
+    g.edges.push(a[0], a[1], a[2], b[0], b[1], b[2]);
+  }
+
+  function addBox(g, x0, y0, z0, w, d, h, mat = 2) {
+    const x1 = x0 + w, y1 = y0 + d, z1 = z0 + h;
+    const p = [
+      [x0, y0, z0], [x1, y0, z0], [x1, y1, z0], [x0, y1, z0],
+      [x0, y0, z1], [x1, y0, z1], [x1, y1, z1], [x0, y1, z1],
+    ];
+    addQuad(g, p[4], p[5], p[6], p[7], mat); // +z
+    addQuad(g, p[0], p[3], p[2], p[1], mat); // -z
+    addQuad(g, p[1], p[2], p[6], p[5], mat); // +x
+    addQuad(g, p[3], p[0], p[4], p[7], mat); // -x
+    addQuad(g, p[2], p[3], p[7], p[6], mat); // +y
+    addQuad(g, p[0], p[1], p[5], p[4], mat); // -y
+    const e = [[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]];
+    for (const [i, j] of e) addEdge(g, p[i], p[j]);
+  }
+
+  function basisOf(axis) {
+    if (axis === "x") return { a: [1,0,0], u: [0,0,1], v: [0,-1,0] };
+    if (axis === "y") return { a: [0,1,0], u: [0,0,1], v: [1,0,0] };
+    return { a: [0,0,1], u: [1,0,0], v: [0,1,0] };
+  }
+  function ptIn(o, b, s, r, ang) {
+    const c = Math.cos(ang), sn = Math.sin(ang);
+    return [
+      o[0] + b.a[0]*s + (b.u[0]*c + b.v[0]*sn)*r,
+      o[1] + b.a[1]*s + (b.u[1]*c + b.v[1]*sn)*r,
+      o[2] + b.a[2]*s + (b.u[2]*c + b.v[2]*sn)*r,
+    ];
+  }
+
+  function addCyl(g, o, axis, s0, s1, r0, r1 = r0, segs = 20, mat = 2, blades = 0) {
+    if (s1 < s0) { [s0, s1] = [s1, s0]; [r0, r1] = [r1, r0]; }
+    const b = basisOf(axis);
+    const c0 = ptIn(o, b, s0, 0, 0), c1 = ptIn(o, b, s1, 0, 0);
+    for (let i = 0; i < segs; i++) {
+      const a0 = (i / segs) * Math.PI * 2;
+      const a1 = ((i + 1) / segs) * Math.PI * 2;
+      const p00 = ptIn(o, b, s0, r0, a0), p01 = ptIn(o, b, s0, r0, a1);
+      const p10 = ptIn(o, b, s1, r1, a0), p11 = ptIn(o, b, s1, r1, a1);
+      addQuad(g, p00, p01, p11, p10, mat);
+      if (r0 > 0.01) addTri(g, c0, p01, p00, mat);
+      if (r1 > 0.01) addTri(g, c1, p10, p11, mat);
+      addEdge(g, p00, p01);
+      addEdge(g, p10, p11);
+      if (blades > 0 && i % Math.max(1, Math.floor(segs / blades)) === 0) addEdge(g, p00, p10);
+    }
+  }
+
+  function addDome(g, o, axis, s0, s1, r, rings = 6, segs = 18, mat = 2) {
+    const b = basisOf(axis);
+    const fwd = s1 >= s0;
+    for (let j = 0; j < rings; j++) {
+      const t0 = (j / rings) * (Math.PI / 2);
+      const t1 = ((j + 1) / rings) * (Math.PI / 2);
+      const sa = mix(s0, s1, Math.sin(t0)), sb = mix(s0, s1, Math.sin(t1));
+      const ra = r * Math.cos(t0), rb = j === rings - 1 ? 0 : r * Math.cos(t1);
+      for (let i = 0; i < segs; i++) {
+        const a0 = (i / segs) * Math.PI * 2;
+        const a1 = ((i + 1) / segs) * Math.PI * 2;
+        const p00 = ptIn(o, b, sa, ra, a0), p01 = ptIn(o, b, sa, ra, a1);
+        const p10 = ptIn(o, b, sb, rb, a0), p11 = ptIn(o, b, sb, rb, a1);
+        if (rb > 0.01) {
+          if (fwd) addQuad(g, p00, p01, p11, p10, mat);
+          else addQuad(g, p00, p10, p11, p01, mat);
+        } else {
+          if (fwd) addTri(g, p00, p01, p10, mat);
+          else addTri(g, p00, p10, p01, mat);
+        }
+        if (j === 0) addEdge(g, p00, p01);
+      }
+    }
+  }
+
+  function addArch(g, o, axis, s0, s1, rIn, rOut, deg0, deg1, segs = 7, mat = 2) {
+    if (s1 < s0) [s0, s1] = [s1, s0];
+    const b = basisOf(axis);
+    const D = Math.PI / 180;
+    for (let i = 0; i < segs; i++) {
+      const a0 = (deg0 + ((deg1 - deg0) * i) / segs) * D;
+      const a1 = (deg0 + ((deg1 - deg0) * (i + 1)) / segs) * D;
+      const i00 = ptIn(o, b, s0, rIn, a0),  i01 = ptIn(o, b, s0, rIn, a1);
+      const o00 = ptIn(o, b, s0, rOut, a0), o01 = ptIn(o, b, s0, rOut, a1);
+      const i10 = ptIn(o, b, s1, rIn, a0),  i11 = ptIn(o, b, s1, rIn, a1);
+      const o10 = ptIn(o, b, s1, rOut, a0), o11 = ptIn(o, b, s1, rOut, a1);
+      addQuad(g, o00, o01, o11, o10, mat); // outer
+      addQuad(g, i00, i10, i11, i01, mat); // inner
+      addQuad(g, i00, i01, o01, o00, mat); // start face (-a)
+      addQuad(g, i10, o10, o11, i11, mat); // end face (+a)
+      if (i === 0) addQuad(g, i00, o00, o10, i10, mat);
+      if (i === segs - 1) addQuad(g, o01, i01, i11, o11, mat);
+      addEdge(g, o00, o01); addEdge(g, o10, o11);
+      addEdge(g, i00, i01); addEdge(g, i10, i11);
+      if (i === 0) { addEdge(g, o00, o10); addEdge(g, i00, i10); addEdge(g, i00, o00); addEdge(g, i10, o10); }
+      if (i === segs - 1) { addEdge(g, o01, o11); addEdge(g, i01, i11); addEdge(g, i01, o01); addEdge(g, i11, o11); }
+    }
+  }
+
+  function addPipe(g, pts, r, mat = 2) {
+    const segs = 12;
+    for (let k = 0; k < pts.length - 1; k++) {
+      const A = pts[k], B = pts[k + 1];
+      const dx = B[0] - A[0], dy = B[1] - A[1], dz = B[2] - A[2];
+      const len = Math.hypot(dx, dy, dz);
+      if (len < 0.01) continue;
+      const ax = [dx/len, dy/len, dz/len];
+      const ref = Math.abs(ax[2]) > 0.9 ? [1,0,0] : [0,0,1];
+      const ux = ref[1]*ax[2] - ref[2]*ax[1], uy = ref[2]*ax[0] - ref[0]*ax[2], uz = ref[0]*ax[1] - ref[1]*ax[0];
+      const ul = Math.hypot(ux, uy, uz) || 1;
+      const u = [ux/ul, uy/ul, uz/ul];
+      const v = [ax[1]*u[2] - ax[2]*u[1], ax[2]*u[0] - ax[0]*u[2], ax[0]*u[1] - ax[1]*u[0]];
+      const b = { a: ax, u, v };
+      for (let i = 0; i < segs; i++) {
+        const a0 = (i / segs) * Math.PI * 2, a1 = ((i + 1) / segs) * Math.PI * 2;
+        const p00 = ptIn(A, b, 0, r, a0), p01 = ptIn(A, b, 0, r, a1);
+        const p10 = ptIn(A, b, len, r, a0), p11 = ptIn(A, b, len, r, a1);
+        addQuad(g, p00, p01, p11, p10, mat);
+        if (k === 0) addEdge(g, p00, p01);
+        addEdge(g, p10, p11);
+      }
+      // Corner elbow sphere-like collar
+      if (k > 0) {
+        const s = r * 1.12;
+        addBox(g, A[0] - s, A[1] - s, A[2] - s, s * 2, s * 2, s * 2, mat);
+      }
+    }
+    // End flanges
+    for (const [idx, end] of [[0, pts[0]], [pts.length - 1, pts[pts.length - 1]]]) {
+      const other = idx === 0 ? pts[1] : pts[pts.length - 2];
+      const dx = other[0] - end[0], dy = other[1] - end[1], dz = other[2] - end[2];
+      const ax = Math.abs(dx) > Math.abs(dy) && Math.abs(dx) > Math.abs(dz) ? "x" : Math.abs(dy) > Math.abs(dz) ? "y" : "z";
+      const sgn = (ax === "x" ? dx : ax === "y" ? dy : dz) >= 0 ? 1 : -1;
+      addCyl(g, end, ax, 0, sgn * 1.8, r * 1.55, r * 1.55, 14, 1);
+    }
+  }
+
+  // ── 5. BUILD COMPLETE H-CLASS CCGT POWER PLANT 3D GEOMETRY ──
+  const GT_Y = -26, GT_Z = 38;
+  const ST_Y = 66,  ST_Z = 30;
+  const groups = [];
+  const G = (pieceId, rideId = pieceId, spin = null) => {
+    const gr = makeGroup(pieceId, rideId, spin);
+    groups.push(gr);
+    return gr;
+  };
+
+  // Foundation deck, feet, concrete plinths & racks (stand)
+  const gStand = G("stand");
+  addBox(gStand, -246, -124, -14, 492, 266, 14, 0);
+  for (const fx of [-220, 0, 220]) for (const fy of [-100, 118]) addCyl(gStand, [fx, fy, -22], "z", 0, 8, 9.5, 8.2, 16, 0);
+  addBox(gStand, -214, -52, 0, 297, 52, 12, 1);   // GT plinth
+  addBox(gStand, 86, -92, 0, 146, 104, 8, 1);     // HRSG pad
+  addBox(gStand, -24, 44, 0, 152, 44, 10, 1);     // ST plinth
+  addBox(gStand, 146, 42, 0, 84, 72, 8, 1);       // Condenser pad
+  addBox(gStand, -110, 62, 0, 72, 46, 6, 1);      // Fuel pad
+  addBox(gStand, -218, 50, 0, 86, 58, 6, 1);      // GSU pad
+  addCyl(gStand, [-146, 124, 0], "z", 0, 7.5, 12.5, 12.5, 24, 2); // MW dial gauge
+  // Pedestals & pipe racks
+  for (const gx of [-190, -164]) addBox(gStand, gx - 4, GT_Y - 7, 12, 8, 14, 7.5, 1);
+  addBox(gStand, -126, GT_Y - 5.5, 12, 8, 11, 18.4, 1);
+  for (const bx of [-186, -166]) addBox(gStand, bx, 26, 0, 3.6, 4, 29.2, 1);
+  addBox(gStand, -187, 26, 29.2, 25.5, 4, 2.3, 1);
+  for (const py of [20, 36]) addBox(gStand, 91, py, 0, 4, 4, 61.5, 1);
+  addBox(gStand, 91, 20, 61.5, 4, 20, 2.2, 1);
+  addBox(gStand, 91.4, 24.4, 63.7, 3.2, 3.2, 7.8, 1);
+
+  // 01 Air Intake Filter House & Plenum
+  const gIntake = G("intake");
+  for (const [cx, cy] of [[-138,-106],[-104,-106],[-138,-68],[-104,-68]]) {
+    addBox(gStand, cx - 4.5, cy - 4.5, 0, 9, 9, 8, 1);
+    addBox(gIntake, cx - 2.6, cy - 2.6, 8, 5.2, 5.2, 40, 1);
+  }
+  addBox(gIntake, -135.4, -69.5, 24, 28.8, 3, 3, 1);
+  addBox(gIntake, -144, -112, 48, 46, 50, 50, 2);
+  addBox(gIntake, -152.5, -108, 54, 8.5, 42, 38, 1);
+  addBox(gIntake, -136, -104, 98, 30, 34, 9, 1);
+  addBox(gIntake, -130, -62, 50, 28, 18, 26, 2);
+  addBox(gIntake, -124, -44, 46, 22, 36, 26, 2);
+
+  // 05 GT Main Shaft & Spinning Bladed Rotor!
+  const gGtRotor = G("gt_rotor", "stand", { axis: [1, 0, 0], origin: [0, GT_Y, GT_Z], mult: 1.0 });
+  addCyl(gGtRotor, [0, GT_Y, GT_Z], "x", -148, -145, 8.8, 8.8, 18, 6);
+  addCyl(gGtRotor, [0, GT_Y, GT_Z], "x", -145, -102, 4.4, 4.4, 16, 6);
+  addCyl(gGtRotor, [0, GT_Y, GT_Z], "x", -102, -34, 8.8, 8.8, 18, 1);
+  for (let i = 0; i < 14; i++) {
+    const s = -99.8 + i * 4.6;
+    const r = 16.8 - (i / 13) * 2.5;
+    addCyl(gGtRotor, [0, GT_Y, GT_Z], "x", s, s + 2.4, r, r, 24, 6, 12);
+  }
+  addCyl(gGtRotor, [0, GT_Y, GT_Z], "x", -34, 11.5, 8.6, 8.6, 18, 1);
+  addCyl(gGtRotor, [0, GT_Y, GT_Z], "x", 11.5, 54, 10.0, 10.0, 18, 1);
+  [15.8, 17.3, 18.8, 20.2].forEach((r, i) => {
+    const s = 15.0 + i * 9.5;
+    addCyl(gGtRotor, [0, GT_Y, GT_Z], "x", s, s + 4.4, r, r, 24, 6, 12);
+  });
+
+  // Grounded Lower Half-Casings (stay stationary while highlighting with their assembly!)
+  const gCompLow = G("compressor", "stand");
+  addArch(gCompLow, [0, GT_Y, GT_Z], "x", -102, -68, 18.2, 21.4, 90, 270, 6, 1);
+  addArch(gCompLow, [0, GT_Y, GT_Z], "x", -68, -34, 16.8, 20.0, 90, 270, 6, 1);
+  for (const s of [-1, 1]) addBox(gCompLow, -102, s > 0 ? GT_Y + 21.4 : GT_Y - 24.6, GT_Z - 3, 68, 3.2, 3, 1);
+
+  const gCombLow = G("combustor", "stand");
+  addArch(gCombLow, [0, GT_Y, GT_Z], "x", -34, 12, 19.6, 22.8, 90, 270, 6, 3);
+  for (const s of [-1, 1]) addBox(gCombLow, -34, s > 0 ? GT_Y + 22.8 : GT_Y - 26, GT_Z - 3, 46, 3.2, 3, 1);
+  addCyl(gCombLow, [0, GT_Y, GT_Z], "x", 8.5, 11.5, 18.2, 18.2, 22, 3);
+  // 10 Glowing DLN Combustor Cans
+  for (let i = 0; i < 10; i++) {
+    const ang = (i / 10) * Math.PI * 2 + 0.18;
+    const cy = GT_Y - 14.6 * Math.sin(ang), cz = GT_Z + 14.6 * Math.cos(ang);
+    addCyl(gCombLow, [-27.5, cy, cz], "x", 0, 35.5, 3.1, 2.7, 12, 4);
+  }
+
+  const gTurbLow = G("turbine", "stand");
+  addArch(gTurbLow, [0, GT_Y, GT_Z], "x", 12, 32, 20.6, 24.0, 90, 270, 6, 1);
+  addArch(gTurbLow, [0, GT_Y, GT_Z], "x", 32, 54, 22.0, 25.4, 90, 270, 6, 1);
+  for (const s of [-1, 1]) addBox(gTurbLow, 12, s > 0 ? GT_Y + 25.4 : GT_Y - 28.6, GT_Z - 3, 42, 3.2, 3, 1);
+  // Exhaust Diffuser
+  addCyl(gTurbLow, [0, GT_Y, GT_Z], "x", 54, 83.5, 23.0, 25.2, 24, 2);
+  addCyl(gTurbLow, [0, GT_Y, GT_Z], "x", 83.5, 86, 26.2, 26.2, 24, 1);
+
+  // 02 Upper Compressor Split Casing (lifts +z=44)
+  const gCompUp = G("compressor");
+  addArch(gCompUp, [0, GT_Y, GT_Z], "x", -102, -98.5, 18.2, 23.2, -90, 90, 6, 1);
+  addArch(gCompUp, [0, GT_Y, GT_Z], "x", -98.5, -70, 18.2, 21.4, -90, 90, 6, 2);
+  addArch(gCompUp, [0, GT_Y, GT_Z], "x", -70, -66.5, 16.8, 22.8, -90, 90, 6, 1);
+  addArch(gCompUp, [0, GT_Y, GT_Z], "x", -66.5, -37, 16.8, 20.0, -90, 90, 6, 2);
+  addArch(gCompUp, [0, GT_Y, GT_Z], "x", -37, -34, 16.8, 22.8, -90, 90, 6, 1);
+  for (const s of [-1, 1]) addBox(gCompUp, -98.5, s > 0 ? GT_Y + 21.4 : GT_Y - 24.6, GT_Z, 28.5, 3.2, 3, 2);
+  for (const s of [-1, 1]) addBox(gCompUp, -66.5, s > 0 ? GT_Y + 20.0 : GT_Y - 23.2, GT_Z, 29.5, 3.2, 3, 2);
+  addBox(gCompUp, -94, GT_Y - 3.8, GT_Z + 20.8, 23.5, 7.6, 5.2, 1);
+
+  // 03 Upper DLN Combustor Shroud & Fuel Ring (lifts +z=50, cutaway front window!)
+  const gCombUp = G("combustor");
+  addArch(gCombUp, [0, GT_Y, GT_Z], "x", -34, -26, 19.6, 23.0, -90, 90, 6, 2);
+  addArch(gCombUp, [0, GT_Y, GT_Z], "x", 4, 12, 19.6, 23.0, -90, 90, 6, 2);
+  addArch(gCombUp, [0, GT_Y, GT_Z], "x", -26, 4, 19.6, 22.8, -18, 90, 4, 2);
+  // Fuel ring arc
+  const ringPts = [];
+  for (let i = 0; i <= 16; i++) {
+    const a = (-66 + (132 * i) / 16) * (Math.PI / 180);
+    ringPts.push([-30, GT_Y - 26.8 * Math.sin(a), GT_Z + 26.8 * Math.cos(a)]);
+  }
+  addPipe(gCombUp, ringPts, 1.45, 2);
+
+  // 04 Upper 4-Stage Turbine Split Casing (lifts +z=46)
+  const gTurbUp = G("turbine");
+  addArch(gTurbUp, [0, GT_Y, GT_Z], "x", 12, 32, 20.6, 24.0, -90, 90, 6, 2);
+  addArch(gTurbUp, [0, GT_Y, GT_Z], "x", 32, 35, 20.6, 26.2, -90, 90, 6, 1);
+  addArch(gTurbUp, [0, GT_Y, GT_Z], "x", 35, 54, 22.0, 25.4, -90, 90, 6, 2);
+  for (const s of [-1, 1]) addBox(gTurbUp, 12, s > 0 ? GT_Y + 24.0 : GT_Y - 27.2, GT_Z, 20, 3.2, 3, 2);
+  for (const s of [-1, 1]) addBox(gTurbUp, 35, s > 0 ? GT_Y + 25.4 : GT_Y - 28.6, GT_Z, 19, 3.2, 3, 2);
+  addBox(gTurbUp, 36, GT_Y - 4, GT_Z + 24.6, 16, 8, 4.8, 1);
+
+  // 06 Hydrogen-Cooled GT Generator & Exciter (slides -x = -34)
+  const gGtGen = G("gt_gen");
+  addCyl(gGtGen, [0, GT_Y, GT_Z], "x", -196, -154, 18.5, 18.5, 24, 2, 12);
+  addCyl(gGtGen, [0, GT_Y, GT_Z], "x", -154, -148, 11.2, 10.5, 18, 1);
+  addCyl(gGtGen, [0, GT_Y, GT_Z], "x", -206, -196, 11.2, 11.2, 18, 1);
+  addDome(gGtGen, [0, GT_Y, GT_Z], "x", -206, -212, 11.2, 5, 18, 1);
+  addBox(gGtGen, -190, GT_Y - 9, GT_Z + 18.5, 30, 18, 9.5, 2);
+  addBox(gGtGen, -188, GT_Y + 18.5, GT_Z - 11, 26, 6.5, 12, 1);
+
+  // 08 Triple-Pressure HRSG, Tube Banks, 3 Steam Drums & Tall Exhaust Stack
+  const gHrsgStat = G("hrsg", "stand");
+  addBox(gHrsgStat, 86, -64, 8, 20, 68, 84, 1);   // Inlet hood
+  addBox(gHrsgStat, 106, -64, 8, 78, 68, 6, 3);   // Cavity floor
+  addBox(gHrsgStat, 106, -64, 14, 78, 6, 84, 3);  // Back refractory wall
+  addBox(gHrsgStat, 178, -58, 14, 6, 57, 84, 2);  // Rear steel wall
+  for (const by of [-28, -16]) addBox(gHrsgStat, 184, by, 14, 2.2, 3.2, 84, 1);
+  for (const [cx, cw] of [[106, 5.5], [178, 6]]) addBox(gHrsgStat, cx, -1, 14, cw, 5, 84, 2);
+  addBox(gHrsgStat, 106, -64, 98, 78, 68, 6, 2);  // Roof deck
+  // HP / IP / LP Finned Tube Banks (hot glowing gradient!)
+  for (const xs of [[115,120,125],[139,144,149],[161,166,171]]) {
+    for (const hx of xs) addBox(gHrsgStat, hx, -52, 18.5, 2.6, 46, 73, 5);
+  }
+  // Three Domed Overhead Steam Drums + Dry-Steam Turrets
+  const drumSpecs = [
+    { x: 121, r: 8.2, z: 118.2, pipeR: 2.5 },
+    { x: 145, r: 6.8, z: 116.8, pipeR: 2.3 },
+    { x: 168, r: 5.6, z: 115.6, pipeR: 2.0 },
+  ];
+  const drumPorts = [];
+  for (const dm of drumSpecs) {
+    for (const sy of [-46, -16]) addBox(gHrsgStat, dm.x - dm.r*0.62, sy - 2.2, 104, dm.r*1.24, 4.4, dm.z - dm.r - 104, 1);
+    addCyl(gHrsgStat, [dm.x, 0, dm.z], "y", -50, -12, dm.r, dm.r, 20, 2);
+    addDome(gHrsgStat, [dm.x, 0, dm.z], "y", -50, -50 - dm.r*0.72, dm.r, 5, 20, 2);
+    addDome(gHrsgStat, [dm.x, 0, dm.z], "y", -12, -12 + dm.r*0.72, dm.r, 5, 20, 2);
+    addCyl(gHrsgStat, [dm.x, -48, dm.z + dm.r], "z", 0, 5.8, 1.5, 1.5, 10, 1);
+    const turW = dm.pipeR * 3.4, turH = dm.pipeR * 4.2 + 2.0, turZ = dm.z + dm.r;
+    addBox(gHrsgStat, dm.x - turW/2, -43, turZ, turW, 8, turH, 2);
+    const outZ = turZ + turH - dm.pipeR * 1.65;
+    drumPorts.push([dm.x, -35, outZ]);
+  }
+  // Exhaust Stack Breach + Tall Stack (x=208, y=-48, z=8..194)
+  addBox(gHrsgStat, 184, -58, 16, 9, 20, 32, 1);
+  addCyl(gHrsgStat, [208, -48, 0], "z", 8, 16, 17.5, 17.5, 24, 1);
+  addCyl(gHrsgStat, [208, -48, 0], "z", 16, 74, 15.0, 15.0, 24, 2);
+  addCyl(gHrsgStat, [208, -48, 0], "z", 74, 90, 15.0, 12.2, 24, 2);
+  addCyl(gHrsgStat, [208, -48, 0], "z", 90, 194, 12.2, 12.2, 24, 2);
+  addCyl(gHrsgStat, [208, -48, 0], "z", 130, 134, 16.2, 16.2, 24, 1);
+  addBox(gHrsgStat, 192.4, -46, 134, 3.4, 6, 6.5, 2);
+  addCyl(gHrsgStat, [208, -48, 0], "z", 168, 171, 13.6, 13.6, 24, 1);
+
+  // Removable HRSG Near Cladding Panel (lifts +z=22)
+  const gHrsgPanel = G("hrsg");
+  addBox(gHrsgPanel, 111.5, 4, 14, 66.5, 3, 16, 2);
+  addBox(gHrsgPanel, 111.5, 4, 80, 66.5, 3, 16, 2);
+  for (const mx of [111.5, 132.5, 155.5, 174.5]) addBox(gHrsgPanel, mx, 4, 30, 3.5, 3, 50, 2);
+
+  // 10 HP / IP / LP Steam Turbine & Spinning Rotor + ST Generator
+  const gStStat = G("steam_turb", "stand");
+  addCyl(gStStat, [0, ST_Y, ST_Z], "x", -16, -12, 9.0, 9.0, 16, 1);
+  addDome(gStStat, [0, ST_Y, ST_Z], "x", -16, -21, 9.0, 4, 16, 1);
+  addCyl(gStStat, [0, ST_Y, ST_Z], "x", -12, 14, 14.2, 14.2, 22, 2, 10);
+  addBox(gStStat, -7, ST_Y - 6.5, ST_Z + 14.2, 16, 13, 6.2, 1);
+  addArch(gStStat, [0, ST_Y, ST_Z], "x", 20, 46, 11.0, 14.0, 90, 270, 6, 1);
+  addArch(gStStat, [0, ST_Y, ST_Z], "x", 50, 78, 12.8, 15.8, 90, 270, 6, 1);
+  addArch(gStStat, [0, ST_Y, ST_Z], "x", 82, 120, 16.4, 19.4, 90, 270, 6, 1);
+  addCyl(gStStat, [0, ST_Y, ST_Z], "x", 120, 147.2, 9.6, 9.6, 20, 1);
+  addCyl(gStStat, [0, ST_Y, ST_Z], "x", 147.2, 150, 11.8, 11.8, 20, 2);
+
+  const gStRotor = G("steam_turb", "stand", { axis: [1, 0, 0], origin: [0, ST_Y, ST_Z], mult: 0.72 });
+  addCyl(gStRotor, [0, ST_Y, ST_Z], "x", 14, 120, 3.8, 3.8, 14, 1);
+  for (let i = 0; i < 6; i++) addCyl(gStRotor, [0, ST_Y, ST_Z], "x", 23 + i*3.5, 25 + i*3.5, 9.4, 9.4, 20, 6, 10);
+  for (let i = 0; i < 5; i++) addCyl(gStRotor, [0, ST_Y, ST_Z], "x", 53 + i*4.5, 55.5 + i*4.5, 11.2, 11.2, 20, 6, 10);
+  [14.8, 13.5, 12.2, 12.2, 13.5, 14.8].forEach((r, i) => addCyl(gStRotor, [0, ST_Y, ST_Z], "x", 85 + i*5.2, 88 + i*5.2, r, r, 22, 6, 10));
+
+  const gStUp = G("steam_turb");
+  addArch(gStUp, [0, ST_Y, ST_Z], "x", 20, 46, 11.0, 14.0, -90, 90, 6, 2);
+  addArch(gStUp, [0, ST_Y, ST_Z], "x", 50, 78, 12.8, 15.8, -90, 90, 6, 2);
+  addArch(gStUp, [0, ST_Y, ST_Z], "x", 82, 120, 16.4, 19.4, -90, 90, 6, 2);
+  for (const [fx, fw, fr] of [[20,26,14],[50,28,15.8],[82,38,19.4]]) {
+    for (const s of [-1, 1]) addBox(gStUp, fx, s > 0 ? ST_Y + fr : ST_Y - fr - 2.8, ST_Z, fw, 2.8, 2.6, 2);
+  }
+
+  // 11 Surface Condenser & Feedwater Pumps (slides [+26, +12, 0])
+  const gCond = G("condenser");
+  for (const cx of [168, 198]) addBox(gCond, cx - 3.5, ST_Y - 7, 8, 7, 14, 5.5, 1);
+  addBox(gCond, 176, ST_Y - 6, 8, 14, 12, 5.5, 1);
+  addDome(gCond, [0, ST_Y, 28], "x", 158.8, 150, 14.5, 5, 22, 2);
+  addCyl(gCond, [0, ST_Y, 28], "x", 158.8, 161.2, 15.6, 15.6, 22, 1);
+  addCyl(gCond, [0, ST_Y, 28], "x", 161.2, 204.8, 14.5, 14.5, 22, 2);
+  addCyl(gCond, [0, ST_Y, 28], "x", 204.8, 207.2, 15.6, 15.6, 22, 1);
+  addDome(gCond, [0, ST_Y, 28], "x", 207.2, 216, 14.5, 5, 22, 2);
+  for (const nx of [170, 196]) {
+    addCyl(gCond, [nx, ST_Y + 14.5, 28], "y", 0, 6.5, 3.6, 3.6, 14, 2);
+    addCyl(gCond, [nx, ST_Y + 21, 28], "y", 0, 2, 5.2, 5.2, 14, 1);
+  }
+  addBox(gCond, 158, 90, 8, 56, 21, 3.5, 1);
+  for (const py of [95.5, 105.5]) {
+    addCyl(gCond, [0, py, 16.5], "x", 163, 181, 4.0, 4.0, 14, 1);
+    addCyl(gCond, [0, py, 16.5], "x", 184, 203, 3.5, 3.5, 14, 2);
+  }
+  addBox(gCond, 203, 92, 11.5, 7, 17, 9.5, 2);
+
+  // 07 Fuel Gas Conditioning Skid & Supply Header
+  const gFuel = G("fuel");
+  addBox(gFuel, -106, 66, 6, 64, 38, 4, 1);
+  for (const vy of [76, 94]) {
+    for (const sx of [-92, -66]) addBox(gFuel, sx - 2, vy - 3.2, 10, 4, 6.4, 3.9, 1);
+    addCyl(gFuel, [0, vy, 20.5], "x", -96, -62, 6.6, 6.6, 18, 2);
+    addDome(gFuel, [0, vy, 20.5], "x", -96, -101.5, 6.6, 4, 18, 2);
+    addDome(gFuel, [0, vy, 20.5], "x", -62, -56.5, 6.6, 4, 18, 2);
+  }
+  addBox(gFuel, -54, 70, 10, 10, 14, 15, 1);
+  addPipe(gFuel, [[-49, 70, 20], [-49, 30, 20], [-29.5, 30, 20], [-29.5, 30, 36.5], [-29.5, 2.5, 36.5]], 1.95, 2);
+
+  // 12 GSU Step-Up Transformer, 400 kV Bushings & Isolated-Phase Bus Ducts
+  const gTrans = G("transformer");
+  addBox(gTrans, -202, 60, 6, 54, 32, 36, 2);
+  addBox(gTrans, -198, 92, 34, 46, 5, 3, 1);
+  addBox(gTrans, -198, 92, 11, 46, 5, 3, 1);
+  for (let i = 0; i < 6; i++) addBox(gTrans, -196 + i * 8.2, 93, 14, 2.4, 6.5, 20, 1);
+  for (const bx of [-188, -164]) addBox(gTrans, bx - 1.6, 64.5, 42, 3.2, 3, 5.3, 1);
+  addCyl(gTrans, [0, 66, 52.5], "x", -192, -160, 5.2, 5.2, 16, 2);
+  addDome(gTrans, [0, 66, 52.5], "x", -192, -196, 5.2, 4, 16, 2);
+  addDome(gTrans, [0, 66, 52.5], "x", -160, -156, 5.2, 4, 16, 2);
+  for (const bx of [-192, -175, -158]) {
+    addCyl(gTrans, [bx, 82, 42], "z", 0, 28, 3.4, 1.5, 14, 2);
+    for (let k = 0; k < 6; k++) addCyl(gTrans, [bx, 82, 46 + k*3.4], "z", 0, 1.1, 3.3 - k*0.2, 3.1 - k*0.2, 14, 2);
+    addCyl(gTrans, [bx, 82, 70], "z", 0, 2.4, 2.4, 2.4, 14, 1);
+  }
+  for (const lx of [-182, -175, -168]) addPipe(gTrans, [[lx, -1, 33], [lx, 60, 33]], 1.55, 2);
+
+  // 09 HP / IP / LP Steam Headers & Feedwater Return Pipe
+  const gPipes = G("steam_pipes");
+  addPipe(gPipes, [drumPorts[0], [121, 26, drumPorts[0][2]], [121, 26, 74], [33, 26, 74], [33, 66, 74], [33, 66, 46.5]], 2.5, 2);
+  addPipe(gPipes, [drumPorts[1], [145, 33, drumPorts[1][2]], [145, 33, 66], [64, 33, 66], [64, 66, 66], [64, 66, 48.2]], 2.3, 2);
+  addPipe(gPipes, [drumPorts[2], [168, 40, drumPorts[2][2]], [168, 40, 60], [101, 40, 60], [101, 66, 60], [101, 66, 51.6]], 2.0, 2);
+  addPipe(gPipes, [[210, 100.5, 17.5], [232, 100.5, 17.5], [232, -8, 17.5], [184, -8, 17.5]], 2.1, 2);
+
+  // Upload all draw batches to WebGL buffers
+  const batches = groups.map((gr) => {
+    const pBuf = gl.createBuffer();
+    gl.bindBuffer(gl.ARRAY_BUFFER, pBuf);
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(gr.pos), gl.STATIC_DRAW);
+    const nBuf = gl.createBuffer();
+    gl.bindBuffer(gl.ARRAY_BUFFER, nBuf);
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(gr.norm), gl.STATIC_DRAW);
+    const mBuf = gl.createBuffer();
+    gl.bindBuffer(gl.ARRAY_BUFFER, mBuf);
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(gr.mat), gl.STATIC_DRAW);
+    const eBuf = gl.createBuffer();
+    gl.bindBuffer(gl.ARRAY_BUFFER, eBuf);
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(gr.edges), gl.STATIC_DRAW);
+    return {
+      pieceId: gr.pieceId,
+      rideId: gr.rideId,
+      spin: gr.spin,
+      pBuf, nBuf, mBuf, eBuf,
+      triCount: gr.pos.length / 3,
+      edgeCount: gr.edges.length / 3,
+    };
+  });
+
+  // Dynamic particle buffer (combustor flame + HRSG hot flow + stack plume + intake air)
+  const MAX_PARTS = 220;
+  const partPosArr = new Float32Array(MAX_PARTS * 3);
+  const partSizeArr = new Float32Array(MAX_PARTS);
+  const partColArr = new Float32Array(MAX_PARTS * 4);
+  const partPosBuf = gl.createBuffer();
+  const partSizeBuf = gl.createBuffer();
+  const partColBuf = gl.createBuffer();
+
+  // ── 6. MATRIX MATH ──
+  function mat4Mul(a, b) {
+    const out = new Float32Array(16);
+    for (let c = 0; c < 4; c++)
+      for (let r = 0; r < 4; r++)
+        out[c * 4 + r] = a[r] * b[c * 4] + a[4 + r] * b[c * 4 + 1] + a[8 + r] * b[c * 4 + 2] + a[12 + r] * b[c * 4 + 3];
+    return out;
+  }
+  function perspective(fovy, aspect, near, far) {
+    const f = 1 / Math.tan(fovy / 2), nf = 1 / (near - far);
+    return new Float32Array([f / aspect, 0, 0, 0, 0, f, 0, 0, 0, 0, (far + near) * nf, -1, 0, 0, 2 * far * near * nf, 0]);
+  }
+  function lookAt(eye, ctr, up) {
+    let zx = eye[0] - ctr[0], zy = eye[1] - ctr[1], zz = eye[2] - ctr[2];
+    let zl = Math.hypot(zx, zy, zz) || 1; zx /= zl; zy /= zl; zz /= zl;
+    let xx = up[1]*zz - up[2]*zy, xy = up[2]*zx - up[0]*zz, xz = up[0]*zy - up[1]*zx;
+    let xl = Math.hypot(xx, xy, xz) || 1; xx /= xl; xy /= xl; xz /= xl;
+    const yx = zy*xz - zz*xy, yy = zz*xx - zx*xz, yz = zx*xy - zy*xx;
+    return new Float32Array([
+      xx, yx, zx, 0,
+      xy, yy, zy, 0,
+      xz, yz, zz, 0,
+      -(xx*eye[0] + xy*eye[1] + xz*eye[2]),
+      -(yx*eye[0] + yy*eye[1] + yz*eye[2]),
+      -(zx*eye[0] + zy*eye[1] + zz*eye[2]),
+      1,
+    ]);
+  }
+
+  // ── 7. INTERACTION, CAMERA PRESETS & LIVE STATE ──
+  const CAM_PRESETS = {
+    iso:  { yaw: -1.16, pitch: 0.44, dist: 725, target: [4, -4, 48] },
+    gt:   { yaw: -1.32, pitch: 0.36, dist: 275, target: [-24, -22, 40] },
+    hrsg: { yaw: -1.04, pitch: 0.40, dist: 375, target: [152, -16, 76] },
+    top:  { yaw: -1.57, pitch: 1.42, dist: 650, target: [4, 2, 24] },
+  };
+  let cam = { yaw: -1.16, pitch: 0.44, dist: 725, target: [4, -4, 48] };
+  let camGoal = { yaw: -1.16, pitch: 0.44, dist: 725, target: [4, -4, 48] };
+  let autoSpin = false;
+
+  let apart = false;
+  let selected = null;
+  let running = true;
+  let loadTarget = 1.0;
+  let gtLoad = 0.96, stThermal = 0.94;
+  let rotorAngle = 0;
+
+  const STAGGER = ["steam_pipes","hrsg","combustor","compressor","turbine","intake","steam_turb","condenser","fuel","transformer","gt_gen"];
+  const springs = Object.fromEntries(Object.keys(PIECE_MAP).map((id) => [id, { x: 0, v: 0, target: 0, at: 0 }]));
+
+  function setApart(on) {
+    apart = on;
+    const list = on ? STAGGER : [...STAGGER].reverse();
+    list.forEach((id, i) => {
+      springs[id].target = on ? 1 : 0;
+      springs[id].at = clock + i * 0.032;
+    });
+    syncUI();
+  }
+
+  function isLightTheme() {
+    if (document.documentElement.classList.contains("light")) return true;
+    if (document.documentElement.classList.contains("dark")) return false;
+    const bg = getComputedStyle(document.body).color;
+    const m = bg.match(/\d+/g);
+    if (m) {
+      const lum = (0.2126 * Number(m[0]) + 0.7152 * Number(m[1]) + 0.0722 * Number(m[2])) / 255;
+      return lum < 0.5; // dark text => light theme
+    }
+    return matchMedia("(prefers-color-scheme: light)").matches;
+  }
+
+  const btnExplode = document.getElementById("btn-explode");
+  const btnRun = document.getElementById("btn-run");
+  const runDot = document.getElementById("run-dot");
+  const runLabel = document.getElementById("run-label");
+  const loadSlider = document.getElementById("load-slider");
+  const readoutEl = document.getElementById("readout");
+  const rpmHud = document.getElementById("rpm-hud");
+  const partBanner = document.getElementById("part-banner");
+
+  function syncUI() {
+    btnExplode.textContent = apart ? "Assemble" : "Explode";
+    btnExplode.className = apart ? "ccgt-btn active" : "ccgt-btn";
+    runDot.className = running ? "run-dot" : "run-dot off";
+    runLabel.textContent = running ? "Running" : "Standby";
+    for (const p of PIECES) {
+      const btn = pillMap[p.id];
+      const on = selected === p.id;
+      btn.className = on ? "part-pill ccgt-mono active" : "part-pill ccgt-mono";
+    }
+    if (selected) {
+      partBanner.textContent = PIECE_MAP[selected].desc;
+      partBanner.classList.remove("hidden");
+    } else {
+      partBanner.classList.add("hidden");
+    }
+  }
+
+  btnExplode.addEventListener("click", () => setApart(!apart));
+  btnRun.addEventListener("click", () => {
+    running = !running;
+    loadTarget = running ? Math.max(0.2, Number(loadSlider.value) / 100) : 0;
+    if (running && Number(loadSlider.value) < 20) { loadSlider.value = "100"; loadTarget = 1.0; }
+    syncUI();
+  });
+  loadSlider.addEventListener("input", () => {
+    const v = Number(loadSlider.value) / 100;
+    loadTarget = v;
+    running = v > 0.02;
+    syncUI();
+  });
+
+  document.querySelectorAll(".cam-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const pr = CAM_PRESETS[btn.dataset.cam];
+      camGoal = { yaw: pr.yaw, pitch: pr.pitch, dist: pr.dist, target: [...pr.target] };
+      document.querySelectorAll(".cam-btn").forEach((b) => {
+        const active = b === btn;
+        b.className = active ? "cam-btn active" : "cam-btn";
+      });
+    });
+  });
+
+  document.getElementById("btn-zin").addEventListener("click", () => { camGoal.dist = clamp(camGoal.dist * 0.82, 180, 980); });
+  document.getElementById("btn-zout").addEventListener("click", () => { camGoal.dist = clamp(camGoal.dist * 1.22, 180, 980); });
+
+  // Pointer orbit drag + wheel zoom
+  let dragging = false, lastX = 0, lastY = 0;
+  canvas.addEventListener("pointerdown", (e) => {
+    dragging = true; lastX = e.clientX; lastY = e.clientY;
+    canvas.setPointerCapture(e.pointerId);
+  });
+  canvas.addEventListener("pointermove", (e) => {
+    if (!dragging) return;
+    const dx = e.clientX - lastX, dy = e.clientY - lastY;
+    lastX = e.clientX; lastY = e.clientY;
+    camGoal.yaw -= dx * 0.0075;
+    camGoal.pitch = clamp(camGoal.pitch + dy * 0.0065, 0.12, 1.48);
+  });
+  const endDrag = (e) => { dragging = false; try { canvas.releasePointerCapture(e.pointerId); } catch {} };
+  canvas.addEventListener("pointerup", endDrag);
+  canvas.addEventListener("pointercancel", endDrag);
+  canvas.addEventListener("wheel", (e) => {
+    e.preventDefault();
+    camGoal.dist = clamp(camGoal.dist * (1 + Math.sign(e.deltaY) * 0.10), 180, 980);
+  }, { passive: false });
+
+  // ── 8. RENDER LOOP ──
+  const uSol = {
+    mvp: gl.getUniformLocation(solidProg, "uMvp"),
+    off: gl.getUniformLocation(solidProg, "uOffset"),
+    sAxis: gl.getUniformLocation(solidProg, "uSpinAxis"),
+    sOrg: gl.getUniformLocation(solidProg, "uSpinOrigin"),
+    sAng: gl.getUniformLocation(solidProg, "uSpinAngle"),
+    light: gl.getUniformLocation(solidProg, "uLightTheme"),
+    hi: gl.getUniformLocation(solidProg, "uHighlight"),
+    flame: gl.getUniformLocation(solidProg, "uFlame"),
+    hrsg: gl.getUniformLocation(solidProg, "uHrsgHeat"),
+  };
+  const aSol = {
+    pos: gl.getAttribLocation(solidProg, "aPos"),
+    norm: gl.getAttribLocation(solidProg, "aNorm"),
+    mat: gl.getAttribLocation(solidProg, "aMat"),
+  };
+  const uEdg = {
+    mvp: gl.getUniformLocation(edgeProg, "uMvp"),
+    off: gl.getUniformLocation(edgeProg, "uOffset"),
+    sAxis: gl.getUniformLocation(edgeProg, "uSpinAxis"),
+    sOrg: gl.getUniformLocation(edgeProg, "uSpinOrigin"),
+    sAng: gl.getUniformLocation(edgeProg, "uSpinAngle"),
+    col: gl.getUniformLocation(edgeProg, "uColor"),
+  };
+  const aEdg = { pos: gl.getAttribLocation(edgeProg, "aPos") };
+  const uPrt = {
+    mvp: gl.getUniformLocation(partProg, "uMvp"),
+    scale: gl.getUniformLocation(partProg, "uScale"),
+  };
+  const aPrt = {
+    pos: gl.getAttribLocation(partProg, "aPos"),
+    size: gl.getAttribLocation(partProg, "aSize"),
+    col: gl.getAttribLocation(partProg, "aCol"),
+  };
+
+  let clock = 0, prevNow = 0;
+  let lightTheme = isLightTheme();
+  window.addEventListener("themechange", () => { lightTheme = isLightTheme(); });
+
+  function updateParticles(t, m, light) {
+    let idx = 0;
+    const putP = (x, y, z, sz, r, g, b, a) => {
+      if (idx >= MAX_PARTS) return;
+      partPosArr[idx * 3] = x; partPosArr[idx * 3 + 1] = y; partPosArr[idx * 3 + 2] = z;
+      partSizeArr[idx] = sz;
+      partColArr[idx * 4] = r; partColArr[idx * 4 + 1] = g; partColArr[idx * 4 + 2] = b; partColArr[idx * 4 + 3] = a;
+      idx++;
+    };
+    // 1) DLN Combustor Flame particles (60 particles)
+    if (m.flame > 0.02) {
+      for (let i = 0; i < 60; i++) {
+        const u = ((i * 0.618 + t * 0.85) % 1);
+        const ang = (i % 10) * (Math.PI * 2 / 10) + 0.18 + Math.sin(t * 5 + i) * 0.08;
+        const r = 13.5 + Math.sin(i * 3.1 + t * 4) * 2.2;
+        const x = -25 + u * 33;
+        const y = GT_Y - r * Math.sin(ang);
+        const z = GT_Z + r * Math.cos(ang);
+        const core = 1 - Math.abs(u - 0.45) * 1.8;
+        const alpha = clamp(core, 0, 1) * m.flame * (light ? 0.65 : 0.78);
+        putP(x, y, z, 28 + core * 26, 1.0, mix(0.32, 0.88, clamp(core, 0, 1)), mix(0.05, 0.45, clamp(core, 0, 1)), alpha);
+      }
+    }
+    // 2) HRSG Hot Flue-Gas Thermal Flow (45 particles)
+    if (m.hrsgHeat > 0.02) {
+      for (let i = 0; i < 45; i++) {
+        const u = ((i * 0.37 + t * 0.42) % 1);
+        const x = 110 + u * 66;
+        const y = -48 + ((i * 19.3) % 44);
+        const z = 22 + ((i * 29.7) % 66);
+        const cool = Math.pow(1 - u, 1.2);
+        putP(x, y, z, 36 + cool * 22, 0.98, mix(0.20, 0.56, cool), 0.08, cool * m.hrsgHeat * (light ? 0.36 : 0.44));
+      }
+    }
+    // 3) Exhaust Stack Rising Vapor Plume (65 particles)
+    if (m.plume > 0.02) {
+      for (let i = 0; i < 65; i++) {
+        const u = ((i / 65) + t * 0.18) % 1;
+        const h = u * 72;
+        const driftX = h * 0.34 + Math.sin(t * 1.4 + i) * (2.0 + u * 5.0);
+        const driftY = -h * 0.16 + Math.cos(t * 1.1 + i * 1.7) * (2.0 + u * 4.5);
+        const fade = smoothstep(0.0, 0.14, u) * smoothstep(1.0, 0.35, u);
+        const col = light ? [0.62, 0.66, 0.72] : [0.76, 0.80, 0.86];
+        putP(208 + driftX, -48 + driftY, 196 + h, 26 + u * 56, col[0], col[1], col[2], fade * m.plume * (light ? 0.42 : 0.36));
+      }
+    }
+    // 4) Cool Intake Air Stream into Filter House (30 particles)
+    if (m.rpm > 100) {
+      for (let i = 0; i < 30; i++) {
+        const u = ((i / 30) + t * 0.55) % 1;
+        const x = -182 + u * 34;
+        const y = -104 + ((i * 11.7) % 34);
+        const z = 58 + ((i * 13.1) % 30);
+        const fade = smoothstep(0.0, 0.25, u) * smoothstep(1.0, 0.7, u);
+        putP(x, y, z, 16, 0.28, 0.62, 0.96, fade * 0.45 * (m.rpm / 3000));
+      }
+    }
+    return idx;
+  }
+
+  function resize() {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const w = Math.max(1, Math.round(canvas.clientWidth * dpr));
+    const h = Math.max(1, Math.round(canvas.clientHeight * dpr));
+    if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; }
+  }
+
+  function frame(now) {
+    const dt = prevNow ? Math.min((now - prevNow) / 1000, 1 / 30) : 1 / 60;
+    prevNow = now;
+    clock += dt;
+    resize();
+
+    // Smooth camera follow
+    const kCam = 1 - Math.exp(-dt * 8.5);
+    cam.yaw += (camGoal.yaw - cam.yaw) * kCam;
+    cam.pitch += (camGoal.pitch - cam.pitch) * kCam;
+    cam.dist += (camGoal.dist - cam.dist) * kCam;
+    for (let i = 0; i < 3; i++) cam.target[i] += (camGoal.target[i] - cam.target[i]) * kCam;
+
+    // Springs & thermodynamic inertia
+    for (const id of Object.keys(springs)) {
+      const s = springs[id];
+      const goal = clock >= s.at ? s.target : s.x;
+      for (let j = 0; j < 4; j++) {
+        const h = dt / 4;
+        s.v += ((goal - s.x) * 64 - s.v * 14.2) * h;
+        s.x += s.v * h;
+      }
+      if (Math.abs(goal - s.x) < 1e-4 && Math.abs(s.v) < 1e-4) { s.x = goal; s.v = 0; }
+    }
+    gtLoad += (loadTarget - gtLoad) * (1 - Math.exp(-dt / 0.55));
+    stThermal += (gtLoad - stThermal) * (1 - Math.exp(-dt / 1.2));
+
+    const m = evaluatePlant(gtLoad, stThermal);
+    rotorAngle += (m.rpm / 3000) * dt * 8.5;
+
+    // Keep theme in sync with host CSS variables / classes
+    lightTheme = isLightTheme();
+
+    // Update HUD readout
+    readoutEl.textContent = m.netMw < 4
+      ? "0 MW · Standby · 15 °C"
+      : `${Math.round(m.netMw)} MW · ${m.effPct.toFixed(1)}% · ${Math.round(m.firingC)} °C`;
+    rpmHud.textContent = `${Math.round(m.rpm).toLocaleString("en-US")} RPM`;
+
+    // Build MVP matrix with Anatomy Y-handedness flip so GT Gen/GSU sit on left and HRSG/Stack on right
+    const aspect = canvas.width / Math.max(1, canvas.height);
+    const effDist = cam.dist * (aspect < 1.35 ? Math.min(1.58, 1.38 / Math.max(0.65, aspect)) : 1.0);
+    const targetGL = [cam.target[0], -cam.target[1], cam.target[2]];
+    const eye = [
+      targetGL[0] + effDist * Math.cos(cam.pitch) * Math.cos(cam.yaw),
+      targetGL[1] + effDist * Math.cos(cam.pitch) * Math.sin(cam.yaw),
+      targetGL[2] + effDist * Math.sin(cam.pitch),
+    ];
+    const proj = perspective(34 * Math.PI / 180, aspect, 12, 2600);
+    const view = lookAt(eye, targetGL, [0, 0, 1]);
+    const yFlip = new Float32Array([1,0,0,0, 0,-1,0,0, 0,0,1,0, 0,0,0,1]);
+    const mvp = mat4Mul(proj, mat4Mul(view, yFlip));
+
+    gl.viewport(0, 0, canvas.width, canvas.height);
+    gl.clearColor(0, 0, 0, 0);
+    gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+    gl.enable(gl.DEPTH_TEST);
+    gl.depthFunc(gl.LEQUAL);
+    gl.disable(gl.BLEND);
+
+    // 1) Solid shaded pass
+    gl.useProgram(solidProg);
+    gl.uniformMatrix4fv(uSol.mvp, false, mvp);
+    gl.uniform1f(uSol.light, lightTheme ? 1 : 0);
+    gl.uniform1f(uSol.flame, m.flame);
+    gl.uniform1f(uSol.hrsg, m.hrsgHeat);
+    gl.enable(gl.POLYGON_OFFSET_FILL);
+    gl.polygonOffset(1.0, 1.0);
+
+    for (const b of batches) {
+      const sh = springs[b.rideId].x;
+      const mv = PIECE_MAP[b.rideId].move;
+      gl.uniform3f(uSol.off, mv[0] * sh, mv[1] * sh, mv[2] * sh);
+      if (b.spin) {
+        gl.uniform3fv(uSol.sAxis, b.spin.axis);
+        gl.uniform3fv(uSol.sOrg, b.spin.origin);
+        gl.uniform1f(uSol.sAng, rotorAngle * b.spin.mult);
+      } else {
+        gl.uniform3f(uSol.sAxis, 0, 0, 0);
+        gl.uniform3f(uSol.sOrg, 0, 0, 0);
+        gl.uniform1f(uSol.sAng, 0);
+      }
+      const hi = selected ? (b.pieceId === selected ? 1.0 : b.pieceId === "stand" ? -0.3 : -1.0) : 0.0;
+      gl.uniform1f(uSol.hi, hi);
+
+      gl.bindBuffer(gl.ARRAY_BUFFER, b.pBuf);
+      gl.enableVertexAttribArray(aSol.pos);
+      gl.vertexAttribPointer(aSol.pos, 3, gl.FLOAT, false, 0, 0);
+      gl.bindBuffer(gl.ARRAY_BUFFER, b.nBuf);
+      gl.enableVertexAttribArray(aSol.norm);
+      gl.vertexAttribPointer(aSol.norm, 3, gl.FLOAT, false, 0, 0);
+      gl.bindBuffer(gl.ARRAY_BUFFER, b.mBuf);
+      gl.enableVertexAttribArray(aSol.mat);
+      gl.vertexAttribPointer(aSol.mat, 1, gl.FLOAT, false, 0, 0);
+      gl.drawArrays(gl.TRIANGLES, 0, b.triCount);
+    }
+    gl.disable(gl.POLYGON_OFFSET_FILL);
+
+    // 2) Crisp CAD Edge pass
+    gl.useProgram(edgeProg);
+    gl.uniformMatrix4fv(uEdg.mvp, false, mvp);
+    gl.enable(gl.BLEND);
+    gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
+    for (const b of batches) {
+      const sh = springs[b.rideId].x;
+      const mv = PIECE_MAP[b.rideId].move;
+      gl.uniform3f(uEdg.off, mv[0] * sh, mv[1] * sh, mv[2] * sh);
+      if (b.spin) {
+        gl.uniform3fv(uEdg.sAxis, b.spin.axis);
+        gl.uniform3fv(uEdg.sOrg, b.spin.origin);
+        gl.uniform1f(uEdg.sAng, rotorAngle * b.spin.mult);
+      } else {
+        gl.uniform3f(uEdg.sAxis, 0, 0, 0);
+        gl.uniform3f(uEdg.sOrg, 0, 0, 0);
+        gl.uniform1f(uEdg.sAng, 0);
+      }
+      const isSel = selected && b.pieceId === selected;
+      const isDim = selected && !isSel;
+      if (lightTheme) {
+        gl.uniform4f(uEdg.col, isSel ? 0.08 : 0.14, isSel ? 0.30 : 0.16, isSel ? 0.72 : 0.21, isSel ? 0.92 : isDim ? 0.16 : 0.52);
+      } else {
+        gl.uniform4f(uEdg.col, isSel ? 0.50 : 0.68, isSel ? 0.80 : 0.76, isSel ? 1.0 : 0.88, isSel ? 0.95 : isDim ? 0.16 : 0.44);
+      }
+      gl.bindBuffer(gl.ARRAY_BUFFER, b.eBuf);
+      gl.enableVertexAttribArray(aEdg.pos);
+      gl.vertexAttribPointer(aEdg.pos, 3, gl.FLOAT, false, 0, 0);
+      gl.drawArrays(gl.LINES, 0, b.edgeCount);
+    }
+
+    // 3) Animated Thermal & Vapor Particle pass
+    const pCount = updateParticles(clock, m, lightTheme);
+    if (pCount > 0) {
+      gl.useProgram(partProg);
+      gl.depthMask(false);
+      gl.uniformMatrix4fv(uPrt.mvp, false, mvp);
+      gl.uniform1f(uPrt.scale, canvas.height * 0.95);
+      gl.bindBuffer(gl.ARRAY_BUFFER, partPosBuf);
+      gl.bufferData(gl.ARRAY_BUFFER, partPosArr.subarray(0, pCount * 3), gl.DYNAMIC_DRAW);
+      gl.enableVertexAttribArray(aPrt.pos);
+      gl.vertexAttribPointer(aPrt.pos, 3, gl.FLOAT, false, 0, 0);
+      gl.bindBuffer(gl.ARRAY_BUFFER, partSizeBuf);
+      gl.bufferData(gl.ARRAY_BUFFER, partSizeArr.subarray(0, pCount), gl.DYNAMIC_DRAW);
+      gl.enableVertexAttribArray(aPrt.size);
+      gl.vertexAttribPointer(aPrt.size, 1, gl.FLOAT, false, 0, 0);
+      gl.bindBuffer(gl.ARRAY_BUFFER, partColBuf);
+      gl.bufferData(gl.ARRAY_BUFFER, partColArr.subarray(0, pCount * 4), gl.DYNAMIC_DRAW);
+      gl.enableVertexAttribArray(aPrt.col);
+      gl.vertexAttribPointer(aPrt.col, 4, gl.FLOAT, false, 0, 0);
+      gl.drawArrays(gl.POINTS, 0, pCount);
+      gl.depthMask(true);
+    }
+
+    requestAnimationFrame(frame);
+  }
+
+  syncUI();
+  requestAnimationFrame(frame);
+})();
+</script>
+</div></body>
+</html>

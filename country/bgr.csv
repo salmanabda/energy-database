@@ -1,0 +1,115 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+6757,Bezmer,Solar PV,10.0,"MW, basis not stated",,,,,42.462424,26.408523,"gppd, osm"
+6758,Cherganovo solar farm,Solar PV,30.0,MWdc,operating,2012.0,Haeron Solar [100%],ABB,42.587913,25.485235,"gem_gspt, gppd, osm"
+6759,Chervenako,Solar PV,4.0,"MW, basis not stated",,,,,42.632,26.037,gppd
+6760,Фотоволтаична централа Соларпро АД,Solar PV,4.8,"MW, basis not stated",,,,,43.207056,27.604304,"gppd, osm"
+6761,ФЕЦ Копривлен,Solar PV,11.0,"MW, basis not stated",,,,,41.509335,23.7964,"gppd, osm"
+6762,Hanovo,Solar PV,4.5,"MW, basis not stated",,,,,42.395043,26.52566,"gppd, osm"
+6763,Kalipetrovo,Solar PV,3.9,"MW, basis not stated",,,,,44.059055,27.256411,"gppd, osm"
+6764,Karadzhalovo solar farm,Solar PV,60.0,MWdc,operating,2012.0,Enery BG 1 [100%],NOMAC Bulgaria,42.104789,25.324583,"gem_gspt, gppd, osm"
+6766,Kolarovo,Solar PV,5.9,"MW, basis not stated",,,,,44.034507,26.907371,"gppd, osm"
+6767,Letnitsa solar project,Solar PV,11.0,MWdc,operating,2012.0,,,43.308744,25.034125,"gem_gspt, gppd, osm"
+6768,Mokresh,Solar PV,4.1,"MW, basis not stated",,,,,43.749049,23.385738,"gppd, osm"
+6769,Montan-Renar,Solar PV,7.0,"MW, basis not stated",,,,,44.106701,27.173326,"gppd, osm"
+6770,Palauzovo,Solar PV,5.0,"MW, basis not stated",,,,,42.516373,26.75483,"gppd, osm"
+6771,Pobeda solar farm,Solar PV,51.0,MWdc,operating,2012.0,Haeron Solar [100%],ABB,43.51991,24.545382,"gem_gspt, gppd, osm"
+6772,Skobelevo,Solar PV,5.0,"MW, basis not stated",,,,,42.4673,26.361,gppd
+6773,Solsbor,Solar PV,10.0,"MW, basis not stated",,,,,42.320653,24.301063,"gppd, osm"
+6774,Vilo,Solar PV,3.9,"MW, basis not stated",,,,,44.043005,27.016868,"gppd, osm"
+6775,Vratsa solar project,Solar PV,18.0,MWdc,operating,2012.0,,,43.241653,23.544674,"gem_gspt, gppd, osm"
+6776,Vratsa N solar project,Solar PV,4.9,MWdc,operating,2012.0,,,43.246648,23.539462,"gem_gspt, gppd, osm"
+6777,Yambol,Solar PV,10.0,"MW, basis not stated",,,,,42.472941,26.453002,"gppd, osm"
+6778,"Соларен парк ""България"" АД",Solar PV,5.0,"MW, basis not stated",,,,"""Greenteh ingenering solutions"" AD",41.864799,26.095214,"gppd, osm"
+6779,Фотоволтаична централа,Solar PV,16.2,"MW, basis not stated",,,,,42.124895,25.635091,"gppd, osm"
+65567,Razlog solar farm,Solar PV,33.0,MWdc,operating,2024.0,Renalfa IPP [100%],,41.892233,23.489799,"gem_gspt, osm"
+65577,ФЕЦ Верила,Solar PV,123.0,"MW, basis not stated",,2023.0,,,42.345615,23.249987,osm
+66442,Apriltsi solar farm,Solar PV,400.0,MWdc,operating,2021.0,Huasun Energy [100%],,42.336448,24.264324,"gem_gspt, osm"
+66465,,Solar PV,3.0,"MW, basis not stated",,,,Philicon,42.224043,24.722855,osm
+66491,Kaloyanovo solar farm,Solar PV,208.0,MWdc,operating,2022.0,Sunterra Re [100%],,42.331753,24.781656,"gem_gspt, osm"
+66494,,Solar PV,3.0,"MW, basis not stated",,,,,42.22385,25.006787,osm
+66516,,Solar PV,4.0,"MW, basis not stated",,,,"""Greentech Engineering Solutions"" AD",42.432986,24.775621,osm
+66522,Vedrare solar farm,Solar PV,88.0,"MW, basis not stated",construction,2026.0,PPC Group,,42.584823,24.874676,"gem_gspt, osm"
+66530,,Solar PV,106.2,"MW, basis not stated",,,,,43.163633,24.712502,osm
+66568,Haskovo solar project XXII,Solar PV,3.6,MWac,operating,2018.0,,,41.771179,25.678418,"gem_gspt, osm"
+66609,Galabovo solar farm,Solar PV,201.0,"MW, basis not stated",operating,2023.0,Sunterra Re [100%],,42.138822,25.981178,"gem_gspt, osm"
+66696,,Solar PV,37.0,"MW, basis not stated",,,,,42.345816,26.099677,osm
+66698,,Solar PV,2.0,"MW, basis not stated",,,,Greentech Engineering Solutions,42.362702,26.0841,osm
+66705,Соларен парк Ботево I,Solar PV,2.0,"MW, basis not stated",,2009.0,,Ботево 1 Солар ЕООД,42.340688,26.349578,osm
+66715,Tenevo solar farm,Solar PV,65.0,MWdc,operating,2025.0,Renalfa IPP,,42.339082,26.572699,"gem_gspt, osm"
+66730,,Solar PV,3.0,"MW, basis not stated",,2024.0,,United Group Solar,42.394207,25.706408,osm
+66734,Stara Zagora solar project XIII,Solar PV,1.1,MWac,operating,2017.0,,,42.441277,25.730146,"gem_gspt, osm"
+66752,Gabrovo solar project II,Solar PV,1.3,MWac,operating,2025.0,,,42.94276,25.522973,"gem_gspt, osm"
+66754,ASM PV solar farm,Solar PV,21.0,MWdc,operating,2012.0,Korea South-East Power Co Ltd [50%]; SDN Co Ltd [50%],Korea South-East Power; SDN,43.12402,25.545788,"gem_gspt, osm"
+66767,PES PV solar farm,Solar PV,21.0,MWdc,operating,2012.0,Korea South-East Power Co Ltd [50%]; SDN Co Ltd [50%],RES,43.020974,25.895468,"gem_gspt, osm"
+66783,"Соларен парк ""Зелена светлина""",Solar PV,1.8,"MW, basis not stated",,,,"""Гриинтех Инженеринг Солюшънс"" АД",42.620459,26.235212,osm
+67233,Burgas solar project XXXI,Solar PV,1.0,MWac,operating,2017.0,,,42.754261,27.248089,"gem_gspt, osm"
+67264,Фотоволтаичният парк Равна гора,Solar PV,5.0,"MW, basis not stated",,2011.0,,"""Интерсервиз Узунови"" АД",43.054687,27.803532,osm
+79492,Pleven solar project XIII,Solar PV,1.1,MWac,operating,2022.0,,,43.370897,25.200335,"gem_gspt, osm"
+79514,Parc fotovoltaic Giurgiu,Solar PV,52.0,"MW, basis not stated",,,,Simtel,43.875585,25.945662,osm
+86044,Kaolinovo solar project,Solar PV,50.0,MWdc,operating,2025.0,,,43.592384,27.133786,"gem_gspt, osm"
+86050,,Solar PV,225.0,"MW, basis not stated",,,,,44.054971,27.178617,osm
+131556,Bobov Dol power station,Coal,630.0,"MW, basis not stated",operating,1973.0,Konsorcium Energia MK AD [100%],,42.285818,23.03283,"gem_coal, gppd"
+131557,Brikel power station,Coal,200.0,"MW, basis not stated",operating,1959.0,Brikel EAD [100%],,42.154555,25.906814,"gem_coal, gppd"
+131558,Deven power station,Coal,174.0,"MW, basis not stated",,2009.0,Deven AD,,43.1964,27.6327,gppd
+131559,Ivailovgrad hydroelectric plant,Hydro,114.0,"MW, basis not stated",operating,1964.0,Natsionalna Elektricheska Kompania (NEK) [100%],Natsionalna Elektricheska Kompania (NEK),41.5839,26.1075,"gem_hydro, gppd"
+131560,Kardjali hydroelectric plant,Hydro,110.0,"MW, basis not stated",operating,1963.0,Natsionalna Elektricheska Kompania (NEK) [100%],Natsionalna Elektricheska Kompania (NEK),41.6326,25.3386,"gem_hydro, gppd"
+131561,Kozloduy nuclear power plant,Nuclear,2080.0,"MW, basis not stated",operating,1988.0,Bulgarian Energy Holding EAD [100%],,43.7497,23.7685,"gem_nuclear, gppd"
+131562,Momina Klisura hydroelectric plant,Hydro,120.0,"MW, basis not stated",operating,1975.0,Natsionalna Elektricheska Kompania (NEK) [100%],Natsionalna Elektricheska Kompania (NEK),42.232,23.9493,"gem_hydro, gppd"
+131563,Maritsa 3 power station,Coal,120.0,"MW, basis not stated",mothballed,1971.0,TEC Maritsa 3 AD,,42.0519,25.6231,gppd
+131564,Maritsa Iztok-2 power station,Coal,1602.0,"MW, basis not stated",operating,1966.0,TPP Maritsa East 2 EAD [100%],,42.254053,26.134007,"gem_coal, gppd"
+131565,Maritsa Iztok-3 power station,Coal,454.0,"MW, basis not stated",operating,1980.0,ContourGlobal Maritsa East 3 AD [100%],,42.14502,26.003009,"gem_coal, gppd"
+131566,Peshtera hydroelectric plant,Hydro,135.0,"MW, basis not stated",operating,1959.0,Natsionalna Elektricheska Kompania (NEK) [100%],Natsionalna Elektricheska Kompania (NEK),42.0132,24.2574,"gem_hydro, gppd"
+131567,Belmeken hydroelectric plant,Hydro,375.0,"MW, basis not stated",operating,1974.0,Natsionalna Elektricheska Kompania (NEK) [100%],Natsionalna Elektricheska Kompania (NEK),42.1994,23.858,"gem_hydro, gppd"
+131568,Chaira hydroelectric plant,Hydro,864.0,"MW, basis not stated",operating,1995.0,Natsionalna Elektricheska Kompania (NEK) [100%],Natsionalna Elektricheska Kompania (NEK),42.1622,23.8714,"gem_hydro, gppd"
+131569,Ruse Iztok power station,Coal,230.0,"MW, basis not stated",operating,1971.0,Toplofikacia Ruse AD [100%],,43.866654,26.010002,"gem_coal, gppd"
+131570,Republika power station,Coal,105.0,"MW, basis not stated",operating,1951.0,Toplofikacia Pernik EAD [100%],,42.607124,23.078699,"gem_coal, gppd"
+131571,Sestrimo hydroelectric plant,Hydro,240.0,"MW, basis not stated",operating,1974.0,Natsionalna Elektricheska Kompania (NEK) [100%],Natsionalna Elektricheska Kompania (NEK),42.2084,23.9158,"gem_hydro, gppd"
+131572,Saint Nikola wind farm,Wind,156.0,"MW, basis not stated",operating,2010.0,AES Corp [100%],AES,43.3855,28.447,"gem_wind, gppd"
+131574,Vidin Works power station,Coal,120.0,"MW, basis not stated",mothballed,1970.0,Vidachim,,43.9484,22.8509,gppd
+175579,Crypt Logic,Data center,,,,,,Crypt Logic LTD,42.694243,23.316823,osm_dc
+176340,Equinix SO1,Data center,,,,,,Equinix,42.66852,23.395401,osm_dc
+181359,ORANGE STORE,Data center,,,,,,,43.775246,24.5045,osm_dc
+177813,Телепоинт София Изток,Data center,,,,,,Digital Realty,42.672898,23.383653,osm_dc
+176975,Evolink,Data center,,,,,,,42.677282,23.260007,osm_dc
+179603,SDC - София,Data center,,,,,,Neterra,42.656309,23.369301,osm_dc
+184505,Discover,Data center,,,,,,,42.668224,23.375701,osm_dc
+190482,Dupinovi solar project,Solar PV,15.0,MWdc,operating,2022.0,,,42.7623,23.2452,gem_gspt
+190487,Kamenyak solar farm,Solar PV,75.0,"MW, basis not stated",construction,,Geosolar Kamenyak,,43.2552,26.8932,gem_gspt
+190490,Karlovo solar farm,Solar PV,107.0,"MW, basis not stated",operating,2024.0,Sunterra Re [100%],,42.5869,24.8047,gem_gspt
+190491,Kazanlak solar farm,Solar PV,51.0,MWdc,operating,2012.0,BCI JSC [100%],BCI,42.673,25.239,gem_gspt
+190497,Selanovtsi solar farm,Solar PV,60.0,MWdc,operating,2025.0,Solaris Holding,,43.7223,23.9998,gem_gspt
+190498,Sofia Serdika solar project,Solar PV,2.0,MWac,operating,2023.0,,,42.7289,23.3287,gem_gspt
+190502,Tsenovo solar farm,Solar PV,112.5,"MW, basis not stated",operating,2024.0,Enery Development GmbH [100%],,43.5303,25.6518,gem_gspt
+248783,Balchik wind farm,Wind,10.0,"MW, basis not stated",operating,2011.0,KI-KELAG International GmbH [100%],,43.7419,28.1347,gem_wind
+248784,Evn Bulgarevo wind farm,Wind,80.0,"MW, basis not stated",operating,2010.0,Enertrag Ltd [30%]; Energie Versorgung Niederosterreich AG [70%],EVN-Enertrag Kavarna,43.4221,28.3779,gem_wind
+248785,Hrabrovo wind farm,Wind,14.0,"MW, basis not stated",operating,2012.0,Lukerg Renew GmbH [100%],ERG,43.1365,27.3848,gem_wind
+248786,Kaliakra Cape wind farm,Wind,35.0,"MW, basis not stated",operating,2008.0,Mitsubishi Heavy Industries Ltd [100%],Inos; Mitsubishi Heavy Industries; Mitsubishi Power Systems Europe,43.3917,28.4497,gem_wind
+248787,Kamen Bryag (Enel) wind farm,Wind,21.0,"MW, basis not stated",operating,2009.0,MET Group [100%],MET Black Sea Wind Parks Ltd.,43.4333,28.339,gem_wind
+248788,Kardam wind farm,Wind,12.0,"MW, basis not stated",operating,2011.0,"GEK TERNA Holdings, Real Estate, Construction SA [100%]",Terna Energy,43.6483,27.5673,gem_wind
+248789,Karnobat Wind Park,Wind,13.0,"MW, basis not stated",operating,2010.0,Stream Invest Holding AG [100%],Stream Invest Holding,43.7419,28.1347,gem_wind
+248790,Krapelit wind farm,Wind,18.0,"MW, basis not stated",operating,2010.0,Italgen [100%],Italgen,43.6325,27.5441,gem_wind
+248791,Krupen wind farm,Wind,12.0,"MW, basis not stated",operating,2010.0,European Energy A/S [49%]; Alerion Energie Rinnovabili [51%],Alerion Energie Rinnovabili,43.5594,28.2449,gem_wind
+248792,Long Man Wind Park,Wind,10.0,"MW, basis not stated",operating,2008.0,Long Man Wind Energy [100%],Long Man Wind Energy,43.4333,28.339,gem_wind
+248793,Mogilishte-Zapad wind farm,Wind,16.0,"MW, basis not stated",operating,2009.0,Inwind Sp Ltd [100%],Inwind Sp; Verbund,43.4615,28.3252,gem_wind
+248795,Shabla wind farm,Wind,21.0,"MW, basis not stated",operating,2010.0,MET Group [100%],MET Black Sea Wind Parks Ltd.,43.6057,28.5098,gem_wind
+248796,Suvorovo wind farm,Wind,60.0,"MW, basis not stated",operating,2011.0,MET Group [100%],Eolica Bulgaria,43.375,27.5897,gem_wind
+248797,Tcherga wind farm,Wind,40.0,"MW, basis not stated",operating,2011.0,ERG SpA [100%],ERG; Lukerg Renew,43.401,28.1901,gem_wind
+248798,Vetrocom wind farm,Wind,72.0,"MW, basis not stated",operating,2010.0,Renalfa IPP [100%],Alpiq,42.739,25.4325,gem_wind
+248799,Vranino wind farm,Wind,18.0,"MW, basis not stated",operating,2012.0,"GEK TERNA Holdings, Real Estate, Construction SA [100%]",Terna Energy,43.5266,28.3072,gem_wind
+265447,Aleko hydroelectric plant,Hydro,71.0,"MW, basis not stated",operating,,Natsionalna Elektricheska Kompania (NEK),,42.1194,24.2889,gem_hydro
+265448,Batak hydroelectric plant,Hydro,47.0,"MW, basis not stated",operating,,Natsionalna Elektricheska Kompania (NEK),,41.9186,24.1934,gem_hydro
+265451,Devin hydroelectric plant,Hydro,88.0,"MW, basis not stated",operating,1984.0,Natsionalna Elektricheska Kompania (NEK) [100%],,41.7204,24.4247,gem_hydro
+265454,Krichim hydroelectric plant,Hydro,80.0,"MW, basis not stated",operating,1972.0,Natsionalna Elektricheska Kompania (NEK) [100%],,41.9406,24.4469,gem_hydro
+265456,Orfeus hydroelectric plant,Hydro,160.0,"MW, basis not stated",operating,1975.0,Natsionalna Elektricheska Kompania (NEK) [100%],Natsionalna Elektricheska Kompania (NEK),41.9405,24.4475,gem_hydro
+265457,Pasarel hydroelectric plant,Hydro,31.0,"MW, basis not stated",operating,,Akuo Energy SAS,,42.544,23.4863,gem_hydro
+265460,Studen Kladenets hydroelectric plant,Hydro,81.0,"MW, basis not stated",operating,1958.0,Natsionalna Elektricheska Kompania (NEK) [100%],,41.612,25.6404,gem_hydro
+265461,Teshel hydroelectric plant,Hydro,60.0,"MW, basis not stated",operating,1984.0,Natsionalna Elektricheska Kompania (NEK),,41.663,24.3399,gem_hydro
+265462,Tsankov Kamak hydroelectric plant,Hydro,85.0,"MW, basis not stated",operating,2009.0,Natsionalna Elektricheska Kompania (NEK) [100%],,41.8322,24.4214,gem_hydro
+274142,Deven power station,Coal,174.0,"MW, basis not stated",operating,2009.0,Deven AD [100%],,41.6267166,24.6113535,gem_coal
+274147,Sliven power station,Coal,30.0,"MW, basis not stated",operating,1969.0,Toplofikacia Sliven EAD [100%],,42.654762,26.325853,gem_coal
+277056,Neftochim Refinery power station,Gas,216.0,"MW, basis not stated",operating,1962.0,LUKOIL Neftohim Burgas AD [100%],,42.54129,27.33875,gem_gogpt
+277057,Plovdiv North power station,Gas,50.0,"MW, basis not stated",operating,2011.0,EVN Bulgaria Toplofikacia EAD [100%],,42.18303,24.74138,gem_gogpt
+277058,Sofia Iztok power station,Gas,167.0,"MW, basis not stated",operating,1964.0,Toplofikacia Sofia EAD [100%],,42.65152,23.41722,gem_gogpt
+277059,Sofia power station,Gas,75.0,"MW, basis not stated",operating,1962.0,Toplofikacia Sofia EAD [100%],,42.71889,23.32087,gem_gogpt
+277060,Toplofikacia Pleven power station,Gas,43.0,"MW, basis not stated",operating,2007.0,Toplofikacia Pleven AD [100%],,43.421167,24.625314,gem_gogpt
+277061,Varna power station,Gas,210.0,"MW, basis not stated",operating,2019.0,TPP Varna EAD [100%],,43.19477,27.765472,gem_gogpt

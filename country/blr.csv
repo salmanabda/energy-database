@@ -1,0 +1,55 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+6720,Blizhnyaya Rechitsa,Solar PV,55.0,"MW, basis not stated",,,,,53.64,31.55,gppd
+6721,Blizhnyaya Rechitsa 2,Solar PV,109.0,"MW, basis not stated",,,,,53.625,31.6,gppd
+6722,Brahin I solar farm,Solar PV,4.2,"MW, basis not stated",operating,2016.0,,ТАА «Саляр Інвест»,51.783831,30.255874,"gem_gspt, gppd, osm"
+6723,Brahin II solar farm,Solar PV,18.5,MWac,operating,2016.0,,ООО «Солар Инвест»,51.798366,30.20611,"gem_gspt, gppd, osm"
+6724,Chechevicy solar project,Solar PV,11.4,MWdc,operating,2017.0,,,52.92,30.85,"gem_gspt, gppd"
+6725,Elsk,Solar PV,16.3,"MW, basis not stated",,,,,51.77,29.155,gppd
+6726,Smorgon,Solar PV,18.7,"MW, basis not stated",,,,,54.41,26.48,gppd
+84958,,Solar PV,1.25,"MW, basis not stated",,2016.0,,ООО «Озерысвет»,53.674553,24.293022,osm
+84959,Hrodna solar farm,Solar PV,1.2,"MW, basis not stated",operating,2016.0,,ООО «Агрохимсвет»,53.555737,24.793344,"gem_gspt, osm"
+84961,Shchuchyn II solar farm,Solar PV,1.2,"MW, basis not stated",operating,2016.0,,,53.545379,25.023215,"gem_gspt, osm"
+85006,Navahrudak solar farm,Solar PV,1.2,"MW, basis not stated",operating,2017.0,,,53.837067,25.789639,"gem_gspt, osm"
+85014,Smarhon' solar farm,Solar PV,18.6,"MW, basis not stated",operating,2017.0,,,54.466162,26.41806,"gem_gspt, osm"
+86270,Bychaw solar farm,Solar PV,10.0,"MW, basis not stated",operating,2017.0,,,53.509464,29.842077,"gem_gspt, osm"
+86271,Syanno solar farm,Solar PV,1.6,"MW, basis not stated",operating,2020.0,,,54.675342,29.5802,"gem_gspt, osm"
+88479,Yelsk solar farm,Solar PV,14.2,"MW, basis not stated",operating,2017.0,,,51.77363,29.040546,"gem_gspt, osm"
+90374,Rechitsa solar farm,Solar PV,58.8,MWdc,operating,2017.0,Belorusneft [100%],,52.342216,30.370404,"gem_gspt, osm"
+90375,Сонечная электрастанцыя,Solar PV,2.5,"MW, basis not stated",,,,ООО «Тайкун»,53.511106,30.211375,osm
+90376,Mogilev solar farm,Solar PV,2.0,"MW, basis not stated",operating,2014.0,,ИП Жаринов Виталий Евгеньевич,53.850024,30.362386,"gem_gspt, osm"
+90377,Cherykaw solar farm,Solar PV,3.0,"MW, basis not stated",operating,2016.0,,,53.555625,31.376665,"gem_gspt, osm"
+90378,Mstsislaw solar farm,Solar PV,1.6,"MW, basis not stated",operating,2020.0,,"ЗАО ""РЕАГ Могилёв""",54.030043,31.45276,"gem_gspt, osm"
+90582,Rechitsa I solar farm,Solar PV,3.8,"MW, basis not stated",operating,2014.0,,,52.305133,30.238668,"gem_gspt, osm"
+90583,Cherikov solar farm,Solar PV,109.0,MWac,operating,2021.0,United Green [100%],Solar Land,53.64691,31.492418,"gem_gspt, osm"
+129080,Berezovskaya (Belarus) power station,Gas,1380.0,"MW, basis not stated",operating,2003.0,Brestenergo RUE [100%],Brestenergo,52.453863,25.193031,"gem_gogpt, gppd"
+129081,Bobruisk CHP-2 power station,Gas,180.0,"MW, basis not stated",operating,1970.0,Mogilevenergo RUE [100%],,53.189504,29.205753,"gem_gogpt, gppd"
+129082,Gomel-1 CHP Power Plant Belarus,Gas,6.0,"MW, basis not stated",,,,,52.4141,31.0031,gppd
+129083,Gomel CHP-2 power station,Gas,544.0,"MW, basis not stated",operating,1986.0,Gomelenergo RUE [100%],,52.449302,30.817934,"gem_gogpt, gppd"
+129084,Grodno CHP-2 power station,Gas,322.0,"MW, basis not stated",operating,1975.0,Grodnoenergo RUE [100%],,53.66726,23.927656,"gem_gogpt, gppd"
+129085,Lida Power Plant Belarus,Gas,43.0,"MW, basis not stated",,,,,53.9011,25.291,gppd
+129086,Lukoml GRES power station,Gas,3038.0,"MW, basis not stated",operating,1972.0,Vitebskenergo RUE [100%],Vitebskenergo,54.679953,29.13331,"gem_gogpt, gppd"
+129087,Minsk CHP-3 power station,Gas,497.0,"MW, basis not stated",operating,1951.0,Minskenergo RUE [100%],,53.880102,27.649027,"gem_gogpt, gppd"
+129088,Minsk CHP-4 power station,Gas,1030.0,"MW, basis not stated",operating,1977.0,Minskenergo RUE [100%],,53.871934,27.402339,"gem_gogpt, gppd"
+129089,Minsk CHP-5 power station,Gas,1044.0,"MW, basis not stated",operating,1999.0,Minskenergo RUE [100%],,53.610837,27.952824,"gem_gogpt, gppd"
+129090,Mogilev CHP-2 power station,Gas,295.0,"MW, basis not stated",operating,1971.0,Mogilevenergo RUE [100%],,53.812496,30.341175,"gem_gogpt, gppd"
+129091,Mozyr CHP power station,Gas,205.0,"MW, basis not stated",operating,1975.0,Gomelenergo RUE [100%],,51.904409,29.314637,"gem_gogpt, gppd"
+129092,Novopolotsk CHP power station,Gas,373.2,"MW, basis not stated",operating,1982.0,Vitebskenergo RUE [100%],,55.526435,28.549775,"gem_gogpt, gppd"
+129093,Orsha CHP power station,Gas,67.0,"MW, basis not stated",operating,1998.0,Vitebskenergo RUE [100%],,54.480488,30.392643,"gem_gogpt, gppd"
+129094,Svetlogorsk CHP power station,Gas,110.0,"MW, basis not stated",operating,1958.0,Gomelenergo RUE [100%],,52.627747,29.769968,"gem_gogpt, gppd"
+129095,Vitebsk Thermal Power Plant Belarus,Gas,75.0,"MW, basis not stated",,,,,55.1689,30.1355,gppd
+129096,Zhodino CHP CCGT Power Plant,Gas,54.0,"MW, basis not stated",,,,,54.0941,28.3505,gppd
+182004,,Data center,,,,,,,53.683403,23.882164,osm_dc
+183200,A1 Data Center,Data center,,,,,,ТАА «А1 IКТ сэрвiсы»,53.916561,27.736317,osm_dc
+183575,beCloud Republican Data Center,Data center,,,,,,ТАА Беларускія воблачныя тэхналогіі,53.962105,27.784557,osm_dc
+187642,Kastsyukovichy I solar farm,Solar PV,1.5,"MW, basis not stated",operating,2016.0,,,53.3513,32.0305,gem_gspt
+187643,Kastsyukovichy II solar farm,Solar PV,1.5,"MW, basis not stated",operating,2018.0,,,53.3528,32.0348,gem_gspt
+187644,Mazyr solar farm,Solar PV,2.5,"MW, basis not stated",operating,2021.0,,,51.8993,29.3498,gem_gspt
+187647,Myadzel I solar farm,Solar PV,2.3,"MW, basis not stated",operating,2016.0,,,54.9652,26.6385,gem_gspt
+187648,Myadzel II solar farm,Solar PV,3.3,"MW, basis not stated",operating,2016.0,,,54.9658,26.6353,gem_gspt
+187650,Nesvizh solar farm,Solar PV,1.6,"MW, basis not stated",operating,2020.0,,,53.1839,26.7447,gem_gspt
+187653,Shchuchyn I solar farm,Solar PV,2.6,"MW, basis not stated",operating,2016.0,,,53.6239,24.7727,gem_gspt
+187655,Shchuchyn III solar farm,Solar PV,1.2,"MW, basis not stated",operating,2020.0,,,53.6579,25.3967,gem_gspt
+265214,Vitebsk Dvina hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,,Vitebskenergo RUE,,55.2508,30.1598,gem_hydro
+273908,Astravets nuclear power plant,Nuclear,2388.0,"MW, basis not stated",operating,2021.0,"Republican Unitary Enterprise ""Belarusian Nuclear Power Plant"" [100%]","Republican Unitary Enterprise ""Belarusian Nuclear Power Plant""",54.7598,26.0937,gem_nuclear
+276918,Borisov CHP power station,Gas,65.0,"MW, basis not stated",operating,2014.0,Minskenergo RUE [100%],,54.190048,28.486291,gem_gogpt
+276922,Minsk CHP-2 power station,Gas,65.0,"MW, basis not stated",operating,2011.0,Minskenergo RUE [100%],,53.883435,27.574414,gem_gogpt

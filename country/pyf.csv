@@ -1,0 +1,4 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+18631,Mahana O'hiupe solar farm,Solar PV,8.0,"MW, basis not stated",operating,2024.0,Siu Group CO LTD,,-17.742249,-149.309822,"gem_gspt, osm"
+207623,Manasolar solar farm,Solar PV,10.8,MWdc,operating,2024.0,Moux Group CO LTD,,-17.7672,-149.3967,gem_gspt
+207624,Taravao solar farm,Solar PV,9.0,"MW, basis not stated",construction,,Engie Renouvelables Polynésie,Ito Nui CO LTD,-17.7182,-149.3206,gem_gspt

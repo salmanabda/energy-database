@@ -1,0 +1,260 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+6727,Kristal,Solar PV,99.5,"MW, basis not stated",,,,,51.203,5.265,gppd
+6728,Loghidden City,Solar PV,13.0,"MW, basis not stated",,,,,51.273,4.288,gppd
+6729,Wilmarsdonk,Solar PV,3.7,"MW, basis not stated",,,,,51.2709,4.3812,gppd
+68200,Burgo Ardennes,Solar PV,9.7,"MW, basis not stated",,2024.0,,Burgo Ardennes,49.550978,5.508452,osm
+68203,Railpark - Arlon,Solar PV,1.0,"MW, basis not stated",,2017.0,,Perpetum Energy,49.690633,5.74561,osm
+72681,,Solar PV,2.0,MWdc,,,,,50.952937,3.221752,osm
+72682,Ostend-Bruges Airport solar farm,Solar PV,37.0,MWdc,construction,2026.0,Energy Vision LLC,,51.196999,2.871168,"gem_gspt, osm"
+72891,Centrale solaire photovoltaïque de Tertre,Solar PV,6.4,"MW, basis not stated",,2020.0,,Gallée Energy,50.462477,3.823322,osm
+72894,,Solar PV,2.0,"MW, basis not stated",,,,,50.479579,3.873351,osm
+72900,,Solar PV,6.124,MWdc,,,,,50.568626,4.09926,osm
+72908,,Solar PV,6.0,"MW, basis not stated",,,,,50.455659,4.503508,osm
+72913,Jemeppe solar farm,Solar PV,60.0,"MW, basis not stated",operating,2024.0,INEOS Ltd,INEOS,50.455007,4.67551,"gem_gspt, osm"
+72914,LCL Wallonia One Solar Park,Solar PV,1.6,"MW, basis not stated",,2021.0,,LCL Wallonia One,50.50301,4.719266,osm
+72924,Zonneberg,Solar PV,15.0,"MW, basis not stated",,,,,51.188693,3.787945,osm
+72988,Avernas,Solar PV,2.603,"MW, basis not stated",,,,Infrabel,50.7126,5.059977,osm
+73037,Solar Park Heusden-Zolder,Solar PV,4.5,"MW, basis not stated",,,,,51.044259,5.328637,osm
+73065,,Solar PV,1.006,MWdc,,,,,51.007352,5.700266,osm
+73090,,Solar PV,7.04,MWdc,,2020.0,,Floating PV,51.228799,5.147116,osm
+87539,Obourg Floating solar farm,Solar PV,31.0,MWdc,construction,2029.0,TotalEnergies SE; Holcim AG,,50.479675,3.999977,"gem_gspt, osm"
+87540,Pairi Daiza Zoo solar farm,Solar PV,40.0,MWdc,operating,2020.0,Pairi Daiza Zoo [100%]; Pairi Daiza Zoo,,50.591671,3.892612,"gem_gspt, osm"
+87541,Solar Park The Loop,Solar PV,5.5,MWdc,,,,,51.02428,3.684002,osm
+129097,AALTER TJ,Oil,18.6,"MW, basis not stated",,,,,51.0902,3.4469,gppd
+129098,Angleur power station,Gas,178.0,"MW, basis not stated",operating,1978.0,Luminus NV/SA [100%],,50.6177,5.5837,"gem_gogpt, gppd"
+129099,AWIRS 4,"Other (biomass, waste, geothermal, ...)",95.0,"MW, basis not stated",retired,2005.0,,,50.5851,5.418,gppd
+129100,Aalst Syral power station,Gas,48.0,"MW, basis not stated",operating,2000.0,Electrabel NV/SA [100%],,50.93547,4.04516,"gem_gogpt, gppd"
+129102,Amercoeur power station,Gas,451.0,"MW, basis not stated",operating,2010.0,Electrabel NV/SA [100%],,50.4304,4.3955,"gem_gogpt, gppd"
+129103,Aspiravi Wuustwezel,Wind,22.1,"MW, basis not stated",,,,,51.2488,3.2166,gppd
+129104,Beerse power station,Oil,33.0,"MW, basis not stated",operating,,Electrabel NV/SA [100%],,51.32613,4.853,"gem_gogpt, gppd"
+129105,BUDA TJ,Oil,18.6,"MW, basis not stated",,,,,50.9079,4.4155,gppd
+129106,BUTGENBACH,Hydro,1.8,"MW, basis not stated",,,,,50.4359,6.2106,gppd
+129107,Belwind Offshore Wind Project,Wind,165.0,"MW, basis not stated",operating,2010.0,Parkwind NV [41%]; Sumitomo Corp [39%]; Meewind [20%],Belwind,51.6484,2.8349,"gem_wind, gppd"
+129108,Beveren 2 Indaver,"Other (biomass, waste, geothermal, ...)",20.0,"MW, basis not stated",,,,,51.2119,4.2563,gppd
+129109,Beveren Ineos Phenolchemie power station,Gas,23.8,"MW, basis not stated",operating,2021.0,Electrabel NV/SA [100%],,51.29091,4.27025,"gem_gogpt, gppd"
+129110,CIERREUX TJ,Oil,18.6,"MW, basis not stated",,,,,50.2444,5.9302,gppd
+129111,Coo I hydroelectric plant,Hydro,474.0,"MW, basis not stated",operating,1972.0,ENGIE SA [100%],,50.3846,5.8616,"gem_hydro, gppd"
+129112,Doel nuclear power plant,Nuclear,1998.0,"MW, basis not stated",operating,1975.0,Indivision Doel [100%]; Societes Reunies D'Energie Du Bassin De L'Escaut SA [100%],Engie Electrabel; EDF Belgium; EDF Luminus,51.3254,4.2597,"gem_nuclear, gppd"
+129115,Drogenbos power station,Gas,460.0,"MW, basis not stated",operating,1993.0,Electrabel NV/SA [100%],,50.8023,4.299,"gem_gogpt, gppd"
+129116,Deux-Acren TJ,Oil,18.6,"MW, basis not stated",,,,,50.7303,3.8531,gppd
+129117,Electrawinds biomassa Oostende,"Other (biomass, waste, geothermal, ...)",17.9,"MW, basis not stated",,,,,51.2234,2.9119,gppd
+129118,Froidchapelle wind farm,Wind,25.0,"MW, basis not stated",operating,2009.0,Ventient Energy [100%],Ventient Energy,50.2158,4.3294,"gem_wind, gppd"
+129119,Ham (Gent) power station,Gas,159.0,"MW, basis not stated",operating,1993.0,Luminus NV/SA [100%],,51.0596,3.7364,"gem_gogpt, gppd"
+129120,HEID-DE-GOREUX 1,Hydro,8.0,"MW, basis not stated",,,,,50.426,5.7328,gppd
+129121,Herdersbrug power station,Gas,465.0,"MW, basis not stated",operating,1998.0,Electrabel NV/SA [100%],,51.2629,3.2112,"gem_gogpt, gppd"
+129123,HU AMPSIN-NEUVILLE,Hydro,9.9,"MW, basis not stated",,,,,50.5335,5.2962,gppd
+129124,HU ANDENNE,Hydro,9.0,"MW, basis not stated",,,,,50.4928,5.07,gppd
+129125,HU GRAND-MALADES,Hydro,5.0,"MW, basis not stated",,,,,50.4665,4.8992,gppd
+129126,HU IVOZ-RAMET,Hydro,10.0,"MW, basis not stated",,,,,50.5922,5.4613,gppd
+129127,HU LIXHE,Hydro,20.0,"MW, basis not stated",,,,,50.7517,5.6863,gppd
+129128,HU MONSIN,Hydro,19.7,"MW, basis not stated",,,,,50.6517,5.6308,gppd
+129129,Inesco power station,Gas,138.0,"MW, basis not stated",operating,2008.0,INEOS Oxide Utilities NV [100%],,51.24125,4.32567,"gem_gogpt, gppd"
+129130,IVBO,"Other (biomass, waste, geothermal, ...)",16.0,"MW, basis not stated",,,,,51.2089,3.2242,gppd
+129131,Thumaide power station,"Other (biomass, waste, geothermal, ...)",37.4,"MW, basis not stated",operating,1980.0,Intercommunale de Gestion de l'Environnement CV [100%],Intercommunale de Gestion de l'Environnement,50.548944,3.626143,"gem_bioenergy, gppd"
+129132,Intradel Herstal,"Other (biomass, waste, geothermal, ...)",32.0,"MW, basis not stated",,,,,50.6642,5.6235,gppd
+129133,Stora Langerbrugge power station,"Other (biomass, waste, geothermal, ...)",45.0,"MW, basis not stated",operating,2010.0,Stora Enso Oyj [100%],,51.109,3.734,"gem_bioenergy, gppd"
+129134,LANGERLO 1,Coal,470.0,"MW, basis not stated",retired,1968.0,,,50.9405,5.4906,gppd
+129135,LANGERLO 4 REPOWERING,Gas,86.0,"MW, basis not stated",,,,,50.934,5.4784,gppd
+129136,La Vierre,Hydro,1.9,"MW, basis not stated",,,,,49.733,5.377,gppd
+129137,Marcinelle Energie (Carsid) power station,Gas,413.0,"MW, basis not stated",operating,2011.0,Total Direct Énergie [100%],,50.4138,4.4067,"gem_gogpt, gppd"
+129138,Noordschote TJ,Oil,18.6,"MW, basis not stated",,,,,50.9548,2.8103,gppd
+129139,Northwind wind farm,Wind,216.0,"MW, basis not stated",operating,2013.0,Aspiravi NV [100%],Parkwind; Aspiravi,51.619,2.901,"gem_wind, gppd"
+129140,La Plate Taille hydroelectric plant,Hydro,144.0,"MW, basis not stated",operating,1980.0,Service Public Wallonie (SPW) [100%],,50.1884,4.3862,"gem_hydro, gppd"
+129141,Ringvaart power station,Gas,385.0,"MW, basis not stated",operating,1998.0,Luminus NV/SA [100%],,51.1049,3.7257,"gem_gogpt, gppd"
+129142,RODENHUIZE 4,"Other (biomass, waste, geothermal, ...)",268.0,"MW, basis not stated",retired,,,,51.1341,3.777,gppd
+129143,Rodenhuize-Ghent wind farm,Wind,12.0,"MW, basis not stated",operating,2021.0,ENGIE SA [100%],,51.1318,3.7836,"gem_wind, gppd"
+129144,Saint-Ghislain power station,Gas,350.0,"MW, basis not stated",operating,2001.0,Electrabel NV/SA [100%],,50.4719,3.8248,"gem_gogpt, gppd"
+129145,SCHELLE WIND,Wind,4.5,"MW, basis not stated",,,,,51.1265,4.3226,gppd
+129146,Schaerbeek Siomab ST1,"Other (biomass, waste, geothermal, ...)",45.0,"MW, basis not stated",,,,,50.8504,4.3488,gppd
+129147,T-power Beringen power station,Gas,422.0,"MW, basis not stated",operating,2011.0,T-Power [100%],,51.0586,5.1056,"gem_gogpt, gppd"
+129148,Tihange nuclear power plant,Nuclear,2098.0,"MW, basis not stated",operating,1975.0,Engie Electrabel [100%],Engie Electrabel,50.5334,5.2714,"gem_nuclear, gppd"
+129150,C-Power Offshore Wind Project,Wind,184.0,"MW, basis not stated",operating,2009.0,C-Power,C-Power,51.56,2.97,"gem_wind, gppd"
+129152,WM Park Powerport Zeebrugge,Wind,12.0,"MW, basis not stated",,,,,51.329,3.1819,gppd
+129153,Wilrijk Isvag,"Other (biomass, waste, geothermal, ...)",10.5,"MW, basis not stated",,,,,51.1673,4.3951,gppd
+129154,Estinnes wind farm,Wind,81.0,"MW, basis not stated",operating,2011.0,China General Nuclear Power Group Co Ltd [100%],Enercon; CGN Europe Energy,50.4138,4.0744,"gem_wind, gppd"
+129155,Brugge 3 wind farm,Wind,13.0,"MW, basis not stated",operating,2004.0,Elicio [100%],,51.2552,3.2056,"gem_wind, gppd"
+129156,Zedelgem TJ,Oil,18.6,"MW, basis not stated",,,,,51.1424,3.1368,gppd
+129157,Zeebrugge 2 Fluxys,Gas,40.0,"MW, basis not stated",retired,,,,51.329,3.1819,gppd
+129158,Zeebrugge TJ,Oil,18.6,"MW, basis not stated",,,,,51.329,3.1819,gppd
+129159,Zelzate 2 Knippegroen power station,Gas,315.0,"MW, basis not stated",operating,2010.0,Electrabel NV/SA [100%],,51.1587,3.8068,"gem_gogpt, gppd"
+129160,Zelzate TJ,Oil,18.6,"MW, basis not stated",,,,,51.1896,3.8078,gppd
+129161,Zwijndrecht Lanxess power station,Gas,58.0,"MW, basis not stated",operating,2010.0,Electrabel NV/SA,,51.2382,4.3408,"gem_gogpt, gppd"
+153450,Batterijpark Oostende,Storage (BESS),24.0,"MW, basis not stated",,,,,51.211858,2.978168,osm
+153462,Harmignies BESS,Storage (BESS),75.0,"MW, basis not stated",,,,ESG,50.415263,4.018206,osm
+153463,Battery Energy Storage System de Ville-sur-Haine,Storage (BESS),50.0,"MW, basis not stated",,,,Eneco,50.469904,4.069456,osm
+153464,Deux-Acren BESS,Storage (BESS),50.0,"MW, basis not stated",,,,Corsica Sole,50.727192,3.85418,osm
+153465,Batterijpark Ruien Energy Storage,Storage (BESS),25.0,"MW, basis not stated",,,,,50.781602,3.488625,osm
+153474,ENGIE Energy Storage Park,Storage (BESS),6.0,"MW, basis not stated",,,,ENGIE,50.803065,4.298551,osm
+153475,Vilvoorde Battery Park,Storage (BESS),200.0,"MW, basis not stated",,2025.0,ENGIE,ENGIE,50.942875,4.425162,osm
+153476,Batterijpark TotalEnergies Antwerpen,Storage (BESS),25.0,"MW, basis not stated",,,,Total Energies,51.27031,4.317813,osm
+153479,Batterijpark Brecht,Storage (BESS),25.0,"MW, basis not stated",,,,Aspiravi,51.352916,4.626893,osm
+153480,Estor-lux,Storage (BESS),10.0,"MW, basis not stated",,,,bstor,49.999711,5.686488,osm
+153482,Batterijpark Terhills,Storage (BESS),18.2,"MW, basis not stated",,,,Centrica,51.006621,5.711215,osm
+175620,LCL Brussels-North,Data center,,,,,,LCL,50.887414,4.455488,osm_dc
+179798,Digital Realty Brussels BRU4 Datacenter,Data center,,,,,,Digital Realty,50.873612,4.503209,osm_dc
+179797,Digital Realty Brussels BRU3 Datacenter,Data center,,,,,,Digital Realty,50.873524,4.50231,osm_dc
+175566,Ghent Edge Data Center,Data center,,,,,,nLighten,50.986992,3.767892,osm_dc
+181712,DC Mechelen,Data center,,,,,,Datacenter United,51.016961,4.480427,osm_dc
+179543,DC Flanders,Data center,,,,,,Datacenter United,51.264081,4.399391,osm_dc
+175260,LCL Antwerp,Data center,,,,,,LCL Belgium nv,51.264217,4.403088,osm_dc
+178952,DC Evere,Data center,,,,,,Datacenter United,50.879803,4.393961,osm_dc
+178662,DC Antwerp,Data center,,,,,,Datacenter United,51.263145,4.414468,osm_dc
+179893,Brussels DC,Data center,,,,,,Datacenter United,50.881423,4.454138,osm_dc
+175178,Digital Realty Brussels BRU1,Data center,,,,,,Digital Realty,50.870611,4.476137,osm_dc
+175336,BRU001,Data center,,,,,,,50.871947,4.504501,osm_dc
+178953,DC Machelen,Data center,,,,,,Datacenter United,50.911627,4.42306,osm_dc
+182280,Keyes Datacenter,Data center,,,,,,Keyes,51.018159,4.496853,osm_dc
+182354,Google Data Center,Data center,,,,2010.0,,Google,50.467671,3.864462,osm_dc
+176112,,Data center,,,,2013.0,,Unix-Solutions BV,50.875341,4.499385,osm_dc
+179415,Datacenter Oostkamp,Data center,,,,,,Data Center United,51.166658,3.236175,osm_dc
+182449,Google Data Center GBL1,Data center,,,,2009.0,,Google,50.469213,3.865393,osm_dc
+182459,S10,Data center,,,,,,,51.02373,3.712263,osm_dc
+182464,DC Moeskroen,Data center,,,,,,Datacenter United,50.752178,3.228764,osm_dc
+182473,O,Data center,,,,,,,50.814796,4.383485,osm_dc
+176152,Datacenter Gent,Data center,,,,,,Datacenter United,51.027089,3.683385,osm_dc
+179416,Datacenter Burcht,Data center,,,,,,Datacenter United / DCstar nv,51.211078,4.347,osm_dc
+183123,,Data center,,,,2015.0,,,50.466112,3.86482,osm_dc
+183256,Parc d'activités économiques Vaux-sur-Sûre - Nives (ZAEM)),Data center,,,,,,IDELUX,49.940304,5.60158,osm_dc
+183299,Telenet servergebouw,Data center,,,,,,Telenet Group NV,51.036052,4.485413,osm_dc
+183545,,Data center,,,,2018.0,,,50.464738,3.860433,osm_dc
+175890,LCL Datacenter,Data center,,,,,,,50.913456,4.037555,osm_dc
+177934,DC Hasselt 1,Data center,,,,,,Datacenter United,50.931795,5.304837,osm_dc
+175219,Colt Evere,Data center,,,,,,Colt Technology Services nv,50.85761,4.411719,osm_dc
+175867,DC Hasselt 2,Data center,,,,,,,50.938312,5.363641,osm_dc
+183879,,Data center,,,,2019.0,,,50.464337,3.865862,osm_dc
+175576,Wallonie Data Center (WDC),Data center,,,,,,,50.580624,5.261737,osm_dc
+184882,,Data center,,,,2023.0,,,50.461558,3.863486,osm_dc
+185061,Datacenter Base-Telenet,Data center,,,,,,Telenet Group NV,51.143628,4.378441,osm_dc
+180448,Nexus Datacenter,Data center,,,,,Penta Infra,VUB;UZ Brussel,50.881954,4.288927,osm_dc
+185772,Google Datacenter,Data center,,,,2026.0,,Google,50.437268,4.574773,osm_dc
+178477,BRU01,Data center,,,,2026.0,,Kevlinx,50.907081,4.404455,osm_dc
+177608,LCL Wallonia One,Data center,,,,,,LCL,50.503162,4.717555,osm_dc
+187659,Arcelormittal solar farm,Solar PV,10.0,MWdc,operating,2019.0,ArcelorMittal SA [100%],,51.1805,3.8185,gem_gspt
+187660,Bruges Brugge solar project I,Solar PV,1.8,MWac,operating,2017.0,,,51.2502,3.1989,gem_gspt
+187661,Gent solar project IV,Solar PV,1.7,MWac,operating,2017.0,,,50.955,3.5482,gem_gspt
+187662,Gent solar project X,Solar PV,1.6,MWac,operating,2018.0,,,51.1493,3.7105,gem_gspt
+187663,INEOS Oligomers solar farm,Solar PV,3.8,MWdc,operating,2024.0,INEOS Ltd,,50.557,4.2196,gem_gspt
+187665,Kateon Natie Rooftop solar farm,Solar PV,38.4,MWac,operating,2011.0,Katoen Natie NV [100%],,51.2711,4.2985,gem_gspt
+187666,Kortrijk solar project VIII,Solar PV,1.3,MWac,operating,2025.0,,,50.7648,3.3897,gem_gspt
+187667,Kristal solar farm,Solar PV,100.0,MWdc,operating,2019.0,Limburgse investeringsmaatschappij (LRM) [100%],ENGIE,51.1961,3.891,gem_gspt
+187668,La Louvière solar project I,Solar PV,1.6,MWac,operating,2018.0,,,50.4541,4.2206,gem_gspt
+187669,Leuven solar project IV,Solar PV,1.0,MWac,operating,2025.0,,,50.9058,4.6697,gem_gspt
+187670,Leuven solar project VII,Solar PV,3.8,MWac,operating,2025.0,,,50.8677,4.6853,gem_gspt
+187671,Leuven solar project VIII,Solar PV,1.1,MWac,operating,2025.0,,,50.9659,4.5754,gem_gspt
+187672,NIRAS-Belgoprocess solar farm,Solar PV,2.2,"MW, basis not stated",construction,2026.0,Belgoprocess,,51.2249,5.0851,gem_gspt
+187673,Namur solar project II,Solar PV,1.2,MWac,operating,2025.0,,,50.3656,5.0449,gem_gspt
+187674,North Sea Three (NS3) Offshore solar farm,Solar PV,3.0,"MW, basis not stated",operating,2024.0,Oceans of Energy,,51.1569,2.7166,gem_gspt
+248441,Amel wind farm,Wind,10.0,"MW, basis not stated",operating,2008.0,Aspiravi NV [100%],Aspiravi,50.347,6.2227,gem_wind
+248442,Antwerpen Haven Linkeroever wind farm,Wind,83.0,"MW, basis not stated",operating,2015.0,NV Wind aan de Stroom [100%],NV Wind aan de Stroom,51.2714,4.2435,gem_wind
+248443,Antwerpen Haven Rechteroever wind farm,Wind,55.0,"MW, basis not stated",operating,2016.0,Vleemo NV [100%],Vleemo,51.25,4.3998,gem_wind
+248444,Arendonk Oud-Turnhout wind farm,Wind,16.0,"MW, basis not stated",operating,2011.0,Eneco [100%],Eneco,51.2978,5.062,gem_wind
+248445,Assenede wind farm,Wind,12.0,"MW, basis not stated",operating,2016.0,Aspiravi NV [100%],Aspiravi,51.2298,3.6917,gem_wind
+248446,Bassenge wind farm,Wind,24.0,"MW, basis not stated",operating,2022.0,Elicio [100%],,50.7584,5.6095,gem_wind
+248447,Beaumont wind farm,Wind,12.0,"MW, basis not stated",operating,2016.0,Elawan Energy SL [100%],Elawan Energy,50.2376,4.2375,gem_wind
+248449,Berloz wind farm,Wind,16.0,"MW, basis not stated",operating,2015.0,EDF Luminus [100%],EDF Luminus,50.6869,5.2014,gem_wind
+248450,Beveren wind farm,Wind,16.0,"MW, basis not stated",operating,2017.0,ENGIE SA [100%],,51.2401,4.2227,gem_wind
+248451,Bièvre wind farm,Wind,14.0,"MW, basis not stated",operating,2014.0,EDF Luminus [100%],EDF Renewables,49.9532,5.0207,gem_wind
+248452,Bilzen-Riemst wind farm,Wind,10.0,"MW, basis not stated",operating,2017.0,Aspiravi NV [100%],,50.8106,5.5195,gem_wind
+248453,Boneffe wind farm,Wind,18.0,"MW, basis not stated",operating,2022.0,Eneco [100%],Eneco,50.6259,4.9324,gem_wind
+248454,Bruges Pathoekeweg wind farm,Wind,12.0,"MW, basis not stated",operating,2015.0,Aspiravi NV [100%],Aspiravi,51.2631,3.2131,gem_wind
+248456,Bullingen wind farm,Wind,12.0,"MW, basis not stated",operating,2009.0,ENGIE SA [100%],ENGIE,50.394,6.3199,gem_wind
+248458,Cerfontaine wind farm,Wind,22.0,"MW, basis not stated",operating,2010.0,Ventient Energy [100%],Ventient Energy,50.175,4.494,gem_wind
+248459,Chimay wind farm,Wind,24.0,"MW, basis not stated",operating,,Ventient Energy [100%],Ventient Energy,50.0418,4.3618,gem_wind
+248460,Ciney (EDF) wind farm,Wind,20.0,"MW, basis not stated",operating,2011.0,EDF Luminus [100%],EDF Luminus,50.2829,5.0551,gem_wind
+248461,Ciney (ENECO) wind farm,Wind,15.0,"MW, basis not stated",operating,2012.0,Eneco [100%],Eneco,50.297,5.1825,gem_wind
+248462,Courrière wind farm,Wind,11.0,"MW, basis not stated",operating,2023.0,Storm [100%],,50.3768,5.002,gem_wind
+248463,Dhuy wind farm,Wind,14.0,"MW, basis not stated",operating,2022.0,Wind4Wallonia [100%],Wind4Wallonia,50.5433,4.8689,gem_wind
+248464,Diest-Bekkevoort wind farm,Wind,12.0,"MW, basis not stated",operating,2011.0,Aspiravi NV [100%],Aspiravi,50.9502,5.0522,gem_wind
+248465,Dinant Yvoir wind farm,Wind,12.0,"MW, basis not stated",operating,2007.0,EDF Luminus [100%],EDF Renewables,50.2912,4.9813,gem_wind
+248466,Dour-Quiévrain-Hensies wind farm,Wind,40.0,"MW, basis not stated",operating,2016.0,ENGIE SA [100%],,50.4092,3.7314,gem_wind
+248467,Eeklo wind farm,Wind,12.0,"MW, basis not stated",operating,2018.0,EDF Luminus [100%],EDF Renewables,51.1967,3.559,gem_wind
+248468,Estaimpuis wind farm,Wind,11.0,"MW, basis not stated",operating,2017.0,Renner Energies,,50.7697,3.2691,gem_wind
+248470,Fauvillers wind farm,Wind,10.0,"MW, basis not stated",operating,2021.0,Eneco NV,,49.8502,5.6626,gem_wind
+248471,Feluy wind farm,Wind,14.0,"MW, basis not stated",operating,2015.0,Elawan Energy SL [100%],Elawan Energy,50.0469,4.3866,gem_wind
+248472,Fernelmont 2 wind farm,Wind,11.0,"MW, basis not stated",operating,2018.0,EDF Luminus [100%],EDF Luminus,50.5256,4.9271,gem_wind
+248473,Floreffe wind farm,Wind,16.0,"MW, basis not stated",operating,2014.0,EDF Luminus [100%],EDF Renewables,50.4078,4.7085,gem_wind
+248475,Gaurain-Ramecroix-Fontenoy wind farm,Wind,11.0,"MW, basis not stated",operating,2024.0,Ventis,,50.5743,3.4722,gem_wind
+248476,Geel West wind farm,Wind,11.0,"MW, basis not stated",operating,2019.0,EDF Luminus [100%],EDF Renewables,51.1228,4.9535,gem_wind
+248477,Gent Haven – Arcelor Mittal wind farm,Wind,17.0,"MW, basis not stated",operating,2016.0,ENGIE SA [100%],Wind4Flanders,51.1836,3.8074,gem_wind
+248478,Gent Kluizendok wind farm,Wind,28.0,"MW, basis not stated",operating,2015.0,EDF Luminus [100%],EcoPower; EDF Renewables,51.1555,3.7647,gem_wind
+248479,Gesves Ohey wind farm,Wind,19.0,"MW, basis not stated",operating,2019.0,Renner Energies,Windvision,50.4172,5.1205,gem_wind
+248480,Gingelom (Engie) wind farm,Wind,14.0,"MW, basis not stated",operating,2015.0,ENGIE SA [100%],ENGIE,50.7048,5.1262,gem_wind
+248481,Gouvy wind farm,Wind,12.0,"MW, basis not stated",operating,2011.0,Eneco [100%],,50.1995,5.9361,gem_wind
+248482,Greensky Lincent wind farm,Wind,18.0,"MW, basis not stated",operating,2017.0,ENGIE SA [100%],,50.7186,5.0459,gem_wind
+248483,Halen-Diest wind farm,Wind,12.0,"MW, basis not stated",operating,2011.0,Aspiravi NV [100%],Aspiravi,50.9468,5.0471,gem_wind
+248484,Hannut wind farm,Wind,40.0,"MW, basis not stated",operating,2019.0,Elawan Energy SL [100%]; Luminus NV/SA,Elawan Energy,50.642,5.1056,gem_wind
+248485,Hoogstraten - Wuustwezel wind farm,Wind,13.0,"MW, basis not stated",operating,2015.0,Aspiravi NV [100%],,51.4016,4.685,gem_wind
+248486,Hoogstraten wind farm,Wind,21.0,"MW, basis not stated",operating,2020.0,ENGIE SA,,51.4732,4.7311,gem_wind
+248487,ICO Terminal wind farm,Wind,44.0,"MW, basis not stated",operating,2021.0,International Car Operators (ICO) [100%],ICO Windpark,51.2611,3.2134,gem_wind
+248488,Kallo KN wind farm,Wind,19.0,"MW, basis not stated",operating,2017.0,EDF Luminus [100%],EDF Renewables,51.273,4.2857,gem_wind
+248489,Leuze-En-Hainaut wind farm,Wind,21.0,"MW, basis not stated",operating,2015.0,EDF Luminus [100%],ENGIE,50.5994,3.6389,gem_wind
+248490,Lierneux wind farm,Wind,19.0,"MW, basis not stated",operating,2018.0,EDF Luminus [100%],EDF Luminus,50.3272,5.8267,gem_wind
+248491,Liernu wind farm,Wind,21.0,"MW, basis not stated",construction,,Eneco [100%],Eneco,50.5906,4.8194,gem_wind
+248492,Lommel (Aspiravi) wind farm,Wind,16.0,"MW, basis not stated",operating,2007.0,Aspiravi NV [100%],Aspiravi,51.2141,5.2706,gem_wind
+248493,Lommel (EDF) wind farm,Wind,14.0,"MW, basis not stated",operating,2020.0,EDF Luminus [100%],EDF Renewables,51.2257,5.2954,gem_wind
+248494,Lommel Kristalpark wind farm,Wind,44.0,"MW, basis not stated",operating,2022.0,Aspiravi NV [100%]; Aspiravi NV; Lommel wind (d)t,,51.2061,5.2638,gem_wind
+248495,Lummen wind farm,Wind,10.0,"MW, basis not stated",operating,2014.0,EDF Luminus [100%],EDF Renewables,50.9834,5.241,gem_wind
+248496,Maldegem wind farm,Wind,16.0,"MW, basis not stated",operating,2010.0,Elicio [100%],,51.2168,3.4889,gem_wind
+248497,Marbais wind farm,Wind,22.0,"MW, basis not stated",operating,2006.0,Eneco [100%],Electrastar,50.5374,4.5149,gem_wind
+248498,Meerhout wind farm,Wind,10.0,"MW, basis not stated",operating,2017.0,ENGIE SA [100%],,51.1045,5.0906,gem_wind
+248499,Mettet wind farm,Wind,11.0,"MW, basis not stated",operating,2007.0,Eneco [100%],Enercon,50.3701,4.6488,gem_wind
+248500,Modave wind farm,Wind,13.0,"MW, basis not stated",operating,2018.0,ENGIE SA [100%],,50.4953,5.2656,gem_wind
+248501,Neufchâteau wind farm,Wind,11.0,"MW, basis not stated",operating,2022.0,Eneco NV,,49.8417,5.4343,gem_wind
+248502,Nivelles wind farm,Wind,14.0,"MW, basis not stated",operating,2023.0,CLEF Coopérative Citoyenne; Ventis,,50.5783,4.3609,gem_wind
+248503,Nobelwind Offshore Wind Project,Wind,165.0,"MW, basis not stated",operating,2017.0,Meewind [19%]; Parkwind NV [41%]; Sumitomo Corp [39%],Vestas; Mitsubishi Heavy Industries,51.6455,2.8389,gem_wind
+248504,Noorderkempen wind farm,Wind,22.0,"MW, basis not stated",operating,2012.0,Aspiravi NV [100%],,51.3452,4.6166,gem_wind
+248505,Norther Offshore Wind Project,Wind,370.0,"MW, basis not stated",operating,2019.0,Elico [50%]; Eneco [50%],,51.5281,3.0158,gem_wind
+248507,Olen Umicore wind farm,Wind,14.0,"MW, basis not stated",operating,2016.0,ENGIE SA [100%],Wind4Flanders,51.1794,4.8881,gem_wind
+248508,Olen-Geel wind farm,Wind,14.0,"MW, basis not stated",operating,2014.0,EDF Luminus [100%],EDF Renewables,51.1484,4.9134,gem_wind
+248509,Pelt wind farm,Wind,12.0,"MW, basis not stated",operating,2021.0,Storm,,51.2381,5.3971,gem_wind
+248510,Perwez wind farm,Wind,12.0,"MW, basis not stated",operating,2005.0,Eneco [100%],Eneco,50.6122,4.7979,gem_wind
+248511,Plateau De Bourcy wind farm,Wind,18.0,"MW, basis not stated",operating,,Renewable Power Capital [100%],Renewable Power Capital,50.0536,5.781,gem_wind
+248512,Pont-À-Celles (Eneco) wind farm,Wind,16.0,"MW, basis not stated",operating,2009.0,Eneco [100%],Sky Sweeper,50.5445,4.3459,gem_wind
+248513,Pont-À-Celles (Engie) wind farm,Wind,24.0,"MW, basis not stated",operating,2025.0,Wind4Wallonia,,50.5194,4.3943,gem_wind
+248514,Quévy-Mons wind farm,Wind,43.0,"MW, basis not stated",operating,2010.0,Ventis [100%],SODECOM-Vanheede Windpower Association; ENGIE; Ventis,50.3916,3.9611,gem_wind
+248515,Rebaix wind farm,Wind,10.0,"MW, basis not stated",operating,2020.0,Eoly Coöperatie [100%],Senvion,50.6624,3.7532,gem_wind
+248516,Rentel wind farm,Wind,309.0,"MW, basis not stated",operating,2018.0,SRIW Environment [12%]; Electrawinds Offshore [12%]; Power@Sea [12%]; Socofe SA [12%]; Aspiravi Offshore [12%]; Z-Kratch [12%]; Rent-A-Port Green Energy NV [12%]; DEME Group [12%],Otary,51.59,2.94,gem_wind
+248517,Retie wind farm,Wind,12.0,"MW, basis not stated",operating,2021.0,Wind4Flanders [100%],Wind4Flanders,51.2948,5.0661,gem_wind
+248518,Rieme-Noord wind farm,Wind,10.0,"MW, basis not stated",operating,2016.0,EDF Luminus [80%]; EcoPower [20%],EDF Renewables,51.0961,3.6845,gem_wind
+248520,Saint Ode (Aspiravi) wind farm,Wind,18.0,"MW, basis not stated",operating,2024.0,Aspiravi NV [100%],Nordex,50.0461,5.5781,gem_wind
+248521,Sainte Ode wind farm,Wind,18.0,"MW, basis not stated",operating,2023.0,Aspiravi NV,,50.0273,5.5926,gem_wind
+248522,Salazine wind farm,Wind,10.0,"MW, basis not stated",operating,2021.0,Elawan Energy SL [100%],Elawan Energy,50.2964,5.0138,gem_wind
+248523,Sankt-Vith wind farm,Wind,10.0,"MW, basis not stated",operating,2011.0,Enovos Luxembourg SA,Encevo,50.2913,6.0861,gem_wind
+248524,Seamade Mermaid wind farm,Wind,235.0,"MW, basis not stated",operating,2020.0,Eneco [100%],Otary,51.72,2.74,gem_wind
+248525,Seamade Seastar wind farm,Wind,252.0,"MW, basis not stated",operating,2020.0,Eneco [100%],Otary,51.63,2.86,gem_wind
+248526,Sivry Rance wind farm,Wind,10.0,"MW, basis not stated",operating,2021.0,EDPR Renewable Energy Sources of Greece 1 Sole Proprietorship [100%],EDPR Renewable Energy Sources of Greece 1 Sole Proprietorship,50.2096,4.1702,gem_wind
+248527,Sprimont wind farm,Wind,18.0,"MW, basis not stated",operating,2025.0,Greentech Corp; Ventis,,50.5062,5.6898,gem_wind
+248528,Tessenderlo wind farm,Wind,14.0,"MW, basis not stated",operating,2015.0,EDF Luminus [100%],EDF Renewables,51.0723,5.1656,gem_wind
+248529,The Northwester 2 Offshore Wind Project,Wind,219.0,"MW, basis not stated",operating,2020.0,Parkwind NV [70%]; Sumitomo Corp [30%],Parkwind,51.686,2.757,gem_wind
+248530,Tinlot wind farm,Wind,10.0,"MW, basis not stated",operating,2020.0,EDF Luminus [100%],EDF Renewables,50.4684,5.37,gem_wind
+248531,Tongeren-Oost wind farm,Wind,14.0,"MW, basis not stated",construction,,Renner Energies,,50.7873,5.5233,gem_wind
+248532,Tournai wind farm,Wind,32.0,"MW, basis not stated",operating,2017.0,EDF Luminus [100%]; Ventis,EDF Renewables,50.5687,3.4051,gem_wind
+248533,Tournai-Antoing-Brunehaut wind farm,Wind,24.0,"MW, basis not stated",operating,2011.0,Ventis,,50.5636,3.4062,gem_wind
+248534,Tourpes-Thumaide wind farm,Wind,21.0,"MW, basis not stated",operating,2015.0,EDF Luminus,,50.5551,3.638,gem_wind
+248535,Villers 4 wind farm,Wind,45.0,"MW, basis not stated",operating,2019.0,EDF Luminus [100%],EDF Luminus,50.5983,5.2871,gem_wind
+248536,Wachtebeke wind farm,Wind,11.0,"MW, basis not stated",operating,2023.0,Storm,,51.1738,3.8577,gem_wind
+248537,Warisoulx wind farm,Wind,10.0,"MW, basis not stated",operating,2009.0,Eneco [100%],Eneco,50.536,4.8778,gem_wind
+248538,Westerlo wind farm,Wind,10.0,"MW, basis not stated",operating,2022.0,ENGIE SA [100%],ENGIE,51.1291,4.9226,gem_wind
+248539,Wondelgem wind farm,Wind,10.0,"MW, basis not stated",operating,2022.0,ENGIE SA [100%],,51.0977,3.6988,gem_wind
+248540,Zandvliet Basf wind farm,Wind,12.0,"MW, basis not stated",operating,,ENGIE SA [100%],ENGIE,51.3632,4.297,gem_wind
+248541,Zeebruges Cobelfret wind farm,Wind,18.0,"MW, basis not stated",operating,2021.0,Eneco [100%],Eneco,51.3075,3.2383,gem_wind
+248542,Zelzate 3 wind farm,Wind,17.0,"MW, basis not stated",operating,,ENGIE SA [100%],,51.1757,3.8268,gem_wind
+265216,Coo II hydroelectric plant,Hydro,690.0,"MW, basis not stated",operating,1972.0,ENGIE SA [100%],,50.3846,5.8616,gem_hydro
+270757,A&S Energie power station,"Other (biomass, waste, geothermal, ...)",25.0,"MW, basis not stated",operating,2010.0,A&S Energie NV [100%],,50.910728,3.306869,gem_bioenergy
+270780,A&U Energie power station,"Other (biomass, waste, geothermal, ...)",20.0,"MW, basis not stated",operating,2020.0,A&U Energie NV [100%],,50.920006,3.36106,gem_bioenergy
+270885,Bio Energy Base power station,"Other (biomass, waste, geothermal, ...)",20.0,"MW, basis not stated",operating,2022.0,Belgian Eco Energy NV [100%],BEE Operation Services,51.1283741,3.7730041,gem_bioenergy
+270901,BioWanze power station,"Other (biomass, waste, geothermal, ...)",26.0,"MW, basis not stated",operating,2010.0,BioWanze SA [100%],,50.530445,5.208614,gem_bioenergy
+270959,Burgo Ardennes power station,"Other (biomass, waste, geothermal, ...)",42.0,"MW, basis not stated",operating,1994.0,Burgo Group SpA [100%],,49.5505,5.5041,gem_bioenergy
+273448,SLECO Waste-to-Energy power station,"Other (biomass, waste, geothermal, ...)",40.0,"MW, basis not stated",operating,1999.0,Indaver NV [50%]; Veolia NV/SA [50%],,51.2857,4.274,gem_bioenergy
+273688,Uvelia power station,"Other (biomass, waste, geothermal, ...)",30.0,"MW, basis not stated",operating,2009.0,Association Intercommunale de Traitement des Déchets Liégeois CVBA/SCRL [100%],,50.6816,5.6446,gem_bioenergy
+276934,Awirs power station,Gas,875.0,"MW, basis not stated",operating,2025.0,Electrabel NV/SA [100%],,50.5851,5.418,gem_gogpt
+276937,Covestro Oorderen power station,Gas,43.0,"MW, basis not stated",operating,,Electrabel NV/SA [100%],,51.297024,4.319065,gem_gogpt
+276942,Izegem power station,Gas,20.0,"MW, basis not stated",operating,1995.0,Luminus NV/SA [100%],,50.923778,3.212979,gem_gogpt
+276943,Jemeppe-sur-Sambre power station,Gas,106.0,"MW, basis not stated",operating,2000.0,Luminus NV/SA [100%],,50.44772,4.66122,gem_gogpt
+276944,Lillo Degussa power station,Gas,85.0,"MW, basis not stated",operating,1999.0,Electrabel NV/SA [100%],,51.30953,4.30402,gem_gogpt
+276946,Monsanto Oud-Lillo power station,Gas,43.0,"MW, basis not stated",operating,,Electrabel NV/SA [100%],,51.315531,4.289613,gem_gogpt
+276949,Sappi Lanaken power station,Gas,43.0,"MW, basis not stated",operating,,Electrabel NV/SA [100%],,50.8827,5.64195,gem_gogpt
+276950,Scheldelaan Exxonmobil power station,Gas,140.0,"MW, basis not stated",operating,2009.0,Electrabel NV/SA [100%],,51.254,4.334,gem_gogpt
+276951,Seraing power station,Gas,300.0,"MW, basis not stated",operating,1994.0,Luminus NV/SA [100%],,50.603,5.4917,gem_gogpt
+276953,Wilmarsdonk Total power station,Gas,129.0,"MW, basis not stated",operating,,Electrabel NV/SA [100%],,51.271661,4.326202,gem_gogpt
+276954,Zandvliet power station,Gas,386.2,"MW, basis not stated",operating,2005.0,Zandvliet Power NV [100%],,51.36895,4.26419,gem_gogpt

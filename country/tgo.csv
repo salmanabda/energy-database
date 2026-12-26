@@ -1,0 +1,9 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+24702,Centrale Solaire Photovoltaïque de Blitta,Solar PV,50.0,"MW, basis not stated",,2021.0,,AMEA Power,8.364702,1.018683,osm
+143755,Lome,Oil,101.214,"MW, basis not stated",,,,,6.17,1.35,gppd
+143756,Nangbeto hydroelectric plant,Hydro,66.0,"MW, basis not stated",operating,1988.0,Communaute Electrique du Benin,,7.424,1.435,"gem_hydro, gppd"
+143757,Tag-Lpo,Gas,28.3,"MW, basis not stated",,,,,6.1699,1.3496,gppd
+239327,Dapaong solar farm,Solar PV,25.0,MWdc,construction,,AMEA Power [100%],,10.8514,0.0094,gem_gspt
+239328,Sheikh Mohamed Bin Zayed solar farm,Solar PV,70.0,MWdc,operating,2021.0,AMEA Power [100%],Amea Togo Solar,8.3078,1.0103,gem_gspt
+279937,Kékéli Efficient power plant,Gas,65.0,"MW, basis not stated",operating,2021.0,ERANOVE [100%],,6.155768,1.306281,gem_gogpt
+279938,Lomé Contour power station,Gas,100.0,"MW, basis not stated",operating,2008.0,ContourGlobal Ltd [100%],ContourGlobal,6.15684,1.302176,gem_gogpt

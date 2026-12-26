@@ -1,0 +1,84 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+33334,Minbu Solar Power Plant,Solar PV,170.0,"MW, basis not stated",,,,,20.053601,94.679579,osm
+33335,Satoketayar solar farm,Solar PV,30.0,"MW, basis not stated",operating,2022.0,,,20.413952,94.254949,"gem_gspt, osm"
+33338,,Solar PV,8.0,"MW, basis not stated",,,,,19.833212,96.287409,osm
+33340,,Solar PV,7.2,"MW, basis not stated",,,,,19.849234,96.284585,osm
+33342,,Solar PV,7.1,"MW, basis not stated",,,,,19.863282,96.299581,osm
+33343,Thapyaywa (CPE) solar farm,Solar PV,30.0,MWdc,operating,2021.0,Clean Power Energy CO LTD (CPE) [100%],Clean Power Energy CO LTD (CPE),20.979227,96.014151,"gem_gspt, osm"
+33345,Kindar solar farm,Solar PV,30.0,MWac,operating,2023.0,Myanmar Kindar Solar Power Co Ltd,,21.178855,96.326465,"gem_gspt, osm"
+33356,,Solar PV,23.0,"MW, basis not stated",,,,,22.2749,96.304114,osm
+140466,Ahlone power station,Gas,151.5,"MW, basis not stated",operating,2020.0,Electric Power Generation Enterprise [100%],,16.7765,96.1306,"gem_gogpt, gppd"
+140468,Baluchung 2 hydroelectric plant,Hydro,168.0,"MW, basis not stated",operating,1960.0,Ministry of Electric Power [100%],Electric Power Generation Enterprise,19.556,97.3587,"gem_hydro, gppd"
+140469,Hlawga power station,Gas,154.2,"MW, basis not stated",operating,1995.0,Electric Power Generation Enterprise [100%],,16.98,96.125,"gem_gogpt, gppd"
+140470,Kengtawn hydroelectric plant,Hydro,54.0,"MW, basis not stated",operating,2008.0,Ministry of Electric Power (Myanmar),,20.5856,98.2933,"gem_hydro, gppd"
+140471,Khabaung hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,2008.0,,Electric Power Generation Enterprise,19.16001,96.717,"gem_hydro, gppd"
+140472,Kinda hydroelectric plant,Hydro,56.0,"MW, basis not stated",operating,1985.0,Electric Power Generation Enterprise,,21.8101,95.589,"gem_hydro, gppd"
+140473,Kun hydroelectric plant,Hydro,60.0,"MW, basis not stated",operating,2011.0,Ministry of Electricity and Energy (Myanmar),,18.4201,96.364,"gem_hydro, gppd"
+140474,Kyaukse,Gas,102.0,"MW, basis not stated",,2014.0,Myanmar Electric Power Enterprise,APR Energy,21.6,86.213,gppd
+140475,Kyee On Kyee Wa hydroelectric plant,Hydro,74.0,"MW, basis not stated",operating,2012.0,"Ministry of Agriculture, Livestock and Irrigation (Myanmar)",,18.9001,96.221,"gem_hydro, gppd"
+140476,Kyunchaung,Gas,54.3,"MW, basis not stated",,1974.0,,,21.03,94.418,gppd
+140477,Malamyine,Coal,45.0,"MW, basis not stated",,2017.0,Pacific Link Cement,,16.5,97.662,gppd
+140478,Mann,Gas,36.9,"MW, basis not stated",,1978.0,,,21.19,94.803,gppd
+140480,Mone Chaung hydroelectric plant,Hydro,75.0,"MW, basis not stated",operating,2004.0,Myanmar Ministry of Electric Power [100%],,20.4786,94.254,"gem_hydro, gppd"
+140481,Myanaung power station,Gas,24.0,"MW, basis not stated",operating,,Ministry of Electricity and Energy (Myanmar) [100%],,18.28365,95.314647,"gem_gogpt, gppd"
+140482,Mawlamyine power station,Gas,230.0,"MW, basis not stated",operating,2014.0,Myanmar Lighting (IPP) Co Ltd [100%],,16.46644,97.653662,"gem_gogpt, gppd"
+140483,Paung Laung hydroelectric plant,Hydro,280.0,"MW, basis not stated",operating,2005.0,Electric Power Generation Enterprise; Yunan Machinery Import and Export Corp,,19.785,96.3332,"gem_hydro, gppd"
+140484,Phyu Creek hydroelectric plant,Hydro,65.0,"MW, basis not stated",operating,2017.0,Ministry of Electricity and Energy (Myanmar),,18.5101,96.354,"gem_hydro, gppd"
+140485,Sedawgyi,Hydro,25.0,"MW, basis not stated",,1989.0,,,22.35,96.323,gppd
+140486,Shwe Taung IPP power station,Gas,39.6,"MW, basis not stated",operating,2020.0,Ministry of Electricity and Energy (Myanmar) [100%],MCM Power,18.727845,95.229908,"gem_gogpt, gppd"
+140487,Shwegyin,Hydro,75.2,"MW, basis not stated",,2011.0,,,19.68,96.291,gppd
+140488,Shweli 1 hydroelectric plant,Hydro,600.0,"MW, basis not stated",operating,2008.0,Myanmar Ministry of Electric Power [20%]; Yunnan United Power Development Co Ltd [80%],Shweli I Hydropower,23.6682,97.4561,"gem_hydro, gppd"
+140489,Dapein 1 hydroelectric plant,Hydro,240.0,"MW, basis not stated",operating,2011.0,Datang (Yunnan) United Hydropower Developing Company Ltd [85%]; Department of Hydropower Planning Ministry of Electric Power [15%],Dapein 1 Hydropower,24.4042,97.5006,"gem_hydro, gppd"
+140490,Thaketa power station,Gas,92.0,"MW, basis not stated",operating,1997.0,Electric Power Generation Enterprise [100%],,16.81,96.226,"gem_gogpt, gppd"
+140491,Thaphanseik hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,2002.0,,,23.31001,95.358,"gem_hydro, gppd"
+140492,Thaton power station,Gas,119.0,"MW, basis not stated",operating,2019.0,Electric Power Generation Enterprise [100%],,16.964053,97.40665,"gem_gogpt, gppd"
+140493,Tigyit power station,Coal,120.0,"MW, basis not stated",operating,2004.0,Wuxi Huagaung Electric Power [100%],,20.431292,96.703524,"gem_coal, gppd"
+140494,Yeywa hydroelectric plant,Hydro,790.0,"MW, basis not stated",operating,2010.0,Ministry of Electricity and Energy (MOEE) [100%],,21.6742,96.4741,"gem_hydro, gppd"
+140495,Ye‰Ûªnew,Hydro,25.0,"MW, basis not stated",,2007.0,,,19.07,95.442,gppd
+140496,Ywama power station,Gas,292.0,"MW, basis not stated",operating,2014.0,UPP Power (Myanmar) Ltd [100%]; Electric Power Generation Enterprise [100%],,16.9,96.089,"gem_gogpt, gppd"
+140497,Zaungtu,Hydro,20.0,"MW, basis not stated",,2000.0,,,18.42,96.387,gppd
+140498,Zawgyi (1),Hydro,18.0,"MW, basis not stated",,1995.0,,,21.57,96.873,gppd
+140499,Zawgyi (2),Hydro,12.0,"MW, basis not stated",,1998.0,,,21.4,86.897,gppd
+232387,Kyeeonkeewa solar farm,Solar PV,30.0,MWac,operating,2023.0,,,19.4859,96.1403,gem_gspt
+232388,Letpanhla solar farm,Solar PV,40.0,MWac,construction,,ib vogt gmbH; Kyaw Su Thway Group of Companies Ltd,Kyaw Su Thway Group of Companies; ib vogt gmbH,19.1817,95.305,gem_gspt
+232390,Nyaungpingyi solar farm,Solar PV,30.0,MWac,operating,,GCL System Integration Technology Co Ltd [50%]; Shwe Taung Development Co Ltd [50%],GCL System Integration Technology; Shwe Taung Development,18.0095,96.8305,gem_gspt
+232392,Sedawgyi solar farm,Solar PV,30.0,MWac,operating,,Myanmar Sedawgyi Solar Power Co Ltd,,21.9455,96.2103,gem_gspt
+232393,Shwekyin solar farm,Solar PV,40.0,MWac,operating,2023.0,Myanmar Shwekyin Solar Power Co Ltd,,19.4913,96.1261,gem_gspt
+232394,Taung Daw Gwin solar farm,Solar PV,20.0,MWac,operating,2023.0,Green Power Energy (GPE) [100%],,21.661,95.2915,gem_gspt
+232396,Thapyaywa solar farm,Solar PV,30.0,MWac,operating,2023.0,Gold Energy [50%]; Universal Energy Co Ltd [50%],,20.8619,96.0396,gem_gspt
+260114,Kyaukpadaung wind farm,Wind,210.0,"MW, basis not stated",operating,2021.0,,,20.9969,95.0446,gem_wind
+268152,Baluchaung 3 hydroelectric plant,Hydro,52.0,"MW, basis not stated",operating,2015.0,Shwe Taung Group,Future Energy CO LTD,19.5442,97.3975,gem_hydro
+268154,Buywa Upper hydroelectric plant,Hydro,150.0,"MW, basis not stated",construction,,Ministry of Agriculture Livestock and Irrigation (MOALI) Myanmar [100%],,20.4481,94.2471,gem_hydro
+268155,Chipwi Nge hydroelectric plant,Hydro,99.0,"MW, basis not stated",operating,2013.0,Asia World CO (AWC); China Power Investment Co Ltd,Chipwi Nge Hydropower,25.8318,98.0801,gem_hydro
+268162,Middle Paunglaung hydroelectric plant,Hydro,152.0,"MW, basis not stated",construction,2026.0,Energize Myanmar Pte Ltd [100%],,19.8601,96.508,gem_hydro
+268164,Mongwa hydroelectric plant,Hydro,66.0,"MW, basis not stated",operating,2020.0,Ministry of Electric Power (Myanmar),,21.6532,99.9793,gem_hydro
+268165,Myogyi hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,2016.0,,Electric Power Generation Enterprise,21.4635,96.3824,gem_hydro
+268166,Nam Tu hydroelectric plant,Hydro,100.0,"MW, basis not stated",construction,2029.0,NCEH Myanmar [100%],,22.7209,97.3194,gem_hydro
+268167,Nancho hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,2013.0,,Electric Power Generation Enterprise,19.7517,96.4317,gem_hydro
+268169,Phyu Chaung hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,2014.0,,,18.5068,96.3522,gem_hydro
+268171,Shwegyin hydroelectric plant,Hydro,75.0,"MW, basis not stated",operating,2011.0,Myanmar Ministry of Electric Power [100%],,17.9682,96.933,gem_hydro
+268173,Tha Htay hydroelectric plant,Hydro,111.0,"MW, basis not stated",construction,2026.0,Ministry of Electricity and Energy (MOEE) [100%],,19.5213,94.0072,gem_hydro
+268175,Thaukyegat 2 hydroelectric plant,Hydro,120.0,"MW, basis not stated",operating,2013.0,Gold Energy [100%],Gold Energy,18.9113,96.6166,gem_hydro
+268176,Upper Baluchaung hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,2015.0,,,20.069,96.9322,gem_hydro
+268177,Upper Kengtawng hydroelectric plant,Hydro,51.0,"MW, basis not stated",construction,,Ministry of Electric Power (Myanmar),,20.7462,98.1839,gem_hydro
+268178,Upper Paung Laung hydroelectric plant,Hydro,140.0,"MW, basis not stated",operating,2015.0,Ministry of Electricity and Energy (MOEE) [100%],,19.756,96.5932,gem_hydro
+268179,Upper Yeywa hydroelectric plant,Hydro,280.0,"MW, basis not stated",construction,,,,22.6243,97.3011,gem_hydro
+271471,Golden Mountain Rice power station,"Other (biomass, waste, geothermal, ...)",20.7,"MW, basis not stated",operating,,,,16.8922722,96.0780815,gem_bioenergy
+276070,Myainggalay Cement power station,Coal,30.0,"MW, basis not stated",operating,2018.0,Myanmar Economic Corp [100%],,16.876601,97.585428,gem_coal
+276072,Wan Hoong power station,Coal,30.0,"MW, basis not stated",operating,2025.0,United Wa State Army [100%],,20.4083729,99.2762969,gem_coal
+278950,Ahlone (Toyo Thai) power station,Gas,121.0,"MW, basis not stated",operating,2013.0,Toyo Thai Power Myanmar Co Ltd [50%]; Shikoku Electric Power Co Inc [50%],,16.778587,96.130801,gem_gogpt
+278952,Hlawga IPP power station,Gas,50.0,"MW, basis not stated",operating,2013.0,Myanmar Central Power Co Ltd [100%],Myanmar Central Power,17.022571,96.139591,gem_gogpt
+278954,Kyaukphyu (PowerChina) power station,Gas,135.0,"MW, basis not stated",operating,2022.0,Sinohydro Corp Ltd [50%]; Supreme Trading Co Ltd [50%],,19.422155,93.526482,gem_gogpt
+278955,Kyaukse (PowerGen) power plant,Gas,144.8,"MW, basis not stated",operating,2019.0,PowerGen Kyaukse Co Ltd [100%],,21.667691,96.152935,gem_gogpt
+278956,Kyaukse power plant,Gas,112.5,"MW, basis not stated",operating,2015.0,APR Energy Ltd [100%],,21.60774,96.137409,gem_gogpt
+278957,Kyunchaung power station,Gas,74.8,"MW, basis not stated",operating,1974.0,,,22.117086,95.131127,gem_gogpt
+278958,Magway power plant,Gas,66.0,"MW, basis not stated",operating,2019.0,Ministry of Electricity and Energy (Myanmar) [100%],,20.152014,94.953583,gem_gogpt
+278959,Magway power station,Gas,126.0,"MW, basis not stated",construction,,,Magway Hybrid Power Co.,20.129163,95.028048,gem_gogpt
+278961,Max Power (Thakayta) power station,Gas,50.0,"MW, basis not stated",operating,2013.0,Maxpower Thaketa Co Ltd [100%],,16.811622,96.226606,gem_gogpt
+278962,Mee Laung Gyaing power station,Gas,1390.0,"MW, basis not stated",construction,2027.0,Gunvor Group Ltd [50%]; Zhefu Holding Group Co Ltd [50%]; Supreme Trading Co Ltd [0%],,17.098852,94.477526,gem_gogpt
+278963,Myingyan II power station,Gas,109.7,"MW, basis not stated",operating,2019.0,VPower Group Holdings Ltd [100%],,21.389598,95.375904,gem_gogpt
+278964,Myingyan power station,Gas,225.0,"MW, basis not stated",operating,2018.0,Sembcorp Myingyan Power Co [100%],,21.386872,95.376656,gem_gogpt
+278965,Shwe Taung power station,Gas,55.5,"MW, basis not stated",operating,,,,18.726097,95.228321,gem_gogpt
+278966,Thaketa (U Energy) power station,Gas,106.0,"MW, basis not stated",operating,2018.0,U Energy Thaketa Power Co Ltd [34%]; Ministry of Electric Power (Myanmar) [33%]; Union Resources and Engineering Co Ltd [33%],,16.812192,96.226075,gem_gogpt
+278967,Thaketa LNG power station,Gas,477.0,"MW, basis not stated",operating,2025.0,CNTIC VPower Group Holdings Ltd [100%],,16.824726,96.22445,gem_gogpt
+278969,Thanlyin power station,Gas,350.0,"MW, basis not stated",operating,2025.0,CNTIC VPower Group Holdings Ltd [100%],,16.664256,96.264737,gem_gogpt

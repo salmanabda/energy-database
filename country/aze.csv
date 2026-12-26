@@ -1,0 +1,37 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+90171,Garadagh Solar PV Plant,Solar PV,230.0,MWac,operating,2023.0,Masdar Clean Energy [100%],,40.032378,49.347077,"gem_gspt, osm"
+90175,Suraxanı GES,Solar PV,2.8,"MW, basis not stated",,2014.0,,,40.433031,50.054924,osm
+90550,Nakhchivan Solar Power Plant,Solar PV,20.0,MWdc,operating,2015.0,,,39.337787,45.447368,"gem_gspt, osm"
+90554,Qobustan GES,Solar PV,2.863,"MW, basis not stated",,,,,40.540237,48.916892,osm
+129004,Astara power station,Gas,87.0,"MW, basis not stated",operating,2006.0,AzerEnerji JSC [100%],,38.46698,48.864585,"gem_gogpt, gppd"
+129005,Azerbaijan TPP,Oil,2400.0,"MW, basis not stated",,,AzerEnerji,,40.78,46.9901,gppd
+129006,Baku CHP power station,Gas,107.0,"MW, basis not stated",operating,2001.0,AzerEnerji JSC [100%],,40.373564,49.919489,"gem_gogpt, gppd"
+129007,Baku power station,Gas,104.4,"MW, basis not stated",operating,2007.0,AzerEnerji JSC [100%],,40.4039,49.9157,"gem_gogpt, gppd"
+129008,Gusar,Hydro,1.0,"MW, basis not stated",,2012.0,AzerEnerji,,41.3979,48.3308,gppd
+129009,Janub power station,Gas,780.0,"MW, basis not stated",operating,2013.0,AzerEnerji JSC [100%],,39.893857,48.918546,"gem_gogpt, gppd"
+129010,Khachmaz power station,Gas,87.0,"MW, basis not stated",operating,2006.0,AzerEnerji JSC [100%],,41.431651,48.811357,"gem_gogpt, gppd"
+129011,Mingechevir hydroelectric plant,Hydro,424.0,"MW, basis not stated",operating,1954.0,AzerEnerji JSC [100%],,40.7886,47.0281,"gem_hydro, gppd"
+129012,Sangachal power station,Gas,307.8,"MW, basis not stated",operating,2008.0,AzerEnerji JSC [100%],,40.172045,49.473255,"gem_gogpt, gppd"
+129013,Shamkir hydroelectric plant,Hydro,380.0,"MW, basis not stated",operating,1983.0,AzerEnerji JSC [100%],,40.9472,46.1711,"gem_hydro, gppd"
+129014,Shimal power station,Gas,800.0,"MW, basis not stated",operating,2002.0,AzerEnerji JSC [100%],,40.499569,50.209075,"gem_gogpt, gppd"
+129015,Sumgayit power station,Gas,525.0,"MW, basis not stated",operating,2009.0,AzerEnerji JSC [100%],,40.603363,49.633417,"gem_gogpt, gppd"
+129016,Varvara,Hydro,16.0,"MW, basis not stated",,1957.0,AzerEnerji,,40.6837,47.0926,gppd
+129017,Yenikend hydroelectric plant,Hydro,150.0,"MW, basis not stated",operating,2000.0,AzerEnerji JSC [100%],,40.9186,46.2847,"gem_hydro, gppd"
+181582,İnformasiya mərkəzi,Data center,,,,,,,39.815638,46.751427,osm_dc
+177852,Pasha Technology Datacenter,Data center,,,,,,Pasha Technology,40.409521,49.833617,osm_dc
+183912,İT kursu,Data center,,,,,,,39.82527,46.767261,osm_dc
+185048,Zone 41,Data center,,,,,,,40.377088,49.88671,osm_dc
+187612,Bilasuvar solar farm,Solar PV,445.0,"MW, basis not stated",construction,,Abu Dhabi Future Energy Co [100%],,39.4864,48.3955,gem_gspt
+248438,Yeni Yashma wind farm,Wind,50.0,"MW, basis not stated",operating,2018.0,Azerishiq OJSC [100%],,40.7282,49.436,gem_wind
+265206,Gyz Galasy hydroelectric plant,Hydro,80.0,"MW, basis not stated",operating,2024.0,East Azerbaijan Regional Water Authority; AzerEnerji JSC,,39.1693,47.0165,gem_hydro
+265207,Khudafarin (Khoda Afarin) hydroelectric plant,Hydro,102.0,"MW, basis not stated",operating,2024.0,AzerEnerji JSC [100%],,39.1595,46.9343,gem_hydro
+265209,Ordubad hydroelectric plant,Hydro,36.0,"MW, basis not stated",construction,,,,38.8764,46.0367,gem_hydro
+265210,Sarsang hydroelectric plant,Hydro,50.0,"MW, basis not stated",operating,1976.0,Artsakh HEK,,40.2083,46.6503,gem_hydro
+270075,Shamkirchay hydroelectric plant,Hydro,25.0,"MW, basis not stated",operating,2014.0,,,40.9474,46.1707,gem_hydro
+270810,Balakhani power station,"Other (biomass, waste, geothermal, ...)",37.0,"MW, basis not stated",operating,2012.0,CNIM Groupe SA [100%],CNIM Groupe,40.4625,49.8989,gem_bioenergy
+276794,Azerbaijan thermal power plant,Gas,2400.0,"MW, basis not stated",operating,1990.0,AzerEnerji JSC [100%],,40.781034,46.990866,gem_gogpt
+276797,Gobu power station,Gas,384.3,"MW, basis not stated",operating,2022.0,AzerEnerji JSC [100%],,40.419454,49.669808,gem_gogpt
+276800,Mingecevir power station,Gas,1280.0,"MW, basis not stated",operating,2025.0,AzerEnerji JSC [100%],,40.781034,46.990866,gem_gogpt
+276801,Nakhchivan power station,Gas,87.0,"MW, basis not stated",operating,2007.0,AzerEnerji JSC [100%],,39.15908,45.4866,gem_gogpt
+276803,Shahdagh power station,Gas,104.4,"MW, basis not stated",operating,2009.0,AzerEnerji JSC [100%],,41.407708,48.474827,gem_gogpt
+276804,Shaki power station,Gas,87.0,"MW, basis not stated",operating,2007.0,AzerEnerji JSC [100%],,41.062545,47.142391,gem_gogpt

@@ -1,0 +1,34 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11909,Bambous solar farm,Solar PV,15.0,"MW, basis not stated",operating,2014.0,Sarako [100%],,-20.262423,57.432438,"gem_gspt, gppd, osm"
+11910,Helios Beau Champ solar farm,Solar PV,10.0,"MW, basis not stated",operating,2019.0,Qair Group [100%],,-20.261551,57.771098,"gem_gspt, gppd, osm"
+11911,Henrietta Solar Farm,Solar PV,17.0,"MW, basis not stated",,2019.0,,Akuo Energy;Medine Group,-20.333238,57.463432,"gppd, osm"
+11912,Plaines des Roches solar farm,Solar PV,10.0,"MW, basis not stated",operating,,Qair Energy,,-20.145834,57.701415,"gem_gspt, gppd, osm"
+11913,Queen Victoria & Anahita solar farm,Solar PV,25.3,"MW, basis not stated",operating,2018.0,Qair Group [100%],,-20.23142,57.704019,"gem_gspt, gppd, osm"
+11914,Solitude solar farm,Solar PV,16.0,"MW, basis not stated",operating,2019.0,GreenYellow [100%],,-20.074555,57.540469,"gem_gspt, gppd, osm"
+22878,Landscope Solar Farm,Solar PV,10.0,"MW, basis not stated",,2025.0,,Landscope / Solon,-20.235227,57.413816,osm
+22880,CEB Henrietta Photovoltaic Farm,Solar PV,2.0,"MW, basis not stated",,,,,-20.355119,57.468482,osm
+22882,CEB Henrietta Photovoltaic Farm,Solar PV,8.0,"MW, basis not stated",,,,,-20.359415,57.469983,osm
+22883,,Solar PV,5.0,"MW, basis not stated",,,,,-20.233154,57.521154,osm
+22900,,Solar PV,5.0,"MW, basis not stated",,,,,-20.065632,57.679439,osm
+22901,omnicane,Solar PV,50.0,"MW, basis not stated",,,,,-20.061553,57.677685,osm
+140145,Terragen power station,Coal,70.0,"MW, basis not stated",operating,2000.0,Terragen Ltd [100%],,-20.067599,57.599132,"gem_coal, gppd"
+140146,Champagne hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,1984.0,Central Electricity Board (Mauritius),,-20.3376,57.6764,"gem_hydro, gppd"
+140147,Ctds power station,Coal,35.0,"MW, basis not stated",,2005.0,Compagnie Thermique Sud (Ctds),,-20.48,57.55,gppd
+140148,Deep River,"Other (biomass, waste, geothermal, ...)",24.65,"MW, basis not stated",,,,,-20.2753,57.7567,gppd
+140149,Ferney,Hydro,10.0,"MW, basis not stated",,,,,-20.3611,57.6978,gppd
+140150,Fort George power station,Oil,147.0,"MW, basis not stated",operating,1992.0,Central Electricity Board (Mauritius) [100%],,-20.14552,57.49273,"gem_gogpt, gppd"
+140151,Fort Victoria power station,Oil,90.0,"MW, basis not stated",operating,1989.0,Central Electricity Board (Mauritius) [100%],,-20.16324,57.47711,"gem_gogpt, gppd"
+140153,FUEL Sugar power station,"Other (biomass, waste, geothermal, ...)",41.0,"MW, basis not stated",operating,1998.0,Alteo Energy Ltd [100%],,-20.2122243,57.6924286,"gem_bioenergy, gppd"
+140154,Medine Mill power station,"Other (biomass, waste, geothermal, ...)",13.0,"MW, basis not stated",operating,2015.0,,,-20.260693,57.3941868,"gem_bioenergy, gppd"
+140155,Mon Loisir,"Other (biomass, waste, geothermal, ...)",12.0,"MW, basis not stated",,,,,-20.0328,57.6192,gppd
+140156,Mon Tresor,"Other (biomass, waste, geothermal, ...)",12.5,"MW, basis not stated",,,,,-20.4467,57.6717,gppd
+140157,Nicolay,Oil,84.64,"MW, basis not stated",,,,,-20.1667,57.525,gppd
+140158,Savannah power station,Coal,90.0,"MW, basis not stated",operating,2007.0,Omnicane Thermal Energy Operations La Baraque Ltd [100%]; Albioma SAS [33%]; Omnicane Thermal Energy Operations La Baraque Ltd [33%]; Sugar Investment Trust [33%],,-20.473587,57.629008,"gem_coal, gppd"
+140159,Saint Louis (Mauritius) power station,Oil,110.0,"MW, basis not stated",operating,2006.0,Central Electricity Board (Mauritius) [100%],,-20.17771,57.47931,"gem_gogpt, gppd"
+140160,Tamarin Falls,Hydro,11.383,"MW, basis not stated",,,,,-20.3425,57.4614,gppd
+140161,Saint-Aubin power station,Coal,35.0,"MW, basis not stated",operating,2005.0,Omnicane Thermal Energy Operations Saint-Aubin Ltd [100%],,-20.507973,57.542331,"gem_coal, gppd"
+183714,Emtel Data Center Arsenal,Data center,,,,,,Emtel,-20.103651,57.543271,osm_dc
+260032,Plaine Sophie wind farm,Wind,30.0,"MW, basis not stated",operating,,PADGreen; Suzlon Energy Ltd,,-20.2998,57.4949,gem_wind
+264290,Plaine Des Roches wind farm,Wind,9.4,"MW, basis not stated",operating,2016.0,Qair Group [100%],,-20.0668,57.6506,gem_wind
+272616,Mare Chicose power station,"Other (biomass, waste, geothermal, ...)",3.3,"MW, basis not stated",operating,2011.0,Sotravic Ltée [100%],Sotravic,-20.3857601,57.6299754,gem_bioenergy
+281548,Nicolay power station,Gas,109.0,"MW, basis not stated",operating,1988.0,Central Electricity Board (Mauritius) [100%],,-20.15196,57.51232,gem_gogpt

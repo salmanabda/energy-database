@@ -1,0 +1,55 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+85353,Suka päikeseelektrijaam,Solar PV,2.236,"MW, basis not stated",,2022.0,,Viljandi Energiabaas OÜ,58.118167,25.371808,osm
+85451,Valga County solar project III,Solar PV,1.9,MWac,operating,2024.0,,,57.983929,26.501449,"gem_gspt, osm"
+85512,Kirikmäe solar farm,Solar PV,77.0,"MW, basis not stated",operating,2024.0,Mirova; Evecon OU,Evecon,58.699153,23.789394,"gem_gspt, osm"
+85584,Sopi solar farm,Solar PV,73.9,MWdc,operating,2025.0,Enefit Green [100%],,58.606422,24.793895,"gem_gspt, osm"
+85693,Harju County solar project IV,Solar PV,1.5,MWac,operating,2025.0,,,59.365571,24.879482,"gem_gspt, osm"
+85739,Sepa-Päikese,Solar PV,1.0,"MW, basis not stated",,2019.0,,Viljandi Energiabaas OÜ,58.343668,25.527279,osm
+85740,Sepa tee 5,Solar PV,1.0,"MW, basis not stated",,2019.0,,Viljandi Energiabaas OÜ,58.346414,25.526019,osm
+85742,Hapniku päikesepaneel,Solar PV,2.0,"MW, basis not stated",,2019.0,,Viljandi Energiabaas OÜ,58.349941,25.549951,osm
+85743,Tüma päikesepaneel,Solar PV,3.0,"MW, basis not stated",,2021.0,,Viljandi Energiabaas OÜ,58.369734,25.559524,osm
+85755,Energia tee 1,Solar PV,2.0,"MW, basis not stated",,2019.0,,Viljandi Energiabaas OÜ,58.346826,25.646591,osm
+85758,Viljandi County solar project IX,Solar PV,2.3,MWac,operating,2025.0,,,58.381957,25.661951,"gem_gspt, osm"
+85765,Pähkli,Solar PV,3.0,"MW, basis not stated",,,,Viljandi Energiabaas OÜ,58.406326,25.975832,osm
+85778,Jõgeva County solar project IX,Solar PV,5.1,MWac,operating,2023.0,,,58.640775,25.959456,"gem_gspt, osm"
+85929,Harju County solar project X,Solar PV,1.1,MWac,operating,2024.0,,,59.352071,25.300601,"gem_gspt, osm"
+86283,Võru County solar project I,Solar PV,1.3,MWac,operating,2023.0,,,57.856773,26.901781,"gem_gspt, osm"
+86350,Tartu County solar project II,Solar PV,2.2,MWac,operating,2025.0,,,58.389128,26.857587,"gem_gspt, osm"
+86354,Tartu County solar project III,Solar PV,1.3,MWac,operating,2025.0,,,58.41066,26.882342,"gem_gspt, osm"
+86382,Purtse solar farm,Solar PV,32.0,"MW, basis not stated",operating,2023.0,Enefit Green [100%],,59.388969,26.945186,"gem_gspt, osm"
+136058,Aseriaru wind farm,Wind,24.0,"MW, basis not stated",operating,2011.0,Nelja Energia (4Energia) [100%],Enefit Green,59.4531,26.8169,"gem_wind, gppd"
+136059,Aulepa wind farm,Wind,39.0,"MW, basis not stated",operating,2009.0,Enefit Green [100%],,59.0883,23.5965,"gem_wind, gppd"
+136060,Balti Eleketrijaam,Oil,472.0,"MW, basis not stated",,,,,59.3533,28.1185,gppd
+136061,Eesti Elektrijaam,Oil,1369.0,"MW, basis not stated",,,,,59.2748,27.9046,gppd
+136062,IRU Elektrijaam power station,Gas,207.0,"MW, basis not stated",operating,1982.0,Enefit Green [100%],,59.4514,24.9246,"gem_gogpt, gppd"
+136063,Kiisa AREJ 2,Gas,250.0,"MW, basis not stated",,,,,59.2439,24.7064,gppd
+136064,Tamba-Mäli wind farm,Wind,18.0,"MW, basis not stated",operating,2015.0,UAB Ignitis Renewables [100%],Tuuleenergia OU,58.4527,23.744,"gem_wind, gppd"
+136065,Narva wind farm,Wind,39.0,"MW, basis not stated",operating,2012.0,Enefit Green [100%],Eesti Energia,59.342,28.0534,"gem_wind, gppd"
+136066,Pakri wind farm,Wind,18.0,"MW, basis not stated",operating,2005.0,Enefit Green [100%],Enefit Green,59.3801,24.0501,"gem_wind, gppd"
+136067,Paldiski wind farm,Wind,44.0,"MW, basis not stated",operating,2012.0,Enefit Green [100%],Enefit Green,59.3729,24.0796,"gem_wind, gppd"
+136068,Tamba,Wind,6.0,"MW, basis not stated",,2014.0,Tuuleenergia OÜ,,58.4924,23.6855,gppd
+136069,Tooma wind farm,Wind,16.0,"MW, basis not stated",operating,2010.0,Enefit Green [100%],Enefit Green,58.6233,23.5374,"gem_wind, gppd"
+136070,Vanakula,Wind,9.0,"MW, basis not stated",,2009.0,Nelja Energia OU,,59.1211,23.5657,gppd
+136071,Virtsu I,Wind,2.6,"MW, basis not stated",,2002.0,Nejla Energia OU,,58.5637,23.5086,gppd
+136072,Virtsu II,Wind,6.9,"MW, basis not stated",,2016.0,Nejla Energia OU,,58.5913,23.5298,gppd
+136073,Virtsu III,Wind,6.9,"MW, basis not stated",,2010.0,Nejla Energia OU,,58.5659,23.5333,gppd
+136074,Viru-Nigula wind farm,Wind,21.0,"MW, basis not stated",operating,2007.0,Enefit Green [100%],Enefit Green,59.4401,26.7601,"gem_wind, gppd"
+179557,Greenergy data center,Data center,,,,,,Greenergy Data Centers,59.386271,24.562627,osm_dc
+205479,Estiko Raadi solar farm,Solar PV,100.0,"MW, basis not stated",construction,,Estiko Energy,,58.4145,26.8163,gem_gspt
+205484,Laaneranna solar farm,Solar PV,70.0,"MW, basis not stated",operating,2024.0,Evecon OU [100%],,58.5987,23.916,gem_gspt
+205485,Pihlaka solar farm,Solar PV,53.0,"MW, basis not stated",operating,2025.0,KC Energy,,59.4003,24.8617,gem_gspt
+205487,Raba solar farm,Solar PV,45.0,"MW, basis not stated",operating,2025.0,Sunly; Metsagrupp,,58.5553,24.3449,gem_gspt
+205488,Risti solar farm,Solar PV,244.0,MWdc,construction,2027.0,Sunly,,58.9998,24.0574,gem_gspt
+205489,Rummu solar farm,Solar PV,20.0,MWdc,operating,2023.0,Enery Development GmbH [100%],,59.2262,24.1856,gem_gspt
+205491,Tallinn Harju County solar project II,Solar PV,1.1,MWac,operating,2020.0,,,59.4197,24.761,gem_gspt
+254982,Aidu wind farm,Wind,102.0,"MW, basis not stated",operating,2024.0,Eleon AS [100%],Eleon,59.3719,27.7707,gem_wind
+254985,Esivere I wind farm,Wind,12.0,"MW, basis not stated",operating,2020.0,,Skinest Energia,58.631,23.525,gem_wind
+254989,Purtse wind farm,Wind,21.0,"MW, basis not stated",operating,2023.0,Enefit Green [100%],,59.3986,26.9478,gem_wind
+254990,Saarde wind farm,Wind,39.0,"MW, basis not stated",operating,2023.0,Utilitas OÜ [100%],,58.2059,25.1347,gem_wind
+254991,Sopi-Tootsi wind farm,Wind,255.0,"MW, basis not stated",operating,2024.0,Enefit Green [100%],,58.6347,25.123,gem_wind
+254994,Udria wind farm,Wind,40.0,"MW, basis not stated",operating,2012.0,Greta Energy [100%],,59.394,27.9193,gem_wind
+272707,Mustamäe power station,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",operating,2019.0,Utilitas OÜ [100%],,59.4001823,24.653818,gem_bioenergy
+272860,Pärnu power station,"Other (biomass, waste, geothermal, ...)",24.0,"MW, basis not stated",operating,2011.0,Gren Oy [100%],Gren Eesti,58.39955,24.5429,gem_bioenergy
+273544,Tartu power station,"Other (biomass, waste, geothermal, ...)",25.0,"MW, basis not stated",operating,2009.0,Gren Oy [100%],Gren Tartus,58.369536,26.790531,gem_bioenergy
+273708,Väo power station,"Other (biomass, waste, geothermal, ...)",46.0,"MW, basis not stated",operating,2009.0,Utilitas OÜ [100%],,59.4375578,24.9036279,gem_bioenergy
+277753,Kiisa ERPP power station,Oil,251.1,"MW, basis not stated",operating,2013.0,Elering AS [100%],,59.246005,24.707427,gem_gogpt

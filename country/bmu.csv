@@ -1,0 +1,4 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+45736,Airport Finger solar farm,Solar PV,6.0,MWac,operating,2021.0,Saturn Power,,32.358181,-64.685467,"gem_gspt, osm"
+276958,East power station,Oil,58.0,"MW, basis not stated",operating,2005.0,Bermuda Electric Light Co Ltd [100%],,32.297585,-64.792266,gem_gogpt
+276959,North power station,Oil,56.0,"MW, basis not stated",operating,2020.0,Bermuda Electric Light Co Ltd [100%],,32.30041,-64.79189,gem_gogpt

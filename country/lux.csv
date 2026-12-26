@@ -1,0 +1,49 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+68218,Differdange solar project II,Solar PV,3.05,MWdc,operating,2021.0,,Enovos,49.535036,5.901761,"gem_gspt, osm"
+68230,Junglinster solar project II,Solar PV,5.0,"MW, basis not stated",operating,,,BCE & Enovos,49.71723,6.260586,"gem_gspt, osm"
+68233,Tandel solar project,Solar PV,4.1,"MW, basis not stated",operating,,,,49.907122,6.17512,"gem_gspt, osm"
+68239,Grevenmacher solar project II,Solar PV,4.5,"MW, basis not stated",operating,,,,49.672997,6.436432,"gem_gspt, osm"
+87067,Beidweiler solar project,Solar PV,4.9,"MW, basis not stated",,,,Enovos,49.73372,6.323474,osm
+138094,Vianden hydroelectric plant,Hydro,1294.0,"MW, basis not stated",operating,1964.0,Grand Duchy of Luxembourg [40%]; unknown [5%]; Luxempart [5%]; RWE AG [40%]; Electrabel Invest Luxmbourg [3%]; Enovos Luxembourg SA [4%],Société Électrique de l'Our (SEO),49.9395,6.1825,"gem_hydro, gppd"
+140065,Esch-sur-Alzette CCGT Power Plant Luxembourg,Gas,385.0,"MW, basis not stated",,,,,49.5119,5.9646,gppd
+181147,European Business Reliance Centre (EBRC),Data center,,,,,,,49.584323,6.113533,osm_dc
+182035,Verizon Luxembourg,Data center,,,,,,Verizon,49.595278,6.217416,osm_dc
+176503,Visual Online,Data center,,,,,,,49.595066,6.223383,osm_dc
+175845,EBRC Resilience Centre Luxembourg West,Data center,,,,,,,49.648655,5.957928,osm_dc
+175829,ICT Campus Bettembourg DC 1.2,Data center,,,,,,LuxConnect,49.505141,6.113408,osm_dc
+177001,ICT Campus Bettembourg DC 1.1,Data center,,,,,,LuxConnect,49.505006,6.112273,osm_dc
+175853,EBRC Resilience Centre Luxembourg South,Data center,,,,,,,49.497567,6.052177,osm_dc
+177961,EBRC Resilience Centre Luxembourg East,Data center,,,,,,,49.694009,6.324653,osm_dc
+175830,ICT Campus Bettembourg DC 1.3,Data center,,,,,,LuxConnect,49.505813,6.11234,osm_dc
+175935,,Data center,,,,,,,49.787458,6.089505,osm_dc
+232100,Betzdorf solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,49.6874,6.3508,gem_gspt
+232101,Bissen solar project,Solar PV,1.4,"MW, basis not stated",operating,,,,49.7892,6.0663,gem_gspt
+232102,Clervaux solar project,Solar PV,1.4,"MW, basis not stated",operating,,,,50.0616,6.0247,gem_gspt
+232103,Colmar-Berg solar project,Solar PV,1.4,"MW, basis not stated",operating,,,,49.8111,6.091,gem_gspt
+232104,Colmar-Berg solar project I,Solar PV,2.2,"MW, basis not stated",operating,,,,49.8111,6.091,gem_gspt
+232105,Colmar-Berg solar project II,Solar PV,2.5,"MW, basis not stated",operating,,,,49.8111,6.091,gem_gspt
+232106,Colmar-Berg solar project IV,Solar PV,1.4,"MW, basis not stated",operating,,,,49.8111,6.091,gem_gspt
+232109,Contern solar project II,Solar PV,2.7,"MW, basis not stated",operating,,,,49.5858,6.2263,gem_gspt
+232110,Diekirch solar project,Solar PV,1.8,"MW, basis not stated",operating,,,,49.8648,6.1541,gem_gspt
+232111,Differdange solar project I,Solar PV,5.0,"MW, basis not stated",operating,,,,49.5208,5.8892,gem_gspt
+232113,Differdange solar project III,Solar PV,1.7,"MW, basis not stated",operating,,,,49.5208,5.8892,gem_gspt
+232115,Differdange solar project V,Solar PV,1.7,"MW, basis not stated",operating,,,,49.5208,5.8892,gem_gspt
+232116,Differdange solar project VI,Solar PV,5.0,"MW, basis not stated",operating,,,,49.5208,5.8892,gem_gspt
+232117,Dippach solar project,Solar PV,3.5,"MW, basis not stated",operating,,,,49.5875,5.9815,gem_gspt
+232127,Junglinster solar project I,Solar PV,2.3,"MW, basis not stated",operating,,,,49.7118,6.2523,gem_gspt
+232129,Junglinster solar project III,Solar PV,2.9,"MW, basis not stated",operating,,,,49.7118,6.2523,gem_gspt
+232130,Junglinster solar project IV,Solar PV,2.9,"MW, basis not stated",operating,,,,49.7118,6.2523,gem_gspt
+232131,Käerjeng solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,49.5877,5.9011,gem_gspt
+232137,Parc Hosingen solar project,Solar PV,1.9,"MW, basis not stated",operating,,,,49.9963,6.0991,gem_gspt
+232141,Wincrange solar project I,Solar PV,1.0,"MW, basis not stated",operating,,,,50.0534,5.915,gem_gspt
+232142,Wincrange solar project II,Solar PV,1.4,"MW, basis not stated",operating,,,,50.0534,5.915,gem_gspt
+260019,Aerenzdall wind farm,Wind,12.6,"MW, basis not stated",operating,2023.0,Société Luxembourgeoise des Energies Renouvelables SA (Soler) [100%],,49.8409,6.2538,gem_wind
+260020,Bënzelt wind farm,Wind,12.0,"MW, basis not stated",operating,2012.0,Société Luxembourgeoise des Energies Renouvelables SA (Soler) [100%],,50.1163,6.0168,gem_wind
+260021,Duelem Wind Park,Wind,21.0,"MW, basis not stated",operating,2023.0,Société Luxembourgeoise des Energies Renouvelables SA (Soler) [100%],,49.5478,6.2344,gem_wind
+260022,Housen-Pëtschent wind farm,Wind,17.0,"MW, basis not stated",operating,2016.0,Société Luxembourgeoise des Energies Renouvelables SA (Soler) [100%],Société Luxembourgeoise des Energies Renouvelables SA (Soler),49.9701,6.1138,gem_wind
+260023,Kehmen-Heischent wind farm,Wind,13.0,"MW, basis not stated",operating,2004.0,Société Luxembourgeoise des Energies Renouvelables SA (Soler) [100%],Wandpark Kehmen-Heischent,49.8965,6.0286,gem_wind
+260024,Rulljen-Géisdref wind farm,Wind,12.0,"MW, basis not stated",operating,2016.0,Société Luxembourgeoise des Energies Renouvelables SA (Soler) [100%],Société Luxembourgeoise des Energies Renouvelables SA (Soler),49.9409,5.9301,gem_wind
+260025,Weiler wind farm,Wind,21.0,"MW, basis not stated",operating,2016.0,OekoStroum Weiler SA [100%],WPO,50.1212,5.9457,gem_wind
+260026,Wincrange wind farm,Wind,23.0,"MW, basis not stated",operating,2020.0,PW34 Sàrl (PW34) [100%],PW34 Sàrl (PW34),50.0318,5.9053,gem_wind
+272415,Kiowatt power station,"Other (biomass, waste, geothermal, ...)",2.8,"MW, basis not stated",operating,2008.0,Groupe François SA [50%]; LuxEnergie SA [50%],,49.7883389,6.0901276,gem_bioenergy
+272504,Leudelange Waste to Energy power station,"Other (biomass, waste, geothermal, ...)",15.0,"MW, basis not stated",operating,2010.0,,,49.55375,6.06944,gem_bioenergy

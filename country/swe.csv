@@ -1,0 +1,658 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+77484,Södra Möinge Solpark solar project,Solar PV,1.4,"MW, basis not stated",operating,2020.0,,E.ON,55.86281,12.973122,"gem_gspt, osm"
+77486,Forsby solpark solar project,Solar PV,2.5,"MW, basis not stated",operating,2022.0,,Kraftringen,56.107158,13.150324,"gem_gspt, osm"
+83159,Araskoga solpark solar project,Solar PV,1.3,"MW, basis not stated",operating,2023.0,,,55.696314,13.737448,"gem_gspt, osm"
+83219,Solpunkten i Kristianstad solar project,Solar PV,4.0,"MW, basis not stated",operating,2020.0,,C4 Energi,56.021867,14.178437,"gem_gspt, osm"
+83223,Hörby solar project,Solar PV,18.1,"MW, basis not stated",operating,2023.0,,,56.050914,14.668432,"gem_gspt, osm"
+83224,,Solar PV,9.5,"MW, basis not stated",,2023.0,Svea Solar,Svea Solar,56.160688,14.63155,osm
+83227,Karlskrona Solpark solar project,Solar PV,2.4,"MW, basis not stated",operating,2021.0,,Affärsverken,56.198398,15.637703,"gem_gspt, osm"
+83228,HOBY Sol nr 1 solar project,Solar PV,1.0,"MW, basis not stated",operating,2020.0,,,56.239695,15.122523,"gem_gspt, osm"
+85110,Solsidan solar project,Solar PV,2.7,"MW, basis not stated",operating,2016.0,,Varberg Energi;Coop Varberg,57.033132,12.382628,"gem_gspt, osm"
+85112,Lindberg solcellspark solar project,Solar PV,4.0,"MW, basis not stated",operating,2021.0,,Solgrid,57.159162,12.290622,"gem_gspt, osm"
+85113,Hunnestad solcellspark solar project,Solar PV,2.3,"MW, basis not stated",operating,2024.0,,,57.095321,12.385707,"gem_gspt, osm"
+85114,Frillesås solcellspark solar project,Solar PV,1.7,"MW, basis not stated",operating,2021.0,,Frillesås solpark AB,57.328857,12.203737,"gem_gspt, osm"
+85116,Wrangelsro solpark solar project,Solar PV,2.5,"MW, basis not stated",operating,2024.0,,,56.710325,12.884876,"gem_gspt, osm"
+85117,Spica solar project,Solar PV,4.0,"MW, basis not stated",operating,2025.0,,,56.709196,12.891625,"gem_gspt, osm"
+85119,Susegården Solpark solar project,Solar PV,1.4,"MW, basis not stated",operating,2021.0,,E.ON,56.802026,12.802525,"gem_gspt, osm"
+85120,Claro Energy Solcellspark solar project,Solar PV,1.1,"MW, basis not stated",operating,2021.0,,,57.490459,11.996202,"gem_gspt, osm"
+85130,NÄL Solceller solar project,Solar PV,1.6,"MW, basis not stated",operating,2021.0,,,58.320239,12.268689,"gem_gspt, osm"
+85132,Megasol solar project,Solar PV,1.0,"MW, basis not stated",operating,2015.0,,Arvika Kraft,59.678619,12.591588,"gem_gspt, osm"
+85133,Henja solpark solar project,Solar PV,15.4,"MW, basis not stated",operating,2024.0,,Sunna Group,57.277987,13.554901,"gem_gspt, osm"
+85135,Mossbråsa solpark solar project,Solar PV,4.6,"MW, basis not stated",operating,2024.0,,,57.500316,15.014267,"gem_gspt, osm"
+85138,Bredstorp Solpark solar project,Solar PV,1.2,"MW, basis not stated",operating,2020.0,,Tranås Energi AB,58.024338,15.023287,"gem_gspt, osm"
+85142,Hultsfred solar farm,Solar PV,100.0,MWdc,operating,2025.0,Alight AB; Neoen SA,Alight,57.526168,15.822826,"gem_gspt, osm"
+85143,Åbro bryggeri solcellspark solar project,Solar PV,7.5,"MW, basis not stated",operating,2023.0,,Åbro Bryggeri,57.664232,15.832364,"gem_gspt, osm"
+85151,Linköping Universitet solcellsanläggning solar project,Solar PV,1.1,"MW, basis not stated",operating,2019.0,,,58.36899,15.569963,"gem_gspt, osm"
+85152,Eken solcellspark solar project,Solar PV,11.8,"MW, basis not stated",operating,2020.0,Infranode,Alight,58.437648,15.629583,"gem_gspt, osm"
+85154,Solparken Katrineholm solar project,Solar PV,4.0,"MW, basis not stated",operating,2021.0,,ETC Sol,59.009209,16.206544,"gem_gspt, osm"
+85158,Solparken i Västerås solar project,Solar PV,1.0,"MW, basis not stated",operating,2014.0,,Kraftpojkarna,59.62534,16.760333,"gem_gspt, osm"
+85173,Brödtorget solcellspark solar project,Solar PV,4.3,"MW, basis not stated",operating,2021.0,,Vattenfall,59.854763,17.703896,"gem_gspt, osm"
+88370,Skurup Star solar project,Solar PV,18.0,"MW, basis not stated",operating,2021.0,,Alight,55.48668,13.443743,"gem_gspt, osm"
+88372,Buna solcellspark solar project,Solar PV,7.2,"MW, basis not stated",operating,2022.0,,Alight,55.941715,14.202409,"gem_gspt, osm"
+88447,Nya Solevi solar project,Solar PV,5.5,"MW, basis not stated",operating,2018.0,,Göteborg Energi AB,57.785688,11.871477,"gem_gspt, osm"
+88448,Solinavium solar project,Solar PV,5.5,"MW, basis not stated",operating,2021.0,,Göteborg Energi AB,57.736461,12.06564,"gem_gspt, osm"
+88461,Törneby solpark solar project,Solar PV,3.0,"MW, basis not stated",operating,2022.0,,Törneby driftförening,56.677805,16.274817,"gem_gspt, osm"
+88465,HSB Södermanlands Solcellspark solar project,Solar PV,12.5,"MW, basis not stated",operating,2020.0,,,59.370834,16.938775,"gem_gspt, osm"
+127941,Solcellspark Lindan solar project,Solar PV,1.5,"MW, basis not stated",operating,2025.0,,Dala Energi,60.552779,15.095113,"gem_gspt, osm"
+127942,Borlänge Gagnbro solar project,Solar PV,4.3,"MW, basis not stated",operating,2024.0,,OKQ8/SunStreet Energy,60.523584,15.333734,"gem_gspt, osm"
+127944,Björkvallen Solenergi solar project,Solar PV,1.0,"MW, basis not stated",operating,2025.0,,,60.756654,16.520265,"gem_gspt, osm"
+127946,Solparken Östersund solar project,Solar PV,3.0,"MW, basis not stated",operating,2019.0,,Östersund Solpark ekonomisk förening (Jämtkraft),63.203817,14.668674,"gem_gspt, osm"
+143291,Ajaure hydroelectric plant,Hydro,80.0,"MW, basis not stated",operating,1967.0,Vattenfall AB [100%],,65.5064,15.6212,"gem_hydro, gppd"
+143292,Akkats hydroelectric plant,Hydro,157.0,"MW, basis not stated",operating,1973.0,Vattenfall AB [100%],,66.6315,19.8208,"gem_hydro, gppd"
+143293,Alfta hydroelectric plant,Hydro,32.0,"MW, basis not stated",operating,1945.0,Fortum Oyj [100%],,61.3455,16.0008,"gem_hydro, gppd"
+143294,Älvkarleby hydroelectric plant,Hydro,125.0,"MW, basis not stated",operating,1915.0,Vattenfall AB [100%],,60.5632,17.4431,"gem_hydro, gppd"
+143295,Angaback,Hydro,7.0,"MW, basis not stated",,1952.0,100% Statkraft,,56.4833,13.5,gppd
+143296,Anjan,Hydro,25.0,"MW, basis not stated",,1978.0,Fortum,,63.6833,12.6333,gppd
+143298,Asele,Hydro,27.0,"MW, basis not stated",,,100% Vattenfall,,64.102,17.2891,gppd
+143299,Avesta hydroelectric plant,Hydro,25.0,"MW, basis not stated",operating,2007.0,Fortum Oyj,,60.1511,16.1708,"gem_hydro, gppd"
+143302,Bassalt,Hydro,8.0,"MW, basis not stated",,1910.0,100 %,,56.75,13.2833,gppd
+143303,Bastusel hydroelectric plant,Hydro,100.0,"MW, basis not stated",operating,1972.0,Vattenfall AB [100%],,65.4029,18.6736,"gem_hydro, gppd"
+143304,Batfors,Hydro,42.0,"MW, basis not stated",,,6.6% Statkraft,,65.1167,21.1,gppd
+143305,Bergeforsen hydroelectric plant,Hydro,174.0,"MW, basis not stated",operating,1955.0,Uniper SE [40%]; Vattenfall AB [60%],,62.5198,17.3878,"gem_hydro, gppd"
+143306,Bergvattnet,Hydro,21.0,"MW, basis not stated",,1968.0,100% Statkraft,,64.55,15.2333,gppd
+143307,Bergvik,Hydro,16.2,"MW, basis not stated",,1961.0,Fortum,,61.2667,16.85,gppd
+143308,Björkhöjden wind farm,Wind,288.0,"MW, basis not stated",operating,2015.0,Statkraft AS [100%],Statkraft SCA Vind,63.4722,16.1034,"gem_wind, gppd"
+143309,Bjorna,Hydro,17.0,"MW, basis not stated",,1986.0,90.1% Statkraft,,63.5667,18.55,gppd
+143310,Bjurfors Nedre,Hydro,78.0,"MW, basis not stated",,1959.0,100% Statkraft,,60.065,15.9237,gppd
+143311,Bjurfors Ovre,Hydro,42.0,"MW, basis not stated",,1961.0,100% Statkraft,,60.065,15.9237,gppd
+143312,Blyberg,Hydro,15.0,"MW, basis not stated",,1967.0,Fortum,,61.15,14.1833,gppd
+143313,Boden hydroelectric plant,Hydro,80.0,"MW, basis not stated",operating,1972.0,Vattenfall AB [100%],,65.8077,21.6726,"gem_hydro, gppd"
+143314,Brynge,Hydro,5.0,"MW, basis not stated",,1994.0,100% Statkraft,,63.2909,18.7153,gppd
+143315,Bullerforsen hydroelectric plant,Hydro,47.0,"MW, basis not stated",operating,1910.0,Fortum Oyj,Fortum Generation,60.4858,15.4371,"gem_hydro, gppd"
+143316,Dejefors,Hydro,20.0,"MW, basis not stated",,1906.0,Fortum,,59.6167,13.4667,gppd
+143318,Dromme,Hydro,2.0,"MW, basis not stated",,1993.0,100% Statkraft,,63.25,18.25,gppd
+143319,Dönje hydroelectric plant,Hydro,72.0,"MW, basis not stated",operating,1953.0,Fortum Oyj,,61.3956,16.4041,"gem_hydro, gppd"
+143320,Eldforsen,Hydro,9.0,"MW, basis not stated",,1935.0,Fortum,,60.5089,14.2246,gppd
+143321,Fors,Hydro,3.0,"MW, basis not stated",,1992.0,100% Statkraft,,58.753,17.0079,gppd
+143322,Forshaga,Hydro,6.6,"MW, basis not stated",,1916.0,Fortum,,59.5254,13.4813,gppd
+143323,Forshult,Hydro,24.0,"MW, basis not stated",,1911.0,Fortum,,60.9667,12.4667,gppd
+143324,Forshuvud hydroelectric plant,Hydro,44.0,"MW, basis not stated",operating,1921.0,Fortum Oyj,,60.5354,15.4217,"gem_hydro, gppd"
+143325,Forsmark nuclear power plant,Nuclear,3363.0,"MW, basis not stated",operating,1980.0,Forsmark Kraftgrupp AB [100%],Forsmark Kraftgrupp,60.4028,18.1744,"gem_nuclear, gppd"
+143326,Forsmo hydroelectric plant,Hydro,158.0,"MW, basis not stated",operating,1948.0,Vattenfall AB [100%],,63.2707,17.2003,"gem_hydro, gppd"
+143327,Froslida,Hydro,2.4,"MW, basis not stated",,1983.0,100% Statkraft,,57.4536,12.0056,gppd
+143328,Frykfors,Hydro,4.7,"MW, basis not stated",,1907.0,Fortum,,59.5072,13.3139,gppd
+143329,Furudal,Hydro,3.7,"MW, basis not stated",,,Fortum,,61.1667,15.1333,gppd
+143330,Gaddede,Hydro,22.0,"MW, basis not stated",,1974.0,100% Statkraft,,64.5,14.15,gppd
+143331,Gallejuar hydroelectric plant,Hydro,220.0,"MW, basis not stated",operating,1964.0,Vattenfall AB [100%],,65.1269,19.4693,"gem_hydro, gppd"
+143332,Gammelänge hydroelectric plant,Hydro,78.0,"MW, basis not stated",operating,1944.0,Fortum Oyj,,63.1414,16.1613,"gem_hydro, gppd"
+143333,Gardikfors hydroelectric plant,Hydro,60.0,"MW, basis not stated",operating,1963.0,Vattenfall AB,Vattenfall,65.4763,15.8566,"gem_hydro, gppd"
+143334,Gejman hydroelectric plant,Hydro,66.0,"MW, basis not stated",operating,1970.0,Vattenfall AB,Vattenfall,65.572,15.1816,"gem_hydro, gppd"
+143335,Gidbole,Hydro,12.0,"MW, basis not stated",,1985.0,90.1% Statkraft,,63.4,19.05,gppd
+143336,Gidea,Hydro,17.0,"MW, basis not stated",,1986.0,90.1% Statkraft,,63.55,18.6167,gppd
+143337,Gideabacka,Hydro,14.0,"MW, basis not stated",,1995.0,90.1% Statkraft,,63.3333,19.1,gppd
+143338,Glava,Hydro,16.0,"MW, basis not stated",,1958.0,Fortum,,59.55,12.55,gppd
+143339,Grundfors hydroelectric plant,Hydro,108.0,"MW, basis not stated",operating,1958.0,Vattenfall AB [100%],,64.9623,17.5789,"gem_hydro, gppd"
+143340,Halvfari,Hydro,24.0,"MW, basis not stated",,1978.0,Fortum,,60.1667,15.0667,gppd
+143341,Hammarforsen,Hydro,80.0,"MW, basis not stated",,1928.0,100 %,,60.0167,18.5333,gppd
+143342,Harrsele hydroelectric plant,Hydro,223.0,"MW, basis not stated",operating,1957.0,Statkraft [50%]; Holmen Group [49%],,64.0169,19.5606,"gem_hydro, gppd"
+143343,Harspranget,Hydro,871.0,"MW, basis not stated",,1919.0,100% Vattenfall,,66.8857,19.8186,gppd
+143344,Hermansboda,Hydro,12.0,"MW, basis not stated",,1962.0,Fortum,,62.55,15.8333,gppd
+143345,Högabjär-Kärsas wind farm,Wind,38.0,"MW, basis not stated",operating,2016.0,Vattenfall AB [100%],Vattenfall Vindkraft,56.9296,12.7474,"gem_wind, gppd"
+143346,Höge Väg wind farm,Wind,38.0,"MW, basis not stated",operating,2016.0,Vattenfall AB [100%],Vattenfall Vindkraft,55.8879,13.9357,"gem_wind, gppd"
+143347,Hojum hydroelectric plant,Hydro,170.0,"MW, basis not stated",operating,1941.0,Vattenfall AB [100%],Vattenfall,58.2803,12.2786,"gem_hydro, gppd"
+143348,Hölleforsen hydroelectric plant,Hydro,151.0,"MW, basis not stated",operating,1949.0,unknown [26%]; Vattenfall AB [74%],,62.9507,16.6683,"gem_hydro, gppd"
+143349,Horrmundsvalla,Hydro,6.5,"MW, basis not stated",,1960.0,Fortum,,61.2833,13.15,gppd
+143350,Hoting,Hydro,14.0,"MW, basis not stated",,1978.0,100 %,,64.1167,16.1667,gppd
+143351,Hummelforsen,Hydro,10.7,"MW, basis not stated",,1955.0,Fortum,,59.4589,18.5942,gppd
+143352,Hylte,Hydro,26.0,"MW, basis not stated",,1989.0,100% Statkraft,,57.4536,12.0056,gppd
+143353,Hässelby power station,"Other (biomass, waste, geothermal, ...)",75.0,"MW, basis not stated",operating,1959.0,Stockholm Exergi AB [100%],Stockholm Exergi,59.36224,17.82471,"gem_bioenergy, gppd"
+143354,Höljes hydroelectric plant,Hydro,128.0,"MW, basis not stated",operating,1962.0,Fortum Oyj [100%],,60.9507,12.5479,"gem_hydro, gppd"
+143355,Idbäcksverket power station,"Other (biomass, waste, geothermal, ...)",35.0,"MW, basis not stated",operating,1997.0,Vattenfall AB [100%],,58.7435,17.0002,"gem_bioenergy, gppd"
+143356,Jarkvissle,Hydro,96.0,"MW, basis not stated",,1959.0,100% Vattenfall,,62.3913,17.3063,gppd
+143357,Jordbro power station,"Other (biomass, waste, geothermal, ...)",20.3,"MW, basis not stated",operating,2010.0,Vattenfall AB [100%],,59.151667,18.130719,"gem_bioenergy, gppd"
+143358,Juktan,Hydro,26.0,"MW, basis not stated",,1978.0,100% Vattenfall,,65.0959,17.1173,gppd
+143359,Juktan wind farm,Wind,29.0,"MW, basis not stated",operating,2016.0,Vattenfall AB [100%],Vattenfall Juktan Vind,65.2944,17.2409,"gem_wind, gppd"
+143360,Juveln,Hydro,14.0,"MW, basis not stated",,1978.0,Fortum,,63.7167,13.15,gppd
+143361,Karlshamn,Hydro,1020.0,"MW, basis not stated",,,,,56.1522,14.8325,gppd
+143362,Karsefors hydroelectric plant,Hydro,34.0,"MW, basis not stated",operating,1930.0,Statkraft SF [100%],,56.5121,13.0437,"gem_hydro, gppd"
+143363,Kilforsen hydroelectric plant,Hydro,296.0,"MW, basis not stated",operating,1953.0,Vattenfall AB [100%],,63.5442,16.763,"gem_hydro, gppd"
+143364,Krakerud,Hydro,22.0,"MW, basis not stated",,1921.0,Fortum,,59.5833,13.6833,gppd
+143365,Krokströmmen hydroelectric plant,Hydro,103.0,"MW, basis not stated",operating,1952.0,Fortum Oyj [91%]; Holmen Group [8%],,62.0466,14.8779,"gem_hydro, gppd"
+143366,Kroppstadfors,Hydro,3.5,"MW, basis not stated",,1959.0,Fortum,,59.6553,12.5852,gppd
+143367,Krångede hydroelectric plant,Hydro,248.0,"MW, basis not stated",operating,1936.0,Fortum Oyj [90%]; Uniper SE [9%],,63.1467,16.0718,"gem_hydro, gppd"
+143368,Kvarnaholm,Hydro,5.6,"MW, basis not stated",,1958.0,100% Statkraft,,60.45,14.55,gppd
+143371,Kvistforsen hydroelectric plant,Hydro,140.0,"MW, basis not stated",operating,1962.0,Statkraft [100%],,64.7497,20.8664,"gem_hydro, gppd"
+143372,Kymmens hydroelectric plant,Hydro,55.0,"MW, basis not stated",operating,1987.0,Fortum Oyj,Fortum,59.9501,12.7501,"gem_hydro, gppd"
+143373,Laforsen hydroelectric plant,Hydro,57.0,"MW, basis not stated",operating,1953.0,Fortum Oyj,Fortum,61.9435,15.4977,"gem_hydro, gppd"
+143375,Landafors,Hydro,11.2,"MW, basis not stated",,1976.0,Fortum,,61.25,16.6333,gppd
+143376,Lanforsen hydroelectric plant,Hydro,44.0,"MW, basis not stated",operating,1930.0,Fortum Oyj,,60.5306,17.4157,"gem_hydro, gppd"
+143377,Långbjörn hydroelectric plant,Hydro,98.0,"MW, basis not stated",operating,1959.0,Vattenfall AB [100%],,63.6367,16.7761,"gem_hydro, gppd"
+143378,Langed,Hydro,5.5,"MW, basis not stated",,,100% Vattenfall,,58.9167,12.3,gppd
+143379,Lango,Hydro,1.0,"MW, basis not stated",,1956.0,100% Statkraft,,58.4331,16.9667,gppd
+143380,Lasele hydroelectric plant,Hydro,165.0,"MW, basis not stated",operating,1956.0,Vattenfall AB [100%],,63.5552,16.8277,"gem_hydro, gppd"
+143381,Laxede hydroelectric plant,Hydro,207.0,"MW, basis not stated",operating,1962.0,Vattenfall AB [100%],,66.2242,20.8602,"gem_hydro, gppd"
+143382,Lenninge,Hydro,2.7,"MW, basis not stated",,1982.0,Fortum,,61.3167,16.4333,gppd
+143383,Leringsforsen,Hydro,9.0,"MW, basis not stated",,1944.0,100% Vattenfall,,62.5667,16.4167,gppd
+143384,Letsi hydroelectric plant,Hydro,483.0,"MW, basis not stated",operating,1967.0,Vattenfall AB [100%],,66.504,20.3828,"gem_hydro, gppd"
+143385,Ligga hydroelectric plant,Hydro,342.0,"MW, basis not stated",operating,1954.0,Vattenfall AB [100%],,66.809,19.8997,"gem_hydro, gppd"
+143386,Lilla Edet hydroelectric plant,Hydro,36.0,"MW, basis not stated",operating,1926.0,Vattenfall AB [100%],Vattenfall,58.1356,12.1199,"gem_hydro, gppd"
+143387,Lillgrund wind farm,Wind,110.0,"MW, basis not stated",operating,2007.0,Vattenfall AB [100%],Vattenfall Vindkraft,55.516,12.8034,"gem_wind, gppd"
+143388,Lindbyn,Hydro,11.0,"MW, basis not stated",,1953.0,Fortum,,60.5167,14.9667,gppd
+143389,Lottefors,Hydro,13.6,"MW, basis not stated",,1958.0,Fortum,,61.4167,16.4,gppd
+143390,Malgomaj,Hydro,10.0,"MW, basis not stated",,1982.0,100 %,,64.8,16.0167,gppd
+143391,Matfors,Hydro,21.0,"MW, basis not stated",,1982.0,100% Statkraft,,62.35,17.0333,gppd
+143392,Messaure hydroelectric plant,Hydro,463.0,"MW, basis not stated",operating,1963.0,Vattenfall AB [100%],,66.6926,20.3476,"gem_hydro, gppd"
+143393,Midskog hydroelectric plant,Hydro,143.0,"MW, basis not stated",operating,1944.0,Vattenfall AB [100%],,63.239,15.2396,"gem_hydro, gppd"
+143394,Moforsen hydroelectric plant,Hydro,140.0,"MW, basis not stated",operating,1968.0,Uniper SE [100%],,63.3678,16.9872,"gem_hydro, gppd"
+143395,Mörttjärnberget wind farm,Wind,85.0,"MW, basis not stated",operating,2014.0,Statkraft AS; SCA Energy AB,Statkraft SCA Vind,62.7092,15.9192,"gem_wind, gppd"
+143396,Motala,"Other (biomass, waste, geothermal, ...)",3.7,"MW, basis not stated",,1998.0,100% Vattenfall,,58.5371,15.0365,gppd
+143397,Munkfors hydroelectric plant,Hydro,33.0,"MW, basis not stated",operating,1931.0,Fortum Oyj,,59.847,13.5389,"gem_hydro, gppd"
+143398,Nämforsen hydroelectric plant,Hydro,112.0,"MW, basis not stated",operating,1946.0,Vattenfall AB [100%],,63.4401,16.8806,"gem_hydro, gppd"
+143399,Nas,Hydro,24.0,"MW, basis not stated",,1978.0,100% Vattenfall,,60.45,14.4833,gppd
+143400,Näsudden wind farm,Wind,10.2,"MW, basis not stated",operating,2009.0,Vattenfall AB,,57.0693,18.2415,"gem_wind, gppd"
+143401,Naverede hydroelectric plant,Hydro,70.0,"MW, basis not stated",operating,1955.0,Vattenfall AB,Vattenfall,63.2207,15.3219,"gem_hydro, gppd"
+143402,Nederede,Hydro,16.0,"MW, basis not stated",,,100 %,,62.4333,16.4833,gppd
+143403,Noppikoski,Hydro,10.0,"MW, basis not stated",,1967.0,Fortum,,61.5,14.8333,gppd
+143404,Noreborg,Hydro,3.0,"MW, basis not stated",,1958.0,Fortum,,59.7667,12.3167,gppd
+143405,Nya Öresundsverket,Gas,440.0,"MW, basis not stated",,,,,55.6261,13.0404,gppd
+143406,Nyebro,Hydro,1.4,"MW, basis not stated",,1983.0,100% Statkraft,,56.9333,13.0667,gppd
+143407,Olidan hydroelectric plant,Hydro,103.0,"MW, basis not stated",operating,1910.0,Vattenfall AB [100%],Vattenfall,58.275,12.2727,"gem_hydro, gppd"
+143408,Oskarshamn nuclear power plant,Nuclear,1450.0,"MW, basis not stated",operating,1985.0,Oskarshamns Kraftgrupp AB [100%],Oskarshamns Kraftgrupp,57.4166,16.67301,"gem_nuclear, gppd"
+143409,Parki,Hydro,19.0,"MW, basis not stated",,,100% Vattenfall,,66.7667,17.5333,gppd
+143410,Parteboda hydroelectric plant,Hydro,35.0,"MW, basis not stated",operating,1960.0,Fortum Oyj,,62.5175,15.6913,"gem_hydro, gppd"
+143411,Pengfors hydroelectric plant,Hydro,69.0,"MW, basis not stated",operating,1954.0,Vattenfall AB,Vattenfall,63.9304,19.6661,"gem_hydro, gppd"
+143412,Porjus hydroelectric plant,Hydro,417.0,"MW, basis not stated",operating,1975.0,Vattenfall AB [100%],,66.9587,19.8008,"gem_hydro, gppd"
+143413,Porsi hydroelectric plant,Hydro,282.0,"MW, basis not stated",operating,1962.0,Vattenfall AB [100%],,66.4287,20.6533,"gem_hydro, gppd"
+143414,Ringhals nuclear power plant,Nuclear,2211.0,"MW, basis not stated",operating,1981.0,Ringhals AB [100%],Ringhals,57.2574,12.1087,"gem_nuclear, gppd"
+143415,Ritsem hydroelectric plant,Hydro,304.0,"MW, basis not stated",operating,1977.0,Vattenfall AB [100%],,67.7289,17.4851,"gem_hydro, gppd"
+143416,Rottnen,Hydro,17.0,"MW, basis not stated",,1998.0,Fortum,,57.0167,14.9,gppd
+143417,Rusfors hydroelectric plant,Hydro,42.0,"MW, basis not stated",operating,1962.0,Vattenfall AB,Vattenfall,64.7129,18.2534,"gem_hydro, gppd"
+143418,Rya Göteborg power station,Gas,250.0,"MW, basis not stated",operating,2006.0,Goteborg Energi AB [100%],,57.6924,11.8905,"gem_gogpt, gppd"
+143419,Seitevare hydroelectric plant,Hydro,214.0,"MW, basis not stated",operating,1968.0,Vattenfall AB [100%],,66.9774,18.583,"gem_hydro, gppd"
+143420,Selsfors hydroelectric plant,Hydro,61.0,"MW, basis not stated",operating,1944.0,Skellefteå Kraft AB,,64.2167,20.3167,"gem_hydro, gppd"
+143421,Sillre,Hydro,11.0,"MW, basis not stated",,1987.0,100% Vattenfall,,62.3913,17.3063,gppd
+143422,Skallböle hydroelectric plant,Hydro,46.0,"MW, basis not stated",operating,1949.0,Statkraft AS,Statkraft,62.3667,16.9667,"gem_hydro, gppd"
+143423,Skedvi hydroelectric plant,Hydro,38.0,"MW, basis not stated",operating,1949.0,Fortum Oyj,Fortum Generation,60.3943,15.846,"gem_hydro, gppd"
+143424,Skoga,Hydro,13.6,"MW, basis not stated",,1943.0,Fortum,,60.0667,13.4667,gppd
+143425,Skogaby,Hydro,12.5,"MW, basis not stated",,1922.0,100% Statkraft,,56.5333,13.1833,gppd
+143426,Soderfors,Hydro,20.0,"MW, basis not stated",,1979.0,100% Vattenfall,,60.3833,17.2333,gppd
+143427,Spjutmo hydroelectric plant,Hydro,35.0,"MW, basis not stated",operating,1969.0,Fortum Oyj,Fortum Generation,61.0836,14.3228,"gem_hydro, gppd"
+143428,Stadsforsen hydroelectric plant,Hydro,142.0,"MW, basis not stated",operating,1939.0,unknown [26%]; Vattenfall AB [74%],,62.9782,16.6577,"gem_hydro, gppd"
+143429,Stalon hydroelectric plant,Hydro,130.0,"MW, basis not stated",operating,1961.0,Vattenfall AB [100%],,64.9439,15.8305,"gem_hydro, gppd"
+143430,Stenkullafors hydroelectric plant,Hydro,57.0,"MW, basis not stated",operating,1983.0,Vattenfall AB,Vattenfall,64.2861,17.2427,"gem_hydro, gppd"
+143431,Stensele hydroelectric plant,Hydro,54.0,"MW, basis not stated",operating,1960.0,Vattenfall AB,Vattenfall,65.0521,17.2328,"gem_hydro, gppd"
+143432,Stenungsund,Oil,840.0,"MW, basis not stated",,,,,58.0863,11.8435,gppd
+143433,Stor-Rotliden wind farm,Wind,80.0,"MW, basis not stated",operating,2010.0,Vattenfall AB [100%],Vattenfall Vindkraft,64.2283,18.3872,"gem_wind, gppd"
+143434,Storfinnforsen hydroelectric plant,Hydro,112.0,"MW, basis not stated",operating,1953.0,Uniper SE [100%],,63.5978,16.126,"gem_hydro, gppd"
+143435,Stornorrfors hydroelectric plant,Hydro,599.0,"MW, basis not stated",operating,1958.0,Vattenfall AB [100%],,63.8525,20.0517,"gem_hydro, gppd"
+143436,Stugun hydroelectric plant,Hydro,39.0,"MW, basis not stated",operating,1956.0,Vattenfall AB [74%],Vattenfall,63.1633,15.6225,"gem_hydro, gppd"
+143437,Svarthålsforsen hydroelectric plant,Hydro,80.0,"MW, basis not stated",operating,1954.0,Fortum Oyj [100%],,63.0291,16.573,"gem_hydro, gppd"
+143438,Sveg hydroelectric plant,Hydro,36.0,"MW, basis not stated",operating,1975.0,Holmen AB [20%]; Fortum Oyj [80%],,62.0272,14.284,"gem_hydro, gppd"
+143439,Tasjo,Hydro,14.0,"MW, basis not stated",,1978.0,100% Statkraft,,64.2167,15.9,gppd
+143440,Timsfors,Hydro,2.8,"MW, basis not stated",,1926.0,100% Statkraft,,56.4833,13.5833,gppd
+143441,Torpshammar hydroelectric plant,Hydro,119.0,"MW, basis not stated",operating,1943.0,Vattenfall AB [100%],,62.5083,16.3788,"gem_hydro, gppd"
+143442,Trängslet hydroelectric plant,Hydro,329.0,"MW, basis not stated",operating,1960.0,Fortum Oyj [100%],,61.3813,13.725,"gem_hydro, gppd"
+143443,Tuggen hydroelectric plant,Hydro,105.0,"MW, basis not stated",operating,1962.0,Vattenfall AB [100%],,64.4729,18.8826,"gem_hydro, gppd"
+143444,Uljabuoda wind farm,Wind,30.0,"MW, basis not stated",operating,2010.0,Skellefteå Kraft AB [100%],Skellefteå Kraft,65.9607,17.6096,"gem_wind, gppd"
+143445,Umluspen hydroelectric plant,Hydro,104.0,"MW, basis not stated",operating,1957.0,Vattenfall AB [100%],,65.0949,17.1037,"gem_hydro, gppd"
+143446,Untra hydroelectric plant,Hydro,43.0,"MW, basis not stated",operating,1911.0,Fortum Oyj [100%],,60.4389,17.3389,"gem_hydro, gppd"
+143447,Uppsala power station,"Other (biomass, waste, geothermal, ...)",130.0,"MW, basis not stated",operating,1973.0,Vattenfall AB [100%],Vattenfall,59.852419,17.67742,"gem_bioenergy, gppd"
+143448,Utgrunden,Wind,10.5,"MW, basis not stated",retired,2006.0,100% Vattenfall,,56.35,16.2667,gppd
+143449,Vaesteras power station,Coal,80.0,"MW, basis not stated",,1963.0,Mälarenergi,,59.5885,16.5135,gppd
+143450,Vargfors hydroelectric plant,Hydro,120.0,"MW, basis not stated",operating,1961.0,Vattenfall AB [100%],,65.0214,19.6854,"gem_hydro, gppd"
+143451,Vargön hydroelectric plant,Hydro,35.0,"MW, basis not stated",operating,1934.0,Vattenfall AB [100%],Vattenfall,58.3557,12.3729,"gem_hydro, gppd"
+143453,Vietas hydroelectric plant,Hydro,325.0,"MW, basis not stated",operating,1971.0,Vattenfall AB [100%],Vattenfall,67.4927,18.3547,"gem_hydro, gppd"
+143454,Viforsen,Hydro,10.0,"MW, basis not stated",,1982.0,100% Statkraft,,62.3,17.1667,gppd
+143455,Vittjärv hydroelectric plant,Hydro,33.0,"MW, basis not stated",operating,1974.0,Vattenfall AB [100%],,65.8453,21.5545,"gem_hydro, gppd"
+143456,Volgsjofors,Hydro,20.0,"MW, basis not stated",,1980.0,100% Statkraft,,64.55,16.75,gppd
+143457,Värme,Gas,639.0,"MW, basis not stated",,1980.0,Fortum,,59.3532,18.0985,gppd
+143458,Värtaverket power station,"Other (biomass, waste, geothermal, ...)",356.0,"MW, basis not stated",operating,2016.0,Stockholm Exergi AB [100%],Stockholm Exergi,59.353269,18.100901,"gem_bioenergy, gppd"
+153925,,Storage (BESS),16.0,"MW, basis not stated",,,,,56.03996,14.150012,osm
+173478,Böda Sand Solpark solar project,Solar PV,1.5,"MW, basis not stated",operating,2024.0,,,57.276955,17.045822,"gem_gspt, osm"
+173979,Murarlyckan 101 solar project,Solar PV,1.3,"MW, basis not stated",operating,2024.0,,,56.902886,12.442725,"gem_gspt, osm"
+175021,Hultsfred solcellspark solar project,Solar PV,2.5,"MW, basis not stated",operating,2022.0,,,57.508821,15.843176,"gem_gspt, osm"
+181168,"Datacenter Lund, Alfa Laval",Data center,,,,,,,55.723032,13.156178,osm_dc
+181373,Bunkerberget,Data center,,,,,,Bahnhof,57.731013,12.016801,osm_dc
+175642,Bahnhof Pionen,Data center,,,,,,,59.31235,18.085473,osm_dc
+177011,31173 Service DC Malmö,Data center,,,,,,31173 Services AB,55.598386,13.037807,osm_dc
+178704,Glesys,Data center,,,,,,Glesys AB,56.91489,12.493854,osm_dc
+176129,Glesys,Data center,,,,,,Glesys AB,59.289556,18.016814,osm_dc
+181875,ICE Datacenter,Data center,,,,,,RISE,65.6121,22.132341,osm_dc
+181912,BlckIT SE-TBG-DC01,Data center,,,,,,BlckIT,55.374577,13.167821,osm_dc
+179766,Lund Mobilvägen,Data center,,,,,,31173 Services AB,55.716464,13.227404,osm_dc
+182085,,Data center,,,,,,IP-Only,58.397922,15.554728,osm_dc
+176140,Meta’s Luleå Data Centre,Data center,,,,,,Meta,65.616542,22.116298,osm_dc
+182889,Kolo SE3 Piteå,Data center,,,,,,Kolo,65.336457,21.422784,osm_dc
+183336,Meta’s Luleå Data Centre,Data center,,,,,,Meta,65.620446,22.113008,osm_dc
+183405,,Data center,,,,,,,57.337923,14.100012,osm_dc
+175594,Equinix Stockholm SK2,Data center,,,,,,Equinix,59.263483,18.105419,osm_dc
+183674,AWS eu-north-1 Availability Zone V,Data center,,,,,,Amazon Web Services,59.649508,16.580665,osm_dc
+180139,EcoDataCenter,Data center,,,,,,,60.610556,15.60969,osm_dc
+177718,,Data center,,,,,,Bahnhof,59.409862,17.952972,osm_dc
+184030,AWS eu-north-1 Availability Zone K,Data center,,,,,,Amazon Web Services,58.996416,16.235174,osm_dc
+184115,AWS eu-north-1 Availability Zone E,Data center,,,,,,Amazon Web Services,59.35838,16.6918,osm_dc
+184207,Microsoft,Data center,,,,,,Microsoft,60.635486,16.740775,osm_dc
+184316,,Data center,,,,,,,60.611324,15.609726,osm_dc
+184340,Meta’s Luleå Data Centre,Data center,,,,,,Meta,65.623023,22.112603,osm_dc
+184563,Microsoft,Data center,,,,,,Microsoft,60.628644,17.134423,osm_dc
+184564,Microsoft,Data center,,,,,,Microsoft,60.628324,17.136778,osm_dc
+184575,,Data center,,,,,,,60.609884,15.609839,osm_dc
+184718,Microsoft,Data center,,,,,,Microsoft,60.600883,17.009077,osm_dc
+185080,Microsoft,Data center,,,,,,Microsoft,60.601884,17.010595,osm_dc
+185154,Microsoft,Data center,,,,,,Microsoft,60.634837,16.737888,osm_dc
+185214,Microsoft,Data center,,,,,,Microsoft,60.635104,16.734196,osm_dc
+185292,,Data center,,,,,,,60.611969,15.609748,osm_dc
+185470,Microsoft,Data center,,,,,,Microsoft,60.601327,17.017233,osm_dc
+186048,Glesys,Data center,,,,,,Glesys,56.914715,12.493826,osm_dc
+175272,Digital Realty Stockholm STO1-STO5,Data center,,,,,,Digital Realty,59.422157,17.916602,osm_dc
+186135,EcoDataCenter,Data center,0.0,MW IT load (data center),,,Mistral AI,,60.521773,15.420523,"epoch_dc, osm_dc"
+239041,Arctic Paper Grycksbo AB solar project,Solar PV,1.3,"MW, basis not stated",operating,2023.0,,,60.6837,15.4759,gem_gspt
+239042,Björke solcellspark solar project,Solar PV,7.0,"MW, basis not stated",operating,2023.0,,,60.7945,17.1982,gem_gspt
+239043,Björkeröd solar project,Solar PV,1.2,"MW, basis not stated",operating,2024.0,,,56.213,12.6907,gem_gspt
+239045,Boda nät solar project,Solar PV,5.1,"MW, basis not stated",operating,2024.0,,,58.2796,14.2234,gem_gspt
+239050,Bälinge solcellsanläggning solar project,Solar PV,3.6,"MW, basis not stated",operating,2024.0,,,57.9493,12.5899,gem_gspt
+239052,Chara solar project,Solar PV,6.1,"MW, basis not stated",operating,2025.0,,,58.9479,16.1152,gem_gspt
+239054,DSV Landskrona solar project,Solar PV,14.0,"MW, basis not stated",operating,2024.0,,,55.8827,12.8719,gem_gspt
+239055,Ekeby solar project,Solar PV,5.5,"MW, basis not stated",operating,2025.0,,,55.9973,12.9858,gem_gspt
+239057,Eurosteel solar project,Solar PV,1.0,"MW, basis not stated",operating,2023.0,,,56.7494,15.8855,gem_gspt
+239060,Fågelsångens solelpark solar project,Solar PV,1.0,"MW, basis not stated",operating,2024.0,,,59.774,18.7117,gem_gspt
+239061,Gata solar project,Solar PV,1.1,"MW, basis not stated",operating,2023.0,,,56.3619,16.058,gem_gspt
+239064,Hallstavik solar farm,Solar PV,64.0,"MW, basis not stated",operating,2025.0,Alight AB,,60.0726,18.5566,gem_gspt
+239066,Hisingen Logistikpark solar project,Solar PV,3.7,"MW, basis not stated",operating,2020.0,,,57.7398,11.8667,gem_gspt
+239067,Hova solcellspark solar project,Solar PV,5.9,"MW, basis not stated",operating,2024.0,,,58.8543,14.1974,gem_gspt
+239068,Hullevik solcellspark solar project,Solar PV,4.3,"MW, basis not stated",operating,2024.0,,,57.0714,14.3861,gem_gspt
+239073,Johansfors Solpark solar project,Solar PV,1.8,"MW, basis not stated",operating,2024.0,,,56.6963,15.5448,gem_gspt
+239074,Jägarstugan Solkraft inmatning solar project,Solar PV,1.0,"MW, basis not stated",operating,2024.0,,,59.0032,16.5713,gem_gspt
+239075,Kallinge solar project,Solar PV,1.5,"MW, basis not stated",operating,2022.0,,,56.2584,15.3282,gem_gspt
+239077,Kings Roar solar farm,Solar PV,22.0,MWdc,operating,2023.0,Commerz Real AG [100%],Helios Nordic Energy,59.6136,16.5458,gem_gspt
+239078,Krusmon solar project,Solar PV,1.0,"MW, basis not stated",operating,2021.0,,,60.4783,13.1794,gem_gspt
+239079,Lidköping Solar Park,Solar PV,24.0,MWdc,operating,2024.0,Better Energy,,58.461,13.1456,gem_gspt
+239080,Lilla Nyby Solcellspark solar project,Solar PV,1.0,"MW, basis not stated",operating,2021.0,,,59.3435,16.5408,gem_gspt
+239082,Lindbäcks Bygg Superfabriken solar project,Solar PV,1.2,"MW, basis not stated",operating,2017.0,,,65.2442,21.6235,gem_gspt
+239083,Lindesberg solar farm,Solar PV,22.0,MWdc,construction,,Nordic Energy [100%],Helios Nordic Energy,59.6136,15.2372,gem_gspt
+239085,Lintex AB Solcellsanläggning solar project,Solar PV,1.7,"MW, basis not stated",operating,2022.0,,,56.7481,15.888,gem_gspt
+239086,Ljusbäck solcellspark solar project,Solar PV,1.3,"MW, basis not stated",operating,2023.0,,,60.1549,16.8451,gem_gspt
+239087,Magnihill solar project,Solar PV,1.1,"MW, basis not stated",operating,2022.0,,,56.069,12.8461,gem_gspt
+239088,Marklunda solcellspark solar project,Solar PV,1.5,"MW, basis not stated",operating,2023.0,,,56.3815,14.0287,gem_gspt
+239092,Mörghult Solkraftverk solar project,Solar PV,14.9,"MW, basis not stated",operating,2024.0,,,57.731,16.4253,gem_gspt
+239093,Norra Bårby solcellspark solar project,Solar PV,1.0,"MW, basis not stated",operating,2024.0,,,56.5017,16.4192,gem_gspt
+239094,Norrby Boda Solproduktion solar project,Solar PV,1.8,"MW, basis not stated",operating,2018.0,,,59.9255,16.7084,gem_gspt
+239097,Näckåns Solel solar project,Solar PV,1.0,"MW, basis not stated",operating,2023.0,,,60.7615,12.8425,gem_gspt
+239098,Nättraby Nembus solpark solar project,Solar PV,6.7,"MW, basis not stated",operating,2024.0,,,56.2323,15.5333,gem_gspt
+239099,Olofström solpark solar project,Solar PV,3.0,"MW, basis not stated",operating,2023.0,,,56.2685,14.5628,gem_gspt
+239100,Ramsjöholm solpark solar project,Solar PV,8.0,"MW, basis not stated",operating,2024.0,,,56.9367,12.4511,gem_gspt
+239101,Ringsås solcellspark solar project,Solar PV,1.1,"MW, basis not stated",operating,2021.0,,,56.9407,12.5582,gem_gspt
+239102,SBB Solcellspark Hallstahammar solar project,Solar PV,9.5,"MW, basis not stated",operating,2023.0,,,59.5887,16.2324,gem_gspt
+239103,SRS Vaggeryd solar project,Solar PV,4.0,"MW, basis not stated",operating,2024.0,,,57.6358,14.1953,gem_gspt
+239104,SRS Västerås solar project,Solar PV,3.3,"MW, basis not stated",operating,2024.0,,,59.586,16.4536,gem_gspt
+239105,Sjöbo solpark solar project,Solar PV,14.0,"MW, basis not stated",operating,2021.0,,,55.6194,13.6755,gem_gspt
+239107,Skåramåla PV solar farm,Solar PV,39.3,MWdc,operating,2025.0,European Energy A/S [100%],,56.455,14.6536,gem_gspt
+239108,Smedjebacken solar project,Solar PV,2.4,"MW, basis not stated",operating,2024.0,,,60.1253,15.3866,gem_gspt
+239109,Solcellspark Carlfors Bruk solar project,Solar PV,1.0,"MW, basis not stated",operating,2021.0,,,57.7592,14.3175,gem_gspt
+239111,Solcellspark Västergården solar project,Solar PV,2.3,"MW, basis not stated",operating,2024.0,,,59.2871,16.4554,gem_gspt
+239112,Solenergiparken Tågarpsdalen solar project,Solar PV,1.2,"MW, basis not stated",operating,2021.0,,,55.3998,13.1277,gem_gspt
+239114,Solpark Ekalund solar project,Solar PV,1.5,"MW, basis not stated",operating,2025.0,,,56.8607,13.9428,gem_gspt
+239115,Solpark Lidköping solar project,Solar PV,16.0,"MW, basis not stated",operating,2024.0,,,58.4653,13.1761,gem_gspt
+239116,Solpark Råberga solar project,Solar PV,1.9,"MW, basis not stated",operating,2025.0,,,58.3997,15.6646,gem_gspt
+239117,Solpark Skorteby solar project,Solar PV,3.2,"MW, basis not stated",operating,2025.0,,,58.3768,15.3176,gem_gspt
+239118,Solpark Skrivargården solar project,Solar PV,5.7,"MW, basis not stated",operating,2024.0,,,58.4282,15.2294,gem_gspt
+239124,Solängen solar project,Solar PV,1.3,"MW, basis not stated",operating,2024.0,,,59.5874,15.1891,gem_gspt
+239126,Stavstorp solcellspark solar project,Solar PV,1.5,"MW, basis not stated",operating,2021.0,,,59.4329,16.4392,gem_gspt
+239127,Stigamo Kingspan solar project,Solar PV,1.3,"MW, basis not stated",operating,2021.0,,,57.6482,14.2037,gem_gspt
+239128,Stora Källeråsen solcellsanläggning solar project,Solar PV,1.3,"MW, basis not stated",operating,2020.0,,,58.3613,12.9543,gem_gspt
+239129,Stora Sundby solcellspark solar project,Solar PV,4.6,"MW, basis not stated",operating,2024.0,,,59.2959,16.1065,gem_gspt
+239130,Studsvik Solar Park,Solar PV,24.0,MWdc,operating,2024.0,Better Energy,,58.7702,17.378,gem_gspt
+239131,Studsvik solpark solar project,Solar PV,19.9,"MW, basis not stated",operating,2024.0,,,58.7737,17.3805,gem_gspt
+239133,Svea Utility Skakelbacken solar project,Solar PV,5.0,"MW, basis not stated",operating,2025.0,,,60.092,15.0451,gem_gspt
+239135,Tjörn Solpark solar project,Solar PV,1.0,"MW, basis not stated",operating,2025.0,,,58.0368,11.5828,gem_gspt
+239136,Töreboda Kilen solar project,Solar PV,1.5,"MW, basis not stated",operating,2024.0,,,58.7136,14.1443,gem_gspt
+239140,Öringe Solpark solar project,Solar PV,4.3,"MW, basis not stated",operating,2024.0,,,56.8188,12.7143,gem_gspt
+261902,Aapua wind farm,Wind,11.0,"MW, basis not stated",operating,2005.0,Aapua Vind AB [100%],Siral System,66.8405,23.461,gem_wind
+261903,Åby-Alebo wind farm,Wind,155.0,"MW, basis not stated",operating,2021.0,Stena Renewables Energy AB [100%],Åby Alebo Energi,57.1228,16.304,gem_wind
+261904,Aldermyrberget wind farm,Wind,72.0,"MW, basis not stated",operating,2020.0,WPD Europe GmbH [100%],WPD Onshore Aldermyrberget,65.1527,20.1079,gem_wind
+261905,Alered wind farm,Wind,13.0,"MW, basis not stated",operating,2014.0,Eolus Vind AB [100%],EWZ Atlantic Sverige,56.9121,12.8266,gem_wind
+261906,Älgkullen wind farm,Wind,93.0,"MW, basis not stated",operating,2024.0,SR Energy AB,,60.0234,15.1592,gem_wind
+261907,Åliden wind farm,Wind,47.0,"MW, basis not stated",operating,2020.0,Renantis UK Ltd [100%],Åliden Vind,63.7451,18.8298,gem_wind
+261908,Almedal wind farm,Wind,56.0,"MW, basis not stated",operating,2025.0,SR Energy AB,SR Energy,57.3337,12.2001,gem_wind
+261909,Åmliden wind farm,Wind,52.0,"MW, basis not stated",operating,2012.0,Nordisk Vindkraft [100%],Åmliden Vindkraft,65.0364,18.9719,gem_wind
+261910,Åndberg wind farm,Wind,286.0,"MW, basis not stated",operating,2021.0,Ardian France SA [100%],OX2,61.7668,13.941,gem_wind
+261911,Ånglarna wind farm,Wind,115.0,"MW, basis not stated",construction,2026.0,EWZ,,60.8098,16.2263,gem_wind
+261912,Anneberg wind farm,Wind,11.0,"MW, basis not stated",operating,2018.0,KGAL Group [100%],Eolus Vind,58.1452,13.7959,gem_wind
+261913,Årjäng NV wind farm,Wind,61.0,"MW, basis not stated",operating,2014.0,Rabbalshede Kraft AB [100%],Årjäng Nordväst Vind; Rabbalshede Kraft,59.4161,12.0315,gem_wind
+261914,Årjäng SV wind farm,Wind,40.0,"MW, basis not stated",operating,2014.0,Rabbalshede Kraft AB [100%],Årjäng Sydväst Vind,59.3687,12.059,gem_wind
+261915,Ås wind farm,Wind,13.8,"MW, basis not stated",operating,2011.0,,,58.5369,11.4889,gem_wind
+261916,Åskälen wind farm,Wind,288.0,"MW, basis not stated",operating,2020.0,Vasa Vind [100%],Åskälen Vindkraft,63.5542,15.0532,gem_wind
+261917,Askomebjär wind farm,Wind,28.0,"MW, basis not stated",operating,2014.0,Triventus AB [100%],Askome Vind,56.9121,12.8266,gem_wind
+261918,Bäckhammar wind farm,Wind,92.0,"MW, basis not stated",operating,2020.0,KGAL Group [100%],Bäckhammar Vind,59.156,14.2238,gem_wind
+261919,Bergvind Lingbo wind farm,Wind,265.0,"MW, basis not stated",operating,2020.0,Aquila Capital [100%],Åmot-Lingbo Vindkraft,61.0874,16.3927,gem_wind
+261921,Björkvattnet wind farm,Wind,174.9,"MW, basis not stated",operating,2021.0,,,63.3995,16.0161,gem_wind
+261922,Björnberget wind farm,Wind,372.0,"MW, basis not stated",operating,2022.0,Enlight Renewable Energy ; Prime Capital AG,RES Renewable Norden,62.3244,15.7484,gem_wind
+261923,Blåbergsliden wind farm,Wind,143.0,"MW, basis not stated",operating,2021.0,Holmen Group [100%],Holmen Energi,64.6257,20.3271,gem_wind
+261924,Blackfjället wind farm,Wind,90.0,"MW, basis not stated",operating,2021.0,Prime Capital AG [100%],Stavro Vind Aktiebolag,63.9005,17.949,gem_wind
+261925,Blaiken wind farm,Wind,248.0,"MW, basis not stated",operating,2013.0,Skellefteå Kraft AB [85%]; Fortum Oyj [15%],BlaikenVind,65.3019,17.1294,gem_wind
+261926,Blakliden Fäbodberget wind farm,Wind,353.0,"MW, basis not stated",operating,2022.0,Vestas; AIP Management P/S; Vattenfall AB,Vattenfall Vindkraft,64.025,18.1358,gem_wind
+261927,Blekhem wind farm,Wind,11.0,"MW, basis not stated",operating,2012.0,Arise AB [100%],Arise,57.8399,16.3708,gem_wind
+261928,Bliekevare wind farm,Wind,36.0,"MW, basis not stated",operating,2009.0,EnBW Energie Baden-Württemberg AG [100%],EnBW Sverige Vind,64.64,15.5673,gem_wind
+261929,Blisterliden wind farm,Wind,98.0,"MW, basis not stated",operating,2025.0,Holmen Group [100%],,64.4277,20.2581,gem_wind
+261930,Blodrotberget wind farm,Wind,164.0,"MW, basis not stated",operating,2021.0,Prime Capital AG [100%],Stavro Vind Aktiebolag,63.8152,17.8839,gem_wind
+261931,Boarp wind farm,Wind,26.0,"MW, basis not stated",operating,2025.0,Eolus Vind AB [100%],Eolus Vind,57.4446,14.2395,gem_wind
+261932,Bohult wind farm,Wind,13.0,"MW, basis not stated",operating,2014.0,Allianz SE [100%],Arise,56.9284,12.9013,gem_wind
+261933,Bondön wind farm,Wind,35.0,"MW, basis not stated",operating,2008.0,Columbia Threadneedle [100%],Filial Danmark; Bondön Wind,65.2043,21.7155,gem_wind
+261934,Bösjövarden wind farm,Wind,23.0,"MW, basis not stated",operating,2015.0,OX2 AB [100%],OX2,61.3188,14.3344,gem_wind
+261935,Brahehus wind farm,Wind,21.0,"MW, basis not stated",operating,2011.0,EnBW Energie Baden-Württemberg AG [100%],Brahehus Vind,58.0607,14.5275,gem_wind
+261936,Brännliden wind farm,Wind,42.0,"MW, basis not stated",operating,2019.0,Aneo [100%],Brännliden Vind,65.2123,19.9243,gem_wind
+261937,Brattmyrliden wind farm,Wind,74.0,"MW, basis not stated",operating,2021.0,Renantis UK Ltd [100%],Brattmyrliden Vind,63.6508,18.9683,gem_wind
+261938,Brattön wind farm,Wind,15.0,"MW, basis not stated",operating,2010.0,Rabbalshede Kraft AB [100%],Brattön Vind,58.6199,11.8198,gem_wind
+261939,Bröcklingsberget wind farm,Wind,77.6,"MW, basis not stated",operating,2020.0,Arise AB [100%],FP Lux Wind Bröcklingberget,62.7461,15.5312,gem_wind
+261940,Brotorp wind farm,Wind,46.0,"MW, basis not stated",operating,2016.0,Arise AB [100%],Arise,56.9682,16.2847,gem_wind
+261941,Brunsmo wind farm,Wind,13.0,"MW, basis not stated",operating,2010.0,Arise AB [100%],Arise,56.3833,15.7512,gem_wind
+261942,Bruzaholm wind farm,Wind,138.6,"MW, basis not stated",operating,2025.0,Vattenfall AB [100%],Vattenfall,57.6821,15.1827,gem_wind
+261943,Dållebo wind farm,Wind,18.0,"MW, basis not stated",operating,2025.0,Eolus Vind AB [100%],,57.8079,13.1602,gem_wind
+261944,Digerberget wind farm,Wind,12.0,"MW, basis not stated",operating,2011.0,Wallenstam Energi AB [100%],Wallenstam Energi,62.5142,14.6358,gem_wind
+261945,Dragaliden wind farm,Wind,24.0,"MW, basis not stated",operating,2010.0,Svevind AB [100%],Dragaliden Vind,65.4507,20.5012,gem_wind
+261946,Egby wind farm,Wind,20.0,"MW, basis not stated",operating,2009.0,Universal Power AB [100%],Universal Power,56.8755,16.7988,gem_wind
+261947,Em wind farm,Wind,18.4,"MW, basis not stated",operating,2011.0,,,57.1054,16.5372,gem_wind
+261948,Enviksberget wind farm,Wind,37.0,"MW, basis not stated",operating,2019.0,BlackRock Inc [100%],Enviksbergets Vindpark,60.8816,16.1352,gem_wind
+261949,Fäbodberget wind farm,Wind,143.0,"MW, basis not stated",operating,2021.0,Vestas; AIP Management P/S; Vattenfall AB [30%],,64.2342,18.4842,gem_wind
+261950,Fäbodliden II wind farm,Wind,17.2,"MW, basis not stated",operating,2023.0,Fred Olsen Renewables AB,,64.3033,19.9253,gem_wind
+261951,Fäbodliden wind farm,Wind,79.0,"MW, basis not stated",operating,2015.0,Fred Olsen Renewables AB [100%],Fäbodliden Vindkraft,64.3025,19.9669,gem_wind
+261952,Fågelås wind farm,Wind,44.8,"MW, basis not stated",operating,2025.0,Eolus Vind AB,,58.2421,14.1539,gem_wind
+261953,Fallåsberget wind farm,Wind,23.0,"MW, basis not stated",operating,2013.0,OX2 AB [100%],OX2,61.0506,16.5724,gem_wind
+261954,Fasikan wind farm,Wind,90.0,"MW, basis not stated",construction,2026.0,SCA,SCA,62.6505,15.5733,gem_wind
+261955,Femstenaberg wind farm,Wind,46.2,"MW, basis not stated",operating,2023.0,Rabbalshede Kraft AB [100%],,58.8817,11.2661,gem_wind
+261956,Fjällboheden wind farm,Wind,42.0,"MW, basis not stated",operating,2021.0,FuGen [100%],Fjällboheden Vind,65.0119,20.3214,gem_wind
+261957,Fjelie-Laxmans Åkarp wind farm,Wind,10.0,"MW, basis not stated",operating,2019.0,E.ON SE [100%],Västanby,55.7343,13.1225,gem_wind
+261958,Fredriksdal wind farm,Wind,24.0,"MW, basis not stated",operating,2013.0,Stena Renewables Energy AB [100%],Linköping Vind,57.6381,14.5498,gem_wind
+261959,Fröreda wind farm,Wind,23.0,"MW, basis not stated",operating,2016.0,Eolus Vind AB [100%],Eolus Vind,57.4274,15.5556,gem_wind
+261960,Fröskog wind farm,Wind,37.2,"MW, basis not stated",operating,2025.0,Fröskog Vindkraft AB,,58.9882,12.5278,gem_wind
+261961,Fröslida wind farm,Wind,23.0,"MW, basis not stated",operating,2010.0,Arise AB [100%],Arise,56.8828,13.0249,gem_wind
+261962,Fryksdalshöjden wind farm,Wind,49.4,"MW, basis not stated",operating,2023.0,Tekniska verken i Linköping AB,Bixia Byggvind,59.6987,13.0494,gem_wind
+261963,Furuby wind farm,Wind,62.0,"MW, basis not stated",operating,2022.0,ERG SpA [100%],BayWa R.E.,56.85,15.0971,gem_wind
+261964,Gabrielsberget wind farm,Wind,92.0,"MW, basis not stated",operating,2012.0,Svevind AB [100%],Gabrielsberget Vind Syd,63.5243,19.2663,gem_wind
+261965,Gärdshyttan wind farm,Wind,16.0,"MW, basis not stated",operating,2020.0,Rabbalshede Kraft AB [100%],Rabbalshede Kraft,58.764,15.0267,gem_wind
+261966,Gärdslösa wind farm,Wind,10.0,"MW, basis not stated",operating,2010.0,Eolus Vind AB [100%],Eolus Vind,56.8017,16.7158,gem_wind
+261967,Gåxsjö-Raftsjöhöjden wind farm,Wind,61.0,"MW, basis not stated",operating,2022.0,Vasa Vind [100%],Munkflohögen Vindkraft,63.643,15.0654,gem_wind
+261968,Gettnabo wind farm,Wind,12.0,"MW, basis not stated",operating,2011.0,Arise AB [100%],Arise,56.3906,15.9501,gem_wind
+261969,Glötesvålen wind farm,Wind,90.0,"MW, basis not stated",operating,2014.0,Inter IKEA Group [100%],Glötesvålen Vind,62.1451,13.5449,gem_wind
+261970,Granberg wind farm,Wind,10.0,"MW, basis not stated",operating,2011.0,OX2 AB [100%],Granberget Vind,61.2127,13.8482,gem_wind
+261971,Granberget 2 wind farm,Wind,13.6,"MW, basis not stated",operating,2013.0,,Umeå Energi,64.1703,20.996,gem_wind
+261972,Granberget wind farm,Wind,12.0,"MW, basis not stated",operating,2009.0,Svevind AB [100%],Umeå Energi Sol Vind och Vatten,60.6522,12.8178,gem_wind
+261973,Grevekulla wind farm,Wind,37.2,"MW, basis not stated",operating,2023.0,European Energy A/S [100%],European Energy,57.7276,15.2518,gem_wind
+261974,Grimsås wind farm,Wind,47.0,"MW, basis not stated",operating,2018.0,Aneo [100%],Grimsås Vindkraft,57.4555,13.5216,gem_wind
+261975,Grönhult wind farm,Wind,67.0,"MW, basis not stated",operating,2023.0,Renewables Infrastructure Group LTD (TRIG) [100%],Vattenfall,57.7795,16.1474,gem_wind
+261976,Grytsjön wind farm,Wind,30.0,"MW, basis not stated",operating,2013.0,Stena Renewables Energy AB [100%],Nya Grytsjö Energi,56.4855,13.3956,gem_wind
+261977,Gubbaberget wind farm,Wind,82.0,"MW, basis not stated",operating,2023.0,,RES Renewable Norden,62.2735,15.8649,gem_wind
+261978,Gummaråsen wind farm,Wind,10.0,"MW, basis not stated",operating,2010.0,Varberg Energi AB [100%],Varberg Energi,57.0502,12.4921,gem_wind
+261979,Gunnarby wind farm,Wind,16.0,"MW, basis not stated",operating,2013.0,Wallenstam Energi AB [100%],Gunnarby Vindkraft,58.4068,11.6881,gem_wind
+261980,Håcksta wind farm,Wind,10.0,"MW, basis not stated",operating,2009.0,Nordisk Vindkraft [100%],Wind Håcksta,61.7664,17.3132,gem_wind
+261981,Häjsberget Och Södra Länsmansberget wind farm,Wind,53.0,"MW, basis not stated",operating,2020.0,Tekniska verken i Linköping AB [100%],Technical works in Linköping Vind,59.792,13.0012,gem_wind
+261982,Hakarp wind farm,Wind,16.0,"MW, basis not stated",operating,2012.0,Munich RE AG [100%],Eolus Vind,56.2036,15.1648,gem_wind
+261983,Hån wind farm,Wind,21.0,"MW, basis not stated",operating,2022.0,Cloudberry Clean Energy ASA [100%],Hån Vindpark,59.5084,11.7401,gem_wind
+261984,Havsnäs wind farm,Wind,94.0,"MW, basis not stated",operating,2010.0,Nordisk Vindkraft [100%],Havsnäs Vindkraft,64.0349,15.6518,gem_wind
+261985,Hedbodberget wind farm,Wind,30.0,"MW, basis not stated",operating,2009.0,Power Wind Partners [100%]; OX2 AB [100%],Rabbalshede Kraft; Hedbodberget Vind,61.1856,15.3814,gem_wind
+261986,Hjuleberg wind farm,Wind,36.0,"MW, basis not stated",operating,2014.0,Skandia Inc; Vattenfall AB,Vattenfall Vindkraft,56.9558,12.7428,gem_wind
+261987,Hocksjön wind farm,Wind,131.0,"MW, basis not stated",operating,2023.0,Persson Invest AB; Jämtkraft AB,Jämtkraft,63.4589,15.9774,gem_wind
+261989,Högaliden wind farm,Wind,105.0,"MW, basis not stated",operating,2022.0,Fred Olsen Renewables AB [100%],Högaliden Vindkraft,64.3094,20.3029,gem_wind
+261991,Högen wind farm,Wind,11.0,"MW, basis not stated",operating,2021.0,Rabbalshede Kraft AB [100%],Rabbalshede Kraft,58.1637,12.0118,gem_wind
+261992,Högkölen wind farm,Wind,65.0,"MW, basis not stated",operating,2018.0,Aquila Capital [100%],Windfarm Högkölen,61.7042,15.6156,gem_wind
+261993,Hogtjarnsklack wind farm,Wind,13.0,"MW, basis not stated",operating,2012.0,Dala Vind AB [100%],Dala Vind,60.3401,16.2106,gem_wind
+261994,Holms-Västbyn wind farm,Wind,11.0,"MW, basis not stated",operating,2014.0,,,62.6757,16.6219,gem_wind
+261995,Hornamossen wind farm,Wind,43.0,"MW, basis not stated",operating,2021.0,Vuaban Infrastructure Partners [100%],Lake Wind,57.9816,13.9292,gem_wind
+261996,Hornberget wind farm,Wind,10.0,"MW, basis not stated",operating,2007.0,Nordisk Vindkraft [100%],Jämtkraft,65.085,18.5998,gem_wind
+261997,Hörnefors wind farm,Wind,22.0,"MW, basis not stated",operating,2009.0,Umeå Energi AB [100%],AB Bostaden in Umeå; Umeå Energi Sol Vind och Vatten,63.6349,19.9506,gem_wind
+261998,Horshaga wind farm,Wind,68.0,"MW, basis not stated",operating,2025.0,SR Energy AB,SR Energy,57.1731,15.2237,gem_wind
+261999,Hud wind farm,Wind,15.0,"MW, basis not stated",operating,2008.0,Rabbalshede Kraft AB [100%],Rabbalshede Kraft,58.6494,11.4463,gem_wind
+262000,Hultema wind farm,Wind,60.0,"MW, basis not stated",operating,2023.0,Reichmuth Infrastruktur II KmGK [100%],VKS Vindkraft Sverige,58.7952,15.3565,gem_wind
+262001,Idhult wind farm,Wind,16.0,"MW, basis not stated",operating,2011.0,Arise AB [100%],Arise,56.9618,16.2367,gem_wind
+262002,Iglasjön wind farm,Wind,26.0,"MW, basis not stated",operating,2016.0,Munich RE AG [100%],Eolus Vind,57.3865,12.2024,gem_wind
+262003,Jädraås wind farm,Wind,213.0,"MW, basis not stated",operating,2013.0,Renewables Infrastructure Group LTD (TRIG) [100%],Jädraås Vindkraft,60.8296,16.3202,gem_wind
+262004,Jenåsen wind farm,Wind,79.0,"MW, basis not stated",operating,2018.0,Munich RE AG [100%],Wind Farm Jenasen,62.7163,16.8904,gem_wind
+262005,Jokkmokksliden wind farm,Wind,25.0,"MW, basis not stated",operating,2011.0,Skellefteå Kraft AB [100%],Skellefteå Kraft,65.2573,18.9447,gem_wind
+262007,Jung-Åsa wind farm,Wind,12.0,"MW, basis not stated",operating,2014.0,Munich RE AG [100%],Eolus Vind,58.3195,13.0691,gem_wind
+262008,Kafjärden wind farm,Wind,32.0,"MW, basis not stated",operating,2023.0,Cloudberry Clean Energy ASA [100%],Kafjärdens Vindkraft,59.4183,16.6356,gem_wind
+262009,Källeberg wind farm,Wind,10.0,"MW, basis not stated",operating,2010.0,Eolus Vind AB [100%],Källeberg Vind,58.1399,13.7048,gem_wind
+262010,Kåphult wind farm,Wind,18.0,"MW, basis not stated",operating,2010.0,Arise AB [100%],Arise,56.4674,13.292,gem_wind
+262011,Kårehamn wind farm,Wind,48.0,"MW, basis not stated",operating,2013.0,RWE Renewables [100%],RWE Renewables Sweden,57.0091,17.0046,gem_wind
+262012,Karskruv wind farm,Wind,86.0,"MW, basis not stated",operating,2023.0,Orrön Energy AB,OX2,57.1052,15.2983,gem_wind
+262013,Kingebol wind farm,Wind,37.0,"MW, basis not stated",operating,2022.0,European Energy A/S [100%],European Wind Farms Kåre 1,58.9157,12.5615,gem_wind
+262014,Klevberget wind farm,Wind,146.4,"MW, basis not stated",operating,2023.0,Renewable Power Capital [100%],OX2,62.4516,16.1471,gem_wind
+262015,Klinte wind farm,Wind,10.0,"MW, basis not stated",operating,2009.0,Siral System AB [100%],Siral System,57.3761,18.1798,gem_wind
+262016,Knäred wind farm,Wind,20.0,"MW, basis not stated",operating,2012.0,E.ON SE [100%],RWE Renewables Sweden,56.5421,13.3525,gem_wind
+262017,Knäsjöberget wind farm,Wind,98.0,"MW, basis not stated",operating,2025.0,Renewable Power Capital [100%],HC Wind,63.0321,17.1371,gem_wind
+262018,Knöstad wind farm,Wind,46.0,"MW, basis not stated",operating,2022.0,Eurowind Energy A/S [100%],Eurowind Energy,59.2582,12.894,gem_wind
+262019,Kölvallen wind farm,Wind,96.6,"MW, basis not stated",operating,,Arise AB,Arise,61.8847,15.1589,gem_wind
+262020,Korpfjället wind farm,Wind,21.0,"MW, basis not stated",operating,2011.0,Inter IKEA Group [100%],Glötesvålen Vind,60.3347,13.9389,gem_wind
+262021,Kråktorpet wind farm,Wind,163.0,"MW, basis not stated",operating,2019.0,Aquila Capital [100%],Svenska Vindbolaget,62.7222,16.4616,gem_wind
+262022,Kronoberget wind farm,Wind,61.0,"MW, basis not stated",operating,2019.0,Stena Renewables Energy AB [100%],SR Energy,59.2201,14.6687,gem_wind
+262023,Krontorp wind farm,Wind,39.0,"MW, basis not stated",operating,2020.0,Eolus Vind AB [100%],Bäckhammar Vind,59.1765,14.2763,gem_wind
+262024,Kulltorp wind farm,Wind,10.0,"MW, basis not stated",operating,2009.0,EnBW Energie Baden-Württemberg AG [100%],Gnosjö Energi,57.2824,13.7562,gem_wind
+262025,Kvilla wind farm,Wind,12.0,"MW, basis not stated",operating,2014.0,Green Extreme AB [100%],Greenextreme,56.4354,15.9492,gem_wind
+262026,Kyrkberget wind farm,Wind,23.0,"MW, basis not stated",operating,2011.0,Nordisk Vindkraft [100%],Jämtkraft,60.8781,13.6126,gem_wind
+262027,Långåvålen wind farm,Wind,14.0,"MW, basis not stated",operating,2005.0,Agrivind AB [100%],Agrivind,62.4627,13.2888,gem_wind
+262028,Långmarken wind farm,Wind,26.0,"MW, basis not stated",operating,2017.0,Glenmont Partners [100%],Långmarken Wind,59.363,14.204,gem_wind
+262029,Laxåskogen wind farm,Wind,25.0,"MW, basis not stated",operating,2019.0,WIRTGEN Invest Holding GmbH [100%],VKS Vindkraft Sverige,58.9367,14.7209,gem_wind
+262030,Lebo wind farm,Wind,33.0,"MW, basis not stated",operating,2024.0,Kraftö AB; Arise AB,Kraftö,57.6344,16.4441,gem_wind
+262031,Lehtirova wind farm,Wind,148.0,"MW, basis not stated",operating,2018.0,Aquila Capital [100%],Lehtirova Wind,67.1625,22.0047,gem_wind
+262032,Lemnhult wind farm,Wind,96.0,"MW, basis not stated",operating,2013.0,Stena Renewables Energy AB [100%],Lemnhult Energi,57.2658,15.1829,gem_wind
+262033,Lerkaka wind farm,Wind,10.0,"MW, basis not stated",operating,2013.0,European Wind Investment [100%],Eolus Vind,56.7265,16.6947,gem_wind
+262034,Lervik wind farm,Wind,46.0,"MW, basis not stated",operating,2024.0,Eurowind Energy A/S,,57.6515,16.2727,gem_wind
+262036,Ljungbyholm wind farm,Wind,48.0,"MW, basis not stated",operating,2021.0,Octopus Renewables Ltd [100%],OX2,56.6595,16.0576,gem_wind
+262037,Lövstaviken wind farm,Wind,12.0,"MW, basis not stated",operating,2007.0,Falkenberg Municipality [100%],Falkenberg Municipality,56.885,12.4681,gem_wind
+262038,Lundby Trädet wind farm,Wind,11.0,"MW, basis not stated",operating,2021.0,,Sweden's Wind Power Cooperative Economic Association,57.9602,13.5681,gem_wind
+262039,Lursäng wind farm,Wind,20.0,"MW, basis not stated",operating,2023.0,,Rabbalshede Kraft,58.8467,11.3344,gem_wind
+262040,Lyckås (Kraftö AB) wind farm,Wind,39.0,"MW, basis not stated",operating,2024.0,Prime Capital AG [100%],,57.7576,14.1734,gem_wind
+262041,Lyngsåsa wind farm,Wind,95.0,"MW, basis not stated",operating,2021.0,BayWa R.E. AG [100%],BayWa R.E.,56.8938,14.3411,gem_wind
+262042,Lyrestad wind farm,Wind,75.9,"MW, basis not stated",operating,2017.0,Rabbalshede Kraft AB [100%],Lyrestad Vind,58.7907,14.0236,gem_wind
+262043,Maevaara wind farm,Wind,105.0,"MW, basis not stated",operating,2015.0,Allianz SE [100%],Maevaara Vind,66.8791,23.3859,gem_wind
+262044,Målajord wind farm,Wind,14.0,"MW, basis not stated",operating,2021.0,BayWa R.E. AG [100%],BayWa R.E.,57.0345,14.9781,gem_wind
+262045,Målarberget wind farm,Wind,113.0,"MW, basis not stated",operating,2021.0,Enlight Renewable Energy  [100%],Vindpark Målarberget in Norberg,60.1101,16.0686,gem_wind
+262046,Marhult wind farm,Wind,31.0,"MW, basis not stated",operating,2023.0,Octopus Renewables Ltd [100%],OX2,57.0338,15.2559,gem_wind
+262047,Markbygden wind farm,Wind,2003.0,"MW, basis not stated",operating,2015.0,Greencoat Renewables [100%]; Enercon [100%]; General Electric Co; Green Investment Group Ltd; Luxcara GmbH [100%]; Skandinaviska Enskilda Banken Helsinki Branch AB; KfW Ipex-Bank,Enercon; Markbygden Vind; Skogberget Vind,65.3255,20.7389,gem_wind
+262048,Mässingberget wind farm,Wind,22.0,"MW, basis not stated",operating,2015.0,Renewable Energy Infrastructure Fund [100%],OX2,61.3256,14.609,gem_wind
+262049,Milletorp wind farm,Wind,25.0,"MW, basis not stated",operating,2012.0,BayWa R.E. AG [100%],BayWa R.E.,57.2296,15.1881,gem_wind
+262050,Mittelstättan wind farm,Wind,10.0,"MW, basis not stated",operating,2012.0,BayWa R.E. AG [100%],Karsholms Gods,56.1291,14.2204,gem_wind
+262051,Möckelsjöberget wind farm,Wind,13.0,"MW, basis not stated",operating,2008.0,Stena Renewables Energy AB [100%],SR Energy,62.7462,17.8696,gem_wind
+262052,Mombyåsen wind farm,Wind,35.0,"MW, basis not stated",operating,2016.0,Allianz SE [100%],Mombyåsen Wind Farm,60.7474,16.3815,gem_wind
+262053,Mortorp wind farm,Wind,16.0,"MW, basis not stated",operating,2014.0,,Firma Ramström Vind,56.5949,16.0172,gem_wind
+262055,Mullbergs wind farm,Wind,78.0,"MW, basis not stated",operating,2014.0,Jämtkraft AB [100%],Mullbergs Vindpark,62.4546,14.664,gem_wind
+262056,Mungseröd-Gurseröd-Skaveröd wind farm,Wind,16.0,"MW, basis not stated",operating,2012.0,Elektrizitätswerk Der Stadt Zürich (EWZ) [100%],EWZ Atlantic Sverige,58.7766,11.4025,gem_wind
+262057,Munkflohögen wind farm,Wind,49.0,"MW, basis not stated",operating,2019.0,Vasa Vind [100%],Munkflohögen Vindkraft,63.5494,14.9919,gem_wind
+262058,Munkhyttan wind farm,Wind,18.6,"MW, basis not stated",construction,,Cloudberry Clean Energy ASA [100%],Munkhyttan Vindkraft,59.6047,15.1097,gem_wind
+262059,Näsby/Överberg wind farm,Wind,17.5,"MW, basis not stated",operating,2011.0,,,58.2751,15.148,gem_wind
+262060,Näsudden Väst wind farm,Wind,36.0,"MW, basis not stated",operating,2011.0,Vattenfall AB [100%],Näsudden Väst Administration,57.0951,18.2117,gem_wind
+262062,Norra Hunna wind farm,Wind,16.0,"MW, basis not stated",operating,2021.0,Connected Infrastructure Capital (CIC) [100%],Connected Infrastructure Capital (CIC),58.9388,14.8202,gem_wind
+262063,Norra Länsmansberget wind farm,Wind,18.6,"MW, basis not stated",operating,2023.0,Tekniska verken i Linköping AB [100%],Bixia Byggvind,59.7891,12.9447,gem_wind
+262064,Norra Vedbo wind farm,Wind,86.0,"MW, basis not stated",operating,2022.0,NTR PLC; Reichmuth Infrastruktur II KmGK,Vindin,57.8022,14.624,gem_wind
+262065,Nylandsbergen wind farm,Wind,68.0,"MW, basis not stated",operating,2019.0,Aquila Capital [100%],Eolus Vind,62.5335,16.8114,gem_wind
+262066,Nysäter wind farm,Wind,495.5,"MW, basis not stated",operating,2022.0,Credit Suisse Energy Infrastructure Partners (CSEIP) [80%]; E.ON SE [20%],OM Nysäter Wind,62.7681,17.2968,gem_wind
+262067,Ögonfägnaden wind farm,Wind,106.0,"MW, basis not stated",operating,2015.0,Statkraft AS [100%],Statkraft SCA Vind,63.4998,15.9602,gem_wind
+262068,Ollebacken wind farm,Wind,29.0,"MW, basis not stated",operating,2011.0,Enercon [100%]; GE Power [100%],Ollebacken Energi,63.6193,15.042,gem_wind
+262069,Örbacken wind farm,Wind,30.0,"MW, basis not stated",operating,2012.0,Stena Renewables Energy AB [100%],SR Energy,58.26,15.1187,gem_wind
+262070,Örken wind farm,Wind,18.0,"MW, basis not stated",operating,2012.0,E.ON SE [100%],RWE Renewables Sweden,56.8612,13.0948,gem_wind
+262071,Orrberget wind farm,Wind,33.0,"MW, basis not stated",operating,2019.0,Columbia Threadneedle [100%],Forte Nordic Wind,60.3681,15.0909,gem_wind
+262072,Össjö Skog wind farm,Wind,11.0,"MW, basis not stated",operating,2017.0,Öresundskraft AB [100%],Ramström Vind,56.2483,13.0861,gem_wind
+262073,Österåsen wind farm,Wind,68.0,"MW, basis not stated",operating,2019.0,Vasa Vind [100%],Åskälen Vindkraft,63.4614,15.0506,gem_wind
+262074,Österhultsmåla wind farm,Wind,16.0,"MW, basis not stated",operating,2021.0,OX2 AB [100%],OX2,56.6625,16.0196,gem_wind
+262075,Östra Herrestad wind farm,Wind,16.0,"MW, basis not stated",operating,2011.0,Rabbalshede Kraft AB [100%],Rabbalshede Vind,55.5258,14.1909,gem_wind
+262076,Överturingen wind farm,Wind,235.0,"MW, basis not stated",operating,2020.0,Red Rock Power Ltd; CapMan Infra,SCA Energy; Turinge Energi,62.5161,15.0714,gem_wind
+262077,Oxhult wind farm,Wind,24.0,"MW, basis not stated",operating,2009.0,Allianz SE [100%],Arise,56.4574,13.249,gem_wind
+262078,Råbelöv wind farm,Wind,10.0,"MW, basis not stated",operating,2010.0,Arise AB [100%],Råbelöfs fideikommiss,56.0696,14.1795,gem_wind
+262079,Raftsjöhöjden wind farm,Wind,23.5,"MW, basis not stated",operating,2021.0,,,63.6265,15.0401,gem_wind
+262080,Råmmarehemmet wind farm,Wind,13.0,"MW, basis not stated",operating,2021.0,EnBW Energie Baden-Württemberg AG [100%],EnBW Sverige Vind,58.1029,14.0393,gem_wind
+262081,Rammeldalsberget wind farm,Wind,15.0,"MW, basis not stated",operating,2016.0,Slitevind AB [100%],OWN Power Projects,62.9903,17.9333,gem_wind
+262082,Rämsberget wind farm,Wind,21.0,"MW, basis not stated",operating,2014.0,Inter IKEA Group [100%],Glötesvålen Vind,60.4036,13.8946,gem_wind
+262083,Ranasjö wind farm,Wind,155.0,"MW, basis not stated",operating,2023.0,InfraRed European Infrastructure Income Fund 4; Renewables Infrastructure Group LTD (TRIG) [50%],Krange Vind,63.5225,16.5706,gem_wind
+262084,Ränsliden wind farm,Wind,24.0,"MW, basis not stated",operating,2018.0,Prime Capital AG [100%],Scanergy Dalsland,58.8419,12.3076,gem_wind
+262085,Råshön wind farm,Wind,11.0,"MW, basis not stated",operating,2004.0,Solivind El Ek för [100%],OX2,63.4912,14.1327,gem_wind
+262086,Riberget wind farm,Wind,70.0,"MW, basis not stated",operating,2025.0,FuGen [100%],OX2,62.3139,15.5566,gem_wind
+262087,Riskebo wind farm,Wind,39.0,"MW, basis not stated",operating,2020.0,Stena Renewables Energy AB [100%],Dala Vind,60.5406,16.0852,gem_wind
+262088,Röbergsfjället wind farm,Wind,16.0,"MW, basis not stated",operating,2007.0,OX2 AB [100%],EnBW Sverige Vind,60.286,14.2228,gem_wind
+262089,Rödene wind farm,Wind,86.0,"MW, basis not stated",operating,2022.0,Mirova; Octopus Renewables Ltd,Rödene Vindkraft,58.0024,12.5278,gem_wind
+262090,Rödstahöjden wind farm,Wind,20.0,"MW, basis not stated",operating,2015.0,Finja Energi AB; Eskilstuna Vindkraft AB,OX2,63.1078,17.1639,gem_wind
+262091,Rögle wind farm,Wind,23.0,"MW, basis not stated",operating,2016.0,Vardar Vind AB [100%],Akka Vind,56.1737,12.7646,gem_wind
+262092,Rosenholm wind farm,Wind,23.0,"MW, basis not stated",operating,2025.0,SR Energy AB,SR Energy,57.1419,15.186,gem_wind
+262093,Rosenskog wind farm,Wind,18.0,"MW, basis not stated",operating,2023.0,BKW AG,Eolus Vind,58.109,13.4245,gem_wind
+262094,Ryssbol wind farm,Wind,13.0,"MW, basis not stated",operating,2016.0,KumBro Vind AB [100%],Arise,56.9218,13.0307,gem_wind
+262095,Säliträdberget wind farm,Wind,16.0,"MW, basis not stated",operating,2009.0,EnBW Energie Baden-Württemberg AG [100%],Säliträdberget Vind,60.8155,14.4031,gem_wind
+262096,Salsjö wind farm,Wind,87.0,"MW, basis not stated",operating,2024.0,InfraRed European Infrastructure Income Fund 4; Renewables Infrastructure Group LTD (TRIG) [50%],Krange Vind,63.4151,16.7721,gem_wind
+262097,Sättravallen wind farm,Wind,53.0,"MW, basis not stated",operating,2016.0,Allianz SE [100%],Cloudberry Offshore Wind,59.298,14.2522,gem_wind
+262098,Saxberget wind farm,Wind,46.0,"MW, basis not stated",operating,2006.0,Stena Renewables Energy AB [100%],SR Energy; Fjällberget Energi,60.1263,14.9569,gem_wind
+262099,Sidensjö wind farm,Wind,144.0,"MW, basis not stated",operating,2015.0,Nordisk Vindkraft [100%],Sidensjö Vindkraft,63.2987,18.1345,gem_wind
+262100,Sjisjka wind farm,Wind,78.0,"MW, basis not stated",operating,2012.0,Skanska AB; OX2 AB; Jämtkraft AB,Sjisjka Vind,67.6301,20.1279,gem_wind
+262101,Skabersjö wind farm,Wind,10.0,"MW, basis not stated",operating,2011.0,RWE Renewables [100%],RWE Renewables Sweden,55.5235,13.1552,gem_wind
+262102,Skaftåsen wind farm,Wind,231.0,"MW, basis not stated",operating,2023.0,Foresight Group [100%],Arise,61.7926,14.4778,gem_wind
+262103,Skallberget-Utterberget wind farm,Wind,74.0,"MW, basis not stated",operating,2023.0,BKW AG,Eolus Vind,60.3624,16.4809,gem_wind
+262104,Skåramåla wind farm,Wind,46.0,"MW, basis not stated",operating,2023.0,European Energy A/S [100%],Billyvind,56.4669,14.607,gem_wind
+262105,Skarhult wind farm,Wind,10.4,"MW, basis not stated",operating,2009.0,,,55.7838,13.3694,gem_wind
+262106,Skarhults wind farm,Wind,10.0,"MW, basis not stated",operating,2009.0,BayWa R.E. AG [100%],Universal Wind,55.8356,13.4368,gem_wind
+262107,Skaveröd-Gurseröd wind farm,Wind,33.0,"MW, basis not stated",operating,2014.0,Rabbalshede Kraft AB [100%],,58.7619,11.4136,gem_wind
+262108,Skutskär wind farm,Wind,10.0,"MW, basis not stated",operating,2009.0,Vindin AB [100%],Vindin,60.6534,17.3833,gem_wind
+262109,Slageryd wind farm,Wind,23.0,"MW, basis not stated",operating,2020.0,Taaleri Energia Funds Management Oy [100%],POG International,57.2867,14.9071,gem_wind
+262110,Slottsbol wind farm,Wind,13.0,"MW, basis not stated",operating,2018.0,Eno Energy [100%],Slottsbol Drift,58.8487,14.4033,gem_wind
+262111,Södra Kärra wind farm,Wind,11.0,"MW, basis not stated",operating,2012.0,Arise AB [100%],Arise,58.754,15.0306,gem_wind
+262112,Solberg wind farm,Wind,76.0,"MW, basis not stated",operating,2018.0,Fortum Oyj; Energy Infrastructure Partners AG,Fortum,63.8966,17.4582,gem_wind
+262113,Sörby wind farm,Wind,122.0,"MW, basis not stated",operating,2016.0,Allianz SE [100%],Järvsö Sörby Vindkraft,61.614,16.0544,gem_wind
+262114,Sörlidberget wind farm,Wind,140.0,"MW, basis not stated",operating,2025.0,Renewable Power Capital [100%],HC Wind,62.9941,17.2421,gem_wind
+262115,Sotared wind farm,Wind,10.0,"MW, basis not stated",operating,2009.0,Windcap [100%],Sotared Vindkraftpark,57.0094,12.4416,gem_wind
+262116,Sötterfällan wind farm,Wind,36.0,"MW, basis not stated",operating,2019.0,KGAL Group [100%],Eolus Vind,57.8186,13.9295,gem_wind
+262117,Stamåsen wind farm,Wind,60.0,"MW, basis not stated",operating,2013.0,Statkraft AS [100%],Statkraft SCA Vind,63.6624,15.8296,gem_wind
+262118,Stengårdsholma wind farm,Wind,20.0,"MW, basis not stated",operating,2011.0,E.ON SE [100%],RWE Renewables Sweden,56.8028,15.677,gem_wind
+262119,Stensåsa wind farm,Wind,14.0,"MW, basis not stated",operating,2013.0,EWII [100%],Stenåsa Vindkraft,57.4887,14.9452,gem_wind
+262120,Stentjärnåsen wind farm,Wind,10.0,"MW, basis not stated",operating,2010.0,E.ON SE [100%],Stentjärnåsen Vindkraft,62.3863,12.8679,gem_wind
+262121,Stigshöjden wind farm,Wind,22.0,"MW, basis not stated",operating,2019.0,Columbia Threadneedle [100%],OX2,63.2252,17.9705,gem_wind
+262122,Stöllsäterberget wind farm,Wind,47.0,"MW, basis not stated",operating,2024.0,WPD Europe GmbH [100%],WPD Onshore Stöllsäterberget,60.4668,13.4735,gem_wind
+262123,Stor-Blåliden wind farm,Wind,27.0,"MW, basis not stated",operating,2018.0,Svevind AB [100%],Storblåliden Vind,65.4512,20.3843,gem_wind
+262125,Stor-Skälsjön wind farm,Wind,260.0,"MW, basis not stated",operating,2023.0,Hydro REIN [25%]; MEAG [75%],Stor-Skälsjön Vind,62.7305,16.9775,gem_wind
+262126,Stora Istad wind farm,Wind,10.0,"MW, basis not stated",operating,2007.0,Eolus Vind AB [100%],Istad Wind Power Management,56.9412,16.8268,gem_wind
+262127,Storbrännkullen wind farm,Wind,57.0,"MW, basis not stated",operating,2024.0,Neoen SA [100%],Väktaren Vind,63.4869,15.9778,gem_wind
+262128,Storhöjden wind farm,Wind,154.0,"MW, basis not stated",operating,2025.0,Ådalen Vindkraft AB,,63.7283,15.7806,gem_wind
+262129,Storliden wind farm,Wind,20.0,"MW, basis not stated",operating,2012.0,Skellefteå Kraft AB [100%],Skellefteå Kraft,65.2122,18.9207,gem_wind
+262130,Stormon wind farm,Wind,16.0,"MW, basis not stated",operating,2016.0,BayWa R.E. AG [100%],Stormon Energi,62.7706,17.7608,gem_wind
+262131,Storrun wind farm,Wind,30.0,"MW, basis not stated",operating,2009.0,Prime Super Pty Ltd [100%],Storrun Vindkraft,63.7665,13.6021,gem_wind
+262132,Storugns wind farm,Wind,13.2,"MW, basis not stated",operating,2014.0,,,57.8299,18.8324,gem_wind
+262133,Stugyl wind farm,Wind,27.0,"MW, basis not stated",operating,2011.0,Vattenfall AB [100%],Stugyl,57.0754,18.2031,gem_wind
+262134,Svarteborgs-Skogen wind farm,Wind,14.0,"MW, basis not stated",operating,2011.0,Dingleskogen Vind AB [100%],Dingleskogen Vind,58.541,11.5969,gem_wind
+262135,Svartnäs wind farm,Wind,115.0,"MW, basis not stated",operating,2018.0,BlackRock Inc [100%],Svartnäs Vindkraft,60.8447,16.1313,gem_wind
+262136,Svartvallsberget wind farm,Wind,20.0,"MW, basis not stated",operating,2014.0,John Laing Group PLC [100%],Svartvallsberget SPW,61.7264,15.9878,gem_wind
+262137,Tågeröd wind farm,Wind,12.0,"MW, basis not stated",operating,2017.0,H&M [100%],Tanum Vindkraft,58.7656,11.4068,gem_wind
+262138,Tavelberget wind farm,Wind,10.0,"MW, basis not stated",operating,2010.0,Dala Vind AB [100%],Dala Vind,60.8651,15.9706,gem_wind
+262139,Tjärnäs wind farm,Wind,25.0,"MW, basis not stated",operating,2023.0,BKW AG,Eolus Vind,60.4934,16.2364,gem_wind
+262140,Töftedalsfjället wind farm,Wind,48.3,"MW, basis not stated",operating,2011.0,Goteborg Energi AB [100%],Töftedal Vind,58.8744,11.8107,gem_wind
+262141,Tolvmanstegen wind farm,Wind,44.0,"MW, basis not stated",operating,2012.0,Eolus Vind AB [100%],Tolvmanstegen Drift,58.8801,11.414,gem_wind
+262142,Tomasliden wind farm,Wind,68.0,"MW, basis not stated",construction,,WPD Europe GmbH [100%],WPD Onshore Tomasliden,64.8001,19.8062,gem_wind
+262143,Tommared wind farm,Wind,14.0,"MW, basis not stated",operating,2014.0,Wallenstam Energi AB [100%],Eolus Vind,56.4979,13.3114,gem_wind
+262144,Tönsen wind farm,Wind,116.0,"MW, basis not stated",operating,2020.0,Aquila Capital [100%],Åmot-Lingbo Vindkraft,61.14,16.4685,gem_wind
+262145,Tormoseröd wind farm,Wind,72.6,"MW, basis not stated",operating,2023.0,FuGen; Alpiq AG,Tormoseröd Vindpark,58.8609,11.4338,gem_wind
+262146,Trattberget-Skallberget wind farm,Wind,69.0,"MW, basis not stated",operating,2012.0,Vindin AB [100%],Vindin,63.8053,17.3881,gem_wind
+262147,Tvinnesheda-Badeboda wind farm,Wind,202.0,"MW, basis not stated",operating,2022.0,Stena Renewables Energy AB [100%],SR Energy,57.1396,15.3177,gem_wind
+262148,Uddared wind farm,Wind,25.0,"MW, basis not stated",operating,2013.0,Stena Renewables Energy AB [100%],Uddared Energi,56.5367,13.2143,gem_wind
+262150,Väby wind farm,Wind,12.0,"MW, basis not stated",operating,2012.0,Triventus AB [100%],Väby Driftintressenter,56.9629,12.7441,gem_wind
+262151,Vänern wind farm,Wind,30.0,"MW, basis not stated",operating,2009.0,InnoVent Group [100%],Karlstads Energi,59.2575,13.3482,gem_wind
+262152,Varsvik wind farm,Wind,51.0,"MW, basis not stated",operating,2014.0,Holmen Group [100%],Varsvik,60.0641,18.5655,gem_wind
+262153,Våsberget wind farm,Wind,28.0,"MW, basis not stated",operating,2016.0,Glenmont Partners [100%],Våsberget Vindkraft,62.1266,15.5295,gem_wind
+262154,Västerlisa wind farm,Wind,48.0,"MW, basis not stated",operating,2024.0,,VKS Vindkraft Sverige,59.7156,18.5743,gem_wind
+262155,Västra Derome wind farm,Wind,12.0,"MW, basis not stated",operating,2013.0,Varberg Energi AB [100%],Varberg Energi,57.2133,12.285,gem_wind
+262156,Västraby wind farm,Wind,14.0,"MW, basis not stated",operating,2016.0,Vardar Vind AB [100%],Västraby Gård Energi,56.1655,12.7568,gem_wind
+262157,Velinga wind farm,Wind,67.2,"MW, basis not stated",operating,2025.0,Vattenfall AB [100%],Vattenfall Vindkraft,58.0981,13.9942,gem_wind
+262158,Vettåsen-Finnberget wind farm,Wind,18.0,"MW, basis not stated",operating,2012.0,Eolus Vind AB [100%],Eolus Vind,60.7709,16.5864,gem_wind
+262159,Villköl wind farm,Wind,21.0,"MW, basis not stated",operating,2013.0,E.ON SE [100%],RWE Renewables Sweden,56.8859,15.743,gem_wind
+262160,Vitberget wind farm,Wind,162.0,"MW, basis not stated",operating,2025.0,Renewable Power Capital [100%],HC Wind,62.9841,17.43,gem_wind
+262161,Ytterberg wind farm,Wind,44.0,"MW, basis not stated",operating,2011.0,Nordisk Vindkraft [100%],Vindkraft i Ytterberg,65.1079,18.657,gem_wind
+262162,Zinkgruvan wind farm,Wind,53.0,"MW, basis not stated",operating,2019.0,CEE Group [100%],European Energy,58.7899,15.0949,gem_wind
+264376,Ramsnäs wind farm,Wind,5.4,"MW, basis not stated",operating,2014.0,Elektrizitätswerk Der Stadt Zürich (EWZ) [100%],EWZ Atlantic Sverige,58.8435,14.4962,gem_wind
+264377,Skalleberg wind farm,Wind,4.0,"MW, basis not stated",operating,2014.0,Elektrizitätswerk Der Stadt Zürich (EWZ) [100%],EWZ Atlantic Sverige,58.1496,14.2211,gem_wind
+269052,Bålforsen hydroelectric plant,Hydro,88.0,"MW, basis not stated",operating,1958.0,Uniper SE [100%],,64.6535,18.4833,gem_hydro
+269054,Båtfors hydroelectric plant,Hydro,49.0,"MW, basis not stated",operating,1961.0,Skellefteå Kraft AB,Skellefteå Kraft,64.8324,20.2244,gem_hydro
+269056,Bjurfors Nedre hydroelectric plant,Hydro,78.0,"MW, basis not stated",operating,1959.0,Statkraft [100%],,64.1023,19.5671,gem_hydro
+269057,Bjurfors Övre hydroelectric plant,Hydro,42.0,"MW, basis not stated",operating,1961.0,Statkraft SF [100%],,64.1557,19.5042,gem_hydro
+269058,Blåsjöns hydroelectric plant,Hydro,60.0,"MW, basis not stated",operating,1957.0,Downing Renewables and Infrastructure Trust PLC,,64.6763,14.0925,gem_hydro
+269061,Degerforsen hydroelectric plant,Hydro,78.0,"MW, basis not stated",operating,1965.0,Uniper SE [100%],,63.7423,17.0257,gem_hydro
+269063,Edensforsen hydroelectric plant,Hydro,71.0,"MW, basis not stated",operating,1956.0,Uniper SE [100%],,63.6838,17.0066,gem_hydro
+269064,Edsele hydroelectric plant,Hydro,60.0,"MW, basis not stated",operating,1965.0,Uniper SE,,63.4046,16.5571,gem_hydro
+269065,Finnfors hydroelectric plant,Hydro,54.0,"MW, basis not stated",operating,1955.0,Skellefteå Kraft AB,Skellefteå Kraft,64.7916,20.3351,gem_hydro
+269068,Forsse hydroelectric plant,Hydro,56.0,"MW, basis not stated",operating,1968.0,Uniper SE [100%],,63.1547,17.0215,gem_hydro
+269073,Granfors hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,1952.0,Skellefteå Kraft AB,Skellefteå Kraft,64.7793,20.4156,gem_hydro
+269075,Grytfors hydroelectric plant,Hydro,31.0,"MW, basis not stated",operating,1968.0,Skellefteå Kraft AB,Skellefteå Kraft,65.2842,19.1689,gem_hydro
+269076,Gullspång hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,1906.0,Fortum Oyj,,58.9864,14.1067,gem_hydro
+269077,Gulsele hydroelectric plant,Hydro,72.0,"MW, basis not stated",operating,1955.0,Uniper SE [100%],,63.8147,17.1246,gem_hydro
+269078,Hällby hydroelectric plant,Hydro,84.0,"MW, basis not stated",operating,1970.0,Uniper SE [100%],,63.8846,17.1948,gem_hydro
+269079,Hammarforsen hydroelectric plant,Hydro,80.0,"MW, basis not stated",operating,1928.0,Statkraft [100%],,63.1137,16.3573,gem_hydro
+269081,Harsprånget hydroelectric plant,Hydro,818.0,"MW, basis not stated",operating,1951.0,Vattenfall AB [100%],,66.9541,19.8147,gem_hydro
+269082,Hissmofors VI hydroelectric plant,Hydro,60.0,"MW, basis not stated",operating,2013.0,Jämtkraft AB,,63.3318,14.4681,gem_hydro
+269083,Hjälta hydroelectric plant,Hydro,178.0,"MW, basis not stated",operating,1952.0,Uniper SE [100%],,63.1836,17.0985,gem_hydro
+269085,Höljebro hydroelectric plant,Hydro,38.0,"MW, basis not stated",operating,1967.0,Fortum Oyj,,61.2374,17.0124,gem_hydro
+269088,Järkvissle hydroelectric plant,Hydro,87.0,"MW, basis not stated",operating,1959.0,Vattenfall GmbH [74%],,62.7972,16.6647,gem_hydro
+269089,Järnvägsforsen hydroelectric plant,Hydro,100.0,"MW, basis not stated",operating,1976.0,unknown [2%]; Fortum Oyj [2%]; Statkraft [94%],,62.4872,15.5595,gem_hydro
+269090,Järpströmmen hydroelectric plant,Hydro,114.0,"MW, basis not stated",operating,1944.0,unknown [33%]; Fortum Oyj [66%],,63.3893,13.3844,gem_hydro
+269091,Junsterforsen hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,1961.0,Holmen AB [100%],Holmen Energi,64.5583,14.1343,gem_hydro
+269093,Kattstrupeforsen hydroelectric plant,Hydro,56.0,"MW, basis not stated",operating,1942.0,Jämtkraft AB,,63.3265,14.5811,gem_hydro
+269095,Korsselbränna hydroelectric plant,Hydro,130.0,"MW, basis not stated",operating,1961.0,Statkraft [100%],,64.4584,15.5387,gem_hydro
+269098,Kvarnsveden hydroelectric plant,Hydro,60.0,"MW, basis not stated",operating,1975.0,Fortum Oyj [100%],,60.5248,15.426,gem_hydro
+269103,Långå hydroelectric plant,Hydro,156.0,"MW, basis not stated",operating,1973.0,Fortum Oyj [100%],,62.4632,13.0803,gem_hydro
+269105,Långhag hydroelectric plant,Hydro,52.0,"MW, basis not stated",operating,1938.0,Fortum Generation AB,,60.397,15.7152,gem_hydro
+269106,Långströmmen hydroelectric plant,Hydro,55.0,"MW, basis not stated",operating,1961.0,Holmen AB [11%]; Fortum Oyj [89%],,62.111,15.0041,gem_hydro
+269110,Letten hydroelectric plant,Hydro,36.0,"MW, basis not stated",operating,1956.0,Fortum Oyj,Fortum,60.7461,12.7866,gem_hydro
+269113,Linnvasselv hydroelectric plant,Hydro,73.0,"MW, basis not stated",operating,1962.0,Holmen Energi AB; Uniper SE,,64.6482,13.7609,gem_hydro
+269114,Ljunga hydroelectric plant,Hydro,59.0,"MW, basis not stated",operating,1973.0,Fortum Generation AB [100%],,62.5011,16.0194,gem_hydro
+269115,Ljusne Strömmar hydroelectric plant,Hydro,36.0,"MW, basis not stated",operating,1949.0,Fortum Oyj; Holmen AB [7%],,61.2121,17.0814,gem_hydro
+269118,Mockfjärd hydroelectric plant,Hydro,43.0,"MW, basis not stated",operating,1962.0,Fortum Oyj [88%],,60.4837,14.8987,gem_hydro
+269120,Mörsil hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,1949.0,Fortum Oyj,,63.2969,13.6874,gem_hydro
+269124,Norrange hydroelectric plant,Hydro,50.0,"MW, basis not stated",operating,1964.0,Fortum Generation AB [100%],,61.4774,16.3887,gem_hydro
+269125,Olden hydroelectric plant,Hydro,112.0,"MW, basis not stated",operating,1974.0,Statkraft [100%],,63.7387,13.5473,gem_hydro
+269131,Ramsele hydroelectric plant,Hydro,157.0,"MW, basis not stated",operating,1958.0,Uniper SE [100%],,63.5817,16.3303,gem_hydro
+269132,Randi hydroelectric plant,Hydro,85.0,"MW, basis not stated",operating,1976.0,Vattenfall AB [100%],,66.7092,19.5343,gem_hydro
+269133,Rätan hydroelectric plant,Hydro,60.0,"MW, basis not stated",operating,1968.0,Uniper SE [100%],,62.4891,14.6257,gem_hydro
+269135,Röjdåfors hydroelectric plant,Hydro,32.0,"MW, basis not stated",operating,1963.0,Fortum Oyj [100%],,60.294,12.7097,gem_hydro
+269137,Sádva hydroelectric plant,Hydro,31.0,"MW, basis not stated",operating,1985.0,Skellefteå Kraft AB [100%],Skellefteå Kraft,66.4253,16.8438,gem_hydro
+269138,Sällsjö hydroelectric plant,Hydro,160.0,"MW, basis not stated",operating,1962.0,Skellefteå Kraft AB [100%],,63.2224,13.6601,gem_hydro
+269141,Sikfors hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,1990.0,Skellefteå Kraft AB [100%],Skellefteå Kraft,65.533,21.2124,gem_hydro
+269144,Sollefteå hydroelectric plant,Hydro,62.0,"MW, basis not stated",operating,1966.0,Sollefteaforsens [100%],,63.1713,17.2658,gem_hydro
+269150,Stensjöfallet hydroelectric plant,Hydro,95.0,"MW, basis not stated",operating,1968.0,Uniper SE [50%]; Fortum Oyj [50%],,63.9745,13.8816,gem_hydro
+269156,Tåsan hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,1953.0,Fortum Oyj [40%],Tåsans Kraft,60.767,12.8441,gem_hydro
+270248,Granboforsen hydroelectric plant,Hydro,24.0,"MW, basis not stated",operating,1980.0,Jämtkraft AB [100%],Jämtkraft,63.3064,14.704,gem_hydro
+270585,Åbyverket power station,"Other (biomass, waste, geothermal, ...)",170.0,"MW, basis not stated",operating,1974.0,E.ON Sverige AB [100%],E.ON Sverige,59.2649,15.1772,gem_bioenergy
+270752,Aroskraft power station,"Other (biomass, waste, geothermal, ...)",356.0,"MW, basis not stated",operating,1974.0,Mälarenergi AB [100%],,59.58849,16.513861,gem_bioenergy
+270918,Bomhus Energi power station,"Other (biomass, waste, geothermal, ...)",90.0,"MW, basis not stated",operating,2013.0,Bomhus Energi AB [100%],BillerudKorsnäs,60.6815,17.2697,gem_bioenergy
+270938,Bristaverket power station,"Other (biomass, waste, geothermal, ...)",66.0,"MW, basis not stated",operating,1997.0,Stockholm Exergi AB [100%],,59.6095,17.8629,gem_bioenergy
+271194,Dåva power station,"Other (biomass, waste, geothermal, ...)",70.0,"MW, basis not stated",operating,2000.0,Umeå Energi AB [100%],,63.8734,20.4048,gem_bioenergy
+271275,Elenora power station,"Other (biomass, waste, geothermal, ...)",28.0,"MW, basis not stated",operating,1972.0,Sweden Timber AB [100%],Hylte Paper,56.999375,13.233665,gem_bioenergy
+271299,Enkoping power station,"Other (biomass, waste, geothermal, ...)",23.0,"MW, basis not stated",operating,1995.0,ENA Energi AB [100%],ENA Energi,59.628311,17.077636,gem_bioenergy
+271310,Eskilstuna power station,"Other (biomass, waste, geothermal, ...)",38.0,"MW, basis not stated",operating,1998.0,Eskilstuna Energi och Miljö AB [100%],,59.3807,16.4892,gem_bioenergy
+271442,Gärstad power station,"Other (biomass, waste, geothermal, ...)",69.0,"MW, basis not stated",operating,1994.0,Tekniska verken i Linköping AB [100%],,58.43464,15.65686,gem_bioenergy
+271491,Gruvons Bruk power station,"Other (biomass, waste, geothermal, ...)",62.0,"MW, basis not stated",operating,1979.0,Billerud AB [100%],,59.3399,13.1169,gem_bioenergy
+271667,Händelö power station,"Other (biomass, waste, geothermal, ...)",129.0,"MW, basis not stated",operating,1983.0,E.ON Sverige AB [100%],,58.6206,16.2319,gem_bioenergy
+271758,Hedensbyn power station,"Other (biomass, waste, geothermal, ...)",36.0,"MW, basis not stated",operating,1996.0,Skellefteå Kraft AB [100%],Skellefteå Kraft,64.7453,21.0425,gem_bioenergy
+271759,Hedenverket power station,"Other (biomass, waste, geothermal, ...)",55.0,"MW, basis not stated",operating,1991.0,Karlstads Energi AB [100%],Karlstads Energi,59.3861416,13.5707083,gem_bioenergy
+271942,Högdalenverket power station,"Other (biomass, waste, geothermal, ...)",71.0,"MW, basis not stated",operating,1979.0,Stockholm Exergi AB [100%],Stockholm Exergi,59.2581,18.0603,gem_bioenergy
+271948,Hörneborgsverket power station,"Other (biomass, waste, geothermal, ...)",40.0,"MW, basis not stated",operating,2009.0,Övik Energi AB [100%],,63.2754,18.7157,gem_bioenergy
+272056,Igelsta CHP power station,"Other (biomass, waste, geothermal, ...)",85.0,"MW, basis not stated",operating,1982.0,Söderenergi AB [100%],,59.176,17.6646,gem_bioenergy
+272057,Iggesund Mill power station,"Other (biomass, waste, geothermal, ...)",75.0,"MW, basis not stated",operating,2012.0,Holmen Iggesund Paperboard AB [100%],,61.6407,17.0867,gem_bioenergy
+272340,Johannes power station,"Other (biomass, waste, geothermal, ...)",23.9,"MW, basis not stated",operating,1999.0,Gävle Energi AB [100%],Gävle Energi,60.633006,17.137191,gem_bioenergy
+272379,Karlsborg Mill power station,"Other (biomass, waste, geothermal, ...)",52.0,"MW, basis not stated",operating,2006.0,Billerud AB [100%],,65.7942,23.2804,gem_bioenergy
+272440,Korstaverket power station,"Other (biomass, waste, geothermal, ...)",77.0,"MW, basis not stated",operating,1981.0,Sundsvall Energi AB [100%],,62.4038919,17.3916071,gem_bioenergy
+272457,KV Linkoping power station,"Other (biomass, waste, geothermal, ...)",67.3,"MW, basis not stated",operating,1964.0,Tekniska verken i Linköping AB [100%],Tekniska verken i Linköping,58.4188,15.6239,gem_bioenergy
+272501,Lejonpannan power station,"Other (biomass, waste, geothermal, ...)",21.5,"MW, basis not stated",operating,2015.0,Tekniska verken i Linköping AB [100%],Tekniska verken i Linköping,58.43443,15.658527,gem_bioenergy
+272650,Metsä Husum power station,"Other (biomass, waste, geothermal, ...)",130.0,"MW, basis not stated",operating,2022.0,Metsä Board Oyj [100%],,63.328,19.1613,gem_bioenergy
+272688,Moskogen Cogeneration power station,"Other (biomass, waste, geothermal, ...)",31.0,"MW, basis not stated",operating,2009.0,Kalmar Energi Holding AB [100%],,56.691034,16.181971,gem_bioenergy
+272823,Örtofta power station,"Other (biomass, waste, geothermal, ...)",38.0,"MW, basis not stated",operating,2014.0,Kraftringen Energi AB [100%],Kraftringen Energi,55.7894,13.2557,gem_bioenergy
+272826,Östersund power station,"Other (biomass, waste, geothermal, ...)",115.0,"MW, basis not stated",operating,2002.0,Jämtkraft AB [100%],,63.207,14.6506,gem_bioenergy
+272828,Östrand Pulp Mill power station,"Other (biomass, waste, geothermal, ...)",75.0,"MW, basis not stated",operating,2006.0,Svenska Cellulosa SCA AB [100%],,62.4753,17.3269,gem_bioenergy
+273009,Riskullaverket power station,"Other (biomass, waste, geothermal, ...)",27.2,"MW, basis not stated",operating,2009.0,Mölndal Energi AB [100%],Mölndal Energi,57.640394,11.997714,gem_bioenergy
+273034,Rya Borås power station,"Other (biomass, waste, geothermal, ...)",37.0,"MW, basis not stated",operating,1965.0,Borås Energi och Miljö AB [100%],,57.7289953,12.9291492,gem_bioenergy
+273035,Rya Göteborg power station,"Other (biomass, waste, geothermal, ...)",39.0,"MW, basis not stated",operating,2025.0,Goteborg Energi AB [100%],,57.6924,11.8905,gem_bioenergy
+273073,Sandviksverket power station,"Other (biomass, waste, geothermal, ...)",69.0,"MW, basis not stated",operating,1996.0,Växjö Energi AB [100%],,56.8678,14.8356,gem_bioenergy
+273151,Sävenäs Waste-to-Energy power station,"Other (biomass, waste, geothermal, ...)",42.0,"MW, basis not stated",operating,1974.0,Renova Inc [100%],,57.7322,12.0529,gem_bioenergy
+273440,Skårblacka Bruk power station,"Other (biomass, waste, geothermal, ...)",50.0,"MW, basis not stated",operating,2013.0,City of Gävle [0%]; Billerud AB [100%],Billerud Skärblacka,58.5796,15.9051,gem_bioenergy
+273444,Skoghalls Mill power station,"Other (biomass, waste, geothermal, ...)",86.0,"MW, basis not stated",operating,1977.0,Stora Enso Oyj [100%],,59.3215,13.447,gem_bioenergy
+273446,Skutskär Mill power station,"Other (biomass, waste, geothermal, ...)",46.0,"MW, basis not stated",operating,1977.0,Stora Enso Oyj [100%],,60.6446,17.387,gem_bioenergy
+273454,Sobacken Cogeneration power station,"Other (biomass, waste, geothermal, ...)",45.0,"MW, basis not stated",operating,2019.0,Borås Energi och Miljö AB [100%],,57.6533,12.9168,gem_bioenergy
+273458,Södra Cell Mönsterås Pulp Mill power station,"Other (biomass, waste, geothermal, ...)",148.0,"MW, basis not stated",operating,1979.0,Södra Skogsägarna Ek For [100%],Södra Skogsägarna,57.0916,16.5461,gem_bioenergy
+273459,Södra Cell Mörrum Pulp Mill power station,"Other (biomass, waste, geothermal, ...)",57.1,"MW, basis not stated",operating,1962.0,Södra Skogsägarna Ek For [100%],,56.1604,14.7632,gem_bioenergy
+273517,Sysav South Scania Waste power station,"Other (biomass, waste, geothermal, ...)",41.6,"MW, basis not stated",operating,2003.0,Sydskånes Avfallsaktiebolag AB [100%],Sysav Industri,55.631993,13.044237,gem_bioenergy
+273608,Torsvik power station,"Other (biomass, waste, geothermal, ...)",49.0,"MW, basis not stated",operating,2006.0,Jönköping Energi AB [100%],,57.6961,14.1535,gem_bioenergy
+273704,Vallvik power station,"Other (biomass, waste, geothermal, ...)",30.8,"MW, basis not stated",operating,1974.0,Rottneros AB [100%],,61.18771,17.1762,gem_bioenergy
+273710,Värö Pulp Mill power station,"Other (biomass, waste, geothermal, ...)",126.0,"MW, basis not stated",operating,2006.0,Södra Skogsägarna Ek For [100%],Södra Skogsägarna,57.2245,12.177,gem_bioenergy
+273714,Västhamnsverket power station,"Other (biomass, waste, geothermal, ...)",70.0,"MW, basis not stated",operating,1982.0,Öresundskraft AB [100%],,56.037,12.6936,gem_bioenergy
+279812,Aroskraft power station,Oil,250.0,"MW, basis not stated",operating,1970.0,Mälarenergi AB [100%],,59.58849,16.513861,gem_gogpt
+279813,Barsebäck power station,Oil,80.0,"MW, basis not stated",operating,1973.0,Uniper SE [100%],,55.7486,12.9334,gem_gogpt
+279814,Forsmark power station,Oil,86.0,"MW, basis not stated",operating,,Vattenfall AB [100%],,60.4029,18.1627,gem_gogpt
+279815,Göteborg power station,Oil,36.0,"MW, basis not stated",operating,1954.0,Goteborg Energi AB [100%],,57.70291,11.95464,gem_gogpt
+279816,Halmstad power station,Oil,200.0,"MW, basis not stated",operating,1993.0,Uniper SE [100%],,56.6926,12.9075,gem_gogpt
+279817,Karlshamn power station,Oil,704.0,"MW, basis not stated",operating,1971.0,Uniper SE [100%],,56.1525,14.8349,gem_gogpt
+279818,Kimstad power station,Oil,134.0,"MW, basis not stated",operating,,Svenska Kraftnät AB [100%],,58.53811,15.96513,gem_gogpt
+279819,Lahall power station,Oil,240.0,"MW, basis not stated",operating,,Svenska Kraftnät AB [100%],,57.2332,12.1737,gem_gogpt
+279820,Lulea power station,Gas,100.0,"MW, basis not stated",operating,,LuleKraft AB [100%],,65.5716,22.082,gem_gogpt
+279821,Oskarshamn power station,Oil,86.0,"MW, basis not stated",operating,,OKG AB [100%],,57.4143,16.674,gem_gogpt
+279823,Slite power station,Oil,126.0,"MW, basis not stated",operating,1983.0,Vattenfall AB [100%],,57.7087,18.8034,gem_gogpt
+279824,Stallbacka power station,Oil,201.0,"MW, basis not stated",operating,,Svenska Kraftnät AB [100%],,58.3061,12.3198,gem_gogpt
+279825,Öresundsverket power station,Oil,126.0,"MW, basis not stated",operating,1971.0,Uniper SE [100%],,55.6254,13.0409,gem_gogpt

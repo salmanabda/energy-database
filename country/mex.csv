@@ -1,0 +1,538 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11916,Aura Solar,Solar PV,27.6,MWac,operating,2014.0,Gauss Energia,Gauss Energia,24.04546,-110.33472,"gem_gspt, gppd, osm"
+11918,Autoabastecimiento Renovable,Solar PV,3.8,"MW, basis not stated",,,,,21.9083,-102.2709,gppd
+11919,Bizani,Solar PV,100.0,"MW, basis not stated",,,,,28.546,-111.44,gppd
+11920,Camargo solar farm,Solar PV,66.0,"MW, basis not stated",operating,2017.0,Gransolar Group (GRS) [100%]; Balam Fund [100%],Astilo 1 Solar; Balam Fund,27.651735,-105.075516,"gem_gspt, gppd, osm"
+11922,Delicias (Chihuahua) Solar PV Plant,Solar PV,35.0,MWdc,operating,2015.0,,SDC Energreen Aljaval,28.175452,-105.414041,"gem_gspt, gppd, osm"
+11923,Don Jose Solar Plant,Solar PV,272.0,"MW, basis not stated",operating,2018.0,CKD Infraestructura Mexico [39%]; Caisse de dépôt et placement du Québec [40%]; Enel Green Power SA [20%],Enel Green Power,21.332346,-100.594092,"gem_gspt, gppd, osm"
+11924,Hermosillo PV Solar Park,Solar PV,100.0,MWac,operating,2018.0,Iberdrola SA [100%],Iberdrola México,28.9622,-111.503,"gem_gspt, gppd"
+11925,Jalisco solar farm,Solar PV,6.2,MWac,operating,,,,20.312,-103.5918,"gem_gspt, gppd"
+11926,Jalisco Solar Garden,Solar PV,12.4,MWac,operating,2017.0,Fortius Solar [100%],,20.312,-103.592,"gem_gspt, gppd"
+11927,Laguna Solar Park,Solar PV,101.1,MWac,operating,2019.0,174 Power Global [100%],174 Power Global,25.424752,-103.289259,"gem_gspt, gppd, osm"
+11928,Solar Park Viborillas,Solar PV,130.0,"MW, basis not stated",operating,2018.0,Riverstone Holdings LLC [100%],White River Renewables,20.145,-103.495,"gem_gspt, gppd"
+11929,Los Santos,Solar PV,13.6,"MW, basis not stated",,,,,26.66,-99.95,gppd
+11930,Munisol Solar Park,Solar PV,20.0,MWac,operating,2018.0,,Grupo Sonora 80M,28.963423,-111.243112,"gem_gspt, gppd, osm"
+11931,Noacan solar farm,Solar PV,22.0,MWac,operating,2018.0,,,25.39023,-103.317883,"gem_gspt, gppd, osm"
+11932,Potencia 1,Solar PV,63.0,"MW, basis not stated",,,,,22.03,-102.41,gppd
+11933,Santiago Arriaga PV Solar Park,Solar PV,200.0,MWac,operating,2018.0,Iberdrola SA [100%],Iberdrola México,21.885173,-101.229418,"gem_gspt, gppd, osm"
+11934,Puerto Libertad Solar Park Project,Solar PV,400.0,MWdc,operating,2019.0,Acciona SA,,29.9773,-112.6601,"gem_gspt, gppd"
+11935,Santa Rosalía solar farm (Mexico),Solar PV,1.0,MWac,operating,,,CFE,27.407071,-112.527495,"gem_gspt, gppd, osm"
+11936,Solem Solar Power Plant,Solar PV,150.0,MWac,operating,2018.0,Cubico Sustainable Investments,Cubico Sustainable Investments,21.878619,-102.086326,"gem_gspt, gppd, osm"
+11940,Tai Durango solar farm,Solar PV,139.5,MWac,operating,2016.0,Eosol Energy [100%],Eosol Energy Mexico,24.155519,-104.455179,"gem_gspt, gppd, osm"
+11941,Villanueva Solar Park,Solar PV,700.0,MWdc,operating,2018.0,CKD Infraestructura Mexico [39%]; Caisse de dépôt et placement du Québec [40%]; Enel Green Power SA [20%],Enel Green Power,25.589076,-103.044718,"gem_gspt, gppd, osm"
+23303,Tastiota Photovoltaic solar farm,Solar PV,125.0,MWac,operating,2021.0,Korea Electric Power Corp; Sprott Korea,Korea Electric Power,28.346029,-111.344866,"gem_gspt, osm"
+23305,Orejana PV solar farm,Solar PV,162.0,MWac,operating,2019.0,Zuma Energía SA de CV [100%],Zuma,29.170928,-111.738274,"gem_gspt, osm"
+23307,Parque Solar Mi Ranchito Sur,Solar PV,25.0,"MW, basis not stated",,,,,28.998783,-111.164756,osm
+23308,Hermosillo PV Solar Park,Solar PV,100.0,"MW, basis not stated",,,,Iberdrola,29.063119,-110.768913,osm
+23309,Planta Solar Yoreme,Solar PV,1.0,"MW, basis not stated",,,,,27.237307,-109.656261,osm
+23310,Navojoa solar farm,Solar PV,223.9,MWac,operating,2020.0,Kenergreen SAPI [100%],X-Elio,27.035237,-109.339629,"gem_gspt, osm"
+23311,Bluemex Power Solar Project,Solar PV,120.0,MWdc,operating,2019.0,EDF Renewables [100%],EDF Renewables,27.997932,-110.699162,"gem_gspt, osm"
+23312,AT Solar Park,Solar PV,180.0,MWac,operating,2020.0,Acciona SA; Biofields,At Solar-V,29.971889,-112.656134,"gem_gspt, osm"
+23313,Tuto solar farm,Solar PV,137.5,MWac,operating,2023.0,Tuto Power SAPI [100%],,29.970859,-112.642283,"gem_gspt, osm"
+23322,Calera solar farm,Solar PV,80.0,MWac,operating,,Energía Aljaval [100%],,22.922511,-102.665711,"gem_gspt, osm"
+23323,Trompezón solar farm,Solar PV,126.0,MWac,operating,,Tokyo Gas Co Ltd; ENGIE SA,Helios Generacion,21.72141,-102.174044,"gem_gspt, osm"
+23324,Aguascalientes Potencia PV Solar Park,Solar PV,68.0,MWac,operating,2018.0,BlackRock Infrastructure Investment Group [100%],BlackRock Infrastructure Investment Group,21.744183,-102.20076,"gem_gspt, osm"
+23325,Aguascalientes Sur Photovoltaic Solar Power Plant,Solar PV,29.7,MWac,operating,2019.0,OPDE Group [100%],,21.767211,-102.208544,"gem_gspt, osm"
+23326,Las Viborillas solar farm,Solar PV,137.0,MWdc,operating,2019.0,White River Renewables [100%],Solar Park Viborillas S de RL,21.830992,-101.720519,"gem_gspt, osm"
+23328,Cañada Honda solar farm (Mexico),Solar PV,21.5,"MW, basis not stated",construction,,Next Energy del Centro S de RL de CV [100%],,22.015232,-102.200264,"gem_gspt, osm"
+23329,Horus Photovoltaic solar farm,Solar PV,119.0,MWdc,operating,2023.0,Recurrent Energy LLC [49%]; Korea Electric Power Corp [15%]; Sprott Korea [36%],Korea Electric Power,22.096859,-102.322305,"gem_gspt, osm"
+23331,Potosi solar farm,Solar PV,342.0,MWdc,operating,2019.0,Fotowatio Renewable Ventures (FRV) BV [100%],Fotowatio Renewable Ventures (FRV),23.062348,-102.071434,"gem_gspt, osm"
+23332,Salsipuedes PV solar farm,Solar PV,30.0,MWac,operating,2020.0,Balam Fund; Gransolar Group (GRS),Gransolar Group (GRS),22.619602,-100.860009,"gem_gspt, osm"
+23343,Guajiro Solar Plant,Solar PV,129.5,MWac,operating,2019.0,Atlas Renewable Energy [100%],Atlas Renewable Energy,20.178616,-99.724545,"gem_gspt, osm"
+23344,Tampico Proteus Solar Plant,Solar PV,60.0,"MW, basis not stated",operating,,Artha Capital; Prana Gas,Prana Power,21.138182,-100.466155,"gem_gspt, osm"
+23348,Planta Fotovoltaica Sol de Zacatecas,Solar PV,70.0,"MW, basis not stated",,,,,23.207409,-102.377924,osm
+23349,Parque Fotovoltaico Tuli y Helios,Solar PV,300.0,"MW, basis not stated",,,,,23.908232,-101.769432,osm
+23351,Andalucía Solar Plant,Solar PV,82.9,MWac,operating,2019.0,OPDE Group [100%],,25.558301,-103.171092,"gem_gspt, osm"
+23352,Energía Limpia De La Laguna solar farm,Solar PV,35.0,MWdc,operating,2019.0,,Balam Fund,25.965253,-103.380961,"gem_gspt, osm"
+23353,Avant Energías Renovables solar farm,Solar PV,36.0,MWdc,operating,2017.0,Balam Fund [100%],Balam Fund,27.644868,-105.148007,"gem_gspt, osm"
+23355,Torreoncitos PV solar farm,Solar PV,30.0,MWac,operating,2014.0,Zuma Energía SA de CV [80%]; AINDA Energía & Infraestructura SAPI de CV [20%],,27.322093,-104.83777,"gem_gspt, osm"
+23357,Rancho El Trece PV solar farm,Solar PV,30.0,MWac,operating,2014.0,Zuma Energía SA de CV [80%]; AINDA Energía & Infraestructura SAPI de CV [20%],,28.63314,-104.45521,"gem_gspt, osm"
+23360,Pollux Solar Plant,Solar PV,29.9,MWac,operating,2021.0,Reden Solar SAS [100%],Pollux Energy Project,24.997338,-100.46615,"gem_gspt, osm"
+23424,La Pimienta solar farm,Solar PV,300.0,MWac,operating,2022.0,Actis LLP [100%],,18.046489,-91.717494,"gem_gspt, osm"
+23430,La Toba solar farm,Solar PV,35.0,MWac,operating,2023.0,Invenergy LLC,,25.198768,-111.751495,"gem_gspt, osm"
+23431,El Mayo Photovoltaic solar farm,Solar PV,126.0,MWdc,operating,2021.0,Korea Electric Power Corp; Sprott Korea,Korea Electric Power,26.887727,-109.358444,"gem_gspt, osm"
+23432,Solar Akin solar farm,Solar PV,100.0,"MW, basis not stated",operating,,ENGIE SA,,29.923342,-112.637913,"gem_gspt, osm"
+23433,Potrero solar farm,Solar PV,296.0,MWac,operating,2020.0,Zuma Energía SA de CV [100%],,21.23556,-102.041792,"gem_gspt, osm"
+23434,Los Cuervos solar farm,Solar PV,200.0,MWac,operating,2023.0,Parque Solar Los Cuervos S de RL de CV [100%],,21.761335,-102.183497,"gem_gspt, osm"
+23435,Pachamama PV Solar Power Plant,Solar PV,375.0,MWac,operating,2020.0,Groupe Direct Energie [100%],Neoen,21.831386,-102.101534,"gem_gspt, osm"
+23437,Tepezalá Solar Project,Solar PV,100.0,MWac,operating,2019.0,Sempra Energy [100%],Infraestructura Energética Nova,22.211568,-102.220026,"gem_gspt, osm"
+23438,Xoxocotla solar farm,Solar PV,70.0,MWac,operating,2019.0,X-Elio [100%],X-Elio,18.746423,-99.05706,"gem_gspt, osm"
+23439,Iusasol solar farm,Solar PV,18.3,MWac,operating,,,,19.626226,-99.786098,"gem_gspt, osm"
+23440,Nueva Xcala PV Solar Park,Solar PV,200.0,MWac,operating,2021.0,ENGIE SA [100%],ENGIE,19.616897,-98.573319,"gem_gspt, osm"
+23441,Parque solar Magdalena II,Solar PV,220.0,"MW, basis not stated",,2019.0,,,19.554457,-98.337451,osm
+23442,Cuyoaco solar farm,Solar PV,220.8,MWac,operating,2020.0,Iberdrola México SA de CV [100%],Iberdrola México,19.58329,-97.574729,"gem_gspt, osm"
+23443,San Miguel De Allende Solar Photovoltaic Plant,Solar PV,35.0,MWdc,operating,2021.0,Grenergy [100%],Grenergy Renovables,20.893505,-100.575278,"gem_gspt, osm"
+23444,Guanajuato Mexsolar solar farm,Solar PV,60.0,MWac,operating,2018.0,X-Elio [100%],X-Elio,21.058035,-100.547668,"gem_gspt, osm"
+23446,Versailles Cuatas solar farm,Solar PV,67.5,MWac,operating,2020.0,Eosol Energy [100%],Eosol Energy Mexico,24.009165,-104.582169,"gem_gspt, osm"
+23447,Las Animas Solar Power Plant,Solar PV,58.0,"MW, basis not stated",operating,2020.0,Eosol Energy [100%],Eosol Energy Mexico,24.189287,-104.507689,"gem_gspt, osm"
+23449,Complejo solar La Trinidad,Solar PV,108.0,"MW, basis not stated",,,,,24.228282,-104.472129,osm
+23452,La Lucha Solar Project,Solar PV,130.0,MWac,operating,2023.0,Saavi Energia [100%],Cometa Energía,26.55653,-104.128896,"gem_gspt, osm"
+23802,Nachi Cocom solar farm,Solar PV,7.7,"MW, basis not stated",operating,2024.0,,Comisión Federal de Electricidad,20.98257,-89.592865,"gem_gspt, osm"
+23803,Energía Solar San Ignacio,Solar PV,20.0,"MW, basis not stated",,,,,21.221738,-89.646308,osm
+23804,Lázaro Cárdenas solar farm,Solar PV,38.0,MWac,operating,2019.0,,Alter Enersun,19.91253,-88.83302,"gem_gspt, osm"
+38061,Rumorosa Solar Project,Solar PV,41.0,MWac,operating,2019.0,Sempra Energy [100%],Infraestructura Energética Nova,32.57388,-115.907651,"gem_gspt, osm"
+38799,Don Diego solar farm,Solar PV,125.0,MWac,operating,2020.0,Infraestructura Energética Nova SAPI de CV [100%],Infraestructura Energética Nova,30.156532,-111.088166,"gem_gspt, osm"
+38858,Santa María PV solar farm,Solar PV,166.0,MWac,operating,,Zuma Energía SA de CV [100%],Zuma,30.195328,-107.628521,"gem_gspt, osm"
+39286,Villa Ahumada solar farm,Solar PV,150.0,MWac,operating,2020.0,ENGIE SA [100%],BNB Renewable Energy,30.165781,-106.461984,"gem_gspt, osm"
+39287,Ahumada solar farm,Solar PV,150.0,MWac,operating,2019.0,Zuma Energía SA de CV [80%]; AINDA Energía & Infraestructura SAPI de CV [20%],,30.190551,-106.482057,"gem_gspt, osm"
+39288,Los Santos solar farm (Mexico),Solar PV,20.0,MWac,operating,,,,30.187441,-106.447687,"gem_gspt, osm"
+39290,Border Solar Norte solar farm,Solar PV,150.0,MWac,operating,,,Central Fotovoltaica Border Solar Norte SA de CV (CFBSN),31.53613,-106.532832,"gem_gspt, osm"
+40912,Puerto Peñasco Solar Project,Solar PV,420.0,MWac,operating,2023.0,Comisión Federal de Electricidad EPE [100%],Comisión Federal de Electricidad,31.316045,-113.269637,"gem_gspt, osm"
+40913,Pima Solar Project,Solar PV,110.0,MWac,operating,2018.0,,Infraestructura Energética Nova,30.790299,-112.738668,"gem_gspt, osm"
+41007,Parque Solar Conejos Medanos,Solar PV,80.0,"MW, basis not stated",,,,,31.541234,-106.502113,osm
+140162,Adolfo López Mateos power station,Oil,2100.0,"MW, basis not stated",operating,1991.0,Comisión Federal de Electricidad EPE [100%],,21.018675,-97.33419,"gem_gogpt, gppd"
+140163,Aguamilpa Solidaridad hydroelectric plant,Hydro,960.0,"MW, basis not stated",operating,1994.0,Comisión Federal de Electricidad EPE [100%],Comisión Federal de Electricidad,21.8395,-104.804,"gem_hydro, gppd"
+140164,Alameda,Hydro,7.0,"MW, basis not stated",,,,,18.8452,-99.4619,gppd
+140165,Alfredo Elías Ayub hydroelectric plant,Hydro,750.0,"MW, basis not stated",operating,2012.0,Comisión Federal de Electricidad EPE [100%],Comisión Federal de Electricidad,21.1978,-104.105,"gem_hydro, gppd"
+140166,Altamira,Oil,500.0,"MW, basis not stated",,,CFE,,22.4351,-98.0081,gppd
+140167,Altamira II power station,Gas,495.0,"MW, basis not stated",operating,2002.0,Valia Energía [100%],Electricidad Águila de Altamira,22.497769,-97.901667,"gem_gogpt, gppd"
+140168,Altamira III and IV power station,Gas,1096.0,"MW, basis not stated",operating,2003.0,Mexico Infrastructure Partners SAPI de CV [100%],,22.494205,-97.901711,"gem_gogpt, gppd"
+140169,Altamira V power station,Gas,1155.0,"MW, basis not stated",operating,2006.0,Mexico Infrastructure Partners SAPI de CV [100%],,22.499742,-97.905487,"gem_gogpt, gppd"
+140170,Altos Hornos de México,Gas,180.3,"MW, basis not stated",,,Altos Hornos De México  S. A. De C. V.,,28.4658,-100.7001,gppd
+140171,Aszuremex,"Other (biomass, waste, geothermal, ...)",2.5,"MW, basis not stated",,,,,17.4559,-91.42,gppd
+140172,Atlatec,"Other (biomass, waste, geothermal, ...)",1.1,"MW, basis not stated",,,,,20.5959,-100.4716,gppd
+140173,Atlatec  Planta El Ahogado,"Other (biomass, waste, geothermal, ...)",2.9,"MW, basis not stated",,,,,20.5055,-103.2596,gppd
+140174,Azucarera Independencia,"Other (biomass, waste, geothermal, ...)",9.6,"MW, basis not stated",,,,,20.0592,-97.0476,gppd
+140175,Azucarera La Concepción,"Other (biomass, waste, geothermal, ...)",4.2,"MW, basis not stated",,,,,19.6062,-96.8993,gppd
+140176,La Fé Sugar power station,"Other (biomass, waste, geothermal, ...)",13.0,"MW, basis not stated",operating,1991.0,,,16.2769494,-92.4533893,"gem_bioenergy, gppd"
+140177,Azucarera Los Mochis,"Other (biomass, waste, geothermal, ...)",14.0,"MW, basis not stated",,,,,25.7854,-109.0018,gppd
+140178,Azucarera del Rio Guayalejo,"Other (biomass, waste, geothermal, ...)",7.5,"MW, basis not stated",,,,,22.939,-99.017,gppd
+140179,Bacurato hydroelectric plant,Hydro,92.0,"MW, basis not stated",operating,1987.0,Comisión Federal de Electricidad EPE [100%],,25.8543,-107.902,"gem_hydro, gppd"
+140180,Baja California Sur I,Oil,162.7,"MW, basis not stated",,,CFE,,32.6024,-115.6276,gppd
+140181,El Sauz power station,Gas,591.0,"MW, basis not stated",operating,2003.0,Comisión Federal de Electricidad EPE [100%],,20.457349,-100.120504,"gem_gogpt, gppd"
+140182,Belisario Domínguez hydroelectric plant,Hydro,900.0,"MW, basis not stated",operating,1976.0,Comisión Federal de Electricidad EPE [100%],Comisión Federal de Electricidad,16.4017,-92.7784,"gem_hydro, gppd"
+140183,Benito Juárez (Samalayuca),Oil,316.0,"MW, basis not stated",,,CFE,,31.3314,-106.486,gppd
+140185,Atenquique Paper power station,"Other (biomass, waste, geothermal, ...)",15.5,"MW, basis not stated",operating,2011.0,Bio Pappel SA de CV [100%],,19.52706,-103.43678,"gem_bioenergy, gppd"
+140186,Nuevo León power station,"Other (biomass, waste, geothermal, ...)",12.7,"MW, basis not stated",operating,,,,25.852098,-100.2952052,"gem_bioenergy, gppd"
+140187,Bombana,Hydro,5.2,"MW, basis not stated",,,,,16.9575,-93.0258,gppd
+140188,Boquilla,Hydro,25.0,"MW, basis not stated",,,,,27.5445,-105.4141,gppd
+140189,Botello,Hydro,18.0,"MW, basis not stated",,,,,19.9266,-101.6704,gppd
+140190,BSM Energía power station,"Other (biomass, waste, geothermal, ...)",12.8,"MW, basis not stated",operating,2005.0,Beta San Miguel SA de CV [100%],,18.6048117,-96.6851919,"gem_bioenergy, gppd"
+140191,Camilo Arriaga (El Salto),Hydro,18.0,"MW, basis not stated",,,,,22.5881,-99.381,gppd
+140193,Carbón II power station,Coal,1400.0,"MW, basis not stated",operating,1993.0,Comisión Federal de Electricidad EPE [100%],,28.468066,-100.697606,"gem_coal, gppd"
+140194,Carlos Ramírez Ulloa hydroelectric plant,Hydro,600.0,"MW, basis not stated",operating,1986.0,Comisión Federal de Electricidad EPE [100%],Comisión Federal de Electricidad,17.9505,-99.9942,"gem_hydro, gppd"
+140195,Carlos Rodríguez Rivero power station,Oil,484.0,"MW, basis not stated",operating,1978.0,Comisión Federal de Electricidad EPE [100%],CFE Generación III,27.936625,-110.865912,"gem_gogpt, gppd"
+140196,Motzorongo power station,"Other (biomass, waste, geothermal, ...)",20.0,"MW, basis not stated",operating,,,,18.6421297,-96.72805,"gem_bioenergy, gppd"
+140197,Cerro Prieto 4 geothermal power plant,"Other (biomass, waste, geothermal, ...)",100.0,"MW, basis not stated",operating,2000.0,Comision Federal De Electricidad,Comision Federal De Electricidad,32.3916,-115.225,"gem_geothermal, gppd"
+140198,Cerro Prieto 1 geothermal power plant,"Other (biomass, waste, geothermal, ...)",30.0,"MW, basis not stated",operating,1982.0,Comision Federal De Electricidad [100%],Comision Federal De Electricidad,32.3985,-115.238,"gem_geothermal, gppd"
+140199,Cervecería Cuauhtémoc-Moctezuma,Hydro,10.0,"MW, basis not stated",,,,,18.8715,-97.1256,gppd
+140200,Chihuahua II (El Encino) power station,Gas,619.0,"MW, basis not stated",operating,2003.0,Comisión Federal de Electricidad EPE [100%],,28.445546,-105.920237,"gem_gogpt, gppd"
+140201,Chilapan,Hydro,26.0,"MW, basis not stated",,,,,18.4195,-95.1538,gppd
+140202,Colimilla hydroelectric plant,Hydro,51.0,"MW, basis not stated",operating,1950.0,Comision Federal De Electricidad,,20.7847,-103.3247,"gem_hydro, gppd"
+140203,Colina,Hydro,3.0,"MW, basis not stated",,,,,27.5763,-105.382,gppd
+140204,Colotlipa,Hydro,8.0,"MW, basis not stated",,,,,17.4101,-99.2437,gppd
+140205,Compañía Electrica Carolina,Hydro,2.5,"MW, basis not stated",,,,,20.2048,-100.8865,gppd
+140206,Compañía Industrial Azucarera,"Other (biomass, waste, geothermal, ...)",5.5,"MW, basis not stated",,,,,18.1612,-95.1866,gppd
+140207,Compañía Industrial Veracruzana,Hydro,4.0,"MW, basis not stated",,,,,18.803,-97.179,gppd
+140208,La Soledad hydroelectric plant,Hydro,36.0,"MW, basis not stated",operating,2011.0,Compañia de Energía Mexicana SA de CV,,19.958,-97.4453,"gem_hydro, gppd"
+140209,Compañía de Nitrógeno de Cantarell power station,Gas,362.6,"MW, basis not stated",operating,2000.0,Compañía De Nitrógeno De Cantarell SA de CV [100%],,18.611809,-92.263045,"gem_gogpt, gppd"
+140210,San Cristóbal Sugar power station,"Other (biomass, waste, geothermal, ...)",24.0,"MW, basis not stated",operating,1991.0,Zucarmex SA de CV [100%],,18.371648,-95.7410049,"gem_bioenergy, gppd"
+140211,Cupatitzio hydroelectric plant,Hydro,80.0,"MW, basis not stated",operating,1965.0,Comision Federal De Electricidad,,19.2693,-102.0795,"gem_hydro, gppd"
+140212,El Cóbano hydroelectric plant,Hydro,60.0,"MW, basis not stated",operating,1955.0,Comision Federal De Electricidad,,19.166,-102.0116,"gem_hydro, gppd"
+140213,Destilería del Golfo,"Other (biomass, waste, geothermal, ...)",8.0,"MW, basis not stated",,,,,18.9114,-96.7786,gppd
+140214,Dos Bocas power station,Gas,452.0,"MW, basis not stated",operating,1993.0,Comisión Federal de Electricidad EPE [100%],,19.085597,-96.146389,"gem_gogpt, gppd"
+140215,Ecosys III,"Other (biomass, waste, geothermal, ...)",1.7,"MW, basis not stated",,,,,21.0762,-101.7327,gppd
+140216,El Dorado,"Other (biomass, waste, geothermal, ...)",9.6,"MW, basis not stated",,,,,24.3196,-107.3684,gppd
+140217,El Fuerte hydroelectric plant,Hydro,59.0,"MW, basis not stated",operating,1955.0,Comision Federal De Electricidad,,26.5073,-108.5756,"gem_hydro, gppd"
+140219,Electroquímica,Hydro,1.4,"MW, basis not stated",,,,,22.1,-99.1524,gppd
+140220,Eléctrica del Valle de México,Wind,67.5,"MW, basis not stated",,,,,16.5372,-94.9916,gppd
+140221,Emilio Portes Gil power station,Gas,511.0,"MW, basis not stated",operating,1982.0,Comisión Federal de Electricidad EPE,Comisión Federal de Electricidad EPE,25.982075,-98.062723,"gem_gogpt, gppd"
+140223,Encanto,Hydro,10.0,"MW, basis not stated",,,,,19.9779,-97.1767,gppd
+140224,Energia de BC,Gas,337.1,"MW, basis not stated",,,Energia De Bc  S. De R.l. De C. V.,,32.6009,-115.6275,gppd
+140227,Energía Eléctrica de Juárez,"Other (biomass, waste, geothermal, ...)",6.4,"MW, basis not stated",,,,,31.5554,-106.486,gppd
+140228,Energía Verde de Aguascalientes,"Other (biomass, waste, geothermal, ...)",3.2,"MW, basis not stated",,,,,21.9661,-102.2129,gppd
+140229,Enertek cogeneration power station,Gas,144.0,"MW, basis not stated",operating,1998.0,Mexico Infrastructure Partners SAPI de CV [100%],,22.374164,-97.890935,"gem_gogpt, gppd"
+140230,Eoliatec del Istmo,Wind,164.0,"MW, basis not stated",,,Eoliatec Del Istmo  S. A. P. I. De C. V.,,16.4406,-94.9912,gppd
+140231,Eurus,Wind,250.5,"MW, basis not stated",,,Eurus  S. A. P. I. De C. V.,,16.4853,-94.9484,gppd
+140232,Santa Catarina wind farm,Wind,22.0,"MW, basis not stated",operating,2013.0,Next Energy; Grupo Comexhidro,,25.6839,-100.639,"gem_wind, gppd"
+140233,Eólica Zopiloapan (Bii Nee Stipa III),Wind,70.0,"MW, basis not stated",,,,,16.4448,-95.0588,gppd
+140234,Arriaga wind farm,Wind,29.0,"MW, basis not stated",operating,2012.0,Grupo Dragon [100%],Grupo Dragon,16.1826,-93.9373,"gem_wind, gppd"
+140235,Eólicos Mexicanos de Oaxaca I,Wind,90.0,"MW, basis not stated",,,,,16.546,-94.8285,gppd
+140236,Falcón hydroelectric plant,Hydro,32.0,"MW, basis not stated",operating,1955.0,Comisión Federal de Electricidad EPE,,26.5584,-99.1694,"gem_hydro, gppd"
+140237,Felipe Carrillo Puerto power station,Gas,295.0,"MW, basis not stated",operating,1992.0,Comisión Federal de Electricidad EPE [100%],,20.697075,-88.268069,"gem_gogpt, gppd"
+140238,Fernando Hiriart Balderrama hydroelectric plant,Hydro,292.0,"MW, basis not stated",operating,1996.0,Comisión Federal de Electricidad EPE [100%],Comisión Federal de Electricidad,20.8468,-99.4583,"gem_hydro, gppd"
+140240,Francisco Pérez Ríos (Tula),Oil,1605.6,"MW, basis not stated",,,CFE,,20.0545,-99.2764,gppd
+140241,Francisco Villa power station,Oil,300.0,"MW, basis not stated",operating,1981.0,Comisión Federal de Electricidad EPE [100%],,28.168202,-105.441828,"gem_gogpt, gppd"
+140242,Fuerza Eolica Del Istmo wind farm,Wind,80.0,"MW, basis not stated",operating,2012.0,Industrias Penoles [100%],Industrias Penoles,16.5872,-94.9975,"gem_wind, gppd"
+140243,Hermosillo Fuerza y Energía power station,Gas,250.0,"MW, basis not stated",operating,2001.0,Naturgy México SA de CV [100%],,29.093937,-111.096518,"gem_gogpt, gppd"
+140244,Gobierno del Estado,Hydro,4.1,"MW, basis not stated",,,,,19.0914,-102.0827,gppd
+140245,Gral. Agustín Olachea A. (Puerto San Carlos),Oil,104.1,"MW, basis not stated",,,CFE,,24.8147,-112.0916,gppd
+140246,Guadalupe Victoria power station,Oil,320.0,"MW, basis not stated",operating,1991.0,Comisión Federal de Electricidad EPE [100%],,25.51145,-103.606042,"gem_gogpt, gppd"
+140247,Gómez Palacio power station,Gas,239.8,"MW, basis not stated",operating,1976.0,Comisión Federal de Electricidad EPE [100%],,25.593417,-103.477213,"gem_gogpt, gppd"
+140248,Hermosillo power station,Gas,227.0,"MW, basis not stated",operating,2005.0,Comisión Federal de Electricidad EPE [100%],,29.034707,-110.834307,"gem_gogpt, gppd"
+140249,Hidroelectrica Cajon de Peña,Hydro,1.2,"MW, basis not stated",,,,,20.0171,-105.2216,gppd
+140250,Hidroelectricas Virita,Hydro,2.6,"MW, basis not stated",,,,,18.8327,-97.1004,gppd
+140251,Hidroelectricidad del Pacifico,Hydro,9.2,"MW, basis not stated",,,,,19.2541,-103.3701,gppd
+140252,Hidrorizaba,Hydro,1.6,"MW, basis not stated",,,,,18.8455,-97.0684,gppd
+140253,Hidrorizaba II,Hydro,4.4,"MW, basis not stated",,,,,18.8421,-97.071,gppd
+140254,Huinalá CC power station,Gas,837.0,"MW, basis not stated",operating,1981.0,Comisión Federal de Electricidad EPE,Comisión Federal de Electricidad EPE,25.719538,-100.10163,"gem_gogpt, gppd"
+140257,Huixtla Sugar power station,"Other (biomass, waste, geothermal, ...)",12.0,"MW, basis not stated",operating,2013.0,Huixtla Energía SA de CV [100%],,15.0945921,-92.4928059,"gem_bioenergy, gppd"
+140258,Humaya hydroelectric plant,Hydro,90.0,"MW, basis not stated",operating,1976.0,Comisión Federal de Electricidad EPE [100%],,25.1009,-107.389,"gem_hydro, gppd"
+140259,Iberdrola Energía Monterrey,Gas,659.2,"MW, basis not stated",,,Iberdrola Energía Monterrey  S. A. De C. V.,,25.7403,-100.068,gppd
+140260,El Infiernillo hydroelectric plant,Hydro,1200.0,"MW, basis not stated",operating,1965.0,Comisión Federal de Electricidad EPE [100%],Comisión Federal de Electricidad,18.2711,-101.894,"gem_hydro, gppd"
+140261,Ingenio Adolfo López Mateos power station,"Other (biomass, waste, geothermal, ...)",50.0,"MW, basis not stated",operating,2018.0,Promotora Industrial Azucarera SA de CV [100%],Promotora Industrial Azucarera,18.0495,-96.1549,"gem_bioenergy, gppd"
+140262,Ingenio Alianza Popular,"Other (biomass, waste, geothermal, ...)",6.4,"MW, basis not stated",,,,,21.9209,-99.3924,gppd
+140263,Presidente Benito Juárez power station,"Other (biomass, waste, geothermal, ...)",14.0,"MW, basis not stated",operating,1991.0,Ingenios Santos SA de CV [100%],,18.0056104,-93.5866899,"gem_bioenergy, gppd"
+140264,Ingenio Casasano,"Other (biomass, waste, geothermal, ...)",3.4,"MW, basis not stated",,,,,18.8499,-98.9633,gppd
+140265,Ingenio El Carmen,"Other (biomass, waste, geothermal, ...)",6.8,"MW, basis not stated",,,,,18.8727,-97.024,gppd
+140266,El Higo power station,"Other (biomass, waste, geothermal, ...)",21.8,"MW, basis not stated",operating,1991.0,Zucarmex SA de CV [100%],,21.7732172,-98.4549688,"gem_bioenergy, gppd"
+140268,Ingenio El Modelo,"Other (biomass, waste, geothermal, ...)",9.0,"MW, basis not stated",,,,,19.3772,-96.3704,gppd
+140269,El Molino power station,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",operating,1991.0,,,21.501476,-104.8879724,"gem_bioenergy, gppd"
+140270,El Portero power station,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",operating,1974.0,Beta San Miguel SA de CV [100%],,18.897715,-96.7927746,"gem_bioenergy, gppd"
+140271,Ingenio El Refugio,"Other (biomass, waste, geothermal, ...)",4.0,"MW, basis not stated",,,,,18.5866,-96.6583,gppd
+140272,Ingenio Emiliano Zapata,"Other (biomass, waste, geothermal, ...)",8.6,"MW, basis not stated",,,,,18.6541,-99.1873,gppd
+140273,Ingenio La Gloria power station,"Other (biomass, waste, geothermal, ...)",45.0,"MW, basis not stated",operating,2015.0,Grupo Azucarero del Trópico [100%],Grupo Azucarero del Trópico,19.4283,-96.402,"gem_bioenergy, gppd"
+140274,La Margarita power station,"Other (biomass, waste, geothermal, ...)",16.0,"MW, basis not stated",operating,,Ingenio La Margarita SA de CV,,18.5110377,-96.5420236,"gem_bioenergy, gppd"
+140275,Ingenio La Providencia,"Other (biomass, waste, geothermal, ...)",7.0,"MW, basis not stated",,,,,18.7506,-96.7715,gppd
+140276,Ingenio Lázaro Cárdenas,"Other (biomass, waste, geothermal, ...)",5.5,"MW, basis not stated",,,,,19.3298,-101.9139,gppd
+140277,Ingenio Mahuixtlan,"Other (biomass, waste, geothermal, ...)",3.3,"MW, basis not stated",,,,,19.4549,-96.9586,gppd
+140278,Ingenio Melchor Ocampo,"Other (biomass, waste, geothermal, ...)",6.1,"MW, basis not stated",,,,,19.7854,-104.2372,gppd
+140279,Ingenio Nuevo San Francisco,"Other (biomass, waste, geothermal, ...)",6.5,"MW, basis not stated",,,,,18.6372,-95.5189,gppd
+140280,Plan de Ayala power station,"Other (biomass, waste, geothermal, ...)",16.0,"MW, basis not stated",operating,1981.0,Ingenios Santos SA de CV [100%],,22.0161899,-99.04775,"gem_bioenergy, gppd"
+140282,Ingenio Quesería,"Other (biomass, waste, geothermal, ...)",5.5,"MW, basis not stated",,,,,19.3883,-103.5731,gppd
+140283,Ingenio San Francisco Ameca,"Other (biomass, waste, geothermal, ...)",4.5,"MW, basis not stated",,,,,20.5442,-104.0531,gppd
+140284,Ingenio San José de Abajo,"Other (biomass, waste, geothermal, ...)",8.0,"MW, basis not stated",,,,,18.7742,-96.7785,gppd
+140285,Ingenio San Miguel del Naranjo power station,"Other (biomass, waste, geothermal, ...)",49.0,"MW, basis not stated",operating,,Beta San Miguel SA de CV [100%],Beta San Miguel,22.5325,-99.3346,"gem_bioenergy, gppd"
+140286,Ingenio San Miguelito,"Other (biomass, waste, geothermal, ...)",5.2,"MW, basis not stated",,,,,18.864,-96.9168,gppd
+140287,Ingenio San Nicolás,"Other (biomass, waste, geothermal, ...)",14.0,"MW, basis not stated",,,,,17.9461,-94.2827,gppd
+140288,San Pedro Sugar power station,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",operating,1991.0,Grupo Azucarero San Pedro SA de CV [100%],,18.61118,-95.52969,"gem_bioenergy, gppd"
+140290,Ingenio Santa Clara,"Other (biomass, waste, geothermal, ...)",9.1,"MW, basis not stated",,,,,19.6398,-102.492,gppd
+140291,Tala power station,"Other (biomass, waste, geothermal, ...)",25.0,"MW, basis not stated",operating,2012.0,,,20.6687699,-103.72029,"gem_bioenergy, gppd"
+140292,Tres Valles power station,"Other (biomass, waste, geothermal, ...)",40.0,"MW, basis not stated",operating,2011.0,Promotora Industrial Azucarera SA de CV,Promotora Industrial Azucarera,18.2626,-96.1632,"gem_bioenergy, gppd"
+140293,Atencingo power station,"Other (biomass, waste, geothermal, ...)",15.0,"MW, basis not stated",operating,1978.0,Zucarmex SA de CV [100%],,18.5088785,-98.6088634,"gem_bioenergy, gppd"
+140294,Instituto de Investigaciones Eléctricas,Wind,5.0,"MW, basis not stated",,,,,16.5456,-94.9634,gppd
+140295,Ixtaczoquitlán,Hydro,1.6,"MW, basis not stated",,,,,18.9054,-97.0132,gppd
+140296,Josè Aceves Pozos power station,Oil,616.0,"MW, basis not stated",operating,1976.0,Comisión Federal de Electricidad EPE [100%],,23.192538,-106.3543,"gem_gogpt, gppd"
+140297,José Cecilio del Valle,Hydro,21.0,"MW, basis not stated",,,,,14.9613,-92.2545,gppd
+140298,José López Portillo power station,Coal,1200.0,"MW, basis not stated",operating,1982.0,Comisión Federal de Electricidad EPE [100%],,28.46815,-100.697406,"gem_coal, gppd"
+140299,Juan de Dios Bátiz Paredes (Topolobampo),Oil,320.0,"MW, basis not stated",,,CFE,,25.6079,-109.0515,gppd
+140300,Jumatán,Hydro,2.2,"MW, basis not stated",,,,,21.6526,-105.0253,gppd
+140301,Orizaba power station,"Other (biomass, waste, geothermal, ...)",12.5,"MW, basis not stated",operating,,Bio Pappel SA de CV [100%],,18.8619224,-97.0649295,"gem_bioenergy, gppd"
+140303,La Laguna II power station,Gas,537.0,"MW, basis not stated",operating,2005.0,Mexico Infrastructure Partners SAPI de CV [100%],,25.601304,-103.467719,"gem_gogpt, gppd"
+140304,La Mata,Wind,102.0,"MW, basis not stated",,,CFE/PIE,,16.539,-94.9993,gppd
+140305,La Venta wind farm,Wind,83.0,"MW, basis not stated",operating,1994.0,Comisión Federal de Electricidad EPE [100%],Comisión Federal de Electricidad,16.5874,-94.806,"gem_wind, gppd"
+140307,La Villita hydroelectric plant,Hydro,320.0,"MW, basis not stated",operating,1973.0,Comisión Federal de Electricidad EPE [100%],Comisión Federal de Electricidad,18.0456,-102.183,"gem_hydro, gppd"
+140308,Laguna Verde nuclear power plant,Nuclear,1608.0,"MW, basis not stated",operating,1990.0,Comision Federal De Electricidad [100%],Comision Federal De Electricidad,19.7208,-96.4064,"gem_nuclear, gppd"
+140309,Tres Virgenes geothermal power plant,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",operating,2001.0,Comision Federal De Electricidad,Comision Federal De Electricidad,27.5070912573729,-112.557,"gem_geothermal, gppd"
+140310,Leonardo Rodríguez Alcaine hydroelectric plant,Hydro,750.0,"MW, basis not stated",operating,2007.0,Comisión Federal de Electricidad EPE [100%],Comisión Federal de Electricidad,21.4278,-104.451,"gem_hydro, gppd"
+140311,Lerma (Campeche),Oil,112.5,"MW, basis not stated",,,CFE,,19.7956,-90.6128,gppd
+140312,Lerma Tepuxtepec hydroelectric plant,Hydro,49.0,"MW, basis not stated",operating,1930.0,Generadora Fénix SAPI de CV,,19.9825,-100.2524,"gem_hydro, gppd"
+140313,Los Azufres geothermal power plant,"Other (biomass, waste, geothermal, ...)",160.0,"MW, basis not stated",operating,2015.0,Comision Federal De Electricidad [100%],Comision Federal De Electricidad,19.7901,-100.667,"gem_geothermal, gppd"
+140314,Los Humeros 3 geothermal power plant,"Other (biomass, waste, geothermal, ...)",25.0,"MW, basis not stated",operating,2017.0,Comision Federal De Electricidad,Comision Federal De Electricidad,19.6465,-97.4375,"gem_geothermal, gppd"
+140315,Luis Donaldo Colosio hydroelectric plant,Hydro,422.0,"MW, basis not stated",operating,1996.0,Comisión Federal de Electricidad EPE [100%],Comisión Federal de Electricidad,26.8443,-108.369,"gem_hydro, gppd"
+140316,Luis M. Rojas (Intermedia),Hydro,5.3,"MW, basis not stated",,,,,20.6979,-103.27,gppd
+140317,Malpaso hydroelectric plant (Mexico),Hydro,1080.0,"MW, basis not stated",operating,1969.0,Comisión Federal de Electricidad EPE [100%],Comisión Federal de Electricidad,17.1805,-93.5973,"gem_hydro, gppd"
+140318,Manuel M. Diéguez hydroelectric plant,Hydro,70.0,"MW, basis not stated",operating,1964.0,Comision Federal De Electricidad,,20.9088,-103.7059,"gem_hydro, gppd"
+140319,Manuel Moreno Torres hydroelectric plant,Hydro,2400.0,"MW, basis not stated",operating,1981.0,Comisión Federal de Electricidad EPE [100%],Comisión Federal de Electricidad,16.9428,-93.1011,"gem_hydro, gppd"
+140320,Manuel Álvarez Moreno (Manzanillo),Oil,1300.0,"MW, basis not stated",,,CFE,,19.0278,-104.3192,gppd
+140321,Manzanillo (Manuel Álvarez Moreno) power station,Gas,3100.1,"MW, basis not stated",operating,1982.0,Comisión Federal de Electricidad EPE [100%],,19.027778,-104.319167,"gem_gogpt, gppd"
+140323,Mazatepec hydroelectric plant,Hydro,220.0,"MW, basis not stated",operating,1962.0,Comisión Federal de Electricidad EPE [100%],Comisión Federal de Electricidad,20.0144,-97.4062,"gem_hydro, gppd"
+140324,Mexicali Oriente power plant,Gas,441.6,"MW, basis not stated",operating,2023.0,Comisión Federal de Electricidad EPE [100%],,32.56502,-115.28905,"gem_gogpt, gppd"
+140325,El Gallo hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,2006.0,Enel Green Power,,18.7015,-100.6699,"gem_hydro, gppd"
+140326,Minas,Hydro,15.0,"MW, basis not stated",,,,,19.6898,-97.1452,gppd
+140327,Mocúzari,Hydro,9.6,"MW, basis not stated",,,,,27.2251,-109.1068,gppd
+140328,Dulces Nombres II power station,Gas,300.0,"MW, basis not stated",operating,2016.0,Cox Asset Mexico SA de CV [100%],Cox Asset Mexico,25.717494,-100.0959,"gem_gogpt, gppd"
+140330,Mérida II power station,Oil,168.0,"MW, basis not stated",operating,1981.0,Comisión Federal de Electricidad EPE [100%],CFE - Generación VI,20.926436,-89.687171,"gem_gogpt, gppd"
+140331,Mérida III power station,Gas,505.0,"MW, basis not stated",operating,2000.0,AES México [75%]; unknown [25%],AES México,20.933583,-89.699167,"gem_gogpt, gppd"
+140332,Naco Nogales power station,Gas,364.0,"MW, basis not stated",operating,2003.0,Naturgy México SA de CV [100%],"Fuerza y Energía de Naco-Nogales, S. A. de C. V.",31.222222,-109.608056,"gem_gogpt, gppd"
+140333,Necaxa hydroelectric plant,Hydro,109.0,"MW, basis not stated",operating,1905.0,Comisión Federal de Electricidad EPE [100%],Comisión Federal de Electricidad,20.217,-97.9872,"gem_hydro, gppd"
+140334,Nonoalco,Gas,106.0,"MW, basis not stated",,,CFE,,19.4503,-99.15,gppd
+140335,Norte Durango power station,Gas,570.0,"MW, basis not stated",operating,2010.0,Naturgy México SA de CV [100%],,24.229667,-104.479594,"gem_gogpt, gppd"
+140336,Norte II power station,Gas,433.0,"MW, basis not stated",operating,2014.0,KST Electric Power Company SAPI de CV [100%],,28.442228,-105.917716,"gem_gogpt, gppd"
+140337,Oaxaca wind farm,Wind,408.0,"MW, basis not stated",operating,2012.0,Comisión Federal de Electricidad EPE [100%]; Acciona Energía SAU [100%],Comisión Federal de Electricidad; Acciona Energía,16.5688,-94.7274,"gem_wind, gppd"
+140340,Oaxaca IV,Wind,102.0,"MW, basis not stated",,,CFE/PIE,,16.6123,-94.8105,gppd
+140341,Oviáchic,Hydro,19.2,"MW, basis not stated",,,,,27.825,-109.8947,gppd
+140342,Papelera Veracruzana,Hydro,1.3,"MW, basis not stated",,,,,18.8343,-97.103,gppd
+140343,Patla hydroelectric plant,Hydro,45.0,"MW, basis not stated",operating,1954.0,Generadora Fénix SAPI de CV,,20.2389,-97.8924,"gem_hydro, gppd"
+140344,Pemex-Gas y Petroquímica Básica  Complejo Procesador de Gas Cactus,Gas,120.7,"MW, basis not stated",,,Pemex,,17.8992,-93.1928,gppd
+140345,Atlantica Nuevo Pemex cogen power station,Gas,300.0,"MW, basis not stated",operating,2013.0,Atlantica Sustainable Infrastructure Ltd [100%],,17.85873,-93.113809,"gem_gogpt, gppd"
+140346,Cogeneración Cangrejera power station,Gas,163.5,"MW, basis not stated",operating,1991.0,Pemex-Transformación Industrial SA de CV [100%],,18.092895,-94.361309,"gem_gogpt, gppd"
+140347,Complejo Petroquímico Morelos power station,Gas,172.0,"MW, basis not stated",operating,1991.0,Pemex-Transformación Industrial SA de CV [100%],,18.140519,-94.366494,"gem_gogpt, gppd"
+140348,Pemex-Refinación  Ing. Antonio M. Amor,Gas,142.8,"MW, basis not stated",,,Pemex,,20.5814,-101.1799,gppd
+140349,Refinería Francisco Madero power station,Gas,129.0,"MW, basis not stated",operating,2007.0,Pemex-Transformación Industrial SA de CV [100%],,22.270497,-97.808704,"gem_gogpt, gppd"
+140350,Refinería Antonio Dovalí Jaime power station,Gas,115.0,"MW, basis not stated",operating,2007.0,Pemex-Transformación Industrial SA de CV [100%],,16.207633,-95.174138,"gem_gogpt, gppd"
+140351,Refinería Miguel Hidalgo power station,Gas,133.7,"MW, basis not stated",operating,2007.0,Pemex-Transformación Industrial SA de CV [100%],,20.049659,-99.286576,"gem_gogpt, gppd"
+140353,Planta Dulces Nombres,"Other (biomass, waste, geothermal, ...)",9.2,"MW, basis not stated",,,,,25.739,-100.0675,gppd
+140354,Planta Norte (Gob. de Nuevo León),"Other (biomass, waste, geothermal, ...)",1.6,"MW, basis not stated",,,,,25.7994,-100.2905,gppd
+140355,Platanal,Hydro,12.6,"MW, basis not stated",,,,,19.9237,-102.2536,gppd
+140356,Plutarco Elías Calles hydroelectric plant,Hydro,135.0,"MW, basis not stated",operating,1964.0,Comisión Federal de Electricidad EPE [100%],Comisión Federal de Electricidad,28.978,-109.642,"gem_hydro, gppd"
+140357,Petacalco power station,Coal,2778.0,"MW, basis not stated",operating,1993.0,Comisión Federal de Electricidad EPE [100%],,17.98365,-102.115439,"gem_coal, gppd"
+140358,Portezuelos I y II,Hydro,4.1,"MW, basis not stated",,,,,18.9241,-98.3427,gppd
+140359,Poza Rica,Oil,117.0,"MW, basis not stated",,,CFE,,20.5264,-97.4903,gppd
+140360,Presidente Juárez power station,Gas,1095.0,"MW, basis not stated",operating,1989.0,Comisión Federal de Electricidad EPE [100%],,32.368277,-117.071885,"gem_gogpt, gppd"
+140361,Presidente Juárez (Rosarito) (Vapor),Oil,320.0,"MW, basis not stated",,,CFE,,32.3698,-117.0685,gppd
+140362,Primero Empresa Minera,Hydro,14.0,"MW, basis not stated",,,,,24.4633,-105.975,gppd
+140363,Procesamiento Energetico Mexicano,Hydro,11.3,"MW, basis not stated",,,,,18.8446,-97.0612,gppd
+140364,Proveedora de Electricidad de Occidente,Hydro,19.0,"MW, basis not stated",,,,,19.291,-102.7738,gppd
+140365,Prozucar,"Other (biomass, waste, geothermal, ...)",7.0,"MW, basis not stated",,,,,24.7657,-107.7018,gppd
+140366,Puente Grande,Hydro,9.0,"MW, basis not stated",,,,,20.5769,-103.1462,gppd
+140367,Puerto Libertad,Oil,632.0,"MW, basis not stated",,,CFE,,29.9068,-112.693,gppd
+140368,Punta Prieta II power station,Oil,113.0,"MW, basis not stated",operating,1977.0,Comisión Federal de Electricidad EPE [100%],CFE Generación III,24.223528,-110.309649,"gem_gogpt, gppd"
+140369,Raúl J. Marsal hydroelectric plant,Hydro,100.0,"MW, basis not stated",operating,1991.0,Comisión Federal de Electricidad EPE [100%],Comisión Federal de Electricidad,24.5706,-106.808,"gem_hydro, gppd"
+140370,Río Bravo IV (Valle Hermoso) power station,Gas,500.0,"MW, basis not stated",operating,2005.0,Valia Energía [100%],Central Valle Hermoso,25.797808,-97.784345,"gem_gogpt, gppd"
+140371,Río Bravo III (Lomas del Real) power station,Gas,495.0,"MW, basis not stated",operating,2004.0,Valia Energía [100%],Central Lomas del Real,25.799585,-97.784871,"gem_gogpt, gppd"
+140373,Salamanca,Oil,550.0,"MW, basis not stated",,,CFE,,20.5694,-101.1712,gppd
+140374,Saltillo power station,Gas,247.5,"MW, basis not stated",operating,2001.0,Valia Energía [100%],Central Saltillo,25.594714,-100.906524,"gem_gogpt, gppd"
+140375,Salvador Alvarado (Sanalona),Hydro,14.0,"MW, basis not stated",,,,,24.8163,-107.1513,gppd
+140376,Samalayuca power station,Gas,838.0,"MW, basis not stated",operating,1985.0,Comisión Federal de Electricidad EPE [100%],,31.328896,-106.487073,"gem_gogpt, gppd"
+140377,San Lorenzo Potencia power station,Gas,382.0,"MW, basis not stated",operating,2009.0,Comisión Federal de Electricidad EPE [100%],,19.11939,-98.241198,"gem_gogpt, gppd"
+140378,San Pedro Porúas,Hydro,2.6,"MW, basis not stated",,,,,19.4026,-101.3199,gppd
+140379,Santa Rosalía de La Chontalpa power station,"Other (biomass, waste, geothermal, ...)",25.0,"MW, basis not stated",operating,1984.0,Beta San Miguel SA de CV [100%],Beta San Miguel,18.0902377,-93.3570832,"gem_bioenergy, gppd"
+140380,Schpoiná,Hydro,2.2,"MW, basis not stated",,,,,16.3145,-92.4261,gppd
+140383,Tamazula power station,"Other (biomass, waste, geothermal, ...)",20.6,"MW, basis not stated",operating,1991.0,Zucarmex SA de CV,,19.6837099,-103.24497,"gem_bioenergy, gppd"
+140384,Tamazulapan,Hydro,2.5,"MW, basis not stated",,,,,17.6868,-97.6178,gppd
+140385,Tamazunchale power station,Gas,1179.0,"MW, basis not stated",operating,2007.0,Mexico Infrastructure Partners SAPI de CV [100%],,21.311286,-98.756533,"gem_gogpt, gppd"
+140386,Temascal hydroelectric plant,Hydro,354.0,"MW, basis not stated",operating,1959.0,Comisión Federal de Electricidad EPE [100%],Comisión Federal de Electricidad,18.2323,-96.4115,"gem_hydro, gppd"
+140387,Tepexic hydroelectric plant,Hydro,45.0,"MW, basis not stated",operating,1923.0,Generadora Fénix SAPI de CV,,20.21001,-97.9477,"gem_hydro, gppd"
+140388,Termoelectrica de Mexicali power station,Gas,625.0,"MW, basis not stated",operating,2003.0,Termoelectrica De Mexicali S de RL de CV [100%],,32.601251,-115.661477,"gem_gogpt, gppd"
+140389,Termoeléctrica Peñoles,Oil,290.0,"MW, basis not stated",,,Termoeléctrica Peñoles  S. De R. L. De C. V.,,22.0694,-98.8469,gppd
+140390,Termoeléctrica del Golfo,Oil,290.0,"MW, basis not stated",,,Termoeléctrica Del Golfo  S. De R. L. De C. V.,,22.0694,-98.8469,gppd
+140391,Texolo,Hydro,1.6,"MW, basis not stated",,,,,19.4023,-96.9936,gppd
+140392,CTG Tijuana power station,Gas,171.0,"MW, basis not stated",operating,1994.0,Comisión Federal de Electricidad EPE [100%],,32.370445,-117.069888,"gem_gogpt, gppd"
+140393,Tirio,Hydro,1.1,"MW, basis not stated",,,,,19.6297,-101.2589,gppd
+140394,Tractebel Monterrey power station,Gas,284.0,"MW, basis not stated",operating,2003.0,Tractebel Energía De Monterrey S de RL de CV [100%],,25.766404,-100.542284,"gem_gogpt, gppd"
+140395,Transalta Campeche,Gas,252.4,"MW, basis not stated",,,CFE/PIE,,17.9397,-91.7331,gppd
+140396,Chihuahua III power station,Gas,327.0,"MW, basis not stated",operating,2003.0,Saavi Energia S de RL de CV [100%],,31.332598,-106.48859,"gem_gogpt, gppd"
+140397,Tula power station,Gas,890.0,"MW, basis not stated",operating,1978.0,Comisión Federal de Electricidad EPE [100%],,20.059619,-99.277394,"gem_gogpt, gppd"
+140398,Tuxpan II power station,Gas,495.0,"MW, basis not stated",operating,2001.0,Electricidad Águila de Tuxpan S de RL de CV [100%],NAES,20.843577,-97.240505,"gem_gogpt, gppd"
+140399,Tuxpan III and IV power station,Gas,1180.0,"MW, basis not stated",operating,2003.0,Naturgy México SA de CV [100%],Global Power Generation,20.838615,-97.255799,"gem_gogpt, gppd"
+140400,Tuxpan V power station,Gas,495.0,"MW, basis not stated",operating,2006.0,Electricidad Sol de Tuxpan S de RL de CV [100%],NAES,20.845278,-97.244167,"gem_gogpt, gppd"
+140401,Tuxpango hydroelectric plant,Hydro,36.0,"MW, basis not stated",operating,1910.0,Comisión Federal de Electricidad EPE,,18.8371,-97.0339,"gem_hydro, gppd"
+140402,Valentín Gómez Farías hydroelectric plant,Hydro,240.0,"MW, basis not stated",operating,1993.0,Comisión Federal de Electricidad EPE [100%],Comisión Federal de Electricidad,20.7008,-103.245,"gem_hydro, gppd"
+140403,Valladolid III power station,Gas,525.0,"MW, basis not stated",operating,2006.0,Compania de Generacion Valladolid S de RL de CV [100%],,20.693056,-88.267497,"gem_gogpt, gppd"
+140404,Valle de México power station,Gas,1164.0,"MW, basis not stated",operating,2002.0,Comisión Federal de Electricidad EPE [100%],Energia Del Valle de Mexico,19.617767,-98.975495,"gem_gogpt, gppd"
+140406,Villa de Reyes power station,Oil,700.0,"MW, basis not stated",operating,1987.0,Comisión Federal de Electricidad EPE [100%],,21.832216,-100.933238,"gem_gogpt, gppd"
+140407,Yuumil'iik,Wind,1.5,"MW, basis not stated",,,,,20.9761,-86.8621,gppd
+140408,Zumpimito,Hydro,8.4,"MW, basis not stated",,,,,19.3607,-102.0697,gppd
+140409,Ángel Albino Corzo hydroelectric plant,Hydro,420.0,"MW, basis not stated",operating,1987.0,Comisión Federal de Electricidad EPE [100%],Comisión Federal de Electricidad,17.4463,-93.4627,"gem_hydro, gppd"
+171258,Agua Prieta-II ISCC Power Plant,Solar PV,465.0,"MW, basis not stated",,2011.0,,,31.264731,-109.589143,osm
+181532,CST Zona Cero Mx,Data center,,,,,,Javier MArtinez Roemro,19.425827,-97.801934,osm_dc
+179340,Centro de datos Triara Querétaro,Data center,,,,,,Triara,20.611517,-100.39422,osm_dc
+183670,Centro de datos KIO MEX5,Data center,,,,,,KIO,19.628663,-99.14782,osm_dc
+178514,Centro de datos Alestra,Data center,,,,,,Axtel,20.557358,-100.277969,osm_dc
+176233,Centro de datos KIO QRO1 y QRO2,Data center,,,,,,KIO,20.56636,-100.256724,osm_dc
+183763,Centro de datos KIO MEX6,Data center,,,,,,KIO,19.201963,-99.555476,osm_dc
+177418,Oficina KIO Interlomas y centro de datos KIO MEX4,Data center,,,,,,KIO,19.400135,-99.274212,osm_dc
+179348,Centro de datos Triara,Data center,,,,,,Triara,25.784208,-100.179576,osm_dc
+184350,Telmex,Data center,,,,,,,20.21814,-87.451826,osm_dc
+184435,,Data center,,,,,,,26.077867,-98.362012,osm_dc
+184540,Centro Control de Energía,Data center,,,,,,,19.428919,-99.144692,osm_dc
+184606,Telmex,Data center,,,,,,,19.490595,-99.054739,osm_dc
+185111,Grupo IDDEA,Data center,,,,,,,20.637433,-103.37073,osm_dc
+185322,Datacenter QR03,Data center,,,,,,ODATA,20.534623,-100.236323,osm_dc
+185323,Datacenter QR01,Data center,,,,,,ODATA,20.587697,-100.199249,osm_dc
+185344,Datacenter QR04,Data center,,,,,,ODATA,20.906844,-100.621095,osm_dc
+185362,,Data center,,,,,,,20.592339,-100.162742,osm_dc
+185363,Centro de datos Ascenty Querétaro 1,Data center,,,,,,Ascenty,20.591856,-100.154576,osm_dc
+179301,Amazon AWS Querétaro,Data center,,,,,,Amazon,20.586017,-100.199123,osm_dc
+185365,,Data center,,,planned,,,,20.491597,-100.668316,osm_dc
+185366,Centro de datos KIO MEX1,Data center,,,,,,,19.363618,-99.276835,osm_dc
+177362,Centro de datos KIO MEX2,Data center,,,,,,KIO,19.363313,-99.280244,osm_dc
+185368,CloudHQ campus Querétaro,Data center,,,planned,,,CloudHQ,20.622712,-100.146834,osm_dc
+185369,Datacenter QR02,Data center,,,,,,ODATA,20.542063,-100.577176,osm_dc
+178515,Centro de datos Equinix MO1,Data center,,,,,,Equinix,25.766694,-100.193329,osm_dc
+180668,Centro de datos Equinix MO2,Data center,,,,,,Equinix,25.724135,-100.132711,osm_dc
+177417,Centro de datos KIO MEX3,Data center,,,,,,KIO,19.372646,-99.260369,osm_dc
+177605,Centro de datos KIO MTY1,Data center,,,,,,KIO,25.649224,-100.358558,osm_dc
+178738,Centro de datos KIO HER1,Data center,,,,,,KIO,29.085522,-110.96072,osm_dc
+178737,Centro de datos KIO MER1,Data center,,,,,,KIO,20.929368,-89.681479,osm_dc
+180349,Centro de datos ECR8 León,Data center,,,,,,MTP,21.126488,-101.678145,osm_dc
+180241,Centro de datos Scala SMEXTP01,Data center,,,,,,Scala,19.732818,-99.209118,osm_dc
+185625,,Data center,,,,,,,20.591992,-100.15742,osm_dc
+180851,Centro de datos Bleeding Edge QRO1,Data center,,,,,,Bleeding Edge,20.535043,-100.251002,osm_dc
+185627,Centro de datos NextStream MEXIX01,Data center,,,,,,Nextstream,19.578809,-99.749454,osm_dc
+180347,Centro de datos MTP Tijuana,Data center,,,,,,MTP,32.493334,-117.037913,osm_dc
+185832,Centro de datos Terranova,Data center,,,,,,,20.90991,-100.618473,osm_dc
+232225,Abasto solar farm,Solar PV,16.0,MWac,operating,2023.0,Comisión Federal de Electricidad EPE [100%],,19.3467,-99.0799,gem_gspt
+232226,Abril Photovoltaic Solar Project,Solar PV,134.6,MWac,operating,2022.0,Tokyo Gas Co Ltd; ENGIE SA,Helios Generacion,30.828,-112.672,gem_gspt
+232231,Alaia Solar Park,Solar PV,120.0,"MW, basis not stated",construction,,Energía Solar Alaia II SAPI de CV [100%]; Energía Solar Alaia III SAPI de CV [100%]; Energía Solar Alaia IV SAPI de CV [100%]; Energía Solar Alaia V SAPI de CV [100%],,31.6028,-106.8828,gem_gspt
+232232,Aldebarán solar farm,Solar PV,15.0,MWac,operating,2019.0,,,23.2087,-102.3811,gem_gspt
+232233,Alten Solem solar farm,Solar PV,348.0,"MW, basis not stated",operating,2018.0,Alten Energías Renovables México [100%],Alten Energías Renovables México,21.9422,-102.317,gem_gspt
+232235,Atlacomulco Solar Project,Solar PV,113.0,MWac,construction,2026.0,Atlacomulco Solar SA de CV [100%],Atlacomulco Solar,19.3703,-99.7585,gem_gspt
+232238,BMW San Luis Potosí solar farm,Solar PV,5.0,MWac,operating,,,,21.9671,-100.8402,gem_gspt
+232239,Baja California Sur Grupotec PV solar farm,Solar PV,30.0,MWdc,operating,,Grupotec [100%],Grupotec,24.0301,-110.352,gem_gspt
+232240,Bimbo Azcapotzalco solar farm,Solar PV,1.8,MWac,operating,,Bimbo SA [100%],,19.6336,-99.3531,gem_gspt
+232242,Bocas Solar Plant Central Sonora,Solar PV,30.0,"MW, basis not stated",operating,2016.0,,Bocas Planta SAPI de CV Central Sonora,30.6772,-112.055,gem_gspt
+232243,Bocas Solar Plant San Luis Potosí,Solar PV,30.0,"MW, basis not stated",operating,2016.0,,Bocas Planta SAPI de CV Central San Luis Potosí,22.518,-101.022,gem_gspt
+232247,Carbonera De Guadalupe solar farm,Solar PV,30.0,"MW, basis not stated",operating,2016.0,,Tampico Solar,21.1427,-100.322,gem_gspt
+232248,Carbonera Ojo De Agua solar farm,Solar PV,37.4,MWdc,operating,2017.0,,Proteus Solar,21.2955,-100.5201,gem_gspt
+232249,Carmen Aljaval solar farm,Solar PV,223.0,"MW, basis not stated",operating,2018.0,Energía Aljaval [100%],Recursos Solares PV de México V,18.6534,-91.8403,gem_gspt
+232250,Castaños Aljaval solar farm,Solar PV,340.0,"MW, basis not stated",operating,2018.0,Energía Aljaval [100%],Desarrollos Solares PV de México III,26.786,-101.438,gem_gspt
+232252,Cañada solar farm,Solar PV,7.8,MWac,operating,2012.0,,,22.0169,-102.1992,gem_gspt
+232253,Central Grand Mayan Riviera Maya solar farm,Solar PV,1.8,MWac,operating,2019.0,Desarrollo Marina Vallarta SA de CV [100%],,19.5959,-87.8439,gem_gspt
+232254,Central de Abasto CDMX solar farm,Solar PV,18.0,"MW, basis not stated",operating,2023.0,,,19.374,-99.0903,gem_gspt
+232255,Cerro Prieto Solar Project,Solar PV,150.0,MWac,construction,,Comisión Federal de Electricidad EPE [100%],Comisión Federal de Electricidad,32.3916,-115.2701,gem_gspt
+232256,Chona solar farm,Solar PV,172.0,"MW, basis not stated",operating,2018.0,Energía Aljaval [100%],Chona Solar PV,21.5204,-102.243,gem_gspt
+232257,Coahuila Solar Park,Solar PV,19.8,MWac,operating,2017.0,Macquarie Group Ltd [100%],Macquarie Group,25.3903,-103.3176,gem_gspt
+232258,Concunul Yucatan Solar Park,Solar PV,70.0,MWac,operating,2018.0,JinkoSolar Investment Pte Ltd [100%],JinkoSolar Investment,20.6325,-88.1541,gem_gspt
+232259,Coppel solar farm,Solar PV,1.0,MWac,operating,,,,27.4701,-109.9154,gem_gspt
+232261,Degollado Aljaval solar farm,Solar PV,384.0,"MW, basis not stated",operating,2018.0,Energía Aljaval [100%],Desarrollos Solares PV de México II,20.4563,-102.175,gem_gspt
+232263,Don Alejo Central Photovoltaic Solar Plant,Solar PV,21.0,MWdc,operating,2016.0,,Iusasol,19.6201,-99.786,gem_gspt
+232266,Ecopur solar farm,Solar PV,3.0,MWac,operating,2017.0,,,20.9999,-101.4589,gem_gspt
+232267,El Llano PV Solar Installation,Solar PV,375.0,MWdc,operating,2020.0,Neoen SA [100%],Neoen,21.833,-102.099,gem_gspt
+232269,El Tlacote solar farm,Solar PV,1.4,MWac,operating,,,,20.6397,-100.5008,gem_gspt
+232271,Flextronics solar farm,Solar PV,1.0,MWac,operating,,,,20.8961,-103.6708,gem_gspt
+232274,HQSB solar farm,Solar PV,30.0,"MW, basis not stated",construction,,HQSB Solar 1 SAPI de CV [100%],,25.4841,-103.3851,gem_gspt
+232275,Helios solar farm (Mexico),Solar PV,150.0,MWdc,operating,2021.0,Pattern Energy; Cemex Energia,Helios Generacion,23.8583,-101.715,gem_gspt
+232278,Ingeniería y Proyectos MR solar farm,Solar PV,2.1,MWac,operating,2019.0,,,20.43,-98.8539,gem_gspt
+232282,Juchitan solar farm,Solar PV,28.0,MWac,operating,2015.0,,Comisión Federal de Electricidad,16.6272,-98.6366,gem_gspt
+232283,Justicia Social (Kambul) solar farm,Solar PV,30.0,MWac,operating,2019.0,Alter Enersun SA [100%],,20.6257,-88.8817,gem_gspt
+232284,Kaixo Solar Park,Solar PV,30.0,MWac,operating,2017.0,Dominion Global [100%],Dominion Global,31.6107,-106.8333,gem_gspt
+232286,La Magdalena solar farm,Solar PV,440.0,"MW, basis not stated",operating,2019.0,Enel Green Power SpA [100%],Enel Green Power,19.1791,-98.1948,gem_gspt
+232287,La Pasión PV solar farm,Solar PV,30.0,MWdc,construction,,Saferay Solar SAPI de CV [100%],Saferay Solar,23.9439,-110.2841,gem_gspt
+232290,La Trinidad solar farm,Solar PV,80.0,MWac,operating,2018.0,Eosol Energy [100%],Eosol Energy Mexico,23.9904,-104.658,gem_gspt
+232291,Laborcilla solar farm,Solar PV,585.2,"MW, basis not stated",construction,,Proyecto Alternativa Energética de México SA de CV [100%],,22.2944,-101.5829,gem_gspt
+232298,Magdalena solar farm,Solar PV,720.0,MWac,operating,2017.0,Enel Green Power SpA [100%],,19.5889,-98.1134,gem_gspt
+232306,Palacio del Ayuntamiento solar farm,Solar PV,27.0,"MW, basis not stated",operating,,,,19.4318,-99.134,gem_gspt
+232307,Palma Loca solar farm,Solar PV,467.0,"MW, basis not stated",operating,2020.0,Desarrollo de Fuerzas Renovables [100%],Desarrollo de Fuerzas Renovables,24.6387,-101.554,gem_gspt
+232308,Parque Industrial Parral solar farm,Solar PV,2.2,MWac,operating,2016.0,,Gobierno del Estado de Chihuahua,26.8507,-105.6057,gem_gspt
+232309,Parque de Tecnologia Electronica Ciudad Juarez solar farm,Solar PV,1.9,MWac,operating,2018.0,,,31.5443,-106.4972,gem_gspt
+232310,Perote Solar Photovoltaic Project,Solar PV,119.0,MWdc,operating,2019.0,X-Elio [100%],X-Elio,19.5614,-97.2428,gem_gspt
+232312,Plantronics solar farm,Solar PV,1.0,MWac,operating,,Plantronics [100%],,32.5474,-116.9143,gem_gspt
+232316,Protón solar farm,Solar PV,104.5,MWac,construction,,PF Protón I SAPI de CV [100%],,21.8332,-102.2868,gem_gspt
+232319,Ranchito Sur solar farm,Solar PV,25.0,MWac,operating,,,Fotovoltaica ENH,29.186,-111.2413,gem_gspt
+232320,Rancho El Aguila solar farm,Solar PV,15.2,MWac,operating,2014.0,,Gobierno del Estado de Chihuahua,27.4289,-104.9094,gem_gspt
+232324,San Fernando PV solar farm,Solar PV,150.1,MWdc,operating,2020.0,Fisterra Energy [100%],Fisterra Energy,30.152,-111.089,gem_gspt
+232325,San Ignacio solar farm,Solar PV,21.8,MWac,operating,,,,21.2822,-89.6428,gem_gspt
+232326,San Luis Potosí PV solar farm,Solar PV,39.0,MWdc,operating,2020.0,Balam Fund [100%],Balam Fund,22.6201,-100.861,gem_gspt
+232331,Sol De Insurgentes solar farm,Solar PV,27.8,MWac,operating,2021.0,ENGIE SA [100%],Engie México,25.2644,-111.8769,gem_gspt
+232332,Sol de Sonora solar farm,Solar PV,10.0,MWac,operating,,,Sol De Sonora,29.0365,-110.987,gem_gspt
+232334,Solar Apaseo PV farm,Solar PV,1.0,MWac,operating,,,,20.5469,-100.7351,gem_gspt
+232337,Sys Energy Center solar farm,Solar PV,31.6,MWac,operating,2022.0,,,32.1618,-115.9792,gem_gspt
+232339,Tampico PV solar farm,Solar PV,30.0,MWac,operating,,Artha Capital; Prana Gas,Prana Power,21.1367,-100.468,gem_gspt
+232342,Tepeyahualco solar farm,Solar PV,100.0,MWac,operating,,,,19.5764,-97.3431,gem_gspt
+232344,Terranova-Conejos Medaros solar farm,Solar PV,80.0,MWac,operating,2022.0,X-Elio [100%],X-Elio,30.191,-106.481,gem_gspt
+232347,Tuli solar farm,Solar PV,165.0,MWac,operating,2021.0,Pattern Energy; Cemex Energia,Helios Generacion,23.8583,-101.7149,gem_gspt
+232349,UABCS solar farm,Solar PV,1.9,MWac,operating,2014.0,,Universidad Autónoma de Baja California Sur,32.6503,-115.4917,gem_gspt
+232351,Viento De Bella Union solar farm,Solar PV,50.0,MWdc,construction,,Viento de Bella Unión S de RL de CV [100%],,25.5015,-100.871,gem_gspt
+232354,Villanueva solar farm,Solar PV,150.0,MWac,operating,2018.0,Enel Green Power SpA [100%],,25.5607,-103.0505,gem_gspt
+260033,Amistad wind farm,Wind,200.0,"MW, basis not stated",operating,,Enel Green Power SpA [100%],Enel Green Power,29.6288,-101.6659,gem_wind
+260036,Bii Nee Stipa wind farm,Wind,244.0,"MW, basis not stated",operating,2010.0,Iberdrola Renovables Energia SA [100%]; Enel Green Power SpA [100%],Iberdrola México; Enel Green Power,16.5106,-94.9689,gem_wind
+260038,Chacabal wind farm,Wind,60.0,"MW, basis not stated",construction,,Aldesa Energías Renovables de Mexico SA de CV [100%],,21.0509,-89.4454,gem_wind
+260039,Ciudad Victoria wind farm,Wind,50.0,"MW, basis not stated",operating,2017.0,Gemex Energía [100%],Gemex Energía,23.796,-98.8514,gem_wind
+260040,Coahuila wind farm,Wind,200.0,"MW, basis not stated",operating,2016.0,EDP Renováveis [100%],EDP Renováveis,25.6723,-101.5008,gem_wind
+260041,Coromuel wind farm,Wind,56.0,"MW, basis not stated",operating,,Eurus Energy [100%],Eurus Energy,24.0885,-110.6285,gem_wind
+260042,Coyoles wind farm,Wind,50.0,"MW, basis not stated",construction,,Eolica Los Altos SAPI de CV [100%],Eolica Los Altos,20.032,-96.6409,gem_wind
+260043,Dolores wind farm,Wind,244.0,"MW, basis not stated",operating,2021.0,Enel Green Power SpA [100%],Enel Green Power,25.5466,-98.6054,gem_wind
+260044,Dominica wind farm,Wind,200.0,"MW, basis not stated",operating,2014.0,Enel Green Power SpA [100%],Enel Green Power,23.3352,-101.3328,gem_wind
+260045,Dos Arbolitos wind farm,Wind,70.0,"MW, basis not stated",operating,2014.0,Iberdrola Renovables Energia SA [100%],Iberdrola México,16.5119,-94.9462,gem_wind
+260046,Dzilam Bravo wind farm,Wind,70.0,"MW, basis not stated",operating,2019.0,Vive Energía [100%],Vive Energía,21.3602,-88.9028,gem_wind
+260047,El Cortijo wind farm,Wind,183.0,"MW, basis not stated",operating,2018.0,Acciona Energía SAU [100%],Acciona Energía,25.8094,-98.2635,gem_wind
+260048,El Mezquite wind farm,Wind,252.0,"MW, basis not stated",operating,2019.0,Cubico Sustainable Investments [100%],Cubico Sustainable Investments,26.2212,-100.542,gem_wind
+260049,El Porvenir wind farm,Wind,54.0,"MW, basis not stated",operating,2014.0,CETSA SA de CV [100%],CETSA,25.9135,-98.1968,gem_wind
+260050,El Vigil wind farm,Wind,40.0,"MW, basis not stated",construction,,Grupo Dragon [100%],,20.9469,-101.441,gem_wind
+260051,Eolica Del Sur wind farm,Wind,396.0,"MW, basis not stated",operating,2018.0,,,16.4768,-95.0099,gem_wind
+260052,Eurus wind farm (Mexico),Wind,251.0,"MW, basis not stated",operating,2009.0,Acciona Energía SAU [100%],Acciona Energía,16.5403,-94.9539,gem_wind
+260053,Fenicias wind farm,Wind,168.0,"MW, basis not stated",operating,2021.0,Grupo México SAB de CV [100%],Invenergy,25.7426,-98.681,gem_wind
+260055,Fuerza Eolica San Matias wind farm,Wind,30.0,"MW, basis not stated",operating,2020.0,Sinia Renovables [100%],Sinia Renovables,31.2954,-115.425,gem_wind
+260056,Granja Sedena wind farm,Wind,15.0,"MW, basis not stated",construction,,Tradeco Industrial Supply LLC [100%],Tradeco Industrial Supply,16.456,-95.1166,gem_wind
+260058,La Bufa wind farm,Wind,130.0,"MW, basis not stated",operating,2017.0,Power Group [100%],Power Group,22.7069,-102.569,gem_wind
+260059,La Mata - La Ventosa wind farm,Wind,68.0,"MW, basis not stated",operating,2010.0,EDF Renewables [100%],EDF Renewables,16.5817,-94.9488,gem_wind
+260060,La Mesa wind farm,Wind,136.0,"MW, basis not stated",operating,2017.0,Gemex Energía [100%],Gemex Energía,23.7455,-98.8733,gem_wind
+260061,La Rumorosa wind farm,Wind,170.0,"MW, basis not stated",operating,2010.0,Comisión Estatal De Energìa De Baja California [100%],Comisión Estatal De Energìa De Baja California; Turbo Power Baja Energy,32.497,-116.0901,gem_wind
+260064,Los Altos wind farm,Wind,50.0,"MW, basis not stated",operating,2014.0,Grupo Dragon [100%],Grupo Dragon,21.8205,-101.6766,gem_wind
+260065,Los Cañones wind farm,Wind,96.0,"MW, basis not stated",operating,2023.0,EDPR Renewable Energy Sources of Greece 1 Sole Proprietorship [100%],Vientos de Coahuila,25.6798,-101.4323,gem_wind
+260066,Mesa La Paz wind farm,Wind,310.0,"MW, basis not stated",operating,2019.0,EnerAB S de RL de CV [100%],Eolica Mesa La Pas,23.3304,-98.8405,gem_wind
+260067,Mesa Morenos wind farm,Wind,66.0,"MW, basis not stated",operating,2021.0,BAS Corp [100%],BAS,22.0412,-101.442,gem_wind
+260070,Palo Alto wind farm (Mexico),Wind,129.0,"MW, basis not stated",operating,2017.0,Enel Green Power SpA [100%],Enel Green Power,21.8661,-101.5901,gem_wind
+260072,Parras wind farm,Wind,50.0,"MW, basis not stated",construction,,Energia y Proyectos Eolicos SAPI de CV [100%],Energia y Proyectos Eolicos,25.4527,-102.179,gem_wind
+260073,Peninsula wind farm,Wind,90.0,"MW, basis not stated",operating,2020.0,Envision Energy; Vive Energía; ACS Group,Envision Energy,21.1916,-89.6729,gem_wind
+260075,Pier wind farm,Wind,286.0,"MW, basis not stated",operating,2015.0,Iberdrola Renovables Energia SA [100%],Iberdrola México,18.8606,-97.376,gem_wind
+260076,Reynosa wind farm,Wind,424.0,"MW, basis not stated",operating,2018.0,Zuma Energía SA de CV [100%],Zuma Energía,25.6837,-98.4767,gem_wind
+260077,Salitrillos wind farm,Wind,104.0,"MW, basis not stated",operating,2019.0,Enel Green Power SpA [100%],Enel Green Power,25.9008,-98.4705,gem_wind
+260078,San Carlos wind farm (Mexico),Wind,198.0,"MW, basis not stated",operating,,Acciona Energía SAU [100%],Acciona Energía,24.5282,-99.215,gem_wind
+260079,San Jacinto wind farm,Wind,21.0,"MW, basis not stated",operating,,Aldesa Energías Renovables de Mexico SA de CV [100%],Aldesa Energías Renovables de Mexico,16.1584,-93.9376,gem_wind
+260080,San Pedro wind farm (Mexico),Wind,30.0,"MW, basis not stated",operating,,Elawan Energy SL [100%],Elawan Energy,20.3456,-100.3485,gem_wind
+260082,Santa Cruz wind farm (Mexico),Wind,138.6,"MW, basis not stated",operating,,Acciona Energía SAU [100%],Acciona Energía,25.6956,-98.2306,gem_wind
+260083,Santiago Eolico wind farm,Wind,105.0,"MW, basis not stated",operating,2021.0,Iberdrola Renovables Energia SA [100%],Iberdrola México,21.7134,-101.2441,gem_wind
+260085,Sierra Juarez wind farm,Wind,263.0,"MW, basis not stated",operating,2015.0,Infraestructura Energética Nova SAPI de CV [100%],Infraestructura Energética Nova; Sempra Energy,32.5647,-116.065,gem_wind
+260087,Tizimin wind farm,Wind,76.0,"MW, basis not stated",operating,2020.0,,,21.4623,-87.9941,gem_wind
+260088,Tres Mesas wind farm,Wind,302.0,"MW, basis not stated",operating,2017.0,GBM Infraestructura; Goldman Sachs Group Inc; ENGIE SA [100%],Engie México,23.3806,-98.8953,gem_wind
+260089,Ventika wind farm,Wind,252.0,"MW, basis not stated",operating,2016.0,Infraestructura Energética Nova SAPI de CV [100%],Cemex Energia,25.9058,-98.7909,gem_wind
+260090,Vicente Guerrero wind farm,Wind,118.0,"MW, basis not stated",operating,2019.0,Organizacion Soriana [100%],Organizacion Soriana,23.7183,-98.8765,gem_wind
+260091,Vientos de Coahuila wind farm,Wind,90.0,"MW, basis not stated",operating,2022.0,,,25.8258,-101.4555,gem_wind
+260092,Vientos Del Altiplano wind farm,Wind,100.0,"MW, basis not stated",operating,2016.0,Enel Green Power SpA [100%],Enel Green Power,23.8794,-101.5149,gem_wind
+268095,Ambrosio Figueroa hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,1965.0,Comisión Federal de Electricidad EPE,,17.1171,-99.5644,gem_hydro
+268100,Chicoasén 2 hydroelectric plant,Hydro,240.0,"MW, basis not stated",construction,,Comisión Federal de Electricidad EPE [100%],,16.9853,-93.1626,gem_hydro
+268121,PCH Veracruz hydroelectric plant,Hydro,35.0,"MW, basis not stated",operating,2014.0,Electricidad del Golfo S de RL de CV,,18.6213,-97.0003,gem_hydro
+268123,Proyecto Atexcaco hydroelectric plant,Hydro,36.0,"MW, basis not stated",operating,2011.0,Autlán Energy,,19.9119,-97.4229,gem_hydro
+268125,Santa María hydroelectric plant,Hydro,30.0,"MW, basis not stated",construction,,Comisión Federal de Electricidad EPE,,23.1024,-105.6774,gem_hydro
+268126,Tatatila hydroelectric plant,Hydro,30.0,"MW, basis not stated",construction,,Hidro Parsifal SAPI de CV,,19.7315,-97.1034,gem_hydro
+268129,Tingambato hydroelectric plant,Hydro,45.0,"MW, basis not stated",operating,1955.0,Comisión Federal de Electricidad EPE,,19.0819,-100.4057,gem_hydro
+270301,Cerro Prieto 2 geothermal power plant,"Other (biomass, waste, geothermal, ...)",220.0,"MW, basis not stated",operating,1986.0,Comision Federal De Electricidad [100%],Comision Federal De Electricidad,32.4047,-115.211,gem_geothermal
+270302,Cerro Prieto 3 geothermal power plant,"Other (biomass, waste, geothermal, ...)",220.0,"MW, basis not stated",operating,1986.0,Comision Federal De Electricidad,Comision Federal De Electricidad,32.4126,-115.243,gem_geothermal
+270304,Cerro Prieto 5 geothermal power plant,"Other (biomass, waste, geothermal, ...)",100.0,"MW, basis not stated",operating,2012.0,Comision Federal De Electricidad,Comision Federal De Electricidad,32.39169,-115.269,gem_geothermal
+270320,Domo San Pedro geothermal power plant,"Other (biomass, waste, geothermal, ...)",26.0,"MW, basis not stated",operating,2016.0,,,21.1858601330353,-104.72,gem_geothermal
+270387,Los Humeros 2 geothermal power plant,"Other (biomass, waste, geothermal, ...)",50.0,"MW, basis not stated",operating,,Comision Federal De Electricidad [100%],Comision Federal De Electricidad,19.67128,-97.4557,gem_geothermal
+270879,Bioeléctrica de Occidente power station,"Other (biomass, waste, geothermal, ...)",35.4,"MW, basis not stated",operating,2016.0,Bioeléctrica de Occidente SA de CV [100%],,21.5842403,-104.8231909,gem_bioenergy
+272083,Ingenio Pánuco power station,"Other (biomass, waste, geothermal, ...)",40.0,"MW, basis not stated",operating,2011.0,Grupo Pantaleón [100%],Grupo Pantaleón,22.0188,-98.1806,gem_bioenergy
+272905,Plan de San Juis power station,"Other (biomass, waste, geothermal, ...)",20.0,"MW, basis not stated",operating,2022.0,Promotora Industrial Azucarera SA de CV [100%],,22.2168154,-99.2330473,gem_bioenergy
+272941,PTAR Agua Prieta power station,"Other (biomass, waste, geothermal, ...)",11.4,"MW, basis not stated",operating,2013.0,Comisión Federal de Electricidad EPE [100%],,20.7694361,-103.3360514,gem_bioenergy
+272942,PTAR Atotonilco power station,"Other (biomass, waste, geothermal, ...)",33.0,"MW, basis not stated",operating,2017.0,Aguas Tratadas del Valle de México SA de CV [100%],Aguas Tratadas del Valle de México,19.9582,-99.2946,gem_bioenergy
+273082,San Nicolás Sugar power station,"Other (biomass, waste, geothermal, ...)",31.5,"MW, basis not stated",operating,1980.0,ASR Group International Inc [100%],ASR Group International,18.7882808,-96.8976555,gem_bioenergy
+273085,San Rafael de Pucté power station,"Other (biomass, waste, geothermal, ...)",49.0,"MW, basis not stated",operating,1991.0,Beta San Miguel SA de CV [100%],Beta San Miguel,18.2763,-88.6841,gem_bioenergy
+273533,Tampico Renewable Energy Tamaulipas power station,"Other (biomass, waste, geothermal, ...)",74.0,"MW, basis not stated",construction,,Tampico Renewable Energy SAPI de CV [100%],Tampico Renewable Energy,22.7286,-98.9819,gem_bioenergy
+278818,Abent 3t power station,Gas,266.0,"MW, basis not stated",operating,2018.0,Abent 3t SAPI de CV [100%],,17.858694,-93.113803,gem_gogpt
+278820,Agua Prieta II power station,Gas,409.0,"MW, basis not stated",operating,2015.0,Comisión Federal de Electricidad EPE [100%],,31.265598,-109.591063,gem_gogpt
+278821,Altamira Dynasol cogeneration power station,Gas,57.0,"MW, basis not stated",operating,2017.0,Cox Asset Mexico SA de CV [100%],Cox Asset Mexico,22.447376,-97.970472,gem_gogpt
+278825,Altamira power station,Gas,500.0,"MW, basis not stated",operating,1978.0,Comisión Federal de Electricidad EPE [100%],,22.434583,-98.006686,gem_gogpt
+278826,Amaunet power station,Gas,135.0,"MW, basis not stated",operating,2021.0,Comisión Federal de Electricidad EPE [100%],,24.19716,-110.259054,gem_gogpt
+278828,Baja California III power station,Gas,324.0,"MW, basis not stated",operating,2017.0,Mexico Infrastructure Partners SAPI de CV [100%],,31.992311,-116.854077,gem_gogpt
+278829,Bajío cogeneration power station,Gas,52.0,"MW, basis not stated",operating,2018.0,Cox Asset Mexico SA de CV [100%],Cox Asset Mexico,20.380952,-99.977705,gem_gogpt
+278830,Bajío power station,Gas,728.0,"MW, basis not stated",operating,2002.0,Saavi Energia S de RL de CV [100%],,21.245493,-100.610703,gem_gogpt
+278831,Braskem Idesa power station,Gas,175.6,"MW, basis not stated",operating,2016.0,Braskem Idesa SAPI [100%],,18.066836,-94.37352,gem_gogpt
+278832,CCC El Sauz II power station,Gas,246.2,"MW, basis not stated",operating,2025.0,Comisión Federal de Electricidad EPE [100%],,20.457545,-100.120608,gem_gogpt
+278833,CCC González Ortega power station,Gas,768.8,"MW, basis not stated",operating,2026.0,Comisión Federal de Electricidad EPE [100%],,32.546817,-115.353009,gem_gogpt
+278834,CCC Lerdo power station,Gas,363.4,"MW, basis not stated",construction,2027.0,Comisión Federal de Electricidad EPE [100%],,25.496664,-103.568942,gem_gogpt
+278835,CCC Mérida power station,Gas,564.6,"MW, basis not stated",operating,2026.0,Comisión Federal de Electricidad EPE [100%],,20.92715,-89.687894,gem_gogpt
+278836,CCC Norte-III power station,Gas,906.0,"MW, basis not stated",operating,2020.0,Abeinsa Juárez N-III SA de CV [100%],NAES Mexico,31.473111,-106.4705358,gem_gogpt
+278837,CCC Riviera Maya (Valladolid) power station,Gas,1131.9,"MW, basis not stated",construction,2027.0,Comisión Federal de Electricidad EPE [100%],,20.697929,-88.269832,gem_gogpt
+278838,CCC Salamanca power station,Gas,927.1,"MW, basis not stated",operating,2025.0,Comisión Federal de Electricidad EPE [100%],,20.567968,-101.172875,gem_gogpt
+278839,CCC San Luis Potosí power station,Gas,437.2,"MW, basis not stated",operating,2025.0,Comisión Federal de Electricidad EPE [100%],,21.834662,-100.933839,gem_gogpt
+278840,CCC San Luis Río Colorado power station,Gas,648.0,"MW, basis not stated",construction,2027.0,Comisión Federal de Electricidad EPE [100%],,32.420549,-114.714932,gem_gogpt
+278841,CCC Tuxpan I power station,Gas,1151.3,"MW, basis not stated",construction,2026.0,Comisión Federal de Electricidad EPE [100%],,21.0106971,-97.3300535,gem_gogpt
+278842,CELCSA cogeneration power station,Gas,104.0,"MW, basis not stated",operating,2014.0,ContourGlobal Terra 3 SARL [100%],,18.039337,-94.597207,gem_gogpt
+278844,Campeche power station,Oil,275.0,"MW, basis not stated",operating,2003.0,Saavi Energia S de RL de CV [100%],,17.939722,-91.733056,gem_gogpt
+278846,Centro Morelos (Huexca) power station,Gas,656.0,"MW, basis not stated",operating,2021.0,Comisión Federal de Electricidad EPE [100%],,18.801333,-98.878167,gem_gogpt
+278849,Cogen Altamira power station,Gas,414.0,"MW, basis not stated",operating,2019.0,Cogeneración de Altamira SA de CV [100%],,22.375297,-97.890932,gem_gogpt
+278850,Cogen Salamanca power station,Gas,393.0,"MW, basis not stated",operating,2017.0,Comisión Federal de Electricidad EPE [100%],,20.578846,-101.164444,gem_gogpt
+278852,Cogeneración Refinería Olmeca Dos Bocas,Gas,341.0,"MW, basis not stated",construction,2026.0,Pemex-Transformación Industrial SA de CV [100%],,18.418663,-93.203974,gem_gogpt
+278854,Complejo Petroquímico Cosoleacaque power station,Gas,59.6,"MW, basis not stated",operating,2007.0,Pemex-Transformación Industrial SA de CV [100%],,17.999187,-94.56323,gem_gogpt
+278855,Complejo Petroquímico Independencia power station,Gas,54.0,"MW, basis not stated",operating,2007.0,Pemex-Transformación Industrial SA de CV [100%],,19.254771,-98.416127,gem_gogpt
+278857,Cydsa cogeneration Plant,Gas,114.0,"MW, basis not stated",operating,2014.0,Cydsa SAB de CV [100%],,18.105472,-94.392037,gem_gogpt
+278858,Deacero power station,Gas,200.0,"MW, basis not stated",operating,2015.0,Energía de Ramos SAPI de CV [100%],Energía de Ramos,25.598554,-100.930568,gem_gogpt
+278860,Dulces Nombres (Monterrey) power station,Gas,1008.0,"MW, basis not stated",operating,2002.0,Mexico Infrastructure Partners SAPI de CV [100%],,25.718855,-100.096294,gem_gogpt
+278862,EVM-II power station,Gas,850.0,"MW, basis not stated",operating,2021.0,Valia Energía [100%],Energia Del Valle de Mexico,19.74635,-98.674624,gem_gogpt
+278863,El Carmen Nuevo Leon power station,Gas,866.0,"MW, basis not stated",operating,2019.0,Cox Asset Mexico SA de CV [100%],Cox Asset Mexico,25.869982,-100.358834,gem_gogpt
+278866,Empalme I power station,Gas,770.0,"MW, basis not stated",operating,2017.0,Comisión Federal de Electricidad EPE [100%],,27.925942,-110.780284,gem_gogpt
+278867,Empalme II power station,Gas,791.0,"MW, basis not stated",operating,2018.0,Comisión Federal de Electricidad EPE [100%],,27.926284,-110.783284,gem_gogpt
+278868,Energía Infra cogeneration power station,Gas,145.0,"MW, basis not stated",operating,2017.0,Energía Infra SAPI de CV [100%],,18.081408,-94.381066,gem_gogpt
+278872,Generadora Pondercel power station,Gas,65.0,"MW, basis not stated",operating,2007.0,Generadora Pondercel SA de CV [100%],,28.480562,-106.731091,gem_gogpt
+278880,Juan de Dios Bátiz Paredes power station,Gas,320.0,"MW, basis not stated",operating,1995.0,Comisión Federal de Electricidad EPE [100%],,25.607934,-109.051507,gem_gogpt
+278881,La Caridad power station,Gas,516.2,"MW, basis not stated",operating,2013.0,Minera México [100%],Global Power Generation,30.522329,-109.620208,gem_gogpt
+278882,La Estrella mobile power station,Gas,180.7,"MW, basis not stated",operating,2025.0,Comisión Federal de Electricidad EPE [100%],Golden Route Oil and Gas,32.491111,-116.728333,gem_gogpt
+278883,La Herradura mobile power station,Gas,176.4,"MW, basis not stated",operating,2025.0,Comisión Federal de Electricidad EPE [100%],PYE Electrificaciones,32.490833,-116.731111,gem_gogpt
+278885,La Rosita power station,Gas,1405.0,"MW, basis not stated",operating,2003.0,Saavi Energia S de RL de CV [100%],"Energía de Baja California, S. de R. L. de C. V.; Energía Azteca X, S. A. de C. V.",32.598221,-115.629682,gem_gogpt
+278886,Los Ramones power station,Gas,554.0,"MW, basis not stated",operating,2020.0,Invenergy Services LLC [100%],Compañía de Electricidad Los Ramones,25.67369,-99.459891,gem_gogpt
+278892,Nizuc mobile power station,Oil,56.5,"MW, basis not stated",operating,2025.0,Comisión Federal de Electricidad EPE [100%],Mejicali Turbine Energy,21.069167,-86.846206,gem_gogpt
+278893,Noreste (Escobedo) power station,Gas,878.0,"MW, basis not stated",operating,2019.0,Mexico Infrastructure Partners SAPI de CV [100%],Iberdrola Energía Escobedo,25.866804,-100.369551,gem_gogpt
+278896,Parque Industrial power plant,Gas,220.0,"MW, basis not stated",operating,2023.0,Comisión Federal de Electricidad EPE [100%],,32.41754,-114.71719,gem_gogpt
+278897,Pemcorp Energy power station,Gas,130.9,"MW, basis not stated",operating,2018.0,Arroyo Energy Investment Partners LLC [100%],Pemcorp Energy,25.744821,-100.05686,gem_gogpt
+278898,Pesquería power station,Gas,900.0,"MW, basis not stated",operating,2016.0,Techgen SA de CV [100%],,25.721429,-99.972096,gem_gogpt
+278899,Poza Rica power station,Gas,232.0,"MW, basis not stated",operating,2016.0,Comisión Federal de Electricidad EPE [100%],,20.525792,-97.4933,gem_gogpt
+278901,Puerto Libertad power station,Gas,632.0,"MW, basis not stated",operating,1985.0,Comisión Federal de Electricidad EPE [100%],,29.907039,-112.693327,gem_gogpt
+278903,Ramos cogeneration power station,Gas,52.0,"MW, basis not stated",operating,2016.0,Cox Asset Mexico SA de CV [100%],Cox Asset Mexico,25.59547,-100.888213,gem_gogpt
+278906,Refinería General Lázaro Cárdenas power station,Gas,64.0,"MW, basis not stated",operating,2007.0,Pemex-Transformación Industrial SA de CV [100%],,17.985339,-94.533994,gem_gogpt
+278907,Refinería Hector Lara Sosa power station,Gas,79.0,"MW, basis not stated",operating,2007.0,Pemex-Transformación Industrial SA de CV [100%],,25.5867,-99.945902,gem_gogpt
+278909,Río Bravo II (Anahuac) power station,Gas,495.0,"MW, basis not stated",operating,2002.0,Valia Energía [100%],Central Anáhuac,25.801034,-97.782553,gem_gogpt
+278912,Salamanca CFE power station,Gas,550.0,"MW, basis not stated",operating,1977.0,Comisión Federal de Electricidad EPE [100%],,20.56939,-101.170751,gem_gogpt
+278916,San Luis de la Paz power station,Gas,242.0,"MW, basis not stated",operating,2015.0,Saavi Energia S de RL de CV [100%],,21.24428,-100.60883,gem_gogpt
+278917,Tamazunchale II power station,Gas,514.0,"MW, basis not stated",operating,2022.0,Mexico Infrastructure Partners SAPI de CV [100%],,21.31385,-98.757822,gem_gogpt
+278920,Ternium Monterrey power station,Gas,50.0,"MW, basis not stated",operating,1992.0,Ternium México SA de CV [100%],,25.721389,-100.304218,gem_gogpt
+278921,Tierra Mojada power station,Gas,874.0,"MW, basis not stated",operating,2020.0,Saavi Energia S de RL de CV [100%],,20.551877,-103.07476,gem_gogpt
+278922,Topolobampo II power station,Gas,917.0,"MW, basis not stated",operating,2019.0,Mexico Infrastructure Partners SAPI de CV [100%],Iberdrola Energía Noroeste,25.973923,-108.991814,gem_gogpt
+278923,Topolobampo III power station,Gas,766.0,"MW, basis not stated",operating,2024.0,Mexico Infrastructure Partners SAPI de CV [100%],,25.973403,-108.995058,gem_gogpt
+278932,Xcalacoco mobile power station,Oil,52.8,"MW, basis not stated",operating,2025.0,Comisión Federal de Electricidad EPE [100%],Mejicali Turbine Energy,20.775741,-86.965389,gem_gogpt
+281550,CCI Baja California Sur power station,Oil,235.5,"MW, basis not stated",operating,2005.0,Comisión Federal de Electricidad EPE [100%],CFE Generación III,24.19779,-110.258677,gem_gogpt
+281551,CTG González Ortega power station,Gas,330.4,"MW, basis not stated",operating,2021.0,Comisión Federal de Electricidad EPE [100%],,32.56682,-115.289874,gem_gogpt
+281552,Cancún I power station,Oil,72.0,"MW, basis not stated",operating,1979.0,Comisión Federal de Electricidad EPE [100%],,21.132888,-86.832209,gem_gogpt

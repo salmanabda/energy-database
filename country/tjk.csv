@@ -1,0 +1,20 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+95464,Asht solar power plant 250 MW,Solar PV,250.0,"MW, basis not stated",,,,,40.670727,70.404071,osm
+143679,Baipaza hydroelectric plant,Hydro,600.0,"MW, basis not stated",operating,1985.0,"OSHC ""Barki Tojik"" [100%]",,38.2674,69.1237,"gem_hydro, gppd"
+143680,Dushanbe,Oil,430.0,"MW, basis not stated",,,Barki Tojik,,38.6106,68.7726,gppd
+143681,Sarband hydroelectric plant,Hydro,240.0,"MW, basis not stated",operating,1962.0,"OSHC ""Barki Tojik"" [100%]",,37.8839,68.937,"gem_hydro, gppd"
+143682,Kairakkum hydroelectric plant,Hydro,174.0,"MW, basis not stated",operating,1956.0,"OSHC ""Barki Tojik"" [100%]",,40.2759,69.815,"gem_hydro, gppd"
+143683,Khorog,Hydro,10.0,"MW, basis not stated",,,Pamir Energy (PPP set up by AKFED and IFC),,37.4897,71.553,gppd
+143684,Nurek hydroelectric plant,Hydro,2700.0,"MW, basis not stated",operating,1972.0,"OSHC ""Barki Tojik"" [100%]",,38.3717,69.3481,"gem_hydro, gppd"
+143685,Sangtuda-1 hydroelectric plant,Hydro,670.0,"MW, basis not stated",operating,2008.0,"Rosatom State Nuclear Energy CORP (ROSATOM) [60%]; Inter RAO PJSC [15%]; OSHC ""Barki Tojik"" [25%]",,38.0435,69.0583,"gem_hydro, gppd"
+143686,Varzob 1,Hydro,11.0,"MW, basis not stated",,,Barki Tojik,,38.586,68.7785,gppd
+143687,Varzob 2,Hydro,14.4,"MW, basis not stated",,,Barki Tojik,,38.6122,68.7767,gppd
+143688,Yavan,Oil,180.0,"MW, basis not stated",,1969.0,Barki Tojik,,38.296,68.932,gppd
+269288,Fandaryo hydroelectric plant,Hydro,135.0,"MW, basis not stated",construction,2029.0,"OSHC ""Barki Tojik"" [100%]",,39.3926,68.5396,gem_hydro
+269291,Rogun hydroelectric plant,Hydro,1200.0,"MW, basis not stated",operating,2018.0,State Committee on Investment and State Property Management (SCI) of the Republic of Tajikistan [100%],,38.6819,69.7714,gem_hydro
+269293,Sangtuda-2 hydroelectric plant,Hydro,220.0,"MW, basis not stated",operating,2011.0,"Sangob OSHC ""Barki Tojik"" [100%]",,37.9708,69.0269,gem_hydro
+269295,Sharshara hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,1958.0,,,37.7222,68.8502,gem_hydro
+269296,Yovon hydroelectric plant,Hydro,160.0,"MW, basis not stated",construction,,"OSHC ""Barki Tojik"" [100%]",,40.2079,69.5086,gem_hydro
+276317,Dushanbe-2 power station,Coal,400.0,"MW, basis not stated",operating,2014.0,Barqi Tojik OJSC [100%],,38.610817,68.771867,gem_coal
+279863,Dushanbe-1 power station,Gas,86.0,"MW, basis not stated",operating,1961.0,Dushanbinskaya Heat Station OJSC [100%],,38.55642,68.775919,gem_gogpt
+279864,Yavan power station,Gas,120.0,"MW, basis not stated",operating,1968.0,Yavanskaya CHPP OJSC [100%],Yavanskaya CHPP,38.29656,68.931589,gem_gogpt

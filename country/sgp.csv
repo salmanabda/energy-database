@@ -1,0 +1,117 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+31873,3M solar project,Solar PV,2.2,MWdc,operating,2018.0,,,1.32789,103.632746,"gem_gspt, osm"
+31874,3M@ Tuas Link solar project,Solar PV,2.2,MWdc,operating,2018.0,,,1.34,103.644534,"gem_gspt, osm"
+31875,Tengeh Reservoir solar farm,Solar PV,60.0,MWdc,operating,2021.0,Sembcorp Solar Singapore Pte Ltd [100%],Sembcorp Solar Singapore,1.349159,103.645232,"gem_gspt, osm"
+31876,Floating Solar PV Testbed,Solar PV,1.0,MWdc,,2016.0,,SERIS,1.349787,103.639624,osm
+31878,SolarLand Phase 1,Solar PV,5.3,"MW, basis not stated",,2019.0,JTC Corporation,JTC Corporation,1.287672,103.724281,osm
+31879,Greenphyto solar project,Solar PV,1.2,MWdc,operating,2024.0,,SolarGy,1.320108,103.716524,"gem_gspt, osm"
+31887,Sunseap offshore floating solar farm,Solar PV,5.0,MWdc,,,,,1.460772,103.787716,osm
+31888,,Solar PV,7.2,MWdc,,2023.0,,EDPR APAC,1.313827,103.864212,osm
+31889,,Solar PV,1.5,MWdc,,,,,1.416629,103.858447,osm
+36219,SolarLand 2,Solar PV,19.2,"MW, basis not stated",,,,Terrenus Energy,1.340098,103.968234,osm
+36220,Bedok Floating Solar System,Solar PV,1.5,MWdc,,,,,1.343421,103.921142,osm
+142410,Jurong Island power station,Gas,930.0,"MW, basis not stated",operating,2014.0,PacificLight Power Pte Ltd [100%],,1.283953,103.7243574,"gem_gogpt, gppd"
+142411,Keppel Merlimau cogeneration power station,Gas,1300.0,"MW, basis not stated",operating,2007.0,Keppel Merlimau Cogen Pte Ltd [100%],,1.2824,103.675,"gem_gogpt, gppd"
+142412,Keppel Seghers Tuas power Station,"Other (biomass, waste, geothermal, ...)",22.0,"MW, basis not stated",operating,2009.0,,Keppel Infrastructure Trust Management,1.2975374,103.6222798,"gem_bioenergy, gppd"
+142413,Pasir Panjang Gas Turbine Power Station Singapore,Gas,210.0,"MW, basis not stated",,,,,1.2715,103.7989,gppd
+142414,Singapore Chemical power station,Gas,444.0,"MW, basis not stated",operating,2012.0,Exxon Mobil Corp [100%],,1.268001,103.68898,"gem_gogpt, gppd"
+142416,Pulau Seraya power station,Oil,3790.0,"MW, basis not stated",operating,1988.0,YTL PowerSeraya Pte Ltd [100%],,1.279379,103.727125,"gem_gogpt, gppd"
+142417,Pulau Sakra power station,Gas,815.0,"MW, basis not stated",operating,2001.0,Sembcorp Industries Ltd [100%],,1.254005,103.700411,"gem_gogpt, gppd"
+142418,Senoko power station,Gas,3292.0,"MW, basis not stated",operating,1996.0,Senoko Energy Pte Ltd [100%],,1.4655,103.7996,"gem_gogpt, gppd"
+142419,Senoko Thermal Power Station Singapore,Oil,500.0,"MW, basis not stated",,,,,1.464,103.7976,gppd
+142420,Senoko Waste to Energy power station,"Other (biomass, waste, geothermal, ...)",56.0,"MW, basis not stated",operating,1992.0,Keppel Infrastructure Trust Management Pte Ltd [100%],Keppel Infrastructure Trust Management,1.4622369,103.7948863,"gem_bioenergy, gppd"
+142421,Tuas power station,Gas,2478.0,"MW, basis not stated",operating,1999.0,Tuas Power Ltd [100%],,1.288768,103.641415,"gem_gogpt, gppd"
+142422,Tuas Oil Power Station Singapore,Oil,1200.0,"MW, basis not stated",,,,,1.2896,103.6397,gppd
+142423,Tuas South Waste-to-Energy power station,"Other (biomass, waste, geothermal, ...)",80.0,"MW, basis not stated",operating,2000.0,National Environment Agency (Singapore) [100%],Singapore Waste and Resource Management Department,1.2961,103.6206,"gem_bioenergy, gppd"
+152614,Woodlands Utility-Scale Energy Storage System Test-bed,Storage (BESS),2.4,"MW, basis not stated",,2020.0,Sunseap,Sunseap,1.446046,103.771943,osm
+181305,Singtel Bedok Data Center,Data center,,,,,,,1.319675,103.9298,osm_dc
+175327,Inap Data Center,Data center,,,,,,,1.295405,103.78983,osm_dc
+175741,Inap Data Center,Data center,,,,,,,1.322665,103.921051,osm_dc
+181308,Starhub Data Center @ Kaki Bukit,Data center,,,,,,,1.321531,103.889512,osm_dc
+176087,Ascenix,Data center,,,,,,,1.310656,103.865952,osm_dc
+181310,Amazon SIN4,Data center,,,,,,,1.335397,103.890335,osm_dc
+178954,China Mobile International Singapore Data Center,Data center,,,,,,,1.337178,103.894425,osm_dc
+181312,STT Tai Seng 2,Data center,,,,,,,1.336574,103.894016,osm_dc
+178004,Starhub Data Center @ Ang Mo Kio,Data center,,,,,,,1.37569,103.869832,osm_dc
+181314,Starhub Data Center @ One North,Data center,,,,,,,1.292171,103.791736,osm_dc
+181315,Starhub Data Center @ Loyang,Data center,,,,,,,1.374594,103.965275,osm_dc
+178644,Starhub Data Center @ Tai Seng,Data center,,,,,,,1.337823,103.893829,osm_dc
+178090,M1 Next-Gen Data Center,Data center,,,,,,,1.32522,103.748797,osm_dc
+181318,Amazon SIN3,Data center,,,,,,,1.34053,103.944283,osm_dc
+181319,PrincetonDG SG1 Singapore,Data center,,,,,,,1.378165,103.872854,osm_dc
+181320,AIMS,Data center,,,,,,,1.336875,103.893269,osm_dc
+177309,Amazon SIN5,Data center,,,,,,,1.336682,103.893767,osm_dc
+177014,Digital Realty Data Center,Data center,,,,,,,1.370768,103.968471,osm_dc
+180976,Telin-2 Data Centre,Data center,,,,,,Telin Singapore,1.336605,103.893943,osm_dc
+175385,Global Switch,Data center,,,,,,,1.336636,103.893873,osm_dc
+177552,Epsilon Telecommunications Singapore Data Center,Data center,,,,,,,1.351451,103.86155,osm_dc
+181327,Singtel Kim Chuan Telecommunications Centre,Data center,,,,,,,1.339393,103.889998,osm_dc
+181328,Singtel Kim Chuan Telecommunications Centre,Data center,,,,,,,1.340278,103.888952,osm_dc
+177088,Cyxtera Singapore Data Center Campus SIN1,Data center,,,,,,,1.338553,103.893651,osm_dc
+181330,Equinix Data Center SG4,Data center,,,,,,Equinix,1.338923,103.893166,osm_dc
+175612,Equinix Data Center SG2,Data center,,,,,,,1.321341,103.695816,osm_dc
+181735,,Data center,,,,,,,1.345729,103.688374,osm_dc
+177314,Keppel DC Singapore 1,Data center,,,,,Keppel DC REIT,Keppel Data Centres,1.375541,103.874957,osm_dc
+182377,Nxera DC Tuas,Data center,,,,2026.0,Singtel,Nxera,1.320608,103.656212,osm_dc
+178043,STT Defu 2,Data center,,,,2018.0,,ST Telemedia Global Data Centres,1.349963,103.891366,osm_dc
+182391,Digital Loyang 1,Data center,,,,,,Digital Realty,1.37097,103.968269,osm_dc
+177313,Keppel DC Singapore 4,Data center,,,,,Keppel DC REIT,Keppel Data Centres,1.342064,103.943851,osm_dc
+178860,Keppel DC Singapore 3,Data center,,,,,Keppel DC REIT,Keppel Data Centres,1.340176,103.944103,osm_dc
+178859,Keppel DC Singapore 2,Data center,,,,,Keppel DC REIT,Keppel Data Centres,1.34038,103.944461,osm_dc
+182526,STT Defu 1,Data center,,,,2016.0,,ST Telemedia Global Data Centres,1.349434,103.891265,osm_dc
+179734,STT Defu 3,Data center,,,,2022.0,,ST Telemedia Global Data Centres,1.350293,103.8915,osm_dc
+177925,Iron Mountain Data Centers SIN-1,Data center,,,,,,,1.375868,103.871236,osm_dc
+176609,Jurong Data Center,Data center,,,,,,Digital Realty,1.327713,103.746033,osm_dc
+182729,,Data center,,,,,,CapitaLand,1.340179,103.888813,osm_dc
+177089,STT MediaHub,Data center,,,,,,ST Telemedia Global Data Centres,1.292241,103.791888,osm_dc
+176544,Equinix Data Center SG3,Data center,,,,,,Equinix,1.296087,103.790779,osm_dc
+178861,Keppel DC Singapore 5,Data center,,,,,Keppel DC REIT,Keppel Data Centres,1.31958,103.700204,osm_dc
+183098,STT Tai Seng 1,Data center,,,,,,ST Telemedia Global Data Centres,1.33547,103.890489,osm_dc
+178732,NeutraDC SNG-1,Data center,,,,,,NeutraDC,1.352989,103.974845,osm_dc
+178507,Equinix Data Center SG4,Data center,,,,,,Equinix,1.338987,103.8932,osm_dc
+183118,,Data center,,,,,,CapitaLand,1.3387,103.893869,osm_dc
+177228,Racks Central SGP,Data center,,,,,AIMS APAC REIT,Racks Central,1.33695,103.893294,osm_dc
+183120,,Data center,,,,,,Global Switch,1.336782,103.894016,osm_dc
+183121,,Data center,,,,2019.0,,China Mobile International,1.337103,103.894567,osm_dc
+178222,Nxera DC West,Data center,,,,,Singtel,Nxera,1.325044,103.721615,osm_dc
+183312,,Data center,,,,,,Google,1.351287,103.709602,osm_dc
+183341,,Data center,,,,2017.0,,OCBC,1.370235,103.967067,osm_dc
+178626,Big Data Exchange Singapore Data Center SIN1,Data center,,,,,,BDx,1.32394,103.891674,osm_dc
+183570,Global Switch Singapore Woodlands,Data center,,,,,,,1.429174,103.798408,osm_dc
+177478,NeutraDC SNG-3,Data center,,,,,,NeutraDC,1.316697,103.701477,osm_dc
+179032,Equinix Singapore SG5,Data center,,,,2021.0,,Equinix,1.317264,103.701516,osm_dc
+184013,,Data center,,,,,,,1.377221,103.96851,osm_dc
+184014,,Data center,,,,,,,1.377607,103.968154,osm_dc
+184016,Digital Loyang 2,Data center,,,,,,Digital Realty,1.370777,103.966324,osm_dc
+184017,Google Jurong West Data Center,Data center,,,,,,Google,1.351646,103.710016,osm_dc
+184105,Meta Singapore Data Center,Data center,,,,,,Meta,1.317162,103.702963,osm_dc
+180163,STT Loyang,Data center,,,,,,ST Telemedia Global Data Centres,1.372286,103.964755,osm_dc
+184628,Keppel DC Singapore 7,Data center,,,,,Keppel DC REIT,Keppel Data Centres,1.325177,103.877023,osm_dc
+185418,Google Data Centre,Data center,,,,,,Google,1.323744,103.6951,osm_dc
+185548,Equinix Data Center SG6,Data center,,,,,,Equinix,1.325843,103.713174,osm_dc
+185549,,Data center,,,,,,Amazon Web Services,1.3757,103.969862,osm_dc
+185561,Keppel DC Singapore 8,Data center,,,,2024.0,Keppel DC REIT,Keppel Data Centres,1.325027,103.876453,osm_dc
+185883,,Data center,,,,,,Google,1.351988,103.71058,osm_dc
+178886,AirTrunk Singapore SGP1,Data center,,,,,,AirTrunk,1.377411,103.968331,osm_dc
+238048,Asia Pacific Breweries Singapore solar project,Solar PV,2.2,MWdc,operating,2016.0,,,1.3294,103.6482,gem_gspt
+238049,Asia Pacific Breweries solar project,Solar PV,2.2,MWdc,operating,2015.0,,,1.3294,103.6482,gem_gspt
+238059,Constellar Venues at Singapore EXPO solar project,Solar PV,9.7,MWdc,operating,2023.0,Sinenergy Holdings,,1.3379,103.9625,gem_gspt
+238063,Dril-Quip solar project,Solar PV,2.4,MWdc,operating,2022.0,,Energetix,1.3294,103.6482,gem_gspt
+238064,Dyson solar project,Solar PV,2.0,MWdc,operating,2024.0,,SolarGy,1.3294,103.6482,gem_gspt
+238082,Keystone Cable solar project,Solar PV,2.0,MWdc,operating,2022.0,,Energetix,1.4653,103.8065,gem_gspt
+238085,Lumileds solar project,Solar PV,1.4,MWdc,operating,2022.0,,Energetix,1.4407,103.8351,gem_gspt
+238086,Mandai Depot solar project,Solar PV,2.8,MWdc,operating,2016.0,,,1.3409,103.8304,gem_gspt
+238087,Mandai MRT Depot solar project,Solar PV,2.8,MWdc,operating,2018.0,,,1.3409,103.8304,gem_gspt
+238095,REC Solar,Solar PV,2.4,MWdc,operating,2018.0,,,1.3294,103.6482,gem_gspt
+238121,Wilmar solar project,Solar PV,1.9,MWdc,operating,2024.0,,SolarGy,1.3348,103.6486,gem_gspt
+238122,YCH solar project,Solar PV,2.8,MWdc,operating,2018.0,,,1.2706,103.6989,gem_gspt
+272995,RExus power station,"Other (biomass, waste, geothermal, ...)",13.0,"MW, basis not stated",construction,2026.0,Sobono Bioenergy Pte Ltd [50%]; V8 Environmental Pte Ltd [50%],,1.3716624,103.7972148,gem_bioenergy
+273558,Tembusu Multi-Utilities Cogen Complex power station,"Other (biomass, waste, geothermal, ...)",160.0,"MW, basis not stated",operating,2014.0,Tuas Power Ltd [100%],,1.2652379,103.6734969,gem_bioenergy
+273631,Tuas NEXUS power station,"Other (biomass, waste, geothermal, ...)",80.0,"MW, basis not stated",construction,2027.0,,,1.2828,103.6462,gem_bioenergy
+273632,TuasOne Waste-to-Energy power station,"Other (biomass, waste, geothermal, ...)",120.0,"MW, basis not stated",operating,2021.0,unknown [100%],Mitsubishi Heavy Industries Environmental & Chemical Engineering ECO Creation Singapore,1.299,103.6212,gem_bioenergy
+279608,Jurong Power Station,Oil,180.0,"MW, basis not stated",operating,,YTL PowerSeraya Pte Ltd [100%],,1.31,103.71,gem_gogpt
+279610,Keppel Sakra cogeneration power station,Gas,600.0,"MW, basis not stated",operating,2026.0,Keppel Sakra Cogen (KSC) Pte Ltd [100%],,1.2639553,103.6959014,gem_gogpt
+279611,Meranti gas turbine power station,Gas,682.0,"MW, basis not stated",operating,2025.0,Meranti Power Pte Ltd [100%],,1.2360873,103.6771997,gem_gogpt
+279614,Sembcorp Banyan cogeneration power station,Gas,404.0,"MW, basis not stated",operating,2014.0,Sembcorp Industries Ltd [100%],,1.2588009,103.670399,gem_gogpt
+279615,Sembcorp hydrogen-ready power plant,Gas,600.0,"MW, basis not stated",construction,2026.0,Sembcorp Cogen Pte Ltd [100%],,1.2620853,103.6698604,gem_gogpt
+279619,Tuaspring Desalinisation power station,Gas,411.0,"MW, basis not stated",operating,2013.0,YTL PowerSeraya Pte Ltd [100%],,1.30145,103.621492,gem_gogpt

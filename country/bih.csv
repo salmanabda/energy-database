@@ -1,0 +1,47 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+58224,City Of Trebinje solar project,Solar PV,2.2,"MW, basis not stated",,,,,42.638438,18.396946,osm
+58227,Skrobotno solar farm,Solar PV,60.0,MWdc,operating,2024.0,EFT International Investments Holdings Ltd [100%],,42.790139,18.426526,"gem_gspt, osm"
+58228,City Of Čapljina solar project I,Solar PV,1.2,"MW, basis not stated",,,,,43.076939,17.680387,osm
+58229,City Of Čapljina solar project II,Solar PV,5.5,"MW, basis not stated",,,,,43.176531,17.644955,osm
+58234,Hodovo solar farm,Solar PV,92.5,"MW, basis not stated",operating,2024.0,,Elektroprivreda HZ HB,43.129135,17.900999,"gem_gspt, osm"
+58251,Republika Srpska solar project II,Solar PV,2.6,"MW, basis not stated",,,,,43.091901,18.157128,osm
+77748,Petjnik solar farm,Solar PV,45.0,MWdc,operating,2023.0,Greenstat ASA [100%],,43.339319,17.351629,"gem_gspt, osm"
+77749,Grad Ljubuški solar project II,Solar PV,2.4,"MW, basis not stated",,,,,43.32819,17.443773,osm
+77761,Republika Srpska solar project III,Solar PV,1.5,"MW, basis not stated",,,,,43.220134,18.201951,osm
+77785,"FNE ""Čađavica""",Solar PV,1.0,"MW, basis not stated",,,,"""Siming trade"" d.o.o. Foča",44.789456,19.08523,osm
+129193,Bočac hydroelectric plant,Hydro,110.0,"MW, basis not stated",operating,1981.0,Elektroprivreda Republike Srpske (ERS) [65%]; Pension Reserve Fund of the Republic of Srpska [10%]; Republic of Srpska Restitution Fund [5%]; unknown [20%],,44.5083,17.1614,"gem_hydro, gppd"
+129194,Čapljina hydroelectric plant,Hydro,440.0,"MW, basis not stated",operating,1979.0,Elektroprivreda Hrvatske Zajednice Herceg Bosne (Elektroprivreda HZHB) [100%],,43.0134,17.8028,"gem_hydro, gppd"
+129195,Dubrovnik hydroelectric plant,Hydro,252.0,"MW, basis not stated",operating,1965.0,Pension Reserve Fund of the Republic of Srpska [10%]; Kristal Invest [5%]; Republic of Srpska Restitution Fund [5%]; Elektroprivreda Republike Srpske (ERS) [65%]; unknown [14%],,42.6046,18.2301,"gem_hydro, gppd"
+129196,Gacko Thermal Power Plant,Coal,300.0,"MW, basis not stated",operating,1983.0,Rudnik i Termoelektrana Gacko AD [100%],,43.172137,18.511555,"gem_coal, gppd"
+129197,Grabovica hydroelectric plant,Hydro,114.0,"MW, basis not stated",operating,1982.0,Elektroprivreda Bosne i Hercegovine (EPBiH) [100%],,43.5868,17.7193,"gem_hydro, gppd"
+129198,Jablanica hydroelectric plant,Hydro,180.0,"MW, basis not stated",operating,1955.0,Elektroprivreda Bosne i Hercegovine (EPBiH) [100%],,43.6924,17.7323,"gem_hydro, gppd"
+129199,Jajce I hydroelectric plant,Hydro,48.0,"MW, basis not stated",operating,1957.0,Elektroprivreda HZHB Mostar dd,,44.3774,17.2816,"gem_hydro, gppd"
+129200,Jajce II hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,1954.0,Elektroprivreda HZHB Mostar dd [100%],Elektroprivreda HZHB Mostar,44.4279,17.2404,"gem_hydro, gppd"
+129201,Kakanj Thermal Power Plant,Coal,450.0,"MW, basis not stated",operating,1969.0,Elektroprivreda BiH dd [100%],,44.089633,18.113865,"gem_coal, gppd"
+129202,Krupa Hydroelectric Power Plant Bosnia and Herzegovina,Hydro,48.5,"MW, basis not stated",,,,,44.5624,17.135,gppd
+129203,Mostar hydroelectric plant,Hydro,72.0,"MW, basis not stated",operating,1957.0,Elektroprivreda HZHB Mostar dd,,43.3776,17.8451,"gem_hydro, gppd"
+129204,Mostarsko Blato hydroelectric plant,Hydro,60.0,"MW, basis not stated",operating,2010.0,Elektroprivreda HZHB Mostar dd,,43.2989,17.794,"gem_hydro, gppd"
+129205,Peć Mlini hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,2004.0,Elektroprivreda HZHB Mostar dd,,43.3375,17.3261,"gem_hydro, gppd"
+129206,Rama hydroelectric plant,Hydro,160.0,"MW, basis not stated",operating,1968.0,Elektroprivreda Hrvatske Zajednice Herceg Bosne (Elektroprivreda HZHB) [100%],,43.7467,17.6759,"gem_hydro, gppd"
+129207,Salakovac hydroelectric plant,Hydro,210.0,"MW, basis not stated",operating,1981.0,Elektroprivreda Bosne i Hercegovine (EPBiH) [100%],,43.4482,17.8371,"gem_hydro, gppd"
+129208,Trebinje I hydroelectric plant,Hydro,100.0,"MW, basis not stated",operating,1968.0,Elektroprivreda Republike Srpske (ERS) [65%]; Pension Reserve Fund of the Republic of Srpska [10%]; Republic of Srpska Restitution Fund [5%]; unknown [20%],,42.7337,18.497,"gem_hydro, gppd"
+129209,Trebinje II Hydroelectric Power Plant Bosnia and Herzegovina,Hydro,8.0,"MW, basis not stated",,,,,42.7066,18.3805,gppd
+129210,Tuzla Thermal Power Plant,Coal,640.0,"MW, basis not stated",operating,1971.0,Elektroprivreda BiH dd [100%],,44.52104,18.606443,"gem_coal, gppd"
+129211,Ugljevik power station,Coal,300.0,"MW, basis not stated",operating,1985.0,Rudnik i Termoelektrana Ugljevik AD [100%],,44.682187,18.967371,"gem_coal, gppd"
+129212,Višegrad hydroelectric plant,Hydro,315.0,"MW, basis not stated",operating,1989.0,Elektroprivreda Republike Srpske (ERS) [65%]; Pension Reserve Fund of the Republic of Srpska [10%]; Republic of Srpska Restitution Fund [5%]; unknown [20%],,43.7614,19.289,"gem_hydro, gppd"
+183995,m:tel,Data center,,,,,,,44.778755,17.200568,osm_dc
+187690,Deling Invest 1 solar farm,Solar PV,37.0,MWdc,operating,2024.0,Deling Invest,,44.5089,18.5749,gem_gspt
+187693,Posušje solar farm,Solar PV,25.0,MWac,construction,,Astera doo [100%],,43.4913,17.3069,gem_gspt
+187695,Stolac Solarni solar farm,Solar PV,64.0,"MW, basis not stated",operating,2025.0,,,43.1486,17.8737,gem_gspt
+187696,Stolac solar farm,Solar PV,125.0,MWdc,construction,2026.0,Aurora Solar,,43.2455,17.7913,gem_gspt
+187697,Zvizdan solar farm,Solar PV,28.0,MWdc,operating,2024.0,MET Consulting,,43.7169,17.2278,gem_gspt
+248548,Grebak wind farm,Wind,66.0,"MW, basis not stated",construction,2027.0,Vjetroelektrana Grebak,Vjetroelektrana Grebak,43.6425,18.6072,gem_wind
+248549,Ivan Sedlo wind farm,Wind,25.0,"MW, basis not stated",operating,2025.0,Interenergo [100%],,43.8552,18.325,gem_wind
+248550,Ivovik wind farm,Wind,84.0,"MW, basis not stated",operating,2024.0,VE Ivovik doo [100%],,43.7825,17.1302,gem_wind
+248551,Jelovaca wind farm,Wind,36.0,"MW, basis not stated",operating,2019.0,FL Wind [100%],,43.7509,17.1452,gem_wind
+248552,Mesihovina wind farm,Wind,51.0,"MW, basis not stated",operating,2018.0,Elektroprivreda HZHB Mostar dd [100%],Elektroprivreda HZHB Mostar,43.6142,17.2328,gem_wind
+248553,Podvelezje wind farm,Wind,48.0,"MW, basis not stated",operating,2021.0,Elektroprivreda Bosne i Hercegovine (EPBiH) [100%],Elektroprivreda Bosne i Hercegovine (EPBiH),43.3436,17.8626,gem_wind
+248554,Siroka Draga wind farm,Wind,125.0,"MW, basis not stated",construction,2026.0,Enprode; Imres Smart Greenergy,,43.7227,16.8692,gem_wind
+265243,Dabar hydroelectric plant,Hydro,159.0,"MW, basis not stated",construction,2027.0,Pension Reserve Fund of the Republic of Srpska [10%]; Kristal Invest [5%]; Republic of Srpska Restitution Fund [5%]; Elektroprivreda Republike Srpske (ERS) [65%]; unknown [14%],,43.0909,18.2004,gem_hydro
+265255,Ulog hydroelectric plant,Hydro,35.0,"MW, basis not stated",operating,2025.0,EFT Group [100%],,43.4754,18.324,gem_hydro
+274128,Stanari Thermal Power Plant,Coal,300.0,"MW, basis not stated",operating,2016.0,EFT Rudnik i Termoelektrana Stanari doo [100%],,44.7538609,17.7924437,gem_coal

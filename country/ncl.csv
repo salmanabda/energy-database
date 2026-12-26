@@ -1,0 +1,18 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+23176,Centrale solaire avec stockage de Wi Hâche Ouatom,Solar PV,10.0,"MW, basis not stated",,2019.0,,Enercal Energies Nouvelles,-21.818076,165.855468,osm
+23177,Boulouparis 1 solar project,Solar PV,6.8,MWac,operating,2017.0,,,-21.860473,166.030661,"gem_gspt, osm"
+23178,Boulouparis 2 solar project,Solar PV,11.0,MWac,operating,2019.0,,Quadran Pacifique,-21.853889,166.03774,"gem_gspt, osm"
+23180,Centrale Agrisolaire de Focola,Solar PV,1.7,"MW, basis not stated",,2019.0,,Enercal Energies Nouvelles,-21.689729,165.78211,osm
+23183,Agrinergie de Ouaco,Solar PV,5.0,"MW, basis not stated",,2020.0,,Enercal Energies Nouvelles / Akuo Energy,-20.850822,164.573292,osm
+23191,Hélio Tontouta,Solar PV,3.0,"MW, basis not stated",,2022.0,,Total Energies Renouvelables Pacific,-22.012588,166.218048,osm
+179413,Felix Datacenter,Data center,,,,2021.0,,Nautile,-22.269431,166.461007,osm_dc
+260270,Kafeate wind farm,Wind,11.5,"MW, basis not stated",operating,2006.0,,Alizés Energie,-21.0331,164.7341,gem_wind
+260271,Yaté wind farm,Wind,20.0,"MW, basis not stated",operating,2020.0,TotalEnergies SE,Alizés Energie,-22.1371,166.9162,gem_wind
+264292,Col De Prony wind farm,Wind,23.0,"MW, basis not stated",operating,2004.0,,Alizés Energie,-22.344,166.7644,gem_wind
+264293,Negandi wind farm,Wind,4.0,"MW, basis not stated",operating,1996.0,,Alizés Energie,-22.269,166.6611,gem_wind
+268260,Yaté hydroelectric plant,Hydro,68.0,"MW, basis not stated",operating,1959.0,ENERCAL SA,ENERCAL,-22.1518,166.8813,gem_hydro
+276077,Goro power station,Coal,100.0,"MW, basis not stated",operating,2008.0,Prony Énergies SAS [100%],,-22.33025,166.912206,gem_coal
+276078,Koniambo Nickel power station,Coal,270.0,"MW, basis not stated",operating,2012.0,Koniambo Nickel SAS [100%],,-21.010213,164.683935,gem_coal
+279015,Doniambo Floating power station,Oil,198.0,"MW, basis not stated",operating,2023.0,Eramet SA [100%],,-22.255269,166.432938,gem_gogpt
+279016,Jacques Lekawe power station,Oil,55.0,"MW, basis not stated",operating,1993.0,ENERCAL SA [100%],,-21.326213,164.986513,gem_gogpt
+281556,Ducos thermal power plant,Oil,46.0,"MW, basis not stated",operating,,ENERCAL SA [100%],,-22.24105,166.450918,gem_gogpt

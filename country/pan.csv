@@ -1,0 +1,91 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11990,Divisa solar farm,Solar PV,10.0,MWdc,operating,2016.0,,Divisa Solar,8.184962,-80.711017,"gem_gspt, gppd, osm"
+11991,Estrella,Solar PV,8.0,"MW, basis not stated",,,,,8.17183,-80.668466,"gppd, osm"
+11992,Vista Alegre solar farm (Panama),Solar PV,10.0,MWdc,operating,2025.0,,Enel Green Power Panama (EGPP),8.190568,-80.721505,"gem_gspt, gppd, osm"
+23485,Baco solar farm,Solar PV,25.9,MWdc,operating,2024.0,Enel Green Power SpA [100%],Generadora Solar El Puerto,8.387064,-82.796,"gem_gspt, osm"
+23487,Caldera solar farm,Solar PV,5.4,MWdc,operating,,,Enel Green Power Panama (EGPP),8.435017,-82.831011,"gem_gspt, osm"
+23489,Pedregalito solar farm,Solar PV,9.9,MWdc,operating,2025.0,,,8.449134,-82.576653,"gem_gspt, osm"
+23490,Macanosolar PV solar farm,Solar PV,4.8,MWdc,operating,2021.0,,Solar Bloqueron,8.519426,-82.580814,"gem_gspt, osm"
+23491,Caoba (Panama) solar farm,Solar PV,10.0,MWac,operating,2022.0,AES Corp [100%],AES,8.530975,-82.574379,"gem_gspt, osm"
+23492,Cedro solar farm,Solar PV,10.0,MWac,operating,2022.0,AES Corp [100%],AES,8.531428,-82.579446,"gem_gspt, osm"
+23493,Macano Solar,Solar PV,4.75,"MW, basis not stated",,2023.0,,Macano Solar,8.638531,-82.581367,osm
+23494,Estrella solar farm,Solar PV,8.0,"MW, basis not stated",operating,2018.0,Enel Green Power SpA [100%],Enel Green Power Panama (EGPP),8.245841,-81.990482,"gem_gspt, osm"
+23497,Parque Solar Paris,Solar PV,13.5,"MW, basis not stated",,2017.0,,Solar Panamá Venture,8.042186,-80.560836,osm
+23498,Don Félix solar farm,Solar PV,10.0,MWac,operating,2022.0,,Llano Sánchez Solar Power,8.181377,-80.713026,"gem_gspt, osm"
+23499,Milton solar farm,Solar PV,10.0,MWdc,operating,2025.0,,Enel Green Power Panama (EGPP),8.188691,-80.728686,"gem_gspt, osm"
+23501,Llano Sánchez,Solar PV,2.0,"MW, basis not stated",,,,Generadora del Atlántico,8.193212,-80.692747,osm
+23676,Oro Solar,Solar PV,5.0,"MW, basis not stated",,2022.0,,"Oro Solar, S.A.",7.997312,-80.500173,osm
+23677,Sarigua solar farm,Solar PV,2.4,MWdc,operating,2019.0,,Empresa de Generación Eléctrica (EGESA),8.067032,-80.508253,"gem_gspt, osm"
+23678,Planta Fotovoltaica Avanzalia,Solar PV,120.0,"MW, basis not stated",,,,Avanzalia Panamá,8.385156,-80.391395,osm
+23679,Planta Solar Fotovoltaica Coclé,Solar PV,8.5,"MW, basis not stated",,2017.0,,"Solar Coclé Venture, S. de R.L.",8.455998,-80.412907,osm
+23680,,Solar PV,10.0,"MW, basis not stated",,,,,8.423551,-80.356386,osm
+23681,Rodeo solar farm,Solar PV,9.9,MWdc,operating,2024.0,,Solar Energy Park Enterprises,8.510182,-79.960399,"gem_gspt, osm"
+23683,Bejuco Solar,Solar PV,1.24,"MW, basis not stated",,2018.0,,"Concepto Solar, S.A.",8.612274,-79.884657,osm
+23685,Granja Solar Camarones,Solar PV,100.0,"MW, basis not stated",,,,Fotovoltaica Sajalices S.A.,8.632993,-79.913971,osm
+23686,Mendoza solar farm,Solar PV,3.0,MWdc,operating,2022.0,,Electricidad Solar,9.016843,-79.872908,"gem_gspt, osm"
+24321,Ikako solar farm,Solar PV,40.8,MWac,operating,2019.0,InterEnergy [100%],,8.365068,-82.349667,"gem_gspt, osm"
+24322,Alma Mater solar farm,Solar PV,40.0,MWdc,operating,2025.0,La Universidad de Panamá; Greenwood Energy SAS,,8.377176,-82.331387,"gem_gspt, osm"
+24325,Ecosolar solar farm,Solar PV,20.0,MWdc,operating,2021.0,,Photovoltaics Business,8.441004,-82.838057,"gem_gspt, osm"
+24326,Esperanza solar farm (Panama),Solar PV,26.0,MWdc,operating,2021.0,Enel Green Power SpA [100%],Enel Green Power Panama (EGPP),8.418352,-82.807029,"gem_gspt, osm"
+24328,Prudencia Hydro-Solar Plant,Solar PV,10.5,MWdc,operating,2022.0,CELSIA SA [100%],,8.422422,-82.341811,"gem_gspt, osm"
+24330,Pocrí solar farm,Solar PV,16.0,MWdc,operating,2019.0,,Panamá Solar 2,8.268066,-80.551423,"gem_gspt, osm"
+24338,Mayorca solar farm,Solar PV,10.0,MWac,operating,2021.0,AES Corp [100%],AES,7.677476,-80.164922,"gem_gspt, osm"
+24339,Los Ángeles solar farm,Solar PV,9.5,MWdc,operating,2017.0,,Solar Azuero Venture,7.883554,-80.339391,"gem_gspt, osm"
+24340,Farallón solar farm,Solar PV,9.0,MWdc,operating,2021.0,,Farallón Solar,8.378698,-80.116836,"gem_gspt, osm"
+24341,Pacora (Solpac Investment) solar farm,Solar PV,3.0,MWdc,operating,2017.0,,Solpac Investment,9.071838,-79.24591,"gem_gspt, osm"
+141053,ACP Miraflores 3 and 4 Thermal Power Plant Panama,Oil,59.0,"MW, basis not stated",,,,,9.0012,-79.5909,gppd
+141054,ACP Miraflores IC Power Plant Panama,Oil,54.0,"MW, basis not stated",,,,,9.0003,-79.5907,gppd
+141055,Bahia las Minas Coal Power Plant Panama,Coal,120.0,"MW, basis not stated",retired,,,,9.3764,-79.8233,gppd
+141056,Bayano hydroelectric plant,Hydro,260.0,"MW, basis not stated",operating,1976.0,AES Panamá SRL [100%],AES Panamá,9.1771,-78.8844,"gem_hydro, gppd"
+141057,Central 9 de Enero (JB) CCGT Power Plant Panama,Gas,160.0,"MW, basis not stated",,,,,9.3796,-79.8219,gppd
+141058,Changuinola 1 hydroelectric plant,Hydro,221.0,"MW, basis not stated",operating,2012.0,AES Panamá SRL [100%],AES Panamá,9.2703,-82.5154,"gem_hydro, gppd"
+141059,Fortuna hydroelectric plant,Hydro,300.0,"MW, basis not stated",operating,1984.0,Enel Green Power [100%],Enel Green Power,8.679,-82.2626,"gem_hydro, gppd"
+141060,Estí hydroelectric plant,Hydro,120.0,"MW, basis not stated",operating,1999.0,AES Panamá SRL [100%],AES Panamá,8.543,-82.298,"gem_hydro, gppd"
+141061,Gatun Hydroelectric Power Plant Panama,Hydro,22.5,"MW, basis not stated",,,,,9.2637,-79.9308,gppd
+141062,La Estrella hydroelectric plant,Hydro,47.0,"MW, basis not stated",operating,1979.0,AES Panamá SRL,,8.7164,-82.3646,"gem_hydro, gppd"
+141063,Los Valles hydroelectric plant,Hydro,55.0,"MW, basis not stated",operating,1979.0,AES Panamá SRL,,8.6777,-82.3476,"gem_hydro, gppd"
+141064,Madden hydroelectric plant,Hydro,36.0,"MW, basis not stated",operating,1935.0,,,9.2106,-79.6165,"gem_hydro, gppd"
+141065,PanAm IC Power Plant Panama,Oil,96.0,"MW, basis not stated",,,,,8.9091,-79.7809,gppd
+141066,Pacora power station,Oil,55.2,"MW, basis not stated",operating,2003.0,InterEnergy Holdings [100%],Pedregal Power Company S de RL,9.105345,-79.272849,"gem_gogpt, gppd"
+184892,Cable & Wireless,Data center,,,,,,,9.00687,-79.532607,osm_dc
+232708,Bugaba solar farm,Solar PV,2.6,MWdc,operating,,,Empresa Nacional de Energía,8.4819,-82.6207,gem_gspt
+232710,Calesa solar park,Solar PV,3.8,MWdc,operating,2024.0,Grupo Calesa,,8.2891,-80.5181,gem_gspt
+232711,Campo Solar Santiago solar farm,Solar PV,70.0,MWdc,operating,2025.0,,Santiago Solar,8.2276,-81.3114,gem_gspt
+232713,Capira solar farm,Solar PV,9.9,MWdc,operating,2025.0,,Electricidad Fotovoltaica Argentum,8.753,-79.8722,gem_gspt
+232715,Chame solar farm,Solar PV,20.0,MWdc,operating,2024.0,,Tinto Solar,8.6187,-79.8318,gem_gspt
+232716,Chiriquí solar farm,Solar PV,9.0,MWdc,operating,2015.0,Enel Green Power SpA [100%],Enel Green Power Panama (EGPP),8.2702,-82.0022,gem_gspt
+232718,Daconan solar farm,Solar PV,8.0,MWdc,operating,2022.0,,Daconan Star Solar,8.1659,-81.0476,gem_gspt
+232724,Farallón 2 solar farm,Solar PV,5.2,MWdc,construction,,,,8.4031,-80.2762,gem_gspt
+232727,La Esperanza solar farm,Solar PV,19.9,MWdc,operating,2024.0,,Progreso Energy,8.3618,-82.8614,gem_gspt
+232728,La Hueca solar farm,Solar PV,70.0,MWdc,construction,2027.0,Solar Design SA [100%],Solar Design,8.2214,-81.317,gem_gspt
+232731,Las Lomas solar farm (Panama),Solar PV,105.0,MWdc,construction,2026.0,Las Lomas Solar Electric SA [100%],Las Lomas Solar Electric,8.2214,-81.317,gem_gspt
+232733,Los Santos solar farm (Panama),Solar PV,7.6,MWdc,operating,2022.0,,AES,7.6195,-80.2954,gem_gspt
+232736,Madre Vieja PV Solar Plant,Solar PV,31.0,MWdc,operating,2024.0,Enel Green Power SpA [100%],Enel Green Power Panama (EGPP),8.1166,-81.6237,gem_gspt
+232739,Mendre solar farm,Solar PV,5.5,MWdc,operating,2025.0,,Caldera Energy,8.7193,-82.3388,gem_gspt
+232743,Panasolar solar farm,Solar PV,5.0,MWdc,operating,2021.0,,Panasolar Green Energy,8.2693,-80.5532,gem_gspt
+232745,Penonome PV Solar Plant,Solar PV,120.0,MWac,operating,2021.0,Avanzalia Solar SL [100%],Avanzalia Solar,8.6792,-80.2489,gem_gspt
+232750,Río de Jesús solar farm,Solar PV,12.5,MWdc,operating,2025.0,,Electricidad Fotovoltaica Argentum,8.2333,-81.4833,gem_gspt
+232752,San Juan (Ecoener) solar farm,Solar PV,5.0,MWdc,operating,2024.0,,Grupo Ecoener,9.2708,-79.9963,gem_gspt
+232754,Sol de David solar farm,Solar PV,10.0,MWac,operating,2025.0,,Enel Green Power Panama (EGPP),8.4199,-82.8026,gem_gspt
+232755,SolarPro solar farm,Solar PV,24.0,"MW, basis not stated",operating,2025.0,Cox Energy SAB de CV,Progreso Energy,8.4436,-82.8401,gem_gspt
+232756,Sunrise Maspv 2 solar farm,Solar PV,3.3,MWdc,operating,2025.0,,,8.9515,-79.851,gem_gspt
+232757,UP solar farm,Solar PV,34.4,MWdc,operating,2025.0,,UP,8.3969,-82.4106,gem_gspt
+260393,Penonomé wind farm,Wind,270.5,"MW, basis not stated",operating,2018.0,InterEnergy [100%]; AES Corp [100%],InterEnergy; AES,8.4606,-80.3584,gem_wind
+260394,Toabré wind farm,Wind,66.0,"MW, basis not stated",operating,2022.0,Audax Renovables SA [30%],Parque Eólico Toabré,8.6286,-80.3501,gem_wind
+268588,Baitún hydroelectric plant,Hydro,88.0,"MW, basis not stated",operating,2012.0,Ideal Panama SA,,8.6145,-82.7933,gem_hydro
+268589,Bajo de Mina hydroelectric plant,Hydro,57.0,"MW, basis not stated",operating,2011.0,Autoridad Nacional de los Servicios Públicos (ASEP),Ideal Panama,8.7163,-82.8325,gem_hydro
+268590,Bajo Frío hydroelectric plant,Hydro,62.0,"MW, basis not stated",operating,2015.0,Fountain Hydro Power Corp,Fountain Hydro Power,8.5947,-82.7865,gem_hydro
+268592,Bocas Del Toro hydroelectric plant,Hydro,224.0,"MW, basis not stated",construction,2029.0,Empresa de Generación Eléctrica (EGESA) SA [100%],,9.6016,-82.8239,gem_hydro
+268593,Bonyic hydroelectric plant,Hydro,32.0,"MW, basis not stated",operating,2015.0,Grupo EPM,,9.3218,-82.6475,gem_hydro
+268594,Burica hydroelectric plant,Hydro,63.0,"MW, basis not stated",construction,2026.0,Fountain Hydro Power Corp,Fountain Hydro Power,8.3452,-82.8783,gem_hydro
+268596,El Alto hydroelectric plant,Hydro,72.0,"MW, basis not stated",operating,2014.0,Panama Power Holdings Inc,Panama Power Holdings,8.7592,-82.834,gem_hydro
+268600,Lorena hydroelectric plant,Hydro,35.0,"MW, basis not stated",operating,2013.0,EnfraGen LLC,,8.4549,-82.3336,gem_hydro
+268603,Monte Lirio hydroelectric plant,Hydro,52.0,"MW, basis not stated",operating,2014.0,Electron Investment SA,,8.7694,-82.8208,gem_hydro
+268604,Pando hydroelectric plant,Hydro,33.0,"MW, basis not stated",operating,,Electron Investment SA,,8.8035,-82.6892,gem_hydro
+268605,Prudencia hydroelectric plant,Hydro,59.0,"MW, basis not stated",operating,2013.0,EnfraGen LLC,,8.4241,-82.3435,gem_hydro
+276110,Cobre Panamá power station,Coal,306.0,"MW, basis not stated",operating,2018.0,Minera Panamá SA [100%],,9.005716,-80.689504,gem_coal
+279128,AES Colón power station,Gas,381.0,"MW, basis not stated",operating,2018.0,AES Panamá SRL [100%],,9.337361,-79.909361,gem_gogpt
+279129,Cativá power station,Oil,87.0,"MW, basis not stated",operating,2008.0,Alternegy SA [100%],,9.379612,-79.821886,gem_gogpt
+279130,Gatún power station,Gas,670.0,"MW, basis not stated",operating,2024.0,Grupo Energy Gas Panamá SRL [100%],Generadora Gatún,9.328438,-79.908015,gem_gogpt
+279132,Pan Am power station,Gas,146.7,"MW, basis not stated",operating,2016.0,PanAm Generating Ltd [100%],,8.908849,-79.780809,gem_gogpt
+279133,Termocolón power station,Oil,150.0,"MW, basis not stated",operating,2010.0,Generadora Del Atlantico SA [100%],,9.374819,-79.822758,gem_gogpt

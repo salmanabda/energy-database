@@ -1,0 +1,34 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+89403,مشروع العهد لإنتاج الكهرباء بالطاقة الكهروضوئية - المرحلة الاولى,Solar PV,10.0,"MW, basis not stated",,2022.0,,,33.577772,36.606016,osm
+143625,Nasrieh Gas power plant,Gas,587.5,"MW, basis not stated",operating,2007.0,Public Establishment of Electricity Generation [100%],,33.801408,36.682851,"gem_gogpt, gppd"
+143626,Al Thayyem OCGT power plant,Gas,96.0,"MW, basis not stated",operating,1991.0,Public Establishment of Electricity Generation [100%],,35.201013,40.082114,"gem_gogpt, gppd"
+143627,Al-Zara Thermal Power Plant Syria,Oil,660.0,"MW, basis not stated",,,,,34.959,36.661,gppd
+143630,Baath hydroelectric plant,Hydro,75.0,"MW, basis not stated",operating,1986.0,Syrian Ministry of Electricity,,35.8852,38.7472,"gem_hydro, gppd"
+143631,New Banias Power Plant,Oil,24.0,"MW, basis not stated",operating,2023.0,Public Establishment of Electricity Generation [100%],,35.189725,35.955977,"gem_gogpt, gppd"
+143632,Banias Thermal power plant,Oil,680.0,"MW, basis not stated",operating,1987.0,Public Establishment of Electricity Generation [100%],,35.171223,35.928151,"gem_gogpt, gppd"
+143633,Deir Ali power station,Gas,1500.0,"MW, basis not stated",operating,2009.0,Public Establishment of Electricity Generation [100%],,33.268416,36.328777,"gem_gogpt, gppd"
+143634,Homs Refinery Cogen Power Plant Syria,Oil,64.0,"MW, basis not stated",,,,,34.7184,36.6326,gppd
+143635,Jandar Gas power plant,Gas,1183.0,"MW, basis not stated",operating,1995.0,Public Establishment of Electricity Generation [100%],,34.465977,36.783316,"gem_gogpt, gppd"
+143636,Mehardeh Thermal Power Plant Syria,Oil,630.0,"MW, basis not stated",,,,,35.263,36.585,gppd
+143637,Swedieh ( Suwaidiyah) OCGT Power Plant Syria,Gas,150.0,"MW, basis not stated",,,,,37.0025,42.0698,gppd
+143638,Tabqa Dam hydroelectric plant,Hydro,880.0,"MW, basis not stated",operating,1978.0,Syrian Ministry of Electricity [100%],,35.8722,38.5667,"gem_hydro, gppd"
+143639,Tishrin Dam hydroelectric plant,Hydro,630.0,"MW, basis not stated",operating,2009.0,Syrian Ministry of Electricity [100%],,36.3814,38.1833,"gem_hydro, gppd"
+143640,Teshreen power station,Gas,1076.0,"MW, basis not stated",operating,1994.0,Public Establishment of Electricity Generation [100%],,33.41945,36.688722,"gem_gogpt, gppd"
+143641,Teshreen (Tishrin) Thermal Power Project Syria,Oil,400.0,"MW, basis not stated",,,,,33.4186,36.6861,gppd
+143642,Zayzoun power plant,Gas,1000.0,"MW, basis not stated",construction,2028.0,UCC Holding Consortium [100%],UCC Holding Consortium,35.72721,36.358187,"gem_gogpt, gppd"
+181451,مركز خدمات لشركة ارامكس,Data center,,,,,,,33.546331,36.322808,osm_dc
+239191,Adra solar farm,Solar PV,10.0,MWdc,operating,2022.0,,,33.4949,36.248,gem_gspt
+239192,Aleppo solar farm,Solar PV,42.0,"MW, basis not stated",operating,2021.0,,,36.2701,37.2569,gem_gspt
+239193,Hassia (Homs Chamber of Industry) solar farm,Solar PV,30.0,"MW, basis not stated",operating,2025.0,Homs Chamber of Industry [100%],,34.4124,36.7575,gem_gspt
+239194,Syria Solar Power Project,Solar PV,100.0,"MW, basis not stated",construction,,,,33.5115,36.316,gem_gspt
+279827,Al-Zara power plant,Gas,660.0,"MW, basis not stated",operating,2000.0,Public Establishment of Electricity Generation [100%],,34.959189,36.661889,gem_gogpt
+279828,Aleppo power plant,Gas,426.0,"MW, basis not stated",operating,1997.0,Public Establishment of Electricity Generation [100%],,36.175527,37.437828,gem_gogpt
+279830,Banias power plant,Gas,276.0,"MW, basis not stated",operating,2010.0,Public Establishment of Electricity Generation [100%],,35.171559,35.927567,gem_gogpt
+279832,Deir El Zor Combind Cycle power plant,Gas,1000.0,"MW, basis not stated",construction,2028.0,UCC Holding Consortium [100%],UCC Holding Consortium,35.33205,40.124221,gem_gogpt
+279833,Deir El Zor power plant,Gas,750.0,"MW, basis not stated",construction,,Public Establishment of Electricity Generation [100%],,35.338836,40.131667,gem_gogpt
+279835,Latakia power station,Gas,366.0,"MW, basis not stated",operating,2024.0,Public Establishment of Electricity Generation [100%],,35.532672,35.799198,gem_gogpt
+279836,Mehardeh power plant,Gas,655.0,"MW, basis not stated",operating,1988.0,Public Establishment of Electricity Generation [100%],,35.263249,36.584817,gem_gogpt
+279837,Mhardeh II power station,Gas,800.0,"MW, basis not stated",construction,2028.0,UCC Holding Consortium [100%],UCC Holding Consortium,35.24869,36.574262,gem_gogpt
+281597,AS-Suwayda thermal power plant,Gas,68.8,"MW, basis not stated",operating,1988.0,Public Establishment of Electricity Generation [100%],,32.668286,36.568566,gem_gogpt
+281599,Aleppo OCGT power plant,Oil,30.0,"MW, basis not stated",operating,,Public Establishment of Electricity Generation [100%],,36.175527,37.437828,gem_gogpt
+281600,Banias OCGT power plant,Gas,34.0,"MW, basis not stated",operating,,Public Establishment of Electricity Generation [100%],,35.171223,35.928151,gem_gogpt

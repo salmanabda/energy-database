@@ -1,0 +1,17 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11535,Content solar farm,Solar PV,20.0,MWac,operating,2016.0,WRB Enterprises Inc [100%],WRB Enterprises,17.943686,-77.308968,"gem_gspt, gppd, osm"
+23949,Paradise Park solar farm,Solar PV,52.0,MWdc,operating,2019.0,Neoen SA [51%]; Rekamniar Capital [14%]; MPC Energy Solutions [34%],MPC Energy Solutions,18.22787,-78.104631,"gem_gspt, osm"
+139729,Bogue power station,Gas,120.0,"MW, basis not stated",operating,2003.0,Jamaica Public Service Co Ltd [100%],,18.452093,-77.918276,"gem_gogpt, gppd"
+139730,Hunts Bay,Oil,122.5,"MW, basis not stated",,1992.0,Jamaica Public Service Company,,17.975,-76.8176,gppd
+139731,Lower White River,Hydro,4.8,"MW, basis not stated",,1952.0,Jamaica Public Service Company,,18.4122,-77.0696,gppd
+139732,Maggotty Hydro,Hydro,6.4,"MW, basis not stated",,1959.0,Jamaica Public Service Company,,18.1598,-77.7609,gppd
+139733,Wigton wind farm,Wind,63.0,"MW, basis not stated",operating,2004.0,Petroleum Corporation of Jamaica (PCJ) [100%],Wigton Windfarm,17.9192,-77.5339,"gem_wind, gppd"
+139734,Old Harbour,Oil,347.5,"MW, basis not stated",,,Jamaica Public Service Company,,17.9006,-77.1071,gppd
+139735,Rockfort Private power station,Oil,60.0,"MW, basis not stated",operating,1996.0,Jamaica Energy Partners Ltd [100%],Jamaica Private Power,17.969722,-76.752821,"gem_gogpt, gppd"
+139736,Upper White River,Hydro,3.6,"MW, basis not stated",,1945.0,Jamaica Public Service Company,,18.3751,-77.0514,gppd
+139737,West Kingston power station,Oil,65.5,"MW, basis not stated",operating,2012.0,Jamaica Energy Partners Ltd [100%],West Kingston Power Partners,17.972434,-76.805867,"gem_gogpt, gppd"
+259766,Jamaica wind farm,Wind,36.3,"MW, basis not stated",operating,2016.0,InterEnergy Group [100%],,17.9404,-77.6923,gem_wind
+278585,Doctor Bird I power station,Oil,74.4,"MW, basis not stated",operating,1994.0,Jamaica Energy Partners Ltd [100%],,17.896819,-77.106103,gem_gogpt
+278586,Doctor Bird II power station,Oil,50.1,"MW, basis not stated",operating,2005.0,Jamaica Energy Partners Ltd [100%],,17.896819,-77.106103,gem_gogpt
+278587,Jamalco power station,Gas,150.0,"MW, basis not stated",operating,2020.0,Excelerate Energy Inc [100%],,17.897542,-77.241108,gem_gogpt
+278589,South Jamaica Power Centre,Gas,194.0,"MW, basis not stated",operating,2019.0,South Jamaica Power Co [100%],,17.89963,-77.108308,gem_gogpt

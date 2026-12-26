@@ -1,0 +1,22 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+24544,Centrale Solaire Photovoltaïque de Boundiali,Solar PV,37.5,"MW, basis not stated",,2024.0,,,9.55686,-6.507673,osm
+24545,Centrale Solaire Ferké,Solar PV,52.0,"MW, basis not stated",,2026.0,,Ferké Solar,9.501972,-5.231464,osm
+135838,Ayame II hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,1965.0,Ivorian Electricity Company,,5.5819,-3.1591,"gem_hydro, gppd"
+135839,Azito power plant,Gas,713.0,"MW, basis not stated",operating,2015.0,Azito Energie SA [100%],,5.30155,-4.0763,"gem_gogpt, gppd"
+135840,Buyo hydroelectric plant,Hydro,165.0,"MW, basis not stated",operating,1980.0,Compagnie Ivoirienne d'Electricité (CIE) [5%]; ERANOVE [54%]; unknown [26%]; Government of Côte d'Ivoire [15%],,6.2424,-7.0449,"gem_hydro, gppd"
+135841,Centrale Vridi OCGT Power Plant Cote DIvoire,Gas,100.0,"MW, basis not stated",,,,,5.2579,-4.0079,gppd
+135842,Kossou hydroelectric plant,Hydro,174.0,"MW, basis not stated",operating,1972.0,Compagnie Ivoirienne d'Electricité (CIE) [5%]; ERANOVE [54%]; Government of Côte d'Ivoire [15%]; unknown [26%],,7.0257,-5.4713,"gem_hydro, gppd"
+135843,Taabo hydroelectric plant,Hydro,210.0,"MW, basis not stated",operating,1979.0,Compagnie Ivoirienne d'Electricité (CIE) [5%]; ERANOVE [54%]; unknown [26%]; Government of Côte d'Ivoire [15%],,6.2104,-5.0832,"gem_hydro, gppd"
+135844,Ciprel power station,Gas,366.0,"MW, basis not stated",operating,1997.0,Compagnie Ivoirienne de Production d’Electricité [100%],,5.264294,-4.019808,"gem_gogpt, gppd"
+180625,Raxio CIV1,Data center,,,,,,Raxio,5.227713,-3.759155,osm_dc
+205245,Bondoukou Solar PV Plant,Solar PV,50.0,"MW, basis not stated",construction,,AMEA Power [100%],AMEA Power,8.045,-2.7878,gem_gspt
+205246,Boundiali solar farm,Solar PV,38.0,MWdc,operating,2022.0,CI-Energies; Kreditanstalt für Wiederaufbau,,9.5182,-6.4787,gem_gspt
+205248,Ferkéssédougou solar farm,Solar PV,20.0,MWdc,construction,,Biotherm Energy [100%],,9.594,-5.1976,gem_gspt
+205249,Kong solar farm,Solar PV,50.0,MWdc,construction,2027.0,,,9.151,-4.6104,gem_gspt
+205250,Sokhoro solar farm,Solar PV,52.0,MWdc,construction,,Ferké Solar,Ferké Solar,9.7258,-5.3498,gem_gspt
+266871,Gribo-Popoli hydroelectric plant,Hydro,112.0,"MW, basis not stated",operating,2024.0,Compagnie Ivoirienne d'Electricité (CIE) [5%]; ERANOVE [54%]; unknown [26%]; Government of Côte d'Ivoire [15%],,5.698,-6.5714,gem_hydro
+266873,Singrobo-Ahouaty hydroelectric plant,Hydro,44.0,"MW, basis not stated",construction,,Ivoire Hydro Energy,,6.0889,-4.9512,gem_hydro
+266874,Soubre hydroelectric plant,Hydro,275.0,"MW, basis not stated",operating,2017.0,Compagnie Ivoirienne d'Electricité (CIE) [5%]; ERANOVE [54%]; unknown [26%]; Government of Côte d'Ivoire [15%],,5.8025,-6.6559,gem_hydro
+270892,Biokala power station,"Other (biomass, waste, geothermal, ...)",46.0,"MW, basis not stated",operating,2026.0,Meridiam SAS [33%]; EDF Energy Ltd [33%]; Biokala [33%],,5.469068,-3.2086733,gem_bioenergy
+277630,Agrekko Vridi power station,Oil,200.0,"MW, basis not stated",operating,2010.0,Aggreko Ltd [100%],,5.258592,-4.006844,gem_gogpt
+277631,Atinkou power station,Gas,390.0,"MW, basis not stated",operating,2023.0,Atinkou SA [100%],,5.258026,-4.326531,gem_gogpt

@@ -1,0 +1,139 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+12539,Laugfs solar farm,Solar PV,20.0,MWdc,operating,2017.0,LAUGFS Holdings,LAUGFS Power,6.2312,81.0853,"gem_gspt, gppd"
+12540,Anorchi Lanka (Baruthankanda) solar project,Solar PV,10.0,"MW, basis not stated",operating,,,,6.229572,81.082071,"gem_gspt, gppd, osm"
+12541,Sagasolar,Solar PV,10.0,MWdc,operating,2016.0,,,6.2319,81.0857,"gem_gspt, gppd"
+26871,Mathugama 1 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,6.412345,80.104231,"gem_gspt, osm"
+26875,Mathugama 4 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,6.500266,80.057648,"gem_gspt, osm"
+26876,Panadura 1 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,6.629921,79.960026,"gem_gspt, osm"
+26882,Horana 3 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,6.683366,80.000347,"gem_gspt, osm"
+26886,Mathugama 2 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,6.517346,80.182383,"gem_gspt, osm"
+26893,Vidul 2 MW Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,,Vidul Solar Power (Pvt) Ltd,6.733845,80.080983,osm
+26894,Horana 2 MW Solar Power Plant,Solar PV,2.0,"MW, basis not stated",,,,Horana Solar Power (Pvt) Ltd,6.735925,80.080563,osm
+26895,Horana 2 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,6.804337,80.103637,"gem_gspt, osm"
+26988,Pannala 5 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,7.492891,80.051756,"gem_gspt, osm"
+26994,Vidul Madampe 6 MW Solar Plant,Solar PV,6.0,"MW, basis not stated",,,,Vidul Madampe Solar Power (Pvt) Ltd,7.61951,79.808333,osm
+26995,Maho 2 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,7.981175,80.382857,"gem_gspt, osm"
+27288,Anuradhapura 1 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,8.260207,80.35277,"gem_gspt, osm"
+27290,Anuradhapura 2 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,8.269807,80.468097,"gem_gspt, osm"
+27961,Vidul Matara 3 MW Solar Plant,Solar PV,3.0,"MW, basis not stated",,,,Vidul Matara Solar Power (Pvt) Ltd,6.091089,80.556478,osm
+27962,Beliatta 1 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,6.084554,80.734808,"gem_gspt, osm"
+27963,Beliatta 3 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,6.068354,80.799749,"gem_gspt, osm"
+27965,Embilipitiya 3 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,6.280298,80.858962,"gem_gspt, osm"
+27966,Embilipitiya 1 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,6.282195,80.877236,"gem_gspt, osm"
+27967,Embilipitiya 2 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,6.294861,80.862024,"gem_gspt, osm"
+27968,,Solar PV,1.0,"MW, basis not stated",,,,,6.380616,80.964507,osm
+27969,Monaragala 2 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,6.853031,81.305734,"gem_gspt, osm"
+27970,Ampara 1 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,6.949442,81.630301,"gem_gspt, osm"
+27973,"Pallekele 4, 5 solar project",Solar PV,1.0,"MW, basis not stated",operating,,,,7.329347,80.787186,"gem_gspt, osm"
+27975,Mahiyanganaya 1 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,7.432895,81.041832,"gem_gspt, osm"
+27984,Vavunathivu solar project,Solar PV,10.0,"MW, basis not stated",operating,,,,7.710893,81.634348,"gem_gspt, osm"
+27985,Valachchenai (New) 3 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,7.942583,81.480077,"gem_gspt, osm"
+27986,Valachchenai (New) 2 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,7.942175,81.483909,"gem_gspt, osm"
+27989,Anuradhapura 3 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,8.366785,80.620123,"gem_gspt, osm"
+27991,Vavuniya 5 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,8.824288,80.539138,"gem_gspt, osm"
+143221,Ambewela Aitken Spence,Wind,3.0,"MW, basis not stated",,,Ace Wind Power,,6.8432,80.813,gppd
+143222,Sapugaskanda power station,Oil,160.0,"MW, basis not stated",operating,1984.0,Ceylon Electricity Board,,6.961286,79.961319,"gem_gogpt, gppd"
+143223,Bowatenna hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,1981.0,Ceylon Electricity Board,,7.6642,80.6772,"gem_hydro, gppd"
+143224,Broadlands hydroelectric plant,Hydro,35.0,"MW, basis not stated",operating,2017.0,Ceylon Electricity Board,,6.9847,80.4242,"gem_hydro, gppd"
+143225,Kelanitissa power station,Oil,120.0,"MW, basis not stated",operating,2003.0,Ceylon Electricity Board [100%],,6.952769,79.879101,"gem_gogpt, gppd"
+143226,Canyon hydroelectric plant,Hydro,60.0,"MW, basis not stated",operating,1983.0,Ceylon Electricity Board,,6.8691,80.5277,"gem_hydro, gppd"
+143227,Colombo Port Power Station,Oil,62.4,"MW, basis not stated",operating,2015.0,Ceylon Electricity Board [100%],,6.953801,79.855858,"gem_gogpt, gppd"
+143228,Deduru Oya,Hydro,1.5,"MW, basis not stated",,,Ceylon Electricity Board,,7.7183,80.2744,gppd
+143229,Hambantota,Wind,3.0,"MW, basis not stated",,,CEB,,6.1461,81.1131,gppd
+143230,Inginiyagala,Hydro,11.0,"MW, basis not stated",,1951.0,Ceylon Electricity Board,,7.6674,80.6668,gppd
+143231,Kotmale hydroelectric plant,Hydro,201.0,"MW, basis not stated",operating,1985.0,Ceylon Electricity Board [100%],,7.0585,80.5959,"gem_hydro, gppd"
+143232,Kukule Ganga hydroelectric plant,Hydro,70.0,"MW, basis not stated",operating,2003.0,Ceylon Electricity Board [100%],,6.6038,80.2846,"gem_hydro, gppd"
+143233,Lakdhanavi,Oil,24.0,"MW, basis not stated",,,Ceylon Electricity Board,,6.9573,79.9526,gppd
+143234,Lakvijaya Power Plant,Coal,900.0,"MW, basis not stated",operating,2011.0,Ceylon Electricity Board [100%],,8.0172,79.7225,"gem_coal, gppd"
+143235,Seguwantivu wind farm,Wind,10.0,"MW, basis not stated",operating,2010.0,WindForce PLC [100%],WindForce,8.0584,79.8034,"gem_wind, gppd"
+143236,Mampuri wind farm,Wind,10.0,"MW, basis not stated",operating,2010.0,Senok Wind Power Pvt Ltd [100%],Senok Trade Combine,8.0091,79.7237,"gem_wind, gppd"
+143240,Moragahakanda,Hydro,25.0,"MW, basis not stated",,,Ceylon Electricity Board,,7.6994,80.7699,gppd
+143241,Nala Danavi,Wind,4.8,"MW, basis not stated",,,Nala Danavi,,8.0897,79.7092,gppd
+143242,New Laxapana hydroelectric plant,Hydro,100.0,"MW, basis not stated",operating,1974.0,Ceylon Electricity Board [100%],,6.9184,80.4915,"gem_hydro, gppd"
+143243,Nilambe,Hydro,3.2,"MW, basis not stated",,,Ceylon Electricity Board,,7.1966,80.6121,gppd
+143244,Nirmalpura wind farm,Wind,10.0,"MW, basis not stated",operating,2012.0,WindForce PLC [100%],WindForce,7.9543,79.7411,"gem_wind, gppd"
+143245,Northern Power,Oil,36.0,"MW, basis not stated",,,Ceylon Electricity Board,,9.7387,80.0346,gppd
+143246,Old Laxapana hydroelectric plant,Hydro,50.0,"MW, basis not stated",operating,1950.0,Ceylon Electricity Board [100%],,9.919,80.4894,"gem_hydro, gppd"
+143247,Pawan Danavi wind farm,Wind,10.0,"MW, basis not stated",operating,2012.0,LVL Energy Fund PLC [100%],Pawan Danavi PL,8.0409,79.7196,"gem_wind, gppd"
+143248,Pollupalai wind farm,Wind,10.0,"MW, basis not stated",operating,2012.0,WindForce PLC [100%],WindForce,9.5676,80.3422,"gem_wind, gppd"
+143249,Polpitiya hydroelectric plant,Hydro,75.0,"MW, basis not stated",operating,1969.0,Ceylon Electricity Board [100%],,6.978,80.4566,"gem_hydro, gppd"
+143250,Randenigala hydroelectric plant,Hydro,122.0,"MW, basis not stated",operating,1986.0,Ceylon Electricity Board [100%],,7.2021,80.9268,"gem_hydro, gppd"
+143251,Rantembe hydroelectric plant,Hydro,52.0,"MW, basis not stated",operating,1990.0,Ceylon Electricity Board [100%],,7.2013,80.9506,"gem_hydro, gppd"
+143252,Samanalawewa hydroelectric plant,Hydro,120.0,"MW, basis not stated",operating,1992.0,Ceylon Electricity Board [100%],,6.6808,80.7993,"gem_hydro, gppd"
+143255,Kelanitissa Combined Cycle power plant,Oil,165.0,"MW, basis not stated",operating,2002.0,Ceylon Electricity Board [100%],,6.952769,79.879101,"gem_gogpt, gppd"
+143256,Udawalawe,Hydro,6.0,"MW, basis not stated",,,Ceylon Electricity Board,,6.4319,80.8506,gppd
+143257,Ukuwela hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,1976.0,Ceylon Electricity Board,,7.3989,80.6522,"gem_hydro, gppd"
+143258,Upper Kotmale hydroelectric plant,Hydro,150.0,"MW, basis not stated",operating,2012.0,Ceylon Electricity Board [100%],,6.9415,80.6639,"gem_hydro, gppd"
+143259,Powergen Lank wind farm,Wind,10.0,"MW, basis not stated",operating,2012.0,WindForce PLC [100%],WindForce,7.9813,79.7759,"gem_wind, gppd"
+143260,Uthuru Janani,Oil,24.0,"MW, basis not stated",,,Ceylon Electricity Board,,9.7411,80.0333,gppd
+143261,Vallimunai wind farm,Wind,10.0,"MW, basis not stated",operating,2014.0,WindForce PLC [100%],WindForce,9.3857,80.4061,"gem_wind, gppd"
+143262,Sri Lanka Victoria hydroelectric plant,Hydro,210.0,"MW, basis not stated",operating,1984.0,Ceylon Electricity Board [100%],,7.2001,80.8062,"gem_hydro, gppd"
+143263,Vidatamunai wind farm,Wind,10.0,"MW, basis not stated",operating,2010.0,WindForce PLC [100%],WindForce,8.0567,79.8058,"gem_wind, gppd"
+143264,Wimalasurendra hydroelectric plant,Hydro,50.0,"MW, basis not stated",operating,1965.0,Ceylon Electricity Board [100%],,6.9083,80.5247,"gem_hydro, gppd"
+143265,Yugadanavi,Oil,300.0,"MW, basis not stated",,2007.0,Ceylon Electricity Board,,7.0122,79.874,gppd
+173518,Diyajanani,Solar PV,6.5,MWdc,,,,,7.866076,80.621268,osm
+181523,Information Technology Center,Data center,,,,,,,8.653883,81.212246,osm_dc
+183913,SLT IDC - National Data Center - Pitipana,Data center,,,,,,Sri Lanka Telecom PLC,6.824551,80.036631,osm_dc
+238961,Ampara 2 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,6.949,81.63,gem_gspt
+238966,Anuradhapura 4 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,8.271,80.47,gem_gspt
+238967,Anuradhapura 5 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,8.26,80.35,gem_gspt
+238969,Beliatta 2 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,6.0684,80.7992,gem_gspt
+238974,Galle 1 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,6.033,80.36,gem_gspt
+238975,Galle 2 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,6.0731,80.3061,gem_gspt
+238976,Galle 3 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,6.0725,80.3038,gem_gspt
+238977,Habarana 3 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,8.0209,80.7472,gem_gspt
+238978,Horana 1 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,6.807,80.19,gem_gspt
+238981,Iris (Baruthankanda) solar project,Solar PV,10.0,"MW, basis not stated",operating,,,,6.2324,81.0777,gem_gspt
+238982,Kebithigollewa solar project,Solar PV,10.0,"MW, basis not stated",operating,,,,8.6409,80.6697,gem_gspt
+238983,Kilinochchi 1 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,9.1159,80.4613,gem_gspt
+238984,Kilinochchi 2 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,9.1159,80.4614,gem_gspt
+238985,Kilinochchi 3 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,9.1159,80.4613,gem_gspt
+238988,Mahiyanganaya 2 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,7.432,81.04,gem_gspt
+238989,Mahiyanganaya 3 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,7.432,81.04,gem_gspt
+238990,Mahiyanganaya 4 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,7.259,81.13,gem_gspt
+238991,Mahiyanganaya 5 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,7.258,81.13,gem_gspt
+238992,Mahiyanganaya 6 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,7.26,81.13,gem_gspt
+238993,Mahiyanganaya 7 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,7.26,81.13,gem_gspt
+238994,Mahiyanganaya 8 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,7.259,81.13,gem_gspt
+238995,Mahiyanganaya 9 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,7.26,81.13,gem_gspt
+238996,Maho 1 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,7.884,80.2188,gem_gspt
+238998,Maho 3 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,7.8781,80.2187,gem_gspt
+238999,Maho 4 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,7.903,80.21,gem_gspt
+239000,Maho 5 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,7.8776,80.2228,gem_gspt
+239001,Maho 6 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,7.8806,80.2238,gem_gspt
+239002,Maho 7 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,7.8806,80.2238,gem_gspt
+239003,Maho 8 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,7.9807,80.3694,gem_gspt
+239004,Matara 1 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,5.9691,80.5795,gem_gspt
+239005,Matara 2 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,5.9694,80.5791,gem_gspt
+239006,Matara 3 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,5.9676,80.5808,gem_gspt
+239009,Mathugama 3 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,6.4113,80.105,gem_gspt
+239011,Monaragala 1 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,6.771,81.39,gem_gspt
+239013,Monaragala 3 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,6.849,81.31,gem_gspt
+239014,Pallekele 1 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,7.3302,80.787,gem_gspt
+239015,Pallekele 2 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,7.191,80.81,gem_gspt
+239016,Pallekele 3 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,7.192,80.81,gem_gspt
+239018,Pallekelle 1 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,7.265,80.74,gem_gspt
+239020,Pannala 1 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,7.4919,80.375,gem_gspt
+239021,Pannala 2 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,7.492,80.05,gem_gspt
+239022,Pannala 3 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,7.3211,79.9971,gem_gspt
+239023,Pannala 4 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,7.492,80.05,gem_gspt
+239025,Polonnaruwa 1 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,8.0327,81.0165,gem_gspt
+239026,Rividhanavi solar farm,Solar PV,100.0,"MW, basis not stated",construction,2027.0,Lakdhanavi Ltd; The Blue Circle; WindForce PLC [30%],,6.7525,81.5012,gem_gspt
+239028,"Trincomalee 4,5,6,7 solar project",Solar PV,1.0,"MW, basis not stated",operating,,,,8.537,81.14,gem_gspt
+239029,Valachchenai (New) 1 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,7.944,81.49,gem_gspt
+239033,Vavuniya 1 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,8.7623,80.2609,gem_gspt
+239034,Vavuniya 2 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,8.7934,80.5344,gem_gspt
+239035,Vavuniya 3 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,8.7933,80.5344,gem_gspt
+239036,Vavuniya 4 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,8.797,80.53,gem_gspt
+261891,Hiruras wind farm,Wind,15.0,"MW, basis not stated",operating,2023.0,WindForce PLC [100%],,8.8647,79.9343,gem_wind
+261893,Mannar wind farm,Wind,100.0,"MW, basis not stated",operating,2020.0,Ceylon Electricity Board [100%],,9.0505,79.7878,gem_wind
+261894,Musalpetti wind farm,Wind,10.0,"MW, basis not stated",operating,2015.0,Senok Wind Power Pvt Ltd [100%],,8.2199,79.7427,gem_wind
+269032,Moragolla hydroelectric plant,Hydro,31.0,"MW, basis not stated",construction,,Ceylon Electricity Board,,7.1076,80.5713,gem_hydro
+269041,Uma Oya hydroelectric plant,Hydro,120.0,"MW, basis not stated",operating,2023.0,Ceylon Electricity Board [100%],,6.914,80.9333,gem_hydro
+271204,Dendro Biomass power station,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",operating,2018.0,Vidul Biomass Pvt Ltd [100%],,6.8214234,81.2947523,gem_bioenergy
+272400,Kerawalapitiya WtE power station,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",operating,2021.0,Western Power Company Ltd [100%],,7.0158743,79.8706057,gem_bioenergy
+273623,Trincomalee Biomass power station,"Other (biomass, waste, geothermal, ...)",18.0,"MW, basis not stated",operating,2017.0,Tokyo Cement Company (Lanka) PLC [100%],,8.5749065,81.1971686,gem_bioenergy
+279799,Ace Embilipitiya power station,Oil,105.0,"MW, basis not stated",operating,2005.0,Ace Power Embilipitiya Pvt Ltd [100%],,6.285029,80.849308,gem_gogpt
+279802,Kerawalapitiya LNG power station,Gas,350.0,"MW, basis not stated",operating,2025.0,Lakdhanavi Ltd [100%],,7.0126271,79.876482,gem_gogpt
+279804,Sojitz Kelanitissa power station,Gas,163.0,"MW, basis not stated",operating,2024.0,Ceylon Electricity Board [100%],,6.952865,79.878581,gem_gogpt
+279805,Yugadanavi power station,Gas,300.0,"MW, basis not stated",operating,2021.0,West Coast Power Pvt Ltd [100%],,7.01088,79.874379,gem_gogpt

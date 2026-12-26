@@ -1,0 +1,100 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+57412,Sunčana elektrana Vis,Solar PV,3.5,"MW, basis not stated",,,,Sunčana elektrana Vis d.o.o.,43.038164,16.150695,osm
+77669,Solarna elektrana Stankovci,Solar PV,1.0,"MW, basis not stated",,2017.0,,Soltech d.o.o.,43.871526,15.72919,osm
+77671,Zadar County solar project,Solar PV,1.8,MWac,operating,2023.0,,,43.865831,15.731655,"gem_gspt, osm"
+77674,Sunčana elektrana Dugopolje,Solar PV,10.0,"MW, basis not stated",,,,HEP Proizvodnja d.o.o.,43.585738,16.550767,osm
+77675,Solarna elektrana Koljane,Solar PV,6.83,"MW, basis not stated",,,,EUROTIM EKO d.o.o.,43.873189,16.462353,osm
+77676,Sunčana elektrana Kosore Jug,Solar PV,2.1,"MW, basis not stated",,2021.0,,Hrvatska elektroprivreda d.d.,43.933341,16.408791,osm
+77680,SE Gradić,Solar PV,9.9,"MW, basis not stated",,2026.0,,Encro.d.o.o,44.081843,15.605411,osm
+77681,Sunčana elektrana Obrovac,Solar PV,8.7,"MW, basis not stated",,2023.0,,Hrvatska elektroprivreda d.d.,44.213491,15.673553,osm
+77682,Solarna elektrana Bukovica,Solar PV,6.25,"MW, basis not stated",,2023.0,,Solarne elektrane Bukovica d.o.o.,44.220573,15.657297,osm
+77683,Fotonaponska elektrana Kanfanar,Solar PV,1.0,"MW, basis not stated",,2013.0,,Sunčane Elektrane Petrokov d.o.o.,45.120293,13.830487,osm
+77687,Fotonaponska elektrana Marići,Solar PV,1.0,"MW, basis not stated",,2021.0,,Sunčane Elektrane Petrokov d.o.o.,45.115213,13.854525,osm
+77689,Sunčana elektrana Kaštelir,Solar PV,1.0,"MW, basis not stated",,2018.0,,Hrvatska elektroprivreda d.d.,45.32747,13.675109,osm
+77690,Sunčana elektrana Kaštelir 2,Solar PV,2.0,"MW, basis not stated",,2021.0,,Hrvatska elektroprivreda d.d.,45.328468,13.675769,osm
+77733,Sunčana elektrana Konjščina,Solar PV,6.025,"MW, basis not stated",,,,Solida Konjščina d.o.o.,46.05129,16.173415,osm
+77735,Sunčana elektrana Mrazovica,Solar PV,1.5,"MW, basis not stated",,,,DRUGI NIVO d.o.o.,46.25105,16.199063,osm
+77737,Sunčana elektrana Lovrečan,Solar PV,2.4,"MW, basis not stated",,,,Solida d.o.o.,46.242495,16.241407,osm
+77747,Sunčana elektrana Donja Dubrava,Solar PV,9.9,"MW, basis not stated",,,,Hrvatska elektroprivreda d.d.,46.32343,16.747958,osm
+77824,Sunčana elektrana Kotoriba,Solar PV,4.0,"MW, basis not stated",,,,OIE KOTORIBA d.o.o.,46.348409,16.804418,osm
+77876,Fotonaponska elektrana Županja,Solar PV,1.3,"MW, basis not stated",,,,Flamtron d.o.o.,45.089944,18.717322,osm
+88066,Sunčana elektrana Zlatar Bistrica,Solar PV,1.0,"MW, basis not stated",,,,Trasa d.o.o.,46.046293,16.076354,osm
+88067,Sunčana elektrana Lepoglava,Solar PV,1.978,"MW, basis not stated",,2014.0,,Solida,46.218573,16.063024,osm
+88070,Solarna elektrana Palinovec,Solar PV,4.0,"MW, basis not stated",,,,,46.386696,16.600372,osm
+88072,Sunčana elektrana Hlad usluge,Solar PV,1.537,"MW, basis not stated",,,,HLAD USLUGE d.o.o.,45.14651,18.053,osm
+88074,Sunčana elektrana Virje,Solar PV,9.0,"MW, basis not stated",,,,INA,46.108374,17.006833,osm
+135845,Čakovec hydroelectric plant,Hydro,77.0,"MW, basis not stated",operating,1982.0,HEP Generation Ltd [100%],,46.3111,16.4946,"gem_hydro, gppd"
+135846,Đale hydroelectric plant,Hydro,41.0,"MW, basis not stated",operating,,HEP-Proizvodnja doo,,43.5745,16.7115,"gem_hydro, gppd"
+135847,Dubrava hydroelectric plant,Hydro,76.0,"MW, basis not stated",operating,1989.0,HEP Generation Ltd [100%],,46.3208,16.7488,"gem_hydro, gppd"
+135848,Gojak hydroelectric plant,Hydro,56.0,"MW, basis not stated",operating,1954.0,HEP-Proizvodnja doo,,45.2989,15.2633,"gem_hydro, gppd"
+135849,Golubic Hydroelectric Power Plant Croatia Croatia,Hydro,7.5,"MW, basis not stated",,,,,44.09,16.2204,gppd
+135850,Jaruga Hydroelectric Power Plant Croatia Croatia,Hydro,7.2,"MW, basis not stated",,,,,43.805,15.9626,gppd
+135851,Jertovec power station,Gas,88.0,"MW, basis not stated",operating,1980.0,HEP-Proizvodnja doo [100%],,46.03876,16.17929,"gem_gogpt, gppd"
+135852,Kraljevac hydroelectric plant,Hydro,46.0,"MW, basis not stated",operating,1912.0,HEP-Proizvodnja doo,,43.4307,16.8849,"gem_hydro, gppd"
+135853,Lešće hydroelectric plant,Hydro,42.0,"MW, basis not stated",operating,2010.0,Hrvatska elektroprivreda dd,,45.3485,15.3452,"gem_hydro, gppd"
+135854,Maljacka Hydroelectric Power Plant Croatia Croatia,Hydro,24.0,"MW, basis not stated",,,,,44.0019,16.0192,gppd
+135855,Orlovac hydroelectric plant,Hydro,237.0,"MW, basis not stated",operating,1973.0,HEP Generation Ltd [100%],,43.6736,16.7843,"gem_hydro, gppd"
+135856,Osijek TE-TO CHP Power Plant Croatia,Gas,89.0,"MW, basis not stated",,,,,45.542,18.7449,gppd
+135857,Ozalj Hydroelectric Power Plant Croatia Croatia,Hydro,5.5,"MW, basis not stated",,,,,45.6143,15.4778,gppd
+135858,Peruća hydroelectric plant,Hydro,42.0,"MW, basis not stated",operating,,,,43.7951,16.5968,"gem_hydro, gppd"
+135859,Plomin power station,Coal,217.0,"MW, basis not stated",operating,2000.0,Hrvatska elektroprivreda dd [100%],,45.136764,14.162702,"gem_coal, gppd"
+135860,Rijeka power station,Oil,320.0,"MW, basis not stated",operating,1978.0,HEP-Proizvodnja doo [100%],,45.2861999,14.5212359,"gem_gogpt, gppd"
+135861,Senj I hydroelectric plant,Hydro,216.0,"MW, basis not stated",operating,1965.0,HEP Generation Ltd [100%],,44.943,14.9246,"gem_hydro, gppd"
+135862,Sisak power station,Oil,235.0,"MW, basis not stated",operating,2017.0,HEP-Proizvodnja doo [100%],,45.45427,16.41461,"gem_gogpt, gppd"
+135863,Sklope Hydroelectric Power Plant Croatia Croatia,Hydro,22.5,"MW, basis not stated",,,,,44.6895,15.2706,gppd
+135864,Varaždin hydroelectric plant,Hydro,95.0,"MW, basis not stated",operating,1975.0,HEP Generation Ltd [100%],,46.3479,16.2684,"gem_hydro, gppd"
+135865,Vinodol hydroelectric plant,Hydro,90.0,"MW, basis not stated",operating,1952.0,HEP Generation Ltd [100%],,45.2275,14.6722,"gem_hydro, gppd"
+135866,El-To Zagreb power station,Gas,227.8,"MW, basis not stated",operating,1980.0,Hrvatska elektroprivreda dd [100%],,45.80806,15.94819,"gem_gogpt, gppd"
+135867,Zagreb Te-To CHP Power Plant Croatia,Gas,328.0,"MW, basis not stated",,,,,45.7816,16.0169,gppd
+135868,Zakučac hydroelectric plant,Hydro,538.0,"MW, basis not stated",operating,1961.0,HEP Generation Ltd [100%],,43.4575,16.7016,"gem_hydro, gppd"
+153980,Korlat solar farm,Solar PV,99.0,MWdc,construction,,Hrvatska elektroprivreda dd [100%],Energetski park Korlat d.o.o.,44.096317,15.57742,"gem_gspt, osm"
+171330,Sunčana elektrana Kršan,Solar PV,4.0,"MW, basis not stated",,,,,45.182632,14.144857,osm
+174080,Novalja solar farm,Solar PV,21.0,"MW, basis not stated",construction,2026.0,RP Global,RP Global,44.566559,14.920737,"gem_gspt, osm"
+181544,Data Link,Data center,,,,,,,45.903392,16.846135,osm_dc
+181832,Podatkovni centar Hrvatskog telekoma,Data center,,,,,,,45.797225,15.942875,osm_dc
+181833,,Data center,,,,,,Hrvatski Telekom,45.811161,15.982838,osm_dc
+175704,Podatkovni centar HR-ZOO ZG1,Data center,,,,,,Sveučilišni računski centar,45.792282,15.969654,osm_dc
+181838,Podatkovni centar HR-ZOO ZG2,Data center,,,,,,Sveučilišni računski centar,45.815124,16.042654,osm_dc
+181839,Podatkovni centar HR-ZOO OS,Data center,,,,,,Sveučilišni računski centar,45.556511,18.705178,osm_dc
+181840,Podatkovni centar HR-ZOO RI,Data center,,,,,,Sveučilišni računski centar,45.328761,14.466794,osm_dc
+181841,Podatkovni centar HR-ZOO ST,Data center,,,,,,Sveučilišni računski centar,43.5116,16.469651,osm_dc
+176012,Zagreb,Data center,,,,,,Digital Reality,45.803686,15.944289,osm_dc
+182437,,Data center,,,,,,,45.817951,15.887488,osm_dc
+184099,Satelitsko i multimedijsko središte Deanovec,Data center,,,,,,Odašiljači i veze d.o.o.,45.700064,16.474878,osm_dc
+179892,A1 data centar,Data center,,,,,,A1 Hrvatska d.o.o.,45.764665,15.981591,osm_dc
+180771,DC North,Data center,,,,,,,46.281956,16.360304,osm_dc
+254797,Boraja Wind Park,Wind,45.0,"MW, basis not stated",construction,,Acciona Energía SAU [100%],,43.6093,16.1126,gem_wind
+254798,Crno Brdo wind farm,Wind,11.0,"MW, basis not stated",operating,2011.0,Orient Green Power Ltd [100%],Leitwind,43.7078,16.0084,gem_wind
+254799,Danilo wind farm,Wind,44.0,"MW, basis not stated",operating,2013.0,Professio Energia dd [100%],RP Global; Enercon Partner Konzept (EPK),43.7101,16.0676,gem_wind
+254800,Glunca wind farm,Wind,21.0,"MW, basis not stated",operating,2017.0,Petrol Group; HSE Invest doo,,43.6399,16.0736,gem_wind
+254801,Jasenice wind farm,Wind,12.0,"MW, basis not stated",operating,2019.0,KI-KELAG International GmbH [100%],WPD Windmanager,44.2214,15.6638,gem_wind
+254802,Jelinak wind farm,Wind,30.0,"MW, basis not stated",operating,2013.0,Acciona Energía SAU [100%],Acciona Energía,43.5539,16.1645,gem_wind
+254803,Kamensko-Vostane wind farm,Wind,42.0,"MW, basis not stated",operating,,Dalekovod dd [100%],,43.6319,16.8839,gem_wind
+254804,Katuni wind farm,Wind,34.0,"MW, basis not stated",operating,2017.0,WPD AG [100%],WPD Windmanager,43.4782,16.9057,gem_wind
+254805,Kom-Orjak-Greda wind farm,Wind,10.0,"MW, basis not stated",operating,2018.0,KELAG [100%],Vjetroelektrana Orjak,43.4702,16.8157,gem_wind
+254806,Korlat wind farm,Wind,58.0,"MW, basis not stated",operating,2020.0,Hrvatska elektroprivreda dd [100%],Nordex,44.0893,15.5903,gem_wind
+254807,KRS-Padene wind farm,Wind,130.0,"MW, basis not stated",operating,2021.0,Lager Group [100%],,44.0649,16.1004,gem_wind
+254808,Ljubac wind farm,Wind,30.0,"MW, basis not stated",operating,2022.0,Petrol Group [100%],Petrol Group,44.0099,16.1558,gem_wind
+254809,Lukovac wind farm,Wind,49.0,"MW, basis not stated",operating,,Enlight Renewable Energy  [100%],,43.5382,16.9202,gem_wind
+254810,Obrovac-Zelengrad wind farm,Wind,42.0,"MW, basis not stated",operating,2015.0,Crescent Capital Group LP; EnerCap Capital Partners,Vestas Wind Systems,44.1571,15.669,gem_wind
+254811,Ogorje wind farm,Wind,42.0,"MW, basis not stated",operating,2015.0,Achema Group [100%],,43.7177,16.5332,gem_wind
+254812,Opor Wind Park,Wind,30.0,"MW, basis not stated",operating,2025.0,Acciona Energía SAU [100%],,43.5121,16.8444,gem_wind
+254813,Orlice wind farm,Wind,10.0,"MW, basis not stated",operating,2009.0,WPD AG [100%],WPD Windmanager,43.6382,16.0223,gem_wind
+254814,Pometeno Brdo wind farm,Wind,15.0,"MW, basis not stated",operating,2012.0,Končar Group [100%],Končar Group,43.6092,16.4749,gem_wind
+254815,Ponikve wind farm,Wind,37.0,"MW, basis not stated",operating,2013.0,WPD AG [100%],WPD Windmanager,42.8623,17.606,gem_wind
+254816,Rudine wind farm,Wind,34.0,"MW, basis not stated",operating,2016.0,Professio Energia dd [100%],General Electric,42.8237,17.799,gem_wind
+254817,Senj (Norinco) wind farm,Wind,156.0,"MW, basis not stated",operating,2021.0,Norinco International Cooperation Ltd [100%],Norinco International Cooperation,45.0367,15.0256,gem_wind
+254818,Senj (Wallenborn) wind farm,Wind,42.0,"MW, basis not stated",operating,2009.0,Wallenborn Bora GmbH [100%],Ereda,45.0456,14.9323,gem_wind
+254819,Sibenik-Knin wind farm,Wind,14.0,"MW, basis not stated",operating,,,,43.9281,16.1038,gem_wind
+254820,Trtar-Krtolin wind farm,Wind,11.0,"MW, basis not stated",operating,2006.0,WPD AG [100%],WPD Windmanager,43.7531,15.9677,gem_wind
+254821,Zadar 2P & 3P wind farm,Wind,111.0,"MW, basis not stated",operating,2024.0,ENCRO doo [50%]; Taaleri Energia [50%],,44.1276,15.2391,gem_wind
+254822,Zadar 6 wind farm,Wind,44.0,"MW, basis not stated",operating,2017.0,Postak doo [100%],Porzana-ENCRO,44.2659,16.0519,gem_wind
+254823,Zadar wind farm,Wind,36.0,"MW, basis not stated",operating,2012.0,EKO; Dalekovod dd,,44.1079,15.7126,gem_wind
+266885,Rijeka hydroelectric plant,Hydro,37.0,"MW, basis not stated",operating,1968.0,Hrvatska elektroprivreda dd,HEP-Proizvodnja,45.3344,14.4506,gem_hydro
+266888,Velebit hydroelectric plant,Hydro,240.0,"MW, basis not stated",operating,1984.0,HEP Generation Ltd [100%],,44.2082,15.7534,gem_hydro
+270323,Draškovec geothermal power plant,"Other (biomass, waste, geothermal, ...)",18.6,"MW, basis not stated",operating,2018.0,,,46.34355,16.66713,gem_geothermal
+270560,Velika Ciglena geothermal power plant,"Other (biomass, waste, geothermal, ...)",17.5,"MW, basis not stated",operating,2019.0,Geoeon doo,,45.85646,16.9461,gem_geothermal
+270572,Zagocha geothermal power plant,"Other (biomass, waste, geothermal, ...)",20.0,"MW, basis not stated",construction,2028.0,Geo Power Zagocha,,45.69856,17.70203,gem_geothermal
+277600,Osijek power station,Oil,95.0,"MW, basis not stated",operating,1976.0,HEP-Proizvodnja doo [100%],,45.542,18.7449,gem_gogpt
+277601,Petrokemija Kutina power station,Gas,35.0,"MW, basis not stated",operating,1983.0,Petrokemija dd [100%],,45.47129,16.79232,gem_gogpt
+277604,Te-To Zagreb power station,Oil,420.0,"MW, basis not stated",operating,1979.0,HEP-Proizvodnja doo [100%],,45.78213,16.01632,gem_gogpt

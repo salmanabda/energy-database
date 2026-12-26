@@ -1,0 +1,19 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+6780,Essakane solar project,Solar PV,14.9,MWac,operating,2018.0,,Total Eren,14.364331,0.078108,"gem_gspt, gppd, osm"
+6781,Zagtouli solar farm,Solar PV,50.0,"MW, basis not stated",operating,2017.0,Cegelec,Sonabel,12.306165,-1.634892,"gem_gspt, gppd, osm"
+24562,Kodeni solar farm,Solar PV,38.0,MWdc,operating,2022.0,Africa REN [100%],ENGIE,11.111869,-4.357578,"gem_gspt, osm"
+24565,Zina solar farm,Solar PV,26.6,MWdc,operating,2024.0,AMEA Power,Zina Solaire,12.037257,-3.418903,"gem_gspt, osm"
+24572,Pâ Solar Mouhon solar farm,Solar PV,30.0,MWdc,operating,2023.0,Urbasolar SAS [100%],,11.532403,-3.25413,"gem_gspt, osm"
+24573,Centrale Photovoltaique Ouagadougou nord-ouest - Gonsin,Solar PV,43.0,"MW, basis not stated",,2024.0,,,12.435242,-1.725313,osm
+24574,Zano solar farm,Solar PV,24.0,MWdc,operating,2024.0,Africa Energy Corp [5%]; GreenYellow [95%],Qair,11.702949,-0.367179,"gem_gspt, osm"
+24576,Nagréongo solar farm,Solar PV,30.0,MWdc,operating,2022.0,Stoa Infra & Energy; Qair SAS; GreenYellow; Africa REN,GreenYellow,12.451389,-1.243565,"gem_gspt, osm"
+24577,Ziga Solar plant,Solar PV,1.1,"MW, basis not stated",,,,,12.491346,-1.119237,osm
+24578,Ziga Water Treatment Plant,Solar PV,3.0,"MW, basis not stated",,,,,12.490928,-1.104954,osm
+131575,Bagre,Hydro,16.0,"MW, basis not stated",,,Société Nationale d'électricité du Burkina Faso,,11.475,-0.546,gppd
+131576,Bobo,Oil,23.846,"MW, basis not stated",,,Société Nationale d'électricité du Burkina Faso,,11.2,-4.3,gppd
+131577,Kompienga,Hydro,14.0,"MW, basis not stated",,,Société Nationale d'électricité du Burkina Faso,,11.07,0.7,gppd
+131579,Ouaga,Oil,58.56,"MW, basis not stated",,,Société Nationale d'électricité du Burkina Faso,,12.3703,-1.5247,gppd
+152608,,Storage (BESS),10.0,"MW, basis not stated",,2024.0,,,12.433754,-1.729447,osm
+277062,Essakane Gold Mine power station,Oil,57.0,"MW, basis not stated",operating,2010.0,IAMGOLD Corp [100%],,13.873919,-0.917234,gem_gogpt
+277063,Komsilga power plant,Oil,90.0,"MW, basis not stated",operating,2013.0,Société Nationale d'électricité du Burkina [100%],,12.251145,-1.575717,gem_gogpt
+277064,Kossodo power plant,Oil,54.9,"MW, basis not stated",operating,2020.0,Société Nationale d'électricité du Burkina [100%],,12.433618,-1.486981,gem_gogpt

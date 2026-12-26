@@ -1,0 +1,177 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+12223,Ras Al-Khafji Desalination Solar Facility,Solar PV,20.0,MWac,operating,2017.0,Rawafid Industrial; Advanced Water Technolgoy (AWT),,28.487,48.457,"gem_gspt, gppd"
+12224,Dhahran,Solar PV,10.5,"MW, basis not stated",,2012.0,Saudi Aramco,,26.33,50.108,gppd
+12225,Duba 1 ISCC,Solar PV,43.0,"MW, basis not stated",,,,,27.35,35.715,gppd
+12226,KAPSARC Solar Plant,Solar PV,3.5,"MW, basis not stated",,2012.0,King Abdullah Petroleum Studies and Research center,,24.866369,46.701845,"gppd, osm"
+12227,Layla Solar PV Plant,Solar PV,10.0,MWac,operating,2019.0,King Abdulaziz City for Science and Technology; Saudi Electricity Co; Taqnia Energy,,22.3302,46.6803,"gem_gspt, gppd"
+12228,Waad Al Shamal ISCC,Solar PV,50.0,"MW, basis not stated",,,,,31.62,38.795,gppd
+26613,Rabigh Solar PV,Solar PV,400.0,MWdc,operating,2023.0,Marubeni Corp; Aljomaih Energy & Water Co Ltd,China Energy Engineering,22.578403,39.168254,"gem_gspt, osm"
+26651,,Solar PV,50.0,"MW, basis not stated",,,,,27.756481,35.444752,osm
+26674,Sakaka Solar,Solar PV,300.0,MWac,operating,2020.0,ACWA Power Co; Al Gihaz Holding,NOMAC,29.727209,40.095916,"gem_gspt, osm"
+26685,Al Hanakiyah 1 PV Project,Solar PV,1100.0,"MW, basis not stated",,,,,24.528583,40.742844,osm
+26690,Ar Rass Solar PV 2,Solar PV,2000.0,MWac,operating,2025.0,ACWA Power Co [50%]; Water and Electricity Holding CO (Badeel) [49%],ACWA Power,25.584002,43.596912,"gem_gspt, osm"
+26691,Ar Rass Solar PV,Solar PV,700.0,MWac,operating,2024.0,Water and Electricity Holding CO (Badeel) [20%]; State Power Investment CORP (SPIC) [39%]; ACWA Power Co [40%],ACWA Power,25.60556,43.595993,"gem_gspt, osm"
+26695,Riyadh Region solar project IV,Solar PV,2.0,MWac,operating,2024.0,,,24.905668,46.398071,"gem_gspt, osm"
+26703,Sudair Solar PV Project,Solar PV,1500.0,MWdc,operating,2023.0,Saudi Aramco Power Co [30%]; Water and Electricity Holding CO (Badeel) [35%]; ACWA Power Co [35%]; Water and Electricity Holding CO (Badeel) [30%]; Saudi Aramco Power Co [35%]; ACWA Power Co [35%],Saudi Aramco Power; ACWA Power; Water and Electricity Holding CO (Badeel),25.76608,45.586307,"gem_gspt, osm"
+26704,Al Kahfah solar farm,Solar PV,1425.0,MWac,operating,2025.0,ACWA Power Co [50%]; Water and Electricity Holding CO (Badeel) [49%],ACWA Power,26.974304,43.002645,"gem_gspt, osm"
+26707,Nadec Solar PV IPP,Solar PV,30.0,MWdc,operating,2021.0,ENGIE SA; National Agricultural Development Company (NADEC),ENGIE,24.066999,48.985784,"gem_gspt, osm"
+26708,Saad Solar PV Plant 2,Solar PV,1125.0,"MW, basis not stated",operating,2025.0,ACWA Power Co [50%]; Water and Electricity Holding CO (Badeel) [49%],,25.053459,47.560898,"gem_gspt, osm"
+26721,Jubail 3A Solar PV Plant,Solar PV,45.5,MWdc,operating,2023.0,Gulf Investment Corp [40%]; Al Bawani Water & Power Co [20%]; ACWA Power Co [40%],ACWA Power; Al Bawani Water & Power; Gulf Investment,26.878724,49.805854,"gem_gspt, osm"
+142305,Abqaiq cogeneration power station,Gas,360.0,"MW, basis not stated",operating,2017.0,Power Cogeneration Plant Co [100%],,25.931134,49.684401,"gem_gogpt, gppd"
+142306,AL WAJH,Oil,263.4,"MW, basis not stated",,2013.0,Saudi Electricity Company (SEC),,26.23,36.487,gppd
+142307,AL-JOUF,Oil,348.0,"MW, basis not stated",,2012.0,Saudi Electricity Company (SEC),,29.78,40.012,gppd
+142308,AL-QURAYYAT,Oil,532.7,"MW, basis not stated",,2016.0,Saudi Electricity Company (SEC),,31.26,37.424,gppd
+142309,AL Baha power plant,Oil,81.3,"MW, basis not stated",operating,1983.0,Saudi Electricity Co [100%],,20.090403,41.44014,"gem_gogpt, gppd"
+142310,ARAR,Oil,408.6,"MW, basis not stated",,2015.0,Saudi Electricity Company (SEC),,30.93,41.056,gppd
+142311,ASIR,Oil,695.82,"MW, basis not stated",,2006.0,Saudi Electricity Company (SEC),,18.25,42.578,gppd
+142312,Ain Dar,Gas,55.0,"MW, basis not stated",,1980.0,Saudi Cement Company,,25.82,49.339,gppd
+142313,Alkhobar,Oil,1188.8,"MW, basis not stated",,1999.0,Saline Water Conversion Corporation (SWCC),,26.18,50.209,gppd
+142314,BERI (SEC),Gas,195.0,"MW, basis not stated",,1977.0,Saudi Electricity Company (SEC),,27.19,49.721,gppd
+142315,Berri Gas power plant,Gas,298.0,"MW, basis not stated",operating,2005.0,Saudi Arabian Oil Co [100%],,26.96,49.595,"gem_gogpt, gppd"
+142316,BISHA,Oil,364.6,"MW, basis not stated",,2006.0,Saudi Electricity Company (SEC),,19.99,42.393,gppd
+142317,BURAIDAH,Oil,104.5,"MW, basis not stated",,1982.0,Saudi Electricity Company (SEC),,26.4,43.944,gppd
+142318,Al Dammam power plant,Gas,397.9,"MW, basis not stated",operating,2000.0,Saudi Electricity Co [100%],,26.38,50.093,"gem_gogpt, gppd"
+142319,DUBA,Oil,185.0,"MW, basis not stated",,1989.0,Saudi Electricity Company (SEC),,27.37,35.659,gppd
+142320,FARAS,Gas,1244.0,"MW, basis not stated",,2009.0,Saudi Electricity Company (SEC),,27.46,46.864,gppd
+142321,Ghazlan power plant,Gas,4256.0,"MW, basis not stated",operating,1980.0,Saudi Electricity Co [100%],,26.854149,49.897649,"gem_gogpt, gppd"
+142322,HAIL1,Oil,48.4,"MW, basis not stated",,1983.0,Saudi Electricity Company (SEC),,27.47,41.742,gppd
+142323,HAIL2,Oil,794.25,"MW, basis not stated",,2012.0,Saudi Electricity Company (SEC),,27.46,41.742,gppd
+142324,Qurayyah CC power plant,Gas,4098.0,"MW, basis not stated",operating,2014.0,Hajr Electricity Production Co [100%],,25.8446231,50.1264074,"gem_gogpt, gppd"
+142325,Hofuf,Oil,189.0,"MW, basis not stated",,2008.0,Saudi Cement Company,,25.31,49.343,gppd
+142326,JAZAN,Oil,1520.9,"MW, basis not stated",,2016.0,Saudi Electricity Company (SEC),,16.94,42.633,gppd
+142327,JEDDAH (SWCC),Oil,931.0,"MW, basis not stated",,1981.0,Saline Water Conversion Corporation (SWCC),,21.55,39.118,gppd
+142329,Jeddah PP3 power plant,Oil,1790.7,"MW, basis not stated",operating,1976.0,Saudi Electricity Co [100%],Saudi Electricity,21.433094,39.203892,"gem_gogpt, gppd"
+142330,Jeddah South power plant,Oil,2640.0,"MW, basis not stated",operating,2023.0,Saudi Electricity Co [100%],Saudi Electricity Company (SEC),21.212101,39.177279,"gem_gogpt, gppd"
+142331,Juaymah power plant,Gas,121.0,"MW, basis not stated",operating,1976.0,Saudi Electricity Co [100%],,26.8,50.006,"gem_gogpt, gppd"
+142332,Juaymah cogeneration Gas power plant,Gas,496.7,"MW, basis not stated",operating,2006.0,Tihama Power Generation Company Ltd [100%],,27.019634,49.578392,"gem_gogpt, gppd"
+142333,Jubail (SWCC) power station,Gas,1570.0,"MW, basis not stated",operating,1980.0,Saline Water Conversion Corp Corp [100%],,26.896567,49.776874,"gem_gogpt, gppd"
+142334,Jubail cogeneration power plant,Gas,250.0,"MW, basis not stated",operating,2005.0,Abu Dhabi National Energy Company PJSC [25%]; National Power Co [75%],,27.025656,49.520108,"gem_gogpt, gppd"
+142335,Khursaniyah power plant,Gas,370.0,"MW, basis not stated",operating,2008.0,Saudi Arabian Oil Co [100%],,27.15,49.207,"gem_gogpt, gppd"
+142336,LAYLA,Oil,102.0,"MW, basis not stated",,1987.0,Saudi Electricity Company (SEC),,22.31,46.662,gppd
+142337,MADINAH - 1,Oil,60.2,"MW, basis not stated",,2015.0,Saudi Electricity Company (SEC),,24.53,39.676,gppd
+142338,MADINAH - 2,Oil,270.1,"MW, basis not stated",,1998.0,Saudi Electricity Company (SEC),,24.53,39.676,gppd
+142339,Madinah PP2 power plant,Oil,270.0,"MW, basis not stated",operating,1998.0,Saudi Electricity Co [100%],,21.4731,39.7992,"gem_gogpt, gppd"
+142340,MARAFIQ Independent Water and power plant,Gas,2744.0,"MW, basis not stated",operating,2010.0,Jubail Water and Power Co [100%],,26.896567,49.776874,"gem_gogpt, gppd"
+142341,Manifa cogeneration power plant,Gas,420.0,"MW, basis not stated",operating,2014.0,Saudi Arabian Oil Co [100%],,27.587374,48.972835,"gem_gogpt, gppd"
+142342,Najran power plant,Oil,482.5,"MW, basis not stated",operating,1985.0,Saudi Electricity Co [100%],,17.597307,44.337838,"gem_gogpt, gppd"
+142343,Power Station (Paper Factory),Oil,15.6,"MW, basis not stated",,2007.0,Obeikan Paper Industries Company,,24.53,46.86,gppd
+142344,QAISUMAH,Oil,143.8,"MW, basis not stated",,1985.0,Saudi Electricity Company (SEC),,28.35,46.049,gppd
+142345,Al-Qassim power plant,Oil,1080.0,"MW, basis not stated",operating,2017.0,Saudi Electricity Co [100%],,26.206261,44.009159,"gem_gogpt, gppd"
+142346,Qatif G-1 power plant,Gas,144.0,"MW, basis not stated",operating,2004.0,Saudi Arabian Oil Co [100%],,26.55,49.932,"gem_gogpt, gppd"
+142347,Qurayyah Thermal power plant,Gas,2500.0,"MW, basis not stated",operating,1988.0,Saudi Electricity Co [100%],,25.85918,50.11783,"gem_gogpt, gppd"
+142348,Qurayyah ll power plant,Gas,3774.0,"MW, basis not stated",operating,2012.0,Saudi Electricity Co [100%],,25.8255,50.1337,"gem_gogpt, gppd"
+142349,RABEC P/P,Oil,1320.0,"MW, basis not stated",,2013.0,Rabigh Electric Company,,22.65,39.068,gppd
+142350,Rabigh IPP power station,Oil,1204.0,"MW, basis not stated",operating,2013.0,Rabigh Power Company LLC [60%]; ACWA Power Co [40%],,22.663575,39.036656,"gem_gogpt, gppd"
+142351,Petro-Rabigh Independent Water Steam and Power Project,Oil,830.0,"MW, basis not stated",operating,2008.0,The Rabigh Arabian Water & Electricity Co [100%],,22.705292,39.019974,"gem_gogpt, gppd"
+142352,Rabigh 1 power plant,Oil,4480.0,"MW, basis not stated",operating,2009.0,Saudi Electricity Co [100%],,22.67022,39.05849,"gem_gogpt, gppd"
+142353,RAFHA,Oil,305.6,"MW, basis not stated",,2016.0,Saudi Electricity Company (SEC),,29.62,43.526,gppd
+142354,Ras Al-Khair power plant,Gas,2690.0,"MW, basis not stated",operating,2014.0,Saline Water Conversion Corp Corp [100%],,27.5367,49.1389,"gem_gogpt, gppd"
+142355,Ras Tanura cogeneration power station,Gas,356.0,"MW, basis not stated",operating,2017.0,Power Cogeneration Plant Co [100%],,26.69358,50.103258,"gem_gogpt, gppd"
+142356,RIYADH REF,Gas,66.0,"MW, basis not stated",,2005.0,Saudi Aramco,,24.52,46.865,gppd
+142357,Riyadh 10,Oil,3589.71,MWdc,,2016.0,Saudi Electricity Company (SEC),Saudi Electricity,24.41,47.013,gppd
+142358,Riyadh 11,Oil,1756.0,"MW, basis not stated",,2013.0,Durmah Electric Company,,24.79,45.627,gppd
+142359,Riyadh 12 power plant,Gas,2175.0,"MW, basis not stated",operating,2015.0,Saudi Electricity Co [100%],Saudi Electricity Company,24.783727,45.605283,"gem_gogpt, gppd"
+142360,Riyadh 3,Oil,70.0,"MW, basis not stated",,1972.0,Saudi Electricity Company (SEC),,24.65,46.728,gppd
+142361,Riyadh 4,Oil,336.6,"MW, basis not stated",,1978.0,Saudi Electricity Company (SEC),,24.65,46.671,gppd
+142362,Riyadh 5 power plant,Oil,606.4,"MW, basis not stated",operating,1982.0,Saudi Electricity Co [100%],,24.716905,46.724662,"gem_gogpt, gppd"
+142363,Riyadh 7 power plant,Gas,1315.6,"MW, basis not stated",operating,1980.0,Saudi Electricity Co [100%],,24.57,46.883,"gem_gogpt, gppd"
+142364,Riyadh 8 power plant,Gas,2089.8,"MW, basis not stated",operating,1983.0,Saudi Electricity Co [100%],Saudi Electricity Company (SEC),24.59456,46.57184,"gem_gogpt, gppd"
+142365,Riyadh 9,Oil,3616.6,"MW, basis not stated",,2008.0,Saudi Electricity Company (SEC),,24.95,47.065,gppd
+142366,SAFANIYAH,Gas,75.0,"MW, basis not stated",,1974.0,Saudi Electricity Company (SEC),,28.01,48.751,gppd
+142367,Shoaiba II CCPP Project,Oil,1200.0,"MW, basis not stated",operating,2014.0,Saudi Electricity Co [100%],,20.629909,39.562492,"gem_gogpt, gppd"
+142369,SHAROURA,Oil,261.52,"MW, basis not stated",,2014.0,Saudi Electricity Company (SEC),,17.33,47.093,gppd
+142370,Shedgum power plant,Gas,1100.5,"MW, basis not stated",operating,1978.0,Saudi Electricity Co [100%],,25.652145,49.391453,"gem_gogpt, gppd"
+142371,Shedgum cogeneration Gas power plant,Gas,496.7,"MW, basis not stated",operating,2006.0,Tihama Power Generation Company Ltd [100%],,25.651561,49.385488,"gem_gogpt, gppd"
+142373,Shuqaiq 2 Independent Water and Power Project,Oil,1020.0,"MW, basis not stated",operating,2010.0,Saudi Electricity Co [8%]; Gulf Investment Corp [20%]; Public Investment Fund (Saudi Arabia) [32%]; ACWA Power Co [34%]; Mitsubishi Corp [6%],,17.659601,42.07608,"gem_gogpt, gppd"
+142374,Tabarjal power plant,Oil,103.0,"MW, basis not stated",operating,2002.0,Saudi Electricity Company (SEC),Saudi Electricity,30.470511,38.229455,"gem_gogpt, gppd"
+142375,Tabuk 1 power plant,Oil,448.0,"MW, basis not stated",operating,2004.0,Saudi Electricity Co [100%],,28.47099,36.516399,"gem_gogpt, gppd"
+142379,TAIF,Oil,126.6,"MW, basis not stated",,1981.0,Saudi Electricity Company (SEC),,21.28,40.407,gppd
+142380,Tehama Central power station,Oil,1191.0,"MW, basis not stated",operating,1982.0,Saudi Electricity Co [100%],,19.099353,41.158411,"gem_gogpt, gppd"
+142381,Uthmaniyah power station,Gas,255.5,"MW, basis not stated",operating,1974.0,Saudi Electricity Co [100%],,25.19,49.312,"gem_gogpt, gppd"
+142382,Uthmaniyah cogeneration Gas power plant,Gas,496.7,"MW, basis not stated",operating,2006.0,Tihama Power Generation Company Ltd [100%],,25.19,49.307,"gem_gogpt, gppd"
+142383,Wasit Gas power plant,Gas,856.0,"MW, basis not stated",operating,2014.0,Saudi Arabian Oil Co [100%],,27.11,49.312,"gem_gogpt, gppd"
+142384,YANBU (ARAM),Gas,82.5,"MW, basis not stated",,2005.0,Saudi Aramco,,23.98,38.257,gppd
+142385,YANBU (SEC),Oil,54.3,"MW, basis not stated",,1983.0,Saudi Electricity Company (SEC),,24.12,38.118,gppd
+142387,Yanbu 3 power plant,Oil,3135.0,"MW, basis not stated",operating,2019.0,Saline Water Conversion Corp Corp [100%],,23.9745,38.2148,"gem_gogpt, gppd"
+142388,Yanbu 2 power plant,Oil,825.0,"MW, basis not stated",operating,2012.0,Power and Water Utility Company for Jubail and Yanbu SJSC [100%],,23.9104,38.381449,"gem_gogpt, gppd"
+185045,Neom Hyper Scale Data Center,Data center,,,,,,,27.474435,35.602693,osm_dc
+185786,Ezditek RUH01,Data center,,,,,,Ezditek,24.866954,46.713969,osm_dc
+238001,Al-Faisaliah (Shuaibah) Solar,Solar PV,600.0,MWac,operating,2024.0,Saudi Aramco Power Co [30%]; Water and Electricity Holding CO (Badeel) [34%]; ACWA Power Co [35%],,20.7374,39.6065,gem_gspt
+238002,Al-Khushaybi Solar PV Park,Solar PV,1500.0,"MW, basis not stated",construction,2027.0,ACWA Power Co; Saudi Aramco Power Co; Public Investment Fund (Saudi Arabia),,25.5146,43.3166,gem_gspt
+238003,Al-Muwaih Solar PV,Solar PV,2000.0,"MW, basis not stated",construction,2027.0,ACWA Power Co; Saudi Aramco Power Co; Public Investment Fund (Saudi Arabia),,22.756,41.5881,gem_gspt
+238004,Amaala solar farm,Solar PV,250.0,"MW, basis not stated",operating,2025.0,Electricité de France SA; Abu Dhabi Future Energy Co; Red Sea Global,,26.6421,36.2273,gem_gspt
+238007,Haden solar farm,Solar PV,2000.0,"MW, basis not stated",construction,2027.0,ACWA Power Co; Saudi Aramco Power Co; Public Investment Fund (Saudi Arabia),,21.4166,41.0763,gem_gspt
+238008,Jeddah Solar Project,Solar PV,300.0,MWac,operating,2023.0,EDF Renewables; Nesma Holding Co Ltd; Masdar Clean Energy,Nesma Holding; EDF Renewables; Masdar Clean Energy,21.1522,39.411,gem_gspt
+238010,Jubail 3B Solar PV Plant,Solar PV,61.0,MWdc,operating,2024.0,ENGIE SA [40%]; Abdul Aziz Al Ajlan Sons Company for Commerical & Real Estate Investment [30%]; Nesma Holding Co Ltd [30%],Abdul Aziz Al Ajlan Sons Company for Commerical & Real Estate Investment; Nesma Holding; ENGIE,27.036,49.5693,gem_gspt
+238011,Kacst Solar,Solar PV,10.0,"MW, basis not stated",operating,2012.0,King Abdulaziz City for Science and Technology [100%],,28.487,48.457,gem_gspt
+238013,NEOM Green Hydrogen solar farm,Solar PV,2200.0,"MW, basis not stated",construction,2026.0,NEOM Green Hydrogen Co [33%]; ACWA Power Co [33%]; Air Products and Chemicals Inc [33%],ACWA Power,28.0001,35.1794,gem_gspt
+238016,Rafha PV IPP solar farm,Solar PV,20.0,MWdc,construction,,Alfanar Group; Desert Technologies Co Ltd; Tamasuk Holding Co,,29.6324,43.5179,gem_gspt
+238018,Red Sea Solar Plant,Solar PV,400.0,MWac,operating,2024.0,Saudi Tabreed District Cooling Co; ACWA Power Co [50%]; SPIC Huanghe Hydropower Development Co Ltd,Saudi Tabreed District Cooling; SPIC Huanghe Hydropower Development; ACWA Power,25.4296,37.1128,gem_gspt
+238019,Riyadh Region solar project II,Solar PV,1.5,MWac,operating,2024.0,,,26.0367,45.0907,gem_gspt
+238021,Riyadh Region solar project VI,Solar PV,4.4,MWac,operating,2024.0,,,24.4053,45.936,gem_gspt
+238022,Saad Solar PV Plant,Solar PV,300.0,MWac,construction,,Jinko Power Technology Co Ltd [100%],Jinko Power Technology,24.7117,46.674,gem_gspt
+238025,Shuaibah 2 solar farm,Solar PV,2060.0,MWac,operating,2025.0,Saudi Aramco Power Co [30%]; Water and Electricity Holding CO (Badeel) [34%]; ACWA Power Co [35%],ACWA Power,20.7825,39.5786,gem_gspt
+238027,Wadi Ad Dawasir Solar PV Plant,Solar PV,119.0,MWdc,operating,2025.0,Toyota Tsusho Corp; TotalEnergies SE; Altaaqa Renewables [100%],Toyota Tsusho; TotalEnergies; Altaaqa Renewables,20.5595,44.8657,gem_gspt
+238028,Yanbu 4 Iwp solar farm,Solar PV,11.0,MWdc,operating,2024.0,ENGIE SA [40%]; Mowah Co [30%]; Nesma Holding Co Ltd [30%],ENGIE,23.8604,38.3828,gem_gspt
+260882,Dumat Al Jandal wind farm,Wind,400.0,"MW, basis not stated",operating,2021.0,EDF Renewables [51%]; Masdar Clean Energy [49%],Masdar Clean Energy,29.9543,39.9037,gem_wind
+260883,NEOM Green Hydrogen wind farm,Wind,1670.0,"MW, basis not stated",construction,2027.0,NEOM Green Hydrogen Co [33%]; Air Products LLC [33%]; ACWA Power Co [33%],ACWA Power,28.2276,34.8651,gem_wind
+279499,AL-Sadiya Cement power plant,Oil,55.0,"MW, basis not stated",operating,2016.0,United Cement Industrial Co [100%],,20.712616,39.824861,gem_gogpt
+279502,Al Qurayyat power plant,Gas,294.0,"MW, basis not stated",operating,2012.0,Saudi Electricity Co [100%],,31.254164,37.43021,gem_gogpt
+279503,Al Wajh power station,Gas,180.0,"MW, basis not stated",operating,2013.0,Saudi Electricity Co [100%],,26.2235,36.49315,gem_gogpt
+279504,Al-Jouf power plant,Gas,348.0,"MW, basis not stated",operating,2008.0,Saudi Electricity Co [100%],,29.775534,40.009985,gem_gogpt
+279505,Al-Qassim IPP power plant,Gas,3600.0,"MW, basis not stated",construction,2027.0,Saudi Power Procurement Co [100%],,25.796884,42.620843,gem_gogpt
+279507,Al-Tuwairqi  power plant,Oil,78.0,"MW, basis not stated",operating,,,Tuwairqi Energy Company,26.413617,49.938296,gem_gogpt
+279508,Alkhobar power plant,Gas,1190.0,"MW, basis not stated",operating,1982.0,Saline Water Conversion Corp Corp [100%],,26.18,50.209,gem_gogpt
+279509,Altaaqa 1 Mobile power plant,Oil,95.0,"MW, basis not stated",operating,2016.0,Saudi Electricity Co [100%],,24.682183,45.030155,gem_gogpt
+279510,Altaaqa 2 Mobile power plant,Oil,110.0,"MW, basis not stated",operating,2017.0,Saudi Electricity Co [100%],,24.682183,45.030155,gem_gogpt
+279511,Altaaqa 4 Mobile power plant,Oil,125.0,"MW, basis not stated",operating,2023.0,Saudi Electricity Co [100%],,19.433195,48.592664,gem_gogpt
+279512,Arar power plant,Gas,274.0,"MW, basis not stated",operating,2006.0,Saudi Electricity Co [100%],,30.92798,41.05933,gem_gogpt
+279513,Asir Central power plant,Gas,432.0,"MW, basis not stated",operating,2003.0,Saudi Electricity Co [100%],,18.27605,42.537955,gem_gogpt
+279515,Bisha Central power plant,Gas,363.0,"MW, basis not stated",operating,1984.0,Saudi Electricity Co [100%],,19.986265,42.393767,gem_gogpt
+279516,Fadhili cogeneration power plant,Gas,1520.0,"MW, basis not stated",operating,2020.0,Fadhili Plant Cogeneration Co [100%],,27.11227,49.071352,gem_gogpt
+279517,Faras power plant,Gas,1610.0,"MW, basis not stated",operating,2011.0,Saudi Electricity Co [100%],,25.210558,49.290263,gem_gogpt
+279519,Green Duba ISCC power plant,Gas,550.0,"MW, basis not stated",operating,2022.0,Saudi Electricity Co [100%],,27.750957,35.443314,gem_gogpt
+279520,Hail Cement Company power plant,Oil,51.8,"MW, basis not stated",operating,2013.0,Saudi Cement Co [100%],,28.29469,43.37172,gem_gogpt
+279521,Hail-2 power plant,Gas,925.5,"MW, basis not stated",operating,1985.0,Saudi Electricity Co [100%],,27.470487,41.741057,gem_gogpt
+279522,Hawiyah cogeneration power station,Gas,160.0,"MW, basis not stated",operating,2016.0,Power Cogeneration Plant Co [100%],,24.803778,49.352636,gem_gogpt
+279523,Jafurah Cogeneration power plant,Gas,320.0,"MW, basis not stated",operating,2025.0,Saudi Arabian Oil Co [100%],,24.507914,45.885537,gem_gogpt
+279526,Jizan Cement Company power plant,Oil,58.4,"MW, basis not stated",operating,1980.0,Southern Province Cement Co [100%],,16.75497,43.04627,gem_gogpt
+279527,Jizan Central power plant,Gas,867.2,"MW, basis not stated",operating,2003.0,Saudi Electricity Co [100%],,16.938582,42.6340597,gem_gogpt
+279528,Jizan IGCC power plant,Gas,3850.0,"MW, basis not stated",operating,2020.0,Saudi Arabian Oil Co [20%]; Air Products and Chemicals Inc [46%]; Air Products Qudra [9%]; ACWA Power Co [25%],,17.27538,42.36804,gem_gogpt
+279531,Juba power plant,Gas,234.0,"MW, basis not stated",operating,2009.0,Saudi Electricity Co [100%],,20.231672,44.911517,gem_gogpt
+279534,Karan Gas power plant,Gas,150.0,"MW, basis not stated",operating,2012.0,Saudi Arabian Oil Co [100%],,27.15,49.207,gem_gogpt
+279538,Makkah 2 power plant,Oil,779.0,"MW, basis not stated",operating,1975.0,Saudi Electricity Co [100%],,21.4731,39.7992,gem_gogpt
+279540,Mansourah Massarah power plant,Oil,57.6,"MW, basis not stated",operating,2022.0,Ma'aden Gold and Base Metals Co [100%],,22.70287,42.69973,gem_gogpt
+279541,Nairyah IPP Power Plant,Gas,3600.0,"MW, basis not stated",construction,2028.0,Korea Electric Power Corp [65%]; ACWA Power Co [35%]; Abu Dhabi National Energy Company PJSC [49%]; Al Bawani Water & Power Co [20%]; JERA Co Inc [31%],ACWA Power; Korea Electric Power; JERA; Abu Dhabi National Energy Company; Al Bawani Water & Power,27.47574,48.49949,gem_gogpt
+279549,Rabigh 2 IPP power station,Gas,2059.5,"MW, basis not stated",operating,2018.0,Al-Mourjan for Electricity Production Co [100%],,22.628931,39.046689,gem_gogpt
+279551,Rabigh-2 power plant,Oil,1089.0,"MW, basis not stated",operating,1994.0,Saudi Electricity Co [100%],,22.67022,39.05849,gem_gogpt
+279552,Rafha power plant,Gas,285.5,"MW, basis not stated",operating,2012.0,Saudi Electricity Co [100%],,29.484077,43.540078,gem_gogpt
+279554,Ras Tanura Tihama power station,Gas,150.0,"MW, basis not stated",operating,2006.0,Tihama Power Generation Company Ltd [100%],,26.8003,50.0039,gem_gogpt
+279556,Riyadh 10 power plant,Gas,3520.0,"MW, basis not stated",operating,2015.0,Saudi Electricity Co [100%],,24.420611,47.019477,gem_gogpt
+279561,Riyadh 9 power plant,Gas,3760.0,"MW, basis not stated",operating,1997.0,Saudi Electricity Co [100%],,24.948638,47.063562,gem_gogpt
+279562,Riyadh Cement Company power plant,Oil,97.2,"MW, basis not stated",operating,2005.0,Riyadh Cement Company SJSC [100%],,24.31129,46.29621,gem_gogpt
+279563,Riyadh City-13 power station,Gas,1800.0,"MW, basis not stated",operating,2020.0,Saudi Electricity Co [100%],,24.785024,45.621535,gem_gogpt
+279564,Riyadh City-14 power station,Gas,1980.0,"MW, basis not stated",operating,2019.0,Saudi Electricity Co [100%],,24.612437,46.151786,gem_gogpt
+279565,Riyadh PP11 power station,Gas,1805.0,"MW, basis not stated",operating,1979.0,Dhuruma O&M Co Ltd [100%],,24.773394,46.656281,gem_gogpt
+279566,Rumah IPP Power Plant,Gas,3600.0,"MW, basis not stated",construction,2028.0,Korea Electric Power Corp [50%]; ACWA Power Co [50%]; Abu Dhabi National Energy Company PJSC [33%]; Al Bawani Water & Power Co [33%]; JERA Co Inc [33%],ACWA Power; Korea Electric Power; JERA; Abu Dhabi National Energy Company; Al Bawani Water & Power,25.56667,47.16255,gem_gogpt
+279567,SATORP power plant,Gas,475.0,"MW, basis not stated",construction,2027.0,JERA Co Inc [49%]; Abu Dhabi National Energy Company PJSC [51%],JERA; Abu Dhabi National Energy Company,26.965465,49.498705,gem_gogpt
+279568,Saudi Cement power plant,Oil,220.9,"MW, basis not stated",operating,,,Saudi Cement,25.739233,49.567591,gem_gogpt
+279569,Sharurah power plant,Gas,213.0,"MW, basis not stated",operating,2010.0,Saudi Electricity Co [100%],,17.4793,47.10885,gem_gogpt
+279570,Shaybah Gas power plant,Gas,1500.0,"MW, basis not stated",operating,2018.0,Saudi Arabian Oil Co [100%],,22.606161,54.071083,gem_gogpt
+279574,Shoaiba power plant,Oil,3840.0,"MW, basis not stated",operating,2003.0,Saudi Electricity Co [100%],,24.1833,49.8521314,gem_gogpt
+279575,Shuaiba SWCC power plant,Oil,810.0,"MW, basis not stated",operating,1988.0,Saline Water Conversion Corp Corp [100%],,20.67998,39.52478,gem_gogpt
+279577,Shuqaiq Steam Power Plant,Oil,2640.0,"MW, basis not stated",operating,2019.0,Saudi Electricity Co [100%],,16.91293,42.57884,gem_gogpt
+279580,Tabuk PP2 power plant,Gas,744.0,"MW, basis not stated",operating,2005.0,Saudi Electricity Co [100%],,28.470691,36.519113,gem_gogpt
+279581,Taiba Independent Power Plant,Gas,3600.0,"MW, basis not stated",construction,2023.0,Saudi Power Procurement Co [100%],Saudi Power Procurement Company,24.427059,39.724634,gem_gogpt
+279582,Tanajib Cogeneration and Desalination power plant,Gas,940.0,"MW, basis not stated",operating,2025.0,Abu Dhabi National Energy Company PJSC [29%]; Marubeni Corp [30%]; Saudi Arabian Oil Co [40%],,27.770296,48.874835,gem_gogpt
+279583,Tehama Cement Power Plant,Oil,97.7,"MW, basis not stated",operating,1980.0,Southern Province Cement Co [100%],,19.2843,41.74728,gem_gogpt
+279587,Waad Al Shamal power station,Gas,1390.0,"MW, basis not stated",operating,2018.0,Saudi Electricity Co [100%],Ma'den Wa'ad Al- Shamal Phosphate Company (MWSPC ),27.536535,49.186524,gem_gogpt
+279589,Yamama power plant,Gas,161.0,"MW, basis not stated",operating,2019.0,Yamama Saudi Cement Co [100%],,24.702297,47.531164,gem_gogpt
+279590,Yanbu 1 power plant,Gas,1149.0,"MW, basis not stated",operating,1982.0,Power and Water Utility Company for Jubail and Yanbu SJSC [100%],,23.9104,38.32155,gem_gogpt
+279591,Yanbu 2 SWCC power plant,Gas,150.0,"MW, basis not stated",operating,2000.0,Saline Water Conversion Corp Corp [100%],,23.8655,38.37982,gem_gogpt
+279594,Yanbu Cement power plant,Oil,93.6,"MW, basis not stated",operating,1995.0,Yanbu Cement Co [100%],,24.28258,37.56377,gem_gogpt
+281578,Altaaqa 3 Mobile power plant,Gas,180.0,"MW, basis not stated",operating,2018.0,Saudi Electricity Co [100%],,24.682183,45.030155,gem_gogpt
+281579,Hofuf (KSA) Captive power plant,Gas,108.0,"MW, basis not stated",operating,2008.0,Saudi Cement Co [100%],,25.684275,49.513519,gem_gogpt
+281580,SASREF power plant,Oil,45.0,"MW, basis not stated",operating,,,Saudi Aramco Jubail Refinery Company(SASREF),27.023493,49.565938,gem_gogpt
+281581,Tabuk Cement power plant,Oil,49.0,"MW, basis not stated",operating,,Tabuk Cement Co [100%],,27.535216,35.539505,gem_gogpt
+281582,Umm AlQura Cement power plant,Oil,47.0,"MW, basis not stated",operating,2015.0,,Umm Al Qura Cement,22.324976,41.349855,gem_gogpt

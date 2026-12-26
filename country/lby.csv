@@ -1,0 +1,31 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+140047,Al Khums power station,Gas,1610.0,"MW, basis not stated",operating,1982.0,General Electricity Company of Libya [100%],,32.623535,14.329622,"gem_gogpt, gppd"
+140048,Al Zawiya power station,Gas,1540.0,"MW, basis not stated",operating,2007.0,General Electricity Company of Libya [100%],,32.7882,12.674,"gem_gogpt, gppd"
+140049,Derna Thermal power station,Oil,130.0,"MW, basis not stated",operating,1985.0,General Electricity Company of Libya [100%],,32.780805,22.586663,"gem_gogpt, gppd"
+140050,Double Corner Power Station 1,Gas,480.0,"MW, basis not stated",,2000.0,General Electricity Company of Libya,,32.7899,12.6703,gppd
+140051,Gulf Steam power station,Gas,700.0,"MW, basis not stated",operating,2014.0,General Electricity Company of Libya [100%],,31.2174,16.347,"gem_gogpt, gppd"
+140052,Misurata power station,Gas,1470.0,"MW, basis not stated",operating,2013.0,General Electricity Company of Libya [100%],,32.332424,15.244122,"gem_gogpt, gppd"
+140053,North Benghazi power station,Gas,1735.0,"MW, basis not stated",operating,2007.0,General Electricity Company of Libya [100%],,32.201923,20.132608,"gem_gogpt, gppd"
+140054,South Tripoli,Gas,147.0,"MW, basis not stated",,1994.0,General Electricity Company of Libya,,32.776,13.0983,gppd
+140055,Tobruk Thermal power station,Oil,130.0,"MW, basis not stated",operating,1985.0,General Electricity Company of Libya [100%],,32.059544,23.980872,"gem_gogpt, gppd"
+140056,West Tripoli Thermal power station,Oil,500.0,"MW, basis not stated",operating,1976.0,General Electricity Company of Libya [100%],,32.822983,12.97455,"gem_gogpt, gppd"
+140057,Western Mountain power plant,Gas,936.0,"MW, basis not stated",operating,2005.0,General Electricity Company of Libya [100%],Eni,31.955532,11.145284,"gem_gogpt, gppd"
+140058,Zueitina power station,Gas,770.0,"MW, basis not stated",operating,1994.0,General Electricity Company of Libya [100%],,30.955452,20.116529,"gem_gogpt, gppd"
+232081,Sadada (Total Energies) solar farm,Solar PV,500.0,"MW, basis not stated",operating,2023.0,TotalEnergies SE; General Electricity Company of Libya,Alpha Dhabi Holding,26.8234,18.1237,gem_gspt
+232082,Tajoura solar farm,Solar PV,115.0,"MW, basis not stated",construction,,,Energy Capital & Power,32.8258,13.3928,gem_gspt
+278741,AL Zahra power plant,Gas,141.0,"MW, basis not stated",operating,2018.0,General Electricity Company of Libya [100%],,32.679847,12.878595,gem_gogpt
+278743,Al Kufra Power Plant,Oil,75.0,"MW, basis not stated",operating,1982.0,General Electricity Company of Libya [100%],,24.124158,23.287933,gem_gogpt
+278745,Benghazi Simple Cycle Power Plant,Gas,1360.0,"MW, basis not stated",construction,2030.0,General Electricity Company of Libya [100%],General Electricity Company of Libya,32.206863,20.152995,gem_gogpt
+278747,GECOL power plant 1,Oil,100.0,"MW, basis not stated",operating,2013.0,General Electricity Company of Libya [100%],,27.221319,14.889865,gem_gogpt
+278748,GECOL power plant 2,Oil,100.0,"MW, basis not stated",operating,,General Electricity Company of Libya [100%],,32.88645,13.19172,gem_gogpt
+278750,Misurata (LISCO) power station,Gas,507.0,"MW, basis not stated",operating,1988.0,Libyan Iron and Steel Co [100%],,32.3326,15.2319,gem_gogpt
+278752,New South Tripoli Gas power station,Gas,1320.0,"MW, basis not stated",construction,2026.0,General Electricity Company of Libya [100%],,32.874532,13.19596,gem_gogpt
+278754,Sabha 2 power plant,Gas,750.0,"MW, basis not stated",operating,2009.0,General Electricity Company of Libya [100%],,27.038047,14.431053,gem_gogpt
+278755,Samnu Power plant,Oil,220.0,"MW, basis not stated",operating,1989.0,General Electricity Company of Libya [100%],,27.221992,14.889664,gem_gogpt
+278756,Sarir power station,Gas,855.0,"MW, basis not stated",operating,2010.0,General Electricity Company of Libya [100%],,26.909488,22.095786,gem_gogpt
+278757,South Tripoli power station,Oil,594.0,"MW, basis not stated",operating,1994.0,General Electricity Company of Libya [100%],,32.776,13.0983,gem_gogpt
+278759,Tobruk power station,Gas,740.0,"MW, basis not stated",operating,2022.0,General Electricity Company of Libya [100%],,32.059427,23.981335,gem_gogpt
+278760,Ubari power station,Oil,640.0,"MW, basis not stated",operating,2019.0,General Electricity Company of Libya [100%],,26.56378,12.679494,gem_gogpt
+278762,West Tripoli power station,Gas,552.0,"MW, basis not stated",operating,2013.0,General Electricity Company of Libya [100%],,32.826719,12.977791,gem_gogpt
+278764,Zliten power plant,Gas,1044.0,"MW, basis not stated",construction,2026.0,General Electricity Company of Libya [100%],,32.463889,14.5725,gem_gogpt
+281538,Abu Kammash Power Station,Oil,45.0,"MW, basis not stated",operating,1982.0,General Electricity Company of Libya [100%],,33.062484,11.822512,gem_gogpt

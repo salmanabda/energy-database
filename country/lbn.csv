@@ -1,0 +1,16 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+140037,Baalback power plant,Oil,70.0,"MW, basis not stated",operating,1996.0,Electricity Of Lebanon [100%],,34.020884,36.191803,"gem_gogpt, gppd"
+140038,Deir Ammar,Gas,470.0,"MW, basis not stated",,1998.0,,,34.465,35.8942,gppd
+140039,Hraishe Power plant,Oil,75.0,"MW, basis not stated",operating,1983.0,Electricity Of Lebanon [100%],,34.375179,35.742448,"gem_gogpt, gppd"
+140040,Jieh power plant,Oil,616.0,"MW, basis not stated",operating,1970.0,Electricity Of Lebanon [100%],,33.648106,35.401621,"gem_gogpt, gppd"
+140041,Tyr power plant,Oil,70.0,"MW, basis not stated",operating,1996.0,Electricity Of Lebanon [100%],,33.276494,35.229213,"gem_gogpt, gppd"
+140042,Zahrani power plant,Gas,465.0,"MW, basis not stated",operating,2001.0,Electricity Of Lebanon [100%],,33.496081,35.338219,"gem_gogpt, gppd"
+140043,Zouk power plant,Oil,1003.0,"MW, basis not stated",operating,1984.0,Electricity Of Lebanon [100%],,33.970651,35.603934,"gem_gogpt, gppd"
+181490,God Of Mining,Data center,,,,,,,33.884864,35.571249,osm_dc
+183253,Microsoft Lebanon,Data center,,,,,,Microsoft,33.9008,35.502084,osm_dc
+268058,Boulous Arqash hydroelectric plant,Hydro,108.0,"MW, basis not stated",operating,1965.0,Litani River Authority [100%],Litani River Authority,33.5753,35.5056,gem_hydro
+268059,Charles Helou hydroelectric plant,Hydro,48.0,"MW, basis not stated",operating,1968.0,Litani River Authority,,33.5764,35.5087,gem_hydro
+268060,Ibrahim Abdel Aal hydroelectric plant,Hydro,34.0,"MW, basis not stated",operating,1962.0,Litani River Authority,,33.4999,35.6655,gem_hydro
+268061,Janneh Dam hydroelectric plant,Hydro,100.0,"MW, basis not stated",construction,2027.0,Ministry of Energy and Water Resources [100%],Ministry of Energy and Water Resources,34.0801,35.8336,gem_hydro
+278735,Deir Ammar power plant,Oil,465.0,"MW, basis not stated",operating,2002.0,Electricity Of Lebanon [100%],,34.46475,35.894674,gem_gogpt
+278738,Zahle Power Plant,Oil,60.0,"MW, basis not stated",operating,1929.0,Electricity Of Lebanon [100%],Electricité De Zahlé,33.82046,35.900337,gem_gogpt

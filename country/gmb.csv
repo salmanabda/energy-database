@@ -1,0 +1,6 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+24504,Jambur solar farm,Solar PV,23.0,MWdc,operating,2024.0,Economic Community of West African States (ECOWAS) [100%],,13.303772,-16.691972,"gem_gspt, osm"
+137634,Banjul,Oil,29.0,"MW, basis not stated",,,,,13.4689,-16.6241,gppd
+137635,Kotu power station,Oil,41.0,"MW, basis not stated",operating,,,NAWEC,13.45394,-16.69623,"gem_gogpt, gppd"
+281609,Brikama (GEG) power plant,Oil,24.0,"MW, basis not stated",operating,2006.0,Global Electrical Group Ltd [100%],,13.295627,-16.63458,gem_gogpt
+281610,Brikama (NAWEC) power plant,Oil,20.0,"MW, basis not stated",operating,2021.0,,NAWEC,13.293112,-16.635452,gem_gogpt

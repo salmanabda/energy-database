@@ -1,0 +1,57 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+8327,Buenos Aires de Pocosol,Solar PV,5.0,"MW, basis not stated",,,,,10.58,-84.505,gppd
+23570,Miravalles Solar Park,Solar PV,1.01,"MW, basis not stated",,2012.0,,Instituto Costarricense de Electricidad,10.71828,-85.179608,osm
+135812,Angostura hydroelectric plant (Costa Rica),Hydro,172.0,"MW, basis not stated",operating,2000.0,Instituto Costarricense de Electricidad [100%],Instituto Costarricense de Electricidad,9.9221,-83.6423,"gem_hydro, gppd"
+135813,Arenal hydroelectric plant (Costa Rica),Hydro,157.0,"MW, basis not stated",operating,1979.0,Instituto Costarricense de Electricidad [100%],Instituto Costarricense de Electricidad,10.4755,-84.9989,"gem_hydro, gppd"
+135815,Birris 3 Hydroelectric Power Plant Costa Rica,Hydro,4.4,"MW, basis not stated",,,,,9.8944,-83.7869,gppd
+135816,Boca de Pozo geothermal power plant,"Other (biomass, waste, geothermal, ...)",5.0,"MW, basis not stated",operating,1994.0,Instituto Costarricense de Electricidad,,10.6765183601566,-85.1733,"gem_geothermal, gppd"
+135817,Cachí hydroelectric plant,Hydro,102.0,"MW, basis not stated",operating,1966.0,Instituto Costarricense de Electricidad [100%],Instituto Costarricense de Electricidad,9.8407,-83.8037,"gem_hydro, gppd"
+135818,Miguel Pablo Dengo hydroelectric plant,Hydro,174.0,"MW, basis not stated",operating,1982.0,Instituto Costarricense de Electricidad [100%],Instituto Costarricense de Electricidad,10.4695,-85.0763,"gem_hydro, gppd"
+135820,Termolectrica Garabito power station,Oil,238.9,"MW, basis not stated",operating,2011.0,Instituto Costarricense de Electricidad [100%]; SoEnergy International Inc [100%],,10.04397,-84.75977,"gem_gogpt, gppd"
+135821,La Garita hydroelectric plant,Hydro,38.0,"MW, basis not stated",operating,1955.0,Costa Rican Electricity Institute (ICE),,9.989,-84.341,"gem_hydro, gppd"
+135822,La Joya hydroelectric plant,Hydro,50.0,"MW, basis not stated",operating,2006.0,Costa Rican Electricity Institute (ICE),,9.8546,-83.685,"gem_hydro, gppd"
+135823,Miravalles geothermal power plant,"Other (biomass, waste, geothermal, ...)",139.0,"MW, basis not stated",operating,1994.0,Costa Rican Electricity Institute (ICE) [100%],Costa Rican Electricity Institute (ICE),10.7002,-85.1944,"gem_geothermal, gppd"
+135827,Moín power station,Oil,307.8,"MW, basis not stated",operating,1991.0,Instituto Costarricense de Electricidad [100%]; Compañía Nacional de Fuerza y Luz SA [100%]; Aggreko Ltd [100%],,9.993248,-83.100095,"gem_gogpt, gppd"
+135828,Las Pailas geothermal power plant,"Other (biomass, waste, geothermal, ...)",90.0,"MW, basis not stated",operating,2011.0,Costa Rican Electricity Institute (ICE) [100%],Costa Rican Electricity Institute (ICE),10.758,-85.3464,"gem_geothermal, gppd"
+135829,Penas Blancas hydroelectric plant,Hydro,38.0,"MW, basis not stated",operating,2002.0,Costa Rican Electricity Institute (ICE),,10.3916,-84.4383,"gem_hydro, gppd"
+135830,Pirrís hydroelectric plant,Hydro,134.0,"MW, basis not stated",operating,2010.0,Instituto Costarricense de Electricidad [100%],Instituto Costarricense de Electricidad,9.6314,-84.198,"gem_hydro, gppd"
+135831,Río Macho hydroelectric plant,Hydro,140.0,"MW, basis not stated",operating,1963.0,Instituto Costarricense de Electricidad [100%],Instituto Costarricense de Electricidad,9.7757,-83.8414,"gem_hydro, gppd"
+135832,Cariblanco hydroelectric plant,Hydro,82.0,"MW, basis not stated",operating,2007.0,Instituto Costarricense de Electricidad [100%],,10.3105,-84.182,"gem_hydro, gppd"
+135833,Sandillal hydroelectric plant,Hydro,32.0,"MW, basis not stated",operating,,Costa Rican Electricity Institute (ICE),,10.4645,-85.1034,"gem_hydro, gppd"
+135835,Toro II hydroelectric plant,Hydro,65.0,"MW, basis not stated",operating,1996.0,Costa Rican Electricity Institute (ICE),,10.222,-84.3058,"gem_hydro, gppd"
+135836,Ventanas-Garita hydroelectric plant,Hydro,97.0,"MW, basis not stated",operating,1958.0,Instituto Costarricense de Electricidad [100%],Instituto Costarricense de Electricidad,9.9342,-84.3593,"gem_hydro, gppd"
+181444,Amazon,Data center,,,,,,Amazon Web Services,9.945711,-84.070705,osm_dc
+181475,Microsoft,Data center,,,,,,Microsoft,9.931225,-84.098824,osm_dc
+182327,Edificio de Operaciones,Data center,,,,,,,10.648338,-85.652585,osm_dc
+184080,ICE - Centro de Datos,Data center,,,,,,ICE,9.821645,-83.94362,osm_dc
+184127,Centro de Cómputo,Data center,,,,,,,9.889423,-84.036743,osm_dc
+185044,Centro de Datos - Banco Nacional,Data center,,,,,,Banco Nacional,9.974955,-84.059204,osm_dc
+205162,Valle Escondido CR solar project,Solar PV,4.0,MWac,operating,2021.0,,,10.575,-85.263,gem_gspt
+254780,Altamira wind farm (Costa Rica),Wind,20.0,"MW, basis not stated",operating,,Corporación Multi Inversiones (CMI) [100%],,10.5215,-84.9822,gem_wind
+254781,Cacao wind farm,Wind,21.0,"MW, basis not stated",operating,2019.0,Coopeguanacaste RL [100%],Coopeguanacaste RL,10.2987,-85.5565,gem_wind
+254782,Campos Azules wind farm,Wind,20.0,"MW, basis not stated",operating,,Corporación Multi Inversiones (CMI) [100%],,10.5215,-84.9822,gem_wind
+254783,Chiripa wind farm,Wind,50.0,"MW, basis not stated",operating,2014.0,Acciona Energía SAU [100%],Acciona Energía,10.4374,-84.9123,gem_wind
+254784,El Quijote wind farm,Wind,34.4,"MW, basis not stated",operating,2025.0,Inversiones Eólicas de Costa Rica SA [100%],Inversiones Eólicas de Costa Rica,10.7021,-85.2279,gem_wind
+254785,Guanacaste wind farm,Wind,50.0,"MW, basis not stated",operating,2010.0,Grupo Argos SA [100%],Grupo Argos,10.7261,-85.2692,gem_wind
+254786,Los Santos wind farm,Wind,13.0,"MW, basis not stated",operating,2011.0,Coopesantos RL [100%],Coopesantos RL,9.7794,-83.9946,gem_wind
+254787,Mogote wind farm,Wind,20.0,"MW, basis not stated",operating,,Hunt Energy Horizons LLC [100%],Hunt Energy Horizons,10.7028,-85.2511,gem_wind
+254788,Molinos Viento Del Arenal wind farm,Wind,24.0,"MW, basis not stated",operating,1997.0,Molinos de Viento del Arenal SA; Aerogeneración de Centroamérica SA,Molinos de Viento del Arenal,10.5877,-85.0356,gem_wind
+254789,Orosi wind farm,Wind,50.0,"MW, basis not stated",operating,2015.0,Corporación Multi Inversiones (CMI) [100%],,10.8717,-85.4407,gem_wind
+254790,Tejona wind farm,Wind,13.2,"MW, basis not stated",operating,2002.0,Grupo ICE [100%],Grupo ICE,10.5371,-84.9997,gem_wind
+254791,Tilaran wind farm,Wind,23.0,"MW, basis not stated",operating,1996.0,Corporación Multi Inversiones (CMI) [100%],Corporación Multi Inversiones (CMI),10.5259,-84.9856,gem_wind
+254792,Tilawind wind farm,Wind,21.0,"MW, basis not stated",operating,2015.0,MPC Capital [100%],MPC Capital,10.4881,-85.0048,gem_wind
+254793,Valle Central wind farm,Wind,15.0,"MW, basis not stated",operating,2012.0,Constructora MECO; Grupo Marshall; Juwi GmbH,Juwi; Constructora MECO; Grupo Marshall,9.8817,-84.1872,gem_wind
+254794,Vientos De La Perla wind farm,Wind,20.0,"MW, basis not stated",operating,,Corporación Multi Inversiones (CMI) [100%],,10.4304,-84.9456,gem_wind
+254795,Vientos Del Este wind farm,Wind,12.0,"MW, basis not stated",operating,2016.0,Grupo Ecoenergia [100%],Grupo Ecoenergia,10.5005,-84.9631,gem_wind
+254796,Vientos Del Miramar wind farm,Wind,20.0,"MW, basis not stated",operating,,Corporación Multi Inversiones (CMI) [100%],,10.4304,-84.9456,gem_wind
+264091,Aeroenergía wind farm,Wind,6.8,"MW, basis not stated",operating,1998.0,,Grupo Ecoenergia VL,10.507,-84.9667,gem_wind
+264092,Rio Naranjo wind farm,Wind,9.0,"MW, basis not stated",operating,2019.0,Coopeguanacaste RL [100%],Coopeguanacaste RL,10.5234,-85.2532,gem_wind
+266853,Balsa Inferior hydroelectric plant,Hydro,38.0,"MW, basis not stated",operating,2014.0,Compañía Nacional de Fuerza y Luz SA,,10.3026,-84.5246,gem_hydro
+266856,Chucas hydroelectric plant,Hydro,50.0,"MW, basis not stated",operating,2016.0,Enel Green Power SpA,,9.9333,-84.3826,gem_hydro
+266862,Reventazón hydroelectric plant,Hydro,305.0,"MW, basis not stated",operating,2016.0,Instituto Costarricense de Electricidad [100%],Instituto Costarricense de Electricidad,10.0774,-83.5759,gem_hydro
+266865,Torito hydroelectric plant,Hydro,50.0,"MW, basis not stated",operating,2015.0,Global Power Generation,,9.9492,-83.6223,gem_hydro
+266867,Toro III hydroelectric plant,Hydro,49.0,"MW, basis not stated",operating,2013.0,Grupo ICE,,10.335,-84.247,gem_hydro
+270130,Brasil hydroelectric plant,Hydro,27.0,"MW, basis not stated",operating,1912.0,Compañía Nacional de Fuerza y Luz SA,,9.946,-84.2229,gem_hydro
+270287,Borinquen geothermal power project,"Other (biomass, waste, geothermal, ...)",55.0,"MW, basis not stated",construction,2027.0,Costa Rican Electricity Institute (ICE) [100%],Costa Rican Electricity Institute (ICE),10.6344,-85.4397,gem_geothermal
+271280,El Viejo Sugar power station,"Other (biomass, waste, geothermal, ...)",17.0,"MW, basis not stated",operating,,Azucarera El Viejo SA [100%],Azucarera El Viejo,10.4182805,-85.4783115,gem_bioenergy
+273521,Taboga Sugar power station,"Other (biomass, waste, geothermal, ...)",32.5,"MW, basis not stated",operating,,Ingenio Taboga SA [100%],Ingenio Taboga,10.3496512,-85.1783735,gem_bioenergy

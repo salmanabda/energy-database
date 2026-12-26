@@ -1,0 +1,438 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+6641,Cañada Honda solar farm (Argentina),Solar PV,5.0,"MW, basis not stated",operating,2012.0,ENARSA,,-31.987819,-68.540616,"gem_gspt, gppd, osm"
+6642,Cafayate Solar Plant,Solar PV,100.0,MWdc,operating,2019.0,Canadian Solar [100%],Canadian Solar,-26.0323,-65.9232,"gem_gspt, gppd"
+6643,Caldenes del Oeste,Solar PV,30.0,"MW, basis not stated",,,,,-33.61,-65.445,gppd
+6644,Cauchari Solar Power Complex,Solar PV,315.0,MWdc,operating,2020.0,Jujuy Energía y Minería Sociedad Estado (JEMSE) [100%],Jujuy Energía y Minería Sociedad Estado (JEMSE),-24.094541,-66.714673,"gem_gspt, gppd, osm"
+6645,Guañizuil solar farm,Solar PV,92.0,MWdc,operating,2019.0,JinkoSolar Co Ltd [100%],JinkoSolar,-30.364506,-69.294666,"gem_gspt, gppd, osm"
+6646,San Juan solar farm (Argentina),Solar PV,1.2,"MW, basis not stated",operating,,EPSE - ENERGIA PROVINCIAL SOCIEDAD DEL ESTADO,EPSE,-31.388674,-68.675325,"gem_gspt, gppd, osm"
+6647,Saujil Photovoltaic Solar Park,Solar PV,27.0,MWdc,operating,2018.0,360 Energy SA [100%],360 Energy,-28.163256,-66.227247,"gem_gspt, gppd, osm"
+17842,Pasip solar farm,Solar PV,1.2,"MW, basis not stated",operating,,,Emesa y la Cooperativa Eléctrica de Godoy Cruz,-33.037561,-68.541745,"gem_gspt, osm"
+17843,Tamberias solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,-31.398184,-69.467246,"gem_gspt, osm"
+17844,Tocota 3 solar farm,Solar PV,60.0,"MW, basis not stated",operating,2024.0,Genneia SA [100%],Genneia,-30.818528,-69.475095,"gem_gspt, osm"
+17846,Parque Solar Benicio,Solar PV,2.3,"MW, basis not stated",,,,,-32.034617,-68.694876,osm
+17848,Anchipurac solar project,Solar PV,3.0,"MW, basis not stated",operating,,,Energía Provincial Sociedad del Estado,-31.601568,-68.650631,"gem_gspt, osm"
+17849,Ullum IV solar farm,Solar PV,13.5,"MW, basis not stated",operating,2019.0,Solargen Ullum SA [100%],Sidersa,-31.387208,-68.679408,"gem_gspt, osm"
+17851,Las Lomitas solar farm,Solar PV,1.7,"MW, basis not stated",operating,,,,-31.406972,-68.477309,"gem_gspt, osm"
+17852,Parque Solar Diaguitas,Solar PV,2.4,"MW, basis not stated",,,,,-31.369324,-68.456573,osm
+17882,Victorica (Pampetrol) solar farm,Solar PV,7.2,MWac,operating,2024.0,,Pampetrol SAPEM,-36.232833,-65.431869,"gem_gspt, osm"
+17890,Caldenes Del Oeste solar farm,Solar PV,30.0,MWdc,operating,2018.0,Total Eren SA [100%],Total Eren,-33.296356,-66.387163,"gem_gspt, osm"
+17891,Parque Solar Solares de la Punta,Solar PV,5.0,"MW, basis not stated",,,,,-33.302955,-66.285379,osm
+17892,Parque Solar Cerros del Sol,Solar PV,17.6,"MW, basis not stated",,,,,-33.185661,-66.350055,osm
+17895,Parque Solar Cura Brochero,Solar PV,30.0,"MW, basis not stated",,2020.0,,Powerchina,-31.724248,-65.037587,osm
+17905,Los Llanos solar farm (Argentina),Solar PV,40.0,MWdc,operating,2018.0,,LedLar SAPEM,-30.292953,-66.313927,"gem_gspt, osm"
+18657,Nonogasta Solar Park,Solar PV,42.0,MWdc,operating,2018.0,360 Energy SA [100%],360 Energy,-29.331312,-67.423766,"gem_gspt, osm"
+18677,Tinogasta solar farm,Solar PV,22.0,"MW, basis not stated",operating,2019.0,360 Energy SA [100%],,-28.037653,-67.553657,"gem_gspt, osm"
+18701,Mariana Lithium solar farm,Solar PV,120.0,"MW, basis not stated",operating,2025.0,Ganfeng Lithium Group [100%],Ganfeng Lithium Group,-24.7822,-68.194485,"gem_gspt, osm"
+18712,Charata solar farm,Solar PV,40.0,MWac,operating,2025.0,MSU Green Energy [100%],MSU Green Energy S.A.U.,-27.293732,-61.226807,"gem_gspt, osm"
+18714,Gensun Altiplano Solar Park,Solar PV,210.0,"MW, basis not stated",,,,,-24.147316,-66.908149,osm
+18718,Parque Solar Ciudad Cultural,Solar PV,8.24,"MW, basis not stated",,,,,-24.184775,-65.330587,osm
+18719,Pampa del Infierno solar farm,Solar PV,130.0,MWac,operating,2024.0,MSU Green Energy [100%],MSU Green Energy,-26.484978,-61.210949,"gem_gspt, osm"
+18881,Parque Solar Fotovoltaico Itaembé Guazú,Solar PV,16.038,"MW, basis not stated",,,,Energía de Misiones S.A.,-27.397752,-55.98572,osm
+18883,Parque Tecnológico Silicon Misiones solar farm,Solar PV,5.0,"MW, basis not stated",operating,2023.0,,,-27.383912,-55.959165,"gem_gspt, osm"
+18885,Parque Solar Fotovoltaico San Javier,Solar PV,4.25,"MW, basis not stated",,,,Energía de Misiones,-27.851805,-55.138374,osm
+18886,Oberá solar farm,Solar PV,10.0,MWdc,construction,2026.0,,,-27.519803,-55.136703,"gem_gspt, osm"
+128247,AGUA DEL CAJON (AUTOGENERADOR DEL MEM),"Other (biomass, waste, geothermal, ...)",479.2,"MW, basis not stated",,1997.0,CAPEX SA,,-38.9368,-68.3556,gppd
+128248,Agua Del Cajón power station,Gas,672.0,"MW, basis not stated",operating,2000.0,Capex SA [100%],,-38.9362,-68.357,"gem_gogpt, gppd"
+128249,Agua Del Toro hydroelectric plant,Hydro,150.0,"MW, basis not stated",operating,1974.0,Pampa Energia SA [100%],,-34.5839,-69.0362,"gem_hydro, gppd"
+128250,Alicura hydroelectric plant,Hydro,1040.0,"MW, basis not stated",operating,1984.0,AES Energía [100%],AES Energía Argentina,-40.5841,-70.7476,"gem_hydro, gppd"
+128251,ALMIRANTE BROWN,Oil,25.0,"MW, basis not stated",,,C.T. ALMIRANTE BROWN SA,,-34.8386,-58.4033,gppd
+128252,ALTO VALLE,Gas,97.5,"MW, basis not stated",,1969.0,CT ALTO VALLE SA,,-38.9524,-68.0218,gppd
+128253,ALUMINE,Oil,1.904,"MW, basis not stated",,,EPEN,,-39.2145,-70.9157,gppd
+128254,Alvarez Condarco hydroelectric plant,Hydro,51.0,"MW, basis not stated",operating,2003.0,CEMPPSA - HIDROCUYO SA,,-33.0452,-69.0516,"gem_hydro, gppd"
+128255,Arroyito hydroelectric plant,Hydro,128.0,"MW, basis not stated",operating,1983.0,Enel Generación [100%],Enel Generación,-39.1067,-68.5857,"gem_hydro, gppd"
+128256,Atucha nuclear power plant,Nuclear,1107.0,"MW, basis not stated",operating,1974.0,Nucleoelectrica Argentina SA [100%],Nucleoelectrica Argentina,-33.9672,-59.2073,"gem_nuclear, gppd"
+128258,BANDERA,Oil,31.0,"MW, basis not stated",,,ENARSA,,-23.8219,-64.7847,gppd
+128259,BARILOCHE (PUERTO  MORENO),Oil,5.736,"MW, basis not stated",,,COOPERATIVA DE ELECTRICIDAD BARILOCHE LTDA,,-41.1167,-71.4167,gppd
+128260,Benjamin Reolin hydroelectric plant,Hydro,38.0,"MW, basis not stated",operating,1966.0,Empresa Provincial de Energia de Cordoba,,-32.1883,-64.3233,"gem_hydro, gppd"
+128261,BERNARDO  DE IRIGOYEN,Oil,2.096,"MW, basis not stated",,,EMSA,,-26.2545,-53.6469,gppd
+128262,C.T. RUFINO,Oil,31.9,"MW, basis not stated",,,ENARSA,,-34.2605,-62.7107,gppd
+128263,C.T. SAN VICENTE,Oil,27.6,"MW, basis not stated",,,ENARSA,,-35.0241,-58.4237,gppd
+128264,CAA CATI,Oil,1.415,"MW, basis not stated",,,DPEC,,-27.7534,-57.6205,gppd
+128265,Cabra Corral hydroelectric plant,Hydro,104.0,"MW, basis not stated",operating,1972.0,AES Energía [100%],AES Energía Argentina,-25.2716,-65.3299,"gem_hydro, gppd"
+128266,Cacheuta Nueva hydroelectric plant,Hydro,120.0,"MW, basis not stated",operating,2002.0,CEMPPSA - HIDROCUYO SA,,-33.0291,-69.1109,"gem_hydro, gppd"
+128267,CACHI,Oil,1.07,"MW, basis not stated",,,AES ARGENTINA GENERACION S.A.,,-25.1089,-66.2106,gppd
+128268,CAFAYATE,Oil,4.182,"MW, basis not stated",,,AES ARGENTINA GENERACION S.A.,,-26.0715,-65.9876,gppd
+128269,CAPITAL CATAMARCA - PREDIO CHOYA,Oil,5.728,"MW, basis not stated",,,ENDESA COSTANERA,,-28.4537,-65.7841,gppd
+128270,CAPITAL CATAMARCA - PREDIO EX CARCEL,Oil,7.075,"MW, basis not stated",,,ENDESA COSTANERA,,-28.4773,-65.7872,gppd
+128271,CAPITAL CATAMARCA - PREDIO RIPIERA,Oil,4.675,"MW, basis not stated",,,ENDESA COSTANERA,,-28.4684,-65.7797,gppd
+128272,Casa De Piedra hydroelectric plant,Hydro,60.0,"MW, basis not stated",operating,1996.0,ENTE CASA DE PIEDRA,,-38.2143,-67.1908,"gem_hydro, gppd"
+128273,CASSAFFOUSTH,Hydro,17.28,"MW, basis not stated",,1953.0,EPEC,,-31.3992,-64.2006,gppd
+128274,CENTRAL BAHIA BLANCA (PIEDRA BUENA) SA,Coal,620.0,"MW, basis not stated",,1990.0,PAMPA ENERGIA,,-38.7872,-62.2536,gppd
+128275,Loma de la Lata power station,Gas,765.0,"MW, basis not stated",operating,2011.0,Pampa Energia SA [100%],,-38.5127,-68.6061,"gem_gogpt, gppd"
+128276,CENTRAL PARQUE INDUSTRIAL LA BANDA,Oil,11.228,"MW, basis not stated",,,INDUSTRIAS JUAN F. SECCO,,-38.062,-67.9463,gppd
+128277,Genelba power station,Gas,1253.0,"MW, basis not stated",operating,1999.0,Pampa Energia SA [100%],,-34.9022,-58.7333,"gem_gogpt, gppd"
+128279,Brigadier López power station,Gas,421.0,"MW, basis not stated",operating,2026.0,Central Puerto SA [100%],,-31.71091,-60.7806,"gem_gogpt, gppd"
+128280,TermoAndes power station,Gas,643.0,"MW, basis not stated",operating,1999.0,AES Andes SA [100%],TermoAndes,-24.744,-65.0519,"gem_gogpt, gppd"
+128281,CENTRAL TERMICA GÜEMES SA,Coal,361.0,"MW, basis not stated",,1993.0,PAMPA ENERGIA,,-24.6894,-65.0425,gppd
+128282,CENTRAL TERMICA LA BANDA,Gas,32.0,"MW, basis not stated",,,GENERACION LA BANDA S.A. (GRUPO ALBANESI ),,-27.7528,-64.2655,gppd
+128283,CENTRAL TERMICA PIQUIRENDA SA,Oil,30.44,"MW, basis not stated",,2010.0,EMDERSA GENERACION SALTA SA - PAMPA ENERGIA,,-22.3497,-63.7664,gppd
+128284,CENTRAL TERMICA REMEDIOS DE ESCALADA,Oil,25.0,"MW, basis not stated",,,AGGREKO ARGENTINA SRL,,-34.7208,-58.3881,gppd
+128285,CENTRAL TERMOELECTRICA GUILLERMO BROWN,Gas,524.0,"MW, basis not stated",,,TERMOELECTRICA GUILLERMO BROWN,,-34.6268,-58.5438,gppd
+128287,Timbúes power station,Gas,865.0,"MW, basis not stated",operating,2010.0,Pampa Energia SA [4%]; AES Argentina Generación SA [6%]; Central Puerto SA [9%]; Energía Argentina SA [68%]; unknown [11%],Termoeléctrica José de San Martín,-32.577915,-60.790519,"gem_gogpt, gppd"
+128288,Los Caracoles hydroelectric plant,Hydro,125.0,"MW, basis not stated",operating,2009.0,Energía Provincial Sociedad del Estado (EPSE) [100%],Energía Provincial Sociedad del Estado (EPSE),-31.5192,-68.9814,"gem_hydro, gppd"
+128289,CHILECITO,Oil,5.0,"MW, basis not stated",,,INDUSTRIAS JUAN F. SECCO,,-29.1578,-67.5069,gppd
+128290,CIPOLLETTI,Hydro,5.78,"MW, basis not stated",,1954.0,DPA RIO NEGRO,,-38.9121,-67.9427,gppd
+128291,COMANDANTE ANDRESITO,Oil,2.372,"MW, basis not stated",,,EMSA,,-25.6669,-54.0419,gppd
+128292,COMODORO RIVADAVIA,Gas,141.02,"MW, basis not stated",,1990.0,CT PATAGONICAS SA,,-25.9913,-54.6278,gppd
+128293,COMODORO RIVADAVIA - ANTONIO MORAN,Wind,16.56,"MW, basis not stated",,,COOPERATIVA,,-45.8467,-67.4964,gppd
+128294,CORRIENTES,Oil,1.4,"MW, basis not stated",,,DPEC,,-27.4708,-58.8042,gppd
+128295,COSTANERA,Coal,1982.0,"MW, basis not stated",,1984.0,Enel Generacion Costanera,Endesa Costanera SA,-34.626,-58.3393,gppd
+128296,CRUZ DE PIEDRA,Gas,17.94,"MW, basis not stated",,1969.0,CT MENDOZA SA,,-33.0349,-68.7971,gppd
+128297,CRUZ DEL EJE,Oil,5.052,"MW, basis not stated",,1943.0,EPEC,,-30.7636,-64.7538,gppd
+128299,CT ALEM,Oil,15.0,"MW, basis not stated",,,AGGREKO ARGENTINA SRL,,-43.0907,-65.2298,gppd
+128300,CT ALUMINE,Oil,6.3,"MW, basis not stated",,,INDUSTRIAS JUAN F. SECCO,,-38.8706,-70.5753,gppd
+128301,CT ARISTOBULO DEL VALLE,Oil,15.0,"MW, basis not stated",,,SOENERGY ARGENTINA SA,,-27.0922,-54.8625,gppd
+128302,CT ARRECIFES,Oil,20.0,"MW, basis not stated",,,AGGREKO ARGENTINA SRL,,-34.0414,-60.1297,gppd
+128303,CT AÑATUYA,Oil,19.2,"MW, basis not stated",,,SULLAIR ARGENTINA SA,,-28.4431,-62.8569,gppd
+128304,CT AÑATUYA II,Oil,11.5,"MW, basis not stated",,,SULLAIR ARGENTINA SA,,-28.4431,-62.8569,gppd
+128305,CT BARILOCHE,Oil,20.0,"MW, basis not stated",,,SOENERGY ARGENTINA SA,,-41.1497,-71.2633,gppd
+128306,CT BELL VILLE,Oil,15.62,"MW, basis not stated",,,SULLAIR ARGENTINA SA,,-32.6103,-62.6864,gppd
+128307,CT BRAGADO,Gas,49.8,"MW, basis not stated",,,GENNEIA SA,,-35.1364,-60.4311,gppd
+128308,CT CAPITAN SARMIENTO,Oil,5.0,"MW, basis not stated",,,INDUSTRIAS JUAN F. SECCO,,-34.1636,-59.7683,gppd
+128309,CT CATAMARCA,Oil,19.2,"MW, basis not stated",,,INDUSTRIAS JUAN F. SECCO,,-28.4706,-65.7647,gppd
+128310,CT CAVIAHUE,Oil,5.0,"MW, basis not stated",,,INDUSTRIAS JUAN F. SECCO,,-38.0528,-70.6136,gppd
+128311,CT CERES,Oil,18.0,"MW, basis not stated",,,INDUSTRIAS JUAN F. SECCO,,-29.8883,-61.9297,gppd
+128312,CT CHARATA,Oil,19.4,"MW, basis not stated",,,SULLAIR ARGENTINA SA,,-27.2369,-61.1939,gppd
+128313,CT CHILECITO,Oil,10.0,"MW, basis not stated",,,INDUSTRIAS JUAN F. SECCO,,-29.1581,-67.5072,gppd
+128314,CT CIPOLLETTI,Oil,5.0,"MW, basis not stated",,,AGGREKO ARGENTINA SRL,,-38.9133,-67.9414,gppd
+128315,CT COLON BUENOS AIRES,Oil,15.3,"MW, basis not stated",,,SULLAIR ARGENTINA SA,,-33.9222,-61.0769,gppd
+128316,CT CONCEPCION DEL URUGUAY,Gas,41.78,"MW, basis not stated",,,GENNEIA SA,,-32.4767,-58.2672,gppd
+128317,CT CORRIENTES,Oil,20.0,"MW, basis not stated",,,AGGREKO ARGENTINA SRL,,-27.4708,-58.8042,gppd
+128318,CT ECOENERGIA (PETROBRAS),Coal,13.2,"MW, basis not stated",,,PETROBRAS ARGENTINA S.A.,,-38.6871,-62.3961,gppd
+128319,Ensenada Barragán power station,Gas,848.0,"MW, basis not stated",operating,2023.0,YPF Luz SA [50%]; Pampa Energia SA [50%],Central Térmica Barragán,-34.858613,-57.952353,"gem_gogpt, gppd"
+128320,CT ESQUINA,Oil,16.5,"MW, basis not stated",,,SOENERGY ARGENTINA SA,,-30.055,-59.5294,gppd
+128321,CT FORMOSA II,Oil,30.0,"MW, basis not stated",,,APR ENERGY SRL,,-26.1764,-58.2094,gppd
+128322,CT GENERAL VILLEGAS,Oil,23.49,"MW, basis not stated",,,AGGREKO ARGENTINA SRL,,-35.0347,-62.9981,gppd
+128323,CT GOYA,Oil,13.0,"MW, basis not stated",,,INDUSTRIAS JUAN F. SECCO,,-29.1583,-59.2728,gppd
+128324,Independencia power station,Gas,220.0,"MW, basis not stated",operating,2011.0,Generación Mediterránea SA [100%],Generacion Independencia,-26.866453,-65.224112,"gem_gogpt, gppd"
+128325,CT INGENIERO JUAREZ,Oil,4.0,"MW, basis not stated",,,INDUSTRIAS JUAN F. SECCO,,-23.9078,-61.8342,gppd
+128326,CT INTA CATAMARCA,Oil,7.04,"MW, basis not stated",,,INDUSTRIAS JUAN F. SECCO,,-28.4733,-65.7275,gppd
+128327,CT ISLA VERDE,Oil,24.5,"MW, basis not stated",,,AGGREKO ARGENTINA SRL,,-33.2425,-62.395,gppd
+128328,CT JUAN JOSE CASTELLI,Oil,15.0,"MW, basis not stated",,,AGGREKO ARGENTINA SRL,,-25.9564,-60.6204,gppd
+128329,CT JUNIN,Oil,22.0,"MW, basis not stated",,,SOENERGY ARGENTINA SA,,-34.5708,-60.9161,gppd
+128330,CT LA PLATA,Oil,40.4,"MW, basis not stated",,,SULLAIR ARGENTINA SA,,-34.9344,-58.016,gppd
+128331,CT LA RIOJA DELIVERY,Oil,19.2,"MW, basis not stated",,,INDUSTRIAS JUAN F. SECCO,,-29.3811,-66.8325,gppd
+128332,CT LA RIOJA SUR,Oil,10.0,"MW, basis not stated",,,INDUSTRIAS JUAN F. SECCO,,-29.3808,-66.8319,gppd
+128333,CT LAGUNA BLANCA,Oil,7.0,"MW, basis not stated",,,INDUSTRIAS JUAN F. SECCO,,-25.1286,-58.2597,gppd
+128334,CT LAS ARMAS,Gas,10.4,"MW, basis not stated",,,GENNEIA SA,,-37.0781,-57.8181,gppd
+128335,CT LAS ARMAS II,Gas,23.37,"MW, basis not stated",,,GENNEIA SA,,-37.0781,-57.8181,gppd
+128336,CT LAS PALMAS,Oil,6.0,"MW, basis not stated",,,TURBODISEL SA,,-27.0289,-58.6997,gppd
+128337,CT LIBERTADOR GENERAL SAN MARTIN,Oil,15.0,"MW, basis not stated",,,SULLAIR ARGENTINA SA,,-40.8421,-68.0869,gppd
+128338,CT LINCOLN,Oil,15.002,"MW, basis not stated",,,SOENERGY ARGENTINA SA,,-34.8578,-61.5206,gppd
+128339,CT LOBOS,Oil,15.686,"MW, basis not stated",,,SULLAIR ARGENTINA SA,,-35.1917,-59.0808,gppd
+128340,CT MAGDALENA,Oil,25.0,"MW, basis not stated",,,APR ENERGY SRL,,-35.1001,-57.4839,gppd
+128341,CT MATHEU,Gas,41.0,"MW, basis not stated",,,GENNEIA SA,,-34.3931,-58.8372,gppd
+128342,CT MEDANITOS (RINCON DE LOS SAUCES),Oil,32.0,"MW, basis not stated",,,MEDANITO SA,,-37.4102,-68.9,gppd
+128343,CT MIRAMAR I,Oil,20.0,"MW, basis not stated",,,ENERGYST RENTAL SOLUTIONS ARGENTINA SA,,-38.2472,-57.8242,gppd
+128344,CT OLAVARRIA,Gas,38.8,"MW, basis not stated",,,GENNEIA SA,,-36.9439,-60.2361,gppd
+128345,CT ORAN,Oil,15.0,"MW, basis not stated",,,INDUSTRIAS JUAN F. SECCO,,-23.1258,-64.3069,gppd
+128346,CT PARANA,Gas,40.0,"MW, basis not stated",,,GENNEIA SA,,-31.7764,-60.4553,gppd
+128347,CT PARQUE INDUSTRIAL CATAMARCA,Oil,15.0,"MW, basis not stated",,,INDUSTRIAS JUAN F. SECCO,,-28.5339,-65.7997,gppd
+128348,CT PASO DE LA PATRIA,Oil,7.2,"MW, basis not stated",,,TURBODISEL SA,,-27.3236,-58.5667,gppd
+128349,CT PEHUAJO,Oil,22.4,"MW, basis not stated",,,SOENERGY ARGENTINA SA,,-35.8336,-61.8758,gppd
+128350,CT PINAMAR,Gas,21.0,"MW, basis not stated",,,GENNEIA SA,,-37.0953,-56.8789,gppd
+128351,CT PIRANE,Oil,16.25,"MW, basis not stated",,,SULLAIR ARGENTINA SA,,-25.6786,-59.0756,gppd
+128352,Cruz Alta power station,Gas,245.0,"MW, basis not stated",operating,2002.0,Genneia SA [100%],Generadora Eléctrica Tucumán,-26.994465,-65.161621,"gem_gogpt, gppd"
+128353,CT RAFAELA,Oil,19.2,"MW, basis not stated",,,INDUSTRIAS JUAN F. SECCO,,-31.2567,-61.5203,gppd
+128354,CT REALICO,Oil,24.0,"MW, basis not stated",,,INDUSTRIAS JUAN F. SECCO,,-35.055,-64.2406,gppd
+128355,CT ROCA,Gas,130.0,"MW, basis not stated",,1995.0,CENTRAL TERMICA ROCA S.A.- ALBANESI S.A,,-31.8919,-60.0106,gppd
+128356,CT SAENZ PEÑA  I,Oil,20.0,"MW, basis not stated",,,APR ENERGY SRL,,-26.8156,-60.4114,gppd
+128357,CT SAENZ PEÑA  II,Oil,15.0,"MW, basis not stated",,,AGGREKO ARGENTINA SRL,,-26.8153,-60.4125,gppd
+128358,CT SALTO,Oil,22.5,"MW, basis not stated",,,SOENERGY ARGENTINA SA,,-27.4597,-65.6055,gppd
+128359,CT SAN MARTIN NORTE III,Oil,5.1,"MW, basis not stated",,,ENARSA,,-34.5252,-58.6206,gppd
+128360,Tucumán power station,Gas,1302.0,"MW, basis not stated",operating,1999.0,YPF Luz SA [100%],,-26.9935,-65.1684,"gem_gogpt, gppd"
+128361,CT SAN MIGUEL NORTE III,Oil,11.5,"MW, basis not stated",,,ENARSA,,-34.5252,-58.6206,gppd
+128362,CT SANTA ROSA,Oil,6.0,"MW, basis not stated",,,TURBODISEL SA,,-28.2628,-58.0006,gppd
+128363,CT TARTAGAL,Oil,10.0,"MW, basis not stated",,,SOENERGY ARGENTINA SA,,-22.5406,-63.8056,gppd
+128364,CT TEREVINTOS,Oil,8.0,"MW, basis not stated",,,INDUSTRIAS JUAN F. SECCO,,-28.4289,-65.7878,gppd
+128365,CT TINOGASTA,Oil,15.0,"MW, basis not stated",,,SULLAIR ARGENTINA SA,,-28.0486,-67.5667,gppd
+128367,CT VENADO TUERTO,Oil,19.2,"MW, basis not stated",,,INDUSTRIAS JUAN F. SECCO,,-33.7736,-61.9564,gppd
+128368,CT VIALE,Oil,10.0,"MW, basis not stated",,,AGGREKO ARGENTINA SRL,,-31.8919,-60.0106,gppd
+128369,CT VILLA ANGELA,Oil,15.0,"MW, basis not stated",,,AGGREKO ARGENTINA SRL,,-27.5808,-60.7094,gppd
+128370,CT VILLA REGINA,Oil,5.0,"MW, basis not stated",,,AGGREKO ARGENTINA SRL,,-39.0872,-67.0881,gppd
+128371,CUESTA DEL VIENTO,Hydro,10.55,"MW, basis not stated",,1997.0,EPSE - ENERGIA PROVINCIAL SOCIEDAD DEL ESTADO,,-30.1833,-69.0667,gppd
+128372,DEAN FUNES,Gas,70.12,"MW, basis not stated",,1967.0,EPEC,,-31.3934,-64.2059,gppd
+128373,DIQUE,Gas,68.44,"MW, basis not stated",,1969.0,CENTRAL DIQUE SA,,-34.8902,-57.933,gppd
+128374,Dock Sud power station,Gas,861.0,"MW, basis not stated",operating,2001.0,YPF Luz SA [60%]; Pan American Energy SL [40%],YPF Luz,-34.6529,-58.3419,"gem_gogpt, gppd"
+128375,EL CADILLAL,Hydro,14.0,"MW, basis not stated",,1966.0,H. TUCUMAN SA,,-26.6156,-65.1929,gppd
+128376,EL CARRIZAL,Hydro,17.0,"MW, basis not stated",,1971.0,CEMPPSA - HIDROCUYO SA,,-33.2993,-68.7199,gppd
+128377,Chocón hydroelectric plant,Hydro,1200.0,"MW, basis not stated",operating,1972.0,Enel Generación [100%],Enel Generación,-39.2653,-68.7556,"gem_hydro, gppd"
+128378,EL TIGRE,Hydro,14.4,"MW, basis not stated",,1989.0,HIDISA,,-34.61,-68.6136,gppd
+128379,EL TUNAL,Hydro,11.0,"MW, basis not stated",,1972.0,AES ARGENTINA GENERACION S.A.,,-25.2323,-64.4762,gppd
+128380,Embalse nuclear power plant,Nuclear,656.0,"MW, basis not stated",operating,1984.0,Nucleoelectrica Argentina SA [100%],Nucleoelectrica Argentina,-32.2316,-64.4422,"gem_nuclear, gppd"
+128381,ESCABA,Hydro,24.0,"MW, basis not stated",,1956.0,H. TUCUMAN SA,,-27.6589,-65.7633,gppd
+128382,ESQUINA,Oil,2.215,"MW, basis not stated",,,DPEC,,-30.0102,-59.5321,gppd
+128384,FILO MORADO,Gas,67.5,"MW, basis not stated",,,CT FILO MORADO,,-37.2742,-69.652,gppd
+128385,FITZ SIMON,Hydro,10.8,"MW, basis not stated",,1943.0,EPEC,,-32.1784,-64.4207,gppd
+128386,Florentino Ameghino hydroelectric plant,Hydro,60.0,"MW, basis not stated",operating,1963.0,Hidroelectrica Ameghino,,-43.6996,-66.4815,"gem_hydro, gppd"
+128387,Futaleufú hydroelectric plant,Hydro,472.0,"MW, basis not stated",operating,1978.0,Aluar Aluminio Argentino SAIC [60%],,-43.129,-71.6299,"gem_hydro, gppd"
+128388,Frias power station,Gas,60.0,"MW, basis not stated",operating,2015.0,Generación Mediterránea SA [100%],Generación Frías,-28.6072,-65.1228,"gem_gogpt, gppd"
+128389,GENERAL ACHA,Wind,1.8,"MW, basis not stated",,,COOPERATIVA,,-37.4309,-64.716,gppd
+128390,GENERAL LEVALLE,Gas,72.78,"MW, basis not stated",,,EPEC,,-34.0364,-63.9217,gppd
+128391,GENERAL SAN MARTIN,Hydro,6.0,"MW, basis not stated",,1950.0,GEMSA - HIDROCUYO SA,,-33.0449,-68.9219,gppd
+128392,GOYA,Oil,1.33,"MW, basis not stated",,,DPEC,,-29.1388,-59.2277,gppd
+128393,GOYA (ELECTROPATAGONIA SA),Gas,17.3,"MW, basis not stated",,,ELECTROPATAGONIA SA,,-29.1388,-59.2277,gppd
+128394,GUILLERMO CESPEDES,Hydro,5.2,"MW, basis not stated",,1963.0,DPA RIO NEGRO,,-39.56,-65.6817,gppd
+128395,Pichi Picun Leufu hydroelectric plant,Hydro,285.0,"MW, basis not stated",operating,1999.0,Pampa Energia SA [100%],,-40.0123,-69.9838,"gem_hydro, gppd"
+128396,ISLA VERDE,Oil,3.115,"MW, basis not stated",,,EPEC,,-33.2422,-62.3946,gppd
+128397,ITA IBATE,Oil,1.052,"MW, basis not stated",,,DPEC,,-27.4252,-57.3341,gppd
+128398,ITUZAINGO,Oil,1.33,"MW, basis not stated",,,DPEC,,-27.5785,-56.6726,gppd
+128399,JULIAN  ROMERO,Hydro,6.2,"MW, basis not stated",,,DPA RIO NEGRO,,-38.8367,-68.038,gppd
+128400,LA CRUZ,Oil,1.33,"MW, basis not stated",,,DPEC,,-29.1762,-56.6394,gppd
+128401,La Plata Cogeneración power station,Gas,218.0,"MW, basis not stated",operating,1997.0,YPF Luz SA [100%],,-34.890435,-57.922766,"gem_gogpt, gppd"
+128402,LA RIOJA,Oil,42.0,"MW, basis not stated",,,GENERACION RIOJANA SA,,-29.3823,-66.8325,gppd
+128403,LA TABLADA,Gas,22.15,"MW, basis not stated",,1969.0,EMSA,,-27.4184,-55.9097,gppd
+128404,LA VIÑA,Hydro,16.0,"MW, basis not stated",,1958.0,EPEC,,-31.8708,-65.0349,gppd
+128405,Las Maderas hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,2002.0,Hidrocuyo SA,,-24.4438,-65.2203,"gem_hydro, gppd"
+128406,LOS CORONELES (EX 25  DE MAYO),Hydro,6.6,"MW, basis not stated",,1970.0,GEMSA - HIDROCUYO SA,,-34.6,-68.5285,gppd
+128407,Los Molinos I hydroelectric plant,Hydro,59.0,"MW, basis not stated",operating,1957.0,Empresa Provincial de Energía de Córdoba (EPEC),,-31.838,-64.4452,"gem_hydro, gppd"
+128409,LOS QUIROGA,Hydro,2.5,"MW, basis not stated",,1963.0,H. RIO HONDO SA,,-27.6509,-64.3618,gppd
+128410,Los Reyunos hydroelectric plant,Hydro,224.0,"MW, basis not stated",operating,1984.0,Pampa Energia SA [100%],,-34.6015,-68.641,"gem_hydro, gppd"
+128411,Luján De Cuyo power station,Gas,521.0,"MW, basis not stated",operating,1971.0,Central Puerto SA [100%],,-33.055644,-68.982588,"gem_gogpt, gppd"
+128412,MAR DE AJO,Gas,34.0,"MW, basis not stated",,,CENTRALES DE LA COSTA ATLANTICA SA,,-36.7208,-63.1977,gppd
+128413,9 de Julio power station,Gas,100.0,"MW, basis not stated",operating,2017.0,Centrales de la Costa Atlántica SA [100%],,-38.049648,-57.545527,"gem_gogpt, gppd"
+128414,MAYOR BURATOVICH,Wind,2.02,"MW, basis not stated",,,COOPERATIVAS,,-39.2291,-62.6497,gppd
+128415,MBURUCUYA,Oil,1.035,"MW, basis not stated",,,DPEC,,-28.0441,-58.2285,gppd
+128416,MERCEDES,Oil,2.308,"MW, basis not stated",,,DPEC,,-29.1808,-58.0793,gppd
+128417,Modesto Maranzana power station,Gas,475.0,"MW, basis not stated",operating,1995.0,Generación Mediterránea SA [100%],,-33.1607,-64.3649,"gem_gogpt, gppd"
+128418,NECOCHEA,Coal,206.0,"MW, basis not stated",,1968.0,CENTRALES DE LA COSTA ATLANTICA SA,,-38.5785,-58.7108,gppd
+128419,Nihuil I hydroelectric plant,Hydro,74.0,"MW, basis not stated",operating,1957.0,Pampa Energia SA,,-34.9907,-68.6237,"gem_hydro, gppd"
+128420,Nihuil 2 hydroelectric plant,Hydro,131.0,"MW, basis not stated",operating,1968.0,Pampa Energia SA [100%],Pampa Energia,-34.9125,-68.6237,"gem_hydro, gppd"
+128421,Nihuil III hydroelectric plant,Hydro,52.0,"MW, basis not stated",operating,1972.0,Pampa Energia SA,,-34.8821,-68.576,"gem_hydro, gppd"
+128422,Nihuil IV hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,1997.0,Provincia de Mendoza,,-34.8333,-68.5144,"gem_hydro, gppd"
+128423,NUEVA ESPERANZA,Oil,3.38,"MW, basis not stated",,,INDUSTRIAS JUAN F. SECCO,,-26.2072,-64.2477,gppd
+128424,Puerto power station,Gas,1747.0,"MW, basis not stated",operating,1961.0,Central Puerto SA [100%],,-34.571796,-58.384489,"gem_gogpt, gppd"
+128425,OBERA (TG Nº21 FIAT ),Gas,17.2,"MW, basis not stated",,,EMSA,,-27.5019,-55.1245,gppd
+128426,ORENSE,Oil,1.72,"MW, basis not stated",,,COOPERATIVAS,,-38.6851,-59.7804,gppd
+128427,PARANA,"Other (biomass, waste, geothermal, ...)",845.26,"MW, basis not stated",,2001.0,AES ARGENTINA GENERACION S.A.,,-33.3549,-60.1718,gppd
+128428,PARQUE EOLICO ARAUCO SAPEM I,Wind,25.2,"MW, basis not stated",,,PARQUE EOLICO ARAUCO S.A.,,-28.6684,-66.7524,gppd
+128429,PARQUE EOLICO ARAUCO SAPEM II,Wind,25.2,"MW, basis not stated",,,PARQUE EOLICO ARAUCO S.A.,,-28.6684,-66.7524,gppd
+128431,PARQUE EOLICO EL TORDILLO,Wind,3.0,"MW, basis not stated",,,VIENTOS DE LA PATAGONIA I.S.A./ENARSA,,-45.8507,-67.9081,gppd
+128432,PARQUE EOLICO LOMA BLANCA IV (ENARSA),Wind,50.0,"MW, basis not stated",,,ENARSA,,-43.0907,-65.2298,gppd
+128433,Rawson wind farm,Wind,52.0,"MW, basis not stated",operating,2012.0,Genneia SA,Genneia,-43.3514,-65.188,"gem_wind, gppd"
+128435,PASO DE LOS LIBRES,Oil,2.135,"MW, basis not stated",,,DPEC,,-29.7148,-57.0933,gppd
+128436,Patagonia power station,Gas,125.0,"MW, basis not stated",operating,2010.0,Energia Del Sur SA [100%],Energia Del Sur,-45.7926,-67.5139,"gem_gogpt, gppd"
+128437,PERUGORRIA,Oil,1.11,"MW, basis not stated",,,DPEC,,-29.34,-58.6077,gppd
+128438,PICO TRUNCADO - JORGE ROMANUTTI,Wind,2.4,"MW, basis not stated",,,MUNICIPAL,,-46.8065,-67.9808,gppd
+128439,PICO TRUNCADO I,Gas,45.6,"MW, basis not stated",,,CT PATAGONICAS SA,,-46.7842,-67.9498,gppd
+128440,PIEDRA DEL AGUILA (CPSA),Hydro,1400.0,"MW, basis not stated",,1993.0,CENTRAL PUERTO S.A,,-31.6651,-63.8314,gppd
+128441,PIEDRAS MORAS,Hydro,6.3,"MW, basis not stated",,1995.0,EPEC,,-32.1675,-64.2438,gppd
+128442,Bicentenario power station,Gas,466.0,"MW, basis not stated",operating,2010.0,EPEC Generación [100%],CT Pilar-Epec,-31.66766,-63.8337,"gem_gogpt, gppd"
+128443,PILAR ZANICHELLI,Coal,216.0,"MW, basis not stated",,1971.0,EPEC,,-31.6662,-63.8344,gppd
+128444,PLANICIE BANDERITA,Hydro,472.0,"MW, basis not stated",,1979.0,DUKE ENERGY CERROS COLORADOS SA,,-28.5339,-65.7997,gppd
+128445,PRESIDENTE SARMIENTO,Gas,31.5,"MW, basis not stated",,,AES ARGENTINA GENERACION S.A.,,-31.5129,-68.5399,gppd
+128446,PUEBLO VIEJO,Hydro,19.2,"MW, basis not stated",,1967.0,H. TUCUMAN SA,,-27.1149,-65.7523,gppd
+128447,PUERTO MADRYN,Gas,42.0,"MW, basis not stated",,,CT PATAGONICAS SA,,-42.7069,-65.1048,gppd
+128448,PUERTO NUEVO,Coal,589.0,"MW, basis not stated",,1965.0,CT PUERTO SA,,-34.5754,-58.3788,gppd
+128449,PUNTA ALTA - CENTENARIO,Wind,1.8,"MW, basis not stated",,,COOPERATIVAS,,-38.7833,-61.8984,gppd
+128450,Quebrada De Ullum hydroelectric plant,Hydro,45.0,"MW, basis not stated",operating,1981.0,Energía Provincial Sociedad del Estado (EPSE),Energía Provincial Sociedad del Estado (EPSE),-31.2567,-61.5203,"gem_hydro, gppd"
+128451,RIO CORRALITO,Hydro,13.2,"MW, basis not stated",,1962.0,AES ARGENTINA GENERACION S.A.,,-24.983,-65.686,gppd
+128453,RIO GRANDE,Hydro,750.0,"MW, basis not stated",,1986.0,EPEC,,-53.7862,-67.7222,gppd
+128454,RIO HONDO,Hydro,19.0,"MW, basis not stated",,1976.0,H. RIO HONDO SA,,-27.5225,-64.8861,gppd
+128455,SALTO ANDERSEN,Hydro,7.9,"MW, basis not stated",,2012.0,DPA RIO NEGRO,,-38.8244,-64.8296,gppd
+128456,SALTO GRANDE (MITAD ARGENTINA),Hydro,945.0,"MW, basis not stated",,1980.0,CTMSG,,-31.3891,-68.6752,gppd
+128457,SAN FRANCISCO,Gas,40.0,"MW, basis not stated",,1978.0,EPEC,,-31.4391,-62.1119,gppd
+128458,SAN MARTIN DE LOS ANDES,Oil,4.218,"MW, basis not stated",,,EPEN,,-40.1511,-71.334,gppd
+128459,San Nicolás power station,Coal,525.0,"MW, basis not stated",operating,1956.0,Global Infrastructure Partners LP [100%],,-33.35492,-60.172917,"gem_coal, gppd"
+128460,SAN PEDRO,Oil,2.216,"MW, basis not stated",,,EMSA,,-26.6253,-54.1102,gppd
+128461,SAN ROQUE,Hydro,26.0,"MW, basis not stated",,1944.0,EPEC,,-31.3533,-64.3938,gppd
+128462,SANTA ISABEL,Oil,2.25,"MW, basis not stated",,,APE,,-36.2314,-66.9381,gppd
+128463,SANTO TOME,Oil,2.684,"MW, basis not stated",,,DPEC,,-28.5497,-56.0722,gppd
+128464,SORRENTO,Coal,226.0,"MW, basis not stated",,1962.0,GENERACION ROSARIO SA,,-32.9053,-60.6807,gppd
+128465,SUDOESTE,Gas,140.0,"MW, basis not stated",,1981.0,EPEC,,-31.463,-64.2388,gppd
+128466,TARTAGAL,Gas,17.0,"MW, basis not stated",,,AES ARGENTINA GENERACION S.A.,,-22.5099,-63.797,gppd
+128467,Argener power station,Gas,163.0,"MW, basis not stated",operating,1998.0,Siderca SAIC [100%],,-33.36605,-60.1478,"gem_gogpt, gppd"
+128468,TOSTADO,Oil,3.2,"MW, basis not stated",,,EPESF,,-29.2352,-61.7577,gppd
+128469,Ullum hydroelectric plant,Hydro,42.0,"MW, basis not stated",operating,1969.0,Provincia de San Juan,,-31.4557,-68.7556,"gem_hydro, gppd"
+128470,Urugua-í hydroelectric plant,Hydro,120.0,"MW, basis not stated",operating,1990.0,Energía de Misiones SA (EMSA) [100%],Energía de Misiones SA (EMSA),-25.8766,-54.5687,"gem_hydro, gppd"
+128471,VENADO TUERTO,Oil,9.1,"MW, basis not stated",,,COOPERATIVA,,-33.7777,-61.9555,gppd
+128472,Oscar Smith power station,Gas,82.0,"MW, basis not stated",operating,2010.0,Centrales de la Costa Atlántica SA [100%],,-37.2479,-56.9966,"gem_gogpt, gppd"
+128473,VILLA MARIA (LAS PLAYAS),Gas,48.0,"MW, basis not stated",,1971.0,EPEC,,-39.0872,-67.0881,gppd
+128474,Vuelta De Obligado power station,Gas,841.0,"MW, basis not stated",operating,2018.0,unknown [43%]; Central Puerto SA [56%],Central Vuelta de Obligado,-32.579366,-60.788444,"gem_gogpt, gppd"
+128475,Yacyretá hydroelectric plant,Hydro,3100.0,"MW, basis not stated",operating,1994.0,Entidad Binacional Yacyreta (EBY),,-27.4823,-56.7212,"gem_hydro, gppd"
+152143,Salto Grande hydroelectric plant (Argentina-Uruguay),Hydro,1890.0,"MW, basis not stated",operating,1979.0,Comisión Técnica Mixta (CTM) [100%],Comisión Técnica Mixta (CTM),-31.2751,-57.9385,"gem_hydro, gppd"
+181192,Nodo FO REFSA Tel  - VILLA 213,Data center,,,,,,REFSA,-26.184087,-59.363239,osm_dc
+181221,Nodo FO REFSA Tel - IRIGOYEN,Data center,,,,,,REFSA,-26.17532,-58.833466,osm_dc
+181222,Centro de Datos Modular REFSA Telecomunicaciones,Data center,,,,,,,-26.205855,-58.207081,osm_dc
+181223,Shelter ARSAT FO,Data center,,,,,,,-26.205974,-58.207039,osm_dc
+181224,Centro de Datos UPSTI,Data center,,,,,,,-26.182862,-58.164591,osm_dc
+181225,Nodo FO REFSA Tel - TATANE,Data center,,,,,,,-26.393697,-58.344513,osm_dc
+181226,Nodo FO REFSA Tel  - VILLAFAÑE,Data center,,,,,,REFSA,-26.203746,-59.078957,osm_dc
+181227,Nodo FO REFSA Tel  - MANSILLA,Data center,,,,,,REFSA,-26.65936,-58.630732,osm_dc
+181228,Nodo FO REFSA Tel - HERRADURA,Data center,,,,,,REFSA,-26.488659,-58.311505,osm_dc
+181229,Nodo FO REFSA Tel - LAISHI,Data center,,,,,,REFSA TELECOMUNICACIONES,-26.240027,-58.63025,osm_dc
+181230,Nodo FO REFSA Tel  - EL COLORADO,Data center,,,,,,REFSA,-26.308449,-59.370829,osm_dc
+181231,Nodo FO - RED CAPRICORNIO FORMOSA,Data center,,,,,,,-26.205738,-58.207132,osm_dc
+181232,Nodo FO REFSA Tel  - VILLA ESCOLAR,Data center,,,,,,REFSA,-26.621454,-58.670667,osm_dc
+179524,Datacenter UNaM,Data center,,,,,,,-27.434639,-55.888104,osm_dc
+181411,Modernización,Data center,,,,,,,-28.459049,-65.763112,osm_dc
+181412,Pabellon 4,Data center,,,,,,,-28.459557,-65.765878,osm_dc
+181413,Rack Modernización,Data center,,,,,,,-28.447478,-65.756633,osm_dc
+181530,LF Services,Data center,,,,,,,-31.105783,-64.482879,osm_dc
+181772,Data Center EMPATEL Santa Rosa,Data center,,,,,,Empresa Pampeana de Telecomunicaciones S.A.P.E.M.,-36.626299,-64.270156,osm_dc
+181815,PhoenixGroup,Data center,,,,,,Servicio Tecnico Electronico,-34.789034,-58.425299,osm_dc
+182552,Cirion Technologies ROS1,Data center,,,,,,Cirion Technologies,-32.91041,-60.725297,osm_dc
+176113,Cirion Technologies BUE1,Data center,,,,,,Cirion Technologies,-34.589962,-58.466851,osm_dc
+182679,Datacenter Claro,Data center,,,,,Claro Argentina,Claro Argentina,-34.57392,-58.445012,osm_dc
+176453,Datacenter Telecom,Data center,,,,,,TELECOM ARGENTINA S.A.,-34.467336,-58.681961,osm_dc
+180404,,Data center,,,,,,ARSAT,-34.410371,-58.719797,osm_dc
+183258,Level3 Mendoza,Data center,,,,,,Lumen Technologies,-32.929803,-68.809998,osm_dc
+183293,,Data center,,,,,,,-32.465398,-63.192144,osm_dc
+183683,,Data center,,,,,,,-30.937117,-64.493097,osm_dc
+183909,Shelter Modernización,Data center,,,,,,,-28.457885,-65.765921,osm_dc
+183985,Claro,Data center,,,,,,,-30.866751,-64.519637,osm_dc
+184257,,Data center,,,,,,,-30.982117,-64.504745,osm_dc
+184447,Ingresos Club Axion,Data center,,,,,,,-34.166596,-58.949838,osm_dc
+184602,TeraSoft,Data center,,,,,,,-30.998089,-64.502699,osm_dc
+184728,,Data center,,,,,,,-31.105764,-64.482875,osm_dc
+184729,Telecom,Data center,,,,,,,-31.094532,-64.487119,osm_dc
+177352,G2K Argentina SA,Data center,,,,,,,-33.328368,-60.222393,osm_dc
+185447,Edificio de Telecomunicaciones,Data center,,,,,,,-31.413997,-64.427084,osm_dc
+180210,KM 0 Silica Networks AVC,Data center,,,,,,,-36.486377,-56.708852,osm_dc
+185465,Estación de amarre cable submarino de fibra óptica,Data center,,,,,,Cirion Technologies,-36.487266,-56.71015,osm_dc
+180754,Estación de Amarre Las Toninas - Telecom,Data center,,,,,,Telecom,-36.486088,-56.699183,osm_dc
+186917,Aconcagua solar farm,Solar PV,115.0,"MW, basis not stated",construction,2026.0,Aconcagua Energía Renovables SA [100%],,-32.9864,-68.8748,gem_gspt
+186918,Agro Industrias Baires Villa Ángela solar farm,Solar PV,40.0,"MW, basis not stated",operating,2025.0,Agro Industrias Baires SA [100%],,-27.5278,-60.6969,gem_gspt
+186919,Algarrobo (Argentina) solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,-31.6966,-68.1816,gem_gspt
+186920,Altiplano 200 Solar Power Plant,Solar PV,208.0,MWdc,operating,2021.0,Neoen SA [100%],Neoen,-24.074,-66.9261,gem_gspt
+186921,Amanecer 4 solar farm,Solar PV,12.0,MWdc,operating,2023.0,Eternum Energy SA [100%],,-28.4404,-65.7577,gem_gspt
+186923,Anchoris solar farm,Solar PV,180.0,MWac,operating,2025.0,Genneia SA [100%],,-33.3107,-68.8958,gem_gspt
+186924,Arauco Hybrid solar farm,Solar PV,50.4,"MW, basis not stated",construction,,Parque Eólico Arauco SAPEM [100%],Parque Eólico Arauco SAPEM,-28.5411,-66.813,gem_gspt
+186925,Armonia solar farm,Solar PV,28.0,"MW, basis not stated",operating,2023.0,Genneia SA [100%],,-33.4315,-67.9572,gem_gspt
+186926,Bandera solar farm,Solar PV,20.0,"MW, basis not stated",operating,2025.0,Coral Consultoría en Energía SA [100%],,-28.8647,-62.2812,gem_gspt
+186930,Cañada Honda (360 Energy) solar farm,Solar PV,18.0,"MW, basis not stated",operating,2012.0,360 Energy SA [100%],,-31.9851,-68.5395,gem_gspt
+186932,Chalican solar farm,Solar PV,7.5,"MW, basis not stated",operating,2024.0,Industrias Juan F. Secco SA,,-23.8233,-64.7587,gem_gspt
+186934,Chepes solar farm,Solar PV,2.0,"MW, basis not stated",operating,,,,-29.4911,-67.0709,gem_gspt
+186935,Chimbera 1-2-3 solar project,Solar PV,8.0,MWac,operating,2010.0,,,-31.989,-68.5401,gem_gspt
+186936,Chimbera solar farm,Solar PV,2.0,"MW, basis not stated",operating,,,,-30.9794,-68.7507,gem_gspt
+186937,Cura Brochero Mater solar farm,Solar PV,8.0,"MW, basis not stated",operating,2022.0,,,-31.665,-65.0101,gem_gspt
+186938,Cura Brochero solar farm,Solar PV,17.0,MWac,operating,2022.0,,,-31.665,-65.0101,gem_gspt
+186939,Cutral solar project,Solar PV,3.0,"MW, basis not stated",operating,,,,-38.9351,-69.2783,gem_gspt
+186940,El Alamito solar farm,Solar PV,1.0,"MW, basis not stated",operating,,,,-37.2589,-70.4218,gem_gspt
+186941,El Quemado solar farm,Solar PV,200.0,"MW, basis not stated",operating,2025.0,Empresa Mendocina de Energía (EMESA); YPF Luz SA [100%],,-32.455,-68.6367,gem_gspt
+186942,Genneia San Rafael solar farm,Solar PV,150.0,MWac,operating,2025.0,Genneia SA,,-34.5466,-69.0387,gem_gspt
+186943,Guañizuil Solar Power Plant,Solar PV,117.0,MWdc,operating,2021.0,Central Puerto SA [100%],,-30.3412,-69.2773,gem_gspt
+186945,Ingeniero Juárez solar farm,Solar PV,15.0,MWac,operating,2025.0,MSU Green Energy [100%],,-23.9418,-61.7611,gem_gspt
+186946,Jujuy Distributed Solar Project solar farm,Solar PV,6.0,"MW, basis not stated",operating,2023.0,,,-24.3364,-65.0885,gem_gspt
+186947,La Calera solar farm (Argentina),Solar PV,22.0,"MW, basis not stated",operating,2023.0,Industrias Juan F. Secco SA; Cementos Avellaneda SA [100%],,-32.8454,-66.8536,gem_gspt
+186948,La Corzuela solar farm,Solar PV,40.0,"MW, basis not stated",operating,2025.0,MSU Green Energy [100%],,-27.2881,-61.2273,gem_gspt
+186949,La Cumbre PV solar farm,Solar PV,36.5,"MW, basis not stated",operating,2018.0,Diaser SA [100%],Diaser,-33.3298,-66.1691,gem_gspt
+186950,La Perla de Chaco solar farm,Solar PV,30.0,"MW, basis not stated",construction,,DQD SAS,,-27.5715,-60.7118,gem_gspt
+186951,La Rioja solar farm,Solar PV,122.0,MWdc,operating,2024.0,360 Energy SA [100%],,-29.3208,-67.4213,gem_gspt
+186952,La Salvación solar farm,Solar PV,20.0,"MW, basis not stated",operating,2025.0,,,-32.1897,-65.6661,gem_gspt
+186953,Las Lomas solar farm (Argentina),Solar PV,32.5,MWac,operating,2023.0,MSU Green Energy [100%],Energías Renovables Las Lomas,-29.6014,-67.4149,gem_gspt
+186955,Lincoln I solar farm,Solar PV,20.0,"MW, basis not stated",operating,2025.0,Genneia SA,,-34.8309,-61.5976,gem_gspt
+186957,MSU Las Lomitas solar farm,Solar PV,22.0,"MW, basis not stated",construction,2026.0,MSU Green Energy [100%],,-24.6858,-60.5999,gem_gspt
+186958,MSU Villa Ángela solar farm,Solar PV,60.0,MWac,operating,2025.0,MSU Green Energy [100%],,-27.5277,-60.699,gem_gspt
+186959,Malargüe solar farm,Solar PV,90.0,MWac,operating,2025.0,Genneia SA [100%],,-35.4296,-69.6184,gem_gspt
+186961,Miraflores solar farm (Argentina),Solar PV,20.0,MWac,construction,2026.0,MSU Green Energy [100%],,-25.7293,-60.8393,gem_gspt
+186967,Pocito solar farm,Solar PV,5.0,"MW, basis not stated",operating,2022.0,,,-31.6849,-68.5862,gem_gspt
+186968,Posadas 1 solar farm,Solar PV,5.0,MWdc,operating,2023.0,,,-27.3765,-55.9494,gem_gspt
+186969,Rivadavia solar farm,Solar PV,40.0,MWac,operating,2021.0,,,-31.5601,-68.645,gem_gspt
+186970,Saenz Peña solar farm,Solar PV,60.0,"MW, basis not stated",construction,2026.0,MSU Green Energy [100%],,-26.7729,-60.4624,gem_gspt
+186971,San Carlos solar farm (Argentina),Solar PV,15.0,"MW, basis not stated",construction,,Central Puerto SA [100%],Vientos La Genoveva II,-25.8871,-65.9455,gem_gspt
+186972,San Javier solar farm,Solar PV,4.5,MWdc,operating,,,,-30.6063,-59.9498,gem_gspt
+186974,San Luis Norte solar farm,Solar PV,18.0,"MW, basis not stated",operating,2025.0,Acindar Industria Argentina de Aceros SA; PCR SA,,-32.7853,-66.3567,gem_gspt
+186976,Sierras de Ullum Photovoltaic Solar Park,Solar PV,78.0,"MW, basis not stated",operating,2023.0,Genneia SA [100%],Genneia,-31.3667,-68.6728,gem_gspt
+186980,Ullum Alfa solar farm,Solar PV,50.0,MWdc,construction,,Energía Provincial Sociedad del Estado (EPSE) [100%]; IMPSA (Industrias Metalúrgicas Pescarmona SAIC y F),Energía Provincial Sociedad del Estado (EPSE),-31.4838,-68.7007,gem_gspt
+186982,Ullum Photovoltaic Solar Park,Solar PV,82.0,MWdc,operating,2018.0,Genneia SA [100%],Genneia,-31.3413,-68.6734,gem_gspt
+186983,Ullum solar farm,Solar PV,6.5,"MW, basis not stated",operating,,,,-31.3327,-68.6685,gem_gspt
+186985,Villa María del Río Seco solar farm,Solar PV,20.0,MWac,operating,2022.0,Hanz Energy [100%],Hanz Energy,-29.9887,-63.7679,gem_gspt
+186986,Zonda Photovoltaic Solar Park,Solar PV,100.0,MWac,operating,2023.0,YPF Luz SA [100%],,-30.5596,-69.2906,gem_gspt
+248185,Achiras wind farm,Wind,128.0,"MW, basis not stated",operating,2018.0,Central Puerto SA [100%],Central Puerto,-33.2406,-65.026,gem_wind
+248186,Aluar El Llano wind farm,Wind,245.8,"MW, basis not stated",operating,2019.0,Aluar Aluminio Argentino SAIC [100%],Aluar,-42.6246,-65.2781,gem_wind
+248187,Antonio Moran wind farm,Wind,18.0,"MW, basis not stated",operating,2000.0,Sociedad Cooperativa Popular Limitada (SCPL) [100%],Sociedad Cooperativa Popular Limitada (SCPL),-45.8502,-67.5976,gem_wind
+248188,Arauco wind farm,Wind,249.2,"MW, basis not stated",operating,2009.0,Parque Eólico Arauco SAPEM [100%]; Pampa Energia SA [100%],,-28.7333,-66.7427,gem_wind
+248189,Bicentenario wind farm,Wind,126.0,"MW, basis not stated",operating,2019.0,PCR SA [100%],PCR,-47.2995,-66.9931,gem_wind
+248190,Buena Ventura wind farm,Wind,103.0,"MW, basis not stated",operating,2023.0,Tenaris SA [100%],,-38.0867,-60.1372,gem_wind
+248191,Canadon Leon wind farm,Wind,122.0,"MW, basis not stated",operating,2021.0,YPF Energía Eléctrica SA [100%],YPF Energía Eléctrica,-46.5925,-67.6486,gem_wind
+248192,Casa wind farm (Argentina),Wind,63.0,"MW, basis not stated",construction,2026.0,YPF Luz SA [100%],,-36.765,-60.3319,gem_wind
+248193,Chubut Norte wind farm,Wind,196.0,"MW, basis not stated",operating,2019.0,Genneia SA [100%],Genneia,-42.5858,-65.1584,gem_wind
+248194,Corti wind farm,Wind,100.0,"MW, basis not stated",operating,2018.0,Pampa Energia SA [100%],Pampa Energia,-38.6697,-62.0382,gem_wind
+248195,De La Bahía wind farm,Wind,53.2,"MW, basis not stated",operating,2019.0,,,-38.7578,-61.7793,gem_wind
+248196,Diadema wind farm,Wind,34.3,"MW, basis not stated",operating,2011.0,Hychico [100%],Hychico,-45.7506,-67.6634,gem_wind
+248197,Energetica I wind farm,Wind,100.0,"MW, basis not stated",operating,,Eipor SA [100%],Eipor,-38.3608,-62.2228,gem_wind
+248198,Garayalde wind farm,Wind,24.0,"MW, basis not stated",operating,2018.0,3 Gal SA [45%]; Pan American Energy SL [55%],Pan American Energy,-44.5554,-66.4812,gem_wind
+248199,Garcia Del Rio wind farm,Wind,10.0,"MW, basis not stated",operating,2019.0,Envision Energy [100%],Envision Energy,-38.4061,-62.259,gem_wind
+248200,General Levalle wind farm,Wind,155.0,"MW, basis not stated",operating,2024.0,YPF Energía Eléctrica SA [100%],YPF Energía Eléctrica,-34.0333,-63.919,gem_wind
+248201,Kosten wind farm,Wind,24.0,"MW, basis not stated",operating,2021.0,Grenergy [100%],Grenergy,-45.8092,-68.0574,gem_wind
+248202,La Banderita wind farm,Wind,40.0,"MW, basis not stated",operating,2019.0,Grupo Frali [100%],Grupo Frali,-37.4901,-64.745,gem_wind
+248203,La Castellana wind farm,Wind,114.0,"MW, basis not stated",operating,2018.0,Central Puerto SA [100%],Central Puerto,-38.617,-62.7604,gem_wind
+248204,La Elbita wind farm,Wind,162.0,"MW, basis not stated",operating,2024.0,Genneia SA [100%],Genneia,-37.7147,-59.0216,gem_wind
+248205,La Genoveva wind farm,Wind,129.0,"MW, basis not stated",operating,2019.0,Central Puerto SA [100%],Central Puerto,-38.5759,-61.9221,gem_wind
+248206,La Rinconada (Argentina) wind farm,Wind,91.5,"MW, basis not stated",construction,,,,-38.0574,-60.1295,gem_wind
+248207,Loma Blanca wind farm,Wind,304.0,"MW, basis not stated",operating,2020.0,Isolux LLC [100%],Isolux,-42.9167,-65.3333,gem_wind
+248208,Los Hercules wind farm,Wind,97.0,"MW, basis not stated",operating,2021.0,Mitsui & Co Ltd [34%]; Total Eren SA [66%],Total Eren,-46.6343,-68.3925,gem_wind
+248209,Los Olivos wind farm,Wind,23.0,"MW, basis not stated",operating,2020.0,Central Puerto SA [100%],Central Puerto,-33.2106,-65.089,gem_wind
+248210,Los Teros wind farm,Wind,175.0,"MW, basis not stated",operating,2020.0,YPF Energía Eléctrica SA [100%],YPF Energía Eléctrica,-37.143,-59.7715,gem_wind
+248211,Malaspina wind farm,Wind,50.0,"MW, basis not stated",operating,2020.0,Total Eren SA [100%],Total Eren,-44.9804,-67.056,gem_wind
+248212,Manantiales Behr wind farm,Wind,100.0,"MW, basis not stated",operating,2018.0,YPF Energía Eléctrica SA [100%],YPF Energía Eléctrica,-45.6749,-67.7891,gem_wind
+248213,Manque wind farm,Wind,57.0,"MW, basis not stated",operating,2019.0,Central Puerto SA [100%],Central Puerto,-33.2364,-65.0546,gem_wind
+248214,Mataco wind farm,Wind,36.0,"MW, basis not stated",operating,2023.0,PCR SA [100%],PCR,-38.3048,-62.2432,gem_wind
+248215,Miramar wind farm,Wind,100.0,"MW, basis not stated",operating,2020.0,Goldwin [100%],Goldwin,-38.2099,-58.029,gem_wind
+248216,Pampa Energia wind farm,Wind,327.0,"MW, basis not stated",operating,2019.0,Pampa Energia SA [100%],Pampa Energia,-38.6583,-61.9635,gem_wind
+248217,Patagónicos wind farm,Wind,126.0,"MW, basis not stated",operating,2025.0,,,-39.3154,-65.7573,gem_wind
+248218,Pomona wind farm,Wind,113.0,"MW, basis not stated",operating,2019.0,Genneia SA [100%],Genneia,-39.5611,-65.715,gem_wind
+248219,Puerto Madryn wind farm,Wind,222.0,"MW, basis not stated",operating,2018.0,Genneia SA [100%],Genneia,-42.7081,-65.2575,gem_wind
+248221,San Jorge Y El Mataco wind farm,Wind,204.0,"MW, basis not stated",operating,2020.0,PCR SA [100%],PCR,-38.3466,-62.3099,gem_wind
+248222,San Luis Norte wind farm,Wind,112.5,"MW, basis not stated",operating,2023.0,Acindar Industria Argentina de Aceros SA; PCR SA; ArcelorMittal SA [100%],,-32.7751,-66.3536,gem_wind
+248223,Santa Teresita wind farm,Wind,50.0,"MW, basis not stated",operating,,Eolia Renovables SA (EOLIASUR) [100%],,-38.1103,-57.8386,gem_wind
+248224,Ternium Olavarría wind farm,Wind,99.0,"MW, basis not stated",operating,2025.0,,Ternium,-36.7268,-60.7867,gem_wind
+248225,Trelew wind farm,Wind,50.0,"MW, basis not stated",operating,2013.0,Genneia SA [100%],Genneia,-43.1095,-65.2471,gem_wind
+248226,Tres Picos wind farm,Wind,100.0,"MW, basis not stated",operating,2020.0,Nordex; AES Corp,,-38.3601,-62.2257,gem_wind
+248227,Vientos Bonaerenses wind farm,Wind,99.8,"MW, basis not stated",operating,2019.0,AES Corp [100%],AES Argentina Generación,-38.3598,-62.2257,gem_wind
+248228,Vientos De Necochea wind farm,Wind,38.0,"MW, basis not stated",operating,2020.0,Genneia SA [100%],Genneia,-38.6129,-58.8242,gem_wind
+248229,Vientos Del Secano wind farm,Wind,50.0,"MW, basis not stated",operating,2020.0,Envision Energy [100%],Envision Energy,-39.2145,-62.5679,gem_wind
+248230,Vientos Neuquinos wind farm,Wind,100.0,"MW, basis not stated",operating,2020.0,AES Corp [100%],AES,-39.7557,-69.7624,gem_wind
+248231,Villalonga wind farm,Wind,55.5,"MW, basis not stated",operating,2018.0,Genneia SA [100%],Genneia,-40.0394,-62.6593,gem_wind
+248232,Vivorata wind farm,Wind,49.5,"MW, basis not stated",operating,2023.0,PCR SA [100%],PCR,-37.6862,-57.7117,gem_wind
+248233,Wayra (Argentina) wind farm,Wind,200.0,"MW, basis not stated",construction,,Autotrol Renovables SA,,-38.6838,-62.0224,gem_wind
+265045,Jorge Cepernic hydroelectric plant,Hydro,360.0,"MW, basis not stated",construction,2027.0,UTE Represas Patagonia [100%],,-50.1859,-70.1245,gem_hydro
+265055,Piedra Del Aguila hydroelectric plant,Hydro,1424.0,"MW, basis not stated",operating,1993.0,Sociedad Energía Sadesa Central Puerto [100%],Sociedad Energía Sadesa Central Puerto,-40.1901,-69.9934,gem_hydro
+265056,Planicie Banderita hydroelectric plant,Hydro,486.0,"MW, basis not stated",operating,1972.0,Orazul Energy Corp [100%],,-38.5595,-68.4744,gem_hydro
+265057,Punta Negra hydroelectric plant,Hydro,65.0,"MW, basis not stated",operating,2016.0,Energía Provincial Sociedad del Estado (EPSE),,-31.519,-68.8168,gem_hydro
+265059,Rio Grande hydroelectric plant,Hydro,750.0,"MW, basis not stated",operating,1986.0,Empresa Provincial de Energía de Córdoba (EPEC) [100%],Empresa Provincial de Energía de Córdoba (EPEC),-32.224,-64.5673,gem_hydro
+271366,Fresa Garruchos power station,"Other (biomass, waste, geothermal, ...)",40.0,"MW, basis not stated",operating,2020.0,Fuentes Renovables de Energía SA [100%],Fuentes Renovables de Energía,-27.9473,-56.0008,gem_bioenergy
+272087,Ingenio Tabacal power station,"Other (biomass, waste, geothermal, ...)",40.0,"MW, basis not stated",operating,2011.0,Ingenio y Refinería San Martín del Tabacal SRL [100%],Ingenio y Refinería San Martín del Tabacal,-23.2537,-64.2413,gem_bioenergy
+272468,La Florida power station,"Other (biomass, waste, geothermal, ...)",24.0,"MW, basis not stated",operating,2024.0,Compañía Azucarera Los Balcanes SA [100%],Compañía Azucarera Los Balcanes,-26.8173,-65.0852,gem_bioenergy
+272946,Puerto Esperanza biomass power station,"Other (biomass, waste, geothermal, ...)",44.0,"MW, basis not stated",operating,2010.0,Arauco Argentina SA [100%],Alto Paraná,-25.9899,-54.6366,gem_bioenergy
+272947,Puerto Piray power station,"Other (biomass, waste, geothermal, ...)",38.0,"MW, basis not stated",operating,2009.0,Arauco Argentina SA [100%],Alto Paraná,-26.4807,-54.716,gem_bioenergy
+273063,San Alonso power station,"Other (biomass, waste, geothermal, ...)",40.0,"MW, basis not stated",operating,2025.0,Fuentes Renovables de Energía SA [100%],Fuentes Renovables de Energía,-28.056,-56.0083,gem_bioenergy
+273112,Santa Rosa Biomass power station,"Other (biomass, waste, geothermal, ...)",18.0,"MW, basis not stated",operating,2020.0,Dynamotive Latinoamericana SA [100%],Dynamotive Latinoamericana,-28.2381,-58.0678,gem_bioenergy
+273599,Ticino Peanut power station,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",operating,2017.0,Ticino Biomass Power Co [100%],,-32.6960821,-63.4372427,gem_bioenergy
+276651,AES Paraná power station,Gas,870.0,"MW, basis not stated",operating,2001.0,AES Argentina Generación SA [100%],,-33.354957,-60.171573,gem_gogpt
+276653,Aluar Puerto Madryn power station,Gas,585.0,"MW, basis not stated",operating,1999.0,Aluar Aluminio Argentino SAIC [100%],,-42.7368,-65.055,gem_gogpt
+276655,Arroyo Seco Dreyfus power station,Gas,133.0,"MW, basis not stated",operating,2025.0,Grupo Albanesi [100%],,-33.124617,-60.521965,gem_gogpt
+276656,Barker power station,Gas,250.0,"MW, basis not stated",operating,2020.0,MSU Energy [100%],,-37.547725,-59.455135,gem_gogpt
+276659,Cañada de Gómez thermal power station,Gas,65.0,"MW, basis not stated",operating,2017.0,Industrias Juan F. Secco SA [100%],,-32.781845,-61.41844,gem_gogpt
+276660,Cerro Dragón power station,Gas,160.0,"MW, basis not stated",operating,2017.0,Pan American Energy SL [100%],,-45.76302,-68.297974,gem_gogpt
+276661,Costanera power station,Gas,1128.0,"MW, basis not stated",operating,2023.0,Enel Generacion Costanera,Enel,-34.6254,-58.3392,gem_gogpt
+276664,Electropatagonia power station,Gas,63.0,"MW, basis not stated",operating,2001.0,Argentine Federation of Light and Power Workers [100%],,-45.814397,-67.444311,gem_gogpt
+276666,Ezeiza power station,Gas,304.0,"MW, basis not stated",operating,2024.0,Generación Mediterránea SA [100%],,-34.903289,-58.616194,gem_gogpt
+276669,General Rojo power station,Gas,250.0,"MW, basis not stated",operating,2020.0,MSU Energy [100%],,-33.455263,-60.283586,gem_gogpt
+276670,Guillermo Brown power station,Gas,576.0,"MW, basis not stated",operating,2016.0,AES Argentina Generación SA [60%]; AES Electroinversora BV [40%],Central Termoeléctrica Guillermo Brown,-38.686484,-62.418512,gem_gogpt
+276671,Güemes power station,Gas,361.0,"MW, basis not stated",operating,1983.0,Pampa Energia SA [100%],Central Termica Güemes,-24.6893,-65.042,gem_gogpt
+276673,Ingeniero White thermal power plant,Oil,99.6,"MW, basis not stated",operating,2017.0,Pampa Energia SA [100%],,-38.784889,-62.252908,gem_gogpt
+276675,Las Palmas power station (Argentina),Gas,202.0,"MW, basis not stated",operating,2018.0,SCC Power Argentina SA [100%],,-34.080097,-59.127184,gem_gogpt
+276676,Loma Campana power station,Gas,212.0,"MW, basis not stated",operating,2017.0,YPF Luz SA [100%],,-38.359958,-68.714725,gem_gogpt
+276679,Luján power station,Gas,127.0,"MW, basis not stated",operating,2018.0,SCC Power Argentina SA [100%],,-34.557034,-59.03702,gem_gogpt
+276680,Manantiales Behr power station,Gas,58.5,"MW, basis not stated",operating,2021.0,YPF Luz SA [100%],,-45.660234,-67.809741,gem_gogpt
+276681,Manuel Belgrano I power station,Gas,868.0,"MW, basis not stated",operating,2010.0,Pampa Energia SA [4%]; unknown [12%]; Central Puerto SA [10%]; AES Argentina Generación SA [7%]; Energía Argentina SA [65%],Termoeléctrica Manuel Belgrano,-34.1845,-59.006,gem_gogpt
+276682,Mar de Ajó power station,Oil,28.0,"MW, basis not stated",operating,1975.0,Centrales de la Costa Atlántica SA [100%],,-36.72026,-56.694337,gem_gogpt
+276684,Necochea power station,Gas,111.0,"MW, basis not stated",operating,1971.0,Centrales de la Costa Atlántica SA [100%],,-38.5785,-58.7109,gem_gogpt
+276686,Parque Pilar thermal power plant,Oil,99.6,"MW, basis not stated",operating,2017.0,Pampa Energia SA [100%],,-34.403245,-58.966139,gem_gogpt
+276688,Piedra Buena power station,Gas,620.0,"MW, basis not stated",operating,1989.0,Pampa Energia SA [100%],Central Piedrabuena,-38.7875,-62.2537,gem_gogpt
+276690,Pérez thermal power station,Gas,80.0,"MW, basis not stated",operating,2017.0,Industrias Juan F. Secco SA [100%],,-33.018938,-60.823985,gem_gogpt
+276691,Riojana power station,Gas,50.0,"MW, basis not stated",operating,2017.0,Generación Mediterránea SA [100%],Generación Riojana,-29.382547,-66.833677,gem_gogpt
+276692,Roca power station,Gas,190.0,"MW, basis not stated",operating,2018.0,Generación Mediterránea SA [75%]; Tefu SA [25%],Central Térmica Roca,-38.945996,-67.602989,gem_gogpt
+276693,Río Tercero power station,Gas,60.0,"MW, basis not stated",operating,2017.0,SoEnergy International Inc [100%],,-32.161159,-64.154752,gem_gogpt
+276694,Salto II power station,Gas,60.0,"MW, basis not stated",operating,2019.0,SoEnergy International Inc [100%],,-34.304577,-60.224063,gem_gogpt
+276695,San Nicolás power station,Gas,150.0,"MW, basis not stated",operating,1956.0,Global Infrastructure Partners LP [100%],Central San Nicolás,-33.35492,-60.172917,gem_gogpt
+276696,San Pedro power station (Argentina),Gas,208.5,"MW, basis not stated",operating,2024.0,SPI Energy SA [100%],,-33.777779,-59.728923,gem_gogpt
+276697,Solalban Energía power station,Gas,120.0,"MW, basis not stated",operating,2009.0,Generación Mediterránea SA [42%]; Unipar Indupa SAIC [58%],Solalban Energia,-38.773819,-62.289998,gem_gogpt
+276698,Sorrento power station,Gas,140.0,"MW, basis not stated",operating,2011.0,Central Térmica Sorrento SA [100%],,-32.90519,-60.680324,gem_gogpt
+276699,Terminal 6 San Lorenzo cogeneration plant,Gas,391.0,"MW, basis not stated",operating,2021.0,Central Puerto SA [100%],,-32.663009,-60.749203,gem_gogpt
+276701,Timbúes cogeneration power station,Gas,170.0,"MW, basis not stated",operating,2018.0,Grupo Albanesi [100%],Central Térmica cogeneración Timbues,-32.58697,-60.791719,gem_gogpt
+276704,Villa María power station,Gas,250.0,"MW, basis not stated",operating,2020.0,MSU Energy [100%],,-32.426774,-63.174047,gem_gogpt
+276705,Villa Ocampo thermal power station,Gas,50.0,"MW, basis not stated",operating,2017.0,Industrias Juan F. Secco SA [100%],,-28.516149,-59.345729,gem_gogpt
+281399,Río Chico power station,Gas,45.0,"MW, basis not stated",operating,2010.0,Servicios Públicos Sociedad del Estado [100%],Servicios Públicos Sociedad del Estado,-51.667525,-69.217247,gem_gogpt

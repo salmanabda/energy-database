@@ -1,0 +1,152 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+18504,Clandeboye solar farm,Solar PV,24.0,"MW, basis not stated",,,,Lodestone Energy,-44.190571,171.408579,osm
+18505,Willowby solar farm,Solar PV,7.2,"MW, basis not stated",,2025.0,,RCR Green,-43.943317,171.721429,osm
+18507,Lauriston solar farm,Solar PV,63.0,MWdc,operating,2024.0,Genesis Energy Ltd [60%]; FRV Services Australia Pty Ltd [40%],Genesis,-43.730514,171.789584,"gem_gspt, osm"
+18509,Waimakariri 1 solar farm,Solar PV,5.0,"MW, basis not stated",,2026.0,,Lightyears Solar,-43.371085,172.505662,osm
+18511,Wairau Valley solar farm,Solar PV,1.85,"MW, basis not stated",,2021.0,,Kea Energy,-41.608865,173.430551,osm
+18513,Rānui Solar Farm,Solar PV,12.6,"MW, basis not stated",,,,Rānui Solar,-41.527405,173.995238,osm
+18514,Seaview Solar Farm,Solar PV,4.07,"MW, basis not stated",,2024.0,,Energy Marlborough,-41.648966,174.129897,osm
+18515,Kapuni Solar Power Plant,Solar PV,2.1,"MW, basis not stated",,2021.0,,Sunergise,-39.482269,174.171905,osm
+18516,Te Matakupenga solar farm,Solar PV,10.0,"MW, basis not stated",,2025.0,,New Plymouth Airport,-39.015061,174.171911,osm
+18517,Waingawa Solar Farm,Solar PV,4.7,"MW, basis not stated",,,,Lightyears Solar,-40.949626,175.572831,osm
+18518,Dannevirke SF,Solar PV,19.0,"MW, basis not stated",,2026.0,,Dannevirke SF Limited Partnership,-40.192786,176.036865,osm
+18519,Oakridge Solar,Solar PV,3.4,"MW, basis not stated",,,,Kiwi Solar,-37.460356,175.094801,osm
+18520,Taiohi solar farm,Solar PV,22.4,"MW, basis not stated",,2025.0,,NewPower Energy,-37.44063,175.132508,osm
+18521,Edgecumbe (Lodestone Energy) solar farm,Solar PV,35.0,"MW, basis not stated",operating,2024.0,Lodestone Energy LTD (LEL) [100%],Lodestone Energy,-37.997253,176.80917,"gem_gspt, osm"
+18522,Omeheu solar farm,Solar PV,27.0,"MW, basis not stated",,,,Far North Solar Farm,-37.980167,176.854861,osm
+18523,Te Herenga o Te Rā solar farm,Solar PV,42.0,MWdc,operating,2024.0,Lodestone Energy LTD (LEL) [100%],Lodestone Energy,-38.027832,177.182234,"gem_gspt, osm"
+18524,Gisborne Airport Solar Farm,Solar PV,5.2,"MW, basis not stated",,,,Eastland Generation,-38.657742,177.981456,osm
+18538,Te Puna Mauri ō Omaru solar farm,Solar PV,16.7,MWdc,operating,2025.0,Northpower LLC [100%],Northpower,-36.118508,174.027679,"gem_gspt, osm"
+18539,Naumai Solar Farm,Solar PV,4.37,"MW, basis not stated",,,,Infratec,-36.094217,173.976691,osm
+18541,Pukenui solar farm,Solar PV,20.8,MWdc,operating,2025.0,Far North Solar Farm; Aquila Clean Energy,Far North Solar Farm,-34.818309,173.110907,"gem_gspt, osm"
+18542,Twin Rivers solar farm,Solar PV,24.0,MWac,operating,2025.0,Rānui Generation [100%],Rānui Generation,-35.138376,173.351803,"gem_gspt, osm"
+18543,Waiuku Solar Farm,Solar PV,2.4,"MW, basis not stated",,,,,-37.220336,174.764946,osm
+18545,Ardmore Solar Farm,Solar PV,9.75,"MW, basis not stated",,2025.0,,,-37.036116,175.001607,osm
+18546,Rosedale Solar Array,Solar PV,1.039,MWdc,,,,Watercare,-36.745906,174.716294,osm
+18548,Pāmu Rā ki Whitianga solar farm,Solar PV,33.0,MWdc,operating,2025.0,Lodestone Energy LTD (LEL) [100%],Lodestone Energy,-36.85069,175.664189,"gem_gspt, osm"
+18549,Kōwhai solar farm,Solar PV,170.0,MWdc,construction,2026.0,Contact Energy Ltd; Christchurch International Airport Limited (CIAL); Lightsource BP,Lightsource BP;Contact Energy,-43.493084,172.513465,"gem_gspt, osm"
+18550,Tauhei solar farm,Solar PV,202.0,MWdc,construction,2026.0,Harmony Energy NZ Ltd [100%],Harmony Energy NZ,-37.588362,175.712142,"gem_gspt, osm"
+140575,Arapuni hydroelectric plant,Hydro,164.0,"MW, basis not stated",operating,1929.0,Mercury Energy,,-38.071,175.6439,"gem_hydro, gppd"
+140576,Aratiatia hydroelectric plant,Hydro,78.0,"MW, basis not stated",operating,1964.0,Mercury Energy [100%],,-38.6158,176.1421,"gem_hydro, gppd"
+140577,Atiamuri hydroelectric plant,Hydro,74.0,"MW, basis not stated",operating,1958.0,Mercury Energy,,-38.3918,176.0222,"gem_hydro, gppd"
+140578,Aviemore hydroelectric plant,Hydro,220.0,"MW, basis not stated",operating,1968.0,Meridian Energy [100%],,-44.6564,170.3544,"gem_hydro, gppd"
+140579,Benmore hydroelectric plant,Hydro,540.0,"MW, basis not stated",operating,1965.0,Meridian Energy [100%],,-44.5656,170.1901,"gem_hydro, gppd"
+140580,Clyde hydroelectric plant,Hydro,432.0,"MW, basis not stated",operating,1992.0,Contact Energy Ltd [100%],,-45.1812,169.3066,"gem_hydro, gppd"
+140581,Cobb hydroelectric plant,Hydro,32.0,"MW, basis not stated",operating,1944.0,Contact Energy Ltd,,-41.0861,172.7325,"gem_hydro, gppd"
+140582,Coleridge hydroelectric plant,Hydro,39.0,"MW, basis not stated",operating,1914.0,Contact Energy Ltd,,-43.364,171.5269,"gem_hydro, gppd"
+140583,Hai Nui,Wind,7.0,"MW, basis not stated",,,Genesis Energy,,-41.3617,175.4851,gppd
+140584,Highbank,Hydro,29.0,"MW, basis not stated",,1984.0,Trustpower,,-43.6333,171.65,gppd
+140585,Huntly power station,Gas,454.0,"MW, basis not stated",operating,2004.0,Genesis Energy Ltd [100%],,-37.54447,175.148805,"gem_gogpt, gppd"
+140586,Huntly power station,Coal,750.0,"MW, basis not stated",operating,1983.0,Genesis Energy Ltd [100%],,-37.54447,175.148805,"gem_coal, gppd"
+140588,Karāpiro hydroelectric plant,Hydro,96.0,"MW, basis not stated",operating,1948.0,Mercury Energy [100%],,-37.924,175.5394,"gem_hydro, gppd"
+140589,Kawerau geothermal power plant,"Other (biomass, waste, geothermal, ...)",100.0,"MW, basis not stated",operating,2008.0,Mercury NZ Ltd [100%],Mercury NZ,-38.0631,176.7272,"gem_geothermal, gppd"
+140590,Mahinerangi wind farm,Wind,36.0,"MW, basis not stated",operating,2011.0,Mercury Energy [100%],Mercury Energy,-45.7619,169.9197,"gem_wind, gppd"
+140591,Manapouri hydroelectric plant,Hydro,800.0,"MW, basis not stated",operating,1972.0,Meridian Energy [100%],,-45.5214,167.2778,"gem_hydro, gppd"
+140592,Maraetai I hydroelectric plant,Hydro,176.0,"MW, basis not stated",operating,1952.0,Mercury Energy,,-38.3518,175.7463,"gem_hydro, gppd"
+140593,Matahina hydroelectric plant,Hydro,80.0,"MW, basis not stated",operating,1967.0,Contact Energy Ltd,,-38.114,176.8141,"gem_hydro, gppd"
+140594,Mill Creek wind farm,Wind,60.0,"MW, basis not stated",operating,2014.0,Meridian Energy  [100%],Meridian Energy,-41.1999,174.7528,"gem_wind, gppd"
+140595,Nga Awa Purua geothermal power plant,"Other (biomass, waste, geothermal, ...)",140.0,"MW, basis not stated",operating,2010.0,Mighty River Power [75%]; Tauhara North 2 Trust [25%],Mercury NZ,-38.6143,176.1825,"gem_geothermal, gppd"
+140596,Ohaaki geothermal power plant,"Other (biomass, waste, geothermal, ...)",104.0,"MW, basis not stated",operating,1989.0,Contact Energy Ltd [100%],Contact Energy,-38.5279,176.2937,"gem_geothermal, gppd"
+140597,Ohakuri hydroelectric plant,Hydro,106.0,"MW, basis not stated",operating,1961.0,Mercury Energy,,-38.408,176.0886,"gem_hydro, gppd"
+140598,Ohau C hydroelectric plant,Hydro,212.0,"MW, basis not stated",operating,1985.0,Meridian Energy [100%],,-44.3418,170.1825,"gem_hydro, gppd"
+140599,Paerau and Patearoa,Hydro,12.0,"MW, basis not stated",,2011.0,Trustpower,,-45.4167,169.95,gppd
+140600,Patea,Hydro,32.0,"MW, basis not stated",,1984.0,Trustpower,,-39.7583,174.4833,gppd
+140601,Piripaua hydroelectric plant,Hydro,42.0,"MW, basis not stated",operating,1943.0,Genesis Energy Ltd,,-38.839,177.1681,"gem_hydro, gppd"
+140602,Rotokawa I geothermal power plant,"Other (biomass, waste, geothermal, ...)",34.0,"MW, basis not stated",operating,2000.0,Mighty River Power [50%]; Tauhara North 2 Trust [50%],Mercury NZ,-38.6125,176.1932,"gem_geothermal, gppd"
+140603,Te Āpiti wind farm,Wind,91.0,"MW, basis not stated",operating,2004.0,Meridian Energy  [100%],Meridian Energy,-40.2996,175.8215,"gem_wind, gppd"
+140605,Te Rapa,Gas,44.0,"MW, basis not stated",retired,,Contact Energy,,-37.75,175.2167,gppd
+140606,Te Uku wind farm,Wind,64.0,"MW, basis not stated",operating,2011.0,Meridian Energy  [100%],Meridian Energy,-37.8726,174.9681,"gem_wind, gppd"
+140608,Tuai hydroelectric plant,Hydro,60.0,"MW, basis not stated",operating,1929.0,Genesis Energy Ltd,,-38.8068,177.1508,"gem_hydro, gppd"
+140609,Waipapa hydroelectric plant,Hydro,54.0,"MW, basis not stated",operating,1961.0,Mercury Energy,,-38.292,175.6835,"gem_hydro, gppd"
+140610,Waipori,Hydro,83.0,"MW, basis not stated",,,Trustpower,,-45.8816,169.9774,gppd
+140611,Wairakei geothermal power plant,"Other (biomass, waste, geothermal, ...)",191.5,"MW, basis not stated",operating,1958.0,Contact Energy Ltd; Contact Energy Ltd [100%],Contact Energy,-38.6266,176.1055,"gem_geothermal, gppd"
+140612,Waitaki hydroelectric plant,Hydro,105.0,"MW, basis not stated",operating,1935.0,Meridian Energy [100%],,-44.6908,170.426,"gem_hydro, gppd"
+140613,West Wind wind farm,Wind,143.0,"MW, basis not stated",operating,2009.0,Meridian Energy  [100%],Meridian Energy,-41.2584,174.6688,"gem_wind, gppd"
+140614,Whakamaru hydroelectric plant,Hydro,127.0,"MW, basis not stated",operating,1956.0,Mercury Energy,,-38.4194,175.8076,"gem_hydro, gppd"
+140615,Whirinaki power station,Oil,154.8,"MW, basis not stated",operating,2004.0,Contact Energy Ltd [100%],,-39.382739,176.887868,"gem_gogpt, gppd"
+140616,White Hill (New Zealand) wind farm,Wind,58.0,"MW, basis not stated",operating,2007.0,Meridian Energy  [100%],Meridian Energy,-45.7396,168.2685,"gem_wind, gppd"
+140617,Mōkai geothermal power plant,"Other (biomass, waste, geothermal, ...)",111.0,"MW, basis not stated",operating,2000.0,Tuaropaki Power Co [75%]; Mercury NZ Ltd [25%],Mercury NZ,-38.5312,175.9268,"gem_geothermal, gppd"
+152469,Rotohiko BESS,Storage (BESS),35.0,"MW, basis not stated",,2023.0,,NewPower Energy,-37.576713,175.144947,osm
+152470,Huntly Power Station,Storage (BESS),1304.0,"MW, basis not stated",,2026.0,Genesis Energy,Genesis Energy,-37.544224,175.14881,osm
+152474,Ruakākā BESS,Storage (BESS),100.0,"MW, basis not stated",,2025.0,,Meridian Energy,-35.848523,174.47667,osm
+152475,Whangamatā BESS,Storage (BESS),2.0,"MW, basis not stated",,,,,-37.227128,175.8549,osm
+179468,Mayoral Drive Exchange,Data center,,,,1967.0,,Spark New Zealand,-36.854183,174.76402,"osm_dc, wikidata_dc"
+182550,,Data center,,,,,,,-36.432744,174.668136,osm_dc
+177905,IBM Data Centre,Data center,,,,,,,-36.942786,174.870283,osm_dc
+176098,Airedale Exchange,Data center,,,,,,Spark New Zealand,-36.855183,174.764658,osm_dc
+182714,Spark Data Centre,Data center,,,,,,Spark New Zealand,-36.854792,174.76444,osm_dc
+176446,Datavault Auckland,Data center,,,,,,Datavault,-36.864208,174.76465,osm_dc
+182779,Iron Mountain,Data center,,,,,,,-36.930079,174.835494,osm_dc
+176465,,Data center,,,,,,,-36.746072,174.702024,osm_dc
+182826,Spark Data Centre,Data center,,,,,,Spark New Zealand,-36.854558,174.76436,osm_dc
+182827,Spark Data Centre,Data center,,,,,,Spark New Zealand,-36.854387,174.764245,osm_dc
+177110,Data Centre 220,Data center,,,,1962.0,,,-36.849333,174.76557,osm_dc
+182829,ICONZ House,Data center,,,,,,ICONZ,-36.85565,174.765451,osm_dc
+178705,Plan B Data Centre,Data center,,,,,,,-36.751967,174.705376,osm_dc
+176004,,Data center,,,,,,,-36.750004,174.696389,osm_dc
+182880,,Data center,,,,,,,-36.749978,174.696733,osm_dc
+182881,Spark Data Centre,Data center,,,,,,,-36.74975,174.700571,osm_dc
+176394,Datacom Data Centre,Data center,,,,,,,-36.740744,174.728914,osm_dc
+176443,,Data center,,,,,,,-36.792487,174.748189,osm_dc
+182907,Manukau Datacenter,Data center,,,,,,Vodafone,-36.987206,174.87076,osm_dc
+182913,Data Centre,Data center,,,,,,,-36.94807,174.902289,osm_dc
+182931,,Data center,,,,,,Chorus,-36.77659,174.558766,osm_dc
+183038,Spark Data Centre,Data center,,,,,,Spark New Zealand,-43.49248,172.545596,osm_dc
+183039,HP Secure,Data center,,,,,,,-43.500798,172.541459,osm_dc
+183095,Spark Data Centre,Data center,,,,,,Spark,-37.031471,174.924655,osm_dc
+184227,Microsoft Data Centre,Data center,,,,,CDC,Microsoft,-36.614636,174.664284,osm_dc
+184440,Amazon Web Services Data Centre,Data center,,,,,,Amazon Web Services,-36.812172,174.598896,osm_dc
+184441,Lake Parime Data Centre,Data center,,,planned,,,Lake Parime,-45.184984,169.309043,osm_dc
+184442,Proposed Data Centre,Data center,,,planned,,,Datagrid,-46.335106,168.387438,osm_dc
+184495,Microsoft Data Centre,Data center,,,,,,Microsoft,-36.814045,174.602212,osm_dc
+184496,DCI Data Centre,Data center,,,,,,DCI,-36.81343,174.59986,osm_dc
+184561,GCSB Data Centre,Data center,,,,,,Government Communications Security Bureau,-36.790155,174.62037,osm_dc
+185108,CDC Data Centre HV1A,Data center,,,,,CDC,CDC,-36.8035,174.636125,osm_dc
+176482,DCI Data Centre AKL-02,Data center,,,,,,,-36.749119,174.695362,osm_dc
+185475,Spark Data Centre,Data center,,,,,,,-36.749613,174.700391,osm_dc
+232655,Kaitaia solar farm,Solar PV,39.0,"MW, basis not stated",operating,2023.0,Lodestone Energy LTD (LEL) [100%],,-35.0821,173.2191,gem_gspt
+260272,Harapaki wind farm,Wind,176.0,"MW, basis not stated",operating,2024.0,Meridian Energy  [100%],Meridian Energy,-39.2023,176.6899,gem_wind
+260273,Kaiwaikawe wind farm,Wind,75.0,"MW, basis not stated",construction,2026.0,Mercury Energy [100%],Mercury Energy,-35.8603,173.7061,gem_wind
+260274,Kaiwera Downs wind farm,Wind,43.0,"MW, basis not stated",operating,2023.0,Mercury Energy [100%],Mercury Energy,-46.223,169.0879,gem_wind
+260277,Tararua wind farm,Wind,161.0,"MW, basis not stated",operating,1999.0,Mercury Energy [100%],Mercury Energy,-40.3471,175.7818,gem_wind
+260279,Te Rere Hau wind farm,Wind,46.0,"MW, basis not stated",operating,2009.0,NZ Windfarms Ltd [100%],NZ Windfarms,-40.3923,175.7317,gem_wind
+260281,Turitea wind farm,Wind,222.0,"MW, basis not stated",operating,2021.0,Mercury Energy [100%],Mercury Energy,-40.4386,175.6864,gem_wind
+260282,Waipipi wind farm,Wind,133.0,"MW, basis not stated",operating,2021.0,Mercury Energy [100%],Mercury Energy,-39.7901,174.5443,gem_wind
+268269,Kaitawa hydroelectric plant,Hydro,36.0,"MW, basis not stated",operating,1948.0,Genesis Energy Ltd,,-38.8032,177.1311,gem_hydro
+268272,Mangahao hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,1924.0,King Country Energy,,-40.5763,175.4501,gem_hydro
+268274,Maraetai II hydroelectric plant,Hydro,176.0,"MW, basis not stated",operating,1970.0,Mercury Energy,,-38.3517,175.7409,gem_hydro
+268277,Ohau A hydroelectric plant,Hydro,264.0,"MW, basis not stated",operating,1979.0,Meridian Energy [100%],,-44.2647,170.0328,gem_hydro
+268278,Ohau B hydroelectric plant,Hydro,212.0,"MW, basis not stated",operating,1984.0,Meridian Energy [100%],,-44.2994,170.1125,gem_hydro
+268280,Pātea hydroelectric plant,Hydro,32.0,"MW, basis not stated",operating,1984.0,Contact Energy Ltd,,-39.5464,174.5673,gem_hydro
+268282,Rangipo hydroelectric plant,Hydro,120.0,"MW, basis not stated",operating,1983.0,Genesis Energy Ltd [100%],,-39.2095,175.7784,gem_hydro
+268283,Roxburgh hydroelectric plant,Hydro,320.0,"MW, basis not stated",operating,1956.0,Contact Energy Ltd [100%],,-45.4761,169.3217,gem_hydro
+268284,Tekapo A hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,1951.0,Genesis Energy Ltd [100%],Genesis Energy,-44.014,170.4603,gem_hydro
+268285,Tekapo B hydroelectric plant,Hydro,160.0,"MW, basis not stated",operating,1977.0,Genesis Energy Ltd [100%],Genesis Energy,-44.1228,170.2119,gem_hydro
+268286,Tokaanu hydroelectric plant,Hydro,240.0,"MW, basis not stated",operating,1973.0,Genesis Energy Ltd [100%],,-38.9812,175.7685,gem_hydro
+268289,Waipori IIA hydroelectric plant,Hydro,58.0,"MW, basis not stated",operating,1967.0,Contact Energy Ltd,,-45.5582,169.9775,gem_hydro
+270339,Geothermal Developments Limited geothermal power plant,"Other (biomass, waste, geothermal, ...)",9.0,"MW, basis not stated",operating,2008.0,Eastland Generation,Eastland Generation,-38.061,176.7217,gem_geothermal
+270362,Kawerau 1 Binary geothermal power plant,"Other (biomass, waste, geothermal, ...)",14.2,"MW, basis not stated",operating,1989.0,Eastland Generation; Mercury NZ Ltd,,-38.0625,176.7269,gem_geothermal
+270429,Ngatamariki geothermal power plant,"Other (biomass, waste, geothermal, ...)",128.0,"MW, basis not stated",operating,2013.0,Mighty River Power [100%]; Mercury NZ Ltd,Mighty River Power,-38.5731,176.1953,gem_geothermal
+270430,Ngāwhā geothermal power station,"Other (biomass, waste, geothermal, ...)",57.0,"MW, basis not stated",operating,2021.0,Top Energy Ltd; Top Energy Ltd [100%],Top Energy,-35.4176,173.8522,gem_geothermal
+270471,Poihipi Road geothermal power station,"Other (biomass, waste, geothermal, ...)",50.0,"MW, basis not stated",operating,1997.0,Contact Energy Ltd [100%],Contact Energy,-38.6298,176.0413,gem_geothermal
+270528,Tauhara geothermal power plant,"Other (biomass, waste, geothermal, ...)",174.0,"MW, basis not stated",operating,2024.0,Contact Energy Ltd [100%],Contact Energy,-38.6667,176.1567,gem_geothermal
+270529,Te Ahi O Maui geothermal power plant,"Other (biomass, waste, geothermal, ...)",26.0,"MW, basis not stated",operating,2018.0,Kawerau A8D Ahu Whenua Trust; Eastland Generation,Eastland Generation,-38.0631,176.7023,gem_geothermal
+270530,Te Huka geothermal power plant,"Other (biomass, waste, geothermal, ...)",79.0,"MW, basis not stated",operating,2010.0,Contact Energy Ltd,Contact Energy,-38.6672,176.1166,gem_geothermal
+270531,Te Mihi 2 geothermal power plant,"Other (biomass, waste, geothermal, ...)",101.0,"MW, basis not stated",construction,2027.0,Contact Energy Ltd,Contact Energy,-38.619,176.0461,gem_geothermal
+270532,Te Mihi geothermal power plant,"Other (biomass, waste, geothermal, ...)",166.0,"MW, basis not stated",operating,2014.0,Contact Energy Ltd [100%],Contact Energy,-38.6164,176.038,gem_geothermal
+270538,TOPP1 geothermal power plant,"Other (biomass, waste, geothermal, ...)",24.0,"MW, basis not stated",operating,2013.0,Eastland Generation,Eastland Generation,-38.0608,176.7218,gem_geothermal
+270539,TOPP2 geothermal power plant,"Other (biomass, waste, geothermal, ...)",49.0,"MW, basis not stated",construction,2026.0,Eastland Generation; Obayashi Corp,Eastland Generation,-38.083,176.7278,gem_geothermal
+270563,Wairakei Binary geothermal power plant,"Other (biomass, waste, geothermal, ...)",15.0,"MW, basis not stated",operating,2005.0,Contact Energy Ltd,Contact Energy,-38.6264,176.1025,gem_geothermal
+271097,Clydevale power plant,"Other (biomass, waste, geothermal, ...)",15.5,"MW, basis not stated",operating,2022.0,Danone Nutricia NZ Ltd [100%],,-46.1199816,169.5680341,gem_bioenergy
+271481,Greenmount power station,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",operating,1992.0,,,-36.9427139,174.8987346,gem_bioenergy
+272381,Kate Valley power station,"Other (biomass, waste, geothermal, ...)",11.5,"MW, basis not stated",operating,,Waste Management NZ Ltd [50%]; City of Christchurch [10%]; Council of Ashburton [10%]; Council of Selwyn [10%]; Council of Waimakariri [10%]; Council of Hurunui [10%],,-43.0956195,172.8259511,gem_bioenergy
+272414,Kinleith power station,"Other (biomass, waste, geothermal, ...)",39.0,"MW, basis not stated",operating,1997.0,Oji Fibre Solutions (NZ) Ltd [100%],Oji Fibre Solutions (NZ),-38.277,175.8876,gem_bioenergy
+272851,Pan Pac power station,"Other (biomass, waste, geothermal, ...)",14.0,"MW, basis not stated",operating,,Pan Pac Forest Products Ltd [100%],,-39.3799051,176.888759,gem_bioenergy
+272981,Red Stag Timber power station,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",operating,,Red Stag Timber Ltd [100%],Red Stag Timber,-38.1827959,176.2676565,gem_bioenergy
+272982,Redvale power station,"Other (biomass, waste, geothermal, ...)",9.0,"MW, basis not stated",operating,,Waste Management NZ Ltd [100%],,-36.6581083,174.6261021,gem_bioenergy
+279017,Glenbrook power station,Gas,112.0,"MW, basis not stated",operating,1987.0,Alinta Energy Pty Ltd [100%],Trustpower,-37.201568,174.755057,gem_gogpt
+279019,Junction Road power station,Gas,100.0,"MW, basis not stated",operating,2020.0,Todd Generation Taranaki [100%],,-39.11684,174.103595,gem_gogpt
+279020,McKee power station,Gas,100.0,"MW, basis not stated",operating,2013.0,Todd Generation Taranaki [100%],,-39.097626,174.335981,gem_gogpt
+279021,Stratford power station,Gas,210.0,"MW, basis not stated",operating,2011.0,Contact Energy Ltd [100%],,-39.330476,174.319736,gem_gogpt
+279022,Whareroa power station,Gas,70.0,"MW, basis not stated",operating,1996.0,Fonterra/Todd JV [100%],,-39.609873,174.29859,gem_gogpt
+281557,Kapuni power station,Gas,25.3,"MW, basis not stated",operating,1998.0,Nova Energy Ltd [100%],Nova Energy,-39.484031,174.157959,gem_gogpt

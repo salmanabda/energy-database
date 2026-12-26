@@ -1,0 +1,4 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+127952,Söderby Solpark,Solar PV,4.6,"MW, basis not stated",,2026.0,,,60.071211,20.109347,osm
+248180,Båtskär wind farm,Wind,14.0,"MW, basis not stated",operating,2007.0,Leovind Ab [100%],,59.9589,19.9543,gem_wind
+248181,Långnabba wind farm,Wind,40.0,"MW, basis not stated",operating,2022.0,Vind AX AB [100%],,60.1368,19.5655,gem_wind

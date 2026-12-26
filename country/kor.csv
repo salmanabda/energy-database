@@ -1,0 +1,414 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+12279,Asan Hyundai,Solar PV,10.0,"MW, basis not stated",,,,,36.849,126.874,gppd
+12280,Boogeo-seom,Solar PV,6.0,"MW, basis not stated",,,,,37.85893,127.679991,"gppd, osm"
+12281,Dong Yang solar farm,Solar PV,24.0,MWdc,operating,2009.0,Conergy [100%],,35.021136,126.250427,"gem_gspt, gppd, osm"
+12282,Donghae PV,Solar PV,1.4,"MW, basis not stated",,,,,37.4853,129.147,gppd
+12283,Gimcheon,Solar PV,9.1,"MW, basis not stated",,,Gimcheon Enervix Co,,36.1581,128.0488,gppd
+12284,Gimcheon 2,Solar PV,9.3,"MW, basis not stated",,,,,36.1408,128.0403,gppd
+12285,Gimhae,Solar PV,1.5,"MW, basis not stated",,,,,35.2842,128.8226,gppd
+12286,Songji A solar project,Solar PV,10.0,MWdc,operating,2013.0,,,34.408992,126.510887,"gem_gspt, gppd, osm"
+12287,Hwaseong,Solar PV,1.0,"MW, basis not stated",,,,,37.051505,126.441626,"gppd, osm"
+12288,LG Solar Taean PV,Solar PV,12.0,"MW, basis not stated",,,,,36.5893,126.3672,gppd
+12289,Samryangjin,Solar PV,2.0,"MW, basis not stated",,,Korea Western Power Company,,35.1355,128.5734,gppd
+12290,Seoul PV,Solar PV,1.3,"MW, basis not stated",,,,,35.2799,128.8676,gppd
+12291,Taean,Solar PV,2.0,"MW, basis not stated",,,,,36.8043,126.2005,gppd
+12292,Yeonggwang II solar project,Solar PV,9.0,MWac,operating,2012.0,Korea Hydro and Nuclear Power Company,,35.420318,126.42273,"gem_gspt, gppd, osm"
+12293,Parking 7,Solar PV,13.0,"MW, basis not stated",,,,,34.743015,126.418232,"gppd, osm"
+12294,Yeongwol solar farm,Solar PV,39.0,MWac,operating,2013.0,,,37.174695,128.398262,"gem_gspt, gppd, osm"
+105123,Seogwipo-Si solar project XXXIII,Solar PV,1.4,MWac,operating,2019.0,,,33.256406,126.232513,"gem_gspt, osm"
+105239,Jeju solar project XIX,Solar PV,1.1,MWac,operating,2020.0,,,33.317155,126.235979,"gem_gspt, osm"
+105343,Jeju solar project XX,Solar PV,1.5,MWac,operating,2017.0,,,33.324926,126.277763,"gem_gspt, osm"
+105347,Jeju solar project LXIII,Solar PV,1.1,MWac,operating,2019.0,,,33.346159,126.250226,"gem_gspt, osm"
+105363,Jeju solar project XXIX,Solar PV,1.6,MWac,operating,2017.0,,,33.361266,126.288645,"gem_gspt, osm"
+105521,Jeju solar project XXIII,Solar PV,1.8,MWac,operating,2019.0,,,33.464115,126.584126,"gem_gspt, osm"
+105575,Jeju solar project XXXII,Solar PV,1.9,MWac,operating,2018.0,,,33.521458,126.660628,"gem_gspt, osm"
+105584,Seogwipo-Si solar project LI,Solar PV,1.0,MWac,operating,2019.0,,,33.304611,126.701731,"gem_gspt, osm"
+105697,Seogwipo-Si solar project XXV,Solar PV,1.9,MWac,operating,2017.0,,,33.416375,126.878668,"gem_gspt, osm"
+105699,Seogwipo-Si solar project XLVII,Solar PV,1.7,MWac,operating,2017.0,,,33.421998,126.870321,"gem_gspt, osm"
+105703,Seogwipo-Si solar project LXV,Solar PV,1.3,MWac,operating,2018.0,,,33.449149,126.83251,"gem_gspt, osm"
+105706,Seogwipo-Si solar project LX,Solar PV,1.2,MWac,operating,2019.0,,,33.443287,126.845056,"gem_gspt, osm"
+105710,Jeju solar project VIII,Solar PV,1.0,MWac,operating,2017.0,,,33.464027,126.846736,"gem_gspt, osm"
+105787,Jeju solar project LI,Solar PV,1.0,MWac,operating,2024.0,,,33.559145,126.818507,"gem_gspt, osm"
+105816,Haenam solar project,Solar PV,9.5,MWdc,operating,2017.0,,,34.397487,126.504496,"gem_gspt, osm"
+105878,Daechuck solar project,Solar PV,7.5,MWdc,operating,2014.0,,,34.746831,126.146829,"gem_gspt, osm"
+105913,Haenam-Gun solar project XVIII,Solar PV,1.4,MWac,operating,2024.0,,,34.552854,126.392654,"gem_gspt, osm"
+105916,Hwangsan F solar project,Solar PV,7.0,MWdc,operating,2021.0,,,34.555313,126.41517,"gem_gspt, osm"
+105917,Hwangsan C solar project,Solar PV,15.5,MWdc,operating,2018.0,,,34.55816,126.420753,"gem_gspt, osm"
+105920,Hwangsan B solar project,Solar PV,8.0,MWdc,operating,2018.0,,,34.544387,126.437129,"gem_gspt, osm"
+106018,Haenam-Gun solar project LX,Solar PV,1.9,MWac,operating,2021.0,,,34.609062,126.533778,"gem_gspt, osm"
+106033,Haenam-Gun solar project LV,Solar PV,1.0,MWac,operating,2023.0,,,34.656146,126.31578,"gem_gspt, osm"
+106042,Solaseado solar farm,Solar PV,80.4,"MW, basis not stated",operating,2020.0,Korea Southern Power Co Ltd; Hanyang Co Ltd,,34.70737,126.414375,"gem_gspt, osm"
+106057,Yeongam solar farm,Solar PV,94.0,"MW, basis not stated",operating,2020.0,,DaeMyoung Energy,34.7453,126.411008,"gem_gspt, osm"
+106309,Goheung-Gun solar project LXII,Solar PV,2.3,MWac,operating,2017.0,,,34.61411,127.193848,"gem_gspt, osm"
+106321,Boseong-Gun solar project XIII,Solar PV,1.0,MWac,operating,2017.0,,,34.815034,127.133289,"gem_gspt, osm"
+106324,Namjeong Floating Solar,Solar PV,25.0,"MW, basis not stated",,,,,34.765157,127.242437,osm
+106353,Muan Sunlight Power solar farm,Solar PV,20.0,MWdc,operating,2020.0,,,34.945872,126.325854,"gem_gspt, osm"
+106363,Sinan-Gun solar project XI,Solar PV,1.4,MWac,operating,2024.0,,,35.030103,126.252012,"gem_gspt, osm"
+106364,Muan solar project I,Solar PV,1.2,MWac,operating,2019.0,,,34.947139,126.405394,"gem_gspt, osm"
+106377,Yeongam-Gun solar project XXIII,Solar PV,1.4,MWac,operating,2024.0,,,34.844294,126.60085,"gem_gspt, osm"
+106412,Naju-Si solar project XXV,Solar PV,1.0,MWac,operating,2017.0,,,34.94036,126.583341,"gem_gspt, osm"
+106482,Muan-Gun solar project VIII,Solar PV,1.0,MWac,operating,2017.0,,,35.091696,126.295002,"gem_gspt, osm"
+106508,Hampyeong-Gun solar project XII,Solar PV,1.3,MWac,operating,2024.0,,,35.166888,126.63608,"gem_gspt, osm"
+106544,Hongnong A solar project,Solar PV,6.4,MWdc,operating,2020.0,,,35.414966,126.412754,"gem_gspt, osm"
+106559,Yeonggwang-Gun solar project XVII,Solar PV,1.7,MWac,operating,2024.0,,,35.286254,126.470064,"gem_gspt, osm"
+106560,Yeonggwang-Gun solar project V,Solar PV,1.5,MWac,operating,2017.0,,,35.28961,126.47974,"gem_gspt, osm"
+106564,Yeonggwang solar project V,Solar PV,1.4,MWac,operating,2017.0,,,35.304115,126.472711,"gem_gspt, osm"
+106568,Yeonggwang-Gun solar project X,Solar PV,1.5,MWac,operating,2023.0,,,35.332802,126.476601,"gem_gspt, osm"
+106598,Gochang-Gun solar project XLVII,Solar PV,2.0,MWac,operating,2017.0,,,35.421311,126.495768,"gem_gspt, osm"
+106615,Gochang-Gun solar project XXV,Solar PV,1.0,MWac,operating,2017.0,,,35.365653,126.56629,"gem_gspt, osm"
+106639,Gochang-Gun solar project XXVIII,Solar PV,1.3,MWac,operating,2021.0,,,35.412361,126.621718,"gem_gspt, osm"
+106661,Yeongam-Gun solar project VI,Solar PV,4.7,MWac,operating,2017.0,,,34.836456,126.681219,"gem_gspt, osm"
+106814,Buan-Gun solar project XVIII,Solar PV,4.1,MWac,operating,2021.0,,,35.583319,126.691292,"gem_gspt, osm"
+106863,Gokseong-Gun solar project XI,Solar PV,1.5,MWac,operating,2024.0,,,35.297984,127.176084,"gem_gspt, osm"
+106904,Namwon-Si solar project LXVI,Solar PV,1.6,MWac,operating,2019.0,,,35.420534,127.307022,"gem_gspt, osm"
+106931,Namwon-Si solar project XXXII,Solar PV,1.2,MWac,operating,2023.0,,,35.507992,127.366637,"gem_gspt, osm"
+106943,Gunsan Floating Solar PV Plant,Solar PV,18.7,MWdc,,,,,35.954739,126.526195,osm
+106944,Saemangeum Hope solar farm,Solar PV,99.0,MWdc,operating,2020.0,Hyundai Engineering & Construction Co Ltd; Korea South-East Power Co Ltd,새만금개발공사,35.935178,126.599997,"gem_gspt, osm"
+106945,Saemangeum Sebit solar farm,Solar PV,99.0,MWdc,operating,2022.0,,새만금개발공사,35.940932,126.605152,"gem_gspt, osm"
+106973,Buan-Gun solar project XV,Solar PV,1.8,MWac,operating,2017.0,,,35.712479,126.675116,"gem_gspt, osm"
+107187,Gimje-Si Wanju-Gun solar project IV,Solar PV,1.0,MWac,operating,2017.0,,,35.844053,126.854679,"gem_gspt, osm"
+107236,Jeongeup-Si solar project XXVIII,Solar PV,2.5,MWac,operating,2024.0,,,35.715484,126.900484,"gem_gspt, osm"
+107246,Jeongeup-Si solar project VII,Solar PV,2.9,MWac,operating,2017.0,,,35.707188,126.942531,"gem_gspt, osm"
+107394,Gimje-Si solar project XXVII,Solar PV,1.1,MWac,operating,2017.0,,,35.774063,126.958963,"gem_gspt, osm"
+107616,Wanju-Gun solar project IV,Solar PV,2.8,MWac,operating,2017.0,,,35.849721,127.037035,"gem_gspt, osm"
+107851,Iksan-Si solar project XLV,Solar PV,2.4,MWac,operating,2025.0,,,36.045401,126.908844,"gem_gspt, osm"
+107878,Iksan-Si solar project XXXIX,Solar PV,1.5,MWac,operating,2022.0,,,36.046447,126.949951,"gem_gspt, osm"
+108152,,Solar PV,1.402,"MW, basis not stated",,,,대전광역시,36.34661,127.359483,osm
+108153,판암차량기지 태양광,Solar PV,1.839,"MW, basis not stated",,,,대전교통공사,36.318956,127.471106,osm
+108169,도시환경ENG 태양광,Solar PV,1.198,"MW, basis not stated",,2013.0,,도시환경ENG,36.424059,127.406186,osm
+111745,Gyeongsan-Si solar project III,Solar PV,1.1,MWac,operating,2024.0,,,35.81829,128.764341,"gem_gspt, osm"
+113146,,Solar PV,49.0,"MW, basis not stated",,2024.0,,,36.983262,126.47287,osm
+113158,Dangjin 1 Ash Treatment Facility solar farm,Solar PV,25.0,MWac,operating,2020.0,,,37.047537,126.48695,"gem_gspt, osm"
+113200,,Solar PV,2.67,"MW, basis not stated",,,,,37.168098,126.926298,osm
+113271,신내차량기지  태양광,Solar PV,1.705,"MW, basis not stated",,2022.0,,케이서울햇빛발전소,37.613189,127.104725,osm
+113509,Yanggu-Gun solar project XII,Solar PV,1.0,MWac,operating,2024.0,,,38.251639,128.126463,"gem_gspt, osm"
+113525,Goseong-Gun solar project XXXIX,Solar PV,1.5,MWac,operating,2018.0,,,38.220247,128.528027,"gem_gspt, osm"
+127691,Boryeong Dam floating PV system,Solar PV,2.004,MWdc,,2016.0,,,36.242781,126.663215,osm
+127696,대전하수처리장 태양광,Solar PV,2.008,"MW, basis not stated",,2014.0,,코스콘태양광,36.384318,127.40804,osm
+127697,코레일 대전 태양광,Solar PV,2.356,"MW, basis not stated",,2012.0,,한전산업개발,36.427071,127.431047,osm
+127719,Hai Reservoir Floating Solar PV Plant (하이저수지 수상태양광),Solar PV,2.5,MWdc,,2017.0,,,34.947502,128.137696,osm
+127721,,Solar PV,3.0,MWdc,,,,,36.493392,128.126854,osm
+127792,서남물재생센터 태양광,Solar PV,2.995,"MW, basis not stated",,2013.0,,코스콘태양광,37.575194,126.829562,osm
+127793,서울 태양광,Solar PV,1.301,"MW, basis not stated",,,,한국중부발전,37.578269,126.830175,osm
+127794,코원ES햇빛 송파 태양광,Solar PV,1.315,"MW, basis not stated",,2019.0,,부산정관에너지,37.473836,127.122873,osm
+127797,서울나눔 1호 태양광,Solar PV,2.5,"MW, basis not stated",,2013.0,,불가리아나눔발전소,37.562814,127.140399,osm
+127798,암사 태양광,Solar PV,2.499,"MW, basis not stated",,2013.0,,OCI,37.561575,127.143159,osm
+142520,Andong hydroelectric plant,Hydro,90.0,"MW, basis not stated",operating,1976.0,Korea Water Resources CORP (KOWACO) [100%],,36.5672,128.7486,"gem_hydro, gppd"
+142521,Ansan power station,Gas,834.0,"MW, basis not stated",operating,2014.0,S-Power Co Ltd [100%],,37.2952,126.7788,"gem_gogpt, gppd"
+142522,Anyang CHP power station,Gas,960.0,"MW, basis not stated",operating,2018.0,GS Power Co Ltd [100%],,37.405538,126.928479,"gem_gogpt, gppd"
+142523,Asan Baebang power station,Gas,114.0,"MW, basis not stated",operating,2007.0,Korea Land & Housing Corp [100%],,36.791522,127.001673,"gem_gogpt, gppd"
+142524,Baekje,Hydro,2.6,"MW, basis not stated",,,Korea Water Resources Corporation,,36.3174,126.9401,gppd
+142525,Boryeong power station,Gas,1350.0,"MW, basis not stated",operating,2002.0,Korea Midland Power Co Ltd [100%],,36.400853,126.490831,"gem_gogpt, gppd"
+142526,Boryeong power station,Coal,3050.0,"MW, basis not stated",operating,1993.0,Korea Midland Power Co Ltd [100%],,36.400853,126.490831,"gem_coal, gppd"
+142527,Boryeong Hydro Unit,Hydro,7.5,"MW, basis not stated",,,Korea Midland Power (KOMPIO),,36.3995,126.487,gppd
+142528,Bucheon power station,Gas,450.0,"MW, basis not stated",operating,1993.0,GS Power Co Ltd [100%],,37.5225,126.764,"gem_gogpt, gppd"
+142531,Bukeju,Coal,150.0,"MW, basis not stated",,2000.0,Korea Midland Power (KOMIPO),,33.537,126.5974,gppd
+142532,Bukpyung power station,Coal,1190.0,"MW, basis not stated",operating,2017.0,ST International Corp [50%]; Korea East-West Power Co Ltd [50%],,37.480546,129.143343,"gem_coal, gppd"
+142533,Bundang power station,Gas,922.0,"MW, basis not stated",operating,1993.0,Korea South-East Power Co Ltd [100%],,37.3642,127.1482,"gem_gogpt, gppd"
+142534,Busan power station,Gas,1800.0,"MW, basis not stated",operating,2001.0,Korea Southern Power Co Ltd [100%],,35.0851,129.0003,"gem_gogpt, gppd"
+142535,Chan Cheon hydroelectric plant,Hydro,62.0,"MW, basis not stated",operating,1965.0,Korea Hydro & Nuclear Power Co Ltd [100%],,37.9672,127.6699,"gem_hydro, gppd"
+142536,ChangnyeongHaman,Hydro,5.0,"MW, basis not stated",,,Korea Water Resources Corporation,,35.3774,128.551,gppd
+142537,Cheongpyeong hydroelectric plant,Hydro,540.0,"MW, basis not stated",operating,1943.0,Korea Hydro & Nuclear Power (KHNP) Co Ltd [100%],,37.726,127.4213,"gem_hydro, gppd"
+142538,Cheongsong hydroelectric plant,Hydro,600.0,"MW, basis not stated",operating,2006.0,Korea Hydro & Nuclear Power (KHNP) Co Ltd [100%],,36.4055,129.0163,"gem_hydro, gppd"
+142539,Chilgok,Hydro,3.0,"MW, basis not stated",,,Korea Water Resources Corporation,,36.0154,128.4004,gppd
+142540,Chungju hydroelectric plant,Hydro,412.0,"MW, basis not stated",operating,1985.0,Korea Water Resources CORP (KOWACO) [100%],,37.0063,127.9931,"gem_hydro, gppd"
+142541,Daecheong hydroelectric plant,Hydro,90.0,"MW, basis not stated",operating,1980.0,Korea Water Resources CORP (KOWACO) [100%],,36.478,127.4801,"gem_hydro, gppd"
+142542,Daegu CHP power station,Gas,415.0,"MW, basis not stated",operating,2014.0,Daegu Green Power Co Ltd [100%],,35.8821369,128.7052282,"gem_gogpt, gppd"
+142543,Daesan Refinery power station,Gas,277.0,"MW, basis not stated",construction,2027.0,Hyundai Oilbank Co Ltd [100%],,37.004491,126.414958,"gem_gogpt, gppd"
+142544,Dalseong,Hydro,2.86,"MW, basis not stated",,,Korea Water Resources Corporation,,35.7324,128.415,gppd
+142545,Dangjin power station,Coal,6040.0,"MW, basis not stated",operating,1999.0,Korea East-West Power Co Ltd [100%],,37.0551,126.5113,"gem_coal, gppd"
+142546,Dongducheon power station,Gas,1716.0,"MW, basis not stated",operating,2015.0,Dongducheon Dream Power Co Ltd [100%],,37.903,127.09,"gem_gogpt, gppd"
+142547,Donghae power station,Coal,400.0,"MW, basis not stated",operating,1998.0,Korea East-West Power Co Ltd [100%],,37.486296,129.147287,"gem_coal, gppd"
+142548,FINEX,Gas,146.0,"MW, basis not stated",,2007.0,POSCO,,36.0352,129.4011,gppd
+142549,Gangcheon,Hydro,5.0,"MW, basis not stated",,,Korea Water Resources Corporation,,37.2768,127.6815,gppd
+142550,Gangjeong Goryeong,Hydro,3.0,"MW, basis not stated",,,Korea Water Resources Corporation,,35.8417,128.4615,gppd
+142551,Gangwon wind farm,Wind,98.0,"MW, basis not stated",operating,2005.0,Unison Co Ltd; Marubeni Corp; Eurus Energy; Gangwon Wind Power Co Ltd,Unison Energy,37.7314,128.7443,"gem_wind, gppd"
+142552,Goesan,Hydro,2.8,"MW, basis not stated",,1957.0,Korea Hydro and Nuclear,,36.8108,127.7947,gppd
+142553,Gongju,Hydro,3.0,"MW, basis not stated",,,Korea Water Resources Corporation,,36.4634,127.0969,gppd
+142554,Gumi,Hydro,3.0,"MW, basis not stated",,,Korea Water Resources Corporation,,36.2387,128.3483,gppd
+142555,Gunsan CC power station,Gas,718.0,"MW, basis not stated",operating,2010.0,Korea Western Power Co Ltd [100%],,35.9836,126.7307,"gem_gogpt, gppd"
+142556,Gwangju,"Other (biomass, waste, geothermal, ...)",2.0,"MW, basis not stated",,,,,35.0886,126.8863,gppd
+142558,Gwangyang steelworks power station,Gas,284.0,"MW, basis not stated",operating,1999.0,POSCO Holdings Inc [100%],,34.9318,127.726052,"gem_gogpt, gppd"
+142559,Hadong power station,Coal,4000.0,"MW, basis not stated",operating,1997.0,Korea Southern Power Co Ltd [100%],,34.952354,127.819851,"gem_coal, gppd"
+142560,Hanbit nuclear power plant,Nuclear,6235.0,"MW, basis not stated",operating,1986.0,Korea Hydro & Nuclear Power Co [100%],Korea Hydro & Nuclear Power,35.4105,126.4175,"gem_nuclear, gppd"
+142561,Hangyeong wind farm,Wind,15.0,"MW, basis not stated",operating,2007.0,Korea Southern Power Co Ltd [100%],Korea Southern Power,33.3478,126.2213,"gem_wind, gppd"
+142562,Hanul nuclear power plant,Nuclear,6226.0,"MW, basis not stated",operating,1988.0,Korea Hydro & Nuclear Power Co [100%],Korea Hydro & Nuclear Power,37.0931,129.38301,"gem_nuclear, gppd"
+142563,Hapcheon Changnyeong,Hydro,5.0,"MW, basis not stated",,,Korea Water Resources Corporation,,35.5901,128.3543,gppd
+142564,Hapcheon hydroelectric plant,Hydro,100.0,"MW, basis not stated",operating,1989.0,Korea Water Resources CORP (KOWACO) [100%],,35.5401,128.0842,"gem_hydro, gppd"
+142565,Honam,Coal,500.0,"MW, basis not stated",retired,1973.0,Korea East West Power,,34.8545,127.7351,gppd
+142566,Hwacheon hydroelectric plant,Hydro,108.0,"MW, basis not stated",operating,1944.0,Korea Hydro & Nuclear Power (KHNP) Co Ltd [100%],,38.1174,127.7801,"gem_hydro, gppd"
+142567,Hwasung power station,Gas,512.3,"MW, basis not stated",operating,2008.0,Korea District Heating Corp [100%],,37.2155,127.0778,"gem_gogpt, gppd"
+142568,Ilsan power station,Gas,930.0,"MW, basis not stated",operating,1993.0,Korea East-West Power Co Ltd [100%],,37.647871,126.797366,"gem_gogpt, gppd"
+142569,Imha hydroelectric plant,Hydro,50.0,"MW, basis not stated",operating,1992.0,Korea Water Resources CORP (KOWACO),,36.5384,128.8813,"gem_hydro, gppd"
+142570,POSCO Incheon power station,Gas,3412.0,"MW, basis not stated",operating,1999.0,POSCO Holdings Inc [100%],Korea Midland Power (KOMIPO),37.508947,126.616745,"gem_gogpt, gppd"
+142571,Ipo,Hydro,3.0,"MW, basis not stated",,,Korea Water Resources Corporation,,37.4041,127.5367,gppd
+142572,Jeju,Oil,255.0,"MW, basis not stated",,,Korea Midland Power (KOMIPO),,33.5352,126.5961,gppd
+142573,Tamra Offshore wind farm,Wind,30.0,"MW, basis not stated",operating,2017.0,"Doosan Enerbility Co., Ltd. (formerly Doosan Heavy Industries)",Korea South-East Power,33.3742,126.165,"gem_wind, gppd"
+142574,Jeju Special Self-Governing Province Wind Power Project,Wind,15.0,"MW, basis not stated",operating,2010.0,Jeju Special Self-Governing Province [100%],Jeju Special Self-Governing Province,33.4853,126.5019,"gem_wind, gppd"
+142575,Jinju Landfill Gas,"Other (biomass, waste, geothermal, ...)",15.0,"MW, basis not stated",,,"Jinju City ; Nurieconet Co., Ltd.",,35.1195,128.017,gppd
+142576,Juksan,Hydro,1.0,"MW, basis not stated",,,Korea Water Resources Corporation,,34.9734,126.6313,gppd
+142577,Daegu Woodchip Renewable Energy power station,"Other (biomass, waste, geothermal, ...)",3.0,"MW, basis not stated",operating,2011.0,Korea District Heating Corp [100%],,35.827,128.5293,"gem_bioenergy, gppd"
+142578,KOMIPO Incheon power station,Gas,1463.0,"MW, basis not stated",operating,2005.0,Korea Midland Power Co Ltd [100%],,37.5109,126.609,"gem_gogpt, gppd"
+142579,Kori nuclear power plant,Nuclear,2773.0,"MW, basis not stated",operating,1983.0,Korea Hydro & Nuclear Power Co [100%],Korea Hydro & Nuclear Power,35.3199,129.2948,"gem_nuclear, gppd"
+142580,Gwangyang power station,Gas,1126.0,"MW, basis not stated",operating,2006.0,SK Innovation Co Ltd [100%],,34.8895,127.7747,"gem_gogpt, gppd"
+142581,Mokpo,"Other (biomass, waste, geothermal, ...)",2.12,"MW, basis not stated",,,,,34.8328,126.4096,gppd
+142582,Muju hydroelectric plant,Hydro,600.0,"MW, basis not stated",operating,1995.0,Korea Hydro & Nuclear Power (KHNP) Co Ltd [100%],,35.9685,127.7074,"gem_hydro, gppd"
+142583,Nakdan,Hydro,3.0,"MW, basis not stated",,,Korea Water Resources Corporation,,36.3591,128.3068,gppd
+142584,Oseong power station,Gas,833.0,"MW, basis not stated",operating,2013.0,Pyeongtaek Energy Service Co [100%],,37.0254,127.0027,"gem_gogpt, gppd"
+142585,Paju,Gas,515.0,"MW, basis not stated",,2016.0,Korea District Heating,,37.8285,126.787,gppd
+142586,Paldang hydroelectric plant,Hydro,120.0,"MW, basis not stated",operating,1973.0,Korea Hydro & Nuclear Power (KHNP) Co Ltd [100%],,37.527,127.2795,"gem_hydro, gppd"
+142587,Pocheon power station,Gas,1560.0,"MW, basis not stated",operating,2014.0,Pocheon Power Co Ltd [100%],,37.9465,127.1689,"gem_gogpt, gppd"
+142588,Pohang steel works power station,Gas,290.0,"MW, basis not stated",operating,2007.0,POSCO Holdings Inc [100%],,36.0324925,129.4172788,"gem_gogpt, gppd"
+142589,Pyeongtaek,Oil,1400.0,"MW, basis not stated",,,Korea Western Power,,37.0041,126.7946,gppd
+142590,Shin Pyeongtaek power station,Gas,950.0,"MW, basis not stated",operating,2019.0,Shin Pyeongtaek Power Co Ltd [100%],,37.003843,126.794635,"gem_gogpt, gppd"
+142591,Saemangeum CHP power station,Coal,304.0,"MW, basis not stated",operating,2016.0,OCI SE Co Ltd [100%],,35.93788,126.56613,"gem_coal, gppd"
+142592,Samcheok Green power station,Coal,2044.0,"MW, basis not stated",operating,2016.0,Korea Southern Power Co Ltd [100%],,37.186,129.341822,"gem_coal, gppd"
+142593,Samchonpo power station,Coal,2120.0,"MW, basis not stated",operating,1993.0,Korea South-East Power Co Ltd [100%],,34.910715,128.108397,"gem_coal, gppd"
+142594,Samdal wind farm,Wind,33.0,"MW, basis not stated",operating,2009.0,Hanshin Energy [100%],Hanshin Energy,33.3951,126.8212,"gem_wind, gppd"
+142595,Samnangjin hydroelectric plant,Hydro,600.0,"MW, basis not stated",operating,1985.0,Korea Hydro & Nuclear Power (KHNP) Co Ltd [100%],,35.4136,128.8795,"gem_hydro, gppd"
+142596,Sancheong hydroelectric plant,Hydro,700.0,"MW, basis not stated",operating,2001.0,Korea Hydro & Nuclear Power (KHNP) Co Ltd [100%],,35.2766,127.7766,"gem_hydro, gppd"
+142597,Sangju,Hydro,3.0,"MW, basis not stated",,,Korea Water Resources Corporation,,36.1408,128.3525,gppd
+142598,Seagull power station,Coal,361.0,"MW, basis not stated",operating,2007.0,SGC Energy Co Ltd [100%],,35.977864,126.638267,"gem_coal, gppd"
+142599,Sejong,Hydro,2.3,"MW, basis not stated",,,Korea Water Resources Corporation,,36.4727,127.26,gppd
+142600,Sejong (KOMIPO) power station,Gas,530.0,"MW, basis not stated",operating,2013.0,Korea Midland Power Co Ltd [100%],,36.468637,127.247137,"gem_gogpt, gppd"
+142601,Shin Seocheon power station,Coal,1018.0,"MW, basis not stated",operating,2021.0,Korea Midland Power Co Ltd [100%],,36.144144,126.495938,"gem_coal, gppd"
+142602,Seoincheon KOWEPO power station,Gas,1800.0,"MW, basis not stated",operating,1992.0,Korea Western Power Co Ltd [100%],,37.5363,126.6027,"gem_gogpt, gppd"
+142603,Seungchon,Hydro,1.0,"MW, basis not stated",,,Korea Water Resources Corporation,,35.0673,126.7634,gppd
+142604,Shin Boryeong power station,Coal,2000.0,"MW, basis not stated",operating,2017.0,Korea Midland Power Co Ltd [100%],,36.384613,126.486169,"gem_coal, gppd"
+142605,Shin-Kori nuclear power plant,Nuclear,2095.0,"MW, basis not stated",operating,2011.0,Korea Hydro & Nuclear Power Co [100%],Korea Hydro & Nuclear Power,35.3271,129.3017,"gem_nuclear, gppd"
+142606,Shin-Wolsong nuclear power plant,Nuclear,2096.0,"MW, basis not stated",operating,2012.0,Korea Hydro & Nuclear Power Co [100%],Korea Hydro & Nuclear Power,35.7221,129.4786,"gem_nuclear, gppd"
+142607,Shinan,Wind,3.0,"MW, basis not stated",,,,,38.0208,128.4965,gppd
+142608,Shinincheon power station,Gas,1800.0,"MW, basis not stated",operating,1997.0,Korea Southern Power Co Ltd [100%],,37.5365331,126.6087102,"gem_gogpt, gppd"
+142609,Sihwa Lake Tidal Power Plant,"Other (biomass, waste, geothermal, ...)",254.0,"MW, basis not stated",,,Korea Water Resources Corporation,,37.3142,126.6136,gppd
+142610,Chilbo hydroelectric plant,Hydro,35.0,"MW, basis not stated",operating,1945.0,Korea Hydro & Nuclear Power (KHNP) Co Ltd,,34.9191,126.857,"gem_hydro, gppd"
+142611,Song-do,Gas,211.0,"MW, basis not stated",,2010.0,Incheon total Energy Co.  LTD,,37.3496,126.6047,gppd
+142612,Soyanggang hydroelectric plant,Hydro,200.0,"MW, basis not stated",operating,1973.0,Korea Water Resources CORP (KOWACO) [100%],,37.9442,127.8161,"gem_hydro, gppd"
+142613,Sudokwon Landfill power station,"Other (biomass, waste, geothermal, ...)",50.0,"MW, basis not stated",operating,2007.0,Sudokwon Landfill Site Management Corp [100%],ECOBio Holdings,37.5765,126.6616,"gem_bioenergy, gppd"
+142614,Seongsan wind farm,Wind,12.0,"MW, basis not stated",operating,2009.0,Korea Southern Power Co Ltd [100%],Korea Southern Power,33.4408,126.8314,"gem_wind, gppd"
+142615,Suwan CHP plant,Gas,118.0,"MW, basis not stated",operating,2008.0,Suwan Energy Co Ltd [100%],,35.19612,126.830098,"gem_gogpt, gppd"
+142616,Taean power station,Coal,5946.0,"MW, basis not stated",operating,1996.0,Korea Western Power Co Ltd [100%],,36.9055681,126.2346268,"gem_coal, gppd"
+142617,Taebaek wind farm,Wind,18.0,"MW, basis not stated",operating,2012.0,Korea Southern Power Co Ltd; Ecoeye Co Ltd,Korea Southern Power,37.3452,129.0052,"gem_wind, gppd"
+142618,Taegisan wind farm,Wind,40.0,"MW, basis not stated",operating,2008.0,Eurus Energy [100%],Eurus Energy,37.6044,128.2809,"gem_wind, gppd"
+142619,Uiam hydroelectric plant,Hydro,48.0,"MW, basis not stated",operating,1967.0,Korea Hydro & Nuclear Power Co Ltd,,37.836,127.6779,"gem_hydro, gppd"
+142620,Ulsan,Oil,3000.0,"MW, basis not stated",,,Korea East West Power,,35.4754,129.3812,gppd
+142621,Wolsong nuclear power plant,Nuclear,1812.0,"MW, basis not stated",operating,1997.0,Korea Hydro & Nuclear Power Co [100%],Korea Hydro & Nuclear Power,35.7111,129.4743,"gem_nuclear, gppd"
+142622,Yangyang hydroelectric plant,Hydro,1000.0,"MW, basis not stated",operating,2006.0,Korea Hydro & Nuclear Power (KHNP) Co Ltd [100%],,38.0205,128.5371,"gem_hydro, gppd"
+142623,Yecheon hydroelectric plant,Hydro,800.0,"MW, basis not stated",operating,2011.0,Korea Hydro & Nuclear Power (KHNP) Co Ltd [100%],,36.7526,128.4272,"gem_hydro, gppd"
+142624,Yeoju,Hydro,5.0,"MW, basis not stated",,,Korea Water Resources Corporation,,37.3263,127.6052,gppd
+142625,Yeong Yang (Macquarie Group) wind farm,Wind,62.0,"MW, basis not stated",operating,2008.0,Macquarie Group Ltd [100%],Acciona,36.5661,129.2407,"gem_wind, gppd"
+142627,Yeongheung power station,Coal,5080.0,"MW, basis not stated",operating,2004.0,Korea South-East Power Co Ltd [100%],,37.236543,126.437797,"gem_coal, gppd"
+142628,Yeongheung,Wind,22.0,"MW, basis not stated",,,,,33.4397,126.8349,gppd
+142629,Yeongnam,Coal,400.0,"MW, basis not stated",,,Korea Southern Power,,35.5141,129.3835,gppd
+142630,Yeongwol power station,Gas,848.0,"MW, basis not stated",operating,2010.0,Korea Southern Power Co Ltd [100%],,37.162939,128.492275,"gem_gogpt, gppd"
+142631,Yeosu power station,Coal,679.0,"MW, basis not stated",operating,2011.0,Korea South-East Power Co Ltd [100%],,34.839326,127.690787,"gem_coal, gppd"
+142632,Yoesu Lotte,Gas,86.2,"MW, basis not stated",,2003.0,Lotte Group,,34.8414,127.6929,gppd
+142633,Yeongdeok wind farm,Wind,40.0,"MW, basis not stated",operating,2005.0,ST International Co Ltd [50%]; Shinhan Alternative Investment Management Inc [50%],Unison Energy,36.4232,129.4192,"gem_wind, gppd"
+142634,Yulchon power station,Gas,1523.0,"MW, basis not stated",operating,2005.0,China General Nuclear Power New Energy Holdings Co Ltd [100%],,34.913,127.593,"gem_gogpt, gppd"
+173699,,Solar PV,2.7,"MW, basis not stated",,,,,36.332172,128.423678,osm
+181543,하남IDC,Data center,,,,,,이지스자산운용,37.551324,127.194957,osm_dc
+178792,Dream Mark One Data Center,Data center,,,,2004.0,,,37.485912,126.891565,osm_dc
+179795,KT 용산 IDC,Data center,,,,,,KT,37.535337,126.958951,osm_dc
+183238,,Data center,,,,,,NHN,37.889264,127.773597,osm_dc
+183239,네이버데이터센터 각,Data center,,,,,,NHN,37.8893,127.773838,osm_dc
+183243,,Data center,,,,,,,34.77776,128.640974,osm_dc
+183760,,Data center,,,,,,,35.249855,128.863516,osm_dc
+184714,Gak Sejong,Data center,,,,,,네이버,36.508122,127.340633,osm_dc
+184774,하남데이터센터,Data center,,,,2023.0,,이지스자산운용,37.551267,127.195225,osm_dc
+184775,전상동,Data center,,,,,,,37.550277,127.195384,osm_dc
+185140,KR1 강남데이터센터,Data center,,,,,,엠피리온 디지털,37.458107,127.037832,osm_dc
+178793,SK Broadband IDC,Data center,,,,2021.0,,SK브로드밴드,37.475794,126.887834,osm_dc
+185419,국가정보자원관리원 대구센터,Data center,,,,,,,35.968579,128.706436,osm_dc
+185926,검단구 임시청사 정보통신센터,Data center,,,,,,,37.592347,126.680143,osm_dc
+186049,포스코DX 충주클라우드데이터센터,Data center,,,,,,,37.002868,127.817121,osm_dc
+238236,Andong-Si solar project XXIV,Solar PV,1.5,MWac,operating,2018.0,,,36.598,128.7822,gem_gspt
+238237,Anjwa Smart Farm & Solar City 2,Solar PV,204.0,"MW, basis not stated",operating,2022.0,,KCH Energy,34.7318,126.1277,gem_gspt
+238238,Anjwa-Do solar farm,Solar PV,96.0,MWdc,operating,2020.0,,KCH Energy,34.737,126.1238,gem_gspt
+238239,Bigeum Residents' Solar Power Plant,Solar PV,200.0,"MW, basis not stated",operating,2024.0,Korea Hydro & Nuclear Power Co Ltd; LS Electric Co Ltd; Haedong Construction Co Ltd; Community Owners - Sinan Residents,,34.7679,125.9909,gem_gspt
+238240,Bohae solar project,Solar PV,5.1,MWdc,operating,2022.0,,,35.3126,126.7998,gem_gspt
+238244,Busan Gijang-Gun solar project,Solar PV,1.1,MWac,operating,2017.0,,,35.2489,129.2342,gem_gspt
+238245,Buyeo-Gun solar project XXXVIII,Solar PV,1.3,MWac,operating,2017.0,,,36.2318,126.7765,gem_gspt
+238246,Cheongju-Si solar project II,Solar PV,3.1,MWac,operating,2017.0,,,36.5035,127.4166,gem_gspt
+238247,Cheongju-Si solar project VI,Solar PV,1.0,MWac,operating,2018.0,,,36.532,127.4481,gem_gspt
+238248,Chuncheon-Si solar project III,Solar PV,1.4,MWac,operating,2024.0,,,37.8347,127.5555,gem_gspt
+238250,Daeho Lake Floating solar farm,Solar PV,98.0,"MW, basis not stated",operating,,Korea Rural Community Corp [100%],,36.9823,126.4731,gem_gspt
+238253,GS Dangjin solar farm,Solar PV,170.0,"MW, basis not stated",construction,2026.0,,,37.0094,126.4819,gem_gspt
+238254,Gangneung-Si solar project XXI,Solar PV,2.8,MWac,operating,2019.0,,,37.614,129.0172,gem_gspt
+238255,Geochang-Gun solar project XXIV,Solar PV,1.0,MWac,operating,2023.0,,,35.6984,127.9688,gem_gspt
+238256,Gimcheon-Si solar project XXXIV,Solar PV,3.1,MWac,operating,2019.0,,,36.0593,128.1612,gem_gspt
+238260,Gochang-Gun solar project XVI,Solar PV,1.0,MWac,operating,2018.0,,,35.3587,126.5574,gem_gspt
+238263,Goesan-Gun solar project XV,Solar PV,2.6,MWac,operating,2020.0,,,36.8944,127.7922,gem_gspt
+238266,Gongju-Si solar project XXI,Solar PV,1.2,MWac,operating,2019.0,,,36.3512,127.0019,gem_gspt
+238268,Gwangju solar project VI,Solar PV,1.7,MWac,operating,2024.0,,,35.1564,126.7889,gem_gspt
+238269,Gwangju solar project VIII,Solar PV,8.4,MWac,operating,2017.0,,,35.2038,126.7853,gem_gspt
+238270,Gwangju solar project X,Solar PV,5.7,MWac,operating,2017.0,,,35.2037,126.8002,gem_gspt
+238271,Gwangju solar project XIII,Solar PV,3.8,MWac,operating,2024.0,,,35.1931,126.7982,gem_gspt
+238272,Gwangju solar project XIV,Solar PV,1.8,MWac,operating,2017.0,,,35.1917,126.8062,gem_gspt
+238273,Gwangju solar project XVI,Solar PV,1.4,MWac,operating,2017.0,,,35.2358,126.8639,gem_gspt
+238275,Haechang Bay Floating Solar Power Plant,Solar PV,99.0,"MW, basis not stated",operating,2023.0,,,34.5836,127.3713,gem_gspt
+238281,Hapch'On Reservoir solar farm,Solar PV,41.0,MWdc,operating,2021.0,Scotra Co Ltd [100%],,35.578,128.039,gem_gspt
+238282,Hongcheon-Gun solar project III,Solar PV,2.3,MWac,operating,2024.0,,,37.641,127.7741,gem_gspt
+238284,Hongseong-Gun solar project XXIII,Solar PV,1.6,MWac,operating,2017.0,,,36.5395,126.6439,gem_gspt
+238290,Imha Dam solar farm,Solar PV,47.0,"MW, basis not stated",operating,2025.0,Korea Hydro & Nuclear Power Co,,36.537,128.8759,gem_gspt
+238291,Imsil-Gun solar project XVI,Solar PV,1.1,MWac,operating,2017.0,,,35.6032,127.3747,gem_gspt
+238292,Imsil-Gun solar project XXIX,Solar PV,3.7,MWac,operating,2017.0,,,35.5928,127.374,gem_gspt
+238293,Jangseong-Gun solar project XX,Solar PV,1.2,MWac,operating,2017.0,,,35.301,126.7683,gem_gspt
+238302,Jeongeup-Si solar project LXX,Solar PV,4.4,MWac,operating,2018.0,,,35.5695,126.8057,gem_gspt
+238305,Jeonju-Si solar project I,Solar PV,4.2,MWac,operating,2017.0,,,35.8889,127.0386,gem_gspt
+238306,Jeungdo Light and Solar power project,Solar PV,100.0,"MW, basis not stated",construction,2026.0,,,34.9865,126.1566,gem_gspt
+238307,Jeungdo solar farm,Solar PV,36.0,"MW, basis not stated",construction,2026.0,SK E&S Co Ltd [100%],,34.9801,126.1501,gem_gspt
+238308,Jinan-Gun solar project XII,Solar PV,2.3,MWac,operating,2017.0,,,35.7684,127.3285,gem_gspt
+238309,Miryang-Si solar project I,Solar PV,1.6,MWac,operating,2018.0,,,35.539,128.6997,gem_gspt
+238313,Naju-Si solar project LV,Solar PV,2.5,MWac,operating,2025.0,,,34.9008,126.5464,gem_gspt
+238316,Namwon-Si solar project LXXII,Solar PV,4.1,MWac,operating,2023.0,,,35.3949,127.239,gem_gspt
+238318,Pohang-Si solar project IX,Solar PV,1.9,MWac,operating,2017.0,,,36.0057,129.3493,gem_gspt
+238319,Pyeongtaek-Si solar project V,Solar PV,1.4,MWac,operating,2025.0,,,36.9539,126.856,gem_gspt
+238321,Saemangeum Onshore Area 2 solar farm,Solar PV,99.0,"MW, basis not stated",operating,2022.0,,,35.961,126.559,gem_gspt
+238323,Sangju-Si solar project XIX,Solar PV,1.1,MWac,operating,2017.0,,,36.4155,128.2556,gem_gspt
+238324,Sangju-Si solar project XLI,Solar PV,1.3,MWac,operating,2017.0,,,36.4704,128.2693,gem_gspt
+238325,Sangju-Si solar project XLIII,Solar PV,2.3,MWac,operating,2019.0,,,36.3946,128.0382,gem_gspt
+238333,Seokmunho Floating solar farm,Solar PV,20.0,"MW, basis not stated",construction,2026.0,Korea Rural Community Corp [100%],,36.9998,126.653,gem_gspt
+238334,Seosan (Hyundai) solar farm,Solar PV,65.0,"MW, basis not stated",operating,2018.0,Hyundai Engineering & Construction Co Ltd [100%],Hyundai Engineering & Construction,36.7937,127.1213,gem_gspt
+238335,Seoul solar project II,Solar PV,1.8,MWac,operating,2023.0,,,37.6602,127.054,gem_gspt
+238336,Shinan Imja solar farm,Solar PV,100.0,MWdc,operating,2022.0,,,35.0977,126.1087,gem_gspt
+238337,Sinan (KOEN) Solar Power Plant,Solar PV,150.0,"MW, basis not stated",operating,2022.0,Korea South-East Power Co Ltd; Topsun Co Ltd,,34.8377,126.1042,gem_gspt
+238341,Sumang Solar Power Plant,Solar PV,100.0,"MW, basis not stated",construction,2026.0,"Jay One Co., Ltd.",,33.366,126.6766,gem_gspt
+238342,Suncheon-Si solar project XXXIV,Solar PV,1.4,MWac,operating,2023.0,,,34.9252,127.4473,gem_gspt
+238343,Taean Anmyeon Clean Energy solar farm,Solar PV,307.0,"MW, basis not stated",operating,2024.0,,SK Engineering & Construction,36.8903,126.2263,gem_gspt
+238347,Yeoju-Si solar project XXV,Solar PV,1.1,MWac,operating,2018.0,,,37.2192,127.6764,gem_gspt
+238348,Yeoju-Si solar project XXVI,Solar PV,1.1,MWac,operating,2019.0,,,37.3825,127.5053,gem_gspt
+238350,Yeongam-Gun solar project LIII,Solar PV,7.4,MWac,operating,2020.0,,,34.8512,126.5719,gem_gspt
+238354,Yeonggwang solar farm,Solar PV,100.0,"MW, basis not stated",operating,2020.0,Korea Midland Power Co Ltd [100%],Korea Midland Power,35.7255,127.2269,gem_gspt
+238360,Yeongyang-Gun solar project XVIII,Solar PV,1.4,MWac,operating,2021.0,,,36.580831,129.06754,"gem_gspt, osm"
+238361,Yeosu-Si solar project X,Solar PV,2.4,MWac,operating,2023.0,,,34.6818,127.5812,gem_gspt
+238362,Yesan-Gun solar project VII,Solar PV,1.0,MWac,operating,2025.0,,,36.7105,126.775,gem_gspt
+238363,Zara solar farm,Solar PV,24.0,MWdc,operating,2020.0,,,34.693,126.1901,gem_gspt
+238364,Zarado solar farm,Solar PV,67.0,"MW, basis not stated",operating,,,,34.737,126.1238,gem_gspt
+260948,Baeksu wind farm,Wind,40.0,"MW, basis not stated",operating,2015.0,Korea East-West Power Co Ltd [100%],,36.6384,127.6961,gem_wind
+260949,Bonghwa Omisan wind farm,Wind,60.2,"MW, basis not stated",construction,,Korea Southern Power Co Ltd; Unison Co Ltd; Private Owners - Seokpo-myeon Wind Power Residents' Council,,37.0336,129.1302,gem_wind
+260950,Chankjuk wind farm,Wind,16.0,"MW, basis not stated",operating,2012.0,Korea Southern Power Co Ltd [100%],Hyundai Heavy Industries,37.222,128.9627,gem_wind
+260951,Cheongsong Myeonbongsan Wind Power Plant,Wind,42.0,"MW, basis not stated",construction,2026.0,"Cheongsongmyeonbongsan Wind Power Co., Ltd. Ltd Co",,36.2551,129.0298,gem_wind
+260952,Cheongsong Myeongbong wind farm,Wind,42.0,"MW, basis not stated",operating,2021.0,Kumho Industrial Co [100%],Korea South-East Power,36.219,129.0129,gem_wind
+260953,Donghae 1 wind farm,Wind,200.0,"MW, basis not stated",construction,2030.0,Equinor ASA [33%]; Korea East-West Power Co Ltd [33%]; Korea National Oil Corp [33%],Donghae Floating Offshore Wind Power,35.4668,130.2843,gem_wind
+260954,Gangneung Deagi-Ri wind farm,Wind,26.0,"MW, basis not stated",operating,2016.0,Korea East-West Power Co Ltd; Hyosung,Hyosung Wind Power Holdings,37.584,128.7602,gem_wind
+260955,Gangwon (Vestas) wind farm,Wind,26.0,"MW, basis not stated",operating,2017.0,Vestas Wind Systems A/S [100%],,37.7465,128.7233,gem_wind
+260957,Gangwon Wind Power,Wind,90.0,"MW, basis not stated",construction,2026.0,,,37.696,128.674,gem_wind
+260958,Gasiri wind farm,Wind,10.0,"MW, basis not stated",operating,2013.0,,,33.3916,126.7379,gem_wind
+260959,Geumseongsan wind power plant,Wind,52.0,"MW, basis not stated",operating,2023.0,Korea Southern Power Co Ltd [100%],,34.8758,126.9543,gem_wind
+260960,Gimcheon wind farm,Wind,26.0,"MW, basis not stated",construction,2026.0,,DMS,36.2103,128.097,gem_wind
+260962,Gowon wind farm,Wind,18.0,"MW, basis not stated",operating,2016.0,Eurus Energy [100%],Eurus Energy,37.2505,128.9575,gem_wind
+260963,Gwinemi wind farm,Wind,20.0,"MW, basis not stated",operating,2019.0,Korea Southern Power Co Ltd [100%],,37.3325,128.9999,gem_wind
+260964,Gyeongju wind farm,Wind,38.0,"MW, basis not stated",operating,2012.0,Korea East-West Power Co Ltd [100%],,35.6981,129.4275,gem_wind
+260965,Hajang 5 wind farm,Wind,13.5,"MW, basis not stated",construction,2026.0,Eurus Energy Holdings Corp,,37.2507,129.0687,gem_wind
+260967,Honam wind farm,Wind,20.0,"MW, basis not stated",operating,2014.0,Korea East-West Power Co Ltd [100%],,36.6384,127.6961,gem_wind
+260968,Hwasun wind farm,Wind,16.0,"MW, basis not stated",operating,2015.0,Korea Western Power Co Ltd [100%],,35.0908,127.0605,gem_wind
+260969,Jaeun Island wind farm,Wind,21.0,"MW, basis not stated",operating,2021.0,,,34.8914,126.0501,gem_wind
+260970,Jaeun Resident wind farm,Wind,29.0,"MW, basis not stated",construction,,,,34.8877,126.0427,gem_wind
+260971,Jeju Eum Wind Power Generation Project,Wind,21.0,"MW, basis not stated",operating,2024.0,Korea South-East Power Co Ltd [100%],,33.3825,126.368,gem_wind
+260972,Jeju Hanlim wind farm,Wind,100.0,"MW, basis not stated",operating,2025.0,KEPCO Engineering & Construction Company Inc; Korea Electric Power Corp; Korea Midland Power Co Ltd; Hyundai Engineering & Construction Co Ltd,Korea Midland Power,33.4499,126.2556,gem_wind
+260973,Jeju Island wind farm,Wind,30.0,"MW, basis not stated",operating,2014.0,SK D&D Co Ltd [100%],Siemens Gamesa Renewable Energy,33.3777,126.7278,gem_wind
+260974,Jeju Sangmyung Wind Power,Wind,21.0,"MW, basis not stated",operating,2016.0,Korea Midland Power Co Ltd [100%],,33.3451,126.2924,gem_wind
+260976,Jeongam wind farm,Wind,32.0,"MW, basis not stated",operating,2018.0,Korea Southern Power Co Ltd [100%],,37.1601,128.8927,gem_wind
+260977,Jeongseon Gasan wind farm,Wind,36.0,"MW, basis not stated",construction,2027.0,,,37.3459,128.6624,gem_wind
+260978,Jeonnam (SK E&C) wind farm,Wind,96.0,"MW, basis not stated",operating,2025.0,Copenhagen Infrastructure Partners P/S [49%]; SK E&S Co Ltd [51%],,34.9697,125.9499,gem_wind
+260979,Jwasari Offshore wind farm,Wind,360.0,"MW, basis not stated",construction,2031.0,Hyundai Engineering & Construction Co Ltd [100%],,34.6556,127.8101,gem_wind
+260980,Pyeongchang wind farm,Wind,30.0,"MW, basis not stated",operating,2016.0,Korea Southern Power Co Ltd [100%],,37.553,128.4902,gem_wind
+260982,Samsu wind farm,Wind,21.0,"MW, basis not stated",operating,2021.0,Eurus Energy Holdings Corp [100%],,37.1162,128.9882,gem_wind
+260984,Shinan Hugwang offshore wind farm,Wind,323.0,"MW, basis not stated",construction,,,,35.0532,125.6212,gem_wind
+260985,Southwest Offshore wind farm,Wind,60.0,"MW, basis not stated",operating,2019.0,Korea Offshore Wind Power (KOWP) [100%],Doosan,35.5382,126.2232,gem_wind
+260986,Taebaek Geumbong wind farm,Wind,37.4,"MW, basis not stated",construction,,,,37.2237,128.9602,gem_wind
+260990,Uljin wind farm,Wind,54.0,"MW, basis not stated",operating,2019.0,SK D&D Co Ltd [100%],Siemens Gamesa Renewable Energy,36.8916,129.3711,gem_wind
+260991,Yaksoo wind farm,Wind,20.0,"MW, basis not stated",operating,2016.0,GS E&R Corp [100%],Vestas Wind Systems,34.8934,126.9415,gem_wind
+260992,Yangyang Suri wind farm,Wind,94.0,"MW, basis not stated",construction,2027.0,Hanwha Engineering & Construction Corp; Eco Green Wind Power Co Ltd,Eco Green Wind Power,38.0122,128.5311,gem_wind
+260993,Yangyang Wind Power Plant,Wind,46.2,"MW, basis not stated",operating,2024.0,,,37.943,128.739,gem_wind
+260994,Yeong Yang (GS E&R) wind farm,Wind,83.0,"MW, basis not stated",operating,2015.0,GS E&R Corp [100%],GS E&R,36.6267,129.2337,gem_wind
+260996,Yeongdeok No. 1 wind farm,Wind,77.0,"MW, basis not stated",construction,2027.0,GS Wind Power Co Ltd,,36.3132,129.3351,gem_wind
+260998,Yeonggwang Nakwol offshore wind power generation project,Wind,365.0,"MW, basis not stated",construction,2026.0,Myeongwoon Industrial Development Co [100%],,35.3021,126.0552,gem_wind
+260999,Yeonggwang wind farm,Wind,80.0,"MW, basis not stated",operating,2019.0,Korea East-West Power Co Ltd [100%],,35.2536,126.3784,gem_wind
+261000,Yeonggwang Wind offshore wind farm,Wind,35.0,"MW, basis not stated",operating,2018.0,,,35.279,126.336,gem_wind
+261001,Yeongheung wind farm,Wind,24.0,"MW, basis not stated",operating,2013.0,Korea South-East Power Co Ltd [100%],Korea South-East Power,37.2527,126.4437,gem_wind
+261002,Yeongnam wind farm,Wind,40.0,"MW, basis not stated",operating,2013.0,DaeMyoung GEC Co Ltd [100%],,34.8143,126.7681,gem_wind
+261003,Yeongwol wind farm,Wind,46.0,"MW, basis not stated",construction,,Korea Electric Power Corp; E1 Corp,,37.2422,128.3838,gem_wind
+261004,Yeongyang 2nd wind power generation,Wind,42.0,"MW, basis not stated",operating,2022.0,GS E&R Corp [70%]; Korea Midland Power Co Ltd [30%],GS E&R,36.5542,129.1733,gem_wind
+261005,YEP wind farm,Wind,76.0,"MW, basis not stated",operating,2017.0,Hanwha Engineering & Construction Corp [100%],Vestas Wind Systems,36.6899,129.0895,gem_wind
+268908,Yeongdong Pumped Storage hydroelectric plant,Hydro,500.0,"MW, basis not stated",construction,2030.0,Korea Hydro & Nuclear Power (KHNP) Co Ltd,,36.172,127.777,gem_hydro
+270594,Aegon Energy power station,"Other (biomass, waste, geothermal, ...)",8.1,"MW, basis not stated",operating,2015.0,Aegon Energy [100%],,37.4521,126.6676,gem_bioenergy
+271177,Daejae Energy power station,"Other (biomass, waste, geothermal, ...)",1.4,"MW, basis not stated",operating,2014.0,Daejae Energy Co Ltd [100%],,37.9161,127.0781,gem_bioenergy
+271178,Daesan power station,"Other (biomass, waste, geothermal, ...)",110.0,"MW, basis not stated",operating,2021.0,CGN Korea Holdings Co Ltd [100%],Daesan Power,36.9601,126.401,gem_bioenergy
+271187,Dangjin Bio power station,"Other (biomass, waste, geothermal, ...)",210.0,"MW, basis not stated",operating,2015.0,GS EPS Co Ltd [100%],GS EPS,36.9587,126.7834,gem_bioenergy
+271231,Donghae power station,"Other (biomass, waste, geothermal, ...)",30.0,"MW, basis not stated",operating,2013.0,Korea East-West Power Co Ltd [100%],Korea East-West Power,37.486296,129.147287,gem_bioenergy
+271232,Dongu Energy power station,"Other (biomass, waste, geothermal, ...)",1.1,"MW, basis not stated",operating,2017.0,Dongu Energy [100%],,37.0158,126.9942,gem_bioenergy
+271301,Enprotech power station,"Other (biomass, waste, geothermal, ...)",5.0,"MW, basis not stated",operating,2019.0,Enprotech Co Ltd [100%],,35.9221,126.8940646,gem_bioenergy
+271424,Gangnam CHP power station,"Other (biomass, waste, geothermal, ...)",40.0,"MW, basis not stated",operating,2001.0,,,37.4942013,127.0937916,gem_bioenergy
+271648,Gwangyang Biomass power station,"Other (biomass, waste, geothermal, ...)",220.0,"MW, basis not stated",construction,2026.0,Gwangyang Green Energy Co Ltd [100%],,34.9045,127.6225,gem_bioenergy
+271669,Hansol Homedeco Biomass power station,"Other (biomass, waste, geothermal, ...)",8.2,"MW, basis not stated",operating,2015.0,Hansol Paper [100%],,36.023,126.9896,gem_bioenergy
+272156,Janggun Cogeneration power station,"Other (biomass, waste, geothermal, ...)",5.0,"MW, basis not stated",operating,2016.0,,,36.5604,127.2587,gem_bioenergy
+272171,Jeju thermal power station,"Other (biomass, waste, geothermal, ...)",150.0,"MW, basis not stated",operating,2022.0,Korea Midland Power Co Ltd [100%],,33.534542,126.593302,gem_bioenergy
+272172,Jeju Topyeong Biomass power station,"Other (biomass, waste, geothermal, ...)",3.0,"MW, basis not stated",operating,2015.0,Hanwha S&C Co Ltd [100%],,33.255,126.5616,gem_bioenergy
+272174,Jeonju Paper power station,"Other (biomass, waste, geothermal, ...)",32.0,"MW, basis not stated",operating,2017.0,Jeonju One Power Corp [100%],,35.8486,127.0986,gem_bioenergy
+272652,Mhaman power station,"Other (biomass, waste, geothermal, ...)",9.9,"MW, basis not stated",operating,2020.0,Re-Clean Holdings Ltd [100%],,35.2908,128.4308,gem_bioenergy
+272673,Mok-Dong Yangcheon power station,"Other (biomass, waste, geothermal, ...)",22.0,"MW, basis not stated",operating,1987.0,Seoul Energy Corp [100%],,37.5399808,126.8840862,gem_bioenergy
+272727,Namjeju Power Complex,"Other (biomass, waste, geothermal, ...)",200.0,"MW, basis not stated",operating,2007.0,Korea Southern Power Co Ltd [100%],,33.236766,126.340478,gem_bioenergy
+272798,Nowon Cogen power station,"Other (biomass, waste, geothermal, ...)",37.0,"MW, basis not stated",operating,1996.0,Seoul Energy Corp [100%],,37.6407724,127.0579566,gem_bioenergy
+272926,Poseung power station,"Other (biomass, waste, geothermal, ...)",43.0,"MW, basis not stated",operating,2018.0,Poseung Green Power Co [100%],Poseung Green Power,36.975,126.8542,gem_bioenergy
+273155,Seagull power station,"Other (biomass, waste, geothermal, ...)",60.0,"MW, basis not stated",operating,2015.0,SGC Energy Co Ltd [100%],,35.977864,126.638267,gem_bioenergy
+273169,SeoDaegu Energy power station,"Other (biomass, waste, geothermal, ...)",6.4,"MW, basis not stated",operating,2007.0,SeoDaegu Energy Co Ltd [100%],,36.279,127.3452,gem_bioenergy
+273170,Seohae Cogenerator power station,"Other (biomass, waste, geothermal, ...)",25.0,"MW, basis not stated",operating,2021.0,Seohae Combined Heat and Power Cogenerator Ltd [100%],,36.7832,126.4514,gem_bioenergy
+273172,Seokmun power station,"Other (biomass, waste, geothermal, ...)",39.0,"MW, basis not stated",operating,2013.0,Seokmun Energy Co Ltd [100%],,36.986,129.1458,gem_bioenergy
+273181,SGC Green Power power station,"Other (biomass, waste, geothermal, ...)",100.0,"MW, basis not stated",operating,2021.0,SGC Energy Co Ltd [100%],,35.947039,126.5304571,gem_bioenergy
+273182,SG Energy power station,"Other (biomass, waste, geothermal, ...)",9.8,"MW, basis not stated",operating,2012.0,SG Energy Co Ltd [100%],,36.023,126.9896,gem_bioenergy
+273501,SUN&L power station,"Other (biomass, waste, geothermal, ...)",16.1,"MW, basis not stated",operating,2017.0,Sun&L Co Ltd [100%],,37.56,126.9961,gem_bioenergy
+273638,TW Biomass power station,"Other (biomass, waste, geothermal, ...)",25.0,"MW, basis not stated",construction,2026.0,GS EPS Co Ltd [50%]; LG Chem Ltd [50%],,34.8038,127.6545,gem_bioenergy
+273805,Yongdong power station,"Other (biomass, waste, geothermal, ...)",375.0,"MW, basis not stated",operating,2017.0,Korea South-East Power Co Ltd [100%],,37.738959,128.980391,gem_bioenergy
+274014,Saeul nuclear power plant,Nuclear,2979.0,"MW, basis not stated",operating,2016.0,Korea Hydro & Nuclear Power Co [100%],Korea Hydro & Nuclear Power,35.3271,129.3017,gem_nuclear
+274015,Shin-Hanul nuclear power plant,Nuclear,2855.0,"MW, basis not stated",operating,2022.0,Korea Hydro & Nuclear Power Co [100%],Korea Hydro & Nuclear Power,37.0869,129.3881,gem_nuclear
+276273,Anin power station,Coal,2080.0,"MW, basis not stated",operating,2022.0,Gangneung Eco Power Co Ltd [100%],,37.733159,128.979405,gem_coal
+276278,Gimcheon CHP power station,Coal,60.0,"MW, basis not stated",operating,2013.0,Gimcheon Energy Service Co Ltd [100%],,36.15614,128.12688,gem_coal
+276279,Goseong Green power station,Coal,2080.0,"MW, basis not stated",operating,2021.0,Goseong Green Power Co Ltd [100%],,34.904909,128.125406,gem_coal
+276280,GS Pocheon power station,Coal,170.0,"MW, basis not stated",operating,2019.0,GS E&R Corp [100%],,37.958781,127.230943,gem_coal
+276281,Gumi CHP power station,Coal,97.0,"MW, basis not stated",operating,1992.0,GS E&R Corp [100%],,36.09714,128.372004,gem_coal
+276282,Gunsan power station,Coal,222.0,"MW, basis not stated",operating,2011.0,Hanwha Energy Corp [100%],,35.954486,126.536126,gem_coal
+276284,Kumho Yeosu CHP power station,Coal,264.0,"MW, basis not stated",operating,2009.0,Kumho Petrochemical Co Ltd [100%],,34.8147935,127.6453227,gem_coal
+276286,Samcheok Blue power station,Coal,2100.0,"MW, basis not stated",operating,2024.0,Samcheok Blue Power Co Ltd [100%],,37.40687,129.1778,gem_coal
+276293,Ulsan Hanju power station,Coal,130.0,"MW, basis not stated",operating,1972.0,Hanju Corp [100%],,35.492127,129.329544,gem_coal
+276295,Yeosu Hanwha power station,Coal,250.0,"MW, basis not stated",operating,2010.0,Hanwha Energy Corp [100%],,34.82357,127.66519,gem_coal
+276297,Yosu Plant-1 power station,Coal,60.0,"MW, basis not stated",operating,1977.0,Lotte Chemical Corp [100%],,34.827633,127.675396,gem_coal
+279639,Andong power station,Gas,417.0,"MW, basis not stated",operating,2014.0,Korea Southern Power Co Ltd [100%],,36.595906,128.541298,gem_gogpt
+279640,Ansan Urban Development CHP power station,Gas,62.6,"MW, basis not stated",operating,2014.0,Ansan Urban Development Co Ltd [100%],,37.295453,126.794753,gem_gogpt
+279648,Byeollae CHP power station,Gas,115.0,"MW, basis not stated",operating,2012.0,Byeollae Energy Co Ltd [100%],,37.654337,127.113123,gem_gogpt
+279649,Cheongju CHP plant,Oil,58.3,"MW, basis not stated",operating,2001.0,Korea District Heating Corp [100%],,36.604954,127.443223,gem_gogpt
+279650,Chuncheon CHP power station,Gas,470.0,"MW, basis not stated",operating,2017.0,Hanjin Heavy Industries & Construction Holdings Co Ltd [40%]; POSCO Holdings Inc [29%]; Korea East-West Power Co Ltd [29%],,37.875853,127.710374,gem_gogpt
+279652,Daesan Complex power station,Oil,465.0,"MW, basis not stated",operating,1997.0,CGN Daesan Electric Power Co Ltd [100%],,36.997163,126.36523,gem_gogpt
+279654,Dangjin Combined Cycle power station,Gas,2406.0,"MW, basis not stated",operating,2001.0,GS EPS Co Ltd [100%],,36.959,126.7825,gem_gogpt
+279656,Dongtan CHP power station,Gas,800.0,"MW, basis not stated",operating,2017.0,Korea District Heating Corp [100%],,37.1755,127.0927,gem_gogpt
+279657,Eumseong power station,Gas,561.0,"MW, basis not stated",operating,2026.0,Korea East-West Power Co Ltd [100%],,36.941815,127.654621,gem_gogpt
+279659,Gongju-si power station,Gas,500.0,"MW, basis not stated",construction,2027.0,Korea Western Power Co Ltd [100%],Korea Western Power,36.4466,127.1145,gem_gogpt
+279660,Gumi Combined Cycle power plant,Gas,501.0,"MW, basis not stated",operating,2026.0,Korea Western Power Co Ltd [100%],,36.20735,128.3555,gem_gogpt
+279662,Gwanggyo CHP power station,Gas,145.0,"MW, basis not stated",operating,2011.0,Korea District Heating Corp [100%],,37.299683,127.057892,gem_gogpt
+279665,Hallim Complex power station,Gas,105.0,"MW, basis not stated",operating,1997.0,Korea Southern Power Co Ltd [100%],,33.402796,126.272096,gem_gogpt
+279666,Haman combined cycle power plant,Gas,500.0,"MW, basis not stated",construction,2028.0,Korea Midland Power Co Ltd [100%],,35.283,128.298,gem_gogpt
+279667,Hanam CHP power station,Gas,399.0,"MW, basis not stated",operating,2015.0,Narae Energy Service Co Ltd [100%],,37.551527,127.185942,gem_gogpt
+279668,Hannan Daegu CHP power station,Gas,270.0,"MW, basis not stated",operating,2025.0,Korea District Heating Corp [100%],,35.8314334,128.4881554,gem_gogpt
+279671,Incheon Airport CHP power station,Gas,127.0,"MW, basis not stated",operating,2001.0,Incheon Airport Energy Co Ltd [100%],,37.494414,126.47552,gem_gogpt
+279672,Jeju thermal power station,Gas,228.0,"MW, basis not stated",operating,2018.0,Korea Midland Power Co Ltd [100%],,33.534542,126.593302,gem_gogpt
+279674,Naepo Green Energy power station,Gas,500.0,"MW, basis not stated",operating,2023.0,Naepo Green Energy Co Ltd [100%],,36.654944,126.6765,gem_gogpt
+279675,Namjeju Power Complex,Gas,296.2,"MW, basis not stated",operating,2020.0,Korea Southern Power Co Ltd [100%],,33.236766,126.340478,gem_gogpt
+279676,Onsan Smelter power station,Gas,270.0,"MW, basis not stated",operating,2021.0,Korea Zinc Co Ltd [100%],,35.432713,129.265426,gem_gogpt
+279677,Osan CHP power station,Gas,474.0,"MW, basis not stated",operating,2016.0,DSPower Co Ltd [100%],,37.139905,127.055619,gem_gogpt
+279681,Paju power station,Gas,1696.0,"MW, basis not stated",operating,2017.0,Paju Energy Service Co Ltd [100%],,37.761533,126.75859,gem_gogpt
+279682,Pangyo CHP power station,Gas,145.0,"MW, basis not stated",operating,2010.0,Korea District Heating Corp [100%],,37.391806,127.103351,gem_gogpt
+279683,Pocheon IPP power station,Gas,1800.0,"MW, basis not stated",operating,2014.0,Pocheon IPP Co Ltd [100%],,37.897217,127.192645,gem_gogpt
+279686,Pyeongtaek power station,Gas,2268.0,"MW, basis not stated",operating,1980.0,Korea Western Power Co Ltd [100%],,37.005802,126.79841,gem_gogpt
+279687,Samchonpo power station,Gas,1120.0,"MW, basis not stated",construction,2027.0,Korea South-East Power Co Ltd [100%],,34.910715,128.108397,gem_gogpt
+279688,Samsong CHP power station,Gas,99.0,"MW, basis not stated",operating,2011.0,Korea District Heating Corp [100%],,37.658391,126.831617,gem_gogpt
+279691,Seoul power station,Gas,800.0,"MW, basis not stated",operating,2019.0,Korea Midland Power Co Ltd [100%],,37.544246,126.919861,gem_gogpt
+279694,Shinsejong power station,Gas,630.0,"MW, basis not stated",operating,2024.0,Korea Southern Power Co Ltd [100%],,36.527333,127.296625,gem_gogpt
+279695,Smart Energy Center (Cheongju) power station,Gas,585.0,"MW, basis not stated",operating,2024.0,SK Hynix [100%],,36.64927,127.42218,gem_gogpt
+279696,Smart Energy Center (Icheon) power station,Gas,570.0,"MW, basis not stated",operating,2022.0,SK Hynix [100%],,37.250287,127.483655,gem_gogpt
+279697,Songdo CHP power station,Gas,207.0,"MW, basis not stated",operating,2007.0,Incheon Total Energy Co Ltd [100%],,37.369922,126.640165,gem_gogpt
+279699,Tongyeong power station,Gas,1000.0,"MW, basis not stated",operating,2024.0,Tongyeong Eco Power [100%],,34.95377,128.426434,gem_gogpt
+279700,Ulsan GPS power station,Gas,1122.0,"MW, basis not stated",operating,2024.0,Ulsan GPS Corp [100%],Ulsan GPS,35.4929517,129.3508536,gem_gogpt
+279701,Ulsan Hanju power station,Gas,144.0,"MW, basis not stated",operating,2024.0,Hanju Corp [100%],,35.492127,129.329544,gem_gogpt
+279702,Ulsan power station,Gas,1998.0,"MW, basis not stated",operating,1995.0,Korea East-West Power Co Ltd [100%],,35.47699,129.3826,gem_gogpt
+279703,Wirye CHP power station,Gas,412.0,"MW, basis not stated",operating,2017.0,Narae Energy Service Co Ltd [100%],,37.481406,127.151457,gem_gogpt
+279705,Yeoju Complex power station,Gas,1000.0,"MW, basis not stated",operating,2023.0,Yeoju Energy Service Co Ltd [100%],,37.288928,127.44166,gem_gogpt
+279706,Yeongnam power station,Gas,476.0,"MW, basis not stated",operating,2018.0,NongHyup Bank [50%]; Korea Southern Power Co Ltd [50%],KOSPO YoungNam Power,35.513988,129.38339,gem_gogpt

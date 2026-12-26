@@ -1,0 +1,9 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+58256,Podgorica Capital City solar project,Solar PV,9.0,MWac,operating,2024.0,,,42.489463,19.352877,"gem_gspt, osm"
+140420,Perucica hydroelectric plant,Hydro,307.0,"MW, basis not stated",operating,1960.0,Elektroprivreda Crne Gore AD [100%],,42.6719,18.9951,"gem_hydro, gppd"
+140421,Mratinje hydroelectric plant,Hydro,342.0,"MW, basis not stated",operating,1976.0,Elektroprivreda Crne Gore AD [100%],,43.2728,18.8424,"gem_hydro, gppd"
+140422,Pljevlja power station,Coal,225.0,"MW, basis not stated",operating,1982.0,Elektroprivreda Crne Gore AD [100%],,43.334574,19.32714,"gem_coal, gppd"
+232363,Željezara Nikšić solar farm,Solar PV,9.2,MWdc,construction,,EPCG – Željezara Solar,,42.781092,18.977049,"gem_gspt, osm"
+260096,Gvozd wind farm,Wind,55.0,"MW, basis not stated",construction,2026.0,Elektroprivreda Crne Gore AD [100%],Elektroprivreda Crne Gore,42.7917,18.9436,gem_wind
+260097,Krnovo wind farm,Wind,72.0,"MW, basis not stated",operating,2017.0,Akuo Energy SAS [51%]; Masdar Clean Energy [49%],Krnovo Green Energy,42.8756,19.1106,gem_wind
+260098,Možura wind farm,Wind,46.0,"MW, basis not stated",operating,2019.0,Malta Montenegro Wind Power JV Ltd [100%],,41.985,19.1801,gem_wind

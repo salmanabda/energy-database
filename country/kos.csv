@@ -1,0 +1,6 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+65523,Eco Park,Solar PV,6.0,"MW, basis not stated",,2018.0,,,42.404889,20.381208,osm
+65530,Solar4Kosovo 1 PV - planned,Solar PV,100.0,"MW, basis not stated",,,,Korporata Energjetike e Kosovës – KEK,42.662737,21.096843,osm
+259986,Bajgora wind farm,Wind,103.0,"MW, basis not stated",operating,2021.0,Enlight Renewable Energy,,42.9751,21.0189,gem_wind
+259987,Kitka wind farm,Wind,32.0,"MW, basis not stated",operating,2018.0,Air Energy [100%],,42.6664,21.6787,gem_wind
+267985,Ujmani hydroelectric plant,Hydro,35.0,"MW, basis not stated",operating,1988.0,,,42.9415,20.6487,gem_hydro

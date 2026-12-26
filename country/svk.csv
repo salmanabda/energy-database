@@ -1,0 +1,65 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+12233,Badín,Solar PV,6.0,"MW, basis not stated",,,,,48.265,19.056,gppd
+12234,Ladovo solar farm,Solar PV,25.0,MWdc,operating,,Solartec [100%],,48.347164,19.624493,"gem_gspt, gppd, osm"
+78891,District Of Dunajská Streda solar project XI,Solar PV,1.5,MWac,operating,2025.0,,,48.021597,17.445009,"gem_gspt, osm"
+79146,,Solar PV,1.0,"MW, basis not stated",,,,,49.036721,18.293703,osm
+79147,,Solar PV,1.0,"MW, basis not stated",,,,,49.036699,18.294487,osm
+79233,FVE Prievidza,Solar PV,5.0,"MW, basis not stated",,,,SYLVIO s.r.o.,48.762899,18.592181,osm
+79238,,Solar PV,1.7,"MW, basis not stated",,,,,48.593575,19.374549,osm
+79246,PV Poltar,Solar PV,1.2,"MW, basis not stated",,2011.0,,Windkraft Simonsfeld,48.422643,19.799835,osm
+80129,District Of Vranov Nad Topľou solar project,Solar PV,2.0,MWac,operating,2025.0,,,48.892555,21.75368,"gem_gspt, osm"
+80134,District Of Sabinov solar project,Solar PV,2.0,MWac,operating,2025.0,,,49.14936,20.956316,"gem_gspt, osm"
+88248,District Of Trebišov solar project V,Solar PV,1.7,MWac,operating,2017.0,,,48.656015,21.675694,"gem_gspt, osm"
+142424,Bohunice nuclear power plant,Nuclear,1000.0,"MW, basis not stated",operating,1985.0,Slovenské Elektrárne AŞ [100%],Slovenské Elektrárne,48.4968,17.6907,"gem_nuclear, gppd"
+142425,Čierny Váh hydroelectric plant,Hydro,734.0,"MW, basis not stated",operating,1982.0,EP Slovakia BV [33%]; Enel SpA [33%]; Slovak Republic [34%],,49.0088,19.9121,"gem_hydro, gppd"
+142426,Cunovo Hydroelectric Power Plant Slovakia,Hydro,24.0,"MW, basis not stated",,,,,48.0299,17.2254,gppd
+142427,Dubnica nad Vahom Hydroelectric Power Plant Slovakia,Hydro,16.5,"MW, basis not stated",,,,,48.9638,18.1454,gppd
+142428,Gabčíkovo hydroelectric plant,Hydro,720.0,"MW, basis not stated",operating,1992.0,EP Slovakia BV [33%]; Enel SpA [33%]; Slovak Republic [34%],Vodohospodárska výstavba,47.8801,17.5388,"gem_hydro, gppd"
+142429,Horna Streda Hydroelectric Power Plant Slovakia,Hydro,25.5,"MW, basis not stated",,,,,48.6605,17.855,gppd
+142430,Hricov hydroelectric plant,Hydro,32.0,"MW, basis not stated",operating,,,,49.2594,18.6815,"gem_hydro, gppd"
+142431,Ilava Hydroelectric Power Plant Slovakia,Hydro,15.0,"MW, basis not stated",,,,,49.0057,18.235,gppd
+142432,Kostolna Hydroelectric Power Plant Slovakia,Hydro,25.5,"MW, basis not stated",,,,,48.861,17.9689,gppd
+142433,Kráľová hydroelectric plant,Hydro,45.0,"MW, basis not stated",operating,1985.0,EP Slovakia BV [33%]; Enel SpA [33%]; Slovak Republic [34%],Slovenské Elektrárne,48.1912,19.8296,"gem_hydro, gppd"
+142434,Kreplany Hydroelectric Power Plant Slovakia,Hydro,24.75,"MW, basis not stated",,,,,49.1281,19.0941,gppd
+142435,Levice power station,Gas,80.0,"MW, basis not stated",operating,2007.0,Veolia Energia Levice AS [100%],,48.2022,18.597,"gem_gogpt, gppd"
+142436,Lipovec hydroelectric plant,Hydro,38.0,"MW, basis not stated",operating,,,,49.132,18.9114,"gem_hydro, gppd"
+142437,Liptovská Mara hydroelectric plant,Hydro,198.0,"MW, basis not stated",operating,1975.0,EP Slovakia BV [33%]; Enel SpA [33%]; Slovak Republic [34%],,49.0967,19.4841,"gem_hydro, gppd"
+142438,Madunice hydroelectric plant,Hydro,43.0,"MW, basis not stated",operating,1960.0,,,48.4884,17.7938,"gem_hydro, gppd"
+142439,Malženice power station,Gas,436.0,"MW, basis not stated",operating,2011.0,Západoslovenská energetika [100%],,48.4296,17.6978,"gem_gogpt, gppd"
+142440,Mikšová hydroelectric plant,Hydro,94.0,"MW, basis not stated",operating,1963.0,,,49.1927,18.5087,"gem_hydro, gppd"
+142441,Mochovce nuclear power plant,Nuclear,1471.0,"MW, basis not stated",operating,1998.0,Slovenské Elektrárne AŞ [100%],Slovenské Elektrárne,48.2572,18.4553,"gem_nuclear, gppd"
+142442,Nosice hydroelectric plant,Hydro,68.0,"MW, basis not stated",operating,1957.0,EP Slovakia BV [33%]; Enel SpA [33%]; Slovak Republic [34%],Slovenské Elektrárne,49.1275,18.3642,"gem_hydro, gppd"
+142443,Novaky (ENO) Thermal CHP Power Plant Slovakia,Coal,518.0,"MW, basis not stated",retired,,,,48.6988,18.5335,gppd
+142444,Nove Mesto n.V. Hydroelectric Power Plant Slovakia,Hydro,25.5,"MW, basis not stated",,,,,48.7725,17.8516,gppd
+142445,Orava Hydroelectric Power Plant Slovakia,Hydro,21.75,"MW, basis not stated",,,,,49.3756,19.557,gppd
+142446,PPC Bratislava power station,Gas,218.0,"MW, basis not stated",operating,1998.0,PPC Energy [100%],,48.17744,17.15395,"gem_gogpt, gppd"
+142447,Považská Bystrica hydroelectric plant,Hydro,55.0,"MW, basis not stated",operating,1964.0,EP Slovakia BV [33%]; Enel SpA [33%]; Slovak Republic [34%],,49.1331,18.4538,"gem_hydro, gppd"
+142448,Ružín hydroelectric plant,Hydro,60.0,"MW, basis not stated",operating,1972.0,EP Slovakia BV [33%]; Enel SpA [33%]; Slovak Republic [34%],Slovenské Elektrárne,48.8616,21.0911,"gem_hydro, gppd"
+142449,Sučany hydroelectric plant,Hydro,38.0,"MW, basis not stated",operating,,,Slovenské Elektrárne,49.1072,18.9916,"gem_hydro, gppd"
+142450,Trencin Hydroelectric Power Plant Slovakia,Hydro,16.5,"MW, basis not stated",,,,,48.9022,18.056,gppd
+142451,Vojany (EVO) Thermal Power Plant Slovakia,Coal,880.0,"MW, basis not stated",retired,,,,48.5536,21.9782,gppd
+173091,,Storage (BESS),1.25,"MW, basis not stated",,,,Veolia,48.616239,21.138574,osm
+181193,Telekom,Data center,,,,,,"Slovak Telekom, a.s.",48.698225,21.260204,osm_dc
+181501,SWAN Datacentrum,Data center,,,,,,SWAN,48.121258,17.093694,osm_dc
+182525,,Data center,,,,,,,48.74078,21.228239,osm_dc
+183754,Centrum výpočtovej techniky FHPV PU,Data center,,,,,,,48.988526,21.235638,osm_dc
+185816,Perun,Data center,,,,,,Slovenská akadémia vied,48.167609,17.072346,osm_dc
+238126,District Of Humenné solar project I,Solar PV,1.6,MWac,operating,2025.0,,,49.1047,22.0028,gem_gspt
+238127,District Of Komárno solar project VIII,Solar PV,3.1,MWac,operating,2025.0,,,47.7715,18.1915,gem_gspt
+238128,District Of Nové Mesto Nad Váhom solar project,Solar PV,1.5,MWac,operating,2025.0,,,48.7858,17.8883,gem_gspt
+238129,District Of Prešov solar project VIII,Solar PV,1.9,MWac,operating,2025.0,,,48.8858,21.4329,gem_gspt
+238130,District Of Rimavská Sobota solar project X,Solar PV,2.3,MWac,operating,2025.0,,,48.367,20.2953,gem_gspt
+238132,District Of Senec solar project II,Solar PV,4.3,MWac,operating,2018.0,,,48.2416,17.3865,gem_gspt
+238133,District Of Stará Ľubovňa solar project I,Solar PV,1.8,MWac,operating,2017.0,,,49.2259,20.7577,gem_gspt
+238134,District Of Stará Ľubovňa solar project II,Solar PV,2.3,MWac,operating,2025.0,,,49.3712,20.4959,gem_gspt
+238135,District Of Trebišov solar project IX,Solar PV,1.9,MWac,operating,2017.0,,,48.4366,21.9133,gem_gspt
+238138,District Of Zlaté Moravce solar project II,Solar PV,2.9,MWac,operating,2025.0,,,48.3632,18.5242,gem_gspt
+238139,Jaslovské Bohunice solar farm,Solar PV,10.0,MWdc,operating,2024.0,Jadrová Energetická Spoločnosť Slovenska (JESS) [100%],,48.4909,17.6704,gem_gspt
+268866,Zilina hydroelectric plant,Hydro,72.0,"MW, basis not stated",operating,1997.0,Vodohospodárska výstavba,,49.2153,18.7775,gem_hydro
+270472,Presov geothermal power plant,"Other (biomass, waste, geothermal, ...)",6.0,"MW, basis not stated",construction,2028.0,,PW Energy,49.00162,21.23841,gem_geothermal
+276254,U.S. Steel Kosice Works power station,Coal,208.0,"MW, basis not stated",operating,2008.0,US Steel Košice sro [100%],,48.615945,21.194562,gem_coal
+279620,Kosice power station,Gas,37.2,"MW, basis not stated",operating,2019.0,MH Teplarensky holding AS [100%],,48.698047,21.271726,gem_gogpt
+279623,Martinska power station,Gas,27.9,"MW, basis not stated",operating,2020.0,MH Teplarensky holding AS [100%],,49.059218,18.907019,gem_gogpt
+279625,Panické Dravce power station,Gas,49.9,"MW, basis not stated",operating,2009.0,Stredoslovenska energetika AS [100%],,48.28641,19.61488,gem_gogpt
+279626,Považská Bystrica power station,Gas,64.0,"MW, basis not stated",operating,2009.0,Teplaren Považská Bystrica sro [100%],,49.1154,18.4246,gem_gogpt
+279627,Slovnaft Refinery power station,Gas,163.0,"MW, basis not stated",operating,1976.0,Slovnaft AS [100%],,48.1199,17.1803,gem_gogpt

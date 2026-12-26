@@ -1,0 +1,448 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+127956,Helen Aurinkopuisto Kalanti Oy alue 2,Solar PV,59.0,"MW, basis not stated",,,,,60.816626,21.597507,osm
+127957,Helen Aurinkopuisto Kalanti Oy alue 5,Solar PV,20.0,"MW, basis not stated",,,,,60.833522,21.578644,osm
+127958,Helen Aurinkopuisto Kalanti Oy alue 1,Solar PV,41.0,"MW, basis not stated",,,,,60.821426,21.5858,osm
+127959,Helen Aurinkopuisto Kalanti Oy alue 3,Solar PV,28.0,"MW, basis not stated",,,,,60.8127,21.605064,osm
+127960,Helen Aurinkopuisto Kalanti Oy alue 6,Solar PV,40.0,"MW, basis not stated",,,,,60.834203,21.589747,osm
+127961,Helen Aurinkopuisto Kalanti Oy alue 6,Solar PV,11.0,"MW, basis not stated",,,,,60.844761,21.582232,osm
+127962,Helen Aurinkopuisto Kalanti Oy alue 6,Solar PV,40.0,"MW, basis not stated",,,,,60.840602,21.586258,osm
+127963,Helen Aurinkopuisto Kalanti Oy alue 6,Solar PV,8.0,"MW, basis not stated",,,,,60.837516,21.595618,osm
+127967,Lakari solar farm,Solar PV,32.0,"MW, basis not stated",operating,2024.0,CPC Lakarin Aurinkovoima Oy [100%],,61.152925,21.592472,"gem_gspt, osm"
+127973,Artukainen (Bayerin tehdas) solar project,Solar PV,3.3,"MW, basis not stated",construction,2026.0,,Turku Energia,60.451818,22.192092,"gem_gspt, osm"
+127979,Boliden Harjavalta solar project,Solar PV,3.0,"MW, basis not stated",operating,2023.0,,,61.322312,22.108071,"gem_gspt, osm"
+127984,"Atrian Aurinko, laajennus, Nurmo solar project",Solar PV,4.0,"MW, basis not stated",operating,2023.0,,,62.841783,22.971451,"gem_gspt, osm"
+127985,Kirkniemi solar project,Solar PV,6.8,"MW, basis not stated",operating,2024.0,,Helen,60.18165,23.974353,"gem_gspt, osm"
+127991,Seepsula 1solar project,Solar PV,1.2,"MW, basis not stated",operating,2021.0,,Seepsula oy,60.364518,24.916822,"gem_gspt, osm"
+127992,Seepsula 2 solar project,Solar PV,2.0,"MW, basis not stated",operating,2023.0,,Seepsula oy,60.364296,24.909481,"gem_gspt, osm"
+127996,,Solar PV,1.5,"MW, basis not stated",,,,Helen,60.529723,24.845169,osm
+128003,LEMENE PV02 solar project,Solar PV,2.0,"MW, basis not stated",operating,2019.0,,Lempäälän Energia Oy,61.362505,23.787919,"gem_gspt, osm"
+128008,Järvelä solar project,Solar PV,2.0,"MW, basis not stated",operating,2023.0,,,60.860257,25.258853,"gem_gspt, osm"
+128010,Hirvensalmi solar project,Solar PV,4.0,"MW, basis not stated",operating,2024.0,,Solarigo Systems Oy,61.668913,26.768473,"gem_gspt, osm"
+128015,Kannuksen Hietakangas solar project I,Solar PV,4.0,"MW, basis not stated",operating,2024.0,,Kannuksen Hietakangas Oy,63.920555,24.087636,"gem_gspt, osm"
+128016,Juurakko solar project,Solar PV,13.0,MWdc,operating,2023.0,,,64.330735,24.090378,"gem_gspt, osm"
+128017,Callio solar project I,Solar PV,13.0,MWdc,operating,2025.0,Solarigo Oy [100%],Solarigo Systems,63.66277,26.019817,"gem_gspt, osm"
+128018,Ruotsinoja solar project,Solar PV,8.8,"MW, basis not stated",operating,2024.0,,,64.819346,25.453734,"gem_gspt, osm"
+128019,Vihreäsaari Vaihe1 solar project,Solar PV,4.9,"MW, basis not stated",operating,2022.0,,,65.011291,25.416997,"gem_gspt, osm"
+128020,Simo solar farm,Solar PV,70.0,MWdc,operating,2025.0,Exilion Tuuli Ky [100%],Simon Aurinkopuisto Ky,65.705034,25.139104,"gem_gspt, osm"
+128024,Soljuva solar project,Solar PV,4.0,"MW, basis not stated",operating,2024.0,,Solarigo Systems / Lumme,61.907257,27.808808,"gem_gspt, osm"
+128025,Joroisten lentokenttä solar project,Solar PV,5.0,"MW, basis not stated",operating,2023.0,,,62.170035,27.859523,"gem_gspt, osm"
+128044,Atrian Aurinko solar project,Solar PV,5.0,"MW, basis not stated",operating,2018.0,,Atria Oyj,62.842706,22.960035,"gem_gspt, osm"
+128045,Lapua solar farm,Solar PV,100.0,MWdc,construction,2026.0,EPV Energia Oy [100%],EPV Aurinkovoima,62.988088,23.196556,"gem_gspt, osm"
+128046,ISKU Lahti solar project,Solar PV,2.0,"MW, basis not stated",operating,2022.0,,,61.008586,25.669137,"gem_gspt, osm"
+136100,Ahvenkoski,Hydro,24.0,"MW, basis not stated",,,Oy Mankala Ab,,60.5,26.5,gppd
+136101,Aittokoski hydroelectric plant,Hydro,45.0,"MW, basis not stated",operating,1960.0,Fortum Oyj [100%],,63.7833,25.9667,"gem_hydro, gppd"
+136102,Alakoski,Hydro,4.6,"MW, basis not stated",,,Alakoski Oy,,62.55,29.25,gppd
+136103,Askala,Hydro,1.3,"MW, basis not stated",,,Koskienergia Koskivoima Oy,,60.4567,22.6869,gppd
+136104,Atro,Hydro,6.5,"MW, basis not stated",,,Savon Voima Oyj,,62.8924,27.677,gppd
+136105,Finlayson ve,Hydro,4.19,"MW, basis not stated",,,Tampereen Sähkölaitos,,61.4991,23.7871,gppd
+136106,Forssa power station,Oil,320.0,"MW, basis not stated",operating,2013.0,Fingrid Oyj [100%],,60.8034,23.5642,"gem_gogpt, gppd"
+136107,Haapakoski hydroelectric plant,Hydro,33.0,"MW, basis not stated",operating,1963.0,PVO Vesivoima Oy [100%],PVO Vesivoima,65.3333,25.2833,"gem_hydro, gppd"
+136108,Haapaniemen power station,"Other (biomass, waste, geothermal, ...)",118.0,"MW, basis not stated",operating,1982.0,Kuopion Energia Oy [100%],Kuopion Energia,62.878466,27.671953,"gem_bioenergy, gppd"
+136109,Haapavesi,"Other (biomass, waste, geothermal, ...)",154.0,"MW, basis not stated",,,Kanteleen Voima Oy,,64.1333,25.3667,gppd
+136110,Haapavesi,Gas,2.7,"MW, basis not stated",,,Vapo Oy,,64.1333,25.3667,gppd
+136111,Hamari,Hydro,2.5,"MW, basis not stated",,,Korpelan Voima kuntayhtymä,,65.7,25.1667,gppd
+136112,Hanasaari B,Coal,212.0,"MW, basis not stated",retired,,Helsingin Energia,,60.1841,24.9711,gppd
+136113,Hanhikoski,Hydro,1.5,"MW, basis not stated",,,Vattenfall Sähköntuotanto oy,,63.3667,23.4833,gppd
+136114,Harjavalta,Oil,6.3,"MW, basis not stated",,,Suomen Teollisuuden Energiapalvelut - STEP Oy,,61.3167,22.1333,gppd
+136115,Harjavalta hydroelectric plant,Hydro,72.0,"MW, basis not stated",operating,1939.0,Länsi-Suomen Voima Oy,Länsi-Suomen Voima,61.3167,22.1333,"gem_hydro, gppd"
+136116,Heinola,"Other (biomass, waste, geothermal, ...)",3.5,"MW, basis not stated",,,Lahti Energia Oy,,61.2167,26.0333,gppd
+136117,Heinola vp,"Other (biomass, waste, geothermal, ...)",19.0,"MW, basis not stated",,,Stora Enso Oyj Heinolan Flutingtehdas,,61.2167,26.0333,gppd
+136118,Hietamankoski,Hydro,6.7,"MW, basis not stated",,,Vattenfall Sähköntuotanto oy,,65.7667,24.4,gppd
+136119,Hilmonkoski,Hydro,6.8,"MW, basis not stated",,,Vattenfall Sähköntuotanto oy,,63.0167,25.4167,gppd
+136120,Hinkua,Hydro,6.3,"MW, basis not stated",,,Vattenfall Sähköntuotanto oy,,63.75,25.3333,gppd
+136121,Hirvikoski,Hydro,8.5,"MW, basis not stated",,,Vattenfall Sähköntuotanto oy,,63.6167,29.1167,gppd
+136122,Huikku Hailuoto,Wind,2.0,"MW, basis not stated",,,Huikku Tuulivoima Oy,,65.009,24.7139,gppd
+136123,Huittinen  Pahkionvuori tv,Wind,3.6,"MW, basis not stated",,,Lännen Lintu Oy,,61.1833,22.7,gppd
+136124,Huutokoski kt,Oil,180.0,"MW, basis not stated",,,Fingrid Oyj,,62.9,29.4,gppd
+136125,Ii  Kuivaniemi tv,Wind,7.0,"MW, basis not stated",,,Vapo Oy,,62.2333,25.7333,gppd
+136126,Ikaalinen,Gas,6.0,"MW, basis not stated",,,Leppäkosken Sähkö Oy,,61.7695,23.0658,gppd
+136127,Imatra hydroelectric plant,Hydro,192.0,"MW, basis not stated",operating,1929.0,Fortum Oyj [100%],Fortum,61.1668,28.7745,"gem_hydro, gppd"
+136128,Inkeroinen ve,Hydro,17.0,"MW, basis not stated",,,Kemijoki Oy,,60.7,26.85,gppd
+136129,Isohaara,Hydro,106.0,"MW, basis not stated",,,PVO Vesivoima Oy,,67.5167,24.7833,gppd
+136130,Jalasjoki/Niiles,Hydro,1.0,"MW, basis not stated",,,Koskienergia Koskivoima Oy,,61.3403,21.5375,gppd
+136131,Joensuu,Gas,68.0,"MW, basis not stated",,,Fortum Power and Heat Oy,,64.6667,27.1333,gppd
+136132,Joensuu,"Other (biomass, waste, geothermal, ...)",2.8,"MW, basis not stated",,,UPM-Kymmene Oyj,,64.6667,27.1333,gppd
+136133,Joutseno Pulp power station,"Other (biomass, waste, geothermal, ...)",85.0,"MW, basis not stated",operating,2012.0,Metsä Fibre Oy [100%],,61.1303,28.4521,"gem_bioenergy, gppd"
+136134,Juankoski,Hydro,5.5,"MW, basis not stated",,,Savon Voima Oyj,,62.8924,27.677,gppd
+136135,Jumisko,Hydro,26.0,"MW, basis not stated",,,PVO Vesivoima Oy,,66.3333,28.15,gppd
+136136,Juntola,Hydro,1.8,"MW, basis not stated",,,Koskienergia Koskivoima Oy,,62.95,25.2,gppd
+136137,Juotas,Hydro,3.7,"MW, basis not stated",,,Keski-Lapin voima Oy,,63.5,22.5333,gppd
+136138,Juva,Hydro,1.4,"MW, basis not stated",,,Koskienergia Koskivoima Oy,,61.9,27.85,gppd
+136139,Kaaranneskoski,Hydro,2.8,"MW, basis not stated",,,Tornionlaakson Voima Oy-,,66.3833,23.7,gppd
+136140,Kaarni,Hydro,1.2,"MW, basis not stated",,,Rovakairan Tuotanto Oy,,61.0,28.5167,gppd
+136141,Kaihua,Hydro,5.4,"MW, basis not stated",,,Rovakairan Tuotanto Oy,,66.35,26.85,gppd
+136142,Kaipola,"Other (biomass, waste, geothermal, ...)",25.0,"MW, basis not stated",,,UPM-Kymmene Oyj,,61.8162,25.2353,gppd
+136143,Kaitfors,Hydro,7.6,"MW, basis not stated",,,Oy Perhonjoki Ab,,63.5,22.5167,gppd
+136144,Kaltimo hydroelectric plant,Hydro,32.0,"MW, basis not stated",operating,1959.0,UPM Energy Oy [100%],UPM Energy,62.80001,30.15001,"gem_hydro, gppd"
+136145,Karjalankoski,Hydro,4.5,"MW, basis not stated",,,Savon Voima Oyj,,62.8924,27.677,gppd
+136146,Katerma,Hydro,11.5,"MW, basis not stated",,,UPM-Kymmene Oyj,,64.15,28.95,gppd
+136147,Kattilakoski,Hydro,2.1,"MW, basis not stated",,,Oy HERRFORS Ab,,63.4667,23.3,gppd
+136148,Kauttua,"Other (biomass, waste, geothermal, ...)",19.0,"MW, basis not stated",,,Adven Oy,,61.1,22.1667,gppd
+136149,Kavo,"Other (biomass, waste, geothermal, ...)",85.0,"MW, basis not stated",,,Kainuun Voima Oy,,64.2273,27.7285,gppd
+136150,Kellosaari power station,Oil,120.0,"MW, basis not stated",operating,1974.0,Helen Oy [100%],Fingrid,60.16188,24.90872,"gem_gogpt, gppd"
+136151,Keltti,Hydro,19.1,"MW, basis not stated",,,UPM-Kymmene Oyj,,60.8833,26.6,gppd
+136154,Kemi Ajos,Wind,3.0,"MW, basis not stated",,,Haminan Energia Oy,,65.7364,24.5637,gppd
+136155,Kerava,Gas,3.7,"MW, basis not stated",,,Keravan Energia Oy,,60.4034,25.105,gppd
+136156,Kerava,"Other (biomass, waste, geothermal, ...)",19.04,"MW, basis not stated",,,Keravan Lämpövoima Oy,,60.4034,25.105,gppd
+136157,Kierikki hydroelectric plant,Hydro,38.0,"MW, basis not stated",operating,1965.0,PVO Vesivoima Oy [100%],PVO Vesivoima,65.3333,25.2833,"gem_hydro, gppd"
+136158,Killinkoski,Hydro,4.5,"MW, basis not stated",,,Killin Voima Oy,,62.4,23.8667,gppd
+136159,Kiltua,Hydro,5.6,"MW, basis not stated",,,Savon Voima Oyj,,62.8924,27.677,gppd
+136160,Kirkniemi,Gas,128.0,"MW, basis not stated",,,Sappi Finland Oy,,60.1843,23.946,gppd
+136161,Kissakoski,Hydro,1.6,"MW, basis not stated",,,SUUR-SAVON SÄHKÖ Oy,,61.6,26.7333,gppd
+136162,Kokkola power station,"Other (biomass, waste, geothermal, ...)",25.0,"MW, basis not stated",operating,2001.0,Kokkolan Energia Oy [100%],,63.8482,23.05301,"gem_bioenergy, gppd"
+136164,Kokkola tv 1 ja 2,Wind,2.0,"MW, basis not stated",,,Innopower Oy,,63.8333,23.0333,gppd
+136165,Kokkosniva,Hydro,25.0,"MW, basis not stated",,,Kemijoki Oy,,67.1108,27.5106,gppd
+136166,Kolsi hydroelectric plant,Hydro,45.0,"MW, basis not stated",operating,1945.0,Kolsin Vesivoimantuotanto Oy,Kolsin Vesivoimantuotanto,61.2565,22.3564,"gem_hydro, gppd"
+136167,Koneharju kt,Gas,4.6,"MW, basis not stated",,,Lahti Energia Oy,,60.9827,25.6615,gppd
+136168,Korkeakoski,Hydro,8.5,"MW, basis not stated",,,Kolsin Vesivoimantuotanto Oy,,61.7971,24.3723,gppd
+136169,Koskensaari,Oil,1.2,"MW, basis not stated",,,Helsingin Rauta Oy,,61.7667,28.7667,gppd
+136170,Kotkan Hovinsaari power station,"Other (biomass, waste, geothermal, ...)",46.0,"MW, basis not stated",operating,2002.0,Kotkan Energia Oy [100%],,60.470977,26.916193,"gem_bioenergy, gppd"
+136172,Kuokkastenkoski,Hydro,2.0,"MW, basis not stated",,,Pohjois-Karjalan Sähkö Oy,,63.5333,28.9667,gppd
+136176,Kuusamo,"Other (biomass, waste, geothermal, ...)",6.0,"MW, basis not stated",,,Adven Oy,,65.9667,29.1833,gppd
+136177,Kuusankoski power station,"Other (biomass, waste, geothermal, ...)",76.0,"MW, basis not stated",operating,2002.0,Kymin Voima Oy [100%],,60.907378,26.667445,"gem_bioenergy, gppd"
+136178,Kuusankoski hydroelectric plant,Hydro,37.0,"MW, basis not stated",operating,1946.0,UPM Energy Oy [100%],UPM Energy,60.90001,26.6333,"gem_hydro, gppd"
+136179,Kaukan Voima power station,"Other (biomass, waste, geothermal, ...)",119.0,"MW, basis not stated",operating,2009.0,Kaukaan Voima Oy [100%],,61.066026,28.236698,"gem_bioenergy, gppd"
+136180,Lappeenranta TG9,"Other (biomass, waste, geothermal, ...)",67.3,"MW, basis not stated",,,UPM-Kymmene Oyj,,61.0587,28.1887,gppd
+136181,Lappeenranta kombi,Gas,26.3,"MW, basis not stated",,,UPM-Kymmene Oyj,,61.0587,28.1887,gppd
+136182,Leppikoski,Hydro,21.0,"MW, basis not stated",,,Fortum Power & Heat   Generation,,64.2,24.5,gppd
+136183,Leuhunkoski,Hydro,3.2,"MW, basis not stated",,,Vattenfall Sähköntuotanto oy,,64.2,29.5833,gppd
+136184,Lieksankoski,Hydro,16.0,"MW, basis not stated",,,Kemijoki Oy,,63.3667,30.7,gppd
+136185,Lielahti power station,Gas,147.0,"MW, basis not stated",operating,1988.0,Tampereen Sähkölaitos [100%],,61.51042,23.67523,"gem_gogpt, gppd"
+136186,Loviisa nuclear power plant,Nuclear,1062.0,"MW, basis not stated",operating,1977.0,Fortum Power and Heat Oy [100%],Fortum Power and Heat,60.3708,26.3468,"gem_nuclear, gppd"
+136187,Loviisa kt,"Other (biomass, waste, geothermal, ...)",40.0,"MW, basis not stated",,,Fingrid Oyj,,60.3722,26.3472,gppd
+136188,Lumijoki,Wind,1.6,"MW, basis not stated",,,Lumituuli Oy,,64.8374,25.1861,gppd
+136189,Maalismaa hydroelectric plant,Hydro,39.0,"MW, basis not stated",operating,1967.0,PVO Vesivoima Oy,,65.3333,25.2833,"gem_hydro, gppd"
+136190,Maavesi,Hydro,1.9,"MW, basis not stated",,,Savon Voima Oyj,,62.26,27.5436,gppd
+136191,Mankala hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,1950.0,Oy Mankala Ab,,60.9269,26.268,"gem_hydro, gppd"
+136192,Martinlaakso,Gas,171.7,"MW, basis not stated",,,Vantaan Energia Oy,,60.2833,24.8364,gppd
+136194,Melo hydroelectric plant,Hydro,70.0,"MW, basis not stated",operating,1971.0,Pohjolan Voima Oyj,PVO Vesivoima,61.1454,23.5502,"gem_hydro, gppd"
+136195,Meri-Pori power station,Coal,614.0,"MW, basis not stated",operating,1994.0,Fortum Oyj [100%],,61.63215,21.40473,"gem_coal, gppd"
+136196,Merikoski hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,1954.0,Oulun Energia Oy [100%],,65.0261,25.4706,"gem_hydro, gppd"
+136197,Mertaniemi 1 ja 2,"Other (biomass, waste, geothermal, ...)",102.0,"MW, basis not stated",,,Lappeenrannan Lämpövoima Oy,,61.0587,28.1887,gppd
+136198,Myllykoski,Hydro,1.3,"MW, basis not stated",,,Koskienergia Koskivoima Oy,,65.9667,29.1833,gppd
+136199,Myllykoski ve,Hydro,25.0,"MW, basis not stated",,,Myllykoski Paper Oy,,63.0,22.8,gppd
+136200,Myllykoski vp,Gas,32.8,"MW, basis not stated",,,UPM,,65.9667,29.1833,gppd
+136201,Naantali  G1  2 ja 3,Gas,290.0,"MW, basis not stated",,,Turun Seudun Energiantuotanto Oy,,60.459,22.0545,gppd
+136203,Naistenlahti 2,Gas,191.2,"MW, basis not stated",mothballed,,Tampereen Sähkölaitos,,61.4991,23.7871,gppd
+136204,Nokia kombi power station,Gas,72.0,"MW, basis not stated",operating,1997.0,Leppäkosken Sähkö Oy [100%],,61.47432,23.4966,"gem_gogpt, gppd"
+136205,Nuojua hydroelectric plant,Hydro,81.0,"MW, basis not stated",operating,1954.0,Fortum Oyj [100%],,64.5774,26.713,"gem_hydro, gppd"
+136206,Oksava,Hydro,3.0,"MW, basis not stated",,,Vattenfall Sähköntuotanto oy,,63.75,25.3333,gppd
+136207,Olkiluoto nuclear power plant,Nuclear,3560.0,"MW, basis not stated",operating,1979.0,Teollisuuden Voima Oyj [100%],Teollisuuden Voima,61.2356,21.4372,"gem_nuclear, gppd"
+136208,Olkiluoto kt,"Other (biomass, waste, geothermal, ...)",100.5,"MW, basis not stated",,,Fingrid Oyj,,61.2371,21.4433,gppd
+136209,Olkiluoto tv,Wind,1.0,"MW, basis not stated",,,Teollisuuden Voima Oyj,,61.2369,21.4408,gppd
+136210,Ossauskoski hydroelectric plant,Hydro,124.0,"MW, basis not stated",operating,1965.0,Kemijoki Oy [100%],Kemijoki,66.1558,25.1255,"gem_hydro, gppd"
+136211,Oulu Mill power station,"Other (biomass, waste, geothermal, ...)",105.0,"MW, basis not stated",operating,1991.0,Stora Enso Oyj [100%],,64.9969,25.4304,"gem_bioenergy, gppd"
+136213,Oulunsalo Riutunkari tv,Wind,10.3,"MW, basis not stated",,,Innopower Oy,,64.9346,25.4112,gppd
+136214,Padinki,Hydro,1.0,"MW, basis not stated",,,Korpelan Voima kuntayhtymä,,64.7,24.5833,gppd
+136215,Pahkakoski hydroelectric plant,Hydro,42.0,"MW, basis not stated",operating,1961.0,PVO Vesivoima Oy [100%],,65.35001,26.0833,"gem_hydro, gppd"
+136216,Palokki,Hydro,6.8,"MW, basis not stated",,,Pohjois-Karjalan Sähkö Oy,,62.4333,28.6,gppd
+136217,Pamilo hydroelectric plant,Hydro,94.0,"MW, basis not stated",operating,1955.0,Vattenfall AB [100%],,62.801,30.4283,"gem_hydro, gppd"
+136218,Pankakoski,Hydro,15.0,"MW, basis not stated",,,Kemijoki Oy,,63.3167,30.15,gppd
+136219,Patalankoski,Hydro,2.4,"MW, basis not stated",,,UPM-Kymmene Oyj,,62.8167,30.4167,gppd
+136220,Peltokoski,Hydro,2.3,"MW, basis not stated",,,Koskienergia Koskivoima Oy,,63.85,23.3667,gppd
+136221,Permantokoski,Hydro,14.0,"MW, basis not stated",,,Kemijoki Oy,,66.5,25.7167,gppd
+136222,Pietarsaari power station,"Other (biomass, waste, geothermal, ...)",95.0,"MW, basis not stated",operating,2004.0,UPM-Kymmene Oyj [100%],Wisapower,63.70091,22.71211,"gem_bioenergy, gppd"
+136223,Pirttikoski,Hydro,131.0,"MW, basis not stated",,,Kemijoki Oy,,66.5,25.7167,gppd
+136224,Pori,"Other (biomass, waste, geothermal, ...)",81.4,"MW, basis not stated",,,Porin Prosessivoima Oy,,61.4833,21.7833,gppd
+136225,Portimokoski,Hydro,11.0,"MW, basis not stated",,,Tornionlaakson Voima Oy-,,61.9,23.05,gppd
+136226,Porttipahta hydroelectric plant,Hydro,41.0,"MW, basis not stated",operating,1981.0,Kemijoki Oy,,67.4167,26.60001,"gem_hydro, gppd"
+136227,Porvoo Refinery power station,Oil,200.0,"MW, basis not stated",operating,2007.0,Kilpilahden Voimalaitos Oy [100%],,60.30734,25.49704,"gem_gogpt, gppd"
+136228,Tolkkinen power station,Oil,40.0,"MW, basis not stated",operating,,Fingrid Oyj [100%],,60.3252,25.5789,"gem_gogpt, gppd"
+136229,Porvoo power station,Gas,80.0,"MW, basis not stated",operating,1998.0,Fingrid Oyj [100%],,60.3125,25.5248,"gem_gogpt, gppd"
+136230,Puntarikoski,Hydro,6.9,"MW, basis not stated",,,Pohjois-Karjalan Sähkö Oy,,62.6667,29.6667,gppd
+136231,Pursiala power station,"Other (biomass, waste, geothermal, ...)",46.0,"MW, basis not stated",operating,1990.0,Etelä-Savon Energia Oy [100%],Etelä-Savon Energia,61.6758892,27.2891701,"gem_bioenergy, gppd"
+136232,Raasakka hydroelectric plant,Hydro,60.0,"MW, basis not stated",operating,1971.0,Pohjan Voima Oy,PVO Vesivoima,65.4667,27.5167,"gem_hydro, gppd"
+136233,Rauhalahti power station,"Other (biomass, waste, geothermal, ...)",87.0,"MW, basis not stated",operating,1986.0,Alva Rauhalahti Oy [100%],Alva Rauhalahti,62.238147,25.81093,"gem_bioenergy, gppd"
+136234,Rauma power station,"Other (biomass, waste, geothermal, ...)",76.0,"MW, basis not stated",operating,2006.0,Rauman Biovoima Oy [100%],,61.11792,21.4775,"gem_bioenergy, gppd"
+136235,Metsä Rauma power station,"Other (biomass, waste, geothermal, ...)",75.0,"MW, basis not stated",operating,1996.0,Metsä Fibre Oy [100%],,61.1113,21.4648,"gem_bioenergy, gppd"
+136236,Ristiina,"Other (biomass, waste, geothermal, ...)",8.5,"MW, basis not stated",,,Järvi-Suomen Voima Oy,,63.1,28.1833,gppd
+136237,Ruskeakoski,Hydro,3.3,"MW, basis not stated",,,Pohjois-Karjalan Sähkö Oy,,62.4167,30.45,gppd
+136238,Saario,Hydro,1.6,"MW, basis not stated",,,Pohjois-Karjalan Sähkö Oy,,62.25,30.5,gppd
+136239,Sallila,Hydro,1.2,"MW, basis not stated",,,Sallila Energia Oy,,62.3667,29.4333,gppd
+136240,Salmisaari B,Coal,163.0,"MW, basis not stated",retired,,Helsingin Energia,,60.1656,24.9048,gppd
+136241,Salo,"Other (biomass, waste, geothermal, ...)",13.5,"MW, basis not stated",,,Voimavasu Oy,,60.3833,23.1333,gppd
+136242,Seitakorva hydroelectric plant,Hydro,144.0,"MW, basis not stated",operating,1963.0,Kemijoki Oy [100%],Kemijoki,66.4052,27.3301,"gem_hydro, gppd"
+136243,Seitenoikea hydroelectric plant,Hydro,39.0,"MW, basis not stated",operating,1961.0,Fortum Oyj [100%],Fortum,64.6167,28.4833,"gem_hydro, gppd"
+136244,Siikakoski,Hydro,1.8,"MW, basis not stated",,,KSS Energia Oy,,62.5667,26.4,gppd
+136245,Simpele,"Other (biomass, waste, geothermal, ...)",34.5,"MW, basis not stated",,,Metsä Board Oyj,,61.4333,29.3667,gppd
+136246,Soilu,Hydro,1.8,"MW, basis not stated",,,Koskienergia Koskivoima Oy,,62.5667,26.4,gppd
+136247,Soininkoski,Hydro,1.42,"MW, basis not stated",,,Killin Voima Oy,,65.6167,25.3167,gppd
+136248,Sopenkorpi,Oil,14.5,"MW, basis not stated",,,Lahti Energia Oy,,60.9827,25.6615,gppd
+136249,Sotkamo,"Other (biomass, waste, geothermal, ...)",1.3,"MW, basis not stated",,,Vapo Oy,,64.1333,28.4167,gppd
+136250,Summa wind farm (Finland),Wind,12.0,"MW, basis not stated",operating,2010.0,Haminan Energia Oy [100%],,60.5339,27.1324,"gem_wind, gppd"
+136251,Sunila,"Other (biomass, waste, geothermal, ...)",35.7,"MW, basis not stated",,,Stora Enso Oyj,,61.0,28.3,gppd
+136252,Suomenoja power station,Coal,170.0,"MW, basis not stated",retired,1981.0,Fortum Oyj,,60.1483,24.7183,gppd
+136253,Tahkoluoto Offshore tv,Wind,2.3,"MW, basis not stated",,,Suomen Hyötytuuli Oy,,61.4833,21.7833,gppd
+136254,Tahkoluoto tv,Wind,3.0,"MW, basis not stated",,,Tuuliwatti Oy,,61.4833,21.7833,gppd
+136255,Tainionkoski hydroelectric plant,Hydro,62.0,"MW, basis not stated",operating,1949.0,Fortum Oyj,Fortum Power and Heat,61.2104,28.7834,"gem_hydro, gppd"
+136256,Taivalkoski,Hydro,133.0,"MW, basis not stated",,,Kemijoki Oy,,62.4833,22.9,gppd
+136257,Tako T2 ja T5,Gas,16.5,"MW, basis not stated",,,Metsä Board Oyj,,61.4991,23.7871,gppd
+136258,Tammerkoski,Hydro,8.6,"MW, basis not stated",,,Tampereen Sähkölaitos,,61.4991,23.7871,gppd
+136259,Tampella ve,Hydro,3.01,"MW, basis not stated",,,Tampereen Sähkölaitos,,61.5037,23.7659,gppd
+136260,Tervasaari ve,Hydro,3.0,"MW, basis not stated",,,UPM-Kymmene Oyj,,61.2642,24.0312,gppd
+136261,Tolkkinen  Biolaitos,"Other (biomass, waste, geothermal, ...)",11.3,"MW, basis not stated",,,Porvoon Energia Oy,,60.3923,25.6651,gppd
+136262,Tolkkinen 1,"Other (biomass, waste, geothermal, ...)",7.8,"MW, basis not stated",,,Porvoon Energia Oy,,60.3923,25.6651,gppd
+136263,Toppila 1 ja 2,"Other (biomass, waste, geothermal, ...)",195.0,"MW, basis not stated",,,Oulun Energia,,65.0124,25.4682,gppd
+136264,Tornio,"Other (biomass, waste, geothermal, ...)",39.3,"MW, basis not stated",,,Tornion Voima Oy,,65.8481,24.1466,gppd
+136265,Puuska wind farm,Wind,46.0,"MW, basis not stated",operating,2010.0,Rajakiiri Oy [100%],,65.7506,24.7506,"gem_wind, gppd"
+136266,Uimaharju Enocell power station,"Other (biomass, waste, geothermal, ...)",107.0,"MW, basis not stated",operating,2014.0,Stora Enso Oyj [100%],,62.9212,30.2292,"gem_bioenergy, gppd"
+136267,Uljua,Hydro,3.7,"MW, basis not stated",,,Vattenfall Sähköntuotanto oy,,64.3333,25.85,gppd
+136268,Utanen hydroelectric plant,Hydro,58.0,"MW, basis not stated",operating,1957.0,Fortum Oyj,Fortum Power and Heat,64.7333,26.5001,"gem_hydro, gppd"
+136269,Uusikaupunki,Oil,14.2,"MW, basis not stated",,,Yara Suomi Oy,,60.8004,21.4084,gppd
+136270,Vaaja,Hydro,3.6,"MW, basis not stated",,,SUUR-SAVON SÄHKÖ Oy,,63.096,21.6158,gppd
+136272,Valajaskosken hydroelectric plant,Hydro,101.0,"MW, basis not stated",operating,1960.0,Kemijoki Oy [100%],Kemijoki,66.4241,25.5393,"gem_hydro, gppd"
+136273,Vanaja power station,Oil,50.0,"MW, basis not stated",operating,,Fingrid Oyj [100%],,60.9746,24.5052,"gem_gogpt, gppd"
+136274,Vaskiluoto 2,Coal,230.0,"MW, basis not stated",,,Vaskiluodon Voima Oy,,63.0914,21.5539,gppd
+136275,Vaskiluoto kt,Oil,26.0,"MW, basis not stated",,,Fingrid Oyj,,63.0453,21.7863,gppd
+136276,Veitsiluoto,"Other (biomass, waste, geothermal, ...)",90.0,"MW, basis not stated",,,Stora Enso Oyj,,65.7364,24.5637,gppd
+136277,Venetpalo,Hydro,1.8,"MW, basis not stated",,,Vattenfall Sähköntuotanto oy,,63.9,25.7833,gppd
+136278,Verla 1 ja 2,Hydro,3.0,"MW, basis not stated",,,KSS Energia Oy,,61.0667,26.6333,gppd
+136279,Vihtakoski,Hydro,1.5,"MW, basis not stated",,,Pohjois-Karjalan Sähkö Oy,,62.3833,30.4667,gppd
+136280,Voikkaa hydroelectric plant,Hydro,33.0,"MW, basis not stated",operating,1962.0,UPM Energy Oy,,60.9384,26.5978,"gem_hydro, gppd"
+136281,Vuolenkoski ve,Hydro,9.5,"MW, basis not stated",,,Myllykoski Paper Oy,,61.0833,26.1333,gppd
+136282,Vuosaari power station,Gas,648.0,"MW, basis not stated",operating,1991.0,Helen Oy [100%],,60.22032,25.16966,"gem_gogpt, gppd"
+136284,Ylivieska,"Other (biomass, waste, geothermal, ...)",6.2,"MW, basis not stated",,,Oy Perhonjoki AB,,64.0833,24.55,gppd
+153844,Kauhava BESS,Storage (BESS),50.0,"MW, basis not stated",,2026.0,,Nala Renewables,63.112125,22.947084,osm
+153845,,Storage (BESS),1.25,"MW, basis not stated",,2025.0,,Elenia,61.178442,24.624404,osm
+171039,KWH Mirka solkraftverk,Solar PV,2.5,"MW, basis not stated",,,,KWH Mirka,63.386086,22.62835,osm
+178113,The Deck,Data center,,,,,,Ficolo,61.497896,23.77571,osm_dc
+181414,Easylinehost Finland Oy,Data center,,,,,,,62.894175,27.659297,osm_dc
+181420,Tietokettu,Data center,,,,,,Tietokettu,61.315316,23.757195,osm_dc
+180872,CSC – IT Center for Science,Data center,,,,,,CSC,64.231635,27.696506,osm_dc
+181471,LUMI (supercomputer),Data center,,,,,,EuroHPC/CSC,64.23197,27.695611,osm_dc
+176960,Elisa,Data center,,,,,,,61.493969,23.756213,osm_dc
+176057,Equinix Helsinki HE3,Data center,,,,,,Equinix,60.18496,24.968412,osm_dc
+176058,Equinix Helsinki HE4,Data center,,,,,,Equinix,60.283906,24.838143,osm_dc
+176059,Equinix Data Center HE5,Data center,,,,,,Equinix,60.221372,24.985589,osm_dc
+178114,Verne Global HELSINKI,Data center,,,,,,Verne Global,60.303433,25.101156,osm_dc
+176706,Equinix Data Center HE6,Data center,,,,,,Equinix,60.203124,24.778531,osm_dc
+182425,,Data center,,,,,,,60.436554,22.257402,osm_dc
+177181,Hetzner data center - HEL1,Data center,,,,,,Hetzner Finland Oy,60.342247,25.031223,osm_dc
+183447,,Data center,,,,,,,60.342654,25.030112,osm_dc
+183448,,Data center,,,,,,,60.342933,25.029805,osm_dc
+183449,,Data center,,,,,,,60.343213,25.029482,osm_dc
+178414,Telia HDC,Data center,,,,,,Telia Finland Oyj,60.215915,24.877717,osm_dc
+183952,Global DC OY,Data center,,,,,,Yandex,60.628928,25.263959,osm_dc
+184417,,Data center,,,,,,,60.342372,25.030395,osm_dc
+178115,Ficolo The Rock,Data center,,,,,,Ficolo,61.500129,21.89145,osm_dc
+184780,,Data center,,,,,,,60.342094,25.030712,osm_dc
+184797,Global DC OY,Data center,,,,,,,60.628897,25.262464,osm_dc
+178144,Equinix Data Center,Data center,,,,,,Equinix,60.20379,24.775658,osm_dc
+185605,,Data center,,,,,,,60.34181,25.031032,osm_dc
+185606,,Data center,,,,,,,60.341485,25.031378,osm_dc
+185631,,Data center,,,,,,,60.176624,24.000807,osm_dc
+185813,,Data center,,,,,,,62.804243,22.87034,osm_dc
+185873,,Data center,,,,,,,61.71487,27.327689,osm_dc
+185874,,Data center,,,,,,,61.714505,27.329968,osm_dc
+185890,Pure DC SJK01,Data center,,,,,,Pure Data Centres Group,62.721228,22.885404,osm_dc
+186143,Alussuo,Data center,,,,,,Tuike Finland Oy,64.107749,27.161862,osm_dc
+205503,Callio solar project II,Solar PV,13.0,"MW, basis not stated",operating,2025.0,,,63.6606,26.0258,gem_gspt
+205504,Flakanasa Solpark 2 solar project,Solar PV,1.6,"MW, basis not stated",operating,2024.0,,,63.6005,22.7977,gem_gspt
+205506,Honkisaarenneva solar farm,Solar PV,36.0,MWdc,construction,2026.0,Solarigo Oy; Skarta Energy,,62.8927,23.4716,gem_gspt
+205512,Kannuksen Hietakangas solar project II,Solar PV,4.0,"MW, basis not stated",operating,2024.0,,,63.9214,24.0826,gem_gspt
+205517,Liesoja solar project,Solar PV,4.6,"MW, basis not stated",construction,,,,65.3009,25.4383,gem_gspt
+205518,Liimaniemen sähköliittymä solar project,Solar PV,4.6,"MW, basis not stated",construction,,,,62.0988,29.9126,gem_gspt
+205519,Loukkaanaro solar project,Solar PV,17.6,"MW, basis not stated",construction,,,,64.7506,26.536,gem_gspt
+205520,Nokian Renkaat solar project,Solar PV,1.1,"MW, basis not stated",operating,2021.0,,,61.5,23.5444,gem_gspt
+205521,Paarmala solar project,Solar PV,4.4,"MW, basis not stated",construction,,,,64.6434,24.502,gem_gspt
+205522,Pälkänevedentie solar project,Solar PV,5.0,"MW, basis not stated",operating,2024.0,,,61.3243,24.2915,gem_gspt
+205528,SunSulkava solar project,Solar PV,4.0,"MW, basis not stated",operating,2023.0,,,61.7986,28.3197,gem_gspt
+205529,Tervajoensuo solar farm,Solar PV,130.0,MWdc,construction,2026.0,3Flash Solar Oy,,62.1188,27.7981,gem_gspt
+205530,Tokmanni Moreeni solar project,Solar PV,1.3,"MW, basis not stated",operating,2023.0,,,60.6348,25.2827,gem_gspt
+205531,Tokmanni logistiikkakeskus solar project,Solar PV,1.3,"MW, basis not stated",operating,2024.0,,,60.6297,25.271,gem_gspt
+205532,Utajärvi solar farm,Solar PV,103.2,MWac,construction,2026.0,Skarta Energy; Utajärvi Solarpark Oy [100%],,64.7042,26.3357,gem_gspt
+205534,Vihreäsaari Vaihe2 solar project,Solar PV,4.4,"MW, basis not stated",operating,2023.0,,,65.0112,25.4165,gem_gspt
+205535,Vimpari solar project,Solar PV,8.8,"MW, basis not stated",construction,,,,64.7855,25.9489,gem_gspt
+255003,Ajos Retrofit wind farm,Wind,43.0,"MW, basis not stated",operating,2016.0,IKEA [100%],,65.668,24.549,gem_wind
+255004,Alajoki-Peuralinna wind farm,Wind,84.0,"MW, basis not stated",operating,2024.0,Suomen Hyötytuuli Oy [100%],,63.0982,24.3665,gem_wind
+255005,Alavieska wind farm,Wind,30.0,"MW, basis not stated",operating,2016.0,Saarenkylä Tuulipuisto Oy [100%],,64.2163,24.3355,gem_wind
+255006,Annankangas wind farm,Wind,35.0,"MW, basis not stated",operating,2017.0,Suomen Hyötytuuli Oy [100%],,64.5029,24.8572,gem_wind
+255007,Björkliden wind farm,Wind,40.4,"MW, basis not stated",operating,2024.0,PROKON Wind Energy Finland Oy [20%]; Neoen Renewables Finland Oy [80%],,62.6135,21.3214,gem_wind
+255008,Haapajärvi wind farm,Wind,23.0,"MW, basis not stated",operating,2017.0,Nuveen Infrastructure [100%],,63.7886,25.3779,gem_wind
+255009,Haapalamminkangas wind farm,Wind,28.0,"MW, basis not stated",operating,2023.0,BlackRock Real Assets [100%],,62.7798,25.1964,gem_wind
+255010,Hallakangas wind farm,Wind,45.0,"MW, basis not stated",operating,2023.0,BlackRock Real Assets [100%],,63.0741,24.8503,gem_wind
+255011,Halmekangas wind farm,Wind,38.0,"MW, basis not stated",operating,2017.0,Exilion Tuuli Ky [100%],,65.6461,25.1511,gem_wind
+255012,Hankilannevan wind farm,Wind,44.8,"MW, basis not stated",operating,2022.0,Puhuri Oy [100%],,64.0778,25.3728,gem_wind
+255013,Hautakangas wind farm,Wind,46.0,"MW, basis not stated",operating,2023.0,BlackRock Real Assets [100%],,63.3908,25.097,gem_wind
+255014,Hedet wind farm,Wind,81.0,"MW, basis not stated",operating,2019.0,PROKON Wind Energy Finland Oy [20%]; Neoen SA [80%],,62.6307,21.3798,gem_wind
+255015,Hirvineva wind farm,Wind,19.0,"MW, basis not stated",operating,2020.0,Winda Energy Oy [100%],,64.7309,25.2307,gem_wind
+255016,Humppila-Urjalan wind farm,Wind,25.8,"MW, basis not stated",operating,2022.0,Ilmatar Energy Oy [100%],,61.5559,22.6216,gem_wind
+255017,Illevaara wind farm,Wind,30.0,"MW, basis not stated",operating,2023.0,ABO Wind Oy,,64.5872,28.5498,gem_wind
+255018,Ilmajoki Santavuori wind farm,Wind,56.0,"MW, basis not stated",operating,2016.0,EPV Energia Oy [100%],,62.644,22.4942,gem_wind
+255019,Isokangas wind farm,Wind,29.5,"MW, basis not stated",operating,2024.0,Exilion Tuuli Ky [100%],,65.5779,25.2807,gem_wind
+255020,Isokeidas wind farm,Wind,31.0,"MW, basis not stated",operating,2023.0,Ilmatar Energy Oy [100%],,62.0755,21.6473,gem_wind
+255021,Isoneva wind farm,Wind,126.0,"MW, basis not stated",operating,2022.0,Taaleri Energia Funds Management Oy [100%],,64.7107,24.9813,gem_wind
+255022,Jäkäläkangas wind farm,Wind,30.0,"MW, basis not stated",operating,2023.0,Ilmatar Service Oy [100%],,62.2626,22.7889,gem_wind
+255023,Jakoistenkallio wind farm,Wind,29.0,"MW, basis not stated",operating,2021.0,Luxcara GmbH [100%],,63.8926,24.7506,gem_wind
+255024,Jäneskeidas wind farm,Wind,26.0,"MW, basis not stated",operating,2015.0,Gigawatti Oy [100%],,61.858,21.7042,gem_wind
+255025,Jokela wind farm,Wind,36.0,"MW, basis not stated",operating,2015.0,WPD Finland [100%],,64.3097,23.9776,gem_wind
+255026,Joukhaisselkä-Tuore Kulvakkoselkä wind farm,Wind,27.0,"MW, basis not stated",operating,2015.0,Allianz SE [100%],,67.3546,26.2262,gem_wind
+255027,Jouttikallio wind farm,Wind,21.0,"MW, basis not stated",operating,2016.0,Allianz SE [100%],,62.9216,23.0679,gem_wind
+255028,Juurakko wind farm,Wind,40.0,"MW, basis not stated",operating,2022.0,VSB Uusiutuva Energia Suomi Oy [100%],,64.261,23.9505,gem_wind
+255029,Kalajoki wind farm,Wind,20.0,"MW, basis not stated",operating,2016.0,Exilion Tuuli Ky [100%],,64.2726,24.0517,gem_wind
+255030,Kalax wind farm,Wind,90.0,"MW, basis not stated",operating,2020.0,Fortum Oyj [100%],,62.5252,21.2809,gem_wind
+255031,Kalistanneva (Helen) wind farm,Wind,165.0,"MW, basis not stated",operating,2024.0,Helen Oy; Ålandsbanken Tuulivoima erikoissijoitusrahasto,,62.6171,22.3992,gem_wind
+255032,Kankaanpää Kooninkallio wind farm,Wind,27.0,"MW, basis not stated",operating,2016.0,Taaleri Energia Funds Management Oy [100%],,61.9332,22.3132,gem_wind
+255033,Kantti Karvia wind farm,Wind,24.0,"MW, basis not stated",operating,2016.0,Taaleri Energia Funds Management Oy [100%],,62.0962,22.5728,gem_wind
+255034,Karahka wind farm,Wind,147.5,"MW, basis not stated",operating,2024.0,Ålandsbanken [49%]; Helen Oy [51%],,64.3337,24.8026,gem_wind
+255035,Karhunnevankangas wind farm,Wind,188.0,"MW, basis not stated",operating,2022.0,WPD Finland [100%],,64.3537,24.2552,gem_wind
+255036,Karstula Korkeakangas wind farm,Wind,43.0,"MW, basis not stated",operating,2022.0,OX2 AB; Aquila Capital,,62.9136,24.5433,gem_wind
+255037,Kaukanen wind farm,Wind,45.0,"MW, basis not stated",operating,2023.0,Puhuri Oy [100%],,63.9008,23.917,gem_wind
+255038,Keso wind farm,Wind,42.0,"MW, basis not stated",operating,2023.0,Puhuri Oy [100%],,64.1379,25.3658,gem_wind
+255039,Kirkkokallio wind farm,Wind,22.0,"MW, basis not stated",operating,2013.0,Goodyields Capital; Access Capital Partners,,61.9638,22.2962,gem_wind
+255040,Kitkiäisvaara wind farm,Wind,36.0,"MW, basis not stated",operating,2014.0,Exilion Tuuli Ky [100%],,66.1322,24.0477,gem_wind
+255041,Kivivaara-Peuravaara (Taaleri) wind farm,Wind,24.0,"MW, basis not stated",operating,2016.0,Taaleri Energia Funds Management Oy [100%],,64.7095,28.704,gem_wind
+255042,Koiramäki wind farm,Wind,29.5,"MW, basis not stated",operating,2024.0,Renantis SpA [100%],,62.9369,24.9554,gem_wind
+255043,Kokkoneva (Aneo) wind farm,Wind,43.0,"MW, basis not stated",operating,2022.0,Aneo,ABO Wind,64.3119,26.079,gem_wind
+255044,Konttisuo wind farm,Wind,30.0,"MW, basis not stated",operating,2022.0,Energiequelle GmbH [100%],,62.7292,24.4296,gem_wind
+255045,Kopsa wind farm,Wind,54.0,"MW, basis not stated",operating,2013.0,SUSI Partners AG; Puhuri Oy [100%],,64.5341,24.7028,gem_wind
+255046,Korpilevonmäki wind farm,Wind,38.4,"MW, basis not stated",operating,2025.0,Ilmatar Energy Oy [100%],,61.1625,22.4577,gem_wind
+255047,Kristinestad Norr wind farm,Wind,129.2,"MW, basis not stated",operating,2024.0,Fortum Oyj [60%]; Helen Oy [40%],,62.3514,21.492,gem_wind
+255048,Kröpuln wind farm,Wind,30.0,"MW, basis not stated",operating,2021.0,Infracapital [100%],,63.4402,22.3002,gem_wind
+255049,Kuljunniemi wind farm,Wind,11.5,"MW, basis not stated",operating,2004.0,Suomen Hyötytuuli Oy [100%],,64.6335,24.3853,gem_wind
+255050,Kuolavaara-Keulakkopää wind farm,Wind,51.0,"MW, basis not stated",operating,2015.0,Allianz SE [100%],,67.6372,25.7362,gem_wind
+255051,Kuuronkallio wind farm,Wind,58.8,"MW, basis not stated",operating,2019.0,Commerz Real AG [100%],,63.865,23.9176,gem_wind
+255052,Kytölä wind farm,Wind,20.0,"MW, basis not stated",operating,2015.0,Taaleri Energia Funds Management Oy [100%],,64.2534,24.2274,gem_wind
+255053,Lakiakangas wind farm,Wind,136.0,"MW, basis not stated",operating,2019.0,CPC Finland Oy [100%]; Helen Oy; CPC Finland Oy,,62.1594,21.7231,gem_wind
+255054,Lålax wind farm,Wind,25.0,"MW, basis not stated",construction,2026.0,Axpo Holding AG [100%],,63.205,22.3046,gem_wind
+255055,Långmossan wind farm,Wind,30.0,"MW, basis not stated",operating,2020.0,IKEA [100%],,62.8592,21.5762,gem_wind
+255056,Läntinen wind farm,Wind,80.0,"MW, basis not stated",operating,2023.0,BlackRock Real Assets [100%],,64.182,23.921,gem_wind
+255057,Lappfjärd wind farm,Wind,192.0,"MW, basis not stated",operating,2022.0,CPC Finland Oy; Prime Capital AG,,62.2736,21.3731,gem_wind
+255058,Latamäki wind farm,Wind,18.0,"MW, basis not stated",operating,2014.0,Exilion Tuuli Ky [100%],,61.7335,25.7837,gem_wind
+255059,Leppävirta wind farm,Wind,10.0,"MW, basis not stated",operating,2017.0,Ilmatar Energy Oy [100%],,62.3409,28.0702,gem_wind
+255060,Lestijärvi wind farm,Wind,455.0,"MW, basis not stated",construction,2026.0,Kuopion Energia Oy [10%]; Kymppivoima Oy [65%]; Oulun Energia Oy [25%],,63.4701,24.6884,gem_wind
+255061,Louhukangas wind farm,Wind,142.6,"MW, basis not stated",operating,2023.0,Ilmatar Energy Oy [100%],,63.0112,24.1308,gem_wind
+255062,Lumivaara 2 wind farm,Wind,56.0,"MW, basis not stated",operating,2024.0,Prokon [20%]; Neoen SA [80%],,64.6829,28.4841,gem_wind
+255063,Lumivaara wind farm,Wind,45.0,"MW, basis not stated",operating,2023.0,Energiequelle GmbH [100%],,64.6497,28.2387,gem_wind
+255064,Maaselänkangas wind farm,Wind,41.3,"MW, basis not stated",operating,2024.0,WPD Finland [100%],,64.2816,24.6914,gem_wind
+255065,Mäkikankaan wind farm,Wind,33.0,"MW, basis not stated",operating,2016.0,WPD Finland [100%],,64.363,24.0586,gem_wind
+255066,Mastokangas wind farm,Wind,68.0,"MW, basis not stated",operating,2022.0,Aquila Capital [100%],,64.5735,24.8048,gem_wind
+255067,Matkussaari wind farm,Wind,148.5,"MW, basis not stated",operating,2024.0,Valorem SA,,62.6351,22.0911,gem_wind
+255068,Merkkikallio (Renewable Power Capital) wind farm,Wind,82.5,"MW, basis not stated",operating,2023.0,Renewable Power Capital [100%],,63.1248,21.6941,gem_wind
+255069,Metsäla Kristiinankaupunki wind farm,Wind,117.0,"MW, basis not stated",operating,2017.0,EPV Energia Oy [100%],,62.0992,21.5638,gem_wind
+255070,Metsälamminkangas wind farm,Wind,132.0,"MW, basis not stated",operating,2022.0,Lundin Energy; Sval Energi AS,,64.2926,26.7276,gem_wind
+255071,Mikonkeidas wind farm,Wind,106.0,"MW, basis not stated",construction,2026.0,Energiequelle GmbH [100%],,62.0701,21.6053,gem_wind
+255072,Möksy wind farm,Wind,78.0,"MW, basis not stated",operating,2023.0,Ilmatar Energy Oy [100%],,63.0112,24.1308,gem_wind
+255073,Mörknässkogen wind farm,Wind,30.0,"MW, basis not stated",operating,2023.0,Low Carbon Investment Management Ltd [100%],,63.078,21.7864,gem_wind
+255074,Murtomäki wind farm,Wind,90.0,"MW, basis not stated",operating,2023.0,YIT Rakennus Oy; Ålandsbanken,OX2,63.7019,25.7522,gem_wind
+255075,Murtotuuli wind farm,Wind,126.0,"MW, basis not stated",operating,2022.0,Taaleri Energia Funds Management Oy [100%],,66.1093,28.1651,gem_wind
+255076,Mustaisneva wind farm,Wind,20.0,"MW, basis not stated",operating,2016.0,SPC 2-Mustaisneva Oy [100%],,62.4034,21.9542,gem_wind
+255077,Mustalamminmäki wind farm,Wind,29.5,"MW, basis not stated",operating,2024.0,Renantis SpA [100%],,62.8529,24.9152,gem_wind
+255078,Mustilankangas wind farm,Wind,73.0,"MW, basis not stated",operating,2015.0,Exilion Tuuli Ky [100%],,64.2726,24.0517,gem_wind
+255079,Mutkalampi wind farm,Wind,403.8,"MW, basis not stated",operating,2022.0,PROKON Wind Energy Finland Oy; Neoen SA,,63.9008,23.917,gem_wind
+255080,Muukko wind farm,Wind,21.0,"MW, basis not stated",operating,2013.0,Exilion Tuuli Ky [100%],,61.0975,28.4077,gem_wind
+255081,Myllykangas wind farm,Wind,54.0,"MW, basis not stated",operating,2015.0,Hana Financial Investment Co Ltd; Korea Investments & Securities Co Ltd,,65.5519,25.3283,gem_wind
+255082,Niinimäki wind farm,Wind,145.2,"MW, basis not stated",operating,2025.0,OX2 AB [100%],,62.3996,27.0329,gem_wind
+255083,Nikkarinkaarto wind farm,Wind,35.0,"MW, basis not stated",operating,2016.0,Suomen Hyötytuuli Oy [100%],,64.4243,24.8354,gem_wind
+255084,Norrskogen wind farm,Wind,102.0,"MW, basis not stated",operating,2022.0,EPV Energia Oy [100%],,62.5823,21.2984,gem_wind
+255085,Nuolivaara wind farm,Wind,97.0,"MW, basis not stated",operating,2023.0,WPD Finland [100%],,66.7161,27.4334,gem_wind
+255086,Olhava Nyby wind farm,Wind,17.0,"MW, basis not stated",operating,2014.0,Hana Financial Investment Co Ltd; Korea Investments & Securities Co Ltd,,65.5075,25.3346,gem_wind
+255087,Olhava wind farm,Wind,34.0,"MW, basis not stated",operating,2012.0,Aquila Capital [100%],,65.4791,25.3748,gem_wind
+255088,Oltava wind farm,Wind,91.0,"MW, basis not stated",operating,2020.0,Taaleri Energia Funds Management Oy [100%],,64.9522,25.6971,gem_wind
+255089,Onkalo wind farm,Wind,10.0,"MW, basis not stated",operating,2017.0,Exilion Tuuli Ky [100%],,65.6132,25.0919,gem_wind
+255090,Oosinselkä wind farm,Wind,93.0,"MW, basis not stated",operating,2024.0,Gigawatti Oy [100%],,61.4086,21.5978,gem_wind
+255091,Pahkakoski wind farm,Wind,186.0,"MW, basis not stated",operating,2025.0,Ilmatar Energy Oy [100%],,65.3207,26.0697,gem_wind
+255092,Pajukoski wind farm,Wind,30.0,"MW, basis not stated",operating,2015.0,Taaleri Energia Funds Management Oy [100%],,63.998,24.5216,gem_wind
+255093,Pajuperänkangas wind farm,Wind,90.0,"MW, basis not stated",operating,2023.0,NTR PLC [100%],,63.6499,25.2519,gem_wind
+255094,Palmanharju wind farm,Wind,15.0,"MW, basis not stated",operating,2023.0,Ilmatar Energy Oy [100%],,60.6493,23.5254,gem_wind
+255095,Palokangas wind farm,Wind,70.8,"MW, basis not stated",operating,2024.0,Exilion Tuuli Ky [100%],,65.5128,25.371,gem_wind
+255096,Paltusmäki wind farm,Wind,22.0,"MW, basis not stated",operating,2020.0,Energiequelle GmbH [100%],,63.2468,25.9209,gem_wind
+255097,Parhalahden wind farm,Wind,56.0,"MW, basis not stated",operating,2022.0,Puhuri Oy [100%],,64.4941,24.3211,gem_wind
+255098,Paskoonharju wind farm,Wind,118.0,"MW, basis not stated",operating,2022.0,EPV Energia Oy [100%],,62.5168,21.6815,gem_wind
+255099,Peittoonkorpi wind farm,Wind,50.0,"MW, basis not stated",operating,2013.0,Exilion Tuuli Ky [100%],,61.6349,21.6496,gem_wind
+255100,Perho wind farm,Wind,27.0,"MW, basis not stated",operating,2016.0,Taaleri Energia Funds Management Oy [100%],,63.2127,24.4739,gem_wind
+255101,Pihtipudas wind farm,Wind,29.0,"MW, basis not stated",operating,2021.0,Luxcara GmbH [100%],,63.2916,25.6046,gem_wind
+255102,Piiparinmäki wind farm,Wind,212.0,"MW, basis not stated",operating,2021.0,Glennmont Partners [100%],,64.1452,26.7515,gem_wind
+255103,Pjelax wind farm,Wind,251.6,"MW, basis not stated",operating,2023.0,Fortum Oyj [60%]; Helen Oy [40%],,62.4052,21.4842,gem_wind
+255104,Polusjärvi wind farm,Wind,43.0,"MW, basis not stated",operating,2022.0,Suomen Hyötytuuli Oy [100%],,64.4166,24.7047,gem_wind
+255105,Ponsivuori wind farm,Wind,30.0,"MW, basis not stated",operating,2019.0,IKEA [100%],,62.5109,22.4888,gem_wind
+255106,Puskakorpi wind farm,Wind,88.0,"MW, basis not stated",operating,2022.0,Smart Windpower Oy [100%],,64.3988,24.2213,gem_wind
+255108,Puutikankangas wind farm,Wind,44.0,"MW, basis not stated",operating,2022.0,OX2 AB; Renewable Power Capital,,63.8784,24.3029,gem_wind
+255109,Pyhajoki wind farm,Wind,26.0,"MW, basis not stated",operating,2016.0,NAEV Austria Beteiligungs GmbH [100%],,64.4663,24.2551,gem_wind
+255110,Pyhänkoski wind farm,Wind,13.0,"MW, basis not stated",operating,2015.0,Tunturivoima OY Ltd; Puhuri Oy,,64.3543,24.4768,gem_wind
+255111,Raahe Sarvankangas wind farm,Wind,48.0,"MW, basis not stated",operating,2017.0,Gigawatti Oy [100%],,64.5166,24.428,gem_wind
+255112,Rajavuori wind farm,Wind,90.0,"MW, basis not stated",construction,,EPV Energia Oy [100%],,62.8106,21.9301,gem_wind
+255113,Rasakangas wind farm,Wind,48.0,"MW, basis not stated",operating,2023.0,Ilmatar Energy Oy [100%],,62.6759,22.0888,gem_wind
+255114,Ratiperä wind farm,Wind,27.0,"MW, basis not stated",operating,2017.0,FP Lux Wind GMBH & CO Primus KG [100%],,61.8765,22.7531,gem_wind
+255115,Ribäcken wind farm,Wind,23.0,"MW, basis not stated",operating,2020.0,IKEA [100%],,62.8242,21.571,gem_wind
+255116,Ristiveto wind farm,Wind,14.0,"MW, basis not stated",operating,2013.0,Herrfors Oyj [100%],,64.3419,24.3899,gem_wind
+255117,Riutunkari wind farm,Wind,12.6,"MW, basis not stated",operating,2023.0,Pohjantuulen Voima Oy [100%],,65.0086,25.1961,gem_wind
+255118,Rustari wind farm,Wind,44.0,"MW, basis not stated",operating,2023.0,OX2 AB; Renewable Power Capital,,62.4465,22.6323,gem_wind
+255119,Salo Märynummi wind farm,Wind,15.0,"MW, basis not stated",operating,2014.0,Exilion Tuuli Ky; Restuuli Oy,,60.4609,23.0482,gem_wind
+255120,Sandbacka wind farm,Wind,92.4,"MW, basis not stated",operating,2025.0,Prime Green Energy Infrastructure Fund (PGEIF) [100%],,63.3453,22.4398,gem_wind
+255121,Saukkovaara wind farm,Wind,23.0,"MW, basis not stated",operating,2016.0,Encavis AG [100%],OX2,66.0098,28.7656,gem_wind
+255122,Saunamaa wind farm,Wind,34.0,"MW, basis not stated",operating,2021.0,Octopus Renewables Ltd [100%],,62.5739,22.1002,gem_wind
+255123,Siikajoki wind farm,Wind,243.2,"MW, basis not stated",operating,2024.0,Suomen Hyötytuuli Oy [100%],,64.7003,24.8113,gem_wind
+255124,Simo Leipiö wind farm,Wind,214.0,"MW, basis not stated",operating,2013.0,Tuuliwatti Oy [100%]; Gigawatti Oy [100%],,65.7072,25.0189,gem_wind
+255125,Soidinmäki wind farm,Wind,38.0,"MW, basis not stated",operating,2023.0,Aquila Capital [100%],,62.6646,24.9193,gem_wind
+255126,Storbacken wind farm,Wind,30.0,"MW, basis not stated",operating,2021.0,Infracapital [100%],,63.2983,22.4629,gem_wind
+255127,Storbötet wind farm,Wind,105.4,"MW, basis not stated",operating,2024.0,Prokon [20%]; Neoen SA [80%],,63.1867,22.2964,gem_wind
+255129,Suodenniemi (Eurowind) wind farm,Wind,13.0,"MW, basis not stated",operating,2022.0,Eurowind Energy A/S [100%],,61.451,22.8417,gem_wind
+255130,Suolakangas wind farm,Wind,38.0,"MW, basis not stated",operating,2021.0,Octopus Renewables Ltd [100%],,62.4045,22.3389,gem_wind
+255131,Suomussalmi wind farm,Wind,66.0,"MW, basis not stated",operating,2017.0,Taaleri Energia Funds Management Oy [100%],,64.7095,28.704,gem_wind
+255132,Svalskulla wind farm,Wind,15.0,"MW, basis not stated",operating,2014.0,Vindin AB [100%],,62.3475,21.3914,gem_wind
+255133,Tahkoluoto Offshore wind farm,Wind,42.0,"MW, basis not stated",operating,2017.0,Suomen Hyötytuuli Oy [100%],,61.6374,21.3956,gem_wind
+255134,Takanebacken wind farm,Wind,28.5,"MW, basis not stated",operating,2023.0,Energiequelle GmbH [100%],,62.7651,21.5938,gem_wind
+255135,Tohkoja wind farm,Wind,73.0,"MW, basis not stated",operating,2016.0,Tohkojan Tuulipuisto Oy [100%],,64.3122,23.9825,gem_wind
+255136,Tolpanvaara wind farm,Wind,76.5,"MW, basis not stated",operating,2023.0,Tolpanvaara Wind Farm Oy [100%],,65.2669,27.6292,gem_wind
+255137,Torkkola wind farm,Wind,53.0,"MW, basis not stated",operating,2015.0,EPV Energia Oy [100%],,63.0394,21.9884,gem_wind
+255138,Torvenkylä wind farm,Wind,35.0,"MW, basis not stated",operating,2022.0,Commerz Real AG [100%],,64.1382,23.7251,gem_wind
+255139,Tuppuraneva wind farm,Wind,13.0,"MW, basis not stated",construction,,Puhuri Oy [100%],,63.8732,24.4925,gem_wind
+255140,Tyrinselkä wind farm,Wind,29.0,"MW, basis not stated",operating,2016.0,Aquila Capital [100%],,60.8807,23.3126,gem_wind
+255141,Välikangas wind farm,Wind,101.0,"MW, basis not stated",operating,2021.0,Luxcara GmbH [100%],,63.7797,25.6167,gem_wind
+255142,Varevaara wind farm,Wind,30.0,"MW, basis not stated",operating,2013.0,Exilion Tuuli Ky [100%],,66.1418,24.8957,gem_wind
+255143,Vartinoja wind farm,Wind,22.0,"MW, basis not stated",operating,2015.0,Exilion Tuuli Ky [100%],,64.7841,24.9043,gem_wind
+255144,Västervik wind farm,Wind,55.8,"MW, basis not stated",operating,2023.0,Ilmatar Energy Oy [100%],,62.0729,21.4523,gem_wind
+255145,Verhonkulma wind farm,Wind,27.0,"MW, basis not stated",operating,2020.0,IKEA [100%],,60.6887,22.9894,gem_wind
+255146,Viinamäki wind farm,Wind,21.0,"MW, basis not stated",operating,2019.0,Exilion Tuuli Ky [100%],,65.6589,25.281,gem_wind
+255147,Voimamylly wind farm,Wind,25.8,"MW, basis not stated",operating,2023.0,Ilmatar Energy Oy [100%],,60.9774,23.34,gem_wind
+255148,Ykspihlaja wind farm,Wind,14.0,"MW, basis not stated",operating,2017.0,Aquila Capital [100%],,63.8686,23.0734,gem_wind
+264095,Reposaari wind farm,Wind,7.0,"MW, basis not stated",operating,2015.0,Suomen Hyötytuuli Oy [100%],,61.5584,21.6119,gem_wind
+266974,Isohaara hydroelectric plant,Hydro,128.0,"MW, basis not stated",operating,1949.0,Pohjolan Voima Oyj [100%],Pohjolan Voima,65.7928,24.5448,gem_hydro
+266975,Jylhämä hydroelectric plant,Hydro,55.0,"MW, basis not stated",operating,1952.0,Fortum Oyj,Fortum,64.5722,26.7811,gem_hydro
+266984,Montta hydroelectric plant,Hydro,47.0,"MW, basis not stated",operating,1957.0,Fortum Oyj,Fortum,64.8207,26.0145,gem_hydro
+266988,Pälli hydroelectric plant,Hydro,51.0,"MW, basis not stated",operating,1953.0,Fortum Oyj,Fortum,64.8435,26.1947,gem_hydro
+266990,Petäjäskoski hydroelectric plant,Hydro,182.0,"MW, basis not stated",operating,1957.0,Kemijoki Oy [100%],Kemijoki,66.2722,25.3374,gem_hydro
+266991,Pirttikoski hydroelectric plant,Hydro,152.0,"MW, basis not stated",operating,1959.0,Kemijoki Oy [100%],Kemijoki,66.3402,27.1514,gem_hydro
+266993,Pyhajoski hydroelectric plant,Hydro,149.0,"MW, basis not stated",operating,1949.0,Fortum Oyj [100%],Caverion,64.8463,26.0404,gem_hydro
+266998,Taivalkoski hydroelectric plant,Hydro,134.0,"MW, basis not stated",operating,1976.0,Kemijoki Oy [100%],Kemijoki,65.9308,24.7143,gem_hydro
+267001,Vanttauskoski hydroelectric plant,Hydro,95.0,"MW, basis not stated",operating,1972.0,Kemijoki Oy [100%],,66.3696,26.6871,gem_hydro
+270580,Äänekoski Bioproduct Mill power station,"Other (biomass, waste, geothermal, ...)",260.0,"MW, basis not stated",operating,2017.0,Metsä Fibre Oy [100%],,62.5908,25.7522,gem_bioenergy
+270581,Äänekoski power station,"Other (biomass, waste, geothermal, ...)",35.0,"MW, basis not stated",operating,2002.0,Metsä Fibre Oy [100%],,62.5978045,25.7324928,gem_bioenergy
+270628,Alholmens Kraft power station,"Other (biomass, waste, geothermal, ...)",265.0,"MW, basis not stated",operating,1991.0,Alholmens Kraft AB Oy [100%],,63.70426,22.70166,gem_bioenergy
+270735,Anjalankoski Mill power station,"Other (biomass, waste, geothermal, ...)",161.0,"MW, basis not stated",operating,,Stora Enso Publication Papers Oy Ltd [100%],,60.68694,26.81659,gem_bioenergy
+271663,Hämeenlinna power station,"Other (biomass, waste, geothermal, ...)",65.0,"MW, basis not stated",operating,1982.0,Loimua Oy [100%],,60.92924,24.6343,gem_bioenergy
+272061,Imatran Kaukopää power station,"Other (biomass, waste, geothermal, ...)",134.0,"MW, basis not stated",operating,1935.0,Stora Enso Oyj [100%],,61.248983,28.866395,gem_bioenergy
+272155,Jämsänkosk Mill power station,"Other (biomass, waste, geothermal, ...)",43.0,"MW, basis not stated",operating,,UPM Specialty Papers Oy [100%],,61.9148,25.1633,gem_bioenergy
+272160,Järvenpää power station,"Other (biomass, waste, geothermal, ...)",23.8,"MW, basis not stated",operating,2013.0,Tuusulanjärven Lämpö Oy [100%],,60.45541,25.12996,gem_bioenergy
+272339,Joensuu power station,"Other (biomass, waste, geothermal, ...)",47.0,"MW, basis not stated",operating,2022.0,Savon Voima Oyj [100%],,62.5934,29.8372,gem_bioenergy
+272383,Kaukas power station,"Other (biomass, waste, geothermal, ...)",67.0,"MW, basis not stated",operating,1991.0,UPM-Kymmene Oyj [100%],,61.0659,28.247,gem_bioenergy
+272392,Keljonlahti power station,"Other (biomass, waste, geothermal, ...)",190.0,"MW, basis not stated",operating,2010.0,Jyväskylän Voima Oy [100%],,62.19296,25.73558,gem_bioenergy
+272395,Kemi Bioproduct Mill power station,"Other (biomass, waste, geothermal, ...)",270.0,"MW, basis not stated",operating,2023.0,Metsä Fibre Oy [100%],Metsä Fibre,65.7613,24.522,gem_bioenergy
+272417,Kirkniemi Mill power station,"Other (biomass, waste, geothermal, ...)",128.0,"MW, basis not stated",operating,1997.0,Sappi Finland Operations Oy [100%],,60.19092,23.94365,gem_bioenergy
+272442,Kotkamills power station,"Other (biomass, waste, geothermal, ...)",70.0,"MW, basis not stated",operating,1992.0,Kotkamills Oy [100%],,60.467564,26.956606,gem_bioenergy
+272459,Kymijarvi power station,"Other (biomass, waste, geothermal, ...)",171.0,"MW, basis not stated",operating,2012.0,Lahti Energia Oy [100%],Lahti Energia,60.9932,25.7193,gem_bioenergy
+272460,Kymi Mill power station,"Other (biomass, waste, geothermal, ...)",87.0,"MW, basis not stated",operating,2014.0,UPM-Kymmene Oyj [100%],UPM Kymi,60.9101,26.6603,gem_bioenergy
+272461,Laanila Ecopower power station,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",operating,2012.0,Oulun Energia Oy [100%],,65.034676,25.518665,gem_bioenergy
+272462,Laanila power station,"Other (biomass, waste, geothermal, ...)",62.0,"MW, basis not stated",operating,2020.0,Oulun Energia Oy [100%],,65.0354,25.5164,gem_bioenergy
+272622,Martinlaakso power station,"Other (biomass, waste, geothermal, ...)",35.0,"MW, basis not stated",operating,2019.0,Vantaan Energia Oy [100%],,60.2833,24.8364,gem_bioenergy
+272714,Naantali CHP power station,"Other (biomass, waste, geothermal, ...)",130.0,"MW, basis not stated",operating,2017.0,,Turun Seudun Energiantuotanto,60.451,22.0517,gem_bioenergy
+272722,Naistenlahti power station,"Other (biomass, waste, geothermal, ...)",60.0,"MW, basis not stated",operating,2023.0,Tampereen Sähkölaitos [100%],,61.50975,23.77752,gem_bioenergy
+272917,Porin Prosessivoiman power station,"Other (biomass, waste, geothermal, ...)",65.0,"MW, basis not stated",operating,2008.0,Porin Prossessivoima Oy [100%],Pori Energia,61.5769,21.554,gem_bioenergy
+273159,Seinäjoki power station,"Other (biomass, waste, geothermal, ...)",120.0,"MW, basis not stated",operating,1990.0,Seinäjoen Voima Oy [100%],Seinäjoen Voima,62.74014,22.81796,gem_bioenergy
+273503,Suosiola power station,"Other (biomass, waste, geothermal, ...)",30.0,"MW, basis not stated",operating,2018.0,Neve Oy [100%],,66.4945733,25.6786296,gem_bioenergy
+273564,Tervasaari power station,"Other (biomass, waste, geothermal, ...)",25.0,"MW, basis not stated",operating,1996.0,UPM Specialty Papers Oy [100%],,61.2662733,24.0234547,gem_bioenergy
+273707,Vantaa Waste-to-Energy power station,"Other (biomass, waste, geothermal, ...)",84.5,"MW, basis not stated",operating,2014.0,Vantaan Energia Oy [100%],,60.261,25.1291,gem_bioenergy
+273709,Varkaus power station,"Other (biomass, waste, geothermal, ...)",47.0,"MW, basis not stated",operating,2001.0,Stora Enso Oyj [100%],,62.3185,27.8985,gem_bioenergy
+273713,Vaskiluoto power station,"Other (biomass, waste, geothermal, ...)",140.0,"MW, basis not stated",operating,2013.0,Vaasan Voima Oy [100%],,63.09151,21.552176,gem_bioenergy
+275484,Heinola Plant power station,Coal,39.2,"MW, basis not stated",operating,1984.0,Stora Enso Oyj [100%],,61.178389,26.0816326,gem_coal
+277755,Hinkismäki power station,Gas,45.0,"MW, basis not stated",operating,1988.0,KSS Energia Oy [100%],Fingrid,60.87189,26.70136,gem_gogpt
+277756,Huutokoski power station,Oil,180.0,"MW, basis not stated",operating,1971.0,Fingrid Oyj [100%],,62.2116,27.6756,gem_gogpt
+277758,Kristiina Reserve power station,Oil,60.0,"MW, basis not stated",operating,,Fingrid Oyj [100%],,62.257,21.3262,gem_gogpt
+277760,Mertaniemi power station,Oil,102.0,"MW, basis not stated",operating,1975.0,Lappeenrannan Energia Oy [100%],,61.08085,28.17171,gem_gogpt
+277761,Naantali Reserve power station,Oil,40.0,"MW, basis not stated",operating,,Fingrid Oyj [100%],,60.4594,22.0455,gem_gogpt
+277763,Olkiluoto Reserve power station,Oil,100.0,"MW, basis not stated",operating,2007.0,Fingrid Oyj [100%],,61.23957,21.44796,gem_gogpt
+277766,Raahen Voima power station,Gas,125.0,"MW, basis not stated",operating,2016.0,Raahen Voima Oy [100%],,64.6522,24.4252,gem_gogpt
+277767,Suomenoja power station,Gas,279.0,"MW, basis not stated",operating,1989.0,Fortum Power and Heat Oy [100%],,60.14913,24.71837,gem_gogpt
+277768,Tahkoluoto power station,Oil,52.0,"MW, basis not stated",operating,,Fingrid Oyj [100%],,61.6319,21.4069,gem_gogpt
+277771,Vaskiluotos power station,Oil,162.0,"MW, basis not stated",operating,1972.0,Vaasan Voima Oy [100%],,63.090259,21.552825,gem_gogpt

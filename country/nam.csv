@@ -1,0 +1,56 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11955,Aussenkehr,Solar PV,6.8,"MW, basis not stated",,,,,-28.421266,17.464748,"gppd, osm"
+11956,Namibia Breweries Limited solar project,Solar PV,1.2,"MW, basis not stated",operating,2023.0,,,-22.5226,17.0787,"gem_gspt, gppd"
+11957,Ohorongo solar project,Solar PV,6.6,"MW, basis not stated",operating,2018.0,,,-19.519119,17.455718,"gem_gspt, gppd, osm"
+11958,Omburu,Solar PV,4.5,"MW, basis not stated",,,,,-21.4148,15.973,gppd
+11959,Osona,Solar PV,5.0,"MW, basis not stated",,,,,-22.102363,16.791253,"gppd, osm"
+11960,Otjikoto,Solar PV,7.0,"MW, basis not stated",,,,,-23.195,19.56,gppd
+11961,Otjiwarongo Pv,Solar PV,5.0,"MW, basis not stated",,,,,-20.4465,16.6255,gppd
+21436,Sores Gaib solar farm,Solar PV,100.0,"MW, basis not stated",construction,2026.0,NamPower,NamPower,-27.672724,16.672925,"gem_gspt, osm"
+21446,Rosh Pinah solar project,Solar PV,5.7,"MW, basis not stated",operating,2023.0,,,-27.966199,16.788202,"gem_gspt, osm"
+21455,Keetmanshoop solar project,Solar PV,6.0,"MW, basis not stated",operating,2017.0,,,-26.430045,18.288857,"gem_gspt, osm"
+21461,Hardap solar project,Solar PV,12.6,"MW, basis not stated",operating,2018.0,,,-24.652435,18.027263,"gem_gspt, osm"
+21813,Hydrogen Dune,Solar PV,5.5,"MW, basis not stated",,,,Clean Energy Solutions,-22.955146,14.607777,osm
+21814,Husab,Solar PV,12.0,"MW, basis not stated",,,,,-22.590628,15.012807,osm
+21815,OLC Arandis solar project,Solar PV,3.8,"MW, basis not stated",operating,2016.0,,,-22.430097,14.96438,"gem_gspt, osm"
+21816,Rossing,Solar PV,18.0,"MW, basis not stated",,,,,-22.430696,15.011413,osm
+21817,Sorexa Solar Power Plant,Solar PV,9.8,"MW, basis not stated",,,,Sorexa Sun Energy / InnoSun,-22.161149,14.805963,osm
+21818,Trekkopje solar project,Solar PV,5.8,"MW, basis not stated",operating,2018.0,,SertumEnergy/TSEN,-22.156125,14.806583,"gem_gspt, osm"
+21819,Moses Mague //Garoëb Khan Solar PV Plant,Solar PV,25.0,"MW, basis not stated",,2025.0,,,-22.099633,15.26711,osm
+21821,Karibib,Solar PV,5.0,"MW, basis not stated",,,,,-21.94872,15.83912,osm
+21822,Omburu solar farm,Solar PV,20.0,MWdc,operating,2022.0,Namibia Power Corp Ltd [100%],Namibia Power,-21.490566,16.019783,"gem_gspt, osm"
+21879,Ojiwarongo Solar Park,Solar PV,13.0,"MW, basis not stated",,,,HopSol Power Generation,-20.445419,16.625378,osm
+21880,Gerus solar farm,Solar PV,19.3,MWdc,operating,2025.0,Namibia Power Corp Ltd [100%],Namibia Power,-20.301049,16.450198,"gem_gspt, osm"
+21882,Outapi Solar PV,Solar PV,5.0,"MW, basis not stated",,2018.0,,Camelthorn Business Venture (Pty) Ltd,-17.517323,15.00367,osm
+21884,Oshikoto solar project II,Solar PV,5.7,"MW, basis not stated",operating,2019.0,,,-18.110236,16.293777,"gem_gspt, osm"
+21886,Okatope - Unisun - Solar Farm,Solar PV,5.0,"MW, basis not stated",,2022.0,,,-18.093504,16.281492,osm
+21888,Otjikoto solar project,Solar PV,5.8,MWac,operating,2018.0,,,-19.993882,17.118733,"gem_gspt, osm"
+21896,Otjozondjupa,Solar PV,5.0,"MW, basis not stated",,,,,-19.556286,18.11651,osm
+140500,Anixas II power station,Oil,49.5,"MW, basis not stated",operating,2025.0,Namibia Power Corp Ltd [100%],Namibia Power,-22.939908,14.516442,"gem_gogpt, gppd"
+140501,Langer-Heinrich,Oil,10.0,"MW, basis not stated",,,,,-22.8138,15.3248,gppd
+140502,Paratus (Walvis),Oil,25.6,"MW, basis not stated",,,,,-22.9575,14.5053,gppd
+140503,Ruacana hydroelectric plant,Hydro,332.0,"MW, basis not stated",operating,1978.0,NamPower [100%],,-17.3859,14.2161,"gem_hydro, gppd"
+140504,Van Eck power station,Coal,120.0,"MW, basis not stated",operating,1972.0,Namibia Power Corp Ltd [100%],,-22.511626,17.078692,"gem_coal, gppd"
+172917,Namib Poultry Industries solar project,Solar PV,3.1,"MW, basis not stated",operating,2022.0,,,-22.317731,17.041707,"gem_gspt, osm"
+232397,Aloe Investment solar project,Solar PV,5.7,"MW, basis not stated",operating,2017.0,,,-27.9656,16.7887,gem_gspt
+232398,Daures Green Hydrogen Village solar farm,Solar PV,3500.0,"MW, basis not stated",construction,,,,-21.089,14.1617,gem_gspt
+232400,Grove Mall solar project,Solar PV,2.8,"MW, basis not stated",operating,2017.0,,,-22.6203,17.0926,gem_gspt
+232402,ISPS Solar Namibia Operations solar project,Solar PV,13.0,"MW, basis not stated",construction,,,,-20.2631,18.053,gem_gspt
+232404,Khan solar farm,Solar PV,20.0,MWac,operating,2025.0,Alpha Namibia Industries Renewable Energy Power; Access Aussenkehr Solar One Namibia,,-22.0001,15.5854,gem_gspt
+232405,Kokerboom (GreeNam) solar farm,Solar PV,12.6,"MW, basis not stated",operating,,Sturdee Energy Southern Africa Pty Ltd,,-28.0974,19.6365,gem_gspt
+232406,Maerua Mall solar project,Solar PV,2.0,"MW, basis not stated",operating,2017.0,,,-22.5834,17.0934,gem_gspt
+232407,Mariental solar farm,Solar PV,46.0,MWdc,operating,2018.0,Talyeni; Alten Energías Renovables; Namibia Power Corp Ltd; First Place Investments LLC; Mangrove,,-23.6528,18.0272,gem_gspt
+232408,Maxwell solar farm,Solar PV,10.0,"MW, basis not stated",operating,2025.0,B2Gold; Fortitude; Oelofse Family; Sustainable Power Solutions (SPS),,-19.9761,17.0595,gem_gspt
+232411,Namibia Breweries Limited solar project II,Solar PV,1.0,"MW, basis not stated",operating,2013.0,,,-22.5226,17.0787,gem_gspt
+232412,NovaNam solar project,Solar PV,2.6,"MW, basis not stated",operating,2021.0,,,-26.6333,15.1633,gem_gspt
+232415,Omaheke solar project,Solar PV,6.0,"MW, basis not stated",operating,2017.0,,,-22.4365,18.9705,gem_gspt
+232420,Otjozondjupa solar project III,Solar PV,12.4,MWac,operating,2024.0,,,-19.9939,17.1187,gem_gspt
+232421,P Two Properties solar project,Solar PV,1.0,"MW, basis not stated",operating,2017.0,,,-22.5605,17.0696,gem_gspt
+232422,Project Oshivela Green Iron solar farm,Solar PV,25.0,"MW, basis not stated",operating,2025.0,,,-21.1753,18.0361,gem_gspt
+232423,Rosh Pinah solar farm,Solar PV,100.0,"MW, basis not stated",construction,2026.0,Appian Capital Advisory,,-27.9688,16.7678,gem_gspt
+232427,Wernhil Park solar project,Solar PV,2.1,"MW, basis not stated",operating,2018.0,,,-22.568,17.0811,gem_gspt
+232428,Windhoek (O&L Nexentury) solar farm,Solar PV,100.0,"MW, basis not stated",construction,,O&L Nexentury,,-22.5479,17.0392,gem_gspt
+260115,Daures Green Hydrogen Village wind farm,Wind,3500.0,"MW, basis not stated",construction,,Daures,,-21.1713,14.128,gem_wind
+260116,Diaz wind farm,Wind,44.0,"MW, basis not stated",construction,,United Africa Group; Quantum Power,Diaz Wind Power,-26.6297,15.1705,gem_wind
+264291,Ombepo wind farm,Wind,6.0,"MW, basis not stated",operating,,InnoSun Energy Holding Pvt Ltd,,-26.7494,16.1529,gem_wind
+272832,Otjikoto Biomass power station,"Other (biomass, waste, geothermal, ...)",40.0,"MW, basis not stated",construction,2027.0,Namibia Power Corp Ltd [100%],Namibia Power,-19.2269,17.7363,gem_bioenergy

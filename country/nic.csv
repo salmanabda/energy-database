@@ -1,0 +1,34 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11977,Puerto Sandino,Solar PV,12.6,"MW, basis not stated",,,,,12.2,-86.735,gppd
+23572,Enesolar 3 solar farm,Solar PV,70.0,"MW, basis not stated",construction,2026.0,,MEM,12.010874,-86.10939,"gem_gspt, osm"
+23581,Parque Fotovoltaico Solaris,Solar PV,12.0,"MW, basis not stated",,2017.0,,ENATREL,12.20934,-86.717951,osm
+23587,Corn Island solar farm,Solar PV,2.5,"MW, basis not stated",operating,,,,12.176596,-83.056014,"gem_gspt, osm"
+140618,ALBANISA Che Guevara II IV V (Masaya) IC Power Plant Nicaragua,Oil,61.2,"MW, basis not stated",,,,,12.0144,-86.086,gppd
+140619,ALBANISA Che Guevara III (Managua) IC Power Plant Nicaragua,Oil,20.4,"MW, basis not stated",,,,,12.1542,-86.2582,gppd
+140620,ALBANISA Che Guevara VI VII (Nagarote) IC Power Plant Nicaragua,Oil,54.4,"MW, basis not stated",,,,,12.2803,-86.5768,gppd
+140621,ALBANISA Che Guevara VIII (Leon) IC Power Plant Nicaragua,Oil,27.2,"MW, basis not stated",,,,,12.4702,-86.8849,gppd
+140622,Planta Nicaragua power station,Oil,106.0,"MW, basis not stated",operating,1976.0,Generadora Eléctrica Occidental SA [100%],,12.178792,-86.767166,"gem_gogpt, gppd"
+140623,Carlos Fonesca hydroelectric plant,Hydro,54.0,"MW, basis not stated",operating,1970.0,Empresa Nicaragüense de Electricidad,Empresa Nicaragüense de Electricidad,12.7158,-86.2798,"gem_hydro, gppd"
+140624,Centroamérica hydroelectric plant,Hydro,50.0,"MW, basis not stated",operating,1964.0,Empresa Nicaragüense de Electricidad,Empresa Nicaragüense de Electricidad,13.1068,-86.0516,"gem_hydro, gppd"
+140625,Corinto Barge power station,Oil,74.0,"MW, basis not stated",operating,1999.0,Empresa Energética de Corinto Ltda [100%],,12.4883,-87.16735,"gem_gogpt, gppd"
+140626,ENEL Las Brisas Thermal Power Plant Nicaragua,Gas,65.0,"MW, basis not stated",,,,,12.1581,-86.3107,gppd
+140627,ENEL Managua Thermal Power Plant Nicaragua,Oil,57.4,"MW, basis not stated",,,,,12.1542,-86.2577,gppd
+140628,Momotombo geothermal power plant,"Other (biomass, waste, geothermal, ...)",76.2,"MW, basis not stated",operating,1983.0,DisNorte-DisSur [100%]; DisNorte-DisSur,DisNorte-DisSur,12.394,-86.5418,"gem_geothermal, gppd"
+140629,Ingenio Monte Rosa power station,"Other (biomass, waste, geothermal, ...)",54.0,"MW, basis not stated",operating,,Grupo Pantaleón [100%],Grupo Pantaleón,12.7065,-87.2357,"gem_bioenergy, gppd"
+140631,San Jacinto - Tizate geothermal power plant,"Other (biomass, waste, geothermal, ...)",82.4,"MW, basis not stated",operating,2013.0,Polaris Energy Nicaragua [100%],Polaris Energy Nicaragua,12.6088,-86.773,"gem_geothermal, gppd"
+140632,Tipitapa power station,Oil,52.0,"MW, basis not stated",operating,1999.0,Tipitapa Power Co Ltd [100%],,12.1698,-86.1052,"gem_gogpt, gppd"
+232664,Caribbean Pride solar farm,Solar PV,2.1,MWdc,operating,2019.0,Empresa Nacional de Transmisión Eléctrica (ENATREL) [100%],,12.1767,-83.056,gem_gspt
+232666,El Jaguar solar farm,Solar PV,16.0,"MW, basis not stated",operating,2024.0,,,12.6005,-86.6651,gem_gspt
+232668,La Trinidad solar farm (Nicaragua),Solar PV,1.4,"MW, basis not stated",operating,2013.0,Empresa Nacional de Transmisión Eléctrica (ENATREL) [100%],,11.7325,-86.3345,gem_gspt
+232669,San Isidro Enesolar solar farm (Nicaragua),Solar PV,61.5,"MW, basis not stated",construction,2026.0,Enacal [100%],,12.9209,-86.1889,gem_gspt
+232670,San Isidro Nordic solar farm,Solar PV,14.0,MWac,construction,,Nordic Solar SA [100%],,12.6052,-86.6788,gem_gspt
+232671,Sun Power solar farm,Solar PV,30.0,MWac,construction,,,,12.2862,-86.5743,gem_gspt
+260285,Alba Rivas wind farm,Wind,42.0,"MW, basis not stated",operating,2013.0,Alba Petróleos de Nicaragua SA [100%],Alba Petróleos de Nicaragua,11.3897,-85.6237,gem_wind
+260286,Amayo wind farm,Wind,63.0,"MW, basis not stated",operating,2009.0,Arctas Capital Group [100%],,11.3251,-85.7072,gem_wind
+260287,Eolo De Nicaragua Wind Facility,Wind,44.0,"MW, basis not stated",operating,2012.0,Arctas Capital Group [100%],,11.3648,-85.7492,gem_wind
+260288,La Fe wind farm,Wind,40.0,"MW, basis not stated",operating,2013.0,Blue Power & Energy SA [100%],Blue Power & Energy,11.3831,-85.7892,gem_wind
+272074,Ingenio Benjamín Zeledón power station,"Other (biomass, waste, geothermal, ...)",40.0,"MW, basis not stated",operating,2019.0,Empresa Generadora De Energía Renovable De Rivas SA [100%],Empresa Generadora De Energía Renovable De Rivas,11.4866,-85.8375,gem_bioenergy
+272081,Ingenio Montelimar power station,"Other (biomass, waste, geothermal, ...)",42.0,"MW, basis not stated",operating,2016.0,Cogeneración Green Power SA [100%],Cogeneración Green Power,11.8172,-86.5119,gem_bioenergy
+272084,Ingenio San Antonio power station,"Other (biomass, waste, geothermal, ...)",15.0,"MW, basis not stated",operating,2000.0,Nicaragua Sugar Estates Limited SA [100%],Ingenio San Antonio,12.5312139,-87.0464912,gem_bioenergy
+279024,Planta MAN 140 power station,Oil,148.0,"MW, basis not stated",operating,2017.0,Alba Petróleos de Nicaragua SA [100%],Alba Generación,12.187261,-86.373647,gem_gogpt
+279026,Puerto Sandino LNG power plant,Gas,315.0,"MW, basis not stated",construction,2026.0,NFE Nicaragua Development Partners LLC [100%],,12.20003,-86.732137,gem_gogpt

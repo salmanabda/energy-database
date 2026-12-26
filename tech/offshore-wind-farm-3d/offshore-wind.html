@@ -1,0 +1,1258 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Fixed-bottom offshore wind farm in 3D | Joule Intelligence</title>
+<style>
+:root {
+  --bg: #f4f5f7;
+  --card: #fbfbfa;
+  --border: #d8dde6;
+  --border-strong: #94a3b8;
+  --text: #181c24;
+  --muted: #5a6475;
+  --accent: #0284c7;
+  --accent-soft: #e0f2fe;
+  --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0;
+  background: var(--bg); color: var(--text);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+.owf-page {
+  width: min(1160px, 100% - 20px);
+  margin: 14px auto 32px;
+  display: flex; flex-direction: column; gap: 10px;
+}
+.owf-header {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;
+}
+.owf-title-block { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.owf-fig {
+  font-family: var(--mono); font-size: 11px; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--muted);
+}
+.owf-title { margin: 0; font-size: 15px; font-weight: 600; letter-spacing: -0.01em; }
+.owf-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.owf-btn {
+  appearance: none; border: 1px solid var(--border); background: #ffffff; color: var(--text);
+  font-family: var(--sans); font-size: 12px; font-weight: 500; padding: 5px 10px;
+  border-radius: 6px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+.owf-btn:hover { background: #f1f5f9; border-color: var(--border-strong); }
+.owf-btn.active { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+.owf-dot { width: 7px; height: 7px; border-radius: 999px; background: #22c55e; }
+.owf-btn.paused .owf-dot { background: #94a3b8; }
+
+.owf-card {
+  position: relative; background: var(--card); border: 1px solid var(--border);
+  border-radius: 8px; box-shadow: 0 1px 2px rgba(15,23,42,0.04), 0 8px 24px rgba(15,23,42,0.04);
+  overflow: hidden;
+}
+#viewport {
+  position: relative; width: 100%; aspect-ratio: 2250 / 1275; max-height: 76vh; min-height: 320px;
+  background: linear-gradient(180deg, #fcfdfe 0%, #f1f5f9 100%);
+  overflow: hidden;
+}
+#gl { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+#gl:active { cursor: grabbing; }
+#pins-svg {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  pointer-events: none; overflow: visible;
+}
+.pin-item { pointer-events: auto; cursor: pointer; outline: none; }
+.pin-item:hover .pin-bg, .pin-item:focus-visible .pin-bg { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 1.8; }
+.pin-item.selected .pin-bg { fill: var(--accent); stroke: #0369a1; stroke-width: 1.8; }
+.pin-item.selected text { fill: #ffffff; }
+
+.hud-tl {
+  pointer-events: none; position: absolute; top: 10px; left: 12px;
+  font-family: var(--mono); font-size: 11px; color: var(--muted);
+  background: rgba(255,255,255,0.82); backdrop-filter: blur(4px);
+  padding: 3px 8px; border-radius: 5px; border: 1px solid rgba(216,221,230,0.9);
+}
+.hud-bl {
+  pointer-events: none; position: absolute; bottom: 8px; left: 12px;
+  font-size: 11px; color: var(--muted);
+  background: rgba(255,255,255,0.78); padding: 2px 7px; border-radius: 4px;
+}
+.hud-br { position: absolute; bottom: 8px; right: 10px; display: flex; gap: 4px; }
+.z-btn {
+  width: 26px; height: 26px; border-radius: 5px; border: 1px solid var(--border);
+  background: rgba(255,255,255,0.92); color: var(--text); font-family: var(--mono);
+  font-size: 13px; cursor: pointer;
+}
+.z-btn:hover { background: #f1f5f9; }
+
+.owf-info-bar {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 9px 14px; border-top: 1px solid var(--border); background: #ffffff;
+  font-size: 13px; min-height: 40px;
+}
+.owf-info-text { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.owf-info-num {
+  font-family: var(--mono); font-size: 11px; font-weight: 700;
+  background: var(--accent); color: #ffffff; padding: 1px 6px; border-radius: 999px;
+}
+.owf-info-name { font-weight: 600; color: var(--text); }
+.owf-info-fn { color: var(--muted); }
+.owf-status { font-family: var(--mono); font-size: 11px; color: var(--muted); white-space: nowrap; }
+
+.owf-parts-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(195px, 1fr)); gap: 6px;
+}
+.owf-part-btn {
+  appearance: none; border: 1px solid var(--border); background: #ffffff; color: var(--text);
+  border-radius: 6px; padding: 6px 8px; font-size: 12px; text-align: left; cursor: pointer;
+  display: flex; align-items: center; gap: 7px; transition: background 0.14s, border-color 0.14s;
+}
+.owf-part-btn:hover { background: #f1f5f9; border-color: var(--border-strong); }
+.owf-part-btn.selected { background: var(--accent-soft); border-color: var(--accent); color: #0c4a6e; font-weight: 600; }
+.owf-part-badge {
+  flex: none; width: 20px; height: 20px; border-radius: 999px; background: #f1f5f9;
+  border: 1px solid var(--border); font-family: var(--mono); font-size: 10.5px; font-weight: 700;
+  display: inline-flex; align-items: center; justify-content: center; color: var(--text);
+}
+.owf-part-btn.selected .owf-part-badge { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+
+.owf-notes {
+  background: #ffffff; border: 1px solid var(--border); border-radius: 8px;
+  padding: 10px 14px; font-size: 12px; color: var(--muted);
+  display: grid; grid-template-columns: 1fr 1fr; gap: 14px;
+}
+.owf-notes h3 {
+  margin: 0 0 5px; font-size: 11px; font-family: var(--mono);
+  text-transform: uppercase; letter-spacing: 0.06em; color: var(--text);
+}
+.owf-notes ul { margin: 0; padding-left: 16px; line-height: 1.45; }
+
+@media (max-width: 640px) {
+  .owf-page { width: calc(100% - 12px); margin: 8px auto 20px; gap: 8px; }
+  .owf-title { font-size: 13.5px; }
+  .owf-btn { padding: 4px 8px; font-size: 11.5px; }
+  #viewport { aspect-ratio: 4 / 3; min-height: 270px; }
+  .hud-bl { display: none; }
+  .owf-info-bar { flex-direction: column; align-items: flex-start; gap: 4px; padding: 8px 10px; font-size: 12px; }
+  .owf-parts-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px; }
+  .owf-part-btn { padding: 5px 6px; font-size: 11px; }
+  .owf-notes { grid-template-columns: 1fr; gap: 8px; font-size: 11.5px; }
+}
+</style>
+<!-- joule-anatomy-brand -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+body.iso[data-theme="light"]{--anatomy-page:#ffffff;--anatomy-card:#fbfcfd;--anatomy-paper:#fbfcfd;
+  --anatomy-text:#4a5b74;--anatomy-strong:#0e2240;--anatomy-muted:#6b7b91;--anatomy-blue:#1450a3}
+body.iso{font-family:Inter,system-ui,sans-serif;font-size:15px}
+body.iso .iso-page{margin-top:36px}
+.ja-hero{background:#0e2240;color:#fff;padding:clamp(28px,4vw,52px) max(5vw,16px)}
+.ja-hero .ja-wrap{max-width:1100px;margin:0 auto}
+.ja-hero .ja-kicker{font:600 12.5px/1 Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#f2a93b;margin:0 0 12px}
+.ja-hero h1{font:600 clamp(30px,4.6vw,48px)/1.08 "Source Serif 4",Georgia,serif;letter-spacing:-.02em;margin:0;color:#fff;text-wrap:balance}
+.ja-hero p.ja-lead{color:#c9d6e6;max-width:66ch;font:17px/1.55 Inter,system-ui,sans-serif;margin:14px 0 0}
+.ja-hero p.ja-tip{color:#9fb2c9;max-width:80ch;font:13.5px/1.5 Inter,system-ui,sans-serif;margin:12px 0 0}
+</style>
+<script>document.documentElement.classList.add("light");document.documentElement.classList.remove("dark");</script><style>
+body.m3d{margin:0;padding:0;background:#fff}
+.m3d-wrap{max-width:1100px;margin:32px auto 72px;padding:0 16px}
+</style><style>:root{--bg:#fff}.owf-title-block{display:none}.owf-page{width:100%;margin-top:0}</style><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512' width='512' height='512'%3E%3Crect width='512' height='512' rx='96' fill='%230e2240'/%3E%3Cg transform='translate(76,60) scale(3.6)'%3E%3Ccircle cx='50' cy='13' r='8' fill='%23f2a93b'/%3E%3Cpath d='M20 57 A30 30 0 0 1 80 57 Z' fill='%23ffffff'/%3E%3Cpath d='M44.6 27.5 A30 30 0 0 1 55.4 27.5 L55.4 57 L44.6 57 Z' fill='%232b8fd6'/%3E%3Crect x='24' y='61' width='52' height='20' fill='%23ffffff'/%3E%3Crect x='14' y='85' width='72' height='7' rx='2' fill='%23ffffff'/%3E%3C/g%3E%3C/svg%3E"><style>@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap");
+.gs-top{background:#0e2240;color:#c9d6e6;font:12.5px/1 "Inter",system-ui,sans-serif;padding:8px 24px;display:flex;gap:18px;
+  justify-content:space-between;flex-wrap:wrap}
+.gs-top a{color:#fff;text-decoration:none}.gs-top a:hover{text-decoration:underline}
+.gs-head{background:#fff;color:#0e2240;display:flex;align-items:center;gap:22px;padding:0 24px;min-height:64px;flex-wrap:wrap;
+  font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;position:relative;z-index:1000;border-bottom:1px solid #d9e1ea}
+.gs-brand{display:flex;align-items:center;gap:11px;color:#0e2240;text-decoration:none;font:600 19px/1 "Source Serif 4",Georgia,serif}
+.gs-brand .jo-logo{display:block;height:36px;width:auto}
+.gs-brand b{font:400 13px/1 "Inter",system-ui,sans-serif;color:#5b6b80;margin-left:2px}
+.gs-nav{display:flex;flex-wrap:wrap;gap:0;margin-left:auto;align-self:stretch}
+.gs-nav a{color:#0e2240;text-decoration:none;padding:0 11px;font-size:14px;font-weight:500;display:flex;align-items:center;
+  border-bottom:2px solid transparent;margin-bottom:-1px}
+.gs-nav a:hover{color:#1450a3}
+.gs-nav a.on{color:#1450a3;border-bottom-color:#1450a3}
+.gs-nav a:focus-visible,.gs-brand:focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+.gs-menu{display:none;margin-left:auto;background:none;border:1px solid #d9e1ea;color:#0e2240;border-radius:4px;
+  padding:4px 10px;font-size:18px;cursor:pointer}
+.gs-dd{position:relative;display:flex;align-items:stretch}
+.gs-dd>button{background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;color:#0e2240;font:500 14px "Inter",system-ui,sans-serif;
+  padding:0 11px;cursor:pointer;display:flex;align-items:center;gap:4px}
+.gs-dd>button:after{content:"";border:4px solid transparent;border-top-color:currentColor;margin-top:4px}
+.gs-dd.on>button{color:#1450a3;border-bottom-color:#1450a3}.gs-dd>button:hover{color:#1450a3}
+.gs-dd>button:focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+.gs-sub{display:none;position:absolute;top:100%;left:0;min-width:230px;background:#fff;border:1px solid #d9e1ea;border-radius:0 0 6px 6px;
+  box-shadow:0 8px 20px rgba(14,34,64,.12);padding:6px 0;z-index:1001}
+.gs-dd:hover .gs-sub,.gs-dd:focus-within .gs-sub{display:block}
+.gs-sub a{display:block;padding:8px 16px;border:0;margin:0;font-weight:400}.gs-sub a.on{color:#1450a3;font-weight:600;border:0}
+.gs-sub a small{display:block;color:#5b6b80;font-size:12px}
+.gs-sub.wide{columns:2;column-gap:0;min-width:520px;left:auto;right:0}.gs-dd:last-child .gs-sub{left:auto;right:0}.gs-sub.wide a{break-inside:avoid}
+.gs-sub b.gs-sh{display:block;padding:8px 16px 2px;font:600 11px "Inter",system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#5b6b80;break-after:avoid}
+@media(max-width:1020px){.gs-menu{display:block}.gs-nav{display:none;width:100%;padding-bottom:10px;flex-direction:column}
+  .gs-nav.open{display:flex}.gs-nav a{padding:9px 4px;border-bottom:0}
+  .gs-dd{flex-direction:column;align-items:stretch}.gs-dd>button{padding:9px 4px;border:0;justify-content:flex-start}
+  .gs-sub{display:block;position:static;box-shadow:none;border:0;padding:0 0 4px 14px;min-width:0}.gs-sub a{padding:7px 4px}
+  .gs-sub.wide{columns:1;min-width:0}.gs-sub b.gs-sh{padding:8px 4px 2px}}
+.gs-foot{border-top:3px solid #f2a93b;background:#0e2240;color:#a9bbd0;font:13.5px/1.7 "Inter",system-ui,sans-serif;padding:40px 24px 30px;margin-top:64px}
+.gs-foot a{color:#e3ebf5;text-decoration:none}.gs-foot a:hover{text-decoration:underline}
+.gs-foot .in{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:24px 40px}
+.gs-foot h4{color:#fff;font:600 14px/1.3 "Inter",sans-serif;margin:0 0 8px}
+.gs-foot .nm{color:#fff;font:600 18px/1.3 "Source Serif 4",Georgia,serif;margin-bottom:6px}
+.gs-foot .legal{max-width:1200px;margin:28px auto 0;padding-top:16px;border-top:1px solid rgba(255,255,255,.12);font-size:12.5px}
+@media(max-width:760px){.gs-foot .in{grid-template-columns:1fr 1fr}.gs-top>span:first-child{display:none}.gs-top>span+span{margin-left:auto}}
+</style><style>
+.th-tabs{display:flex;flex-wrap:wrap;gap:0;margin:0 0 18px;border-bottom:1px solid #d9e1ea;font:500 14.5px/1 "Inter",system-ui,sans-serif}
+.th-tabs a{padding:11px 14px;color:#33465f;text-decoration:none;border-bottom:2px solid transparent;margin-bottom:-1px}
+.th-tabs a:hover{color:#1450a3}.th-tabs a.on{color:#1450a3;border-bottom-color:#1450a3;font-weight:600}
+.th-tabs a:focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+.th-tabbar{background:#fff;border-bottom:1px solid #d9e1ea;padding:0 max(5vw,16px)}
+.th-tabbar .th-tabs{margin:0;border-bottom:0;max-width:1280px}
+</style></head>
+<body class="m3d">
+<div class="gs-top" data-ji="1"><span>Energy data, sourced value by value</span><span><span id="ji-member"><a href="/research/login" style="font-weight:600">Members sign in</a> <span style="opacity:.5">|</span></span> <a href="../../contact.html">Contact</a></span></div><script>(function(){var s=document.getElementById('ji-member');if(!s||location.protocol!=='https:')return;var a=s.querySelector('a');if(a)a.href='/research/login?next='+encodeURIComponent(location.pathname);if(document.cookie.indexOf('ji_in=')<0)return;fetch('/research/me',{credentials:'same-origin'}).then(function(r){return r.json()}).then(function(m){if(!m.name)return;var n=document.createElement('span');n.textContent=m.name;s.innerHTML='&#128100; '+n.innerHTML+' &middot; <a href="/research/logout" style="font-weight:600">Sign out</a> <span style="opacity:.5">|</span> ';}).catch(function(){});})();</script><header class="gs-head"><a class="gs-brand" href="../../index.html"><svg class="jo-logo" role="img" aria-label="Joule Intelligence" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 312 56" width="201" height="36"><g transform="translate(4,4) scale(0.48)"><circle cx="50" cy="13" r="8" fill="#f2a93b"/><path d="M20 57 A30 30 0 0 1 80 57 Z" fill="#0e2240"/><path d="M44.6 27.5 A30 30 0 0 1 55.4 27.5 L55.4 57 L44.6 57 Z" fill="#2b8fd6"/><rect x="24" y="61" width="52" height="20" fill="#0e2240"/><rect x="14" y="85" width="72" height="7" rx="2" fill="#0e2240"/></g><path d="M65.23 21.490000000000002 68.23 21.79C68.32 32.8 68.35 33.43 68.35 35.71C68.35 38.89 68.29 40.72 67.96 42.31L67.3 41.8C66.37 41.08 65.83 40.84 64.93 40.84C63.97 40.84 63.22 41.23 63.01 42.46C63.25 43.72 64.45 44.17 66.07 44.17C67.54 44.17 68.95 43.66 70.18 42.13C71.59 40.42 71.98 38.65 71.98 33.85V29.259999999999998C71.98 26.71 71.98 24.22 72.03999999999999 21.76L74.59 21.490000000000002V20.080000000000002H65.23ZM83.86 40.42C87.88 40.42 91.09 37.66 91.09 32.83C91.09 28.0 87.69999999999999 25.21 83.86 25.21C79.99 25.21 76.63 28.03 76.63 32.83C76.63 37.63 79.81 40.42 83.86 40.42ZM83.86 38.98C81.67 38.98 80.53 37.0 80.53 32.86C80.53 28.72 81.67 26.68 83.86 26.68C86.02 26.68 87.22 28.72 87.22 32.86C87.22 37.0 86.02 38.98 83.86 38.98ZM104.14 40.27 109.24000000000001 40.0V38.77L107.41 38.41V29.740000000000002L107.5 25.72L107.11 25.39L102.01 26.08V27.19L103.93 27.58L103.81 36.22C102.73 37.27 101.5 37.93 100.39 37.93C99.04 37.93 98.32000000000001 37.15 98.32000000000001 34.9V29.740000000000002L98.47 25.72L98.11 25.39L92.89 26.020000000000003V27.19L94.84 27.61L94.75 35.02C94.69 38.98 96.31 40.42 98.8 40.42C100.69 40.42 102.43 39.49 103.9 37.63ZM110.83 40.0H118.63V38.77L116.56 38.38C116.53 36.82 116.5 35.26 116.5 33.7V22.51L116.61999999999999 18.25L116.17 17.98L110.74 19.330000000000002V20.5L112.92999999999999 20.8V33.7C112.92999999999999 35.26 112.89999999999999 36.82 112.86999999999999 38.38L110.83 38.77ZM127.63 26.68C129.16 26.68 130.20999999999998 27.700000000000003 130.20999999999998 29.77C130.20999999999998 30.85 129.85 31.48 128.29 31.48H124.24C124.47999999999999 27.91 126.07 26.68 127.63 26.68ZM127.78 40.42C130.87 40.42 132.51999999999998 39.13 133.78 36.94L132.97 36.28C131.89 37.51 130.63 38.05 128.92 38.05C126.25 38.05 124.36 36.31 124.21 32.89H133.45C133.57 32.44 133.63 31.9 133.63 31.240000000000002C133.63 27.61 131.2 25.21 127.63 25.21C123.64 25.21 120.46 28.21 120.46 32.980000000000004C120.46 37.72 123.39999999999999 40.42 127.78 40.42Z" fill="#0e2240"/><path d="M144.97 40V38.59L149.08 38.14H149.83L154 38.59V40ZM147.46 40Q147.52 38.47 147.535 36.94Q147.55 35.41 147.55 33.835Q147.55 32.26 147.55 30.7V29.41Q147.55 27.85 147.55 26.29Q147.55 24.73 147.535 23.17Q147.52 21.61 147.46 20.08H151.51Q151.48 21.58 151.45 23.14Q151.42 24.7 151.42 26.26Q151.42 27.82 151.42 29.41V30.7Q151.42 32.23 151.42 33.79Q151.42 35.35 151.45 36.895Q151.48 38.44 151.51 40ZM144.97 21.49V20.08H154V21.49L149.83 21.94H149.08ZM156.19 40V38.77L159.25 38.17H160.69L163.6 38.77V40ZM158.11 40Q158.14 39.31 158.155 38.185Q158.17 37.06 158.185 35.845Q158.2 34.63 158.2 33.7V32.11Q158.2 31.27 158.185 30.7Q158.17 30.13 158.155 29.62Q158.14 29.11 158.11 28.51L155.98 28.24V27.13L160.99 25.21L161.47 25.51L161.77 28.93V28.99V33.7Q161.77 34.63 161.785 35.845Q161.8 37.06 161.815 38.185Q161.83 39.31 161.86 40ZM165.31 40V38.77L168.31 38.17H169.75L172.72 38.77V40ZM167.17 40Q167.2 39.31 167.215 38.2Q167.23 37.09 167.245 35.875Q167.26 34.66 167.26 33.7V30.88Q167.26 29.08 166.765 28.405Q166.27 27.73 165.16 27.73Q164.53 27.73 163.87 27.955Q163.21 28.18 162.52 28.645Q161.83 29.11 161.08 29.86L160.84 28.3H161.26Q162.07 27.28 162.97 26.605Q163.87 25.93 164.845 25.57Q165.82 25.21 166.78 25.21Q168.73 25.21 169.78 26.5Q170.83 27.79 170.83 30.58V33.7Q170.83 34.66 170.845 35.875Q170.86 37.09 170.875 38.2Q170.89 39.31 170.92 40ZM177.67 27.43V25.63H183.13V27.43ZM179.68 40.42Q177.91 40.42 176.875 39.52Q175.84 38.62 175.84 36.64Q175.84 35.98 175.855 35.365Q175.87 34.75 175.87 33.88V27.43H173.65V25.9L177.28 25.45L175.84 26.53L177.22 21.49H179.62L179.47 26.23V26.83V36.31Q179.47 37.42 179.905 37.93Q180.34 38.44 181.06 38.44Q181.54 38.44 181.96 38.245Q182.38 38.05 182.89 37.69L183.61 38.44Q183.22 39.07 182.65 39.52Q182.08 39.97 181.345 40.195Q180.61 40.42 179.68 40.42ZM191.95 40.42Q189.76 40.42 188.11 39.55Q186.46 38.68 185.545 37.015Q184.63 35.35 184.63 32.98Q184.63 30.58 185.59 28.84Q186.55 27.1 188.185 26.155Q189.82 25.21 191.8 25.21Q193.6 25.21 194.935 25.96Q196.27 26.71 197.035 28.06Q197.8 29.41 197.8 31.24Q197.8 31.75 197.755 32.155Q197.71 32.56 197.62 32.89H186.22V31.48H192.46Q193.66 31.48 194.02 31.03Q194.38 30.58 194.38 29.77Q194.38 28.72 194.05 28.03Q193.72 27.34 193.135 27.01Q192.55 26.68 191.8 26.68Q190.96 26.68 190.165 27.235Q189.37 27.79 188.875 29.05Q188.38 30.31 188.38 32.5Q188.38 34.33 188.98 35.575Q189.58 36.82 190.645 37.435Q191.71 38.05 193.09 38.05Q194.38 38.05 195.355 37.615Q196.33 37.18 197.14 36.28L197.95 36.94Q197.32 38.02 196.51 38.8Q195.7 39.58 194.59 40Q193.48 40.42 191.95 40.42ZM199.36 40V38.77L202.48 38.17H203.89L207.16 38.77V40ZM201.37 40Q201.4 38.95 201.415 37.9Q201.43 36.85 201.445 35.8Q201.46 34.75 201.46 33.7V20.8L199.27 20.5V19.33L204.7 17.98L205.15 18.25L205.03 22.51V33.7Q205.03 34.75 205.045 35.8Q205.06 36.85 205.075 37.9Q205.09 38.95 205.12 40ZM208.66 40V38.77L211.78 38.17H213.19L216.46 38.77V40ZM210.67 40Q210.7 38.95 210.715 37.9Q210.73 36.85 210.745 35.8Q210.76 34.75 210.76 33.7V20.8L208.57 20.5V19.33L214 17.98L214.45 18.25L214.33 22.51V33.7Q214.33 34.75 214.345 35.8Q214.36 36.85 214.375 37.9Q214.39 38.95 214.42 40ZM218.17 40V38.77L221.2 38.17H222.64L225.58 38.77V40ZM220.06 40Q220.09 39.31 220.105 38.185Q220.12 37.06 220.135 35.845Q220.15 34.63 220.15 33.7V32.29Q220.15 31.06 220.135 30.235Q220.12 29.41 220.06 28.51L217.93 28.24V27.13L223.33 25.21L223.81 25.51L223.72 29.74V33.7Q223.72 34.63 223.735 35.845Q223.75 37.06 223.765 38.185Q223.78 39.31 223.81 40ZM221.8 22.6Q220.84 22.6 220.195 22Q219.55 21.4 219.55 20.47Q219.55 19.51 220.195 18.91Q220.84 18.31 221.8 18.31Q222.73 18.31 223.39 18.91Q224.05 19.51 224.05 20.47Q224.05 21.4 223.39 22Q222.73 22.6 221.8 22.6ZM232.99 47.02Q230.89 47.02 229.615 46.54Q228.34 46.06 227.755 45.265Q227.17 44.47 227.17 43.51Q227.17 42.73 227.575 42.07Q227.98 41.41 228.88 40.84Q229.78 40.27 231.22 39.82L231.52 40.06Q230.98 40.48 230.635 40.915Q230.29 41.35 230.14 41.8Q229.99 42.25 229.99 42.82Q229.99 43.69 230.41 44.275Q230.83 44.86 231.655 45.145Q232.48 45.43 233.71 45.43Q235.36 45.43 236.44 45.085Q237.52 44.74 238.06 44.125Q238.6 43.51 238.6 42.76Q238.6 41.8 237.97 41.185Q237.34 40.57 235.84 40.57H232.63Q231.97 40.57 231.4 40.525Q230.83 40.48 230.38 40.39V40.27Q229.24 39.97 228.64 39.325Q228.04 38.68 228.04 37.69Q228.04 36.79 228.655 35.89Q229.27 34.99 230.59 33.94V33.61L231.67 34.12Q231.13 34.69 230.875 35.14Q230.62 35.59 230.62 36.07Q230.62 36.85 231.1 37.21Q231.58 37.57 232.6 37.57H236.11Q238.06 37.57 239.26 38.065Q240.46 38.56 241.015 39.445Q241.57 40.33 241.57 41.56Q241.57 42.61 241 43.585Q240.43 44.56 239.35 45.34Q238.27 46.12 236.665 46.57Q235.06 47.02 232.99 47.02ZM233.65 34.96Q231.82 34.96 230.515 34.375Q229.21 33.79 228.535 32.695Q227.86 31.6 227.86 30.1Q227.86 28.6 228.55 27.505Q229.24 26.41 230.545 25.81Q231.85 25.21 233.68 25.21Q234.73 25.21 235.6 25.405Q236.47 25.6 237.145 25.975Q237.82 26.35 238.33 26.86L238.42 26.95Q238.93 27.55 239.215 28.345Q239.5 29.14 239.5 30.1Q239.5 31.57 238.795 32.665Q238.09 33.76 236.785 34.36Q235.48 34.96 233.65 34.96ZM233.62 33.7Q234.46 33.7 235.045 33.235Q235.63 32.77 235.93 31.945Q236.23 31.12 236.23 30.01Q236.23 28.93 235.93 28.135Q235.63 27.34 235.075 26.92Q234.52 26.5 233.71 26.5Q232.9 26.5 232.315 26.95Q231.73 27.4 231.43 28.195Q231.13 28.99 231.13 30.1Q231.13 31.18 231.415 31.99Q231.7 32.8 232.255 33.25Q232.81 33.7 233.62 33.7ZM237.28 27.58V26.68H237.49L241.3 25.18L241.75 25.48V27.58ZM250.33 40.42Q248.14 40.42 246.49 39.55Q244.84 38.68 243.925 37.015Q243.01 35.35 243.01 32.98Q243.01 30.58 243.97 28.84Q244.93 27.1 246.565 26.155Q248.2 25.21 250.18 25.21Q251.98 25.21 253.315 25.96Q254.65 26.71 255.415 28.06Q256.18 29.41 256.18 31.24Q256.18 31.75 256.135 32.155Q256.09 32.56 256 32.89H244.6V31.48H250.84Q252.04 31.48 252.4 31.03Q252.76 30.58 252.76 29.77Q252.76 28.72 252.43 28.03Q252.1 27.34 251.515 27.01Q250.93 26.68 250.18 26.68Q249.34 26.68 248.545 27.235Q247.75 27.79 247.255 29.05Q246.76 30.31 246.76 32.5Q246.76 34.33 247.36 35.575Q247.96 36.82 249.025 37.435Q250.09 38.05 251.47 38.05Q252.76 38.05 253.735 37.615Q254.71 37.18 255.52 36.28L256.33 36.94Q255.7 38.02 254.89 38.8Q254.08 39.58 252.97 40Q251.86 40.42 250.33 40.42ZM258.37 40V38.77L261.43 38.17H262.87L265.78 38.77V40ZM260.29 40Q260.32 39.31 260.335 38.185Q260.35 37.06 260.365 35.845Q260.38 34.63 260.38 33.7V32.11Q260.38 31.27 260.365 30.7Q260.35 30.13 260.335 29.62Q260.32 29.11 260.29 28.51L258.16 28.24V27.13L263.17 25.21L263.65 25.51L263.95 28.93V28.99V33.7Q263.95 34.63 263.965 35.845Q263.98 37.06 263.995 38.185Q264.01 39.31 264.04 40ZM267.49 40V38.77L270.49 38.17H271.93L274.9 38.77V40ZM269.35 40Q269.38 39.31 269.395 38.2Q269.41 37.09 269.425 35.875Q269.44 34.66 269.44 33.7V30.88Q269.44 29.08 268.945 28.405Q268.45 27.73 267.34 27.73Q266.71 27.73 266.05 27.955Q265.39 28.18 264.7 28.645Q264.01 29.11 263.26 29.86L263.02 28.3H263.44Q264.25 27.28 265.15 26.605Q266.05 25.93 267.025 25.57Q268 25.21 268.96 25.21Q270.91 25.21 271.96 26.5Q273.01 27.79 273.01 30.58V33.7Q273.01 34.66 273.025 35.875Q273.04 37.09 273.055 38.2Q273.07 39.31 273.1 40ZM284.02 40.42Q281.8 40.42 280.18 39.52Q278.56 38.62 277.675 36.955Q276.79 35.29 276.79 32.95Q276.79 30.49 277.78 28.765Q278.77 27.04 280.45 26.125Q282.13 25.21 284.17 25.21Q285.64 25.21 286.84 25.765Q288.04 26.32 288.82 27.25Q289.6 28.18 289.72 29.32Q289.54 30.01 289.135 30.34Q288.73 30.67 288.04 30.67Q287.23 30.67 286.72 30.16Q286.21 29.65 286.09 28.57L285.58 26.17L287.38 27.37Q286.66 26.98 285.955 26.83Q285.25 26.68 284.59 26.68Q283.51 26.68 282.58 27.295Q281.65 27.91 281.095 29.2Q280.54 30.49 280.54 32.44Q280.54 34.39 281.155 35.62Q281.77 36.85 282.805 37.45Q283.84 38.05 285.1 38.05Q285.82 38.05 286.495 37.885Q287.17 37.72 287.785 37.33Q288.4 36.94 288.97 36.25L289.81 36.94Q289.24 38.05 288.43 38.83Q287.62 39.61 286.54 40.015Q285.46 40.42 284.02 40.42ZM299.02 40.42Q296.83 40.42 295.18 39.55Q293.53 38.68 292.615 37.015Q291.7 35.35 291.7 32.98Q291.7 30.58 292.66 28.84Q293.62 27.1 295.255 26.155Q296.89 25.21 298.87 25.21Q300.67 25.21 302.005 25.96Q303.34 26.71 304.105 28.06Q304.87 29.41 304.87 31.24Q304.87 31.75 304.825 32.155Q304.78 32.56 304.69 32.89H293.29V31.48H299.53Q300.73 31.48 301.09 31.03Q301.45 30.58 301.45 29.77Q301.45 28.72 301.12 28.03Q300.79 27.34 300.205 27.01Q299.62 26.68 298.87 26.68Q298.03 26.68 297.235 27.235Q296.44 27.79 295.945 29.05Q295.45 30.31 295.45 32.5Q295.45 34.33 296.05 35.575Q296.65 36.82 297.715 37.435Q298.78 38.05 300.16 38.05Q301.45 38.05 302.425 37.615Q303.4 37.18 304.21 36.28L305.02 36.94Q304.39 38.02 303.58 38.8Q302.77 39.58 301.66 40Q300.55 40.42 299.02 40.42Z" fill="#1450a3"/></svg></a><button class="gs-menu" aria-label="Menu" aria-expanded="false" onclick="var n=this.nextElementSibling;n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button><nav class="gs-nav" aria-label="Main"><div class="gs-dd on"><button type="button" aria-haspopup="true">Technologies</button><div class="gs-sub"><a href="../../technologies.html" class=on>All technologies<small>Reports, concept maps and explainers for 21 technologies</small></a><a href="../../tech/solar-pv.html">Solar PV</a><a href="../../tech/onshore-wind.html">Onshore wind</a><a href="../../tech/offshore-wind.html">Offshore wind</a><a href="../../tech/battery-storage.html">Battery storage</a><a href="../../tech/hydropower.html">Hydropower</a><a href="../../tech/nuclear.html">Nuclear</a><a href="../../tech/gas-power.html">Gas power</a><a href="../../tech/hydrogen.html">Hydrogen</a><a href="../../tech/transmission.html">Transmission</a></div></div><div class="gs-dd"><button type="button" aria-haspopup="true">Data</button><div class="gs-sub wide"><b class="gs-sh">Maps</b><a href="../../map.html">Power plants<small>Every plant on one map, with sources</small></a><a href="../../datacenters.html">Data centers<small>Data-centre sites worldwide</small></a><a href="../../infra-map.html">Energy infrastructure<small>Lines, substations and pipelines</small></a><a href="../../ogim.html">Oil and gas<small>Wells, pipelines and terminals worldwide</small></a><a href="../../geothermal-map.html">Geothermal potential<small>Heat flow, depth to heat and plants by type</small></a><b class="gs-sh">Markets and grids</b><a href="../../electricity.html">Electricity by country<small>Generation, demand and mix</small></a><a href="../../fuel-prices.html">Fuel prices<small>Gas, oil and coal prices</small></a><a href="../../uk-carbon.html">UK grid carbon<small>Carbon intensity, updated nightly</small></a><a href="../../grid-hours.html">Grid carbon by hour</a><a href="../../ev-market.html">EV market</a><a href="../../energy-explorer.html">Energy explorer</a><b class="gs-sh">Files</b><a href="../../tables.html">Tables and downloads<small>The same records as tables and CSV</small></a><a href="../../sources.html">Sources and licences</a></div></div><div class="gs-dd"><button type="button" aria-haspopup="true">Research</button><div class="gs-sub"><a href="../../reports-library.html">Reports<small>Technology, grid and country reports</small></a><a href="../../reports.html">Cost intelligence<small>Global prices, regions and countries</small></a><a href="../../research/index.html">Research studies<small>Pre-registered studies</small></a></div></div><div class="gs-dd"><button type="button" aria-haspopup="true">Tools</button><div class="gs-sub"><a href="../../tools.html">All tools<small>Calculators and explorers, grouped by technology</small></a><a href="../../tools.html#h-solar-pv">Solar PV tools</a><a href="../../tools.html#h-battery-storage">Battery storage tools</a><a href="../../tools.html#h-electric-vehicles">Electric vehicle tools</a><a href="../../tools.html#h-power-grids">Power grid tools</a><a href="../../tools.html#h-oil-gas-coal">Oil, gas and coal tools</a><a href="../../tools.html#h-all-energy">All-energy tools</a></div></div><div class="gs-dd"><button type="button" aria-haspopup="true">Media</button><div class="gs-sub"><a href="../../news.html">News<small>Energy news and research, by technology</small></a><a href="../../podcast.html">Podcast<small>Monthly episodes, with chapters and transcripts</small></a><a href="../../video.html">Video<small>Short explainers</small></a></div></div><div class="gs-dd"><button type="button" aria-haspopup="true">About</button><div class="gs-sub"><a href="../../services.html">Services</a><a href="../../about.html">About</a><a href="../../methodology.html">Methodology<small>How every value is checked</small></a><a href="../../contact.html">Contact</a></div></div></nav></header><div class="th-tabbar"><nav class="th-tabs" aria-label="Offshore wind pages"><a href="../offshore-wind.html">Report</a><a href="../offshore-wind-farm/offshore-wind.html">Wind farm anatomy</a><a href="../offshore-wind-farm-3d/offshore-wind.html" class=on aria-current=page>Wind farm in 3D</a><a href="../offshore-wind-sketch/offshore-wind.html">Wind farm sketch</a></nav></div><header class="ja-hero"><div class="ja-wrap"><p class="ja-kicker">Offshore wind · Fixed-bottom · Monopile</p><h1>Fixed-bottom offshore wind farm in 3D</h1><p class="ja-lead">The same wind farm as a model you can turn: the turbines on their monopiles, the drivetrain inside the nacelle, the seabed with its cables and scour protection, the offshore substation on its jacket, and the export cable to the onshore substation. The part numbers are the same as in the anatomy drawing.</p><p class="ja-tip">Drag to orbit and scroll or use the + and − buttons to zoom. The buttons jump to the whole farm, the exploded drivetrain, the section from blade tip to seabed or the nacelle; Running pauses the rotors and the power flow, and the numbered pins and chips pick out each part. The model is schematic: distances are shortened and cables are enlarged.</p></div></header><div class="m3d-wrap">
+<main class="owf-page">
+  <header class="owf-header">
+    <div class="owf-title-block">
+      <span class="owf-fig">Fig 2 · WebGL 3D</span>
+      <h1 class="owf-title">Fixed-Bottom Offshore Wind Farm (15 MW Class)</h1>
+    </div>
+    <div class="owf-controls">
+      <button id="btn-farm" type="button" class="owf-btn active">Farm View</button>
+      <button id="btn-explode" type="button" class="owf-btn">Explode</button>
+      <button id="btn-section" type="button" class="owf-btn">Section</button>
+      <button id="btn-nacelle" type="button" class="owf-btn">Nacelle</button>
+      <button id="btn-run" type="button" class="owf-btn"><span class="owf-dot"></span><span id="run-label">Running</span></button>
+    </div>
+  </header>
+
+  <section class="owf-card">
+    <div id="viewport">
+      <canvas id="gl"></canvas>
+      <svg id="pins-svg" aria-label="Numbered interactive part pins 1 to 15"></svg>
+      <div class="hud-tl" id="hud-mode">15 MW CLASS · FIXED-BOTTOM MONOPILE FARM</div>
+      <div class="hud-bl">Drag to orbit · Scroll to zoom · Click pins 1–15 to inspect</div>
+      <div class="hud-br">
+        <button id="btn-zin" type="button" class="z-btn" title="Zoom in">+</button>
+        <button id="btn-zout" type="button" class="z-btn" title="Zoom out">−</button>
+      </div>
+    </div>
+    <div class="owf-info-bar">
+      <div id="owf-info-text" class="owf-info-text">
+        <span class="owf-info-fn">Click any numbered pin (1–15) or part button below to inspect its function.</span>
+      </div>
+      <div id="owf-status" class="owf-status">FARM VIEW · ROTOR &amp; POWER FLOW ACTIVE</div>
+    </div>
+  </section>
+
+  <section class="owf-parts-grid" aria-label="Numbered offshore wind farm components">
+    <button type="button" class="owf-part-btn" data-part="blades"><span class="owf-part-badge">1</span><span>Rotor blades</span></button><button type="button" class="owf-part-btn" data-part="hub"><span class="owf-part-badge">2</span><span>Hub and pitch system</span></button><button type="button" class="owf-part-btn" data-part="nacelle"><span class="owf-part-badge">3</span><span>Nacelle</span></button><button type="button" class="owf-part-btn" data-part="shaft"><span class="owf-part-badge">4</span><span>Main shaft and bearing</span></button><button type="button" class="owf-part-btn" data-part="generator"><span class="owf-part-badge">5</span><span>Generator</span></button><button type="button" class="owf-part-btn" data-part="converter"><span class="owf-part-badge">6</span><span>Power converter and turbine transformer</span></button><button type="button" class="owf-part-btn" data-part="yaw"><span class="owf-part-badge">7</span><span>Yaw system</span></button><button type="button" class="owf-part-btn" data-part="tower"><span class="owf-part-badge">8</span><span>Tower</span></button><button type="button" class="owf-part-btn" data-part="transition"><span class="owf-part-badge">9</span><span>Transition piece and boat landing</span></button><button type="button" class="owf-part-btn" data-part="monopile"><span class="owf-part-badge">10</span><span>Monopile</span></button><button type="button" class="owf-part-btn" data-part="scour"><span class="owf-part-badge">11</span><span>Scour protection</span></button><button type="button" class="owf-part-btn" data-part="array_cables"><span class="owf-part-badge">12</span><span>Inter-array cables</span></button><button type="button" class="owf-part-btn" data-part="offshore_sub"><span class="owf-part-badge">13</span><span>Offshore substation</span></button><button type="button" class="owf-part-btn" data-part="export_cable"><span class="owf-part-badge">14</span><span>Export cable</span></button><button type="button" class="owf-part-btn" data-part="onshore_sub"><span class="owf-part-badge">15</span><span>Onshore substation and grid connection</span></button>
+  </section>
+
+  <section class="owf-notes" aria-label="Assumed dimensions and scale notes">
+    <div>
+      <h3>Assumed Representative Sizes</h3>
+      <ul><li>Turbine class: generic 15 MW class three-blade direct-drive offshore wind turbine</li><li>Rotor diameter: ~240 m (blade length ~117 m); hub height: ~150 m above mean sea level</li><li>Water depth: ~30 m (fixed-bottom shallow-to-intermediate shelf)</li><li>Monopile outer diameter: ~10 m, driven ~30 m into the seabed</li></ul>
+    </div>
+    <div>
+      <h3>Not to Scale</h3>
+      <ul><li>Horizontal spacing between turbines, distance to the offshore substation, and export cable run to shore are compressed so the entire farm fits one view.</li><li>Subsea inter-array and export cable diameters, J-tubes, and rock scour layers are enlarged for visual clarity.</li><li>Nacelle drivetrain internals and tower/monopile wall thicknesses are slightly enlarged in cutaway and section views.</li></ul>
+    </div>
+  </section>
+</main>
+
+<script>
+(() => {
+  const PARTS = [{"num":1,"id":"blades","name":"Rotor blades","fn":"Aerodynamic composite blades that capture wind energy and convert it into rotational torque.","group":"turbine","explode":[-26,0,0]},{"num":2,"id":"hub","name":"Hub and pitch system","fn":"Cast steel hub joining the blades to the shaft, with pitch actuators that feather blades to regulate load.","group":"turbine","explode":[-16,0,0]},{"num":3,"id":"nacelle","name":"Nacelle","fn":"Weatherproof fiberglass housing atop the tower that shields the drivetrain and electrical equipment.","group":"turbine","explode":[4,-18,30]},{"num":4,"id":"shaft","name":"Main shaft and bearing","fn":"Low-speed forged shaft and main bearing housing that carry rotor torque and aerodynamic bending loads.","group":"turbine","explode":[-6,0,10]},{"num":5,"id":"generator","name":"Generator","fn":"Direct-drive permanent-magnet synchronous generator converting shaft rotation into three-phase AC power.","group":"turbine","explode":[8,0,12]},{"num":6,"id":"converter","name":"Power converter and turbine transformer","fn":"Full-scale power electronics and step-up transformer conditioning generator output to medium-voltage array level.","group":"turbine","explode":[24,0,10]},{"num":7,"id":"yaw","name":"Yaw system","fn":"Slewing ring bearing and electric yaw drives that rotate the nacelle to keep the rotor facing into the wind.","group":"turbine","explode":[0,0,0]},{"num":8,"id":"tower","name":"Tower","fn":"Tapered tubular steel mast elevating the rotor into steadier offshore winds and routing power cables downward.","group":"turbine","explode":[0,0,0]},{"num":9,"id":"transition","name":"Transition piece and boat landing","fn":"Yellow-coated steel collar linking tower to monopile, with service platform, J-tube, and vessel access ladders.","group":"foundation","explode":[0,0,0]},{"num":10,"id":"monopile","name":"Monopile","fn":"Large-diameter tubular steel pile driven deep into the seabed to anchor the turbine against wind and waves.","group":"foundation","explode":[0,0,0]},{"num":11,"id":"scour","name":"Scour protection","fn":"Graded rock armor ring placed around the monopile base to prevent seabed erosion by tidal currents.","group":"foundation","explode":[0,0,0]},{"num":12,"id":"array_cables","name":"Inter-array cables","fn":"Armored medium-voltage subsea cables linking turbines in strings to collect power at the offshore substation.","group":"grid","explode":[0,0,0]},{"num":13,"id":"offshore_sub","name":"Offshore substation","fn":"Jacket-mounted platform housing switchgear and high-voltage transformers that step up array power for export.","group":"grid","explode":[0,0,0]},{"num":14,"id":"export_cable","name":"Export cable","fn":"Buried high-voltage subsea transmission cable carrying aggregated wind farm power from the offshore substation to shore.","group":"grid","explode":[0,0,0]},{"num":15,"id":"onshore_sub","name":"Onshore substation and grid connection","fn":"Coastal substation with transformers, switchgear, and transmission line connecting the wind farm to the power grid.","group":"grid","explode":[0,0,0]}];
+  const WORLD = {"deck":{"x":-225,"y":-110,"w":450,"d":220},"seabedBottom":-54,"seabedTop":-24,"seaLevel":0,"shoreStartX":112,"shoreTopZ":10,"hero":{"x":-72,"y":26,"monopileBottom":-48,"monopileTop":2,"monopileR":6.2,"tpBottom":0,"tpTop":18,"tpR":6.6,"towerBottom":18,"towerTop":100,"towerR0":5.8,"towerR1":3.5,"yawZ":100,"yawH":4.5,"nacelleZ":104.5,"hubZ":112,"hubX":-88,"bladeLen":72},"arrayTurbines":[{"x":-178,"y":-38,"scale":0.9,"phase":0.9},{"x":-126,"y":-74,"scale":0.9,"phase":2.3},{"x":-174,"y":48,"scale":0.9,"phase":4.1}],"offshoreSub":{"x":42,"y":-14,"jacketW":32,"jacketD":26,"deckZ":18,"topsideH":22},"onshoreSub":{"x":162,"y":-4,"groundZ":10}};
+  const PART_BY_ID = Object.fromEntries(PARTS.map(p => [p.id, p]));
+
+  const viewport = document.getElementById("viewport");
+  const canvas = document.getElementById("gl");
+  const pinsSvg = document.getElementById("pins-svg");
+  const infoText = document.getElementById("owf-info-text");
+  const statusEl = document.getElementById("owf-status");
+  const hudMode = document.getElementById("hud-mode");
+  const btnFarm = document.getElementById("btn-farm");
+  const btnExplode = document.getElementById("btn-explode");
+  const btnSection = document.getElementById("btn-section");
+  const btnNacelle = document.getElementById("btn-nacelle");
+  const btnRun = document.getElementById("btn-run");
+  const runLabel = document.getElementById("run-label");
+  const partBtns = [...document.querySelectorAll(".owf-part-btn")];
+
+  const gl = canvas.getContext("webgl", { antialias: true, alpha: true, powerPreference: "high-performance" });
+  if (!gl) {
+    viewport.innerHTML = '<div style="padding:24px;font-size:13px;">WebGL unavailable. Open offshore-wind-farm.html for the vector SVG isometric cutaway.</div>';
+    return;
+  }
+
+  function compile(type, src) {
+    const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s);
+    if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s));
+    return s;
+  }
+  function makeProg(vs, fs) {
+    const p = gl.createProgram();
+    gl.attachShader(p, compile(gl.VERTEX_SHADER, vs));
+    gl.attachShader(p, compile(gl.FRAGMENT_SHADER, fs));
+    gl.linkProgram(p);
+    if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(p));
+    return p;
+  }
+
+  // Solid shader with soft hemisphere + key/fill lighting, soft seabed/ground contact shadow AO,
+  // clean architectural materials, and optional section-view clip plane (uSectionCut).
+  const SOLID_VS = `
+    attribute vec3 aPos;
+    attribute vec3 aNorm;
+    attribute float aMat;
+    uniform mat4 uMvp;
+    uniform vec3 uOffset;
+    uniform vec3 uSpinOrigin;
+    uniform float uSpinAngle;
+    varying vec3 vNorm;
+    varying vec3 vWorld;
+    varying float vMat;
+
+    vec3 rotX(vec3 p, vec3 o, float a) {
+      vec3 q = p - o; float c = cos(a), s = sin(a);
+      return o + vec3(q.x, q.y * c - q.z * s, q.y * s + q.z * c);
+    }
+    void main() {
+      vec3 pos = aPos, n = aNorm;
+      if (abs(uSpinAngle) > 0.0001) {
+        pos = rotX(pos, uSpinOrigin, uSpinAngle);
+        n = rotX(n, vec3(0.0), uSpinAngle);
+      }
+      pos += uOffset;
+      vWorld = pos;
+      vNorm = normalize(n);
+      vMat = aMat;
+      gl_Position = uMvp * vec4(pos, 1.0);
+    }
+  `;
+
+  const SOLID_FS = `
+    precision mediump float;
+    varying vec3 vNorm;
+    varying vec3 vWorld;
+    varying float vMat;
+    uniform float uHighlight;
+    uniform float uAlpha;
+    uniform float uSectionCut;
+    uniform float uCutY;
+
+    void main() {
+      // Section cutaway plane: slices the front half (y < uCutY) facing the -Y camera
+      if (uSectionCut > 0.5 && vWorld.y < uCutY) discard;
+
+      vec3 N = normalize(vNorm);
+      vec3 Lkey = normalize(vec3(-0.38, -0.48, 0.79));
+      vec3 Lfill = normalize(vec3(0.65, 0.35, 0.42));
+
+      float key = max(dot(N, Lkey), 0.0);
+      float fill = max(dot(N, Lfill), 0.0) * 0.28;
+      float hemi = N.z * 0.5 + 0.5;
+      float light = clamp(0.38 + key * 0.54 + fill + hemi * 0.14, 0.0, 1.0);
+
+      // Soft contact shadow near seabed & onshore ground
+      float shadowDist = 1.0;
+      if (vMat < 2.5) {
+        // Soft radial shadow under hero monopile & offshore substation on seabed/sand
+        float dHero = length(vWorld.xy - vec2(-72.0, 26.0));
+        float dSub = length(vWorld.xy - vec2(42.0, -14.0));
+        shadowDist = mix(0.82, 1.0, smoothstep(6.0, 24.0, dHero)) * mix(0.84, 1.0, smoothstep(10.0, 28.0, dSub));
+      }
+
+      vec3 col = vec3(0.95);
+      if (vMat < 0.5) { // 0: deep seabed strata
+        col = mix(vec3(0.60, 0.54, 0.45), vec3(0.76, 0.70, 0.61), light) * shadowDist;
+      } else if (vMat < 1.5) { // 1: upper sand seabed
+        col = mix(vec3(0.74, 0.68, 0.58), vec3(0.88, 0.84, 0.75), light) * shadowDist;
+      } else if (vMat < 2.5) { // 2: coastal grass/earth
+        col = mix(vec3(0.64, 0.73, 0.59), vec3(0.82, 0.88, 0.78), light) * shadowDist;
+      } else if (vMat < 3.5) { // 3: white fiberglass (blades, tower, nacelle)
+        col = mix(vec3(0.82, 0.85, 0.89), vec3(0.995, 0.997, 1.0), light);
+      } else if (vMat < 4.5) { // 4: safety yellow transition piece & jacket splash
+        col = mix(vec3(0.85, 0.64, 0.05), vec3(0.99, 0.88, 0.24), light);
+      } else if (vMat < 5.5) { // 5: dark structural steel (monopile, bearings, bedplate)
+        col = mix(vec3(0.32, 0.38, 0.46), vec3(0.60, 0.66, 0.74), light);
+      } else if (vMat < 6.5) { // 6: light steel / concrete / substation
+        col = mix(vec3(0.66, 0.71, 0.77), vec3(0.90, 0.93, 0.96), light);
+      } else if (vMat < 7.5) { // 7: copper direct-drive generator
+        col = mix(vec3(0.64, 0.34, 0.14), vec3(0.94, 0.68, 0.46), light);
+      } else if (vMat < 8.5) { // 8: blue power converter cabinet
+        col = mix(vec3(0.24, 0.50, 0.84), vec3(0.62, 0.80, 0.99), light);
+      } else if (vMat < 9.5) { // 9: red aviation tip & beacon
+        col = mix(vec3(0.76, 0.16, 0.14), vec3(0.96, 0.36, 0.32), light);
+      } else if (vMat < 10.5) { // 10: scour rock armor
+        col = mix(vec3(0.48, 0.46, 0.44), vec3(0.71, 0.69, 0.66), light);
+      } else if (vMat < 11.5) { // 11: helideck green
+        col = mix(vec3(0.32, 0.68, 0.44), vec3(0.68, 0.93, 0.74), light);
+      } else if (vMat < 12.5) { // 12: translucent sea water
+        col = mix(vec3(0.10, 0.54, 0.82), vec3(0.42, 0.78, 0.96), light);
+      } else { // 13: dark cable armor / shadow base
+        col = mix(vec3(0.14, 0.19, 0.26), vec3(0.32, 0.40, 0.50), light);
+      }
+
+      if (uHighlight > 0.5) {
+        col = mix(col, vec3(0.05, 0.52, 0.88), 0.28);
+      } else if (uHighlight < -0.5) {
+        col = mix(col, vec3(0.95, 0.96, 0.98), 0.46);
+      }
+      gl_FragColor = vec4(col, uAlpha);
+    }
+  `;
+
+  const EDGE_VS = `
+    attribute vec3 aPos;
+    uniform mat4 uMvp;
+    uniform vec3 uOffset;
+    uniform vec3 uSpinOrigin;
+    uniform float uSpinAngle;
+    varying vec3 vWorld;
+    vec3 rotX(vec3 p, vec3 o, float a) {
+      vec3 q = p - o; float c = cos(a), s = sin(a);
+      return o + vec3(q.x, q.y * c - q.z * s, q.y * s + q.z * c);
+    }
+    void main() {
+      vec3 pos = aPos;
+      if (abs(uSpinAngle) > 0.0001) pos = rotX(pos, uSpinOrigin, uSpinAngle);
+      pos += uOffset;
+      vWorld = pos;
+      gl_Position = uMvp * vec4(pos, 1.0);
+    }
+  `;
+  const EDGE_FS = `
+    precision mediump float;
+    varying vec3 vWorld;
+    uniform vec4 uColor;
+    uniform float uSectionCut;
+    uniform float uCutY;
+    void main() {
+      if (uSectionCut > 0.5 && vWorld.y < uCutY) discard;
+      gl_FragColor = uColor;
+    }
+  `;
+
+  const PULSE_VS = `
+    attribute vec3 aPos;
+    attribute float aSize;
+    attribute vec4 aCol;
+    uniform mat4 uMvp;
+    uniform float uScale;
+    varying vec4 vCol;
+    void main() {
+      vCol = aCol;
+      gl_Position = uMvp * vec4(aPos, 1.0);
+      gl_PointSize = clamp(aSize * uScale / max(gl_Position.w, 1.0), 3.0, 14.0);
+    }
+  `;
+  const PULSE_FS = `
+    precision mediump float;
+    varying vec4 vCol;
+    void main() {
+      vec2 d = gl_PointCoord - 0.5;
+      float r2 = dot(d, d);
+      if (r2 > 0.25) discard;
+      float a = smoothstep(0.25, 0.04, r2);
+      gl_FragColor = vec4(vCol.rgb, vCol.a * a);
+    }
+  `;
+
+  const solidProg = makeProg(SOLID_VS, SOLID_FS);
+  const edgeProg = makeProg(EDGE_VS, EDGE_FS);
+  const pulseProg = makeProg(PULSE_VS, PULSE_FS);
+
+  // Geometry builders
+  const groups = [];
+  function makeGroup(pieceId, opts = {}) {
+    const g = {
+      pieceId,
+      spinOrigin: opts.spinOrigin || null,
+      phase: opts.phase || 0,
+      transparent: Boolean(opts.transparent),
+      alpha: opts.alpha ?? 1.0,
+      cuttable: Boolean(opts.cuttable),
+      hideInSection: Boolean(opts.hideInSection),
+      pos: [], norm: [], mat: [], edges: [],
+    };
+    groups.push(g);
+    return g;
+  }
+
+  function addTri(g, a, b, c, mat) {
+    const ux = b[0] - a[0], uy = b[1] - a[1], uz = b[2] - a[2];
+    const vx = c[0] - a[0], vy = c[1] - a[1], vz = c[2] - a[2];
+    let nx = uy * vz - uz * vy, ny = uz * vx - ux * vz, nz = ux * vy - uy * vx;
+    const l = Math.hypot(nx, ny, nz) || 1;
+    nx /= l; ny /= l; nz /= l;
+    for (const p of [a, b, c]) { g.pos.push(p[0], p[1], p[2]); g.norm.push(nx, ny, nz); g.mat.push(mat); }
+  }
+  function addQuad(g, a, b, c, d, mat) { addTri(g, a, b, c, mat); addTri(g, a, c, d, mat); }
+  function addEdge(g, a, b) { g.edges.push(a[0], a[1], a[2], b[0], b[1], b[2]); }
+
+  function addBox(g, x0, y0, z0, w, d, h, mat, edges = true) {
+    const x1 = x0 + w, y1 = y0 + d, z1 = z0 + h;
+    const p = [
+      [x0,y0,z0],[x1,y0,z0],[x1,y1,z0],[x0,y1,z0],
+      [x0,y0,z1],[x1,y0,z1],[x1,y1,z1],[x0,y1,z1],
+    ];
+    addQuad(g, p[4], p[5], p[6], p[7], mat);
+    addQuad(g, p[0], p[3], p[2], p[1], mat);
+    addQuad(g, p[1], p[2], p[6], p[5], mat);
+    addQuad(g, p[3], p[0], p[4], p[7], mat);
+    addQuad(g, p[2], p[3], p[7], p[6], mat);
+    addQuad(g, p[0], p[1], p[5], p[4], mat);
+    if (edges) {
+      for (const [i, j] of [[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]]) addEdge(g, p[i], p[j]);
+    }
+  }
+
+  function basisOf(axis) {
+    if (axis === "x") return { a:[1,0,0], u:[0,0,1], v:[0,-1,0] };
+    if (axis === "y") return { a:[0,1,0], u:[0,0,1], v:[1,0,0] };
+    return { a:[0,0,1], u:[1,0,0], v:[0,1,0] };
+  }
+  function ptIn(o, b, s, r, ang) {
+    const c = Math.cos(ang), sn = Math.sin(ang);
+    return [o[0]+b.a[0]*s+(b.u[0]*c+b.v[0]*sn)*r, o[1]+b.a[1]*s+(b.u[1]*c+b.v[1]*sn)*r, o[2]+b.a[2]*s+(b.u[2]*c+b.v[2]*sn)*r];
+  }
+  function addCyl(g, o, axis, s0, s1, r0, r1 = r0, segs = 22, mat = 3, edges = true) {
+    const b = basisOf(axis);
+    const c0 = ptIn(o, b, s0, 0, 0), c1 = ptIn(o, b, s1, 0, 0);
+    for (let i = 0; i < segs; i++) {
+      const a0 = (i / segs) * Math.PI * 2, a1 = ((i + 1) / segs) * Math.PI * 2;
+      const p00 = ptIn(o, b, s0, r0, a0), p01 = ptIn(o, b, s0, r0, a1);
+      const p10 = ptIn(o, b, s1, r1, a0), p11 = ptIn(o, b, s1, r1, a1);
+      addQuad(g, p00, p01, p11, p10, mat);
+      if (r0 > 0.01) addTri(g, c0, p01, p00, mat);
+      if (r1 > 0.01) addTri(g, c1, p10, p11, mat);
+      if (edges) { addEdge(g, p00, p01); addEdge(g, p10, p11); }
+    }
+  }
+  function addTubeSeg(g, a, b, r, mat, segs = 10) {
+    const dx = b[0] - a[0], dy = b[1] - a[1], dz = b[2] - a[2];
+    const len = Math.hypot(dx, dy, dz) || 1;
+    const ax = [dx/len, dy/len, dz/len];
+    const h = Math.abs(ax[2]) > 0.9 ? [1,0,0] : [0,0,1];
+    let ux = h[1]*ax[2] - h[2]*ax[1], uy = h[2]*ax[0] - h[0]*ax[2], uz = h[0]*ax[1] - h[1]*ax[0];
+    const ul = Math.hypot(ux, uy, uz) || 1; ux /= ul; uy /= ul; uz /= ul;
+    const vx = ax[1]*uz - ax[2]*uy, vy = ax[2]*ux - ax[0]*uz, vz = ax[0]*uy - ax[1]*ux;
+    const basis = { a: ax, u: [ux,uy,uz], v: [vx,vy,vz] };
+    for (let i = 0; i < segs; i++) {
+      const t0 = (i / segs) * Math.PI * 2, t1 = ((i + 1) / segs) * Math.PI * 2;
+      const p00 = ptIn(a, basis, 0, r, t0), p01 = ptIn(a, basis, 0, r, t1);
+      const p10 = ptIn(a, basis, len, r, t0), p11 = ptIn(a, basis, len, r, t1);
+      addQuad(g, p00, p01, p11, p10, mat);
+    }
+  }
+  function addCablePath(g, pts, r, mat) {
+    for (let i = 0; i < pts.length - 1; i++) addTubeSeg(g, pts[i], pts[i + 1], r, mat, 10);
+  }
+  function addBlade(g, hub, bladeLen, angleRad, matBody = 3, matTip = 9) {
+    const [hx, hy, hz] = hub;
+    const cy = Math.cos(angleRad), sz = Math.sin(angleRad);
+    const py = -sz, pz = cy;
+    const stations = [
+      [0.05, 2.2, 2.2, 0.0],
+      [0.20, 4.6, 1.8, -0.6],
+      [0.50, 3.3, 1.2, -1.2],
+      [0.86, 1.6, 0.65, -1.8],
+      [1.00, 0.55, 0.32, -2.1],
+    ];
+    const rings = stations.map(([f, w, th, dx]) => {
+      const r = f * bladeLen;
+      const cx = hx + dx, y0 = hy + cy * r, z0 = hz + sz * r;
+      return [
+        [cx - th, y0 - py * w * 0.45, z0 - pz * w * 0.45],
+        [cx + th * 0.3, y0 - py * w * 0.55, z0 - pz * w * 0.55],
+        [cx + th, y0 + py * w * 0.45, z0 + pz * w * 0.45],
+        [cx - th * 0.3, y0 + py * w * 0.35, z0 + pz * w * 0.35],
+      ];
+    });
+    for (let s = 0; s < rings.length - 1; s++) {
+      const m = s === rings.length - 2 ? matTip : matBody;
+      for (let i = 0; i < 4; i++) {
+        const j = (i + 1) % 4;
+        addQuad(g, rings[s][i], rings[s][j], rings[s+1][j], rings[s+1][i], m);
+      }
+      addEdge(g, rings[s][0], rings[s+1][0]);
+      addEdge(g, rings[s][2], rings[s+1][2]);
+    }
+  }
+
+  // ── BUILD SCENE GEOMETRY ──
+  const { deck, seabedBottom, seabedTop, seaLevel, shoreStartX, shoreTopZ } = WORLD;
+  const h = WORLD.hero;
+
+  // 1. Marine Seabed & Coastal Shoreline (cuttable in section view)
+  const gSeabed = makeGroup("seabed", { cuttable: true });
+  // Deep strata
+  addBox(gSeabed, deck.x, deck.y, seabedBottom, deck.w, deck.d, 18, 0);
+  // Upper marine sand
+  addBox(gSeabed, deck.x, deck.y, seabedBottom + 18, shoreStartX - deck.x + 8, deck.d, 12, 1);
+  // Coastal onshore land block
+  const shoreW = deck.x + deck.w - shoreStartX;
+  addBox(gSeabed, shoreStartX + 8, deck.y, seabedBottom + 18, shoreW - 8, deck.d, shoreTopZ - (seabedBottom + 18) - 3, 1);
+  addBox(gSeabed, shoreStartX + 8, deck.y, shoreTopZ - 3, shoreW - 8, deck.d, 3, 2);
+  // Sloped beach wedge
+  const b0 = [shoreStartX - 18, deck.y, seabedTop], b1 = [shoreStartX + 8, deck.y, shoreTopZ];
+  const b2 = [shoreStartX + 8, deck.y + deck.d, shoreTopZ], b3 = [shoreStartX - 18, deck.y + deck.d, seabedTop];
+  const b4 = [shoreStartX + 8, deck.y, seabedTop], b5 = [shoreStartX + 8, deck.y + deck.d, seabedTop];
+  addQuad(gSeabed, b0, b1, b2, b3, 1);
+  addTri(gSeabed, b3, b2, b5, 1);
+  addTri(gSeabed, b0, b4, b1, 1);
+
+  // Soft studio shadow mat beneath the diorama block
+  const gShadow = makeGroup("shadow", { transparent: true, alpha: 0.14 });
+  addBox(gShadow, deck.x - 10, deck.y - 10, seabedBottom - 3.5, deck.w + 20, deck.d + 20, 1.5, 13, false);
+
+  // 2. Hero Turbine Foundation & Tower (parts 7..11)
+  // 10. Monopile (cuttable in section view)
+  const gMono = makeGroup("monopile", { cuttable: true });
+  addCyl(gMono, [h.x, h.y, 0], "z", h.monopileBottom, h.monopileTop, h.monopileR, h.monopileR, 28, 5);
+  // Inner hollow wall (visible when cut in section view)
+  const gMonoIn = makeGroup("monopile", { cuttable: true });
+  addCyl(gMonoIn, [h.x, h.y, 0], "z", seabedTop, h.monopileTop, h.monopileR - 1.4, h.monopileR - 1.4, 24, 6, false);
+
+  // 11. Scour protection
+  const gScour = makeGroup("scour", { cuttable: true });
+  addCyl(gScour, [h.x, h.y, 0], "z", seabedTop, seabedTop + 2.6, h.monopileR + 9.5, h.monopileR + 3.2, 24, 10);
+  for (let i = 0; i < 16; i++) {
+    const a = (i / 16) * Math.PI * 2;
+    const rad = h.monopileR + 4.5 + (i % 3) * 1.6;
+    addBox(gScour, h.x + Math.cos(a) * rad - 1.3, h.y + Math.sin(a) * rad - 1.3, seabedTop + 0.5, 2.6, 2.4, 1.9, 10, false);
+  }
+
+  // 9. Transition piece & boat landing
+  const gTP = makeGroup("transition", { cuttable: true });
+  addCyl(gTP, [h.x, h.y, 0], "z", h.tpBottom, h.tpTop, h.tpR, h.tpR * 0.96, 28, 4);
+  addCyl(gTP, [h.x, h.y, 0], "z", 13.5, 15.2, h.tpR + 4.0, h.tpR + 4.0, 28, 4);
+  // Boat landing twin vertical fenders + ladder rungs
+  addTubeSeg(gTP, [h.x - 2.2, h.y + h.tpR + 2.5, -2], [h.x - 2.2, h.y + h.tpR + 2.5, 14.5], 0.65, 4, 8);
+  addTubeSeg(gTP, [h.x + 2.2, h.y + h.tpR + 2.5, -2], [h.x + 2.2, h.y + h.tpR + 2.5, 14.5], 0.65, 4, 8);
+  for (let z = 1; z <= 13; z += 2.5) addTubeSeg(gTP, [h.x - 2.2, h.y + h.tpR + 2.5, z], [h.x + 2.2, h.y + h.tpR + 2.5, z], 0.28, 5, 6);
+  // J-tube
+  addTubeSeg(gTP, [h.x + h.tpR + 0.8, h.y + 0.5, 13.5], [h.x + h.tpR + 0.8, h.y + 0.5, seabedTop + 1], 0.75, 4, 8);
+
+  // 8. Tower (cuttable in section view, with internal cable riser inside!)
+  const gTower = makeGroup("tower", { cuttable: true });
+  addCyl(gTower, [h.x, h.y, 0], "z", h.towerBottom, h.towerTop, h.towerR0, h.towerR1, 28, 3);
+  const gTowerCable = makeGroup("tower");
+  addTubeSeg(gTowerCable, [h.x + 1.2, h.y - 0.5, h.towerTop], [h.x + 1.2, h.y - 0.5, h.tpBottom + 2], 0.55, 13, 8);
+
+  // 7. Yaw system
+  const gYaw = makeGroup("yaw");
+  addCyl(gYaw, [h.x, h.y, 0], "z", h.yawZ, h.yawZ + h.yawH, h.towerR1 + 1.2, h.towerR1 + 1.2, 24, 5);
+  addCyl(gYaw, [h.x + 2.2, h.y - 2.6, 0], "z", h.yawZ - 2.5, h.yawZ + 1.0, 1.0, 1.0, 12, 6);
+  addCyl(gYaw, [h.x + 2.2, h.y + 2.6, 0], "z", h.yawZ - 2.5, h.yawZ + 1.0, 1.0, 1.0, 12, 6);
+
+  // Nacelle bedplate (stationary on yaw ring)
+  const gBed = makeGroup("nacelle_base");
+  const bedZ = h.nacelleZ;
+  addBox(gBed, h.x - 13, h.y - 8.5, bedZ, 34, 17, 2.8, 5);
+
+  // 3. Nacelle cutaway upper shell (back wall on +Y so open cutaway faces the -Y camera! Lifts up on Explode!)
+  const gNac = makeGroup("nacelle");
+  addBox(gNac, h.x - 13, h.y + 6.2, bedZ + 2.8, 35, 3.0, 15.5, 3);
+  addBox(gNac, h.x - 13, h.y - 9.2, bedZ + 16.5, 35, 18.4, 2.2, 3);
+  addBox(gNac, h.x + 21, h.y - 9.2, bedZ + 2.8, 2.2, 18.4, 15.5, 3);
+  addTubeSeg(gNac, [h.x + 18, h.y, bedZ + 18.7], [h.x + 18, h.y, bedZ + 25.5], 0.35, 5, 8);
+  addBox(gNac, h.x + 17.2, h.y - 0.8, bedZ + 25.2, 1.6, 1.6, 1.8, 9);
+
+  // 4. Main shaft & bearing
+  const gShaft = makeGroup("shaft");
+  addCyl(gShaft, [h.x - 14.5, h.y, h.hubZ], "x", 0, 10.8, 2.6, 2.6, 20, 6);
+  addBox(gShaft, h.x - 11.2, h.y - 5.2, bedZ + 2.8, 5.2, 10.4, 9.2, 5);
+  addCyl(gShaft, [h.x - 11.6, h.y, h.hubZ], "x", 0, 6.0, 4.1, 4.1, 20, 6);
+
+  // 5. Direct-drive Generator
+  const gGen = makeGroup("generator");
+  addCyl(gGen, [h.x - 4.5, h.y, h.hubZ], "x", 0, 8.6, 7.6, 7.6, 26, 7);
+  addCyl(gGen, [h.x - 4.8, h.y, h.hubZ], "x", 0, 0.8, 6.8, 6.8, 24, 5);
+  addCyl(gGen, [h.x + 4.1, h.y, h.hubZ], "x", 0, 0.8, 6.8, 6.8, 24, 5);
+
+  // 6. Power converter & turbine transformer
+  const gConv = makeGroup("converter");
+  addBox(gConv, h.x + 5.2, h.y - 6.2, bedZ + 2.8, 7.5, 12.4, 10.5, 8);
+  addBox(gConv, h.x + 13.6, h.y - 5.5, bedZ + 2.8, 6.8, 11.0, 9.5, 6);
+  for (const by of [-2.8, 0, 2.8]) addCyl(gConv, [h.x + 17, h.y + by, 0], "z", bedZ + 12.3, bedZ + 15.4, 0.6, 0.4, 10, 3);
+
+  // 2. Hub and pitch system
+  const hub3d = [h.hubX - 1.5, h.y, h.hubZ];
+  const gHub = makeGroup("hub", { spinOrigin: hub3d, phase: 0.35 });
+  addCyl(gHub, [h.hubX - 4.0, h.y, h.hubZ], "x", 0, 8.8, 5.2, 3.8, 24, 6);
+  // Aerodynamic nose cone spinner
+  addCyl(gHub, [h.hubX - 11.5, h.y, h.hubZ], "x", 0, 3.8, 0.6, 3.8, 20, 3);
+  addCyl(gHub, [h.hubX - 7.7, h.y, h.hubZ], "x", 0, 4.0, 3.8, 5.6, 20, 3);
+
+  // 1. Rotor blades (3 spinning blades around exact hub3d!)
+  const gBlades = makeGroup("blades", { spinOrigin: hub3d, phase: 0.35 });
+  for (let b = 0; b < 3; b++) addBlade(gBlades, hub3d, h.bladeLen, (b * Math.PI * 2) / 3, 3, 9);
+
+  // 3. Background Array Turbines (hidden in Section View for clean single-turbine section)
+  for (const t of WORLD.arrayTurbines) {
+    const s = t.scale;
+    const gArr = makeGroup("array_bg", { hideInSection: true });
+    addCyl(gArr, [t.x, t.y, 0], "z", seabedTop, seabedTop + 1.8, 8.5 * s, 4.8 * s, 16, 10, false);
+    addCyl(gArr, [t.x, t.y, 0], "z", seabedTop, 2, 4.4 * s, 4.4 * s, 16, 5, false);
+    addCyl(gArr, [t.x, t.y, 0], "z", 0, 14 * s, 4.8 * s, 4.6 * s, 16, 4, false);
+    addCyl(gArr, [t.x, t.y, 0], "z", 14 * s, 88 * s, 4.2 * s, 2.5 * s, 16, 3, false);
+    addBox(gArr, t.x - 6 * s, t.y - 4.2 * s, 88 * s, 18 * s, 8.4 * s, 9 * s, 3, false);
+    const thub = [t.x - 9.5 * s, t.y, 88 * s + 4.5 * s];
+    const gArrRot = makeGroup("array_bg", { spinOrigin: thub, phase: t.phase, hideInSection: true });
+    addCyl(gArrRot, [thub[0] - 4, thub[1], thub[2]], "x", 0, 5.5, 0.5, 3.4, 14, 3, false);
+    for (let b = 0; b < 3; b++) addBlade(gArrRot, thub, 56 * s, (b * Math.PI * 2) / 3, 3, 9);
+  }
+
+  // 13. Offshore Substation (4-leg jacket + topside + transformers + helideck + crane)
+  const sub = WORLD.offshoreSub;
+  const gSub = makeGroup("offshore_sub", { hideInSection: true });
+  const sx0 = sub.x - sub.jacketW / 2, sx1 = sub.x + sub.jacketW / 2;
+  const sy0 = sub.y - sub.jacketD / 2, sy1 = sub.y + sub.jacketD / 2;
+  const legs = [[sx0,sy0],[sx1,sy0],[sx0,sy1],[sx1,sy1]];
+  for (const [lx, ly] of legs) {
+    addCyl(gSub, [lx, ly, 0], "z", seabedTop - 8, 2, 1.8, 1.6, 12, 5, false);
+    addCyl(gSub, [lx, ly, 0], "z", 0, sub.deckZ, 1.8, 1.7, 12, 4, false);
+  }
+  const zMid = seabedTop * 0.5;
+  for (const [a, b] of [[[sx0,sy0],[sx1,sy0]],[[sx0,sy0],[sx0,sy1]],[[sx1,sy0],[sx1,sy1]],[[sx0,sy1],[sx1,sy1]]]) {
+    addTubeSeg(gSub, [a[0],a[1],seabedTop+1], [b[0],b[1],zMid], 0.55, 5, 6);
+    addTubeSeg(gSub, [b[0],b[1],seabedTop+1], [a[0],a[1],zMid], 0.55, 5, 6);
+    addTubeSeg(gSub, [a[0],a[1],zMid], [b[0],b[1],sub.deckZ-1], 0.6, 4, 6);
+    addTubeSeg(gSub, [b[0],b[1],zMid], [a[0],a[1],sub.deckZ-1], 0.6, 4, 6);
+  }
+  addBox(gSub, sx0 - 2, sy0 - 2, sub.deckZ, sub.jacketW + 4, sub.jacketD + 4, 2.5, 4);
+  addBox(gSub, sx0, sy0, sub.deckZ + 2.5, sub.jacketW, sub.jacketD, sub.topsideH - 4, 6);
+  addBox(gSub, sx0 + 3, sy1 - 7.5, sub.deckZ + 2.5, 9, 7, 11, 5);
+  addBox(gSub, sx0 + 16, sy1 - 7.5, sub.deckZ + 2.5, 9, 7, 11, 5);
+  const roofZ = sub.deckZ + sub.topsideH - 1.5;
+  addBox(gSub, sx0 - 1, sy0 - 1, roofZ, sub.jacketW + 2, sub.jacketD + 2, 1.8, 6);
+  addCyl(gSub, [sub.x - 6, sub.y - 2, 0], "z", roofZ + 1.8, roofZ + 5.5, 3.5, 5.5, 14, 5, false);
+  addCyl(gSub, [sub.x - 6, sub.y - 2, 0], "z", roofZ + 5.5, roofZ + 7.0, 11.5, 11.5, 22, 11);
+  // Deck crane
+  addCyl(gSub, [sx1 - 4, sy0 + 4, 0], "z", roofZ + 1.8, roofZ + 7, 1.3, 1.1, 10, 4, false);
+  addTubeSeg(gSub, [sx1 - 4, sy0 + 4, roofZ + 6.5], [sx1 + 9, sy0 + 10, roofZ + 14], 0.75, 4, 8);
+
+  // 15. Onshore Substation & Grid Connection
+  const on = WORLD.onshoreSub;
+  const gOn = makeGroup("onshore_sub", { hideInSection: true });
+  addBox(gOn, on.x - 24, on.y - 36, on.groundZ, 72, 72, 2.2, 6);
+  addBox(gOn, on.x - 18, on.y - 28, on.groundZ + 2.2, 28, 18, 13, 3);
+  for (const ty of [on.y - 4, on.y + 14]) {
+    addBox(gOn, on.x - 14, ty, on.groundZ + 2.2, 14, 10, 10, 5);
+    for (let bi = 0; bi < 3; bi++) addCyl(gOn, [on.x - 11 + bi * 4, ty + 5, 0], "z", on.groundZ + 12.2, on.groundZ + 17.5, 0.75, 0.48, 8, 3, false);
+  }
+  // Busbar gantry
+  const gx = on.x + 12;
+  addTubeSeg(gOn, [gx, on.y - 14, on.groundZ + 2.2], [gx, on.y - 14, on.groundZ + 22], 0.85, 5, 8);
+  addTubeSeg(gOn, [gx, on.y + 20, on.groundZ + 2.2], [gx, on.y + 20, on.groundZ + 22], 0.85, 5, 8);
+  addTubeSeg(gOn, [gx, on.y - 14, on.groundZ + 21], [gx, on.y + 20, on.groundZ + 21], 0.75, 5, 8);
+  // Lattice transmission pylon
+  const px = on.x + 34, py = on.y + 2, pz = on.groundZ + 2.2, pH = 42;
+  const cB = [[px-6,py-6,pz],[px+6,py-6,pz],[px+6,py+6,pz],[px-6,py+6,pz]];
+  const cT = [[px-1.6,py-1.6,pz+pH],[px+1.6,py-1.6,pz+pH],[px+1.6,py+1.6,pz+pH],[px-1.6,py+1.6,pz+pH]];
+  for (let i = 0; i < 4; i++) addTubeSeg(gOn, cB[i], cT[i], 0.55, 5, 6);
+  for (const armZ of [pz + pH * 0.68, pz + pH * 0.88]) {
+    addTubeSeg(gOn, [px, py - 14, armZ], [px, py + 14, armZ], 0.6, 5, 6);
+  }
+  for (const cy of [on.y - 8, on.y + 2, on.y + 12]) {
+    addTubeSeg(gOn, [gx, cy, on.groundZ + 21], [px, py + (cy - on.y) * 0.8, pz + pH * 0.68 - 2], 0.35, 8, 6);
+  }
+
+  // 12. Inter-array cables & 14. Export cable
+  const zb = seabedTop + 0.8;
+  const t0 = WORLD.arrayTurbines[0], t1 = WORLD.arrayTurbines[1], t2 = WORLD.arrayTurbines[2];
+  const arrRoute1 = [[t0.x,t0.y,zb],[t0.x+28,t0.y-16,zb],[t1.x,t1.y,zb],[t1.x+42,t1.y+8,zb],[sub.x-16,sub.y-8,zb],[sub.x-14,sub.y-6,sub.deckZ]];
+  const arrRoute2 = [[t2.x,t2.y,zb],[t2.x+36,t2.y+4,zb],[h.x+h.tpR+1,h.y+1,zb],[h.x+36,h.y+2,zb],[sub.x-16,sub.y+10,zb],[sub.x-14,sub.y+8,sub.deckZ]];
+  const expRoute = [[sub.x+14,sub.y+2,sub.deckZ],[sub.x+18,sub.y+4,zb],[sub.x+46,sub.y+10,zb],[shoreStartX-18,sub.y+12,zb],[shoreStartX+10,on.y+4,on.groundZ+0.6],[on.x-14,on.y+4,on.groundZ+2.5]];
+
+  const gArrCables = makeGroup("array_cables", { cuttable: true });
+  addCablePath(gArrCables, arrRoute1, 1.1, 13);
+  addCablePath(gArrCables, arrRoute2, 1.2, 13);
+
+  const gExpCable = makeGroup("export_cable", { hideInSection: true });
+  addCablePath(gExpCable, expRoute, 1.6, 13);
+
+  // Translucent Water Volume (drawn last with alpha blending!)
+  const gWater = makeGroup("water", { transparent: true, alpha: 0.28, cuttable: true });
+  addBox(gWater, deck.x, deck.y, seabedTop, shoreStartX - deck.x - 2, deck.d, seaLevel - seabedTop, 12, true);
+
+  // Upload static VBOs
+  for (const g of groups) {
+    g.vCount = g.pos.length / 3;
+    g.eCount = g.edges.length / 3;
+    g.pBuf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, g.pBuf); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(g.pos), gl.STATIC_DRAW);
+    g.nBuf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, g.nBuf); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(g.norm), gl.STATIC_DRAW);
+    g.mBuf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, g.mBuf); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(g.mat), gl.STATIC_DRAW);
+    g.eBuf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, g.eBuf); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(g.edges), gl.STATIC_DRAW);
+  }
+
+  // Dynamic buffer for animated power flow pulses (strictly along cable centerlines!)
+  const pulsePosBuf = gl.createBuffer();
+  const pulseSizeBuf = gl.createBuffer();
+  const pulseColBuf = gl.createBuffer();
+
+  function samplePolyline(pts, u) {
+    const segs = [];
+    let total = 0;
+    for (let i = 0; i < pts.length - 1; i++) {
+      const l = Math.hypot(pts[i+1][0]-pts[i][0], pts[i+1][1]-pts[i][1], pts[i+1][2]-pts[i][2]);
+      segs.push(l); total += l;
+    }
+    let dist = ((u % 1) + 1) % 1 * total;
+    for (let i = 0; i < segs.length; i++) {
+      if (dist <= segs[i] || i === segs.length - 1) {
+        const t = segs[i] > 0 ? dist / segs[i] : 0;
+        return [
+          pts[i][0] + (pts[i+1][0] - pts[i][0]) * t,
+          pts[i][1] + (pts[i+1][1] - pts[i][1]) * t,
+          pts[i][2] + (pts[i+1][2] - pts[i][2]) * t,
+        ];
+      }
+      dist -= segs[i];
+    }
+    return pts[0];
+  }
+
+  // Matrix math
+  function mat4Mul(a, b) {
+    const out = new Float32Array(16);
+    for (let c = 0; c < 4; c++) for (let r = 0; r < 4; r++) {
+      out[c*4+r] = a[0*4+r]*b[c*4+0] + a[1*4+r]*b[c*4+1] + a[2*4+r]*b[c*4+2] + a[3*4+r]*b[c*4+3];
+    }
+    return out;
+  }
+  function perspective(fov, aspect, near, far) {
+    const f = 1 / Math.tan(fov / 2), nf = 1 / (near - far);
+    return new Float32Array([f/aspect,0,0,0, 0,f,0,0, 0,0,(far+near)*nf,-1, 0,0,2*far*near*nf,0]);
+  }
+  function lookAt(eye, target, up) {
+    let zx = eye[0]-target[0], zy = eye[1]-target[1], zz = eye[2]-target[2];
+    let l = Math.hypot(zx,zy,zz) || 1; zx/=l; zy/=l; zz/=l;
+    let xx = up[1]*zz - up[2]*zy, xy = up[2]*zx - up[0]*zz, xz = up[0]*zy - up[1]*zx;
+    l = Math.hypot(xx,xy,xz) || 1; xx/=l; xy/=l; xz/=l;
+    const yx = zy*xz - zz*xy, yy = zz*xx - zx*xz, yz = zx*xy - zy*xx;
+    return new Float32Array([
+      xx, yx, zx, 0,
+      xy, yy, zy, 0,
+      xz, yz, zz, 0,
+      -(xx*eye[0]+xy*eye[1]+xz*eye[2]),
+      -(yx*eye[0]+yy*eye[1]+yz*eye[2]),
+      -(zx*eye[0]+zy*eye[1]+zz*eye[2]),
+      1,
+    ]);
+  }
+  function projectPt(mvp, p, W, H) {
+    const x = mvp[0]*p[0] + mvp[4]*p[1] + mvp[8]*p[2] + mvp[12];
+    const y = mvp[1]*p[0] + mvp[5]*p[1] + mvp[9]*p[2] + mvp[13];
+    const w = mvp[3]*p[0] + mvp[7]*p[1] + mvp[11]*p[2] + mvp[15];
+    if (w <= 0.01) return null;
+    return [(x / w * 0.5 + 0.5) * W, (0.5 - y / w * 0.5) * H];
+  }
+
+  // Camera presets (automatically widened on narrow phone screens so entire farm fits first view!)
+  const CAMS = {
+    farm:    { yaw: -1.16, pitch: 0.34, dist: 540, target: [0, -4, 24] },
+    explode: { yaw: -1.04, pitch: 0.22, dist: 195, target: [-70, 26, 118] },
+    section: { yaw: -1.57, pitch: 0.05, dist: 410, target: [-72, 26, 66] },
+    nacelle: { yaw: -0.95, pitch: 0.20, dist: 145, target: [-72, 26, 114] },
+  };
+
+  const FIT_PTS = [];
+  for (const x of [deck.x, deck.x + deck.w]) for (const y of [deck.y, deck.y + deck.d]) FIT_PTS.push([x, y, seabedBottom], [x, y, 10]);
+  FIT_PTS.push([h.hubX, h.y, h.hubZ + h.bladeLen], [on.x + 34, on.y, 56]);
+  for (const t of WORLD.arrayTurbines) FIT_PTS.push([t.x - 9, t.y, 150 * t.scale]);
+
+  let cam = { ...CAMS.farm, target: [...CAMS.farm.target] };
+  let camGoal = { ...CAMS.farm, target: [...CAMS.farm.target] };
+  let mode = "farm";
+  let running = !(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  let selectedId = null;
+  let explodeT = 0, explodeGoal = 0;
+  let sectionCut = 0;
+  let rotorAngle = 0.35;
+  let flowTime = 0;
+
+  function adaptiveDist(baseDist, presetName) {
+    const aspect = (viewport.clientWidth || 800) / Math.max(1, viewport.clientHeight || 450);
+    if (presetName !== "farm") return baseDist;
+    const c = CAMS.farm, f = 1 / Math.tan(0.32);
+    const d = [Math.cos(c.pitch) * Math.cos(c.yaw), Math.cos(c.pitch) * Math.sin(c.yaw), Math.sin(c.pitch)];
+    for (let dist = 380; dist < 1400; dist += 8) {
+      const eye = c.target.map((v, i) => v + d[i] * dist);
+      const m = mat4Mul(perspective(0.64, aspect, 4, 2400), lookAt(eye, c.target, [0, 0, 1]));
+      if (FIT_PTS.every((p) => { const s = projectPt(m, p, 2, 2); return s && Math.abs(s[0] - 1) < 0.95 && Math.abs(s[1] - 1) < 0.93; })) return dist;
+    }
+    return baseDist;
+  }
+
+  function setMode(next) {
+    mode = next;
+    btnFarm.classList.toggle("active", mode === "farm");
+    btnExplode.classList.toggle("active", mode === "explode");
+    btnSection.classList.toggle("active", mode === "section");
+    btnNacelle.classList.toggle("active", mode === "nacelle");
+
+    const c = CAMS[mode] || CAMS.farm;
+    camGoal = { yaw: c.yaw, pitch: c.pitch, dist: adaptiveDist(c.dist, mode), target: [...c.target] };
+    explodeGoal = mode === "explode" ? 1 : 0;
+    sectionCut = mode === "section" ? 1 : 0;
+
+    hudMode.textContent = mode === "section"
+      ? "SECTION VIEW · BLADE TIP TO SEABED"
+      : mode === "explode"
+      ? "EXPLODED VIEW · NACELLE & DRIVETRAIN"
+      : mode === "nacelle"
+      ? "NACELLE CUTAWAY · DIRECT-DRIVE 15 MW"
+      : "15 MW CLASS · FIXED-BOTTOM MONOPILE FARM";
+    syncStatus();
+  }
+
+  function syncStatus() {
+    const mLabel = mode === "section" ? "SECTION VIEW" : mode === "explode" ? "EXPLODED VIEW" : mode === "nacelle" ? "NACELLE VIEW" : "FARM VIEW";
+    statusEl.textContent = mLabel + " · " + (running ? "ROTOR & POWER FLOW ACTIVE" : "PAUSED");
+    btnRun.classList.toggle("paused", !running);
+    runLabel.textContent = running ? "Running" : "Paused";
+  }
+
+  function selectPart(id) {
+    selectedId = selectedId === id ? null : id;
+    for (const btn of partBtns) btn.classList.toggle("selected", btn.dataset.part === selectedId);
+    for (const el of pinEls) el.g.classList.toggle("selected", el.part.id === selectedId);
+    if (selectedId && PART_BY_ID[selectedId]) {
+      const p = PART_BY_ID[selectedId];
+      infoText.innerHTML = `<span class="owf-info-num">${p.num}</span><span class="owf-info-name">${p.name}</span><span class="owf-info-fn">— ${p.fn}</span>`;
+      if (mode === "farm" && ["shaft","generator","converter"].includes(selectedId)) setMode("explode");
+    } else {
+      infoText.innerHTML = '<span class="owf-info-fn">Click any numbered pin (1–15) or part button below to inspect its function.</span>';
+    }
+  }
+
+  // 3D anchor points for clickable numbered pins 1–15
+  const PIN_ANCHORS = [
+    { num: 1,  id: "blades",       pt: [h.hubX - 2, h.y, h.hubZ + 40],          bias: [-34, -8] },
+    { num: 2,  id: "hub",          pt: [h.hubX - 8, h.y, h.hubZ],               bias: [-28, 6] },
+    { num: 3,  id: "nacelle",      pt: [h.x + 8, h.y - 6, h.nacelleZ + 18],     bias: [20, -24] },
+    { num: 4,  id: "shaft",        pt: [h.x - 10, h.y, h.hubZ],                 bias: [-12, -24] },
+    { num: 5,  id: "generator",    pt: [h.x + 1, h.y, h.hubZ],                  bias: [6, -28] },
+    { num: 6,  id: "converter",    pt: [h.x + 15, h.y, h.nacelleZ + 11],        bias: [28, -8] },
+    { num: 7,  id: "yaw",          pt: [h.x + 3, h.y + 4, h.yawZ + 2],          bias: [24, 10] },
+    { num: 8,  id: "tower",        pt: [h.x + 4, h.y, 56],                      bias: [24, 0] },
+    { num: 9,  id: "transition",   pt: [h.x + 6, h.y + 4, 11],                  bias: [26, -2] },
+    { num: 10, id: "monopile",     pt: [h.x - 5, h.y + 4, -14],                 bias: [-28, 4] },
+    { num: 11, id: "scour",        pt: [h.x - 9, h.y + 7, seabedTop + 1],       bias: [-28, 18] },
+    { num: 12, id: "array_cables", pt: [-18, 18, seabedTop + 1],                bias: [0, 20], sec: [h.x + 24, h.y + 1.7, seabedTop + 1] },
+    { num: 13, id: "offshore_sub", pt: [sub.x, sub.y, sub.deckZ + 26],          bias: [0, -22] },
+    { num: 14, id: "export_cable", pt: [84, -2, seabedTop + 1],                 bias: [2, 22] },
+    { num: 15, id: "onshore_sub",  pt: [on.x - 7, on.y + 1, on.groundZ + 12],   bias: [-6, -34] },
+  ];
+
+  // Create SVG pin elements in overlay (always on top of 3D canvas, never occluded!)
+  const NS = "http://www.w3.org/2000/svg";
+  const pinEls = PIN_ANCHORS.map(a => {
+    const part = PART_BY_ID[a.id];
+    const g = document.createElementNS(NS, "g");
+    g.setAttribute("class", "pin-item");
+    g.setAttribute("data-part", a.id);
+    g.setAttribute("data-num", String(a.num));
+    g.setAttribute("tabindex", "0");
+    g.setAttribute("role", "button");
+    g.setAttribute("aria-label", `Part ${a.num}: ${part.name}`);
+
+    const line = document.createElementNS(NS, "line");
+    line.setAttribute("stroke", "#334155");
+    line.setAttribute("stroke-width", "0.95");
+    line.setAttribute("stroke-dasharray", "2 2");
+
+    const dot = document.createElementNS(NS, "circle");
+    dot.setAttribute("r", "2.2");
+    dot.setAttribute("fill", "#0284c7");
+
+    const bg = document.createElementNS(NS, "circle");
+    bg.setAttribute("class", "pin-bg");
+    bg.setAttribute("r", "10.5");
+    bg.setAttribute("fill", "#ffffff");
+    bg.setAttribute("stroke", "#0f172a");
+    bg.setAttribute("stroke-width", "1.35");
+
+    const txt = document.createElementNS(NS, "text");
+    txt.setAttribute("text-anchor", "middle");
+    txt.setAttribute("font-family", "ui-monospace,SFMono-Regular,Menlo,monospace");
+    txt.setAttribute("font-size", "10");
+    txt.setAttribute("font-weight", "700");
+    txt.setAttribute("fill", "#0f172a");
+    txt.textContent = String(a.num);
+
+    g.append(line, dot, bg, txt);
+    g.addEventListener("click", (e) => { e.stopPropagation(); selectPart(a.id); });
+    g.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); selectPart(a.id); } });
+    pinsSvg.appendChild(g);
+    return { anchor: a, part, g, line, dot, bg, txt };
+  });
+
+  function topBladePoint() {
+    let best = null;
+    for (let b = 0; b < 3; b++) {
+      const a = rotorAngle + 0.35 + (b * Math.PI * 2) / 3, r = h.bladeLen * 0.36;
+      const p = [hub3d[0] - 1, hub3d[1] + Math.cos(a) * r, hub3d[2] + Math.sin(a) * r];
+      if (!best || p[2] > best[2]) best = p;
+    }
+    return best;
+  }
+
+  function updatePins(mvp, W, H) {
+    const isPhone = W < 500;
+    const pinR = isPhone ? 8.5 : 10.5;
+    const minD = isPhone ? 21 : 25;
+    const active = [];
+
+    for (const item of pinEls) {
+      // In section view, show hero turbine & array cable pins 1..12 cleanly
+      if (mode === "section" && item.anchor.num > 12) {
+        item.g.style.display = "none";
+        continue;
+      }
+      const ex = item.part.explode;
+      const base = mode === "section" && item.anchor.sec ? item.anchor.sec : item.anchor.pt;
+      const shift = (p) => p.map((v, i) => v + ex[i] * explodeT);
+      const p3 = shift(base);
+      const sc = projectPt(mvp, p3, W, H);
+      if (!sc || sc[0] < -20 || sc[0] > W + 20 || sc[1] < -20 || sc[1] > H + 20) {
+        item.g.style.display = "none";
+        continue;
+      }
+      item.g.style.display = "";
+      let tip = sc; // pin 1: the number stays put, its leader follows the blade that points up
+      if (item.anchor.id === "blades") tip = projectPt(mvp, shift(topBladePoint()), W, H) || sc;
+      const scaleOff = isPhone ? 0.62 : 1.0;
+      active.push({
+        item,
+        ax: tip[0],
+        ay: tip[1],
+        px: Math.max(pinR + 4, Math.min(W - pinR - 4, sc[0] + item.anchor.bias[0] * scaleOff)),
+        py: Math.max(pinR + 4, Math.min(H - pinR - 4, sc[1] + item.anchor.bias[1] * scaleOff)),
+      });
+    }
+
+    // Deterministic 2D pairwise separation so NO pin ever overlaps another pin!
+    for (let pass = 0; pass < 14; pass++) {
+      for (let i = 0; i < active.length; i++) {
+        for (let j = i + 1; j < active.length; j++) {
+          const dx = active[j].px - active[i].px;
+          const dy = active[j].py - active[i].py;
+          const d = Math.hypot(dx, dy) || 0.1;
+          if (d < minD) {
+            const push = (minD - d) * 0.55;
+            const ux = dx / d, uy = dy / d;
+            active[i].px = Math.max(pinR + 4, Math.min(W - pinR - 4, active[i].px - ux * push));
+            active[i].py = Math.max(pinR + 4, Math.min(H - pinR - 4, active[i].py - uy * push));
+            active[j].px = Math.max(pinR + 4, Math.min(W - pinR - 4, active[j].px + ux * push));
+            active[j].py = Math.max(pinR + 4, Math.min(H - pinR - 4, active[j].py + uy * push));
+          }
+        }
+      }
+    }
+
+    for (const a of active) {
+      a.item.bg.setAttribute("r", String(pinR));
+      a.item.txt.setAttribute("font-size", isPhone ? "8.5" : "10");
+      a.item.line.setAttribute("x1", a.ax.toFixed(1));
+      a.item.line.setAttribute("y1", a.ay.toFixed(1));
+      a.item.line.setAttribute("x2", a.px.toFixed(1));
+      a.item.line.setAttribute("y2", a.py.toFixed(1));
+      a.item.dot.setAttribute("cx", a.ax.toFixed(1));
+      a.item.dot.setAttribute("cy", a.ay.toFixed(1));
+      a.item.bg.setAttribute("cx", a.px.toFixed(1));
+      a.item.bg.setAttribute("cy", a.py.toFixed(1));
+      a.item.txt.setAttribute("x", a.px.toFixed(1));
+      a.item.txt.setAttribute("y", (a.py + (isPhone ? 3.0 : 3.6)).toFixed(1));
+    }
+  }
+
+  // Orbit & Zoom interaction
+  let dragging = false, lastX = 0, lastY = 0;
+  canvas.addEventListener("pointerdown", (e) => {
+    dragging = true; lastX = e.clientX; lastY = e.clientY;
+    canvas.setPointerCapture(e.pointerId);
+  });
+  canvas.addEventListener("pointermove", (e) => {
+    if (!dragging) return;
+    const dx = e.clientX - lastX, dy = e.clientY - lastY;
+    lastX = e.clientX; lastY = e.clientY;
+    camGoal.yaw -= dx * 0.007;
+    camGoal.pitch = Math.max(-0.08, Math.min(1.25, camGoal.pitch + dy * 0.006));
+  });
+  canvas.addEventListener("pointerup", () => { dragging = false; });
+  canvas.addEventListener("wheel", (e) => {
+    e.preventDefault();
+    camGoal.dist = Math.max(95, Math.min(1300, camGoal.dist * (1 + Math.sign(e.deltaY) * 0.09)));
+  }, { passive: false });
+
+  document.getElementById("btn-zin").addEventListener("click", () => { camGoal.dist = Math.max(95, camGoal.dist * 0.85); });
+  document.getElementById("btn-zout").addEventListener("click", () => { camGoal.dist = Math.min(1300, camGoal.dist * 1.18); });
+  btnFarm.addEventListener("click", () => setMode("farm"));
+  btnExplode.addEventListener("click", () => setMode(mode === "explode" ? "farm" : "explode"));
+  btnSection.addEventListener("click", () => setMode(mode === "section" ? "farm" : "section"));
+  btnNacelle.addEventListener("click", () => setMode(mode === "nacelle" ? "farm" : "nacelle"));
+  btnRun.addEventListener("click", () => { running = !running; syncStatus(); });
+  for (const btn of partBtns) btn.addEventListener("click", () => selectPart(btn.dataset.part));
+
+  window.addEventListener("resize", () => {
+    if (mode === "farm") camGoal.dist = adaptiveDist(CAMS.farm.dist, "farm");
+  });
+
+  // Verification hook
+  window.__owf3d = {
+    setMode,
+    selectPart,
+    snapCamera: () => {
+      cam = { yaw: camGoal.yaw, pitch: camGoal.pitch, dist: camGoal.dist, target: [...camGoal.target] };
+      explodeT = explodeGoal;
+    },
+    getState: () => ({ mode, running, selectedId, explodeT, sectionCut }),
+  };
+
+  // Initialize adaptive distance for current viewport (phone or desktop)
+  cam.dist = camGoal.dist = adaptiveDist(CAMS.farm.dist, "farm");
+  syncStatus();
+
+  let lastTs = performance.now();
+  function render(ts) {
+    const dt = Math.min(0.05, (ts - lastTs) / 1000);
+    lastTs = ts;
+
+    // Resize canvas crisply at native DPR (sharp at 2250x1275!)
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const cw = viewport.clientWidth || 800;
+    const ch = viewport.clientHeight || 450;
+    const rw = Math.round(cw * dpr), rh = Math.round(ch * dpr);
+    if (canvas.width !== rw || canvas.height !== rh) {
+      canvas.width = rw; canvas.height = rh;
+      pinsSvg.setAttribute("viewBox", `0 0 ${cw} ${ch}`);
+    }
+
+    // Smooth camera & explode interpolation
+    const kLerp = Math.min(1, dt * 7.5);
+    cam.yaw += (camGoal.yaw - cam.yaw) * kLerp;
+    cam.pitch += (camGoal.pitch - cam.pitch) * kLerp;
+    cam.dist += (camGoal.dist - cam.dist) * kLerp;
+    for (let i = 0; i < 3; i++) cam.target[i] += (camGoal.target[i] - cam.target[i]) * kLerp;
+    explodeT += (explodeGoal - explodeT) * kLerp;
+
+    if (running) {
+      rotorAngle += dt * 0.85;
+      flowTime += dt * 0.24;
+    }
+
+    const eye = [
+      cam.target[0] + cam.dist * Math.cos(cam.pitch) * Math.cos(cam.yaw),
+      cam.target[1] + cam.dist * Math.cos(cam.pitch) * Math.sin(cam.yaw),
+      cam.target[2] + cam.dist * Math.sin(cam.pitch),
+    ];
+    const proj = perspective(0.64, rw / Math.max(1, rh), 4, 2400);
+    const view = lookAt(eye, cam.target, [0, 0, 1]);
+    const mvp = mat4Mul(proj, view);
+
+    gl.viewport(0, 0, rw, rh);
+    gl.clearColor(0, 0, 0, 0);
+    gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+    gl.enable(gl.DEPTH_TEST);
+    gl.enable(gl.BLEND);
+    gl.blendFuncSeparate(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA, gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
+
+    const drawGroup = (g) => {
+      if (mode === "section" && g.hideInSection) return;
+      const part = PART_BY_ID[g.pieceId];
+      const ex = part ? part.explode : [0, 0, 0];
+      const off = [ex[0] * explodeT, ex[1] * explodeT, ex[2] * explodeT];
+      const spin = g.spinOrigin ? rotorAngle + g.phase : 0;
+      const hi = selectedId ? (g.pieceId === selectedId ? 1.0 : -1.0) : 0.0;
+
+      gl.useProgram(solidProg);
+      gl.uniformMatrix4fv(gl.getUniformLocation(solidProg, "uMvp"), false, mvp);
+      gl.uniform3fv(gl.getUniformLocation(solidProg, "uOffset"), off);
+      gl.uniform3fv(gl.getUniformLocation(solidProg, "uSpinOrigin"), g.spinOrigin || [0,0,0]);
+      gl.uniform1f(gl.getUniformLocation(solidProg, "uSpinAngle"), spin);
+      gl.uniform1f(gl.getUniformLocation(solidProg, "uHighlight"), hi);
+      gl.uniform1f(gl.getUniformLocation(solidProg, "uAlpha"), g.alpha);
+      gl.uniform1f(gl.getUniformLocation(solidProg, "uSectionCut"), g.cuttable ? sectionCut : 0.0);
+      gl.uniform1f(gl.getUniformLocation(solidProg, "uCutY"), h.y + 0.1);
+
+      const aPos = gl.getAttribLocation(solidProg, "aPos");
+      const aNorm = gl.getAttribLocation(solidProg, "aNorm");
+      const aMat = gl.getAttribLocation(solidProg, "aMat");
+      gl.bindBuffer(gl.ARRAY_BUFFER, g.pBuf); gl.enableVertexAttribArray(aPos); gl.vertexAttribPointer(aPos, 3, gl.FLOAT, false, 0, 0);
+      gl.bindBuffer(gl.ARRAY_BUFFER, g.nBuf); gl.enableVertexAttribArray(aNorm); gl.vertexAttribPointer(aNorm, 3, gl.FLOAT, false, 0, 0);
+      gl.bindBuffer(gl.ARRAY_BUFFER, g.mBuf); gl.enableVertexAttribArray(aMat); gl.vertexAttribPointer(aMat, 1, gl.FLOAT, false, 0, 0);
+      gl.drawArrays(gl.TRIANGLES, 0, g.vCount);
+
+      if (g.eCount > 0 && !g.transparent) {
+        gl.useProgram(edgeProg);
+        gl.uniformMatrix4fv(gl.getUniformLocation(edgeProg, "uMvp"), false, mvp);
+        gl.uniform3fv(gl.getUniformLocation(edgeProg, "uOffset"), off);
+        gl.uniform3fv(gl.getUniformLocation(edgeProg, "uSpinOrigin"), g.spinOrigin || [0,0,0]);
+        gl.uniform1f(gl.getUniformLocation(edgeProg, "uSpinAngle"), spin);
+        gl.uniform4f(gl.getUniformLocation(edgeProg, "uColor"), 0.22, 0.27, 0.34, selectedId && g.pieceId !== selectedId ? 0.16 : 0.42);
+        gl.uniform1f(gl.getUniformLocation(edgeProg, "uSectionCut"), g.cuttable ? sectionCut : 0.0);
+        gl.uniform1f(gl.getUniformLocation(edgeProg, "uCutY"), h.y + 0.1);
+        const ePos = gl.getAttribLocation(edgeProg, "aPos");
+        gl.bindBuffer(gl.ARRAY_BUFFER, g.eBuf); gl.enableVertexAttribArray(ePos); gl.vertexAttribPointer(ePos, 3, gl.FLOAT, false, 0, 0);
+        gl.drawArrays(gl.LINES, 0, g.eCount);
+      }
+    };
+
+    // Opaque pass first
+    for (const g of groups) if (!g.transparent) drawGroup(g);
+
+    // Animated power flow pulses strictly along cable centerlines!
+    const pPos = [], pSize = [], pCol = [];
+    const pushRoute = (route, count, speed, col, size) => {
+      for (let i = 0; i < count; i++) {
+        const pt = samplePolyline(route, (i / count + flowTime * speed) % 1);
+        pPos.push(pt[0], pt[1], pt[2]);
+        pSize.push(size);
+        pCol.push(col[0], col[1], col[2], col[3]);
+      }
+    };
+    if (mode !== "section") {
+      pushRoute(arrRoute1, 14, 1.0, [0.02, 0.60, 0.92, 0.95], 8.5);
+      pushRoute(arrRoute2, 14, 1.0, [0.02, 0.60, 0.92, 0.95], 8.5);
+      pushRoute(expRoute, 14, 1.15, [0.96, 0.65, 0.06, 0.98], 10.5);
+    } else {
+      // In section view, power flows down internal tower cable & out inter-array cable
+      pushRoute([[h.x+1.2, h.y-0.5, h.towerTop], [h.x+1.2, h.y-0.5, seabedTop+1], [h.x+36, h.y+2, zb]], 12, 1.0, [0.02, 0.60, 0.92, 0.95], 8.5);
+    }
+
+    gl.useProgram(pulseProg);
+    gl.uniformMatrix4fv(gl.getUniformLocation(pulseProg, "uMvp"), false, mvp);
+    gl.uniform1f(gl.getUniformLocation(pulseProg, "uScale"), rh * 0.45);
+    const pp = gl.getAttribLocation(pulseProg, "aPos");
+    const ps = gl.getAttribLocation(pulseProg, "aSize");
+    const pc = gl.getAttribLocation(pulseProg, "aCol");
+    gl.bindBuffer(gl.ARRAY_BUFFER, pulsePosBuf); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(pPos), gl.DYNAMIC_DRAW);
+    gl.enableVertexAttribArray(pp); gl.vertexAttribPointer(pp, 3, gl.FLOAT, false, 0, 0);
+    gl.bindBuffer(gl.ARRAY_BUFFER, pulseSizeBuf); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(pSize), gl.DYNAMIC_DRAW);
+    gl.enableVertexAttribArray(ps); gl.vertexAttribPointer(ps, 1, gl.FLOAT, false, 0, 0);
+    gl.bindBuffer(gl.ARRAY_BUFFER, pulseColBuf); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(pCol), gl.DYNAMIC_DRAW);
+    gl.enableVertexAttribArray(pc); gl.vertexAttribPointer(pc, 4, gl.FLOAT, false, 0, 0);
+    gl.drawArrays(gl.POINTS, 0, pPos.length / 3);
+
+    // Transparent pass (soft shadow mat + translucent water column)
+    gl.depthMask(false);
+    for (const g of groups) if (g.transparent) drawGroup(g);
+    gl.depthMask(true);
+
+    updatePins(mvp, cw, ch);
+    requestAnimationFrame(render);
+  }
+  requestAnimationFrame(render);
+})();
+</script>
+</div></body>
+</html>

@@ -1,0 +1,38 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+137636,Atshesi (Atsi) Hydroelectric Power Plant Georgia,Hydro,16.0,"MW, basis not stated",,,,,41.5841,41.8903,gppd
+137637,Chitakhevi Hydroelectric Power Plant Georgia,Hydro,21.0,"MW, basis not stated",,,,,41.7914,43.302,gppd
+137638,Dzevrula hydroelectric plant,Hydro,80.0,"MW, basis not stated",operating,1956.0,Energo-Pro Georgia JSC [100%],,42.2629,42.9582,"gem_hydro, gppd"
+137639,Tbilsresi power station,Gas,572.0,"MW, basis not stated",operating,1963.0,Georgian International Energy Corporation LLC [100%]; Mtkvari Energy Ltd [100%],,41.472971,45.063891,"gem_gogpt, gppd"
+137640,Airturbine power station,Gas,110.0,"MW, basis not stated",operating,2006.0,gPower Ltd [100%],gPower,41.4797,45.06858,"gem_gogpt, gppd"
+137641,Gumati I hydroelectric plant,Hydro,48.0,"MW, basis not stated",operating,1958.0,Energo-Pro,Energo-Pro Georgia,42.3202,42.704,"gem_hydro, gppd"
+137642,Enguri hydroelectric plant,Hydro,1300.0,"MW, basis not stated",operating,1978.0,Engurhesi LLC [100%],,42.7584,42.0309,"gem_hydro, gppd"
+137643,Khrami I hydroelectric plant,Hydro,114.0,"MW, basis not stated",operating,1947.0,Inter RAO PJSC [100%],,41.549,44.1236,"gem_hydro, gppd"
+137645,Lajanuri hydroelectric plant,Hydro,112.0,"MW, basis not stated",operating,1960.0,Energo-Pro Georgia JSC [100%],,42.589,42.8519,"gem_hydro, gppd"
+137646,Mtkvari Thermal Power Plant Georgia,Gas,300.0,"MW, basis not stated",,,,,41.4698,45.061,gppd
+137647,Ortachala Hydroelectric Power Plant Georgia,Hydro,18.0,"MW, basis not stated",,,,,41.6831,44.8266,gppd
+137648,Rioni hydroelectric plant,Hydro,54.0,"MW, basis not stated",operating,1934.0,Energo-Pro Georgia JSC,Energo-Pro Georgia,42.2006,42.7258,"gem_hydro, gppd"
+137649,Satskhenisi Hydroelectric Power Plant Georgia,Hydro,14.0,"MW, basis not stated",,,,,41.7048,44.9328,gppd
+137650,Shaori hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,1955.0,Energo-Pro Georgia JSC,,42.3637,43.0034,"gem_hydro, gppd"
+137651,Vardnili-1 hydroelectric plant,Hydro,220.0,"MW, basis not stated",operating,1971.0,Engurhesi LLC,,42.6524,41.7619,"gem_hydro, gppd"
+137653,Zahesi hydroelectric plant,Hydro,37.0,"MW, basis not stated",operating,1927.0,Energo-Pro Georgia JSC,,41.8226,44.76001,"gem_hydro, gppd"
+137654,Zhinvali hydroelectric plant,Hydro,130.0,"MW, basis not stated",operating,1984.0,Georgia Global Utilities (GGU) [100%],,42.1349,44.7721,"gem_hydro, gppd"
+181536,Internet Exchange Point,Data center,,,,,,,42.188099,42.725492,osm_dc
+183370,Bitfury,Data center,,,,,,,41.808246,44.862779,osm_dc
+177638,Newtelco Datacenter,Data center,,,,,,,41.721072,44.712709,osm_dc
+256397,Kartli wind farm,Wind,20.7,"MW, basis not stated",operating,2016.0,Georgia Capital PLC [100%],Community Owners - Vesta Georgia,42.027,44.046,gem_wind
+267164,Bakhvi II hydroelectric plant,Hydro,32.0,"MW, basis not stated",construction,,Caucasus Clean Energy Holding,,41.9243,42.1799,gem_hydro
+267165,Dariali hydroelectric plant,Hydro,108.0,"MW, basis not stated",operating,2016.0,Robbins CO [30 %]; Georgian Energy Development Fund [30 %]; Feri LTD [40 %],,42.7453,44.6253,gem_hydro
+267169,Khelvachauri hydroelectric plant,Hydro,47.0,"MW, basis not stated",operating,2017.0,Adjara Energy,,41.5507,41.7005,gem_hydro
+267170,Khobi 2 hydroelectric plant,Hydro,46.0,"MW, basis not stated",operating,2024.0,Georgian Investment Group Energy Ltd,,42.6351,42.1725,gem_hydro
+267172,Khrami II hydroelectric plant,Hydro,110.0,"MW, basis not stated",operating,1963.0,Inter RAO PJSC [100%],,41.468,44.2352,gem_hydro
+267173,Khudoni hydroelectric plant,Hydro,702.0,"MW, basis not stated",construction,,,,42.9547,42.1939,gem_hydro
+267174,Kirnati hydroelectric plant,Hydro,51.0,"MW, basis not stated",operating,2018.0,Achar Energy,,41.5153,41.7139,gem_hydro
+267176,Mestiachala II hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,2019.0,Georgia Renewable Power LLC [65%]; RP Global [35%],,43.0483,42.7415,gem_hydro
+267177,Mtkvari hydroelectric plant,Hydro,53.0,"MW, basis not stated",construction,,Georgian Co-Investment Fund [100%],,41.6401,42.9717,gem_hydro
+267178,Paravani hydroelectric plant,Hydro,85.0,"MW, basis not stated",operating,2014.0,Georgia-Urban Enerji LLC (GUE) [100%],,41.4573,43.4612,gem_hydro
+267181,Shuakhevi hydroelectric plant,Hydro,179.0,"MW, basis not stated",operating,2017.0,Tata Power Company Ltd [50%]; Clean Energy Invest AS [50%],Adjaristsqali Georgia,41.6578,42.3496,gem_hydro
+267183,Vartsikhe I hydroelectric plant,Hydro,46.0,"MW, basis not stated",operating,1976.0,Georgian Manganese,Sakenergogeneratsia,42.1534,42.7007,gem_hydro
+267184,Vartsikhe II hydroelectric plant,Hydro,46.0,"MW, basis not stated",operating,1978.0,Georgian Manganese,Sakenergogeneratsia,42.1307,42.658,gem_hydro
+267185,Vartsikhe III hydroelectric plant,Hydro,46.0,"MW, basis not stated",operating,1980.0,Georgian Manganese,Sakenergogeneratsia,42.1148,42.5981,gem_hydro
+267186,Vartsikhe IV hydroelectric plant,Hydro,46.0,"MW, basis not stated",operating,1987.0,Georgian Manganese,Sakenergogeneratsia,42.1415,42.4631,gem_hydro
+277839,Gardabani Combined Cycle power station,Gas,486.2,"MW, basis not stated",operating,2015.0,Gardabani TPP 1 LLC [100%]; Gardabani TPP 2 LLC [100%],,41.460003,45.053716,gem_gogpt

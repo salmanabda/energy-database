@@ -1,0 +1,48 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+17276,Kafue solar farm,Solar PV,50.0,"MW, basis not stated",construction,,,,-15.7572,28.1726,"gem_gspt, gppd"
+21942,Itule,Solar PV,20.0,"MW, basis not stated",,,,,-17.416883,24.152219,osm
+21958,Kitumba Mine,Solar PV,50.0,"MW, basis not stated",,,,,-14.727553,26.802475,osm
+22313,Maamba,Solar PV,100.0,"MW, basis not stated",,,,,-17.391949,27.192071,osm
+22318,Cooma,Solar PV,100.0,"MW, basis not stated",,,,,-16.995441,27.014292,osm
+22319,Choma,Solar PV,35.0,"MW, basis not stated",,,,,-16.989051,27.020746,osm
+22321,CNBM/Sinoma Cement Solar Plant,Solar PV,32.0,"MW, basis not stated",,,,,-15.563983,28.493437,osm
+22322,Siavonga Solar Farm,Solar PV,100.0,"MW, basis not stated",,,,,-16.365889,28.712905,osm
+22324,Solufy Njolwe,Solar PV,48.0,"MW, basis not stated",,,,,-15.510147,28.531205,osm
+22325,Mumbwa,Solar PV,200.0,"MW, basis not stated",,,,,-15.072602,27.022608,osm
+22326,Chisamba solar farm,Solar PV,100.0,"MW, basis not stated",operating,2025.0,,,-14.613443,28.594751,"gem_gspt, osm"
+22327,Lunsemfwa Solar Farm,Solar PV,20.0,"MW, basis not stated",,,,,-14.514281,29.113182,osm
+22328,Riverside Solar PV Plant,Solar PV,34.0,MWdc,operating,2018.0,Copperbelt Energy Corporation (CEC) [100%],Copperbelt Energy Corporation,-12.799742,28.23159,"gem_gspt, osm"
+22331,Lifesong Solar Plant,Solar PV,16.0,"MW, basis not stated",,2026.0,,Lifesong for Orphans Zambia,-12.979332,28.586945,osm
+22336,Mansa Solar Farm,Solar PV,50.0,"MW, basis not stated",,2026.0,,,-11.239822,28.930444,osm
+22361,Ngonye solar farm,Solar PV,34.0,MWdc,operating,2019.0,Industrial Development Corporation of South Africa Ltd [20%]; Enel Green Power SpA [80%],Enel Green Power,-15.518076,28.425725,"gem_gspt, osm"
+22362,Bangweulu solar farm,Solar PV,54.0,MWdc,operating,2019.0,Axian Energy [85%]; Development Corporation of Zambia [14%],Neoen,-15.513629,28.431571,"gem_gspt, osm"
+22591,Mailo,Solar PV,60.0,"MW, basis not stated",,2025.0,,,-13.053761,30.668598,osm
+22593,Chipata West solar farm,Solar PV,100.0,"MW, basis not stated",construction,2026.0,,,-13.667277,32.524773,"gem_gspt, osm"
+152439,Bancroft Copperbelt,Oil,20.0,"MW, basis not stated",,,ZESCO,,-12.3786,27.8317,gppd
+152440,Itezhi Tezhi hydroelectric plant,Hydro,120.0,"MW, basis not stated",operating,2016.0,Tata Africa [50%]; ZESCO Ltd [50%],,-15.7601,26.0213,"gem_hydro, gppd"
+152441,Kafue Gorge Upper hydroelectric plant,Hydro,990.0,"MW, basis not stated",operating,1977.0,ZESCO Ltd [100%],,-15.8067,28.4216,"gem_hydro, gppd"
+152442,Kariba Dam hydroelectric plant,Hydro,2130.0,"MW, basis not stated",operating,1959.0,ZESCO Ltd [100%],Zambezi River Authority,-16.5225,28.7621,"gem_hydro, gppd"
+152443,Luano,Oil,40.0,"MW, basis not stated",,,ZESCO,,-11.5667,24.1333,gppd
+152444,Luanshya Nchanga,Oil,14.6,"MW, basis not stated",,,ZESCO,,-13.1333,28.4,gppd
+152445,Lusaka,Oil,15.0,"MW, basis not stated",,,ZESCO,,-15.433,28.333,gppd
+152446,Lusiwasi,Hydro,12.0,"MW, basis not stated",,,ZESCO,,-12.9884,30.8649,gppd
+152447,Maamba power station,Coal,300.0,"MW, basis not stated",operating,2016.0,Maamba Energy Ltd [100%],,-17.352722,27.18594,"gem_coal, gppd"
+152448,Mufulira Nchanga,Oil,10.0,"MW, basis not stated",,,ZESCO,,-12.55,28.2333,gppd
+152449,Nakambala power station,"Other (biomass, waste, geothermal, ...)",40.0,"MW, basis not stated",operating,2010.0,Zambia Sugar Co,Zambia Sugar Co,-15.8315,27.7804,"gem_bioenergy, gppd"
+152450,Ndola,Oil,50.0,"MW, basis not stated",,,ZESCO,,-12.9667,28.6333,gppd
+152451,Nkana,Oil,20.0,"MW, basis not stated",,,ZESCO,,-12.8167,28.2,gppd
+152452,Victoria Falls hydroelectric plant,Hydro,108.0,"MW, basis not stated",operating,1936.0,ZESCO Ltd [100%],,-17.9305,25.8598,"gem_hydro, gppd"
+248142,Choma solar farm,Solar PV,60.0,MWdc,construction,2026.0,,,-16.8055,26.9789,gem_gspt
+248143,Itimpi solar farm,Solar PV,64.0,MWdc,operating,2024.0,Copperbelt Energy Corporation (CEC) [100%],,-12.6946,28.182,gem_gspt
+248144,Kabwe solar farm,Solar PV,100.0,"MW, basis not stated",construction,,JA Solar Holdings Co Ltd,,-14.8218,28.7061,gem_gspt
+248148,Serenje solar farm,Solar PV,25.0,MWdc,operating,2025.0,Solarcentury Africa (SOCA),,-13.1126,30.4022,gem_gspt
+248149,Siavonga solar farm,Solar PV,200.0,"MW, basis not stated",construction,,ZESCO Limited [100%],,-16.5111,28.7586,gem_gspt
+270067,Kafue Gorge Lower hydroelectric plant,Hydro,750.0,"MW, basis not stated",operating,2021.0,ZESCO Ltd [100%],,-15.8959,28.5601,gem_hydro
+270070,Mulungushi hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,1925.0,Lunsemfwa Hydro,,-14.6989,28.821,gem_hydro
+272386,Kawambwa power station,"Other (biomass, waste, geothermal, ...)",20.0,"MW, basis not stated",construction,2028.0,Sunbird Bioenergy (SL) Ltd [100%],,-9.7911504,29.0783215,gem_bioenergy
+276579,Ever Great Energy Zambia power station,Coal,600.0,"MW, basis not stated",construction,2026.0,Ever Great Energy Co Ltd [100%],,-17.617263,27.012195,gem_coal
+276580,Ezra Energy thermal power station,Coal,200.0,"MW, basis not stated",construction,2027.0,Ezra Energy Ltd [100%],,-17.184063,27.433043,gem_coal
+276581,Kazungula thermal power station,Coal,135.0,"MW, basis not stated",construction,2026.0,Guoli Energy Zambia Ltd [100%],,-17.889746,25.929457,gem_coal
+276583,Mazabuka thermal power station,Coal,135.0,"MW, basis not stated",construction,2027.0,Atlas Energy Ltd [100%],,-15.831421,27.765996,gem_coal
+276584,Ndola Cement Plant power station,Coal,30.0,"MW, basis not stated",operating,2015.0,Dangote Cement PLC [100%],,-13.027011,28.779202,gem_coal
+281388,Ndola Energy (HFO) power station,Oil,105.0,"MW, basis not stated",operating,2017.0,GL Africa Energy Ltd [100%],,-13.014766,28.661669,gem_gogpt

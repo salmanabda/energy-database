@@ -1,0 +1,1377 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Grid-scale LFP battery plant in 3D | Joule Intelligence</title>
+<style>
+:root {
+  --bg: #f4f5f7;
+  --card: #fbfbfa;
+  --border: #d8dde6;
+  --border-strong: #94a3b8;
+  --text: #181c24;
+  --muted: #5a6475;
+  --accent: #0369a1;
+  --accent-soft: #e0f2fe;
+  --charge: #0284c7;
+  --discharge: #d97706;
+  --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0;
+  background: var(--bg); color: var(--text);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+.bess-page {
+  width: min(1160px, 100% - 20px);
+  margin: 12px auto 28px;
+  display: flex; flex-direction: column; gap: 10px;
+}
+.bess-header {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;
+}
+.bess-title-block { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.bess-fig {
+  font-family: var(--mono); font-size: 11px; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--muted);
+}
+.bess-title { margin: 0; font-size: 15px; font-weight: 600; letter-spacing: -0.01em; }
+.bess-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.bess-btn {
+  appearance: none; border: 1px solid var(--border); background: #ffffff; color: var(--text);
+  font-family: var(--sans); font-size: 12px; font-weight: 500; padding: 5px 10px;
+  border-radius: 6px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+.bess-btn:hover { background: #f1f5f9; border-color: var(--border-strong); }
+.bess-btn.active { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+.bess-btn.mode-discharge.active { background: var(--discharge); border-color: var(--discharge); color: #ffffff; }
+.bess-btn.mode-charge.active { background: var(--charge); border-color: var(--charge); color: #ffffff; }
+.bess-sep { width: 1px; height: 18px; background: var(--border); margin: 0 2px; }
+.bess-dot { width: 7px; height: 7px; border-radius: 999px; background: #22c55e; }
+.bess-btn.paused .bess-dot { background: #94a3b8; }
+
+.bess-card {
+  position: relative; background: var(--card); border: 1px solid var(--border);
+  border-radius: 8px; box-shadow: 0 1px 2px rgba(15,23,42,0.04), 0 8px 24px rgba(15,23,42,0.04);
+  overflow: hidden;
+}
+#viewport {
+  position: relative; width: 100%; aspect-ratio: 2250 / 1275; max-height: 76vh; min-height: 290px;
+  background: linear-gradient(180deg, #fcfdff 0%, #f1f5f9 100%);
+  overflow: hidden;
+}
+#gl { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+#gl:active { cursor: grabbing; }
+#pins-svg {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  pointer-events: none; overflow: visible;
+}
+.pin-item { pointer-events: auto; cursor: pointer; outline: none; }
+.pin-item:hover .pin-bg, .pin-item:focus-visible .pin-bg { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 1.8; }
+.pin-item.selected .pin-bg { fill: var(--accent); stroke: #0c4a6e; stroke-width: 1.8; }
+.pin-item.selected text { fill: #ffffff; }
+
+.hud-tl {
+  pointer-events: none; position: absolute; top: 10px; left: 12px;
+  font-family: var(--mono); font-size: 11px; color: var(--muted);
+  background: rgba(255,255,255,0.88); backdrop-filter: blur(4px);
+  padding: 3px 8px; border-radius: 5px; border: 1px solid rgba(216,221,230,0.9);
+}
+.hud-bl {
+  pointer-events: none; position: absolute; bottom: 8px; left: 12px;
+  font-size: 11px; color: var(--muted);
+  background: rgba(255,255,255,0.84); padding: 2px 7px; border-radius: 4px;
+}
+.hud-br { position: absolute; bottom: 8px; right: 10px; display: flex; gap: 4px; }
+.z-btn {
+  width: 26px; height: 26px; border-radius: 5px; border: 1px solid var(--border);
+  background: rgba(255,255,255,0.92); color: var(--text); font-family: var(--mono);
+  font-size: 13px; cursor: pointer;
+}
+.z-btn:hover { background: #f1f5f9; }
+
+.bess-info-bar {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 9px 14px; border-top: 1px solid var(--border); background: #ffffff;
+  font-size: 13px; min-height: 40px;
+}
+.bess-info-text { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.bess-info-num {
+  font-family: var(--mono); font-size: 11px; font-weight: 700;
+  background: var(--accent); color: #ffffff; padding: 1px 6px; border-radius: 999px;
+}
+.bess-info-name { font-weight: 600; color: var(--text); }
+.bess-info-fn { color: var(--muted); }
+.bess-status { font-family: var(--mono); font-size: 11px; color: var(--muted); white-space: nowrap; }
+
+.bess-parts-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(215px, 1fr)); gap: 6px;
+}
+.bess-part-btn {
+  appearance: none; border: 1px solid var(--border); background: #ffffff; color: var(--text);
+  border-radius: 6px; padding: 6px 8px; font-size: 12px; text-align: left; cursor: pointer;
+  display: flex; align-items: center; gap: 7px; transition: background 0.14s, border-color 0.14s;
+}
+.bess-part-btn:hover { background: #f1f5f9; border-color: var(--border-strong); }
+.bess-part-btn.selected { background: var(--accent-soft); border-color: var(--accent); color: #0c4a6e; font-weight: 600; }
+.bess-part-badge {
+  flex: none; width: 20px; height: 20px; border-radius: 999px; background: #f1f5f9;
+  border: 1px solid var(--border); font-family: var(--mono); font-size: 10.5px; font-weight: 700;
+  display: inline-flex; align-items: center; justify-content: center; color: var(--text);
+}
+.bess-part-btn.selected .bess-part-badge { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+
+.bess-notes {
+  background: #ffffff; border: 1px solid var(--border); border-radius: 8px;
+  padding: 10px 14px; font-size: 12px; color: var(--muted);
+  display: grid; grid-template-columns: 1fr 1fr; gap: 14px;
+}
+.bess-notes h3 {
+  margin: 0 0 5px; font-size: 11px; font-family: var(--mono);
+  text-transform: uppercase; letter-spacing: 0.06em; color: var(--text);
+}
+.bess-notes ul { margin: 0; padding-left: 16px; line-height: 1.45; }
+
+@media (max-width: 640px) {
+  .bess-page { width: calc(100% - 10px); margin: 6px auto 18px; gap: 6px; }
+  .bess-title { font-size: 13px; }
+  .bess-fig { font-size: 10px; }
+  .bess-btn { padding: 4px 7px; font-size: 11px; }
+  .bess-sep { display: none; }
+  #viewport { min-height: 235px; }
+  .hud-tl { font-size: 9.5px; top: 6px; left: 6px; padding: 2px 6px; }
+  .hud-bl { display: none; }
+  .bess-info-bar { flex-direction: column; align-items: flex-start; gap: 3px; padding: 7px 9px; font-size: 11.5px; }
+  .bess-status { white-space: normal; font-size: 10px; }
+  .bess-parts-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px; }
+  .bess-part-btn { padding: 5px 6px; font-size: 10.5px; }
+  .bess-notes { grid-template-columns: 1fr; gap: 8px; font-size: 11.5px; }
+}
+</style>
+<!-- joule-anatomy-brand -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+body.iso[data-theme="light"]{--anatomy-page:#ffffff;--anatomy-card:#fbfcfd;--anatomy-paper:#fbfcfd;
+  --anatomy-text:#4a5b74;--anatomy-strong:#0e2240;--anatomy-muted:#6b7b91;--anatomy-blue:#1450a3}
+body.iso{font-family:Inter,system-ui,sans-serif;font-size:15px}
+body.iso .iso-page{margin-top:36px}
+.ja-hero{background:#0e2240;color:#fff;padding:clamp(28px,4vw,52px) max(5vw,16px)}
+.ja-hero .ja-wrap{max-width:1100px;margin:0 auto}
+.ja-hero .ja-kicker{font:600 12.5px/1 Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#f2a93b;margin:0 0 12px}
+.ja-hero h1{font:600 clamp(30px,4.6vw,48px)/1.08 "Source Serif 4",Georgia,serif;letter-spacing:-.02em;margin:0;color:#fff;text-wrap:balance}
+.ja-hero p.ja-lead{color:#c9d6e6;max-width:66ch;font:17px/1.55 Inter,system-ui,sans-serif;margin:14px 0 0}
+.ja-hero p.ja-tip{color:#9fb2c9;max-width:80ch;font:13.5px/1.5 Inter,system-ui,sans-serif;margin:12px 0 0}
+</style>
+<script>document.documentElement.classList.add("light");document.documentElement.classList.remove("dark");</script><style>
+body.m3d{margin:0;padding:0;background:#fff}
+.m3d-wrap{max-width:1100px;margin:32px auto 72px;padding:0 16px}
+</style><style>:root{--bg:#fff}.bess-title-block{display:none}.bess-page{margin-top:32px}</style><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512' width='512' height='512'%3E%3Crect width='512' height='512' rx='96' fill='%230e2240'/%3E%3Cg transform='translate(76,60) scale(3.6)'%3E%3Ccircle cx='50' cy='13' r='8' fill='%23f2a93b'/%3E%3Cpath d='M20 57 A30 30 0 0 1 80 57 Z' fill='%23ffffff'/%3E%3Cpath d='M44.6 27.5 A30 30 0 0 1 55.4 27.5 L55.4 57 L44.6 57 Z' fill='%232b8fd6'/%3E%3Crect x='24' y='61' width='52' height='20' fill='%23ffffff'/%3E%3Crect x='14' y='85' width='72' height='7' rx='2' fill='%23ffffff'/%3E%3C/g%3E%3C/svg%3E"><style>@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap");
+.gs-top{background:#0e2240;color:#c9d6e6;font:12.5px/1 "Inter",system-ui,sans-serif;padding:8px 24px;display:flex;gap:18px;
+  justify-content:space-between;flex-wrap:wrap}
+.gs-top a{color:#fff;text-decoration:none}.gs-top a:hover{text-decoration:underline}
+.gs-head{background:#fff;color:#0e2240;display:flex;align-items:center;gap:22px;padding:0 24px;min-height:64px;flex-wrap:wrap;
+  font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;position:relative;z-index:1000;border-bottom:1px solid #d9e1ea}
+.gs-brand{display:flex;align-items:center;gap:11px;color:#0e2240;text-decoration:none;font:600 19px/1 "Source Serif 4",Georgia,serif}
+.gs-brand .jo-logo{display:block;height:36px;width:auto}
+.gs-brand b{font:400 13px/1 "Inter",system-ui,sans-serif;color:#5b6b80;margin-left:2px}
+.gs-nav{display:flex;flex-wrap:wrap;gap:0;margin-left:auto;align-self:stretch}
+.gs-nav a{color:#0e2240;text-decoration:none;padding:0 11px;font-size:14px;font-weight:500;display:flex;align-items:center;
+  border-bottom:2px solid transparent;margin-bottom:-1px}
+.gs-nav a:hover{color:#1450a3}
+.gs-nav a.on{color:#1450a3;border-bottom-color:#1450a3}
+.gs-nav a:focus-visible,.gs-brand:focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+.gs-menu{display:none;margin-left:auto;background:none;border:1px solid #d9e1ea;color:#0e2240;border-radius:4px;
+  padding:4px 10px;font-size:18px;cursor:pointer}
+.gs-dd{position:relative;display:flex;align-items:stretch}
+.gs-dd>button{background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;color:#0e2240;font:500 14px "Inter",system-ui,sans-serif;
+  padding:0 11px;cursor:pointer;display:flex;align-items:center;gap:4px}
+.gs-dd>button:after{content:"";border:4px solid transparent;border-top-color:currentColor;margin-top:4px}
+.gs-dd.on>button{color:#1450a3;border-bottom-color:#1450a3}.gs-dd>button:hover{color:#1450a3}
+.gs-dd>button:focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+.gs-sub{display:none;position:absolute;top:100%;left:0;min-width:230px;background:#fff;border:1px solid #d9e1ea;border-radius:0 0 6px 6px;
+  box-shadow:0 8px 20px rgba(14,34,64,.12);padding:6px 0;z-index:1001}
+.gs-dd:hover .gs-sub,.gs-dd:focus-within .gs-sub{display:block}
+.gs-sub a{display:block;padding:8px 16px;border:0;margin:0;font-weight:400}.gs-sub a.on{color:#1450a3;font-weight:600;border:0}
+.gs-sub a small{display:block;color:#5b6b80;font-size:12px}
+.gs-sub.wide{columns:2;column-gap:0;min-width:520px;left:auto;right:0}.gs-dd:last-child .gs-sub{left:auto;right:0}.gs-sub.wide a{break-inside:avoid}
+.gs-sub b.gs-sh{display:block;padding:8px 16px 2px;font:600 11px "Inter",system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#5b6b80;break-after:avoid}
+@media(max-width:1020px){.gs-menu{display:block}.gs-nav{display:none;width:100%;padding-bottom:10px;flex-direction:column}
+  .gs-nav.open{display:flex}.gs-nav a{padding:9px 4px;border-bottom:0}
+  .gs-dd{flex-direction:column;align-items:stretch}.gs-dd>button{padding:9px 4px;border:0;justify-content:flex-start}
+  .gs-sub{display:block;position:static;box-shadow:none;border:0;padding:0 0 4px 14px;min-width:0}.gs-sub a{padding:7px 4px}
+  .gs-sub.wide{columns:1;min-width:0}.gs-sub b.gs-sh{padding:8px 4px 2px}}
+.gs-foot{border-top:3px solid #f2a93b;background:#0e2240;color:#a9bbd0;font:13.5px/1.7 "Inter",system-ui,sans-serif;padding:40px 24px 30px;margin-top:64px}
+.gs-foot a{color:#e3ebf5;text-decoration:none}.gs-foot a:hover{text-decoration:underline}
+.gs-foot .in{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:24px 40px}
+.gs-foot h4{color:#fff;font:600 14px/1.3 "Inter",sans-serif;margin:0 0 8px}
+.gs-foot .nm{color:#fff;font:600 18px/1.3 "Source Serif 4",Georgia,serif;margin-bottom:6px}
+.gs-foot .legal{max-width:1200px;margin:28px auto 0;padding-top:16px;border-top:1px solid rgba(255,255,255,.12);font-size:12.5px}
+@media(max-width:760px){.gs-foot .in{grid-template-columns:1fr 1fr}.gs-top>span:first-child{display:none}.gs-top>span+span{margin-left:auto}}
+</style><style>
+.th-tabs{display:flex;flex-wrap:wrap;gap:0;margin:0 0 18px;border-bottom:1px solid #d9e1ea;font:500 14.5px/1 "Inter",system-ui,sans-serif}
+.th-tabs a{padding:11px 14px;color:#33465f;text-decoration:none;border-bottom:2px solid transparent;margin-bottom:-1px}
+.th-tabs a:hover{color:#1450a3}.th-tabs a.on{color:#1450a3;border-bottom-color:#1450a3;font-weight:600}
+.th-tabs a:focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+.th-tabbar{background:#fff;border-bottom:1px solid #d9e1ea;padding:0 max(5vw,16px)}
+.th-tabbar .th-tabs{margin:0;border-bottom:0;max-width:1280px}
+</style></head>
+<body class="m3d">
+<div class="gs-top" data-ji="1"><span>Energy data, sourced value by value</span><span><span id="ji-member"><a href="/research/login" style="font-weight:600">Members sign in</a> <span style="opacity:.5">|</span></span> <a href="../../contact.html">Contact</a></span></div><script>(function(){var s=document.getElementById('ji-member');if(!s||location.protocol!=='https:')return;var a=s.querySelector('a');if(a)a.href='/research/login?next='+encodeURIComponent(location.pathname);if(document.cookie.indexOf('ji_in=')<0)return;fetch('/research/me',{credentials:'same-origin'}).then(function(r){return r.json()}).then(function(m){if(!m.name)return;var n=document.createElement('span');n.textContent=m.name;s.innerHTML='&#128100; '+n.innerHTML+' &middot; <a href="/research/logout" style="font-weight:600">Sign out</a> <span style="opacity:.5">|</span> ';}).catch(function(){});})();</script><header class="gs-head"><a class="gs-brand" href="../../index.html"><svg class="jo-logo" role="img" aria-label="Joule Intelligence" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 312 56" width="201" height="36"><g transform="translate(4,4) scale(0.48)"><circle cx="50" cy="13" r="8" fill="#f2a93b"/><path d="M20 57 A30 30 0 0 1 80 57 Z" fill="#0e2240"/><path d="M44.6 27.5 A30 30 0 0 1 55.4 27.5 L55.4 57 L44.6 57 Z" fill="#2b8fd6"/><rect x="24" y="61" width="52" height="20" fill="#0e2240"/><rect x="14" y="85" width="72" height="7" rx="2" fill="#0e2240"/></g><path d="M65.23 21.490000000000002 68.23 21.79C68.32 32.8 68.35 33.43 68.35 35.71C68.35 38.89 68.29 40.72 67.96 42.31L67.3 41.8C66.37 41.08 65.83 40.84 64.93 40.84C63.97 40.84 63.22 41.23 63.01 42.46C63.25 43.72 64.45 44.17 66.07 44.17C67.54 44.17 68.95 43.66 70.18 42.13C71.59 40.42 71.98 38.65 71.98 33.85V29.259999999999998C71.98 26.71 71.98 24.22 72.03999999999999 21.76L74.59 21.490000000000002V20.080000000000002H65.23ZM83.86 40.42C87.88 40.42 91.09 37.66 91.09 32.83C91.09 28.0 87.69999999999999 25.21 83.86 25.21C79.99 25.21 76.63 28.03 76.63 32.83C76.63 37.63 79.81 40.42 83.86 40.42ZM83.86 38.98C81.67 38.98 80.53 37.0 80.53 32.86C80.53 28.72 81.67 26.68 83.86 26.68C86.02 26.68 87.22 28.72 87.22 32.86C87.22 37.0 86.02 38.98 83.86 38.98ZM104.14 40.27 109.24000000000001 40.0V38.77L107.41 38.41V29.740000000000002L107.5 25.72L107.11 25.39L102.01 26.08V27.19L103.93 27.58L103.81 36.22C102.73 37.27 101.5 37.93 100.39 37.93C99.04 37.93 98.32000000000001 37.15 98.32000000000001 34.9V29.740000000000002L98.47 25.72L98.11 25.39L92.89 26.020000000000003V27.19L94.84 27.61L94.75 35.02C94.69 38.98 96.31 40.42 98.8 40.42C100.69 40.42 102.43 39.49 103.9 37.63ZM110.83 40.0H118.63V38.77L116.56 38.38C116.53 36.82 116.5 35.26 116.5 33.7V22.51L116.61999999999999 18.25L116.17 17.98L110.74 19.330000000000002V20.5L112.92999999999999 20.8V33.7C112.92999999999999 35.26 112.89999999999999 36.82 112.86999999999999 38.38L110.83 38.77ZM127.63 26.68C129.16 26.68 130.20999999999998 27.700000000000003 130.20999999999998 29.77C130.20999999999998 30.85 129.85 31.48 128.29 31.48H124.24C124.47999999999999 27.91 126.07 26.68 127.63 26.68ZM127.78 40.42C130.87 40.42 132.51999999999998 39.13 133.78 36.94L132.97 36.28C131.89 37.51 130.63 38.05 128.92 38.05C126.25 38.05 124.36 36.31 124.21 32.89H133.45C133.57 32.44 133.63 31.9 133.63 31.240000000000002C133.63 27.61 131.2 25.21 127.63 25.21C123.64 25.21 120.46 28.21 120.46 32.980000000000004C120.46 37.72 123.39999999999999 40.42 127.78 40.42Z" fill="#0e2240"/><path d="M144.97 40V38.59L149.08 38.14H149.83L154 38.59V40ZM147.46 40Q147.52 38.47 147.535 36.94Q147.55 35.41 147.55 33.835Q147.55 32.26 147.55 30.7V29.41Q147.55 27.85 147.55 26.29Q147.55 24.73 147.535 23.17Q147.52 21.61 147.46 20.08H151.51Q151.48 21.58 151.45 23.14Q151.42 24.7 151.42 26.26Q151.42 27.82 151.42 29.41V30.7Q151.42 32.23 151.42 33.79Q151.42 35.35 151.45 36.895Q151.48 38.44 151.51 40ZM144.97 21.49V20.08H154V21.49L149.83 21.94H149.08ZM156.19 40V38.77L159.25 38.17H160.69L163.6 38.77V40ZM158.11 40Q158.14 39.31 158.155 38.185Q158.17 37.06 158.185 35.845Q158.2 34.63 158.2 33.7V32.11Q158.2 31.27 158.185 30.7Q158.17 30.13 158.155 29.62Q158.14 29.11 158.11 28.51L155.98 28.24V27.13L160.99 25.21L161.47 25.51L161.77 28.93V28.99V33.7Q161.77 34.63 161.785 35.845Q161.8 37.06 161.815 38.185Q161.83 39.31 161.86 40ZM165.31 40V38.77L168.31 38.17H169.75L172.72 38.77V40ZM167.17 40Q167.2 39.31 167.215 38.2Q167.23 37.09 167.245 35.875Q167.26 34.66 167.26 33.7V30.88Q167.26 29.08 166.765 28.405Q166.27 27.73 165.16 27.73Q164.53 27.73 163.87 27.955Q163.21 28.18 162.52 28.645Q161.83 29.11 161.08 29.86L160.84 28.3H161.26Q162.07 27.28 162.97 26.605Q163.87 25.93 164.845 25.57Q165.82 25.21 166.78 25.21Q168.73 25.21 169.78 26.5Q170.83 27.79 170.83 30.58V33.7Q170.83 34.66 170.845 35.875Q170.86 37.09 170.875 38.2Q170.89 39.31 170.92 40ZM177.67 27.43V25.63H183.13V27.43ZM179.68 40.42Q177.91 40.42 176.875 39.52Q175.84 38.62 175.84 36.64Q175.84 35.98 175.855 35.365Q175.87 34.75 175.87 33.88V27.43H173.65V25.9L177.28 25.45L175.84 26.53L177.22 21.49H179.62L179.47 26.23V26.83V36.31Q179.47 37.42 179.905 37.93Q180.34 38.44 181.06 38.44Q181.54 38.44 181.96 38.245Q182.38 38.05 182.89 37.69L183.61 38.44Q183.22 39.07 182.65 39.52Q182.08 39.97 181.345 40.195Q180.61 40.42 179.68 40.42ZM191.95 40.42Q189.76 40.42 188.11 39.55Q186.46 38.68 185.545 37.015Q184.63 35.35 184.63 32.98Q184.63 30.58 185.59 28.84Q186.55 27.1 188.185 26.155Q189.82 25.21 191.8 25.21Q193.6 25.21 194.935 25.96Q196.27 26.71 197.035 28.06Q197.8 29.41 197.8 31.24Q197.8 31.75 197.755 32.155Q197.71 32.56 197.62 32.89H186.22V31.48H192.46Q193.66 31.48 194.02 31.03Q194.38 30.58 194.38 29.77Q194.38 28.72 194.05 28.03Q193.72 27.34 193.135 27.01Q192.55 26.68 191.8 26.68Q190.96 26.68 190.165 27.235Q189.37 27.79 188.875 29.05Q188.38 30.31 188.38 32.5Q188.38 34.33 188.98 35.575Q189.58 36.82 190.645 37.435Q191.71 38.05 193.09 38.05Q194.38 38.05 195.355 37.615Q196.33 37.18 197.14 36.28L197.95 36.94Q197.32 38.02 196.51 38.8Q195.7 39.58 194.59 40Q193.48 40.42 191.95 40.42ZM199.36 40V38.77L202.48 38.17H203.89L207.16 38.77V40ZM201.37 40Q201.4 38.95 201.415 37.9Q201.43 36.85 201.445 35.8Q201.46 34.75 201.46 33.7V20.8L199.27 20.5V19.33L204.7 17.98L205.15 18.25L205.03 22.51V33.7Q205.03 34.75 205.045 35.8Q205.06 36.85 205.075 37.9Q205.09 38.95 205.12 40ZM208.66 40V38.77L211.78 38.17H213.19L216.46 38.77V40ZM210.67 40Q210.7 38.95 210.715 37.9Q210.73 36.85 210.745 35.8Q210.76 34.75 210.76 33.7V20.8L208.57 20.5V19.33L214 17.98L214.45 18.25L214.33 22.51V33.7Q214.33 34.75 214.345 35.8Q214.36 36.85 214.375 37.9Q214.39 38.95 214.42 40ZM218.17 40V38.77L221.2 38.17H222.64L225.58 38.77V40ZM220.06 40Q220.09 39.31 220.105 38.185Q220.12 37.06 220.135 35.845Q220.15 34.63 220.15 33.7V32.29Q220.15 31.06 220.135 30.235Q220.12 29.41 220.06 28.51L217.93 28.24V27.13L223.33 25.21L223.81 25.51L223.72 29.74V33.7Q223.72 34.63 223.735 35.845Q223.75 37.06 223.765 38.185Q223.78 39.31 223.81 40ZM221.8 22.6Q220.84 22.6 220.195 22Q219.55 21.4 219.55 20.47Q219.55 19.51 220.195 18.91Q220.84 18.31 221.8 18.31Q222.73 18.31 223.39 18.91Q224.05 19.51 224.05 20.47Q224.05 21.4 223.39 22Q222.73 22.6 221.8 22.6ZM232.99 47.02Q230.89 47.02 229.615 46.54Q228.34 46.06 227.755 45.265Q227.17 44.47 227.17 43.51Q227.17 42.73 227.575 42.07Q227.98 41.41 228.88 40.84Q229.78 40.27 231.22 39.82L231.52 40.06Q230.98 40.48 230.635 40.915Q230.29 41.35 230.14 41.8Q229.99 42.25 229.99 42.82Q229.99 43.69 230.41 44.275Q230.83 44.86 231.655 45.145Q232.48 45.43 233.71 45.43Q235.36 45.43 236.44 45.085Q237.52 44.74 238.06 44.125Q238.6 43.51 238.6 42.76Q238.6 41.8 237.97 41.185Q237.34 40.57 235.84 40.57H232.63Q231.97 40.57 231.4 40.525Q230.83 40.48 230.38 40.39V40.27Q229.24 39.97 228.64 39.325Q228.04 38.68 228.04 37.69Q228.04 36.79 228.655 35.89Q229.27 34.99 230.59 33.94V33.61L231.67 34.12Q231.13 34.69 230.875 35.14Q230.62 35.59 230.62 36.07Q230.62 36.85 231.1 37.21Q231.58 37.57 232.6 37.57H236.11Q238.06 37.57 239.26 38.065Q240.46 38.56 241.015 39.445Q241.57 40.33 241.57 41.56Q241.57 42.61 241 43.585Q240.43 44.56 239.35 45.34Q238.27 46.12 236.665 46.57Q235.06 47.02 232.99 47.02ZM233.65 34.96Q231.82 34.96 230.515 34.375Q229.21 33.79 228.535 32.695Q227.86 31.6 227.86 30.1Q227.86 28.6 228.55 27.505Q229.24 26.41 230.545 25.81Q231.85 25.21 233.68 25.21Q234.73 25.21 235.6 25.405Q236.47 25.6 237.145 25.975Q237.82 26.35 238.33 26.86L238.42 26.95Q238.93 27.55 239.215 28.345Q239.5 29.14 239.5 30.1Q239.5 31.57 238.795 32.665Q238.09 33.76 236.785 34.36Q235.48 34.96 233.65 34.96ZM233.62 33.7Q234.46 33.7 235.045 33.235Q235.63 32.77 235.93 31.945Q236.23 31.12 236.23 30.01Q236.23 28.93 235.93 28.135Q235.63 27.34 235.075 26.92Q234.52 26.5 233.71 26.5Q232.9 26.5 232.315 26.95Q231.73 27.4 231.43 28.195Q231.13 28.99 231.13 30.1Q231.13 31.18 231.415 31.99Q231.7 32.8 232.255 33.25Q232.81 33.7 233.62 33.7ZM237.28 27.58V26.68H237.49L241.3 25.18L241.75 25.48V27.58ZM250.33 40.42Q248.14 40.42 246.49 39.55Q244.84 38.68 243.925 37.015Q243.01 35.35 243.01 32.98Q243.01 30.58 243.97 28.84Q244.93 27.1 246.565 26.155Q248.2 25.21 250.18 25.21Q251.98 25.21 253.315 25.96Q254.65 26.71 255.415 28.06Q256.18 29.41 256.18 31.24Q256.18 31.75 256.135 32.155Q256.09 32.56 256 32.89H244.6V31.48H250.84Q252.04 31.48 252.4 31.03Q252.76 30.58 252.76 29.77Q252.76 28.72 252.43 28.03Q252.1 27.34 251.515 27.01Q250.93 26.68 250.18 26.68Q249.34 26.68 248.545 27.235Q247.75 27.79 247.255 29.05Q246.76 30.31 246.76 32.5Q246.76 34.33 247.36 35.575Q247.96 36.82 249.025 37.435Q250.09 38.05 251.47 38.05Q252.76 38.05 253.735 37.615Q254.71 37.18 255.52 36.28L256.33 36.94Q255.7 38.02 254.89 38.8Q254.08 39.58 252.97 40Q251.86 40.42 250.33 40.42ZM258.37 40V38.77L261.43 38.17H262.87L265.78 38.77V40ZM260.29 40Q260.32 39.31 260.335 38.185Q260.35 37.06 260.365 35.845Q260.38 34.63 260.38 33.7V32.11Q260.38 31.27 260.365 30.7Q260.35 30.13 260.335 29.62Q260.32 29.11 260.29 28.51L258.16 28.24V27.13L263.17 25.21L263.65 25.51L263.95 28.93V28.99V33.7Q263.95 34.63 263.965 35.845Q263.98 37.06 263.995 38.185Q264.01 39.31 264.04 40ZM267.49 40V38.77L270.49 38.17H271.93L274.9 38.77V40ZM269.35 40Q269.38 39.31 269.395 38.2Q269.41 37.09 269.425 35.875Q269.44 34.66 269.44 33.7V30.88Q269.44 29.08 268.945 28.405Q268.45 27.73 267.34 27.73Q266.71 27.73 266.05 27.955Q265.39 28.18 264.7 28.645Q264.01 29.11 263.26 29.86L263.02 28.3H263.44Q264.25 27.28 265.15 26.605Q266.05 25.93 267.025 25.57Q268 25.21 268.96 25.21Q270.91 25.21 271.96 26.5Q273.01 27.79 273.01 30.58V33.7Q273.01 34.66 273.025 35.875Q273.04 37.09 273.055 38.2Q273.07 39.31 273.1 40ZM284.02 40.42Q281.8 40.42 280.18 39.52Q278.56 38.62 277.675 36.955Q276.79 35.29 276.79 32.95Q276.79 30.49 277.78 28.765Q278.77 27.04 280.45 26.125Q282.13 25.21 284.17 25.21Q285.64 25.21 286.84 25.765Q288.04 26.32 288.82 27.25Q289.6 28.18 289.72 29.32Q289.54 30.01 289.135 30.34Q288.73 30.67 288.04 30.67Q287.23 30.67 286.72 30.16Q286.21 29.65 286.09 28.57L285.58 26.17L287.38 27.37Q286.66 26.98 285.955 26.83Q285.25 26.68 284.59 26.68Q283.51 26.68 282.58 27.295Q281.65 27.91 281.095 29.2Q280.54 30.49 280.54 32.44Q280.54 34.39 281.155 35.62Q281.77 36.85 282.805 37.45Q283.84 38.05 285.1 38.05Q285.82 38.05 286.495 37.885Q287.17 37.72 287.785 37.33Q288.4 36.94 288.97 36.25L289.81 36.94Q289.24 38.05 288.43 38.83Q287.62 39.61 286.54 40.015Q285.46 40.42 284.02 40.42ZM299.02 40.42Q296.83 40.42 295.18 39.55Q293.53 38.68 292.615 37.015Q291.7 35.35 291.7 32.98Q291.7 30.58 292.66 28.84Q293.62 27.1 295.255 26.155Q296.89 25.21 298.87 25.21Q300.67 25.21 302.005 25.96Q303.34 26.71 304.105 28.06Q304.87 29.41 304.87 31.24Q304.87 31.75 304.825 32.155Q304.78 32.56 304.69 32.89H293.29V31.48H299.53Q300.73 31.48 301.09 31.03Q301.45 30.58 301.45 29.77Q301.45 28.72 301.12 28.03Q300.79 27.34 300.205 27.01Q299.62 26.68 298.87 26.68Q298.03 26.68 297.235 27.235Q296.44 27.79 295.945 29.05Q295.45 30.31 295.45 32.5Q295.45 34.33 296.05 35.575Q296.65 36.82 297.715 37.435Q298.78 38.05 300.16 38.05Q301.45 38.05 302.425 37.615Q303.4 37.18 304.21 36.28L305.02 36.94Q304.39 38.02 303.58 38.8Q302.77 39.58 301.66 40Q300.55 40.42 299.02 40.42Z" fill="#1450a3"/></svg></a><button class="gs-menu" aria-label="Menu" aria-expanded="false" onclick="var n=this.nextElementSibling;n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button><nav class="gs-nav" aria-label="Main"><div class="gs-dd on"><button type="button" aria-haspopup="true">Technologies</button><div class="gs-sub"><a href="../../technologies.html" class=on>All technologies<small>Reports, concept maps and explainers for 21 technologies</small></a><a href="../../tech/solar-pv.html">Solar PV</a><a href="../../tech/onshore-wind.html">Onshore wind</a><a href="../../tech/offshore-wind.html">Offshore wind</a><a href="../../tech/battery-storage.html">Battery storage</a><a href="../../tech/hydropower.html">Hydropower</a><a href="../../tech/nuclear.html">Nuclear</a><a href="../../tech/gas-power.html">Gas power</a><a href="../../tech/hydrogen.html">Hydrogen</a><a href="../../tech/transmission.html">Transmission</a></div></div><div class="gs-dd"><button type="button" aria-haspopup="true">Data</button><div class="gs-sub wide"><b class="gs-sh">Maps</b><a href="../../map.html">Power plants<small>Every plant on one map, with sources</small></a><a href="../../datacenters.html">Data centers<small>Data-centre sites worldwide</small></a><a href="../../infra-map.html">Energy infrastructure<small>Lines, substations and pipelines</small></a><a href="../../ogim.html">Oil and gas<small>Wells, pipelines and terminals worldwide</small></a><a href="../../geothermal-map.html">Geothermal potential<small>Heat flow, depth to heat and plants by type</small></a><b class="gs-sh">Markets and grids</b><a href="../../electricity.html">Electricity by country<small>Generation, demand and mix</small></a><a href="../../fuel-prices.html">Fuel prices<small>Gas, oil and coal prices</small></a><a href="../../uk-carbon.html">UK grid carbon<small>Carbon intensity, updated nightly</small></a><a href="../../grid-hours.html">Grid carbon by hour</a><a href="../../ev-market.html">EV market</a><a href="../../energy-explorer.html">Energy explorer</a><b class="gs-sh">Files</b><a href="../../tables.html">Tables and downloads<small>The same records as tables and CSV</small></a><a href="../../sources.html">Sources and licences</a></div></div><div class="gs-dd"><button type="button" aria-haspopup="true">Research</button><div class="gs-sub"><a href="../../reports-library.html">Reports<small>Technology, grid and country reports</small></a><a href="../../reports.html">Cost intelligence<small>Global prices, regions and countries</small></a><a href="../../research/index.html">Research studies<small>Pre-registered studies</small></a></div></div><div class="gs-dd"><button type="button" aria-haspopup="true">Tools</button><div class="gs-sub"><a href="../../tools.html">All tools<small>Calculators and explorers, grouped by technology</small></a><a href="../../tools.html#h-solar-pv">Solar PV tools</a><a href="../../tools.html#h-battery-storage">Battery storage tools</a><a href="../../tools.html#h-electric-vehicles">Electric vehicle tools</a><a href="../../tools.html#h-power-grids">Power grid tools</a><a href="../../tools.html#h-oil-gas-coal">Oil, gas and coal tools</a><a href="../../tools.html#h-all-energy">All-energy tools</a></div></div><div class="gs-dd"><button type="button" aria-haspopup="true">Media</button><div class="gs-sub"><a href="../../news.html">News<small>Energy news and research, by technology</small></a><a href="../../podcast.html">Podcast<small>Monthly episodes, with chapters and transcripts</small></a><a href="../../video.html">Video<small>Short explainers</small></a></div></div><div class="gs-dd"><button type="button" aria-haspopup="true">About</button><div class="gs-sub"><a href="../../services.html">Services</a><a href="../../about.html">About</a><a href="../../methodology.html">Methodology<small>How every value is checked</small></a><a href="../../contact.html">Contact</a></div></div></nav></header><div class="th-tabbar"><nav class="th-tabs" aria-label="Battery storage pages"><a href="../battery-storage.html">Report</a><a href="../media/battery-storage.html">Watch and listen</a><a href="../lfp-battery-plant/battery-storage.html">Battery plant anatomy</a><a href="../lfp-battery-plant-3d/battery-storage.html" class=on aria-current=page>Battery plant in 3D</a></nav></div><header class="ja-hero"><div class="ja-wrap"><p class="ja-kicker">Battery storage · Lithium iron phosphate</p><h1>Grid-scale LFP battery plant in 3D</h1><p class="ja-lead">The same plant as a model you can turn: the battery containers, the power conversion system and transformer, the control building, the plant substation and the grid line. The part numbers are the same as in the anatomy drawing.</p><p class="ja-tip">Drag to orbit and scroll or use the + and − buttons to zoom. The buttons jump to the whole plant, the exploded container or the section through it; Discharging and Charging reverse the power flow, and the numbered pins and buttons pick out each part. The model is schematic: only four containers are drawn and distances are shortened.</p></div></header><div class="m3d-wrap">
+<main class="bess-page">
+  <header class="bess-header">
+    <div class="bess-title-block">
+      <span class="bess-fig">Fig 2 · Interactive WebGL 3D</span>
+      <h1 class="bess-title">Grid-Scale LFP Battery Plant (3D Cutaway)</h1>
+    </div>
+    <div class="bess-controls">
+      <button id="btn-plant" type="button" class="bess-btn active">Plant View</button>
+      <button id="btn-explode" type="button" class="bess-btn">Explode</button>
+      <button id="btn-section" type="button" class="bess-btn">Section</button>
+      <span class="bess-sep" aria-hidden="true"></span>
+      <button id="btn-discharge" type="button" class="bess-btn mode-discharge active">Discharging → Grid</button>
+      <button id="btn-charge" type="button" class="bess-btn mode-charge">Charging ← Grid</button>
+      <button id="btn-run" type="button" class="bess-btn"><span class="bess-dot"></span><span id="run-label">Running</span></button>
+      <button id="btn-reset" type="button" class="bess-btn">Reset Cam</button>
+    </div>
+  </header>
+
+  <section class="bess-card">
+    <div id="viewport">
+      <canvas id="gl"></canvas>
+      <svg id="pins-svg" xmlns="http://www.w3.org/2000/svg"></svg>
+      <div class="hud-tl" id="hud-mode">PLANT VIEW · DISCHARGING → GRID</div>
+      <div class="hud-bl">Drag to orbit · Scroll to zoom · Click pins 1–15 to inspect</div>
+      <div class="hud-br">
+        <button id="btn-zin" type="button" class="z-btn" title="Zoom in">+</button>
+        <button id="btn-zout" type="button" class="z-btn" title="Zoom out">−</button>
+      </div>
+    </div>
+    <div class="bess-info-bar">
+      <div id="bess-info-text" class="bess-info-text">
+        <span class="bess-info-fn">Click any numbered pin (1–15) or part button below to inspect its function.</span>
+      </div>
+      <div id="bess-status" class="bess-status">WEBGL 3D · DISCHARGING → GRID</div>
+    </div>
+  </section>
+
+  <section class="bess-parts-grid" aria-label="Numbered LFP battery plant components">
+    <button type="button" class="bess-part-btn" data-part="cell"><span class="bess-part-badge">1</span><span>Cell</span></button><button type="button" class="bess-part-btn" data-part="module"><span class="bess-part-badge">2</span><span>Module</span></button><button type="button" class="bess-part-btn" data-part="rack"><span class="bess-part-badge">3</span><span>Rack</span></button><button type="button" class="bess-part-btn" data-part="battery_container"><span class="bess-part-badge">4</span><span>Battery container</span></button><button type="button" class="bess-part-btn" data-part="bms"><span class="bess-part-badge">5</span><span>Battery management system</span></button><button type="button" class="bess-part-btn" data-part="liquid_cooling"><span class="bess-part-badge">6</span><span>Liquid cooling system</span></button><button type="button" class="bess-part-btn" data-part="fire_safety"><span class="bess-part-badge">7</span><span>Fire detection, venting and suppression</span></button><button type="button" class="bess-part-btn" data-part="dc_combiner"><span class="bess-part-badge">8</span><span>DC cables and combiner</span></button><button type="button" class="bess-part-btn" data-part="pcs"><span class="bess-part-badge">9</span><span>Power conversion system (inverter)</span></button><button type="button" class="bess-part-btn" data-part="mv_transformer"><span class="bess-part-badge">10</span><span>Medium-voltage transformer</span></button><button type="button" class="bess-part-btn" data-part="ac_cables"><span class="bess-part-badge">11</span><span>AC collection cables</span></button><button type="button" class="bess-part-btn" data-part="substation"><span class="bess-part-badge">12</span><span>Plant substation and main transformer</span></button><button type="button" class="bess-part-btn" data-part="grid_line"><span class="bess-part-badge">13</span><span>Grid line</span></button><button type="button" class="bess-part-btn" data-part="ems_control"><span class="bess-part-badge">14</span><span>Energy management system and control building</span></button><button type="button" class="bess-part-btn" data-part="site_civil"><span class="bess-part-badge">15</span><span>Fence, access roads and container spacing</span></button>
+  </section>
+
+  <section class="bess-notes" aria-label="Assumed dimensions and scale notes">
+    <div>
+      <h3>Assumed Representative Sizes</h3>
+      <ul><li>Battery enclosure: generic 20-ft high-cube ISO container class (~6.1 m × 2.4 m × 2.9 m) on concrete foundation piers.</li><li>Hierarchy inside each container: prismatic LFP cells grouped into liquid-cooled modules, stacked in vertical steel racks.</li><li>Container spacing: dedicated fire-access aisle between container blocks and perimeter clearance for maintenance vehicles.</li><li>Electrical path (bi-directional): LFP containers ↔ DC combiner ↔ PCS inverter ↔ MV transformer ↔ AC collection trench ↔ plant substation ↔ grid line.</li></ul>
+    </div>
+    <div>
+      <h3>Not to Scale</h3>
+      <ul><li>Plant footprint is compressed to four representative battery containers, one paired PCS/MV transformer skid, one control building, and one substation yard so the full plant fits a single view.</li><li>Prismatic cell thicknesses, busbars, coolant manifolds, cable diameters, and vent panel reliefs are enlarged for visual legibility.</li><li>Clearances between the battery yard, MV transformer, control building, substation switchyard, and transmission tower are shortened relative to real site setbacks.</li></ul>
+    </div>
+  </section>
+</main>
+
+<script>
+(() => {
+  const PARTS = [{"num":1,"id":"cell","name":"Cell","fn":"Prismatic lithium iron phosphate (LFP) electrochemical cell storing and releasing DC energy via lithium-ion intercalation.","group":"battery"},{"num":2,"id":"module","name":"Module","fn":"Series-connected group of prismatic LFP cells in an aluminum housing with cell-monitoring harness and bottom thermal interface.","group":"battery"},{"num":3,"id":"rack","name":"Rack","fn":"Vertical steel cabinet stacking battery modules in series with a high-voltage disconnect box and DC busbars.","group":"battery"},{"num":4,"id":"battery_container","name":"Battery container","fn":"Weatherproof insulated ISO-style steel enclosure housing battery racks, thermal management, and safety systems.","group":"battery"},{"num":5,"id":"bms","name":"Battery management system","fn":"Hierarchical electronics monitoring cell voltages, temperatures, and state of charge while balancing cells and enforcing protection limits.","group":"controls"},{"num":6,"id":"liquid_cooling","name":"Liquid cooling system","fn":"Side-mounted chiller, circulation pump, and glycol manifolds feeding cold plates beneath modules to keep cell temperatures uniform.","group":"thermal"},{"num":7,"id":"fire_safety","name":"Fire detection, venting and suppression","fn":"Off-gas and smoke detectors paired with roof deflagration vent panels and an overhead suppression manifold.","group":"safety"},{"num":8,"id":"dc_combiner","name":"DC cables and combiner","fn":"Shielded positive and negative DC feeders and combiner switchgear aggregating battery container outputs into the inverter DC bus.","group":"dc"},{"num":9,"id":"pcs","name":"Power conversion system (inverter)","fn":"Bi-directional power electronics converting battery DC to synchronized AC during discharge and rectifying AC to DC during charge.","group":"pcs"},{"num":10,"id":"mv_transformer","name":"Medium-voltage transformer","fn":"Pad-mounted liquid-filled transformer and switchgear stepping inverter AC up to medium-voltage plant collector level.","group":"mv"},{"num":11,"id":"ac_cables","name":"AC collection cables","fn":"Underground three-phase medium-voltage cables linking inverter-transformer skids to the plant substation switchgear.","group":"mv"},{"num":12,"id":"substation","name":"Plant substation and main transformer","fn":"High-voltage switchyard, circuit breakers, and main step-up transformer matching plant collector voltage to the transmission grid.","group":"grid"},{"num":13,"id":"grid_line","name":"Grid line","fn":"Overhead transmission tower and three-phase conductors exporting discharge power to and importing charge power from the utility grid.","group":"grid"},{"num":14,"id":"ems_control","name":"Energy management system and control building","fn":"Site control enclosure housing the EMS, SCADA servers, and protection relays that dispatch charge and discharge setpoints.","group":"controls"},{"num":15,"id":"site_civil","name":"Fence, access roads and container spacing","fn":"Perimeter security fencing, compacted gravel service lanes, and fire-access setbacks separating battery enclosures.","group":"site"}];
+  const WORLD = {"ground":{"x":-212,"y":-104,"w":424,"d":208},"soilBottom":-18,"subsoilSplit":-9,"groundZ":0,"containers":[{"id":"c_nw","x":-188,"y":-82,"w":62,"d":26,"h":25,"chillerSide":"west","cutaway":false},{"id":"c_ne","x":-106,"y":-82,"w":62,"d":26,"h":25,"chillerSide":"west","cutaway":false},{"id":"c_sw","x":-188,"y":20,"w":62,"d":26,"h":25,"chillerSide":"west","cutaway":false},{"id":"c_se","x":-106,"y":20,"w":62,"d":26,"h":25,"chillerSide":"west","cutaway":true}],"dcCombiner":{"x":-32,"y":26,"w":12,"d":14,"h":15},"pcs":{"x":-12,"y":12,"w":32,"d":24,"h":21},"mvTransformer":{"x":46,"y":14,"w":34,"d":24,"h":20},"controlBuilding":{"x":44,"y":-84,"w":54,"d":28,"h":20},"substation":{"x":112,"y":-10,"w":68,"d":62},"gridTower":{"x":188,"y":-56,"baseW":14,"height":76},"roads":{"mainNS":{"x":24,"w":16},"fireLaneEW":{"y":-14,"d":18},"gateX":32,"gateY":96},"fence":{"x0":-204,"y0":-96,"x1":204,"y1":96,"h":10}};
+  const PART_BY_ID = Object.fromEntries(PARTS.map(p => [p.id, p]));
+  const PART_NUM_BY_ID = Object.fromEntries(PARTS.map(p => [p.id, p.num]));
+
+  const viewport = document.getElementById("viewport");
+  const canvas = document.getElementById("gl");
+  const pinsSvg = document.getElementById("pins-svg");
+  const infoText = document.getElementById("bess-info-text");
+  const statusEl = document.getElementById("bess-status");
+  const hudMode = document.getElementById("hud-mode");
+  const btnPlant = document.getElementById("btn-plant");
+  const btnExplode = document.getElementById("btn-explode");
+  const btnSection = document.getElementById("btn-section");
+  const btnDischarge = document.getElementById("btn-discharge");
+  const btnCharge = document.getElementById("btn-charge");
+  const btnRun = document.getElementById("btn-run");
+  const runLabel = document.getElementById("run-label");
+  const btnReset = document.getElementById("btn-reset");
+  const partBtns = [...document.querySelectorAll(".bess-part-btn")];
+
+  const gl = canvas.getContext("webgl", { antialias: true, alpha: true, powerPreference: "high-performance" });
+  if (!gl) {
+    viewport.innerHTML = '<div style="padding:24px;font-size:13px;">WebGL unavailable. Open lfp-battery-plant.html for the vector SVG isometric cutaway.</div>';
+    return;
+  }
+
+  function compile(type, src) {
+    const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s);
+    if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s));
+    return s;
+  }
+  function makeProg(vs, fs) {
+    const p = gl.createProgram();
+    gl.attachShader(p, compile(gl.VERTEX_SHADER, vs));
+    gl.attachShader(p, compile(gl.FRAGMENT_SHADER, fs));
+    gl.linkProgram(p);
+    if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(p));
+    return p;
+  }
+
+  const SOLID_VS = `
+    attribute vec3 aPos;
+    attribute vec3 aNorm;
+    attribute vec3 aCol;
+    attribute float aPart;
+    attribute float aSpec;
+    uniform mat4 uMvp;
+    uniform mat4 uModel;
+    uniform mat3 uNormMat;
+    varying vec3 vWorld;
+    varying vec3 vNorm;
+    varying vec3 vCol;
+    varying float vPart;
+    varying float vSpec;
+    void main() {
+      vec4 wp = uModel * vec4(aPos, 1.0);
+      vWorld = wp.xyz;
+      vNorm = normalize(uNormMat * aNorm);
+      vCol = aCol;
+      vPart = aPart;
+      vSpec = aSpec;
+      gl_Position = uMvp * vec4(aPos, 1.0);
+    }
+  `;
+
+  const SOLID_FS = `
+    precision mediump float;
+    varying vec3 vWorld;
+    varying vec3 vNorm;
+    varying vec3 vCol;
+    varying float vPart;
+    varying float vSpec;
+    uniform vec3 uSunDir;
+    uniform vec3 uCamPos;
+    uniform float uSelectedPart;
+    uniform float uAlpha;
+
+    void main() {
+      vec3 N = normalize(vNorm);
+      vec3 L = normalize(uSunDir);
+      vec3 V = normalize(uCamPos - vWorld);
+      vec3 H = normalize(L + V);
+
+      float hemi = 0.5 + 0.5 * N.z;
+      float ndl = max(dot(N, L), 0.0);
+      float fill = max(dot(N, normalize(vec3(-0.45, 0.72, 0.52))), 0.0) * 0.25;
+      float ao = mix(0.84, 1.0, smoothstep(-2.0, 14.0, vWorld.z));
+
+      vec3 light = (vec3(0.47, 0.50, 0.54) * mix(0.84, 1.08, hemi)
+                  + vec3(0.60, 0.58, 0.54) * ndl
+                  + vec3(0.32, 0.36, 0.42) * fill) * ao;
+
+      float spec = pow(max(dot(N, H), 0.0), 32.0) * vSpec * (0.35 + 0.65 * ndl);
+      vec3 col = vCol * light + vec3(0.95, 0.98, 1.0) * spec;
+
+      if (uSelectedPart > 0.5) {
+        if (abs(vPart - uSelectedPart) < 0.25) {
+          col = mix(col, vec3(0.05, 0.55, 0.85), 0.16);
+        } else if (vPart > 0.5) {
+          col = mix(col, vec3(0.92, 0.94, 0.96), 0.50);
+        }
+      }
+
+      gl_FragColor = vec4(col, uAlpha);
+    }
+  `;
+
+  const prog = makeProg(SOLID_VS, SOLID_FS);
+  const loc = {
+    aPos: gl.getAttribLocation(prog, "aPos"),
+    aNorm: gl.getAttribLocation(prog, "aNorm"),
+    aCol: gl.getAttribLocation(prog, "aCol"),
+    aPart: gl.getAttribLocation(prog, "aPart"),
+    aSpec: gl.getAttribLocation(prog, "aSpec"),
+    uMvp: gl.getUniformLocation(prog, "uMvp"),
+    uModel: gl.getUniformLocation(prog, "uModel"),
+    uNormMat: gl.getUniformLocation(prog, "uNormMat"),
+    uSunDir: gl.getUniformLocation(prog, "uSunDir"),
+    uCamPos: gl.getUniformLocation(prog, "uCamPos"),
+    uSelectedPart: gl.getUniformLocation(prog, "uSelectedPart"),
+    uAlpha: gl.getUniformLocation(prog, "uAlpha"),
+  };
+
+  // Minimal 4x4 matrix math (column-major)
+  const mat4 = {
+    ident() { return new Float32Array([1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1]); },
+    mul(a, b) {
+      const o = new Float32Array(16);
+      for (let c = 0; c < 4; c++) {
+        for (let r = 0; r < 4; r++) {
+          o[c*4+r] = a[r]*b[c*4] + a[4+r]*b[c*4+1] + a[8+r]*b[c*4+2] + a[12+r]*b[c*4+3];
+        }
+      }
+      return o;
+    },
+    persp(fovy, aspect, near, far) {
+      const f = 1 / Math.tan(fovy / 2), nf = 1 / (near - far);
+      return new Float32Array([
+        -f / aspect, 0, 0, 0, // x east, y south, z up is left-handed: mirrored so the view matches the drawing
+        0, f, 0, 0,
+        0, 0, (far + near) * nf, -1,
+        0, 0, 2 * far * near * nf, 0,
+      ]);
+    },
+    lookAt(eye, ctr, up) {
+      let zx = eye[0]-ctr[0], zy = eye[1]-ctr[1], zz = eye[2]-ctr[2];
+      let rl = 1 / Math.hypot(zx, zy, zz); zx *= rl; zy *= rl; zz *= rl;
+      let xx = up[1]*zz - up[2]*zy, xy = up[2]*zx - up[0]*zz, xz = up[0]*zy - up[1]*zx;
+      rl = 1 / Math.hypot(xx, xy, xz); xx *= rl; xy *= rl; xz *= rl;
+      const yx = zy*xz - zz*xy, yy = zz*xx - zx*xz, yz = zx*xy - zy*xx;
+      return new Float32Array([
+        xx, yx, zx, 0,
+        xy, yy, zy, 0,
+        xz, yz, zz, 0,
+        -(xx*eye[0]+xy*eye[1]+xz*eye[2]),
+        -(yx*eye[0]+yy*eye[1]+yz*eye[2]),
+        -(zx*eye[0]+zy*eye[1]+zz*eye[2]),
+        1,
+      ]);
+    },
+    translate(tx, ty, tz) {
+      return new Float32Array([1,0,0,0, 0,1,0,0, 0,0,1,0, tx,ty,tz,1]);
+    },
+  };
+
+  function projectPoint(pt, mvp, w, h) {
+    const x = pt[0], y = pt[1], z = pt[2];
+    const cx = mvp[0]*x + mvp[4]*y + mvp[8]*z + mvp[12];
+    const cy = mvp[1]*x + mvp[5]*y + mvp[9]*z + mvp[13];
+    const cz = mvp[2]*x + mvp[6]*y + mvp[10]*z + mvp[14];
+    const cw = mvp[3]*x + mvp[7]*y + mvp[11]*z + mvp[15];
+    if (cw <= 0.001) return null;
+    return [(cx / cw * 0.5 + 0.5) * w, (0.5 - cy / cw * 0.5) * h, cz / cw];
+  }
+
+  // Geometry builder (flat-shaded boxes, cylinders, struts, soft shadows)
+  function createBuilder() {
+    const verts = []; // 11 floats per vertex: pos(3), norm(3), col(3), part(1), spec(1)
+    function pushTri(a, b, c, n, col, part, spec) {
+      verts.push(
+        a[0],a[1],a[2], n[0],n[1],n[2], col[0],col[1],col[2], part, spec,
+        b[0],b[1],b[2], n[0],n[1],n[2], col[0],col[1],col[2], part, spec,
+        c[0],c[1],c[2], n[0],n[1],n[2], col[0],col[1],col[2], part, spec
+      );
+    }
+    function quad(a, b, c, d, col, part = 0, spec = 0.08) {
+      const ux = b[0]-a[0], uy = b[1]-a[1], uz = b[2]-a[2];
+      const vx = d[0]-a[0], vy = d[1]-a[1], vz = d[2]-a[2];
+      let nx = uy*vz - uz*vy, ny = uz*vx - ux*vz, nz = ux*vy - uy*vx;
+      const len = Math.hypot(nx, ny, nz) || 1;
+      const n = [nx/len, ny/len, nz/len];
+      pushTri(a, b, c, n, col, part, spec);
+      pushTri(a, c, d, n, col, part, spec);
+    }
+    function box(x, y, z, w, d, h, col, part = 0, spec = 0.1) {
+      const x1 = x+w, y1 = y+d, z1 = z+h;
+      quad([x,y,z1],[x1,y,z1],[x1,y1,z1],[x,y1,z1], col, part, spec); // +z
+      quad([x,y1,z],[x1,y1,z],[x1,y,z],[x,y,z], col, part, spec);     // -z
+      quad([x,y1,z],[x,y1,z1],[x1,y1,z1],[x1,y1,z], col, part, spec); // +y
+      quad([x1,y,z],[x1,y,z1],[x,y,z1],[x,y,z], col, part, spec);     // -y
+      quad([x1,y1,z],[x1,y1,z1],[x1,y,z1],[x1,y,z], col, part, spec); // +x
+      quad([x,y,z],[x,y,z1],[x,y1,z1],[x,y1,z], col, part, spec);     // -x
+    }
+    function cylZ(cx, cy, z0, z1, r0, r1, segs, col, part = 0, spec = 0.18) {
+      for (let i = 0; i < segs; i++) {
+        const a0 = (i / segs) * Math.PI * 2;
+        const a1 = ((i + 1) / segs) * Math.PI * 2;
+        const c0 = Math.cos(a0), s0 = Math.sin(a0), c1 = Math.cos(a1), s1 = Math.sin(a1);
+        const p0 = [cx + c0*r0, cy + s0*r0, z0];
+        const p1 = [cx + c1*r0, cy + s1*r0, z0];
+        const p2 = [cx + c1*r1, cy + s1*r1, z1];
+        const p3 = [cx + c0*r1, cy + s0*r1, z1];
+        quad(p0, p1, p2, p3, col, part, spec);
+        pushTri([cx, cy, z1], p3, p2, [0, 0, 1], col, part, spec);
+      }
+    }
+    function cylX(x0, x1, cy, cz, r, segs, col, part = 0, spec = 0.18) {
+      for (let i = 0; i < segs; i++) {
+        const a0 = (i / segs) * Math.PI * 2;
+        const a1 = ((i + 1) / segs) * Math.PI * 2;
+        const c0 = Math.cos(a0), s0 = Math.sin(a0), c1 = Math.cos(a1), s1 = Math.sin(a1);
+        const p0 = [x0, cy + c0*r, cz + s0*r];
+        const p1 = [x0, cy + c1*r, cz + s1*r];
+        const p2 = [x1, cy + c1*r, cz + s1*r];
+        const p3 = [x1, cy + c0*r, cz + s0*r];
+        quad(p0, p3, p2, p1, col, part, spec);
+        pushTri([x1, cy, cz], p3, p2, [1, 0, 0], col, part, spec);
+        pushTri([x0, cy, cz], p1, p0, [-1, 0, 0], col, part, spec);
+      }
+    }
+    function tubeSeg(a, b, r, col, part = 0, spec = 0.14) {
+      const dx = b[0]-a[0], dy = b[1]-a[1], dz = b[2]-a[2];
+      const len = Math.hypot(dx, dy, dz);
+      if (len < 0.01) return;
+      const fx = dx/len, fy = dy/len, fz = dz/len;
+      let ux = 0, uy = 0, uz = 1;
+      if (Math.abs(fz) > 0.92) { ux = 1; uz = 0; }
+      let rx = fy*uz - fz*uy, ry = fz*ux - fx*uz, rz = fx*uy - fy*ux;
+      const rl = Math.hypot(rx, ry, rz) || 1;
+      rx /= rl; ry /= rl; rz /= rl;
+      const vx = ry*fz - rz*fy, vy = rz*fx - rx*fz, vz = rx*fy - ry*fx;
+      const segs = 6;
+      for (let i = 0; i < segs; i++) {
+        const t0 = (i / segs) * Math.PI * 2;
+        const t1 = ((i + 1) / segs) * Math.PI * 2;
+        const c0 = Math.cos(t0)*r, s0 = Math.sin(t0)*r;
+        const c1 = Math.cos(t1)*r, s1 = Math.sin(t1)*r;
+        const p0 = [a[0]+rx*c0+vx*s0, a[1]+ry*c0+vy*s0, a[2]+rz*c0+vz*s0];
+        const p1 = [a[0]+rx*c1+vx*s1, a[1]+ry*c1+vy*s1, a[2]+rz*c1+vz*s1];
+        const p2 = [b[0]+rx*c1+vx*s1, b[1]+ry*c1+vy*s1, b[2]+rz*c1+vz*s1];
+        const p3 = [b[0]+rx*c0+vx*s0, b[1]+ry*c0+vy*s0, b[2]+rz*c0+vz*s0];
+        quad(p0, p1, p2, p3, col, part, spec);
+      }
+    }
+    function polyline(pts, r, col, part = 0, spec = 0.14) {
+      for (let i = 0; i < pts.length - 1; i++) tubeSeg(pts[i], pts[i + 1], r, col, part, spec);
+    }
+    function upload() {
+      const arr = new Float32Array(verts);
+      const buf = gl.createBuffer();
+      gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+      gl.bufferData(gl.ARRAY_BUFFER, arr, gl.STATIC_DRAW);
+      return { buf, count: arr.length / 11 };
+    }
+    return { quad, box, cylZ, cylX, tubeSeg, polyline, upload };
+  }
+
+  function drawMesh(mesh, model, mvp, alpha = 1.0) {
+    gl.bindBuffer(gl.ARRAY_BUFFER, mesh.buf);
+    const stride = 11 * 4;
+    gl.enableVertexAttribArray(loc.aPos); gl.vertexAttribPointer(loc.aPos, 3, gl.FLOAT, false, stride, 0);
+    gl.enableVertexAttribArray(loc.aNorm); gl.vertexAttribPointer(loc.aNorm, 3, gl.FLOAT, false, stride, 12);
+    gl.enableVertexAttribArray(loc.aCol); gl.vertexAttribPointer(loc.aCol, 3, gl.FLOAT, false, stride, 24);
+    gl.enableVertexAttribArray(loc.aPart); gl.vertexAttribPointer(loc.aPart, 1, gl.FLOAT, false, stride, 36);
+    gl.enableVertexAttribArray(loc.aSpec); gl.vertexAttribPointer(loc.aSpec, 1, gl.FLOAT, false, stride, 40);
+    gl.uniformMatrix4fv(loc.uModel, false, model);
+    gl.uniformMatrix4fv(loc.uMvp, false, mvp);
+    gl.uniformMatrix3fv(loc.uNormMat, false, new Float32Array([1,0,0, 0,1,0, 0,0,1]));
+    gl.uniform1f(loc.uAlpha, alpha);
+    gl.drawArrays(gl.TRIANGLES, 0, mesh.count);
+  }
+
+  // Color palette (RGB 0..1)
+  const C = {
+    gravel:    [0.92, 0.91, 0.88],
+    subsoil1:  [0.84, 0.81, 0.75],
+    subsoil2:  [0.76, 0.72, 0.64],
+    road:      [0.84, 0.86, 0.89],
+    stripe:    [0.94, 0.65, 0.12],
+    subPad:    [0.88, 0.90, 0.92],
+    concrete:  [0.82, 0.81, 0.78],
+    container: [0.95, 0.97, 0.98],
+    contCut:   [0.87, 0.90, 0.94],
+    rack:      [0.24, 0.30, 0.38],
+    module:    [0.72, 0.77, 0.83],
+    modFace:   [0.08, 0.52, 0.80],
+    cell:      [0.75, 0.90, 0.98],
+    cellAl:    [0.88, 0.91, 0.94],
+    copper:    [0.85, 0.48, 0.08],
+    bms:       [0.48, 0.70, 0.96],
+    screen:    [0.09, 0.14, 0.22],
+    chiller:   [0.64, 0.87, 0.84],
+    teal:      [0.06, 0.58, 0.53],
+    fire:      [0.92, 0.32, 0.30],
+    fireDark:  [0.65, 0.14, 0.14],
+    combiner:  [0.96, 0.82, 0.44],
+    dcCable:   [0.74, 0.36, 0.08],
+    acCable:   [0.05, 0.42, 0.64],
+    pcs:       [0.88, 0.91, 0.95],
+    txBody:    [0.64, 0.70, 0.77],
+    txRad:     [0.46, 0.52, 0.60],
+    porcelain: [0.78, 0.76, 0.74],
+    steel:     [0.42, 0.48, 0.56],
+    building:  [0.94, 0.96, 0.98],
+    shadow:    [0.52, 0.57, 0.64],
+  };
+
+  // Helper to add a soft contact shadow quad slightly above ground
+  function addShadow(sb, x, y, w, d, z = 0.26) {
+    sb.quad([x, y, z], [x+w, y, z], [x+w, y+d, z], [x, y+d, z], C.shadow, 0, 0.0);
+  }
+
+  // =========================================================================
+  // BUILD SCENE 1: FULL PLANT VIEW (3D) + POWER/COOLANT FLOW PATHS
+  // =========================================================================
+  const plantPowerPaths = [];
+  const plantCoolPaths = [];
+
+  function buildPlantScene() {
+    const b = createBuilder();
+    const sb = createBuilder(); // soft ground shadows
+    const g = WORLD.ground;
+
+    // Geological cutaway ground block
+    b.box(g.x, g.y, WORLD.soilBottom, g.w, g.d, WORLD.subsoilSplit - WORLD.soilBottom, C.subsoil2, 0, 0.02);
+    b.box(g.x, g.y, WORLD.subsoilSplit, g.w, g.d, -WORLD.subsoilSplit, C.subsoil1, 0, 0.02);
+    b.quad([g.x, g.y, 0.02], [g.x+g.w, g.y, 0.02], [g.x+g.w, g.y+g.d, 0.02], [g.x, g.y+g.d, 0.02], C.gravel, 0, 0.03);
+
+    // Substation stone pad
+    const sub = WORLD.substation;
+    b.box(sub.x - 4, sub.y - 4, 0, sub.w + 8, sub.d + 8, 0.22, C.subPad, 12, 0.04);
+
+    // Access roads & fire-access spacing lanes (Part 15)
+    const rd = WORLD.roads;
+    b.box(rd.mainNS.x, g.y + 8, 0, rd.mainNS.w, g.d - 14, 0.26, C.road, 15, 0.05);
+    b.box(-198, rd.fireLaneEW.y, 0, 222, rd.fireLaneEW.d, 0.26, C.road, 15, 0.05);
+    b.box(-192, rd.fireLaneEW.y + 1.5, 0.28, 158, 1.0, 0.08, C.stripe, 15, 0.05);
+    b.box(-192, rd.fireLaneEW.y + rd.fireLaneEW.d - 2.5, 0.28, 158, 1.0, 0.08, C.stripe, 15, 0.05);
+    b.box(rd.mainNS.x + rd.mainNS.w, -42, 0, 72, 12, 0.26, C.road, 15, 0.05);
+
+    // Perimeter fence posts & top/mid rails (Part 15)
+    const f = WORLD.fence;
+    const gx0 = rd.mainNS.x - 1, gx1 = rd.mainNS.x + rd.mainNS.w + 1;
+    const fenceSegs = [
+      [[f.x0, f.y0], [f.x1, f.y0]],
+      [[f.x0, f.y0], [f.x0, f.y1]],
+      [[f.x1, f.y0], [f.x1, f.y1]],
+      [[f.x0, f.y1], [gx0, f.y1]],
+      [[gx1, f.y1], [f.x1, f.y1]],
+    ];
+    for (const [p0, p1] of fenceSegs) {
+      b.tubeSeg([p0[0], p0[1], f.h], [p1[0], p1[1], f.h], 0.45, C.steel, 15, 0.15);
+      b.tubeSeg([p0[0], p0[1], f.h * 0.5], [p1[0], p1[1], f.h * 0.5], 0.3, C.steel, 15, 0.12);
+      const len = Math.hypot(p1[0]-p0[0], p1[1]-p0[1]);
+      const n = Math.max(2, Math.round(len / 30));
+      for (let i = 0; i <= n; i++) {
+        const t = i / n;
+        const px = p0[0] + (p1[0]-p0[0])*t, py = p0[1] + (p1[1]-p0[1])*t;
+        b.box(px - 0.55, py - 0.55, 0, 1.1, 1.1, f.h + 1.2, C.steel, 15, 0.15);
+      }
+    }
+
+    // Four Battery Containers (3 closed + 1 hero cutaway)
+    for (const c of WORLD.containers) {
+      addShadow(sb, c.x - 10, c.y + 3, c.w + 14, c.d + 4);
+      // Concrete foundation pad
+      b.box(c.x - 11, c.y - 2, 0, c.w + 13, c.d + 4, 2.2, C.concrete, 4, 0.05);
+      // Side-mounted Liquid Cooling Chiller (Part 6)
+      b.box(c.x - 9.5, c.y + 2, 2.2, 9.5, c.d - 4, c.h - 1.5, C.chiller, 6, 0.16);
+      b.cylZ(c.x - 4.7, c.y + c.d/2, 2.2 + c.h - 1.5, 2.2 + c.h, 4.0, 4.0, 16, C.teal, 6, 0.18);
+
+      if (!c.cutaway) {
+        b.box(c.x, c.y, 2.2, c.w, c.d, c.h, C.container, 4, 0.14);
+        // Roof deflagration vent panels (Part 7)
+        for (let vx = c.x + 6; vx <= c.x + c.w - 16; vx += 14) {
+          b.box(vx, c.y + 4, 2.2 + c.h, 10, c.d - 8, 1.4, C.fire, 7, 0.14);
+        }
+      } else {
+        // HERO CUTAWAY CONTAINER
+        const zB = 2.2;
+        b.box(c.x, c.y, zB, c.w, c.d, 1.4, C.contCut, 4, 0.12); // floor
+        b.box(c.x, c.y, zB + 1.4, c.w, 1.6, c.h - 1.4, C.contCut, 4, 0.12); // north back wall
+        b.box(c.x, c.y + 1.6, zB + 1.4, 1.6, c.d - 1.6, c.h - 1.4, C.contCut, 4, 0.12); // west bulkhead
+        b.box(c.x, c.y, zB + c.h - 1.4, c.w, 9.5, 1.4, C.container, 4, 0.14); // back roof strip
+        b.box(c.x, c.y + c.d - 1.4, zB + 1.4, c.w, 1.4, 2.0, C.container, 4, 0.12); // front curb
+        b.box(c.x, c.y + c.d - 2, zB + 1.4, 2, 2, c.h - 1.4, C.container, 4, 0.14);
+        b.box(c.x + c.w - 2, c.y + c.d - 2, zB + 1.4, 2, 2, c.h - 1.4, C.container, 4, 0.14);
+
+        // Coolant floor manifold (Part 6)
+        const cPipe = [[c.x, c.y + 5.5, zB + 2.4], [c.x + c.w - 12, c.y + 5.5, zB + 2.4]];
+        b.polyline(cPipe, 1.0, C.teal, 6, 0.2);
+        plantCoolPaths.push(cPipe);
+
+        // 4 Battery Racks (3), Modules (2), and open module with Prismatic Cells (1)
+        const rackXs = [c.x + 4, c.x + 15.5, c.x + 27, c.x + 38.5];
+        rackXs.forEach((rx, rIdx) => {
+          const rz = zB + 3.4;
+          b.box(rx, c.y + 4.5, rz, 9.5, 16.5, 18.2, C.rack, 3, 0.15);
+          for (let m = 0; m < 5; m++) {
+            const mz = rz + 1.0 + m * 3.3;
+            if (rIdx === 2 && m === 2) {
+              b.box(rx + 0.7, c.y + 5.2, mz, 8.1, 16.2, 0.8, C.module, 2, 0.16);
+              for (let ci = 0; ci < 5; ci++) {
+                b.box(rx + 1.1 + ci * 1.5, c.y + 6.2, mz + 0.8, 1.25, 15.2, 2.2, C.cell, 1, 0.25);
+              }
+            } else {
+              b.box(rx + 0.7, c.y + 5.2, mz, 8.1, 16.2, 2.6, C.module, 2, 0.16);
+              b.box(rx + 1.5, c.y + 21.1, mz + 0.6, 6.5, 0.5, 1.4, C.modFace, 2, 0.24);
+            }
+          }
+        });
+
+        // Master BMS Cabinet (Part 5)
+        b.box(c.x + 50.5, c.y + 4.5, zB + 1.8, 9.5, 16.5, 19.6, C.bms, 5, 0.18);
+        b.box(c.x + 52.3, c.y + 20.9, zB + 12.5, 5.9, 0.5, 6.0, C.screen, 5, 0.28);
+
+        // Fire detection, suppression cylinder, ceiling pipe & roof vents (Part 7)
+        b.cylZ(c.x + 56, c.y + 23.2, zB + 1.8, zB + 15.5, 1.8, 1.8, 14, C.fire, 7, 0.22);
+        b.polyline([[c.x + 56, c.y + 23.2, zB + 22.6], [c.x + 56, c.y + 10, zB + 22.6], [c.x + 5, c.y + 10, zB + 22.6]], 0.7, C.fireDark, 7, 0.2);
+        for (const vx of [c.x + 8, c.x + 25, c.x + 42]) {
+          b.box(vx, c.y + 1.6, zB + c.h, 11, 6.2, 1.4, C.fire, 7, 0.14);
+        }
+      }
+    }
+
+    // DC Cables & Combiner (Part 8)
+    const dc = WORLD.dcCombiner;
+    const pcs = WORLD.pcs;
+    addShadow(sb, dc.x - 1, dc.y + 2, dc.w + 4, dc.d + 3);
+    b.box(dc.x - 1.5, dc.y - 1.5, 0, dc.w + 3, dc.d + 3, 1.8, C.concrete, 8, 0.05);
+    b.box(dc.x, dc.y, 1.8, dc.w, dc.d, dc.h, C.combiner, 8, 0.16);
+
+    const dcPaths = [
+      [[-156, -56, 0.7], [-156, -2, 0.7], [-36, -2, 0.7], [-36, 32, 0.7], [dc.x + 2, dc.y + 7, 0.7]],
+      [[-156, 46, 0.7], [-156, 52, 0.7], [-36, 52, 0.7], [-36, 35, 0.7], [dc.x + 2, dc.y + 9, 0.7]],
+      [[-44, 33, 0.7], [dc.x + 2, dc.y + 7, 0.7]],
+      [[dc.x + dc.w, dc.y + 7, 0.7], [pcs.x + 2, dc.y + 7, 0.7]],
+    ];
+    for (const p of dcPaths) {
+      b.polyline(p, 1.0, C.dcCable, 8, 0.18);
+      plantPowerPaths.push(p);
+    }
+
+    // Power Conversion System (Inverter, Part 9)
+    addShadow(sb, pcs.x - 2, pcs.y + 2, pcs.w + 5, pcs.d + 4);
+    b.box(pcs.x - 2, pcs.y - 2, 0, pcs.w + 4, pcs.d + 4, 2.2, C.concrete, 9, 0.05);
+    b.box(pcs.x, pcs.y, 2.2, pcs.w, pcs.d, pcs.h, C.pcs, 9, 0.16);
+    for (let i = 0; i < 3; i++) {
+      b.box(pcs.x + 3 + i * 9.6, pcs.y + pcs.d - 0.1, 16, 6.2, 0.5, 3.0, C.screen, 9, 0.25);
+    }
+    b.box(pcs.x + 4, pcs.y + 5, 2.2 + pcs.h, 10, 14, 3.0, C.rack, 9, 0.14);
+    b.box(pcs.x + 17, pcs.y + 5, 2.2 + pcs.h, 10, 14, 3.0, C.rack, 9, 0.14);
+
+    // LV AC bus PCS -> MV Transformer
+    const mv = WORLD.mvTransformer;
+    const lvPath = [[pcs.x + pcs.w, pcs.y + 12, 1.0], [mv.x, mv.y + 10, 1.0]];
+    b.polyline(lvPath, 1.1, C.acCable, 9, 0.18);
+    plantPowerPaths.push(lvPath);
+
+    // Medium-Voltage Transformer (Part 10)
+    addShadow(sb, mv.x - 2, mv.y + 2, mv.w + 6, mv.d + 4);
+    b.box(mv.x - 2, mv.y - 2, 0, mv.w + 4, mv.d + 4, 2.2, C.concrete, 10, 0.05);
+    b.box(mv.x + 1, mv.y + 3, 2.2, 18, 18, 16, C.txBody, 10, 0.16);
+    for (let fx = mv.x + 2.5; fx <= mv.x + 17.5; fx += 2.6) {
+      b.box(fx, mv.y + 21, 4.2, 1.2, 2.8, 12.2, C.txRad, 10, 0.14);
+    }
+    b.cylX(mv.x + 3, mv.x + 17, mv.y + 7, 21.5, 2.6, 14, C.txBody, 10, 0.2);
+    for (let bi = 0; bi < 3; bi++) {
+      b.cylZ(mv.x + 5 + bi * 5, mv.y + 15, 18.2, 23.2, 1.1, 0.75, 12, C.porcelain, 10, 0.2);
+    }
+    b.box(mv.x + 21, mv.y + 2, 2.2, 12, 20, 17, C.pcs, 10, 0.14);
+
+    // AC Collection Cables (Part 11)
+    const acBase = [[mv.x + mv.w - 1, mv.y + 12, 0.7], [sub.x + 6, mv.y + 12, 0.7], [sub.x + 6, sub.y + 34, 0.7], [sub.x + 18, sub.y + 34, 0.7]];
+    for (const dy of [-2.4, 0, 2.4]) {
+      const pts = acBase.map(([x,y,z]) => [x, y + dy, z]);
+      b.polyline(pts, 0.85, C.acCable, 11, 0.18);
+      if (dy === 0) plantPowerPaths.push(pts);
+    }
+
+    // EMS & Control Building (Part 14) — Cutaway Front Wall
+    const cb = WORLD.controlBuilding;
+    addShadow(sb, cb.x - 2, cb.y + 3, cb.w + 6, cb.d + 4);
+    b.box(cb.x - 2, cb.y - 2, 0, cb.w + 4, cb.d + 4, 2.0, C.concrete, 14, 0.05);
+    b.box(cb.x, cb.y, 2.0, cb.w, 1.8, cb.h, C.building, 14, 0.12);
+    b.box(cb.x, cb.y + 1.8, 2.0, 1.8, cb.d - 1.8, cb.h, C.building, 14, 0.12);
+    b.box(cb.x + cb.w - 1.8, cb.y + 1.8, 2.0, 1.8, cb.d - 1.8, cb.h, C.building, 14, 0.12);
+    b.box(cb.x, cb.y + cb.d - 1.5, 2.0, cb.w, 1.5, 3.2, C.building, 14, 0.12);
+    b.box(cb.x - 1, cb.y - 1, 2.0 + cb.h, cb.w + 2, cb.d * 0.58, 1.8, C.building, 14, 0.12);
+    for (let i = 0; i < 3; i++) {
+      b.box(cb.x + 5 + i * 10, cb.y + 3.5, 2.1, 7.5, 6.5, 14.5, C.rack, 14, 0.15);
+    }
+    b.box(cb.x + 36, cb.y + 8, 2.1, 13, 7, 5.5, C.concrete, 14, 0.1);
+    b.box(cb.x + 37.5, cb.y + 9.5, 7.6, 4.5, 1.4, 4.2, C.bms, 14, 0.25);
+    b.box(cb.x + 43.2, cb.y + 9.5, 7.6, 4.5, 1.4, 4.2, C.bms, 14, 0.25);
+    b.box(cb.x + 6, cb.y + 3, 3.8 + cb.h, 11, 8, 4.2, C.chiller, 14, 0.14);
+    b.cylZ(cb.x + cb.w - 7, cb.y + 5, 3.8 + cb.h, 3.8 + cb.h + 12, 0.45, 0.35, 8, C.steel, 14, 0.16);
+
+    // Plant Substation & Main Step-up Transformer (Part 12)
+    const tx = sub.x + 12, ty = sub.y + 20;
+    addShadow(sb, tx - 3, ty + 2, 34, 28);
+    b.box(tx - 2, ty - 2, 0.2, 32, 26, 2.2, C.concrete, 12, 0.05);
+    b.box(tx + 2, ty + 2, 2.4, 24, 18, 20, C.txBody, 12, 0.16);
+    for (let fx = tx + 4; fx <= tx + 22; fx += 3.0) {
+      b.box(fx, ty + 20, 4.5, 1.5, 3.6, 15, C.txRad, 12, 0.14);
+    }
+    b.cylX(tx + 5, tx + 23, ty + 6, 26.5, 3.2, 16, C.txBody, 12, 0.2);
+    const bushTops = [];
+    for (let i = 0; i < 3; i++) {
+      const bx = tx + 6 + i * 7.5, by = ty + 14;
+      b.cylZ(bx, by, 22.4, 31.5, 1.4, 0.9, 12, C.porcelain, 12, 0.22);
+      bushTops.push([bx, by, 31.5]);
+    }
+    const cbPts = [];
+    for (let i = 0; i < 3; i++) {
+      const cx = sub.x + 18 + i * 11, cy = sub.y + 8;
+      b.box(cx - 2.2, cy - 2.2, 0.2, 4.4, 4.4, 8.5, C.concrete, 12, 0.08);
+      b.cylZ(cx, cy, 8.7, 18.5, 1.1, 0.95, 12, C.porcelain, 12, 0.2);
+      cbPts.push([cx, cy, 18.5]);
+    }
+    // H-Frame Steel Gantry
+    const gx = sub.x + 56, gy0 = sub.y + 4, gy1 = sub.y + 42, gh = 40;
+    b.box(gx - 1.5, gy0 - 1.5, 0.2, 3, 3, gh, C.steel, 12, 0.15);
+    b.box(gx - 1.5, gy1 - 1.5, 0.2, 3, 3, gh, C.steel, 12, 0.15);
+    b.box(gx - 1.8, gy0 - 2, gh - 3, 3.6, gy1 - gy0 + 4, 3.0, C.steel, 12, 0.15);
+
+    const gantryAttach = [
+      [gx, gy0 + 6, gh - 1.5],
+      [gx, (gy0 + gy1) / 2, gh - 1.5],
+      [gx, gy1 - 6, gh - 1.5],
+    ];
+    for (let i = 0; i < 3; i++) {
+      const bus = [bushTops[i], cbPts[i], gantryAttach[i]];
+      b.polyline(bus, 0.55, C.steel, 12, 0.2);
+      plantPowerPaths.push(bus);
+    }
+
+    // Transmission Tower & Overhead Grid Line (Part 13)
+    const tw = WORLD.gridTower;
+    const bw = tw.baseW;
+    const legs = [
+      [[tw.x - bw/2, tw.y - bw/2, 0], [tw.x - 2.4, tw.y - 2.4, tw.height - 8]],
+      [[tw.x + bw/2, tw.y - bw/2, 0], [tw.x + 2.4, tw.y - 2.4, tw.height - 8]],
+      [[tw.x + bw/2, tw.y + bw/2, 0], [tw.x + 2.4, tw.y + 2.4, tw.height - 8]],
+      [[tw.x - bw/2, tw.y + bw/2, 0], [tw.x - 2.4, tw.y + 2.4, tw.height - 8]],
+    ];
+    for (const l of legs) {
+      b.tubeSeg(l[0], l[1], 0.65, C.steel, 13, 0.16);
+      b.tubeSeg(l[1], [tw.x, tw.y, tw.height], 0.55, C.steel, 13, 0.16);
+    }
+    const tiers = [0.2, 0.45, 0.7, 0.95];
+    const lerp3 = (a, c, f) => [a[0]+(c[0]-a[0])*f, a[1]+(c[1]-a[1])*f, a[2]+(c[2]-a[2])*f];
+    for (let ti = 0; ti < tiers.length - 1; ti++) {
+      for (let li = 0; li < 4; li++) {
+        const nli = (li + 1) % 4;
+        const a0 = lerp3(legs[li][0], legs[li][1], tiers[ti]);
+        const b0 = lerp3(legs[nli][0], legs[nli][1], tiers[ti]);
+        const a1 = lerp3(legs[li][0], legs[li][1], tiers[ti+1]);
+        b.tubeSeg(a0, b0, 0.38, C.steel, 13, 0.14);
+        b.tubeSeg(a0, a1, 0.3, C.steel, 13, 0.14);
+      }
+    }
+    b.tubeSeg([tw.x, tw.y - 16, tw.height - 22], [tw.x, tw.y + 16, tw.height - 22], 0.9, C.steel, 13, 0.16);
+    b.tubeSeg([tw.x, tw.y - 12, tw.height - 10], [tw.x, tw.y + 12, tw.height - 10], 0.85, C.steel, 13, 0.16);
+
+    const towerPts = [
+      [tw.x, tw.y - 14, tw.height - 25],
+      [tw.x, tw.y + 14, tw.height - 25],
+      [tw.x, tw.y - 10, tw.height - 13],
+    ];
+    for (let i = 0; i < 3; i++) {
+      const a = gantryAttach[i], cPt = towerPts[i];
+      const mid = [(a[0]+cPt[0])/2, (a[1]+cPt[1])/2, (a[2]+cPt[2])/2 - 4.5];
+      const span = [a, mid, cPt, [cPt[0] + 24, cPt[1] - 18, cPt[2] - 2]];
+      b.polyline(span, 0.48, C.steel, 13, 0.2);
+      plantPowerPaths.push(span);
+    }
+
+    return { solid: b.upload(), shadow: sb.upload() };
+  }
+
+  // =========================================================================
+  // BUILD SCENE 2: EXPLODED VIEW — CONTAINER (4) -> RACK (3) -> MODULE (2) -> CELL (1)
+  // =========================================================================
+  const explodeCoolPaths = [];
+  function buildExplodeScene() {
+    const b = createBuilder();
+    const sb = createBuilder();
+
+    // Clean studio floor
+    b.quad([-156, -36, -1], [134, -36, -1], [134, 34, -1], [-156, 34, -1], [0.96, 0.97, 0.98], 0, 0.03);
+
+    // Stage 1: Cutaway Battery Container (4) + Chiller (6) + Lifted Venting Roof (7)
+    const cx = -132, cy = -18, cw = 68, cd = 32, ch = 30;
+    addShadow(sb, cx - 12, cy + 4, cw + 16, cd + 4, -0.8);
+    b.box(cx, cy, 0, cw, cd, 2.2, C.contCut, 4, 0.12);
+    b.box(cx, cy, 2.2, cw, 2.2, ch, C.contCut, 4, 0.12);
+    b.box(cx, cy + 2.2, 2.2, 2.2, cd - 2.2, ch, C.contCut, 4, 0.12);
+    b.box(cx, cy + cd - 1.8, 2.2, cw, 1.8, 3.0, C.container, 4, 0.14);
+    for (const rx of [cx + 6, cx + 20, cx + 34]) {
+      b.box(rx, cy + 5, 3.2, 12, 20, 23, C.rack, 4, 0.14);
+    }
+    // Cooling chiller & floor manifold (6)
+    b.box(cx - 13, cy + 3, 0, 12, cd - 6, ch - 2, C.chiller, 6, 0.16);
+    const cPipe = [[cx - 1, cy + 12, 3.2], [cx + cw - 4, cy + 12, 3.2]];
+    b.polyline(cPipe, 1.1, C.teal, 6, 0.2);
+    explodeCoolPaths.push(cPipe);
+
+    // Lifted fire venting roof & suppression manifold (7)
+    const rz = ch + 18;
+    b.box(cx, cy, rz, cw, cd, 2.0, C.container, 7, 0.14);
+    for (const vx of [cx + 8, cx + 27, cx + 46]) {
+      b.box(vx, cy + 6, rz + 2.0, 14, cd - 12, 2.2, C.fire, 7, 0.16);
+    }
+    b.polyline([[cx + 6, cy + 16, rz - 3.5], [cx + cw - 6, cy + 16, rz - 3.5]], 0.9, C.fireDark, 7, 0.18);
+
+    // Stage 2: Extracted Rack (3) + Top BMS High-Voltage Box (5)
+    const rkX = -32, rkY = -14, rkW = 24, rkD = 26, rkH = 44;
+    addShadow(sb, rkX - 2, rkY + 3, rkW + 6, rkD + 4, -0.8);
+    b.box(rkX, rkY, 0, rkW, rkD, rkH, C.rack, 3, 0.15);
+    for (let m = 0; m < 6; m++) {
+      if (m === 3) continue;
+      const mz = 2.5 + m * 6.2;
+      b.box(rkX + 1.8, rkY + 1.8, mz, rkW - 3.6, rkD - 1.0, 4.8, C.module, 3, 0.16);
+      b.box(rkX + 3.5, rkY + rkD + 0.6, mz + 1.1, rkW - 7, 0.5, 2.6, C.modFace, 3, 0.24);
+    }
+    b.box(rkX + 1, rkY + 1, rkH + 4, rkW - 2, rkD - 2, 7.5, C.bms, 5, 0.18);
+    b.box(rkX + 4, rkY + rkD - 0.8, rkH + 5.6, rkW - 8, 0.6, 4.2, C.screen, 5, 0.28);
+
+    // Stage 3: Extracted Module (2) + Lowered Liquid Cold Plate (6)
+    const modX = 28, modY = -14, modW = 38, modD = 26, modZ = 16;
+    addShadow(sb, modX - 2, modY + 4, modW + 6, modD + 4, -0.8);
+    b.box(modX, modY, modZ - 11, modW, modD, 2.6, C.chiller, 6, 0.18);
+    const cpLoop = [
+      [modX + 4, modY + 5, modZ - 8.1], [modX + modW - 4, modY + 5, modZ - 8.1],
+      [modX + modW - 4, modY + 13, modZ - 8.1], [modX + 4, modY + 13, modZ - 8.1],
+      [modX + 4, modY + 21, modZ - 8.1], [modX + modW - 4, modY + 21, modZ - 8.1],
+    ];
+    b.polyline(cpLoop, 0.7, C.teal, 6, 0.2);
+    explodeCoolPaths.push(cpLoop);
+
+    b.box(modX, modY, modZ, modW, modD, 11.5, C.module, 2, 0.16);
+    for (let ci = 0; ci < 8; ci++) {
+      b.box(modX + 2.4 + ci * 4.2, modY + 2.2, modZ + 2.2, 3.4, modD - 4.4, 9.6, C.cell, 2, 0.22);
+    }
+    b.box(modX + 2, modY + 2, modZ + 17, modW - 4, modD - 4, 1.8, C.bms, 2, 0.18);
+
+    // Stage 4: Prismatic LFP Cell (1) with cutaway electrode stack & terminals
+    const cellX = 104, cellY = -14, cellW = 16, cellD = 28, cellH = 34, cellZ = 8;
+    addShadow(sb, cellX - 2, cellY + 4, cellW + 6, cellD + 4, -0.8);
+    b.box(cellX, cellY, cellZ, cellW, cellD, cellH, C.cellAl, 1, 0.24);
+    for (let li = 0; li < 5; li++) {
+      b.box(cellX + 2.0 + li * 2.4, cellY + cellD - 4.5, cellZ + 3, 1.6, 4.9, cellH - 6.5, li % 2 === 0 ? C.modFace : C.copper, 1, 0.2);
+    }
+    b.cylZ(cellX + cellW/2, cellY + 6.5, cellZ + cellH, cellZ + cellH + 4.2, 2.4, 2.4, 16, C.cellAl, 1, 0.26);
+    b.cylZ(cellX + cellW/2, cellY + cellD - 6.5, cellZ + cellH, cellZ + cellH + 4.2, 2.4, 2.4, 16, C.copper, 1, 0.26);
+
+    return { solid: b.upload(), shadow: sb.upload() };
+  }
+
+  // =========================================================================
+  // BUILD SCENE 3: CONTAINER SECTION VIEW (3D) — COOLING (6) & VENTING (7)
+  // =========================================================================
+  const sectionCoolPaths = [];
+  const sectionPowerPaths = [];
+  function buildSectionScene() {
+    const b = createBuilder();
+    const sb = createBuilder();
+
+    b.quad([-100, -30, -1], [108, -30, -1], [108, 34, -1], [-100, 34, -1], [0.95, 0.96, 0.97], 0, 0.03);
+    addShadow(sb, -88, -14, 174, 38, -0.8);
+
+    // Concrete piers & cutaway container shell (Part 4)
+    for (const px of [-78, -32, 24, 68]) {
+      b.box(px, -16, -1, 16, 32, 3.6, C.concrete, 4, 0.06);
+    }
+    const x0 = -64, w = 148, y0 = -16, d = 32, z0 = 2.6, h = 44;
+    b.box(x0, y0, z0, w, d, 2.2, C.contCut, 4, 0.12); // floor
+    b.box(x0, y0, z0 + 2.2, w, 2.2, h, C.contCut, 4, 0.12); // back wall
+    b.box(x0, y0 + 2.2, z0 + 2.2, 2.2, d - 2.2, h, C.contCut, 4, 0.12); // left bulkhead
+    b.box(x0 + w - 2.2, y0 + 2.2, z0 + 2.2, 2.2, d - 2.2, h, C.contCut, 4, 0.12); // right bulkhead
+    b.box(x0, y0, z0 + h, w, d * 0.52, 2.2, C.container, 4, 0.14); // back half roof
+
+    // Side BTMS Liquid Cooling Chiller + Sub-floor Supply/Return Manifolds + Cold Plates (Part 6)
+    b.box(x0 - 24, y0 + 2, z0, 24, d - 4, h - 1, C.chiller, 6, 0.16);
+    b.cylZ(x0 - 12, 0, z0 + h - 1, z0 + h + 2.4, 8.0, 8.0, 18, C.teal, 6, 0.2);
+
+    const supply = [[x0 - 4, -8, z0 + 3.4], [x0 + 106, -8, z0 + 3.4]];
+    const retLine = [[x0 + 106, 6, z0 + 3.4], [x0 - 4, 6, z0 + 3.4]];
+    b.polyline(supply, 1.3, C.teal, 6, 0.22);
+    b.polyline(retLine, 1.1, C.steel, 6, 0.18);
+    sectionCoolPaths.push(supply, retLine);
+
+    // 4 Racks (3), Modules (2), Cold Plates (6), and Cutaway Prismatic LFP Cells (1)
+    const rXs = [x0 + 8, x0 + 33, x0 + 58, x0 + 83];
+    rXs.forEach((rx, rIdx) => {
+      b.box(rx, y0 + 4.5, z0 + 5.2, 20, 22, 32, C.rack, 3, 0.15);
+      // Vertical supply riser
+      b.tubeSeg([rx - 1.5, -8, z0 + 3.4], [rx - 1.5, -8, z0 + 35], 0.65, C.teal, 6, 0.2);
+      for (let m = 0; m < 5; m++) {
+        const mz = z0 + 6.4 + m * 5.8;
+        // Cold plate directly beneath module (Part 6)
+        b.box(rx + 0.8, y0 + 5.2, mz - 0.9, 18.4, 22.2, 0.9, C.teal, 6, 0.2);
+        if (rIdx === 2 && m === 2) {
+          b.box(rx + 1.2, y0 + 5.6, mz, 17.6, 21.6, 1.2, C.module, 2, 0.16);
+          for (let ci = 0; ci < 6; ci++) {
+            b.box(rx + 2.0 + ci * 2.7, y0 + 7, mz + 1.2, 2.2, 20.6, 3.6, C.cell, 1, 0.25);
+          }
+        } else {
+          b.box(rx + 1.2, y0 + 5.6, mz, 17.6, 21.6, 4.4, C.module, 2, 0.16);
+          b.box(rx + 2.6, y0 + 27.1, mz + 1.1, 14.8, 0.6, 2.2, C.modFace, 2, 0.24);
+        }
+      }
+    });
+
+    // Master BMS Cabinet (Part 5)
+    b.box(x0 + 111, y0 + 5, z0 + 16, 17, 20, 21, C.bms, 5, 0.18);
+    b.box(x0 + 114, y0 + 24.8, z0 + 26, 11, 0.6, 8, C.screen, 5, 0.28);
+
+    // DC Bus & Combiner Output (Part 8)
+    b.box(x0 + 111, y0 + 5, z0 + 3.2, 17, 20, 11, C.combiner, 8, 0.16);
+    const dcOut = [[x0 + 128, 2, z0 + 6], [x0 + 164, 2, z0 + 6]];
+    b.polyline(dcOut, 1.3, C.dcCable, 8, 0.2);
+    sectionPowerPaths.push(dcOut);
+
+    // Fire Detection, Roof Deflagration Vents & Overhead Suppression Manifold (Part 7)
+    for (const vx of [x0 + 14, x0 + 54, x0 + 94]) {
+      b.box(vx, y0 + 2.5, z0 + h + 2.2, 26, 12, 2.4, C.fire, 7, 0.16);
+    }
+    b.cylZ(x0 + 136, y0 + 14, z0 + 3.2, z0 + 28, 3.6, 3.6, 16, C.fire, 7, 0.22);
+    b.polyline([[x0 + 136, y0 + 14, z0 + 28], [x0 + 136, y0 + 14, z0 + 40], [x0 + 12, y0 + 14, z0 + 40]], 1.0, C.fireDark, 7, 0.2);
+    for (const nx of [x0 + 18, x0 + 43, x0 + 68, x0 + 93]) {
+      b.cylZ(nx, y0 + 14, z0 + 37.5, z0 + 40, 1.0, 0.6, 10, C.fireDark, 7, 0.2);
+    }
+
+    return { solid: b.upload(), shadow: sb.upload() };
+  }
+
+  // Unit cube mesh for animated power & coolant pulses strictly inside cables/pipes
+  const pulseCube = (() => {
+    const b = createBuilder();
+    b.box(-1.3, -1.3, -1.3, 2.6, 2.6, 2.6, [1.0, 0.80, 0.18], 0, 0.3);
+    return b.upload();
+  })();
+  const pulseCubeCharge = (() => {
+    const b = createBuilder();
+    b.box(-1.3, -1.3, -1.3, 2.6, 2.6, 2.6, [0.16, 0.72, 0.98], 0, 0.3);
+    return b.upload();
+  })();
+  const pulseCubeCool = (() => {
+    const b = createBuilder();
+    b.box(-1.1, -1.1, -1.1, 2.2, 2.2, 2.2, [0.45, 0.96, 0.90], 0, 0.25);
+    return b.upload();
+  })();
+
+  const scenes = {
+    plant: buildPlantScene(),
+    explode: buildExplodeScene(),
+    section: buildSectionScene(),
+  };
+
+  // Sample a point at normalized parameter t in [0, 1] along a 3D polyline
+  function samplePath(pts, t) {
+    let total = 0;
+    const lens = [];
+    for (let i = 0; i < pts.length - 1; i++) {
+      const l = Math.hypot(pts[i+1][0]-pts[i][0], pts[i+1][1]-pts[i][1], pts[i+1][2]-pts[i][2]);
+      lens.push(l); total += l;
+    }
+    let dist = t * total;
+    for (let i = 0; i < lens.length; i++) {
+      if (dist <= lens[i] || i === lens.length - 1) {
+        const f = lens[i] > 0 ? dist / lens[i] : 0;
+        const a = pts[i], b = pts[i+1];
+        return [a[0]+(b[0]-a[0])*f, a[1]+(b[1]-a[1])*f, a[2]+(b[2]-a[2])*f];
+      }
+      dist -= lens[i];
+    }
+    return pts[0];
+  }
+
+  // Pin 3D anchors per view mode
+  const cHero = WORLD.containers[3];
+  const PIN_ANCHORS = {
+    plant: [
+      { num: 1,  pt: [cHero.x + 31, cHero.y + 15, 13] },
+      { num: 2,  pt: [cHero.x + 19, cHero.y + 18, 14] },
+      { num: 3,  pt: [cHero.x + 8,  cHero.y + 16, 16] },
+      { num: 4,  pt: [-156, -68, 28] },
+      { num: 5,  pt: [cHero.x + 55, cHero.y + 16, 18] },
+      { num: 6,  pt: [cHero.x - 5,  cHero.y + 12, 24] },
+      { num: 7,  pt: [cHero.x + 28, cHero.y + 5, 29] },
+      { num: 8,  pt: [WORLD.dcCombiner.x + 6, WORLD.dcCombiner.y + 7, 16] },
+      { num: 9,  pt: [WORLD.pcs.x + 16, WORLD.pcs.y + 12, 26] },
+      { num: 10, pt: [WORLD.mvTransformer.x + 16, WORLD.mvTransformer.y + 12, 24] },
+      { num: 11, pt: [96, 26, 2] },
+      { num: 12, pt: [WORLD.substation.x + 28, WORLD.substation.y + 26, 32] },
+      { num: 13, pt: [WORLD.gridTower.x, WORLD.gridTower.y, 64] },
+      { num: 14, pt: [WORLD.controlBuilding.x + 27, WORLD.controlBuilding.y + 14, 24] },
+      { num: 15, pt: [32, 92, 6] },
+    ],
+    explode: [
+      { num: 4, pt: [-74, 14, 3] },
+      { num: 6, pt: [-139, 0, 16] },
+      { num: 7, pt: [-98, 0, 52] },
+      { num: 3, pt: [-20, 12, 22] },
+      { num: 5, pt: [-20, 0, 55] },
+      { num: 2, pt: [47, 0, 34] },
+      { num: 1, pt: [112, 0, 46] },
+    ],
+    section: [
+      { num: 6, pt: [-76, 0, 46] },
+      { num: 4, pt: [-58, -14, 48] },
+      { num: 7, pt: [4, -6, 51] },
+      { num: 3, pt: [-46, 11, 38.4] },
+      { num: 2, pt: [-21, 12, 22.5] },
+      { num: 1, pt: [4, 12, 22.5] },
+      { num: 5, pt: [55, 4, 38] },
+      { num: 8, pt: [68, 4, 12] },
+    ],
+  };
+
+  // Camera presets (tuned so the full plant fits comfortably on both desktop and 390px phone)
+  const CAM_PRESETS = {
+    plant:   { yaw: 0.7, pitch: 0.5, dist: 590, target: [8, 10, -2] },
+    explode: { yaw: 0.58, pitch: 0.38, dist: 345, target: [-4, 0, 20] },
+    section: { yaw: 0.2, pitch: 0.24, dist: 245, target: [0, 0, 24] },
+  };
+
+  let currentView = "plant";
+  let flowMode = "discharge"; // "discharge" | "charge"
+  let running = !(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  let selectedPartId = null;
+  let cam = { ...CAM_PRESETS.plant, target: [...CAM_PRESETS.plant.target] };
+  let phase = 0;
+
+  function updateHud() {
+    const vLabel = currentView === "plant" ? "PLANT VIEW" : currentView === "explode" ? "EXPLODED HIERARCHY" : "CONTAINER SECTION";
+    const fLabel = flowMode === "discharge" ? "DISCHARGING → GRID" : "CHARGING ← GRID";
+    hudMode.textContent = vLabel + " · " + fLabel;
+    statusEl.textContent = "WEBGL 3D · " + fLabel + (running ? "" : " (PAUSED)");
+    btnDischarge.classList.toggle("active", flowMode === "discharge");
+    btnCharge.classList.toggle("active", flowMode === "charge");
+  }
+
+  function setView(mode) {
+    currentView = mode;
+    const pr = CAM_PRESETS[mode];
+    cam = { yaw: pr.yaw, pitch: pr.pitch, dist: pr.dist, target: [...pr.target] };
+    btnPlant.classList.toggle("active", mode === "plant");
+    btnExplode.classList.toggle("active", mode === "explode");
+    btnSection.classList.toggle("active", mode === "section");
+    buildPinNodes();
+    updateHud();
+  }
+
+  function selectPart(partId) {
+    selectedPartId = selectedPartId === partId ? null : partId;
+    for (const btn of partBtns) btn.classList.toggle("selected", btn.dataset.part === selectedPartId);
+    for (const el of pinsSvg.querySelectorAll(".pin-item")) {
+      el.classList.toggle("selected", el.dataset.part === selectedPartId);
+    }
+    if (selectedPartId && PART_BY_ID[selectedPartId]) {
+      const p = PART_BY_ID[selectedPartId];
+      infoText.innerHTML = '<span class="bess-info-num">' + p.num + '</span><span class="bess-info-name">' + p.name + '</span><span class="bess-info-fn">' + p.fn + '</span>';
+    } else {
+      infoText.innerHTML = '<span class="bess-info-fn">Click any numbered pin (1–15) or part button below to inspect its function.</span>';
+    }
+  }
+
+  let pinEls = [];
+  function buildPinNodes() {
+    const anchors = PIN_ANCHORS[currentView];
+    const byNum = Object.fromEntries(PARTS.map(p => [p.num, p]));
+    pinsSvg.innerHTML = anchors.map(a => {
+      const p = byNum[a.num];
+      return '<g class="pin-item' + (selectedPartId === p.id ? ' selected' : '') + '" data-part="' + p.id + '" data-num="' + p.num + '" tabindex="0" role="button" aria-label="' + p.num + '. ' + p.name + '">' +
+        '<line class="pin-line" stroke="#334155" stroke-width="1" opacity="0.7"/>' +
+        '<circle class="pin-dot" r="2.3" fill="#0369a1" stroke="#ffffff" stroke-width="0.9"/>' +
+        '<circle class="pin-bg" r="10.5" fill="#ffffff" stroke="#1e293b" stroke-width="1.35"/>' +
+        '<text text-anchor="middle" dy="3.6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" fill="#0f172a">' + p.num + '</text>' +
+      '</g>';
+    }).join("");
+    pinEls = [...pinsSvg.querySelectorAll(".pin-item")].map((el, idx) => ({
+      el,
+      anchor: anchors[idx],
+      line: el.querySelector(".pin-line"),
+      dot: el.querySelector(".pin-dot"),
+      bg: el.querySelector(".pin-bg"),
+      txt: el.querySelector("text"),
+    }));
+    for (const item of pinEls) {
+      item.el.addEventListener("click", (e) => { e.stopPropagation(); selectPart(item.el.dataset.part); });
+    }
+  }
+
+  // Orbit & zoom controls
+  const touches = new Map(); // two fingers: pinch to zoom
+  const spread = () => { const [a, b] = [...touches.values()]; return Math.hypot(a[0] - b[0], a[1] - b[1]) || 1; };
+  let dragging = false, lastX = 0, lastY = 0;
+  canvas.addEventListener("pointerdown", (e) => {
+    touches.set(e.pointerId, [e.clientX, e.clientY]);
+    dragging = true; lastX = e.clientX; lastY = e.clientY;
+    canvas.setPointerCapture(e.pointerId);
+  });
+  canvas.addEventListener("pointermove", (e) => {
+    if (!dragging) return;
+    if (touches.size === 2) {
+      const before = spread(); touches.set(e.pointerId, [e.clientX, e.clientY]);
+      cam.dist = Math.max(120, Math.min(720, cam.dist * before / spread()));
+      lastX = e.clientX; lastY = e.clientY; return;
+    }
+    touches.set(e.pointerId, [e.clientX, e.clientY]);
+    cam.yaw -= (e.clientX - lastX) * 0.0065;
+    cam.pitch = Math.max(0.12, Math.min(1.38, cam.pitch + (e.clientY - lastY) * 0.0055));
+    lastX = e.clientX; lastY = e.clientY;
+  });
+  for (const end of ["pointerup", "pointercancel"]) canvas.addEventListener(end, (e) => { touches.delete(e.pointerId); dragging = false; });
+  canvas.addEventListener("wheel", (e) => {
+    e.preventDefault();
+    cam.dist = Math.max(120, Math.min(720, cam.dist * (1 + Math.sign(e.deltaY) * 0.08)));
+  }, { passive: false });
+
+  document.getElementById("btn-zin").addEventListener("click", () => { cam.dist = Math.max(120, cam.dist * 0.86); });
+  document.getElementById("btn-zout").addEventListener("click", () => { cam.dist = Math.min(720, cam.dist * 1.16); });
+  btnReset.addEventListener("click", () => setView(currentView));
+  btnPlant.addEventListener("click", () => setView("plant"));
+  btnExplode.addEventListener("click", () => setView("explode"));
+  btnSection.addEventListener("click", () => setView("section"));
+  btnDischarge.addEventListener("click", () => { flowMode = "discharge"; updateHud(); });
+  btnCharge.addEventListener("click", () => { flowMode = "charge"; updateHud(); });
+  btnRun.addEventListener("click", () => {
+    running = !running;
+    btnRun.classList.toggle("paused", !running);
+    runLabel.textContent = running ? "Running" : "Paused";
+    updateHud();
+  });
+  for (const btn of partBtns) btn.addEventListener("click", () => selectPart(btn.dataset.part));
+
+  // Resize crisp at high DPI (sharp at 2250x1275)
+  function resize() {
+    const rect = viewport.getBoundingClientRect();
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const w = Math.max(1, Math.round(rect.width * dpr));
+    const h = Math.max(1, Math.round(rect.height * dpr));
+    if (canvas.width !== w || canvas.height !== h) {
+      canvas.width = w; canvas.height = h;
+    }
+    pinsSvg.setAttribute("viewBox", "0 0 " + rect.width + " " + rect.height);
+    return { cssW: rect.width, cssH: rect.height };
+  }
+
+  let lastTs = performance.now();
+  function render(ts) {
+    const dt = Math.min(0.05, Math.max(0, (ts - lastTs) / 1000));
+    lastTs = ts;
+    if (running) phase = (phase + dt * 0.36) % 1;
+
+    const { cssW, cssH } = resize();
+    gl.viewport(0, 0, canvas.width, canvas.height);
+    gl.clearColor(0, 0, 0, 0);
+    gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+    gl.enable(gl.DEPTH_TEST);
+    gl.enable(gl.BLEND);
+    gl.blendFuncSeparate(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA, gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
+
+    // Responsive distance factor so the full plant fits cleanly on narrow phones (390px)
+    const aspect = cssW / Math.max(1, cssH);
+    const mobileScale = aspect < 1.55 ? (1.55 / aspect) * 1.06 : 1.0;
+    const dist = cam.dist * mobileScale;
+    const eye = [
+      cam.target[0] + dist * Math.cos(cam.pitch) * Math.sin(cam.yaw),
+      cam.target[1] + dist * Math.cos(cam.pitch) * Math.cos(cam.yaw),
+      cam.target[2] + dist * Math.sin(cam.pitch),
+    ];
+    const proj = mat4.persp(34 * Math.PI / 180, aspect, 2, 2200);
+    const view = mat4.lookAt(eye, cam.target, [0, 0, 1]);
+    const vp = mat4.mul(proj, view);
+    const ident = mat4.ident();
+
+    gl.useProgram(prog);
+    gl.uniform3fv(loc.uSunDir, [0.55, 0.35, 0.76]);
+    gl.uniform3fv(loc.uCamPos, eye);
+    gl.uniform1f(loc.uSelectedPart, selectedPartId ? (PART_NUM_BY_ID[selectedPartId] || 0) : 0);
+
+    const sc = scenes[currentView];
+    // Draw soft ground shadows first (translucent)
+    gl.depthMask(false);
+    drawMesh(sc.shadow, ident, vp, 0.16);
+    gl.depthMask(true);
+
+    // Draw main solid architectural geometry
+    drawMesh(sc.solid, ident, vp, 1.0);
+
+    // Draw animated bidirectional power flow pulses strictly inside cables/lines
+    const pwrMesh = flowMode === "discharge" ? pulseCube : pulseCubeCharge;
+    const activePwrPaths = currentView === "plant" ? plantPowerPaths : currentView === "section" ? sectionPowerPaths : [];
+    for (const pts of activePwrPaths) {
+      for (let k = 0; k < 3; k++) {
+        let t = (phase + k / 3) % 1;
+        if (flowMode === "charge") t = 1 - t;
+        const pos = samplePath(pts, t);
+        const m = mat4.translate(pos[0], pos[1], pos[2]);
+        drawMesh(pwrMesh, m, mat4.mul(vp, m), 0.96);
+      }
+    }
+
+    // Draw animated coolant flow pulses strictly inside liquid cooling pipes
+    const activeCoolPaths = currentView === "plant" ? plantCoolPaths : currentView === "explode" ? explodeCoolPaths : sectionCoolPaths;
+    for (const pts of activeCoolPaths) {
+      for (let k = 0; k < 3; k++) {
+        const t = (phase + k / 3) % 1;
+        const pos = samplePath(pts, t);
+        const m = mat4.translate(pos[0], pos[1], pos[2]);
+        drawMesh(pulseCubeCool, m, mat4.mul(vp, m), 0.95);
+      }
+    }
+
+    // Project 3D pins to 2D SVG overlay & resolve any collisions via repulsion so no pins overlap
+    const isPhone = cssW < 500;
+    const pinR = isPhone ? 8.2 : 10.5;
+    const pinFont = isPhone ? "8.5" : "10.5";
+    const margin = isPhone ? 12 : 22;
+    const minDist = isPhone ? 19 : 26;
+    const projected = pinEls.map(item => {
+      const p = projectPoint(item.anchor.pt, vp, cssW, cssH);
+      if (!p) return { item, ok: false };
+      return { item, ok: true, ax: p[0], ay: p[1], px: p[0], py: p[1] - (isPhone ? 12 : 20) };
+    });
+
+    for (let iter = 0; iter < 70; iter++) {
+      for (let i = 0; i < projected.length; i++) {
+        const a = projected[i];
+        if (!a.ok) continue;
+        for (let j = i + 1; j < projected.length; j++) {
+          const b = projected[j];
+          if (!b.ok) continue;
+          let dx = b.px - a.px, dy = b.py - a.py;
+          let d = Math.hypot(dx, dy);
+          if (d < 0.01) { dx = 1; dy = 0; d = 1; }
+          if (d < minDist) {
+            const push = (minDist - d) * 0.55;
+            const ux = dx / d, uy = dy / d;
+            a.px -= ux * push; a.py -= uy * push;
+            b.px += ux * push; b.py += uy * push;
+          }
+        }
+
+        for (const o of projected) { // keep badges off the marker dots of the other pins
+          if (o === a || !o.ok) continue;
+          const ox = a.px - o.ax, oy = a.py - o.ay, od = Math.hypot(ox, oy) || 0.1, lim = pinR + 4;
+          if (od < lim) { a.px += (ox / od) * (lim - od) * 0.6; a.py += (oy / od) * (lim - od) * 0.6; }
+        }
+        a.px = Math.max(margin, Math.min(cssW - margin, a.px));
+        a.py = Math.max(margin + 18, Math.min(cssH - margin, a.py));
+      }
+    }
+
+    for (const p of projected) {
+      if (!p.ok) { p.item.el.style.display = "none"; continue; }
+      p.item.el.style.display = "";
+      p.item.dot.setAttribute("cx", p.ax.toFixed(1));
+      p.item.dot.setAttribute("cy", p.ay.toFixed(1));
+      p.item.line.setAttribute("x1", p.ax.toFixed(1));
+      p.item.line.setAttribute("y1", p.ay.toFixed(1));
+      p.item.line.setAttribute("x2", p.px.toFixed(1));
+      p.item.line.setAttribute("y2", p.py.toFixed(1));
+      p.item.bg.setAttribute("r", pinR);
+      p.item.bg.setAttribute("cx", p.px.toFixed(1));
+      p.item.bg.setAttribute("cy", p.py.toFixed(1));
+      p.item.txt.setAttribute("font-size", pinFont);
+      p.item.txt.setAttribute("dy", isPhone ? "3.0" : "3.6");
+      p.item.txt.setAttribute("x", p.px.toFixed(1));
+      p.item.txt.setAttribute("y", p.py.toFixed(1));
+    }
+
+    requestAnimationFrame(render);
+  }
+
+  buildPinNodes();
+  updateHud();
+  requestAnimationFrame(render);
+})();
+</script>
+</div></body>
+</html>

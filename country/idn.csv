@@ -1,0 +1,403 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+22914,Cirata Reservoir solar farm,Solar PV,192.0,MWdc,operating,2023.0,PT PLN Nusantara Power; Masdar Clean Energy,Pembangkitan Jawa Bali Masdar Solar Energi,-6.704007,107.334109,"gem_gspt, osm"
+22915,PLTS Citeureup,Solar PV,32.5,"MW, basis not stated",,,,,-6.501014,106.942797,osm
+22917,PLTS Pertiwi Lestari,Solar PV,36.0,"MW, basis not stated",,,,,-6.385135,107.271616,osm
+22919,PLTS Jakabaring,Solar PV,1.6,"MW, basis not stated",,,,,-3.010534,104.791065,osm
+22920,PLTS Belinyu,Solar PV,1.0,"MW, basis not stated",,,,,-1.600127,105.793542,osm
+22940,PLTS Sengkol,Solar PV,5.0,"MW, basis not stated",,,,,-8.793633,116.294557,osm
+22941,PLTS Sumbawa,Solar PV,26.8,"MW, basis not stated",,,,PT Amman Mineral Nusa Tenggara,-9.007812,116.804989,osm
+22943,PLTS Nusa Penida,Solar PV,3.5,"MW, basis not stated",,,,,-8.713284,115.583497,osm
+22944,PLTS Kayubihi Bangli,Solar PV,1.0,"MW, basis not stated",,2012.0,,PLN,-8.35423,115.366877,osm
+22945,PLTS Bali Timur,Solar PV,25.0,"MW, basis not stated",,,,Medco Solar Bali Timur,-8.218534,115.508582,osm
+22946,PLTS Kubu Karangasem Bali,Solar PV,1.0,"MW, basis not stated",,,,PLN,-8.254968,115.564679,osm
+22947,PLTS Selong,Solar PV,5.0,"MW, basis not stated",,,,,-8.658635,116.576443,osm
+22951,PLTS Pringgabaya,Solar PV,5.0,"MW, basis not stated",,,,,-8.518332,116.631934,osm
+22952,PLTS Sambelia,Solar PV,5.0,"MW, basis not stated",,,,,-8.432672,116.692368,osm
+22953,PLTS Bilacenge,Solar PV,7.0,"MW, basis not stated",,,,,-9.440168,119.079658,osm
+22963,PLTS Indocement,Solar PV,15.0,"MW, basis not stated",,,,,-3.256105,116.112217,osm
+22964,Nusantara Sembcorp Solar Energi (NSSE) Power Plant,Solar PV,50.0,"MW, basis not stated",operating,2025.0,PT Nusantara Sembcorp Solar Energi (NSSE),PT Nusantara Sembcorp Solar Energi,-0.989802,116.638296,"gem_gspt, osm"
+22969,PLTS Bunyut,Solar PV,2.0,"MW, basis not stated",,,,Indo Tambangraya Megah,-0.318685,115.856595,osm
+22971,PLTS Pertamina Cilacap,Solar PV,1.34,"MW, basis not stated",,,,,-7.703451,109.044129,osm
+22972,PLTS Kota Bukit Indah,Solar PV,100.0,"MW, basis not stated",,,,,-6.453354,107.462178,osm
+23071,Solar PV Power Plant,Solar PV,1.0,"MW, basis not stated",,2017.0,,PT Buana Energi Surya Persada,-9.53913,120.222795,osm
+23078,PLTS Selayar,Solar PV,1.398,"MW, basis not stated",,2021.0,,Perusahaan Listrik Negara,-6.046346,120.458534,osm
+23082,PLTS Oelpuah,Solar PV,5.0,"MW, basis not stated",,2015.0,,PT Lembaga Elektronik Nasional (LEN),-10.146917,123.748623,osm
+23084,PLTS Maumere,Solar PV,2.0,"MW, basis not stated",,,,,-8.62965,122.328292,osm
+23115,PLTS Arfai,Solar PV,1.0,"MW, basis not stated",,,,,-0.923998,134.026771,osm
+23116,PLTS Reremi,Solar PV,1.0,"MW, basis not stated",,,,,-0.843638,134.048371,osm
+31855,PLTS Karimun,Solar PV,5.0,"MW, basis not stated",,,,Karimun Power,1.012248,103.351913,osm
+31858,PLTS Batam,Solar PV,1.0,"MW, basis not stated",,,,,1.144317,104.000245,osm
+31859,PLTS Pertamina Dumai,Solar PV,2.0,"MW, basis not stated",,,,,1.642834,101.401951,osm
+31907,PLTS Sei Mangkei,Solar PV,2.0,"MW, basis not stated",,,,,3.140457,99.360218,osm
+32560,PLTS Indominco Mandiri,Solar PV,3.0,"MW, basis not stated",,,,Indominco Mandiri,0.019814,117.478179,osm
+36320,PLTS Isimu,Solar PV,14.5,"MW, basis not stated",,,,,0.622021,122.840923,osm
+36321,PLTS Gorontalo,Solar PV,2.0,"MW, basis not stated",,,,,0.953617,122.557711,osm
+36324,Minut solar farm,Solar PV,21.0,MWac,operating,2019.0,,,1.655434,125.094473,"gem_gspt, osm"
+139170,Amamapare Port power station,Coal,195.0,"MW, basis not stated",operating,1998.0,PT Freeport Indonesia [100%],,-4.827752,136.839082,"gem_coal, gppd"
+139171,Ampenan,Oil,56.284,"MW, basis not stated",,,PLN - West Nusa Tenggara Regional Unit/NTB,,-8.5667,116.0667,gppd
+139172,Amurang power station,Coal,60.0,"MW, basis not stated",operating,2012.0,PT PLN (Persero) [100%],,1.182502,124.480564,"gem_coal, gppd"
+139173,Asahan 1 hydroelectric plant,Hydro,180.0,"MW, basis not stated",operating,2011.0,PT PLN Nusantara Power PT [36%]; International Finance Corp [5%]; unknown [58%]; RH International [,PT Bajradaya Sentranusa,2.5123,99.2628,"gem_hydro, gppd"
+139174,Bakaru hydroelectric plant,Hydro,126.0,"MW, basis not stated",operating,1991.0,PT PLN (Persero) [100%],,-3.4487,119.6065,"gem_hydro, gppd"
+139175,Balambano hydroelectric plant,Hydro,140.0,"MW, basis not stated",operating,1999.0,PT Vale Indonesia Tbk [100%],,-2.6418,121.214,"gem_hydro, gppd"
+139176,Banten Serang power station,Coal,660.0,"MW, basis not stated",operating,2017.0,PT Lestari Banten Energi [100%],,-5.882972,106.045929,"gem_coal, gppd"
+139177,Batu Hijau power station,Coal,124.0,"MW, basis not stated",operating,1999.0,PT Amman Mineral Nusa Tenggara [100%],,-8.901172,116.738209,"gem_coal, gppd"
+139178,Bengkok+Dago/saguling,Hydro,3.85,"MW, basis not stated",,,PLN - PT. Indonesia Power,,-6.6247,107.5564,gppd
+139179,Besai - Way Kanan,Hydro,92.8,"MW, basis not stated",,,PLN-South Sumatera Generation Unit,,-4.9822,104.8051,gppd
+139180,Bili bili,Hydro,20.1,"MW, basis not stated",,,PLN,,-5.2779,119.5817,gppd
+139181,Bitung - Menado,Oil,56.62,"MW, basis not stated",,,PLN-Nth & Ctrl Sulawesi & Gorontalo Reg Unit,,1.4451,125.1824,gppd
+139182,Celukan Bawang power station,Coal,426.0,"MW, basis not stated",operating,2015.0,PT General Energy Indonesia [50%]; Merryline International Pte Ltd [50%],,-8.196295,114.851568,"gem_coal, gppd"
+139183,Cikalong/saguling,Hydro,19.2,"MW, basis not stated",,,PLN - PT. Indonesia Power,,-6.9039,107.6186,gppd
+139184,Cikarang Babelan power station,Coal,280.0,"MW, basis not stated",operating,2017.0,PT Cikarang Listrindo Tbk [100%],,-6.11607,107.05197,"gem_coal, gppd"
+139185,Cilacap Sumber power station,Coal,2260.0,"MW, basis not stated",operating,2006.0,PT Sumber Segara Primadaya [100%],,-7.6832417,109.096384,"gem_coal, gppd"
+139186,Cirata hydroelectric plant,Hydro,1008.0,"MW, basis not stated",operating,1986.0,PT PLN Nusantara Power PT [100%],PT PLN Nusantara Power,-6.6826,107.3483,"gem_hydro, gppd"
+139187,Darajat geothermal power plant,"Other (biomass, waste, geothermal, ...)",274.0,"MW, basis not stated",operating,1994.0,Star Energy Geothermal,Star Energy Geothermal,-7.2173,107.7394,"gem_geothermal, gppd"
+139189,Dieng geothermal power plant,"Other (biomass, waste, geothermal, ...)",60.0,"MW, basis not stated",operating,1998.0,PT Geo Dipa Energi (GDE) [100%],PT Geo Dipa Energi (GDE),-7.2261,109.8975,"gem_geothermal, gppd"
+139190,Giringan - Pamekasan,Hydro,3.2,"MW, basis not stated",,,PLN - Java Bali Generation Unit / PT. PJB,,-7.7201,111.6715,gppd
+139191,Golang - Pamekasan,Hydro,2.7,"MW, basis not stated",,,PLN - Java Bali Generation Unit / PT. PJB,,-8.1408,111.1317,gppd
+139192,Gunung Malang,Oil,25.536,"MW, basis not stated",,,PLN-East Kalimantan Regional Unit,,-6.7409,106.673,gppd
+139193,Gunung Salak geothermal power plant,"Other (biomass, waste, geothermal, ...)",337.5,"MW, basis not stated",operating,1994.0,Electricity Generating PCL; AC Energy and Infrastructure Corp [19%]; Star Energy Geothermal; Star Energy Group PLC,Kamojang POMU,-6.7416,106.648,"gem_geothermal, gppd"
+139194,Jatiluhur hydroelectric plant,Hydro,187.0,"MW, basis not stated",operating,1967.0,PT PLN (Persero),,-6.5226,107.3892,"gem_hydro, gppd"
+139195,Kalteng-1 Pulang Pisau power station,Coal,120.0,"MW, basis not stated",operating,2015.0,PT PLN (Persero) [100%],,-2.822646,114.208831,"gem_coal, gppd"
+139196,Kaltim Teluk Balikpapan power station,Coal,220.0,"MW, basis not stated",operating,2017.0,PT PLN (Persero) [100%],,-1.17036,116.78872,"gem_coal, gppd"
+139197,Kamojang 1  2  3,"Other (biomass, waste, geothermal, ...)",140.0,"MW, basis not stated",,,PLN – Indonesia Power,,-6.4239,107.4553,gppd
+139198,Kamojang 4,"Other (biomass, waste, geothermal, ...)",60.0,"MW, basis not stated",,,PT. Pertamina Geothermal Energy,,-6.4239,107.4553,gppd
+139199,Kayu Merah - Ternate,Oil,21.084,"MW, basis not stated",,,PLN - Maluku Regional Unit,,0.8,127.4,gppd
+139200,Keban Agung power station,Coal,270.0,"MW, basis not stated",operating,2015.0,PT Priamanaya Energi [100%],,-3.75149,103.64809,"gem_coal, gppd"
+139201,Kendari - Rental,Oil,36.3,"MW, basis not stated",,,PLN - Rental,,1.0591,120.798,gppd
+139202,Ketapang Smelter power station,Coal,60.0,"MW, basis not stated",operating,2016.0,PT Well Harvest Winning Alumina Refinery [100%],,-2.366182,110.157272,"gem_coal, gppd"
+139203,Ketenger / mrica,Hydro,8.04,"MW, basis not stated",,,PLN - PT. Indonesia Power,,-7.5097,109.2778,gppd
+139204,Klambu/Mrica,Hydro,1.117,"MW, basis not stated",,,PLN - PT. Indonesia Power,,-7.0069,110.7964,gppd
+139205,Koto Panjang hydroelectric plant,Hydro,114.0,"MW, basis not stated",operating,1996.0,PT PLN (Persero) [100%],,0.2901,100.8817,"gem_hydro, gppd"
+139206,Kracak/saguling,Hydro,18.9,"MW, basis not stated",,,PLN - PT. Indonesia Power,,-6.9039,107.6186,gppd
+139207,Lahendong (Binary Cycle),"Other (biomass, waste, geothermal, ...)",20.0,"MW, basis not stated",,,BPPT + Pertamina,,1.3346,124.8392,gppd
+139208,Lahendong geothermal power plant,"Other (biomass, waste, geothermal, ...)",120.0,"MW, basis not stated",operating,2001.0,Pertamina Geothermal Energy [100%],,1.2542,124.8199,"gem_geothermal, gppd"
+139209,Lamajan/saguling,Hydro,19.56,"MW, basis not stated",,,PLN - PT. Indonesia Power,,-6.9039,107.6186,gppd
+139210,Lampung Sebalang power station,Coal,200.0,"MW, basis not stated",operating,2015.0,PT PLN (Persero) [100%],,-5.58594,105.38719,"gem_coal, gppd"
+139211,Larona hydroelectric plant,Hydro,165.0,"MW, basis not stated",operating,1979.0,PT Vale Indonesia Tbk [100%],,-2.666,121.2563,"gem_hydro, gppd"
+139212,Lau Renun,Hydro,82.0,"MW, basis not stated",,,PLN - Pandan Sector,,3.0824,98.065,gppd
+139213,Lodoyo - Brantas,Hydro,4.5,"MW, basis not stated",,,PLN - Java Bali Generation Unit / PT. PJB,,-8.1613,112.2173,gppd
+139214,Maninjau hydroelectric plant,Hydro,68.0,"MW, basis not stated",operating,1983.0,PT PLN (Persero),,-0.3112,100.1168,"gem_hydro, gppd"
+139215,Medan Steel Mill power station,Coal,60.0,"MW, basis not stated",operating,2017.0,PT Gahapi Nisco Steel [100%],,3.667568,98.665386,"gem_coal, gppd"
+139216,Mendalan - Brantas,Hydro,23.0,"MW, basis not stated",,,PLN - Java Bali Generation Unit / PT. PJB,,-7.854,112.3316,gppd
+139217,Merak power station,Coal,120.0,"MW, basis not stated",operating,2014.0,PT Merak Energi Indonesia [100%],,-5.88403,106.06422,"gem_coal, gppd"
+139218,Minahasa - rental,Oil,35.0,"MW, basis not stated",,,PLN - rental,,-1.4789,122.3858,gppd
+139219,Musi,Hydro,215.475,"MW, basis not stated",,,PLN-South Sumatera Generation Unit,,-3.766,102.435,gppd
+139220,Ngebel - Pamekasan,Hydro,2.2,"MW, basis not stated",,,PLN - Java Bali Generation Unit / PT. PJB,,-7.7891,111.6167,gppd
+139221,North Duri cogeneration power station,Gas,300.0,"MW, basis not stated",operating,2000.0,PT PLN (Persero) [100%],,1.372163,101.225118,"gem_gogpt, gppd"
+139222,PB Sudirman hydroelectric plant,Hydro,181.0,"MW, basis not stated",operating,1989.0,PT PLN Indonesia Power [100%],,-7.3927,109.6054,"gem_hydro, gppd"
+139223,PLTG (ex PLTD Sunyaragi),Gas,18.0,"MW, basis not stated",,,PLN-South Sumatera Generation Unit,,-7.4064,109.5842,gppd
+139224,Belawan power station,Gas,1077.0,"MW, basis not stated",operating,1984.0,PT PLN (Persero) [100%],PT PLN (Persero),3.773148,98.670029,"gem_gogpt, gppd"
+139226,Jababeka Industrial Estate power station,Gas,864.0,"MW, basis not stated",operating,1993.0,PT Cikarang Listrindo Tbk [100%],,-6.290774,107.120446,"gem_gogpt, gppd"
+139227,PLTG Cilacap,Gas,55.0,"MW, basis not stated",,,PLN – Indonesia Power,,-7.7264,109.0094,gppd
+139228,PLTG Duri ex PLTG Sunyaragi Cent Java,Gas,20.0,"MW, basis not stated",,,PLN,,-7.4064,109.5842,gppd
+139229,Gilimanuk power station,Gas,134.0,"MW, basis not stated",operating,1997.0,PT PLN Indonesia Power [100%],,-8.175555,114.442718,"gem_gogpt, gppd"
+139230,Grati power station,Gas,1356.0,"MW, basis not stated",operating,1997.0,PT PLN Indonesia Power [100%],,-7.6517,113.0244,"gem_gogpt, gppd"
+139232,PLTG Keramasan,Gas,145.0,"MW, basis not stated",mothballed,,PT Asta Keramasan Energy (AKE),,-2.9167,104.7458,gppd
+139233,Keramasan PLN power station,Gas,80.0,"MW, basis not stated",operating,2015.0,PT PLN (Persero) [100%],,-3.031835,104.745957,"gem_gogpt, gppd"
+139234,Krakatau power station,Gas,120.0,"MW, basis not stated",operating,2015.0,PT Krakatau Daya Listrik [100%],,-5.9924,105.9849,"gem_gogpt, gppd"
+139235,Muara Tawar power station,Gas,2794.0,"MW, basis not stated",operating,1997.0,PT PLN Nusantara Power PT [100%],,-6.0867,106.9987,"gem_gogpt, gppd"
+139237,PLTG Pemaron,Gas,97.0,"MW, basis not stated",,,PT. Indonesia Power,,-8.1189,115.0887,gppd
+139238,PLTG Pesanggaran,Gas,122.0,"MW, basis not stated",,,PT. Indonesia Power,,-8.7157,115.214,gppd
+139240,PLTG Sengkang/Wajo,Gas,180.0,"MW, basis not stated",,,PT. Energy Sengkang,,-5.14,119.4221,gppd
+139241,PLTG Sunyaragi 1 2 3 4,Gas,80.0,"MW, basis not stated",,,PLN – Indonesia Power,,-7.4064,109.5842,gppd
+139242,PLTG Tarakan,Gas,23.0,"MW, basis not stated",,,PT. Cahaya Sakti,,3.3,117.6333,gppd
+139243,PLTG Tello,Gas,123.0,"MW, basis not stated",,,PLN-South&South East Sulawesi Regional Unit,,-5.14,119.4221,gppd
+139244,PLTGB Singkawang,Gas,9.0,"MW, basis not stated",,,PLT – rented from PT. Krista Inti Persada,,0.9,109.0,gppd
+139245,PLTGB Tanjung Batu,Gas,2.0,"MW, basis not stated",,,PLN – sewa,,-0.5,117.15,gppd
+139246,Bekasi power station,Gas,130.0,"MW, basis not stated",operating,2013.0,PT Bekasi Power [100%],,-6.269558,107.159678,"gem_gogpt, gppd"
+139248,Cilegon power station,Gas,740.0,"MW, basis not stated",operating,2007.0,PT PLN Indonesia Power [100%],,-5.9306,106.1042,"gem_gogpt, gppd"
+139250,Gresik power station,Gas,2178.0,"MW, basis not stated",operating,1980.0,PT PLN Nusantara Power PT [100%],,-7.1633,112.6615,"gem_gogpt, gppd"
+139252,Muara Karang power station,Gas,2129.0,"MW, basis not stated",operating,1995.0,PT PLN Nusantara Power PT,PT PLN Nusantara Power PT,-6.1087,106.7877,"gem_gogpt, gppd"
+139257,Tanjung Priok power station,Gas,2821.9,"MW, basis not stated",operating,1994.0,PT PLN Indonesia Power [100%],,-6.1102,106.8671,"gem_gogpt, gppd"
+139258,PLTGU Sengkang/Wajo,Gas,135.0,"MW, basis not stated",,,PT. Energy Sengkang,,-5.14,119.4221,gppd
+139259,Tambak Lorok power station,Gas,2114.0,"MW, basis not stated",operating,1978.0,PT PLN Indonesia Power [100%],,-6.9505,110.434,"gem_gogpt, gppd"
+139260,PLTMG Panaran,Gas,24.0,"MW, basis not stated",,,bright PLN Batam,,0.1807,101.8444,gppd
+139261,PLTMG Pulau Bunyu,Gas,2.0,"MW, basis not stated",,,PLN,,3.5,117.8333,gppd
+139262,PLTMG Tj. Jabung,Gas,8.0,"MW, basis not stated",,,PT. Tanjung Jabung Power,,-1.0167,104.3667,gppd
+139263,PLTU - Palu - Mpanau - Tawaeli,Coal,30.0,"MW, basis not stated",,,PT. Pusaka Jaya Palu Power,,-0.8917,119.8707,gppd
+139264,Takalar power station,Coal,200.0,"MW, basis not stated",operating,2017.0,PT PLN (Persero) [100%],,-5.623635,119.550822,"gem_coal, gppd"
+139265,Asam-Asam power station,Coal,460.0,"MW, basis not stated",operating,2000.0,PT PLN (Persero) [100%],,-3.9265336,115.105805,"gem_coal, gppd"
+139266,Banjarsari power station,Coal,220.0,"MW, basis not stated",operating,2015.0,PT Bukit Pembangkit Innovative [100%],,-3.72507,103.69039,"gem_coal, gppd"
+139267,Banten Lontar power station,Coal,1260.0,"MW, basis not stated",operating,2011.0,PT PLN (Persero) [100%],,-6.058874,106.4643,"gem_coal, gppd"
+139268,Banten Labuan power station,Coal,600.0,"MW, basis not stated",operating,2009.0,PT PLN Indonesia Power [100%],,-6.392179,105.82778,"gem_coal, gppd"
+139270,PLTU Bilibili,Coal,2.0,"MW, basis not stated",,,PLN-South&South East Sulawesi Regional Unit,,-2.5213,121.357,gppd
+139272,PLTU Cilacap 1 & 2,Coal,600.0,"MW, basis not stated",,,PT. Sumber Segara Primadaya,,-7.7513,109.0186,gppd
+139273,Cirebon power station,Coal,1584.0,"MW, basis not stated",operating,2012.0,PT Cirebon Electric Power [100%],,-6.770286,108.614858,"gem_coal, gppd"
+139274,PLTU Embalut - Tanjung Batu,Coal,50.0,"MW, basis not stated",,,PT. Cahaya Fajar Kaltim,,-0.5,117.15,gppd
+139275,PLTU Gresik,Coal,600.0,"MW, basis not stated",,,PLN - Java Bali Generation Unit / PT. PJB,,-7.1633,112.6615,gppd
+139276,PLTU Hendratna,Coal,5.0,"MW, basis not stated",,,PT. Hendratna Plywood,,-2.5213,121.357,gppd
+139277,Pelabuhan Ratu power station,Coal,1050.0,"MW, basis not stated",operating,2013.0,PT PLN Indonesia Power [100%],,-7.0242,106.5464,"gem_coal, gppd"
+139278,Indramayu power station,Coal,990.0,"MW, basis not stated",operating,2010.0,PT PLN (Persero) [100%],,-6.274738,107.97043,"gem_coal, gppd"
+139279,Rembang power station,Coal,630.0,"MW, basis not stated",operating,2011.0,PT PLN (Persero) [100%],,-6.636,111.4749,"gem_coal, gppd"
+139280,PLTU Kaur,Coal,200.0,"MW, basis not stated",,,PLN,,-2.5213,121.357,gppd
+139281,PLTU Keramasan,Coal,25.0,"MW, basis not stated",,,PLN-South Sumatera Generation Unit,,-2.5213,121.357,gppd
+139282,PLTU Kupang,Coal,30.0,"MW, basis not stated",,,PT. Indonesia Power & electrindo Perkasa Utama,,-2.5213,121.357,gppd
+139283,Labuhan Angin power station,Coal,230.0,"MW, basis not stated",operating,2008.0,PT PLN (Persero) [100%],,1.7518502,98.7312856,"gem_coal, gppd"
+139284,PLTU Lati,Coal,14.0,"MW, basis not stated",,,PLN - East Kalimantan Regional Unit,,-2.5213,121.357,gppd
+139285,PLTU Listrindo,Coal,2.5,"MW, basis not stated",,,PT. Listrindo (IPP),,-2.5213,121.357,gppd
+139286,PLTU Muara Karang,Coal,400.0,"MW, basis not stated",,,PLN - Java Bali Generation Unit / PT. PJB,,-6.1069,106.7882,gppd
+139287,Nagan Raya power station,Coal,670.0,"MW, basis not stated",operating,2013.0,PT PLN (Persero) [100%]; Unnamed special purpose vehicle [100%]; PT Meulaboh Power Generation [100%],,4.1156362,96.2024123,"gem_coal, gppd"
+139288,Ombilin power station,Coal,200.0,"MW, basis not stated",operating,1996.0,PT PLN (Persero) [100%],,-0.609017,100.753697,"gem_coal, gppd"
+139289,Paiton-1 power station,Coal,1230.0,"MW, basis not stated",operating,1999.0,PT Paiton Energy Pte Ltd [100%],,-7.715299,113.585706,"gem_coal, gppd"
+139290,PLTU Pakerin,Coal,34.0,"MW, basis not stated",,,PT. Pakerin (pulp industry),,-2.5213,121.357,gppd
+139291,PLTU Pangkalan Bun,Coal,14.0,"MW, basis not stated",,,PT. Energi Listrik Indonesia (subsidiary of PT. Eksploitasi Energi Indonesia),,-2.6833,111.6167,gppd
+139292,Pangkalan Susu power station,Coal,840.0,"MW, basis not stated",operating,2014.0,PT PLN Indonesia Power [100%]; PT PLN (Persero) [100%],,4.12071,98.25823,"gem_coal, gppd"
+139293,PLTU Perak,Coal,100.0,"MW, basis not stated",,,PLN - PT. Indonesia Power,,-7.2492,112.7508,gppd
+139294,PLTU Priok 3 & 4,Coal,100.0,"MW, basis not stated",,,PT. Indonesia Power,,-6.1071,106.8716,gppd
+139295,PLTU Rancong,Coal,30.0,"MW, basis not stated",,,PT. Jorindo Aceh Power,,-2.5213,121.357,gppd
+139296,PLTU Sanggau,Coal,14.0,"MW, basis not stated",,,PLN,,-2.5213,121.357,gppd
+139297,Shenhua Guohua power station,Coal,300.0,"MW, basis not stated",operating,2013.0,PT GH EMM Indonesia [100%],,-3.401381,104.118633,"gem_coal, gppd"
+139298,Barru power station,Coal,200.0,"MW, basis not stated",operating,2013.0,PT PLN (Persero) [100%],,-4.29329,119.63135,"gem_coal, gppd"
+139299,Teluk Sirih power station,Coal,224.0,"MW, basis not stated",operating,2013.0,PT PLN (Persero) [100%],,-1.07655,100.3724,"gem_coal, gppd"
+139300,PLTU Suparma,Coal,27.0,"MW, basis not stated",,,PT. Suparma (pulp industry),,-2.5213,121.357,gppd
+139301,Banten Suralaya power station,Coal,6025.0,"MW, basis not stated",operating,1984.0,PT Indonesia Power Suralaya [100%]; PT PLN (Persero) [100%]; PT Barito Pacific Tbk [49%]; PT PLN (Persero) [51%],,-5.8892179,106.0336018,"gem_coal, gppd"
+139302,PLTU Tabalong,Coal,60.0,"MW, basis not stated",,,PT. Makmur Sejahtera Wisesa (owned by PT. Adaro),,-2.5213,121.357,gppd
+139303,PLTU Tambak Lorok,Coal,300.0,"MW, basis not stated",,,PLN - PT. Indonesia Power,,-6.9507,110.4304,gppd
+139304,PLTU Tanjung Alam Perkasa,Coal,7.5,"MW, basis not stated",,,PT. Tanjung Alam Perkasa,,-2.5213,121.357,gppd
+139305,Bukit Asam Muara Enim power station,Coal,260.0,"MW, basis not stated",operating,1987.0,PT PLN (Persero) [100%],,-3.73213,103.797527,"gem_coal, gppd"
+139306,Tanjung Jati B power station,Coal,4640.0,"MW, basis not stated",operating,2006.0,PT Central Java Power [100%]; PT Bhumi Jati Power [100%],,-6.446488,110.742359,"gem_coal, gppd"
+139308,Tanjung Kasam power station,Coal,130.0,"MW, basis not stated",operating,2012.0,PT Tanjung Kasam Power [100%],,1.044137,104.135714,"gem_coal, gppd"
+139309,Tarahan power station,Coal,200.0,"MW, basis not stated",operating,2007.0,PT PLN (Persero) [100%],,-5.521207,105.353477,"gem_coal, gppd"
+139311,PLTU Tello,Coal,25.0,"MW, basis not stated",,,PLN-South&South East Sulawesi Regional Unit,,-5.14,119.4221,gppd
+139312,PLTU Tonasa II (Boiler Turbine Generator),Coal,70.0,"MW, basis not stated",,,PT. Semen Gresik Tbk/PT. Semen Indonesia,,-4.7846,119.6163,gppd
+139313,Pacitan power station,Coal,630.0,"MW, basis not stated",operating,2011.0,PT PLN (Persero) [100%],,-8.257818,111.373558,"gem_coal, gppd"
+139314,Pejengkolan/Mrica,Hydro,1.4,"MW, basis not stated",,,PLN - PT. Indonesia Power,,-7.5694,109.8006,gppd
+139315,Pekanbaru Tenayan power station,Coal,220.0,"MW, basis not stated",operating,2016.0,PT PLN (Persero) [100%],,0.56437,101.52345,"gem_coal, gppd"
+139316,Pemaron BOO,Oil,45.0,"MW, basis not stated",,,PT. Cogindo DayaBersama - rental,,-8.1189,115.0887,gppd
+139317,Perawang Mill power station,Coal,790.0,"MW, basis not stated",operating,2000.0,PT Indah Kiat Pulp & Paper Tbk [100%],,0.68932,101.61907,"gem_coal, gppd"
+139318,Pesanggaran power station,Oil,199.7,"MW, basis not stated",operating,1989.0,PT PLN Indonesia Power [100%],,-8.71645,115.213325,"gem_gogpt, gppd"
+139321,Plengan/Saguling,Hydro,6.87,"MW, basis not stated",,,PLN - PT. Indonesia Power,,-6.9039,107.6186,gppd
+139322,Purwakarta Indorama power station,Coal,60.0,"MW, basis not stated",operating,2006.0,PT PLN (Persero) [100%],,-6.553921,107.413652,"gem_coal, gppd"
+139323,Riam Kanan hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,1973.0,PT PLN (Persero),,-3.5156,115.0074,"gem_hydro, gppd"
+139324,Saguling hydroelectric plant,Hydro,701.0,"MW, basis not stated",operating,1985.0,PT PLN Indonesia Power [100%],PT PLN Indonesia Power,-6.9122,107.3661,"gem_hydro, gppd"
+139325,Sempor/Mrica,Hydro,1.0,"MW, basis not stated",,,PLN - PT. Indonesia Power,,-7.4733,109.3331,gppd
+139326,Sengguruh - Brantas,Hydro,29.0,"MW, basis not stated",,,PLN - Java Bali Generation Unit / PT. PJB,,-8.1764,112.551,gppd
+139327,Sidorejo/Mrica,Hydro,1.4,"MW, basis not stated",,,PLN - PT. Indonesia Power,,-7.4764,110.2622,gppd
+139328,Sigura Gura hydroelectric plant,Hydro,286.0,"MW, basis not stated",operating,1982.0,PT INALUM (Persero) [100%],,2.5202,99.2798,"gem_hydro, gppd"
+139329,Silae,Oil,43.7,"MW, basis not stated",,,PLN-Nth & Ctrl Sulawesi & Gorontalo Reg Unit,,-0.8917,119.8707,gppd
+139330,Singkarak hydroelectric plant,Hydro,175.0,"MW, basis not stated",operating,1998.0,PT PLN (Persero) [100%],,-0.6223,100.349,"gem_hydro, gppd"
+139331,Sipansihaporas hydroelectric plant,Hydro,50.0,"MW, basis not stated",operating,2005.0,PT PLN (Persero),,1.7427,98.7792,"gem_hydro, gppd"
+139333,Suppa - Pare pare,Oil,60.0,"MW, basis not stated",,,PT. Makasar Power (Alsons Power Holdings Corp + Toyota Tsusho Corp/Tomen + Singapore Power),,-4.0135,119.6255,gppd
+139334,Sutami hydroelectric plant,Hydro,105.0,"MW, basis not stated",operating,1973.0,PT PLN Nusantara Power PT [100%],,-8.1615,112.4443,"gem_hydro, gppd"
+139335,Talang Padang,Oil,12.5,"MW, basis not stated",,,PLN-South Sumatera Generation Unit,,-0.9492,100.3543,gppd
+139336,Tangga hydroelectric plant,Hydro,317.0,"MW, basis not stated",operating,1982.0,PT INALUM (Persero) [100%],,2.561,99.3097,"gem_hydro, gppd"
+139337,Tanjung Awar-Awar power station,Coal,700.0,"MW, basis not stated",operating,2012.0,PT PLN (Persero) [100%],,-6.810524,111.995503,"gem_coal, gppd"
+139338,Tegineneng,Oil,28.2,"MW, basis not stated",,,PLN-South Sumatera Generation Unit,,-5.6015,104.7988,gppd
+139339,Tello,Oil,50.092,"MW, basis not stated",,,PLN-South&South East Sulawesi Regional Unit,,-5.14,119.4221,gppd
+139340,Tenau Kupang,Oil,34.73,"MW, basis not stated",,,PLN - East Nusa Tenggara Regional Unit/NTT,,-10.1667,123.5833,gppd
+139341,Timo / Mrica,Hydro,12.0,"MW, basis not stated",,,PLN - PT. Indonesia Power,,-6.9485,110.4069,gppd
+139342,Tulungagung - Brantas,Hydro,36.0,"MW, basis not stated",,,PLN - Java Bali Generation Unit / PT. PJB,,-8.0657,111.9025,gppd
+139343,Ubrug/saguling,Hydro,18.36,"MW, basis not stated",,,PLN - PT. Indonesia Power,,-6.9039,107.6186,gppd
+139344,Ulubelu geothermal power plant,"Other (biomass, waste, geothermal, ...)",220.0,"MW, basis not stated",operating,2012.0,Pertamina Geothermal Energy [100%],Pertamina Geothermal Energy,-5.3096,104.5733,"gem_geothermal, gppd"
+139345,Wayang Windu geothermal power plant,"Other (biomass, waste, geothermal, ...)",248.9,"MW, basis not stated",operating,2000.0,Star Energy Geothermal [100%],Star Energy Geothermal,-7.1966,107.6258,"gem_geothermal, gppd"
+139346,Wlingi-Brantas hydroelectric plant,Hydro,54.0,"MW, basis not stated",operating,1979.0,PT PLN Nusantara Power PT,,-8.0776,112.3311,"gem_hydro, gppd"
+139347,Wonorejo - Pamekasan,Hydro,6.3,"MW, basis not stated",,,PLN - Java Bali Generation Unit / PT. PJB,,-8.1136,112.2869,gppd
+173272,PLTS Tembesi,Solar PV,46.0,MWdc,,,,,1.004949,104.032935,osm
+181201,Data Center Kominfo Kota Dumai,Data center,,,,,,Kominfo,1.678661,101.460352,osm_dc
+181269,"Piyhost - Web, Software Developer",Data center,,,,,,Piyhost,-6.297596,106.732536,osm_dc
+181381,Lab Komputer,Data center,,,,,,,-6.894816,112.066943,osm_dc
+179505,Data Center TVRI,Data center,,,,,,ICT,-6.212287,106.801224,osm_dc
+181405,BOX METER,Data center,,,,,,,-2.855913,114.499332,osm_dc
+181542,Traffic Management Center,Data center,,,,,,,-1.243074,116.895035,osm_dc
+179978,AREA31,Data center,,,,,,PT. Dunia Virtual Online,-6.444473,106.871701,osm_dc
+181766,KOTOKNET MEDIA SOLUTIONS,Data center,,,,,,,-6.213505,106.342124,osm_dc
+181774,Foto Copy  kampus 2 UBH,Data center,,,,,,,-0.877606,100.382045,osm_dc
+179899,Nodeast Cloud Data Center,Data center,,,,,,PT Era Daya Cipta,-6.26397,106.789288,osm_dc
+181820,Nodeast Cloud (srv03.dyaksanala),Data center,,,,,,PT Era Daya Cipta,-7.004779,110.435153,osm_dc
+181821,Nodeast Cloud Data Center,Data center,,,,,,PT Era Daya Cipta,-6.359894,106.838374,osm_dc
+181959,CloudHQ,Data center,,,,,,CloudHQ,-6.194636,106.83921,osm_dc
+180601,,Data center,,,,,,,-6.234564,106.826776,osm_dc
+180682,Cyber Tower,Data center,,,,,,,-6.237877,106.823502,osm_dc
+180593,Equinix,Data center,,,,,,Equinix,-6.237274,106.823126,osm_dc
+179390,EDGE1,Data center,,,,,,Digital Edge Indonesia,-6.239053,106.824514,osm_dc
+175859,Yellowstone Data Center,Data center,,,,,,,-6.21536,106.836919,osm_dc
+180413,GTN Data Center,Data center,,,,,,Graha Teknologi Nusantara,-6.34602,107.167084,osm_dc
+180452,EDGE2,Data center,,,,2024.0,,EDGE DC,-6.213977,106.835147,osm_dc
+179903,DCI Indonesia H2-01,Data center,,,,2022.0,,DCI Indonesia,-6.408382,107.249382,osm_dc
+179104,Purwokerto Data Center,Data center,,,,,,Neutral DataCenter,-7.410502,109.244027,osm_dc
+185690,Microsoft JKT09,Data center,,,,,,Microsoft,-6.377737,107.25202,osm_dc
+185691,Amazon Web Services,Data center,,,,,,Amazon Web Services,-6.383677,107.253857,osm_dc
+185692,Microsoft JKT02,Data center,,,,,,Microsoft,-6.389944,107.262214,osm_dc
+179902,DCI Indonesia H2-02,Data center,,,,2022.0,,DCI Indonesia,-6.40787,107.250381,osm_dc
+185694,Microsoft JKT05,Data center,,,,,,Microsoft,-6.372338,107.192879,osm_dc
+185695,Microsoft JKT11,Data center,,,,,,Microsoft,-6.374156,107.19331,osm_dc
+185696,Amazon Web Services,Data center,,,,,,Amazon Web Services,-6.378449,107.189873,osm_dc
+185697,Princeton Digital JC3,Data center,,,,,,Princeton Digital Group,-6.374671,107.190291,osm_dc
+185698,Digital Hyperspace Jakarta,Data center,,,,,,Digital Hyperspace Indonesia,-6.370178,107.191972,osm_dc
+180153,STT Jakarta 1,Data center,,,,,,Singapore Technologies Telemedia,-6.37401,107.201067,osm_dc
+185700,Amazon Web Services,Data center,,,,,,Amazon Web Services,-6.420064,107.355543,osm_dc
+220118,East Bali solar farm,Solar PV,25.0,MWdc,operating,2025.0,PT Medco Power Indonesia; Solar Philippines,,-8.3621,114.6488,gem_gspt
+220119,Karawang solar farm,Solar PV,101.0,MWdc,operating,2024.0,,,-7.0107,107.5814,gem_gspt
+220120,Mabar solar farm,Solar PV,165.0,MWdc,operating,2022.0,,,-8.4456,119.877,gem_gspt
+220124,Saguling solar farm,Solar PV,60.0,MWac,construction,2026.0,PT PLN (Persero) [51%]; ACWA Power Co [49%],,-6.4511,108.1781,gem_gspt
+259277,Jakarta wind farm,Wind,597.0,"MW, basis not stated",construction,,,,-6.2051,106.8652,gem_wind
+259278,Kluet wind farm,Wind,10.0,"MW, basis not stated",operating,2013.0,,,3.0503,97.329,gem_wind
+259279,Sidrap wind farm,Wind,75.0,"MW, basis not stated",operating,2018.0,Barito Renewables,PT UPC Sidrap Bayu Energi (UPC SIDRAP),-3.9873,119.7115,gem_wind
+259280,Tolo wind farm,Wind,72.0,"MW, basis not stated",operating,2019.0,Vena Energy [100%],PT Pembangunan Perumahan (Persero); PT Siemens Indonesia,-5.6515,119.7615,gem_wind
+267537,Asahan 3 hydroelectric plant,Hydro,174.0,"MW, basis not stated",operating,2025.0,PT PLN (Persero) [100%],PT PLN (Persero),2.5901,99.403,gem_hydro
+267540,Batang Toru hydroelectric plant,Hydro,510.0,"MW, basis not stated",construction,2026.0,PT Dharma Hydro Nusantara [52%]; PT PJB Investasi [25%]; Fareast Green Energy [22%],,1.623,99.1832,gem_hydro
+267542,Hasang hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,2018.0,,PT Binsar Natorang Energi,2.298,99.4743,gem_hydro
+267543,Jatigede hydroelectric plant,Hydro,110.0,"MW, basis not stated",operating,2021.0,PT PLN (Persero),,-6.8564,108.0948,gem_hydro
+267545,Karebbe hydroelectric plant,Hydro,90.0,"MW, basis not stated",operating,2011.0,PT International Nickel Indonesia Tbk [100%],,2.6667,121.1813,gem_hydro
+267546,Kerinci Merangin hydroelectric plant,Hydro,420.0,"MW, basis not stated",construction,2026.0,PT Kerinci Merangin Hydro [100%],,-2.1806,101.635,gem_hydro
+267547,Kesamben hydroelectric plant,Hydro,37.0,"MW, basis not stated",operating,2019.0,,,-8.4525,114.2977,gem_hydro
+267550,Lau Renun hydroelectric plant,Hydro,82.0,"MW, basis not stated",operating,2006.0,PT PLN (Persero) [100%],,2.7865,98.5405,gem_hydro
+267551,Malea hydroelectric plant,Hydro,90.0,"MW, basis not stated",operating,2021.0,PT PLN (Persero) [100%],,-3.1281,119.7936,gem_hydro
+267553,Mentarang hydroelectric plant,Hydro,1375.0,"MW, basis not stated",construction,2029.0,PT Kayan Hydro Energy [100%],,3.5839,116.6478,gem_hydro
+267554,Musi hydroelectric plant,Hydro,210.0,"MW, basis not stated",operating,2006.0,PT PLN (Persero) [100%],,-3.6219,102.4532,gem_hydro
+267556,Peusanga hydroelectric plant,Hydro,88.0,"MW, basis not stated",construction,,PT PLN (Persero) [100%],,4.4495,96.8839,gem_hydro
+267557,Poigar 2 hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,2019.0,,,0.9701,124.3632,gem_hydro
+267558,Poso 2 hydroelectric plant,Hydro,195.0,"MW, basis not stated",operating,2012.0,PT Poso Energy [100%],,-1.6438,120.6472,gem_hydro
+267559,Poso Extension Stage 1 hydroelectric plant,Hydro,120.0,"MW, basis not stated",operating,2020.0,PT. Hadji Kalla,,-1.6695,120.6526,gem_hydro
+267560,Poso Extension Stage 2 hydroelectric plant,Hydro,200.0,"MW, basis not stated",operating,2021.0,PT Poso Energy,,-1.6442,120.6471,gem_hydro
+267561,Rajamandala hydroelectric plant,Hydro,47.0,"MW, basis not stated",operating,2019.0,Kansai Electric Power Co; PT PLN Indonesia Power,Rajamandala Electric Power CO LTD,-6.8573,107.3394,gem_hydro
+267564,Semangka hydroelectric plant,Hydro,57.0,"MW, basis not stated",operating,2018.0,Korea Midland Power Co Ltd; Posco E&C,,-5.3911,104.3854,gem_hydro
+267570,Tanggari hydroelectric plant,Hydro,37.0,"MW, basis not stated",operating,,,,1.3487,124.9234,gem_hydro
+267571,Tulungagung hydroelectric plant,Hydro,36.0,"MW, basis not stated",operating,1993.0,,PT Pembangkitan Jawa Bali,-8.2535,111.7939,gem_hydro
+267572,Upper Cisokan hydroelectric plant,Hydro,1040.0,"MW, basis not stated",construction,2027.0,PT PLN (Persero) [100%],,-6.9458,107.2173,gem_hydro
+267573,Wampu hydroelectric plant,Hydro,47.0,"MW, basis not stated",operating,2016.0,PT PLN (Persero),,3.2185,98.2056,gem_hydro
+267574,Way Besai hydroelectric plant,Hydro,90.0,"MW, basis not stated",operating,2001.0,PT PLN (Persero) [100%],,-4.9826,104.4797,gem_hydro
+270275,Baturaden geothermal power plant,"Other (biomass, waste, geothermal, ...)",110.0,"MW, basis not stated",construction,2028.0,PT Trinergy Mandiri International [11%]; PT Nirwana Suci Abadi [89%],,-7.3001,109.2168,gem_geothermal
+270282,Blawan Ijen geothermal project,"Other (biomass, waste, geothermal, ...)",34.0,"MW, basis not stated",operating,2025.0,PT Medco Power Indonesia [51%]; Ormat Technology Inc [49%],PT Medco Power Indonesia,-7.9768,114.1883,gem_geothermal
+270318,Dieng Small Scale geothermal power plant,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",operating,2021.0,,,-7.22231,109.9054,gem_geothermal
+270352,Hululais geothermal power plant,"Other (biomass, waste, geothermal, ...)",55.0,"MW, basis not stated",construction,2028.0,Pertamina Geothermal Energy [100%],Pertamina Geothermal Energy,-3.2413,102.2782,gem_geothermal
+270359,Kamojang geothermal power plant,"Other (biomass, waste, geothermal, ...)",235.0,"MW, basis not stated",operating,1983.0,Pertamina Geothermal Energy [100%],Pertamina Geothermal Energy,-7.1388,107.7851,gem_geothermal
+270360,Karaha geothermal power plant,"Other (biomass, waste, geothermal, ...)",30.0,"MW, basis not stated",operating,2018.0,Pertamina Geothermal Energy [100%],Pertamina Geothermal Energy,-7.1477,108.0848,gem_geothermal
+270389,Lumut Balai geothermal power plant,"Other (biomass, waste, geothermal, ...)",110.0,"MW, basis not stated",operating,2019.0,Pertamina Geothermal Energy [100%],Pertamina Geothermal Energy,-4.1943,103.6403,gem_geothermal
+270398,Mataloko geothermal power plant,"Other (biomass, waste, geothermal, ...)",2.0,"MW, basis not stated",operating,,,PT PLN (Persero),-8.8332,121.0611,gem_geothermal
+270420,Muarah Laboh geothermal plant,"Other (biomass, waste, geothermal, ...)",85.0,"MW, basis not stated",operating,2019.0,INPEX Corp [33%]; ENGIE SA [18%]; Sumitomo Corp [18%]; PT Supreme Energy [30%],PT Supreme Energy,-1.6268,101.1296,gem_geothermal
+270463,Patuha geothermal power plant,"Other (biomass, waste, geothermal, ...)",60.0,"MW, basis not stated",operating,2014.0,PT Geo Dipa Energi (GDE) [100%],PT Geo Dipa Energi (GDE),-7.1838,107.4215,gem_geothermal
+270478,Rajabasa geothermal power plant,"Other (biomass, waste, geothermal, ...)",220.0,"MW, basis not stated",construction,,ENGIE SA [33%]; PT Supreme Energy [33%]; Sumitomo Corp [33%],PT Supreme Energy,-5.7817,105.6256,gem_geothermal
+270481,Rantau Dedep geothermal power plant,"Other (biomass, waste, geothermal, ...)",91.0,"MW, basis not stated",operating,2021.0,Marubeni Corp [27%]; PT Supreme Energy [25%]; ENGIE SA [37%]; Tohoku Electric Power Co Inc [10%],PT Supreme Energy Rantau Dedap,-4.2069,103.3857,gem_geothermal
+270491,Salak Binary geothermal power plant,"Other (biomass, waste, geothermal, ...)",15.5,"MW, basis not stated",operating,2025.0,Star Energy Geothermal,Star Energy Geothermal,-6.74061,106.672536718719,gem_geothermal
+270498,Sarulla geothermal power plant,"Other (biomass, waste, geothermal, ...)",330.0,"MW, basis not stated",operating,2017.0,Sarulla Operations Ltd [100%],Sarulla Operations,1.8202,99.0885,gem_geothermal
+270505,Sibayak geothermal power plant,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",operating,,Pertamina Geothermal Energy [100%],,3.2266,98.5004,gem_geothermal
+270509,Sokoria geothermal power plant,"Other (biomass, waste, geothermal, ...)",6.0,"MW, basis not stated",operating,,,PT Sokoria Geothermal Indonesia,-8.7938,121.7662,gem_geothermal
+270511,Sorik Marapi geothermal power plant,"Other (biomass, waste, geothermal, ...)",223.0,"MW, basis not stated",operating,2019.0,KS Orka Renewables Pte Ltd [100%],KS Orka Renewables,0.7475,99.5751,gem_geothermal
+270522,Sungai Penuh geothermal power plant,"Other (biomass, waste, geothermal, ...)",110.0,"MW, basis not stated",construction,,Pertamina Geothermal Energy [100%],Pertamina Geothermal Energy,-2.0625,101.4076,gem_geothermal
+270555,Ulumbo geothermal power plant,"Other (biomass, waste, geothermal, ...)",8.0,"MW, basis not stated",operating,,,PT PLN (Persero),-5.309,104.5734,gem_geothermal
+270602,Agro Muko power station,"Other (biomass, waste, geothermal, ...)",1.0,"MW, basis not stated",operating,2013.0,,,-2.7165,101.3702,gem_bioenergy
+270858,Benowo WtE power station,"Other (biomass, waste, geothermal, ...)",11.0,"MW, basis not stated",operating,2015.0,PT Sumber Organik [100%],,-7.2181203,112.6257902,gem_bioenergy
+272401,Kerinci Mill power station,"Other (biomass, waste, geothermal, ...)",535.0,"MW, basis not stated",operating,1998.0,PT Riau Prima Energy [100%],Riau Andalan Pulp and Paper (PT RAPP),0.4406,101.8883,gem_bioenergy
+272638,Medan Biomass power station,"Other (biomass, waste, geothermal, ...)",30.0,"MW, basis not stated",operating,2011.0,PT Growth Asia [100%],PT Growth Asia,3.6926901,98.6716003,gem_bioenergy
+272916,Pontianak 2 biomass power station,"Other (biomass, waste, geothermal, ...)",15.0,"MW, basis not stated",operating,2026.0,PT PLN Indonesia Power [100%],,0.0606586,109.2047234,gem_bioenergy
+272943,PT Harkat Sejahtera power station,"Other (biomass, waste, geothermal, ...)",30.0,"MW, basis not stated",operating,2015.0,,,3.0633,99.4287,gem_bioenergy
+272944,PT Musim Mas power station,"Other (biomass, waste, geothermal, ...)",24.0,"MW, basis not stated",operating,2016.0,,,0.0754,102.0298,gem_bioenergy
+273027,RPSL Wajok Hulu power station,"Other (biomass, waste, geothermal, ...)",15.0,"MW, basis not stated",operating,2018.0,,,0.0113059,109.2860483,gem_bioenergy
+273152,Sawindo Kencana power station,"Other (biomass, waste, geothermal, ...)",6.0,"MW, basis not stated",operating,,Kencana Agri Ltd [100%],Kencana Agri,-2.0768241,105.6474969,gem_bioenergy
+273374,Siantan PLTBm power station,"Other (biomass, waste, geothermal, ...)",15.0,"MW, basis not stated",operating,2018.0,PT PLN Indonesia Power [100%],,0.0130845,109.2870925,gem_bioenergy
+273431,Sinar Mas OKI Paper Mill power station,"Other (biomass, waste, geothermal, ...)",220.0,"MW, basis not stated",operating,2016.0,PT OKI Pulp & Paper Mills [100%],,-2.7504201,105.2782015,gem_bioenergy
+273541,Tarakan power station,"Other (biomass, waste, geothermal, ...)",150.0,"MW, basis not stated",operating,2025.0,PT PLN (Persero) [100%],,3.3,117.633333,gem_bioenergy
+275825,Adipala power station,Coal,660.0,"MW, basis not stated",operating,2015.0,PT PLN (Persero) [100%],,-7.685942,109.13756,gem_coal
+275826,AlamTri Aluminum Smelter power station,Coal,1210.0,"MW, basis not stated",construction,2025.0,PT Kaltara Power Indonesia [100%],,2.4946822,117.9001999,gem_coal
+275829,Amurang-2 power station,Coal,60.0,"MW, basis not stated",operating,2018.0,PT PLN (Persero) [100%],,1.182502,124.480564,gem_coal
+275830,Asahimas Chemical power station,Coal,300.0,"MW, basis not stated",operating,2019.0,PT Asahimas Chemical [100%],,-6.024754,105.942635,gem_coal
+275832,Bandung Indosyntec power station,Coal,30.0,"MW, basis not stated",operating,2004.0,PT Panasia Indo Resources Tbk [100%],,-6.970501,107.605782,gem_coal
+275833,Bangka Baru power station,Coal,60.0,"MW, basis not stated",operating,2014.0,PT PLN Wilayah Bangka Belitung [100%],,-2.079245,106.149617,gem_coal
+275834,Bangko Tengah power station,Coal,1320.0,"MW, basis not stated",operating,2023.0,PT Huadian Bukit Asam Power [100%],,-3.838679,103.804133,gem_coal
+275842,Bengkayang Power Station,Coal,100.0,"MW, basis not stated",operating,2018.0,PT PLN (Persero) [100%],,0.83511,108.873675,gem_coal
+275843,Bengkulu power station,Coal,200.0,"MW, basis not stated",operating,2019.0,PT Tenaga Listrik Bengkulu [100%],,-3.912348,102.270375,gem_coal
+275846,Cemindo Gemilang power station,Coal,60.0,"MW, basis not stated",operating,2016.0,PT Cemindo Gemilang Tbk [100%],,-6.950808,106.250158,gem_coal
+275847,Central Java Power Project,Coal,1900.0,"MW, basis not stated",operating,2026.0,PT. Central Java Power (IPP),,-6.900828,109.803685,gem_coal
+275850,Cilegon PTIP Power Station,Coal,40.0,"MW, basis not stated",operating,2017.0,PT Indorama Petrochemicals [100%],,-6.023889,105.950127,gem_coal
+275852,Delong Nickel Phase I power station,Coal,530.0,"MW, basis not stated",operating,2018.0,PT Virtue Dragon Nickel Industry [100%],,-3.907537,122.419265,gem_coal
+275853,Delong Nickel Phase II power station,Coal,1840.0,"MW, basis not stated",operating,2020.0,PT Obsidian Stainless Steel [100%],,-3.8274877,122.462752,gem_coal
+275854,Delong Nickel Phase III power station,Coal,810.0,"MW, basis not stated",operating,2021.0,PT Gunbuster Nickel Industry [100%],,-2.004694,121.4380707,gem_coal
+275855,Delong Nickel Phase IV power station,Coal,330.0,"MW, basis not stated",operating,2024.0,PT Nadesico Nickel Industry [100%],,-2.0165661,121.4311814,gem_coal
+275856,Embalut power station,Coal,60.0,"MW, basis not stated",operating,2014.0,PT Cahaya Fajar Kaltim [100%],,-0.373097,117.062462,gem_coal
+275857,FAJAR power station,Coal,55.0,"MW, basis not stated",operating,2017.0,PT Fajar Surya Wisesa Tbk [100%],,-6.272646,107.124019,gem_coal
+275858,Gallant Venture power station,Coal,1050.0,"MW, basis not stated",construction,,Gallant Venture Ltd [100%],,0.9575588,104.0486358,gem_coal
+275859,Indah Kiat Serang power station,Coal,175.0,"MW, basis not stated",operating,1998.0,PT Indah Kiat Pulp & Paper Tbk [100%],,-6.125435,106.289205,gem_coal
+275860,Indo Bharat Rayon power station,Coal,36.6,"MW, basis not stated",operating,2008.0,PT Indo Bharat Rayon [100%],,-6.485801,107.385203,gem_coal
+275862,Jawa-7 power station,Coal,1982.0,"MW, basis not stated",operating,2019.0,PT Shenhua Guohua Pembangkitan Jawa Bali [100%],,-5.991694,106.1008,gem_coal
+275863,Jinchuan Group WP&RKA power station,Coal,150.0,"MW, basis not stated",operating,2019.0,WP&RKA Company [100%],,-1.56606,127.415933,gem_coal
+275864,Kalbar-1 power station,Coal,200.0,"MW, basis not stated",operating,2020.0,PT PLN Indonesia Power [50%]; Golden Concord Holdings Ltd [50%],,0.816152,108.846126,gem_coal
+275865,Kalselteng-1 power station,Coal,200.0,"MW, basis not stated",operating,2020.0,PT Datang DSSP Power Indonesia [100%],,-1.370796,113.567203,gem_coal
+275867,Kaltim FTP2 power station,Coal,200.0,"MW, basis not stated",operating,2019.0,PT PLN (Persero) [100%],,0.0551785,117.4945887,gem_coal
+275869,Kaltim-4 power station,Coal,200.0,"MW, basis not stated",operating,2020.0,PT Indonesia Energi Dinamika [100%],,-0.364211,117.0663078,gem_coal
+275871,Kendari-3 power station,Coal,100.0,"MW, basis not stated",operating,2019.0,PT DSSP Power Kendari [100%],,-4.0512916,122.6534484,gem_coal
+275872,Ketapang Bangun Sarana power station,Coal,75.0,"MW, basis not stated",operating,2025.0,Hangzhou Jinjiang Group Co Ltd [100%],,-2.2356003,110.1066255,gem_coal
+275876,Lombok FTP2 power station,Coal,100.0,"MW, basis not stated",construction,2025.0,PT PLN (Persero) [100%],,-8.422056,116.709629,gem_coal
+275880,Nanshan Industrial Park power station,Coal,180.0,"MW, basis not stated",operating,2021.0,PT Bintan Alumina Indonesia [100%],,0.911643,104.6505404,gem_coal
+275884,Paiton-2 power station,Coal,1320.0,"MW, basis not stated",operating,2000.0,PT Jawa Power [100%],,-7.715299,113.585706,gem_coal
+275885,Paiton-3 power station,Coal,815.0,"MW, basis not stated",operating,2012.0,PT Paiton Energy Pte Ltd [100%],,-7.71446,113.58326,gem_coal
+275886,Palu power station,Coal,100.0,"MW, basis not stated",operating,2025.0,PT PLN (Persero) [100%],,-0.733203,119.85592,gem_coal
+275888,Parit Baru power station,Coal,100.0,"MW, basis not stated",construction,2033.0,PT Praba Indopersada [50%]; China Gezhouba Group Co Ltd [50%],,0.05798,109.20362,gem_coal
+275892,Pindo-Deli-Ii power station,Coal,60.4,"MW, basis not stated",operating,2007.0,PT Pindo Deli Pulp and Paper Mills [100%],,-6.385474,107.343624,gem_coal
+275893,PLN Paiton Baru power station,Coal,660.0,"MW, basis not stated",operating,2012.0,PT PLN Nusantara Power PT [100%],,-7.711029,113.570682,gem_coal
+275894,PLN Paiton power station,Coal,800.0,"MW, basis not stated",operating,1993.0,PT PLN Nusantara Power PT [100%],,-7.7147,113.585016,gem_coal
+275895,Pomalaa Nickel power station,Coal,60.0,"MW, basis not stated",operating,2016.0,PT Aneka Tambang Tbk [100%],,-4.179865,121.592935,gem_coal
+275896,PT Halmahera Persada Lygend Nickel Smelter power station,Coal,1630.0,"MW, basis not stated",operating,2020.0,PT Halmahera Persada Lygend [100%]; PT Obi Nickel Cobalt [100%],,-1.5614331,127.4210337,gem_coal
+275897,PT IHIP power station,Coal,350.0,"MW, basis not stated",operating,2024.0,PT Baoshuo Taman Industry Investment Group [100%],,-2.2578515,121.769024,gem_coal
+275898,PT Kalimantan Alumina Nusantara power station,Coal,60.0,"MW, basis not stated",construction,,PT Kalimantan Alumina Nusantara [100%],,-0.1238386,109.9713147,gem_coal
+275899,PT Krakatau Posco Energy power station,Coal,200.0,"MW, basis not stated",operating,2014.0,Krakatau Posco Energy PT [100%],,-6.0068473,105.9715142,gem_coal
+275900,Punagaya power station,Coal,520.0,"MW, basis not stated",operating,2011.0,PT Bosowa Makassar [100%],,-5.617881,119.5511895,gem_coal
+275902,Qingdao Zhongsheng captive power station,Coal,130.0,"MW, basis not stated",operating,2022.0,PT Metal Smeltindo Selaras [100%],,-3.04035,122.261559,gem_coal
+275905,Sinar Mas Jambi Lontar power station,Coal,211.0,"MW, basis not stated",operating,1994.0,PT Lontar Papyrus Pulp & Paper Industry [100%],,-1.0069,103.0821,gem_coal
+275906,South Pasific Viscose power station,Coal,30.0,"MW, basis not stated",operating,2009.0,South Pasific Viscose PT [100%],,-6.4981713,107.3995564,gem_coal
+275907,Sulawesi Labota power station,Coal,3360.0,"MW, basis not stated",operating,2021.0,PT Walsin Nickel Industrial Indonesia [100%]; Indonesia Eternal Smelting Co [100%]; Indonesia Huaqing Aluminum Co Ltd [100%]; Indonesia Wanjia Ferro Nickel Co Ltd [100%]; Indonesia Zhaohui Ferro Nickel Co Ltd [100%]; PT Sulawesi Mining Investment [100%],,-2.8679078,122.1770864,gem_coal
+275908,Sulawesi Mining power station,Coal,2080.0,"MW, basis not stated",operating,2015.0,PT Sulawesi Mining Investment [100%]; PT Indonesia Guang Ching Nickel and Stainless Steel Industry [100%]; PT Indonesia Tsingshan Stainless Steel [100%]; Indonesia Morowali Power Co [100%],,-2.8295432,122.1551372,gem_coal
+275909,Sulbagut-1 power station,Coal,100.0,"MW, basis not stated",operating,2022.0,PT Gorontalo Listrik Perdana [100%],,0.942698,122.941575,gem_coal
+275910,Sulut-1 power station,Coal,100.0,"MW, basis not stated",operating,2025.0,PT PLN (Persero) [100%],,0.890184,123.470106,gem_coal
+275911,Sulut-3 power station,Coal,100.0,"MW, basis not stated",operating,2021.0,PT Minahasa Cahaya Lestari [100%],,1.374331,125.085455,gem_coal
+275912,Sumbagsel-1 power station,Coal,300.0,"MW, basis not stated",construction,2026.0,PT Sumbagsel Energi Sakti Pewali [100%],,-4.10589,103.99474,gem_coal
+275913,Sumsel-1 power station,Coal,700.0,"MW, basis not stated",operating,2025.0,China Shenhua Energy Co Ltd [50%]; PT Lion Power Energy [50%],,-3.476667,103.999167,gem_coal
+275914,Sumsel-5 power station,Coal,300.0,"MW, basis not stated",operating,2016.0,PT DSSP Power Sumsel [100%],,-2.1562529,103.7552716,gem_coal
+275915,Tabalong power station,Coal,200.0,"MW, basis not stated",operating,2019.0,PT Tanjung Power Indonesia [100%],,-2.163427,115.440814,gem_coal
+275916,Tabalong Wisesa power station,Coal,60.0,"MW, basis not stated",operating,2013.0,PT Makmur Sejahtera Wisesa [100%],,-2.158586,115.445925,gem_coal
+275921,Tanjung Sauh power station,Coal,300.0,"MW, basis not stated",construction,2026.0,PT Tanjung Sauh Power [100%],,1.0614475,104.1737382,gem_coal
+275924,Timor-1 power station,Coal,100.0,"MW, basis not stated",operating,2024.0,PT PLN (Persero) [100%],,-10.351964,123.459882,gem_coal
+275925,Tjiwi Kimia Paper Mill power station,Coal,230.0,"MW, basis not stated",operating,1992.0,PT Pabrik Kertas Tjiwi Kimia Tbk [100%],,-7.436835,112.468802,gem_coal
+275926,Toba Pulp Lestari power station,Coal,50.0,"MW, basis not stated",operating,2014.0,PT Toba Pulp Lestari Tbk [100%],,2.4636762,99.1972775,gem_coal
+275927,Tonasa Cement Plant power station,Coal,70.0,"MW, basis not stated",operating,2013.0,PT Semen Gresik [100%],,-4.816711,119.501684,gem_coal
+275928,Wanxiang Nickel Indonesia power station,Coal,130.0,"MW, basis not stated",operating,2022.0,PT Wanxiang Steel Indonesia [100%],,-2.730952,122.030621,gem_coal
+275929,Weda Bay power station,Coal,4540.0,"MW, basis not stated",operating,2020.0,PT Weda Bay Energi [100%]; PT Indonesia Weda Bay Industrial Park [100%]; PT Yashi Indonesia Investment [100%]; PT Youshan Nickel Indonesia [100%]; PT Libai Indonesia Metal Co [100%]; PT Huayue Nickel Cobalt [100%]; ...,,0.4764089,128.0012881,gem_coal
+275930,Xinxing Ductile Iron Pipes power station,Coal,152.0,"MW, basis not stated",operating,2017.0,PT Megah Surya Pertiwi [100%],,-1.530514,127.418975,gem_coal
+278166,Ambon-2 power station,Gas,50.0,"MW, basis not stated",construction,2026.0,PT PLN (Persero) [100%],,-3.586516,128.171111,gem_gogpt
+278167,Arun I power station,Gas,184.3,"MW, basis not stated",operating,2015.0,PT PLN (Persero) [100%],,5.215648,97.090454,gem_gogpt
+278168,Arun II power station,Gas,240.5,"MW, basis not stated",operating,2021.0,PT PLN (Persero) [100%],,5.214774,97.085577,gem_gogpt
+278169,BMPP Nusantara-1 power station,Oil,60.0,"MW, basis not stated",operating,2022.0,PT PLN (Persero) [100%],,-3.550482,128.335732,gem_gogpt
+278170,BMPP Nusantara-2 power station,Gas,60.0,"MW, basis not stated",operating,2024.0,PT PLN Indonesia Power [100%],,-3.891103,121.279632,gem_gogpt
+278171,Bahodopi Vale Nickel Smelter power station,Gas,500.0,"MW, basis not stated",construction,2026.0,PT Vale Indonesia Tbk [100%],,-2.7809,121.823735,gem_gogpt
+278172,Balikpapan Refinery power plant,Gas,224.0,"MW, basis not stated",operating,2026.0,Balikpapan Refinery [100%],,1.578726,114.608756,gem_gogpt
+278173,Bangkanai I power station,Gas,144.0,"MW, basis not stated",operating,2016.0,PT PLN (Persero) [100%],,-0.621886,115.137071,gem_gogpt
+278174,Bangkanai II power station,Gas,140.0,"MW, basis not stated",operating,2022.0,PT PLN (Persero) [100%],,-0.62081,115.114001,gem_gogpt
+278175,Batamindo Industrial Park power station,Gas,114.0,"MW, basis not stated",operating,2006.0,PT Batamindo Investment Cakrawala [100%],,1.068868,104.025193,gem_gogpt
+278176,Batu Hijau power station,Gas,450.0,"MW, basis not stated",operating,2025.0,PT Amman Mineral Nusa Tenggara [100%],,-8.901172,116.738209,gem_gogpt
+278178,Belawan Berkat power station,Oil,160.0,"MW, basis not stated",operating,2014.0,PT Berkat Bima Sentana [100%],,3.771713,98.66769,gem_gogpt
+278181,Cilegon KDL power station,Gas,520.0,"MW, basis not stated",operating,1978.0,PT Krakatau Daya Listrik [100%],,-5.994087,105.984131,gem_gogpt
+278183,Duri power station,Gas,112.0,"MW, basis not stated",operating,2012.0,PT PLN (Persero) [100%],,1.071237,101.281543,gem_gogpt
+278185,Gorontalo power station,Gas,100.0,"MW, basis not stated",operating,2016.0,PT PLN (Persero) [100%],,0.466894,122.006257,gem_gogpt
+278186,Grasberg Mine power station,Gas,128.0,"MW, basis not stated",operating,2022.0,PT Freeport Indonesia [100%],,-4.146757,137.092796,gem_gogpt
+278188,Gresik AKR Estate power station,Gas,500.0,"MW, basis not stated",operating,2020.0,PT AKR Corporindo Tbk [100%],,-7.089043,112.606961,gem_gogpt
+278190,Gunung Megang power station,Gas,110.0,"MW, basis not stated",operating,2014.0,PT Meppo-Gen [100%],,-3.50702,103.800147,gem_gogpt
+278191,Indralaya power station,Gas,124.0,"MW, basis not stated",operating,2008.0,PT PLN (Persero) [100%],,-3.206744,104.656385,gem_gogpt
+278193,Jayapura power station,Gas,57.0,"MW, basis not stated",operating,2017.0,PT PLN (Persero) [100%],,-2.616361,140.789297,gem_gogpt
+278194,Kaltim power station,Gas,100.0,"MW, basis not stated",operating,2013.0,PT PLN (Persero) [100%],,-0.384362,117.051473,gem_gogpt
+278195,Karpowership (Indonesia) Onur Sultan power station,Gas,470.0,"MW, basis not stated",operating,2016.0,Karpowership [100%],,3.775582,98.669767,gem_gogpt
+278196,Karpowership (Indonesia) Zeynep Sultan power station,Gas,125.0,"MW, basis not stated",operating,2016.0,Karpowership [100%],,1.187715,124.478541,gem_gogpt
+278199,Lombok Peaker power station,Gas,135.0,"MW, basis not stated",operating,2020.0,PT PLN (Persero) [100%],,-8.58958,116.074409,gem_gogpt
+278200,Lueng Bata power station,Oil,58.5,"MW, basis not stated",operating,1981.0,PT PLN (Persero) [100%],,5.540313,95.341225,gem_gogpt
+278201,MPP Sulselbar power station,Gas,120.0,"MW, basis not stated",construction,2026.0,PT PLN (Persero) [100%],,-4.9,119.9,gem_gogpt
+278202,Makassar power station,Gas,200.0,"MW, basis not stated",operating,2023.0,PT PLN (Persero) [100%],,-4.935711,119.523105,gem_gogpt
+278203,Mandira 1 power station,Oil,87.0,"MW, basis not stated",operating,1998.0,PT Wachyuni Mandira [100%],,-4.514215,105.697475,gem_gogpt
+278207,PLTGU Jawa-1 power station,Gas,1760.0,"MW, basis not stated",operating,2024.0,PT Jawa Satu Power [100%],,-6.244232,107.588132,gem_gogpt
+278208,Palembang Timur power station,Gas,150.0,"MW, basis not stated",operating,2004.0,PT Asrigita Prasarana [100%],,-2.926817,104.867665,gem_gogpt
+278209,Panaran power station,Gas,164.1,"MW, basis not stated",operating,2010.0,PT Mitra Energi Batam [100%]; PT Dalle Energy Batam [100%],,1.014533,104.007077,gem_gogpt
+278210,Payo Selincah power station,Gas,100.0,"MW, basis not stated",operating,2011.0,PT Elektrindo Perkasa Utama [100%],,-1.595518,103.646044,gem_gogpt
+278211,Perak power station,Gas,100.0,"MW, basis not stated",operating,1978.0,PT PLN Indonesia Power [100%],,-7.209975,112.723895,gem_gogpt
+278213,Pindo-Deli-Ii power station,Gas,50.0,"MW, basis not stated",operating,2007.0,PT Pindo Deli Pulp and Paper Mills [100%],,-6.385474,107.343624,gem_gogpt
+278214,Riau (MRPR) power station,Gas,296.2,"MW, basis not stated",operating,2022.0,PT Medco Power Indonesia [51%]; RATCH Group PCL [49%],,0.539138,101.520131,gem_gogpt
+278215,Riau 2 power station,Gas,250.0,"MW, basis not stated",construction,2026.0,,,1.63916,101.608757,gem_gogpt
+278216,Rokan Block power station,Gas,300.0,"MW, basis not stated",operating,2001.0,PT PLN (Persero) [100%],,0.514049,100.447118,gem_gogpt
+278217,Sengkang power station,Gas,315.0,"MW, basis not stated",operating,1997.0,PT Energi Sengkang [100%],,-4.175947,120.072159,gem_gogpt
+278218,Senipah power station,Gas,117.0,"MW, basis not stated",operating,2020.0,PT Kartanegara Energi Perkasa [100%],,-0.987643,117.135578,gem_gogpt
+278219,Sumbawa-1 power station,Gas,50.0,"MW, basis not stated",operating,2019.0,PT PLN (Persero) [100%],,-8.484007,117.364867,gem_gogpt
+278220,Sungai Gelam power station,Gas,110.0,"MW, basis not stated",operating,2012.0,PT PLN (Persero) [100%],,-1.673906,103.678081,gem_gogpt
+278222,Tanjung Batu power station,Gas,60.0,"MW, basis not stated",operating,1997.0,PT PLN (Persero) [100%],,-0.381356,117.051316,gem_gogpt
+278224,Tanjunguncang power station,Gas,120.0,"MW, basis not stated",operating,2019.0,PT PLN Batam [100%],,1.090272,103.901482,gem_gogpt
+278225,Vpower Jambi power station,Gas,56.4,"MW, basis not stated",operating,2016.0,VPower Group International Holdings Ltd [100%],,-1.596978,103.641324,gem_gogpt
+278226,Vpower Palembang power station,Gas,56.4,"MW, basis not stated",operating,2015.0,VPower Group International Holdings Ltd [100%],,-2.957366,104.776349,gem_gogpt
+281455,Luwuk power station,Gas,40.0,"MW, basis not stated",operating,2024.0,PT PLN (Persero) [100%],,-1.325641,122.498276,gem_gogpt
+281456,Manokwari power station,Gas,20.0,"MW, basis not stated",construction,2026.0,PT PLN (Persero) [100%],,-0.861,134.062,gem_gogpt
+281457,Tobelo power station,Gas,30.0,"MW, basis not stated",construction,2026.0,PT PLN (Persero) [100%],,1.728,128.009,gem_gogpt

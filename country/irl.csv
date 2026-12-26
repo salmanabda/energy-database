@@ -1,0 +1,352 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+51527,Knockglass Solar Farm,Solar PV,7.0,"MW, basis not stated",,2022.0,,,51.95149,-8.896311,osm
+51528,Coolyduff solar project,Solar PV,5.0,"MW, basis not stated",operating,,,Amarenco Solar Inniscarra Limited,51.908037,-8.668131,"gem_gspt, osm"
+51529,Dromalour solar project,Solar PV,5.0,"MW, basis not stated",operating,2024.0,Amarenco Solar Kanturk Limited,Amarenco Solar Energy,52.154172,-8.910261,"gem_gspt, osm"
+51532,Monaraha solar farm,Solar PV,24.0,MWdc,operating,2024.0,Statkraft AS [100%],Statkraft,52.372402,-7.893656,"gem_gspt, osm"
+51535,Rathnaskillogue solar farm,Solar PV,106.0,MWdc,construction,,Highfield Energy,Highfield Solar,52.168504,-7.463665,"gem_gspt, osm"
+51536,Cooltubbrid West Solar Farm,Solar PV,4.0,"MW, basis not stated",,,,Elgin Energy,52.191451,-7.434203,osm
+51537,Ballydine solar project,Solar PV,7.3,MWdc,operating,2022.0,,MSD Ballydine,52.362466,-7.519302,"gem_gspt, osm"
+51538,Curraghmartin solar farm,Solar PV,4.0,"MW, basis not stated",operating,2023.0,EDF Renewables [100%],EDF Renewables,52.280191,-7.189075,"gem_gspt, osm"
+51540,Coolroe solar farm,Solar PV,5.0,"MW, basis not stated",operating,2023.0,EDF Renewables [100%],EDF Renewables,52.26839,-6.845573,"gem_gspt, osm"
+51541,Arrabawn Co-Op Solar Farm,Solar PV,5.6,"MW, basis not stated",,,,Arrabawn Co-Operative Society Limited,52.855449,-8.197926,osm
+51542,Tirlán Solar Farm,Solar PV,8.0,"MW, basis not stated",,2026.0,Tirlán Limited,Powercomm,52.795629,-7.364746,osm
+51549,Timahoe North solar farm,Solar PV,108.0,MWdc,operating,2025.0,Bord na Móna PLC [50%]; Electricity Supply Board [50%],Bord na Móna;ESB,53.359716,-6.85745,"gem_gspt, osm"
+51550,Hortland solar farm,Solar PV,25.0,MWdc,operating,2022.0,Neoen SA; BNRG Renewables,Neoen,53.377504,-6.793848,"gem_gspt, osm"
+51552,Liffey Meats Solar Farm,Solar PV,4.43,"MW, basis not stated",,,,Liffey Meats,53.850828,-7.204532,osm
+51738,Blusheens solar farm,Solar PV,8.0,"MW, basis not stated",operating,2023.0,EDF Renewables [100%],EDF Renewables,52.247193,-6.422638,"gem_gspt, osm"
+51741,Davidstown Solar Farm,Solar PV,5.0,"MW, basis not stated",,,,Davidstown Renewables Ltd,52.471529,-6.628249,osm
+51743,Gorey Solar Farm,Solar PV,7.0,"MW, basis not stated",,,,NTR,52.650399,-6.268241,osm
+51744,Millvale solar farm,Solar PV,15.0,MWdc,operating,2022.0,Neoen SA; BNRG Renewables,BNRGN Millvale Ltd (Bord Gáis Energy;Neoen),52.994588,-6.110213,"gem_gspt, osm"
+52547,Pickering Forest Solar Farm,Solar PV,25.0,"MW, basis not stated",,,,Elgin Energy Services,53.332013,-6.575165,osm
+52548,Damastown Solar Farm,Solar PV,2.4,"MW, basis not stated",,,,Guerbet,53.414511,-6.427032,osm
+52549,Harlockstown solar farm,Solar PV,31.5,MWdc,operating,2024.0,Octopus Renewables Infrastructure Trust PLC [100%],Statkraft,53.493376,-6.41733,"gem_gspt, osm"
+52550,Irishtown solar farm,Solar PV,32.6,"MW, basis not stated",construction,2026.0,Octopus Renewables Infrastructure Trust PLC [100%],Statkraft,53.441601,-6.363033,"gem_gspt, osm"
+52551,Dublin Airport Solar Farm,Solar PV,9.0,"MW, basis not stated",,2025.0,,,53.420425,-6.302409,osm
+52552,Muckerstown solar farm,Solar PV,48.0,MWdc,operating,2023.0,Octopus Renewables Infrastructure Trust PLC [100%],Statkraft,53.473111,-6.386712,"gem_gspt, osm"
+52553,Bullstown Solar Farm,Solar PV,8.42,"MW, basis not stated",,,,ESB Generation and Wholesale Markets,53.48914,-6.367669,osm
+52554,Kilsallaghan solar farm,Solar PV,30.0,"MW, basis not stated",operating,2023.0,Octopus Renewables Infrastructure Trust PLC [100%],Statkraft,53.470819,-6.329156,"gem_gspt, osm"
+52555,Painestown Hill solar project,Solar PV,7.1,"MW, basis not stated",operating,2020.0,,,53.563127,-6.463771,"gem_gspt, osm"
+52556,Hilltown solar farm,Solar PV,18.0,MWdc,operating,2022.0,Neoen SA; BNRG Renewables,Neoen,53.57569,-6.424087,"gem_gspt, osm"
+52558,Gaskinstown solar farm,Solar PV,93.0,MWdc,construction,,Highfield Energy,Highfield Solar,53.6443,-6.44722,"gem_gspt, osm"
+53449,Dunderrow Solar Farm,Solar PV,5.6,"MW, basis not stated",,2021.0,,Enerpower,51.725943,-8.571388,osm
+53450,Lysaghtstown solar farm,Solar PV,131.0,"MW, basis not stated",operating,2024.0,Power Capital Renewable Energy,Voltalia,51.935749,-8.230753,"gem_gspt, osm"
+53452,Rosspile solar farm,Solar PV,95.0,MWac,operating,2021.0,Highfield Energy [100%],Highfield Energy,52.31024,-6.739148,"gem_gspt, osm"
+53453,Clonfad solar farm,Solar PV,175.0,"MW, basis not stated",construction,2024.0,Statkraft AS,Statkraft,53.456283,-7.202388,"gem_gspt, osm"
+53499,Tullabeg solar farm,Solar PV,81.6,MWdc,operating,2024.0,,Voltalia,52.611664,-6.391197,"gem_gspt, osm"
+53728,South Meath solar farm,Solar PV,80.5,MWdc,operating,2023.0,Greencoat Renewables [50%]; Schroders Greencoat Holdings Ltd [50%],Greencoat Renewables,53.448794,-6.531675,"gem_gspt, osm"
+53729,Fidorfe solar farm,Solar PV,68.0,"MW, basis not stated",operating,2023.0,Octopus Renewables Infrastructure Trust PLC [100%],Statkraft,53.466439,-6.423704,"gem_gspt, osm"
+53730,Ballymacarney solar farm,Solar PV,56.0,MWdc,operating,2023.0,Octopus Renewables Infrastructure Trust PLC [100%],Statkraft,53.450696,-6.365381,"gem_gspt, osm"
+139475,Aghada power station,Gas,701.0,"MW, basis not stated",operating,1980.0,Electricity Supply Board [100%],,51.8347,-8.2362,"gem_gogpt, gppd"
+139477,Altagowlan,Wind,7.6,"MW, basis not stated",,2005.0,,,54.1222,-8.1486,gppd
+139478,Ardnacrusha hydroelectric plant,Hydro,85.0,"MW, basis not stated",operating,1929.0,ESBPG,,52.7056,-8.6131,"gem_hydro, gppd"
+139479,Lee Strand wind farm,Wind,13.0,"MW, basis not stated",operating,2010.0,HitecVision,Enercon,52.3096,-9.5892,"gem_wind, gppd"
+139480,Ballinlough/Ikerrin,Wind,2.55,"MW, basis not stated",,2006.0,,,52.8301,-8.0752,gppd
+139481,Ballywater wind farm,Wind,42.0,"MW, basis not stated",operating,2005.0,Gaelectric Developments Ltd [100%],,52.5357,-6.2388,"gem_wind, gppd"
+139482,Barranafaddock wind farm,Wind,34.0,"MW, basis not stated",operating,2015.0,BlackRock Inc [100%],Element Power,52.1772,-8.102,"gem_wind, gppd"
+139483,Bellacorick,Wind,6.45,"MW, basis not stated",,1992.0,,,54.1126,-9.5875,gppd
+139484,Bindoo wind farm,Wind,48.0,"MW, basis not stated",operating,2007.0,SSE Renewables [100%],,53.9911,-7.3602,"gem_wind, gppd"
+139485,Boggeragh wind farm,Wind,57.0,"MW, basis not stated",operating,2010.0,Enerco Energy [100%],,52.0457,-8.9063,"gem_wind, gppd"
+139486,Knockduff wind farm,Wind,65.0,"MW, basis not stated",operating,2016.0,GLIL Infrastructure [100%],Nordex,52.0379,-8.915,"gem_wind, gppd"
+139487,Bruckana wind farm,Wind,42.0,"MW, basis not stated",operating,2014.0,Bord na Móna PLC [100%],,52.7837,-7.6761,"gem_wind, gppd"
+139488,Castledockrell wind farm,Wind,41.0,"MW, basis not stated",operating,2010.0,Lanber Holdings [100%],Enercon,52.5896,-6.6396,"gem_wind, gppd"
+139489,Cloghboola wind farm,Wind,46.0,"MW, basis not stated",operating,2015.0,Gaelectric Developments Ltd [100%],,52.3364,-9.4416,"gem_wind, gppd"
+139490,Coomacheo wind farm,Wind,41.0,"MW, basis not stated",operating,2008.0,SSE Renewables [100%],,52.0116,-9.1362,"gem_wind, gppd"
+139491,Crocane,Wind,1.6,"MW, basis not stated",,2010.0,,,51.844,-8.1557,gppd
+139492,Cuillalea,Wind,3.4,"MW, basis not stated",,2004.0,,,53.8485,-9.0712,gppd
+139493,Cushaling power station,Oil,112.0,"MW, basis not stated",operating,2010.0,Cushaling Power Ltd [100%],Edenderry Power Operations Limited,53.29034,-7.08705,"gem_gogpt, gppd"
+139494,Derrybrien,Wind,60.0,"MW, basis not stated",retired,2006.0,ESBI,,53.0937,-8.6095,gppd
+139495,Derrynadivva,Wind,8.0,"MW, basis not stated",,2009.0,,,53.9104,-9.3408,gppd
+139496,Dublin Bay power station,Gas,405.0,"MW, basis not stated",operating,2002.0,Synergen Power Ltd [100%],,53.34,-6.2049,"gem_gogpt, gppd"
+139498,Garracummer wind farm,Wind,43.0,"MW, basis not stated",operating,2013.0,Ørsted A/S [100%],,52.6572,-8.1405,"gem_wind, gppd"
+139499,Garvagh Glebe wind farm,Wind,26.0,"MW, basis not stated",operating,2010.0,ESB Group; Coillte,,54.1486,-8.1983,"gem_wind, gppd"
+139500,Geevagh,Wind,5.0,"MW, basis not stated",,2006.0,B9,,54.1417,-8.2673,gppd
+139501,Glenough wind farm,Wind,35.0,"MW, basis not stated",operating,2011.0,ABO Wind AG [100%],ABO Wind,52.6418,-8.0607,"gem_wind, gppd"
+139502,Great Island,Oil,216.0,"MW, basis not stated",,,Endesa,,52.2793,-6.9935,gppd
+139503,Kilshane power station,Gas,293.0,"MW, basis not stated",construction,2028.0,Kilshane Energy Ltd [100%],,53.4163,-6.3244,"gem_gogpt, gppd"
+139504,Huntstown power station,Gas,796.0,"MW, basis not stated",operating,2002.0,Energia Group Ltd [100%],Huntstown Power Company Limited,53.4119,-6.3261,"gem_gogpt, gppd"
+139505,Kilgarvan wind farm,Wind,45.0,"MW, basis not stated",operating,2007.0,Ørsted A/S [100%],,51.9326,-9.3254,"gem_wind, gppd"
+139506,Kill Hill,Wind,36.8,"MW, basis not stated",,2014.0,Brookfield Renewable Energy,,52.5394,-7.7745,gppd
+139507,Knockacummer wind farm,Wind,88.0,"MW, basis not stated",operating,2015.0,Greencoat Renewables; HitecVision,,52.2681,-9.1004,"gem_wind, gppd"
+139508,Knocknagoum wind farm,Wind,44.0,"MW, basis not stated",operating,2013.0,GLIL Infrastructure [100%],,52.3281,-9.5469,"gem_wind, gppd"
+139509,Largan Hill,Wind,5.9,"MW, basis not stated",,2000.0,B9,,53.9475,-8.5596,gppd
+139510,Lee,Hydro,27.0,"MW, basis not stated",,,ESBPG,,51.8833,-8.6333,gppd
+139511,Lenanavea,Wind,4.5,"MW, basis not stated",,2010.0,,,53.9241,-9.3505,gppd
+139512,Lisheen wind farm,Wind,36.0,"MW, basis not stated",operating,2009.0,Ørsted A/S,Vestas Wind Systems,52.7624,-7.7048,"gem_wind, gppd"
+139513,Mace Upper,Wind,2.4,"MW, basis not stated",,2009.0,,,53.7707,-8.971,gppd
+139514,Marina No ST,Gas,88.0,"MW, basis not stated",,,ESBPG,,51.9,-8.4458,gppd
+139515,Meentycat wind farm,Wind,72.0,"MW, basis not stated",operating,2014.0,SSE Renewables [100%],,54.8869,-7.8792,"gem_wind, gppd"
+139516,Monaincha wind farm,Wind,36.0,"MW, basis not stated",operating,2014.0,Greencoat Renewables [100%],,52.9346,-7.7311,"gem_wind, gppd"
+139517,Moneypoint power station,Coal,915.0,"MW, basis not stated",retired,1986.0,Electricity Supply Board,,52.6074,-9.4237,gppd
+139518,Mount Lucas wind farm,Wind,84.0,"MW, basis not stated",operating,2015.0,Bord na Móna PLC [100%],,53.2744,-7.2464,"gem_wind, gppd"
+139519,Mountain Lodge wind farm,Wind,32.0,"MW, basis not stated",operating,2008.0,Galetech Energy Services; ESB Group,,54.0018,-7.1239,"gem_wind, gppd"
+139520,Poolbeg power station,Gas,555.0,"MW, basis not stated",operating,1994.0,Electricity Supply Board [100%],,53.3396,-6.1867,"gem_gogpt, gppd"
+139521,Raheen Barr wind farm,Wind,19.0,"MW, basis not stated",operating,2003.0,EcoPower [100%],EcoPower,53.9002,-9.3575,"gem_wind, gppd"
+139522,Raheenleagh wind farm,Wind,35.0,"MW, basis not stated",operating,2016.0,Greencoat Renewables [50%]; ESB Group [50%],,52.7938,-6.3008,"gem_wind, gppd"
+139523,Rhode,Oil,104.0,"MW, basis not stated",,,Endesa,,53.3594,-7.213,gppd
+139524,Sealrock power station,Gas,170.0,"MW, basis not stated",operating,2005.0,Aughinish Alumina Ltd [100%],,52.6324,-9.0596,"gem_gogpt, gppd"
+139525,Sliabh Bawn wind farm,Wind,58.0,"MW, basis not stated",operating,2017.0,Greencoat Renewables; Bord na Móna PLC; Coillte,,53.7277,-8.0647,"gem_wind, gppd"
+139526,Tarbert power station,Oil,150.0,"MW, basis not stated",construction,2027.0,SSE Thermal Ltd [100%],,52.5895593,-9.3634468,"gem_gogpt, gppd"
+139527,Taurbeg wind farm,Wind,25.0,"MW, basis not stated",operating,2006.0,RES Group [100%],RES Group,52.2552,-9.1331,"gem_wind, gppd"
+139528,Tawnaghmore power station,Oil,104.0,"MW, basis not stated",operating,2003.0,SSE Thermal Ltd [100%],,54.193458,-9.220422,"gem_gogpt, gppd"
+139529,Tullynamoyle wind farm,Wind,24.0,"MW, basis not stated",operating,2017.0,Greencoat Renewables [100%]; EcoPower [100%],,54.228,-8.1255,"gem_wind, gppd"
+139530,Turlough Hill hydroelectric plant,Hydro,292.0,"MW, basis not stated",operating,1974.0,Electricity Supply Board [100%],,53.031,-6.397,"gem_hydro, gppd"
+139531,Tynagh power station,Gas,404.0,"MW, basis not stated",operating,2006.0,Tynagh Energy Ltd [100%],,53.1658,-8.381,"gem_gogpt, gppd"
+139532,West Offaly Power,"Other (biomass, waste, geothermal, ...)",137.0,"MW, basis not stated",,,ESBPG,,53.2735,-8.0403,gppd
+139533,Whitegate power station,Gas,445.0,"MW, basis not stated",operating,2010.0,Bord Gáis Energy Ltd [100%],,51.8161,-8.2511,"gem_gogpt, gppd"
+153183,Kilathmoy BESS,Storage (BESS),11.0,"MW, basis not stated",,2021.0,,Statkraft,52.490344,-9.342327,osm
+153184,Kelwin-2 BESS,Storage (BESS),26.0,"MW, basis not stated",,2021.0,,Statkraft,52.581391,-9.394212,osm
+153185,Kelwin-1 Compound,Storage (BESS),4.6,"MW, basis not stated",,2021.0,,Statkraft,52.581247,-9.39484,osm
+153186,Aghada BESS 2,Storage (BESS),150.0,"MW, basis not stated",,2024.0,,ESB Generation and Wholesale Markets,51.832479,-8.229869,osm
+153187,Aghada Battery Plant,Storage (BESS),19.0,"MW, basis not stated",,2022.0,,ESB Generation and Wholesale Markets,51.836783,-8.229007,osm
+153188,Shannonbridge 100 MW BESS,Storage (BESS),100.0,"MW, basis not stated",,,,Lumcloon Energy Limited,53.272013,-8.035007,osm
+153189,Shannonbridge B BESS,Storage (BESS),63.2,"MW, basis not stated",,,,Lumcloon Energy Limited,53.272959,-8.031615,osm
+153190,Lumcloon 100MW BESS,Storage (BESS),100.0,"MW, basis not stated",,,,Lumcloon Energy Limited,53.227378,-7.794699,osm
+153191,Killala BESS,Storage (BESS),10.8,"MW, basis not stated",,2022.0,,Greencoat Renewables,54.193872,-9.222748,osm
+153192,Irishtown North Energy Storage Facility,Storage (BESS),26.0,"MW, basis not stated",,,,Highfield Storage Ltd,53.539912,-7.372413,osm
+153194,Cushaling Wind Farm BESS,Storage (BESS),20.0,"MW, basis not stated",,2025.0,,Statkraft,53.289274,-7.088072,osm
+153195,Lisdrumdoagh Energy Storage Facility,Storage (BESS),60.0,"MW, basis not stated",,2022.0,,Highfield Storage Ltd,54.244314,-6.912246,osm
+153202,Avonbeg Battery Storage,Storage (BESS),16.0,"MW, basis not stated",,,,NTR,52.53784,-6.518178,osm
+153203,Gorey BESS,Storage (BESS),9.0,"MW, basis not stated",,,,NTR,52.649167,-6.271862,osm
+153204,Porterstown BESS,Storage (BESS),30.0,"MW, basis not stated",,2022.0,,Gore Street Energy,53.245058,-6.540769,osm
+153272,Kylemore Way BESS,Storage (BESS),30.0,"MW, basis not stated",,2023.0,,ESB Generation and Wholesale Markets,53.334819,-6.339968,osm
+153273,Gorman BESS,Storage (BESS),50.0,"MW, basis not stated",,2022.0,,Iberdrola,53.699349,-6.636258,osm
+153274,Southwall BESS,Storage (BESS),30.0,"MW, basis not stated",,2023.0,,ESB Generation and Wholesale Markets,53.338242,-6.203326,osm
+153275,Poolbeg BESS,Storage (BESS),75.0,"MW, basis not stated",,2023.0,,ESB Generation and Wholesale Markets,53.339467,-6.191264,osm
+153276,Stephenstown BESS,Storage (BESS),8.5,"MW, basis not stated",,2021.0,,RWE,53.601319,-6.188573,osm
+171812,Carriglong Solar Farm,Solar PV,32.7,MWdc,,2026.0,ESB Solar (Ireland) Limited,ESB Solar (Ireland) Limited,52.193761,-7.143875,osm
+181203,ISS Data Centre South (DCS),Data center,,,,,,,53.280694,-9.059757,osm_dc
+181727,Digital Realty DUB11,Data center,,,,,,Digital Realty,53.400144,-6.216441,osm_dc
+175252,Digital Realty DUB10,Data center,,,,,,Digital Realty,53.41227,-6.37054,osm_dc
+181970,,Data center,,,,,,,53.404923,-6.359483,osm_dc
+181974,,Data center,,,,,,,53.405989,-6.361217,osm_dc
+176490,Equinix DB4,Data center,,,,,,Equinix,53.411985,-6.351476,osm_dc
+175842,Equinix DB3,Data center,,,,,,Equinix,53.411131,-6.346532,osm_dc
+181997,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.403929,-6.36259,osm_dc
+182030,Elfordstown Earthstation,Data center,,,,,,National Space Centre Ltd,51.953509,-8.175627,osm_dc
+182049,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.293841,-6.349886,osm_dc
+182050,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.295115,-6.351039,osm_dc
+175241,Equinix Dublin DB1,Data center,,,,,,Equinix,53.29162,-6.415221,osm_dc
+182052,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.295065,-6.366875,osm_dc
+182105,Amazon Web Services DUB10/50/51,Data center,,,,,,Amazon Web Services,53.400432,-6.22049,osm_dc
+182106,,Data center,,,,,,,53.401717,-6.226371,osm_dc
+182107,,Data center,,,,,,,53.401422,-6.22551,osm_dc
+182108,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.402397,-6.219813,osm_dc
+175325,Eir Hosting Services,Data center,,,,,,Eir,53.295354,-6.415998,osm_dc
+177380,Amazon DUB-2,Data center,,,,,Keppel DC REIT,Amazon Web Services,53.291533,-6.416345,osm_dc
+176594,Eir Data Centre,Data center,,,,,,Eir Business,53.400094,-6.216808,osm_dc
+175789,Verizon Data Centre,Data center,,,,,,Verizon,53.407345,-6.222629,osm_dc
+176562,Vodafone Data Centre,Data center,,,,,,Vodafone,53.407881,-6.222544,osm_dc
+182198,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.405982,-6.225916,osm_dc
+175553,Cork Internet Exchange (CIX),Data center,,,,,,Cork Internet Exchange (CIX),51.903627,-8.512474,osm_dc
+175250,Equinix DB2,Data center,,,,,,Equinix,53.318486,-6.440983,osm_dc
+182763,Google,Data center,,,,,,Google,53.313648,-6.447446,osm_dc
+183083,Microsoft DUB03 / DUB04,Data center,,,,,,Microsoft,53.324834,-6.45426,osm_dc
+183084,Microsoft DUB05,Data center,,,,,,Microsoft,53.324157,-6.455481,osm_dc
+183172,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.402989,-6.363407,osm_dc
+183294,Microsoft DUB06,Data center,,,,,,Microsoft,53.322376,-6.439856,osm_dc
+183302,Meta Clonee 1 Data Center,Data center,,,,,,Meta,53.416931,-6.433079,osm_dc
+183328,Digital Realty Dublin DUB3,Data center,,,,,,Digital Realty,53.329628,-6.443032,osm_dc
+183330,Microsoft DUB07,Data center,,,,,,Microsoft,53.323074,-6.443538,osm_dc
+183354,Digital Realty DUB4,Data center,,,,,,Digital Realty,53.313893,-6.442061,osm_dc
+183355,Google,Data center,,,,,,Google,53.314787,-6.451078,osm_dc
+183414,Microsoft DSF,Data center,,,,,,Microsoft,53.320173,-6.43792,osm_dc
+183538,Meta Clonee 3 Data Center,Data center,,,,,,Meta,53.419823,-6.42569,osm_dc
+183540,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.404664,-6.365231,osm_dc
+183544,Digital Realty DUB3,Data center,,,,,,Digital Realty,53.313424,-6.442274,osm_dc
+183569,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.296214,-6.350686,osm_dc
+183571,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.407011,-6.225693,osm_dc
+175460,BT Application Hosting,Data center,,,,,,BT Ireland,53.29204,-6.4155,osm_dc
+183633,Microsoft DUB08,Data center,,,,,,Microsoft,53.322026,-6.443104,osm_dc
+183634,Microsoft DUB09,Data center,,,,,,Microsoft,53.323034,-6.447444,osm_dc
+183635,EdgeConneX,Data center,,,,,,EdgeConneX,53.328881,-6.454208,osm_dc
+179220,,Data center,,,,,,,53.406554,-6.358317,osm_dc
+183650,Digital Realty DUB2,Data center,,,,,,Digital Realty,53.33112,-6.362416,osm_dc
+175249,Digital Realty DUB1,Data center,,,,,,Digital Realty,53.3343,-6.365456,osm_dc
+183707,Microsoft DUB10,Data center,,,,,,Microsoft,53.321991,-6.447127,osm_dc
+183708,Microsoft DUB12,Data center,,,,,,Microsoft,53.320711,-6.446948,osm_dc
+183858,Meta Clonee 5 Data Center,Data center,,,,,,Meta,53.418148,-6.445799,osm_dc
+183878,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.294693,-6.368504,osm_dc
+183988,CyrusOne DUB1,Data center,,,,,,CyrusOne,53.316657,-6.456219,osm_dc
+184086,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.413758,-6.382171,osm_dc
+184229,,Data center,,,,,,,53.317963,-6.45394,osm_dc
+176472,Microsoft DUB13,Data center,,,,,,Microsoft,53.319636,-6.446658,osm_dc
+184231,,Data center,,,,,,,53.405371,-6.371708,osm_dc
+184233,EdgeConneX,Data center,,,,,,EdgeConneX,53.329686,-6.453678,osm_dc
+184324,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.405291,-6.227412,osm_dc
+184472,Microsoft DUB14,Data center,,,,,,Microsoft,53.321912,-6.451194,osm_dc
+184473,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.404919,-6.224993,osm_dc
+184474,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.409145,-6.22246,osm_dc
+184481,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.414536,-6.379257,osm_dc
+184482,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.416261,-6.378056,osm_dc
+184507,Amazon Web Services,Data center,,,,,,Amazon Web Services,53.704178,-6.382679,osm_dc
+184512,,Data center,,,,,,,53.331366,-6.38293,osm_dc
+184513,,Data center,,,,,,,53.33046,-6.38213,osm_dc
+184522,,Data center,,,,,,,53.407675,-6.350694,osm_dc
+184535,,Data center,,,planned,,,,53.410852,-6.320301,osm_dc
+184622,Microsoft DUB15,Data center,,,,,,Microsoft,53.320816,-6.451762,osm_dc
+175671,EXA Infrastructure,Data center,,,,,,EXA Infrastructure,53.400186,-6.217858,osm_dc
+184631,Meta Clonee 2 Data Center,Data center,,,,,,Meta,53.418326,-6.431674,osm_dc
+184632,Meta Clonee 6 Data Center,Data center,,,,,,Meta,53.41952,-6.447494,osm_dc
+184758,EdgeConnex DUB04,Data center,,,,,,EdgeConneX,53.326202,-6.459904,osm_dc
+184759,,Data center,,,,,,,53.318783,-6.453064,osm_dc
+178326,Digital Realty Dublin DUB4,Data center,,,,,,Digital Realty,53.329082,-6.443036,osm_dc
+184992,,Data center,,,,,,,53.398879,-6.217692,osm_dc
+185058,,Data center,,,,,,,53.405242,-6.370744,osm_dc
+185139,,Data center,,,,,,,53.409079,-6.220357,osm_dc
+185150,,Data center,,,,,,,53.328326,-6.461277,osm_dc
+185246,EPARK DC1,Data center,,,,,,,51.899291,-8.36767,osm_dc
+185339,,Data center,,,,,,,53.319342,-6.453746,osm_dc
+185350,,Data center,,,,,,,53.293584,-6.413676,osm_dc
+185396,,Data center,,,,,,,53.316074,-6.444102,osm_dc
+185397,,Data center,,,,,,,53.317195,-6.44428,osm_dc
+185398,,Data center,,,,,,,53.318392,-6.451111,osm_dc
+185617,,Data center,,,,,,,53.705155,-6.384246,osm_dc
+185622,,Data center,,,under construction,,,,53.329703,-6.381093,osm_dc
+185862,Echelon Data Centres,Data center,,,,,,,52.811866,-6.180217,osm_dc
+185863,Echelon Data Centres,Data center,,,,,,,52.811441,-6.178745,osm_dc
+185864,Ericsson,Data center,,,,,,,53.42971,-7.89893,osm_dc
+177068,Edgeconnex Dublin,Data center,,,,,,EdgeConneX,53.327447,-6.45398,osm_dc
+186119,Meta Clonee Data Center,Data center,,,,,,,53.417706,-6.437934,osm_dc
+186348,Irish Centre for High-End Computing,Data center,,,,,,,53.3426,-6.239382,wikidata_dc
+220148,Ballinknockane solar farm,Solar PV,61.0,MWdc,construction,,Neoen SA,,52.5826,-9.048,gem_gspt
+220149,Ballinrea solar farm,Solar PV,65.0,MWdc,construction,2026.0,Ørsted A/S [100%],Ørsted,51.8393,-8.4094,gem_gspt
+220152,Beaulieu PV solar project,Solar PV,4.0,"MW, basis not stated",operating,,,,53.7281,-6.2935,gem_gspt
+220154,Castlekelly solar project,Solar PV,4.0,"MW, basis not stated",operating,,,,52.6332,-7.0205,gem_gspt
+220158,Crossfield solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,52.154,-8.7079,gem_gspt
+220161,Drumgarriff South solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,51.9862,-8.5404,gem_gspt
+220163,Garrenleen solar farm,Solar PV,81.0,"MW, basis not stated",construction,2026.0,Ørsted A/S [100%],Ørsted,52.8373,-6.9166,gem_gspt
+220167,Hortland PV solar project,Solar PV,14.0,"MW, basis not stated",operating,,,,53.3778,-6.7946,gem_gspt
+220171,Lehinch solar project,Solar PV,4.0,"MW, basis not stated",operating,,,,53.3441,-7.5795,gem_gspt
+220173,Macallian solar project,Solar PV,9.0,"MW, basis not stated",operating,,,,52.5396,-6.519,gem_gspt
+220180,Shanagraigue solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,51.806,-8.438,gem_gspt
+259293,Acres wind farm,Wind,17.0,"MW, basis not stated",operating,2015.0,BlackRock Inc [100%],Element Power,54.5257,-8.1876,gem_wind
+259294,Airoshin wind farm,Wind,12.0,"MW, basis not stated",operating,2007.0,Energia Group Ltd [100%],,54.693,-8.4896,gem_wind
+259295,Amazon Cork wind farm,Wind,23.2,"MW, basis not stated",operating,2020.0,Amazon.com Inc [100%],,51.8656,-8.3904,gem_wind
+259296,Amazon Donegal wind farm,Wind,91.0,"MW, basis not stated",construction,,Amazon.com Inc [100%],,54.6752,-8.1304,gem_wind
+259297,An Cnoc wind farm,Wind,12.0,"MW, basis not stated",operating,2018.0,Greencoat Renewables [100%],Enercon,52.6475,-7.5303,gem_wind
+259298,Ardderroo wind farm,Wind,91.0,"MW, basis not stated",operating,2023.0,Amazon,,53.3421,-9.298,gem_wind
+259299,Arklow Bank wind farm,Wind,25.0,"MW, basis not stated",operating,2004.0,GE Power [100%],GE Power,52.789,-5.949,gem_wind
+259300,Athea wind farm,Wind,34.0,"MW, basis not stated",operating,2014.0,SSE Renewables [100%],Airtricity,52.4434,-9.2927,gem_wind
+259301,Ballybane wind farm,Wind,48.0,"MW, basis not stated",operating,2008.0,Greencoat Renewables [100%],Greencoat Renewables,51.6319,-9.3758,gem_wind
+259302,Ballybay wind farm,Wind,14.0,"MW, basis not stated",operating,2017.0,Gaelectric Developments Ltd [100%],,52.6579,-7.507,gem_wind
+259303,Ballycadden wind farm,Wind,24.0,"MW, basis not stated",operating,2013.0,Impax Asset Management Group PLC [49%]; TD Greystone Infrastructure Fund [51%],Galetech Energy Services,52.6549,-6.5233,gem_wind
+259304,Ballycumber wind farm,Wind,19.0,"MW, basis not stated",operating,2019.0,NTR PLC [100%],,52.7996,-6.4635,gem_wind
+259305,Ballylongford wind farm,Wind,25.2,"MW, basis not stated",construction,2026.0,Energia Group Ltd,,52.5372,-9.517,gem_wind
+259307,Barnesmore wind farm,Wind,15.0,"MW, basis not stated",operating,1997.0,Iberdrola Renovables Energia SA [100%],,54.6976,-7.9378,gem_wind
+259309,Bawnmore wind farm,Wind,24.0,"MW, basis not stated",operating,2011.0,Enerco Energy [100%],,51.9534,-8.914,gem_wind
+259310,Beam Hill wind farm,Wind,14.0,"MW, basis not stated",operating,2006.0,HitecVision,Vestas Wind Systems,55.199,-7.4406,gem_wind
+259311,Beenanaspuck and Tobertoreen wind farm,Wind,23.2,"MW, basis not stated",operating,2020.0,,,52.4344,-9.2222,gem_wind
+259313,Black Lough wind farm,Wind,14.0,"MW, basis not stated",operating,2020.0,SMR International Windparks Ltd [100%],,54.2854,-8.4645,gem_wind
+259315,Booltiagh wind farm,Wind,32.0,"MW, basis not stated",operating,2005.0,Brookfield Renewable Partners LP [100%],,52.7836,-9.2439,gem_wind
+259316,Boolynagleragh wind farm,Wind,37.0,"MW, basis not stated",operating,2020.0,GLIL Infrastructure [100%],,52.7786,-9.1493,gem_wind
+259318,Bunnyconnellan wind farm,Wind,28.0,"MW, basis not stated",operating,2020.0,NTR PLC [100%],RES Group,54.1088,-9.0278,gem_wind
+259319,Buttevant wind farm,Wind,19.0,"MW, basis not stated",operating,2017.0,DP Energy [100%],,52.2332,-8.6705,gem_wind
+259320,Cahercullenagh wind farm,Wind,25.0,"MW, basis not stated",operating,,,,52.1717,-9.3215,gem_wind
+259321,Caherdowney wind farm,Wind,10.0,"MW, basis not stated",operating,2012.0,Energia Renewables,Energia Renewables,52.0017,-9.121,gem_wind
+259322,Cappawhite A wind farm,Wind,50.0,"MW, basis not stated",operating,2017.0,ESB Group [100%],ESB Group,52.6043,-8.1667,gem_wind
+259323,Cark wind farm,Wind,15.0,"MW, basis not stated",operating,1998.0,Octopus Renewables Ltd [100%],,54.8852,-7.8793,gem_wind
+259324,Carnsore wind farm,Wind,12.0,"MW, basis not stated",operating,2002.0,Electric Supply Board (ESB) [100%],,52.1801,-6.3601,gem_wind
+259325,Carrickallen wind farm,Wind,21.0,"MW, basis not stated",operating,2019.0,Galetech Group [50%]; Greencoat Renewables [50%],,53.9836,-7.1358,gem_wind
+259326,Carrigcannon wind farm,Wind,23.0,"MW, basis not stated",operating,2011.0,Enercon [100%],,52.0701,-8.901,gem_wind
+259327,Carrigdangan wind farm,Wind,54.0,"MW, basis not stated",operating,2021.0,Enerco Energy [100%],,51.8363,-9.0398,gem_wind
+259328,Carrowleagh wind farm,Wind,37.0,"MW, basis not stated",operating,2012.0,Union Investment [100%],,54.1392,-8.9573,gem_wind
+259330,Castlepook wind farm,Wind,33.0,"MW, basis not stated",operating,2018.0,ESB Group; Coillte,,52.2905,-8.5612,gem_wind
+259331,Clahane wind farm,Wind,55.0,"MW, basis not stated",operating,2008.0,Renewables Infrastructure Group LTD (TRIG) [100%],,52.3641,-9.5397,gem_wind
+259332,Cloghan wind farm,Wind,34.0,"MW, basis not stated",operating,2023.0,Greencoat Renewables,,53.2249,-7.8826,gem_wind
+259333,Cloghaneleskirt wind farm,Wind,11.5,"MW, basis not stated",operating,,,,52.2038,-9.3234,gem_wind
+259335,Clogheravaddy wind farm,Wind,11.0,"MW, basis not stated",operating,2019.0,ABO Wind AG [100%],,54.7058,-8.2748,gem_wind
+259336,Cloncreen wind farm,Wind,76.0,"MW, basis not stated",operating,2022.0,Bord na Móna PLC [100%],,53.2645,-7.0981,gem_wind
+259337,Coollegrean wind farm,Wind,18.0,"MW, basis not stated",operating,2018.0,NTR PLC [100%],Nordex,52.2575,-9.2725,gem_wind
+259339,Cordal wind farm,Wind,90.0,"MW, basis not stated",operating,2018.0,Greencoat Renewables [100%],General Electric,52.2416,-9.2864,gem_wind
+259340,Corkermore wind farm,Wind,10.0,"MW, basis not stated",operating,2011.0,Energia Renewables [100%],,54.7146,-8.3589,gem_wind
+259341,Crossmore wind farm,Wind,25.2,"MW, basis not stated",construction,2026.0,Energia Group Ltd,,52.6867,-9.2779,gem_wind
+259342,Culliagh wind farm,Wind,12.0,"MW, basis not stated",operating,2000.0,SSE Renewables [100%],,54.8679,-7.8939,gem_wind
+259343,Currragh wind farm,Wind,18.0,"MW, basis not stated",operating,2009.0,SSE Renewables [100%],,52.0116,-9.1362,gem_wind
+259344,Cushaling wind farm,Wind,56.0,"MW, basis not stated",construction,,Statkraft AS [100%],,53.2215,-7.6942,gem_wind
+259345,Derragh wind farm,Wind,12.0,"MW, basis not stated",operating,2019.0,Mudkar [100%],,51.8715,-9.1445,gem_wind
+259346,Derrinlough wind farm,Wind,105.0,"MW, basis not stated",operating,2024.0,Bord na Móna PLC [100%],,53.2246,-7.8328,gem_wind
+259347,Dromadda Beg wind farm,Wind,10.0,"MW, basis not stated",operating,2018.0,Innogy Renewables [100%],RWE,52.4496,-9.4788,gem_wind
+259348,Dromdeveen wind farm,Wind,28.0,"MW, basis not stated",operating,2011.0,Enerco Energy [100%],,52.3297,-9.0563,gem_wind
+259349,Drumlough Hill wind farm,Wind,10.0,"MW, basis not stated",operating,2010.0,Energia Renewables [100%],,55.2012,-7.4438,gem_wind
+259350,Dunneill wind farm,Wind,11.0,"MW, basis not stated",operating,2010.0,SSE Renewables [100%],,54.2145,-8.8562,gem_wind
+259351,Esk wind farm,Wind,23.0,"MW, basis not stated",operating,2021.0,Amazon.com Inc [100%],,52.047,-8.7293,gem_wind
+259352,Galway wind farm,Wind,174.0,"MW, basis not stated",operating,2017.0,SSE Renewables [100%]; SSE Renewables [50%]; Coillte [50%],SSE Renewables; Greencoat Renewables,53.358,-9.3693,gem_wind
+259354,Gartnaneane wind farm,Wind,15.0,"MW, basis not stated",operating,2004.0,SSE Renewables [100%],,53.9449,-6.9381,gem_wind
+259356,Gibbet Hill wind farm,Wind,15.0,"MW, basis not stated",operating,2013.0,Union Investment [100%],,52.6806,-6.5652,gem_wind
+259357,Glanaruddery wind farm,Wind,36.0,"MW, basis not stated",operating,2018.0,Greencoat Renewables [100%],EnergyPro Asset Management,52.3094,-9.4567,gem_wind
+259358,Glanlee wind farm,Wind,32.0,"MW, basis not stated",operating,2007.0,Enerco Energy [100%],,51.9285,-9.3209,gem_wind
+259359,Glencarbry wind farm,Wind,36.0,"MW, basis not stated",operating,2017.0,Greencoat Renewables [100%],Nordex,52.6244,-8.0905,gem_wind
+259360,Glenmore wind farm,Wind,24.0,"MW, basis not stated",operating,2019.0,Enerco Energy [100%],,52.7625,-9.2569,gem_wind
+259362,Glentanemacelligot wind farm,Wind,15.0,"MW, basis not stated",operating,2010.0,Greencoat Renewables [100%],,52.2149,-8.9989,gem_wind
+259363,Gneeves wind farm,Wind,10.0,"MW, basis not stated",operating,2006.0,Ørsted A/S,Brookfield Renewable Power Fund,52.0149,-9.1237,gem_wind
+259364,Gortahile wind farm,Wind,20.0,"MW, basis not stated",operating,2010.0,HitecVision,Nordex,52.8159,-7.0675,gem_wind
+259365,Grouse Lodge wind farm,Wind,15.0,"MW, basis not stated",operating,2011.0,ESB Group [100%],,52.5216,-9.1044,gem_wind
+259366,Grousemount wind farm,Wind,100.0,"MW, basis not stated",operating,2020.0,ESB Group [100%],,51.8721,-9.3136,gem_wind
+259367,Grove Hill wind farm,Wind,16.1,"MW, basis not stated",operating,,,,54.2439,-6.9122,gem_wind
+259368,Gweedore wind farm,Wind,18.0,"MW, basis not stated",operating,2019.0,ESB Group [100%],,55.0603,-8.216,gem_wind
+259369,Inchincoosh wind farm,Wind,33.0,"MW, basis not stated",operating,2009.0,Ørsted A/S [100%],,51.9339,-9.3495,gem_wind
+259370,Kilathmoy wind farm,Wind,23.0,"MW, basis not stated",operating,2020.0,Statkraft AS [100%],,52.6759,-8.5511,gem_wind
+259372,Killala Community wind farm,Wind,20.0,"MW, basis not stated",operating,2020.0,Greencoat Renewables [100%],,54.1976,-9.2317,gem_wind
+259373,Killaveenoge wind farm,Wind,25.0,"MW, basis not stated",operating,2017.0,GLIL Infrastructure [100%],Nordex,51.6663,-9.1803,gem_wind
+259374,Kingsmountain wind farm,Wind,25.0,"MW, basis not stated",operating,2003.0,SSE Renewables [100%],Airtricity,54.1991,-8.7988,gem_wind
+259376,Knockalough wind farm,Wind,35.0,"MW, basis not stated",operating,2018.0,GLIL Infrastructure [100%],,53.3061,-9.2591,gem_wind
+259377,Knockawarriga wind farm,Wind,23.0,"MW, basis not stated",operating,2008.0,Ørsted A/S [100%],,52.3433,-9.213,gem_wind
+259380,Leanamore wind farm,Wind,18.0,"MW, basis not stated",operating,2018.0,SSE Renewables [100%],,52.5559,-9.4208,gem_wind
+259382,Leitir Guingaid wind farm,Wind,44.0,"MW, basis not stated",operating,2014.0,GLIL Infrastructure [100%],,53.2865,-9.2091,gem_wind
+259383,Lenalea wind farm,Wind,30.0,"MW, basis not stated",operating,2023.0,SSE Renewables [50%]; FuturEnergy Ireland [50%],SSE Renewables,54.9489,-7.7365,gem_wind
+259384,Letteragh wind farm,Wind,14.0,"MW, basis not stated",operating,2019.0,Greencoat Renewables [100%],Enercon,52.7807,-9.1985,gem_wind
+259386,Lissycasey wind farm,Wind,13.4,"MW, basis not stated",operating,,,,52.7599,-9.2076,gem_wind
+259387,Magheramore wind farm,Wind,43.0,"MW, basis not stated",operating,2019.0,GLIL Infrastructure [100%],,53.7666,-8.9029,gem_wind
+259388,Mauricetown wind farm,Wind,13.8,"MW, basis not stated",operating,2020.0,Highland Wind Energy Ltd,,52.3412,-9.0434,gem_wind
+259389,Meenadreen wind farm,Wind,95.0,"MW, basis not stated",operating,2017.0,Energia Renewables [100%],Nordex,54.6621,-7.9456,gem_wind
+259390,Meenbog wind farm,Wind,91.0,"MW, basis not stated",operating,2022.0,GLIL Infrastructure [100%],,54.8001,-7.779,gem_wind
+259392,Meenwaun wind farm,Wind,10.0,"MW, basis not stated",operating,2018.0,Element Power [100%],,53.1681,-7.9242,gem_wind
+259393,Milestone wind farm,Wind,13.0,"MW, basis not stated",operating,2018.0,SUSI Partners AG [100%],ABO Wind,52.6794,-8.0863,gem_wind
+259394,Moanmore wind farm,Wind,13.0,"MW, basis not stated",operating,2004.0,Kilrush Energy Ltd [100%],,52.6762,-9.4931,gem_wind
+259395,Moanvane wind farm,Wind,57.6,"MW, basis not stated",operating,2024.0,Commerz Real AG,,53.3425,-7.6139,gem_wind
+259397,Moneypoint wind farm,Wind,17.0,"MW, basis not stated",operating,2017.0,ESB Group [100%],,52.6094,-9.4291,gem_wind
+259400,Muingnaminnane wind farm,Wind,15.0,"MW, basis not stated",operating,2008.0,Saorgus Energy Ltd [100%],,52.2904,-9.5383,gem_wind
+259401,Old Mill wind farm,Wind,17.0,"MW, basis not stated",operating,2016.0,Storm [100%],,54.0833,-6.8607,gem_wind
+259402,Oweninny wind farm,Wind,176.0,"MW, basis not stated",operating,2019.0,ESB Group; Bord na Móna PLC,,54.1444,-9.7427,gem_wind
+259405,Raragh 2 wind farm,Wind,11.5,"MW, basis not stated",operating,2019.0,BlackRock Investment Management,,53.9316,-7.5866,gem_wind
+259406,Rathcahill wind farm,Wind,13.0,"MW, basis not stated",operating,2011.0,SSE Renewables [100%],,52.3834,-9.1306,gem_wind
+259407,Richfield wind farm,Wind,27.0,"MW, basis not stated",operating,2006.0,SSE Renewables [100%],,52.2151,-6.5918,gem_wind
+259408,Scartaglen wind farm,Wind,35.0,"MW, basis not stated",operating,2017.0,Bord Gáis Energy Ltd [100%],Scart Energy,52.1623,-9.3152,gem_wind
+259409,Sheskin wind farm,Wind,16.8,"MW, basis not stated",construction,,ABO Wind AG,,54.1194,-9.5794,gem_wind
+259411,Slievecallan East wind farm,Wind,28.0,"MW, basis not stated",operating,2017.0,Brookfield Renewable Partners LP [100%],Nordex,52.8372,-9.2845,gem_wind
+259412,Slievecallan West wind farm,Wind,45.0,"MW, basis not stated",operating,2017.0,GLIL Infrastructure [100%],Nordex,52.8372,-9.2845,gem_wind
+259413,Snugborough wind farm,Wind,14.0,"MW, basis not stated",operating,2003.0,Platina Partners LLP [100%],,54.1401,-7.6141,gem_wind
+259414,Sorne wind farm,Wind,32.0,"MW, basis not stated",operating,2006.0,Ørsted A/S [100%],Bord Gáis Energy,55.1295,-7.3636,gem_wind
+259415,Stacks Mountain wind farm,Wind,25.3,"MW, basis not stated",construction,,Enerco Energy,,52.0168,-9.6821,gem_wind
+259416,Taghart wind farm,Wind,23.0,"MW, basis not stated",operating,2022.0,Statkraft AS [100%],,53.9471,-6.885,gem_wind
+259418,Teevurcher wind farm,Wind,10.0,"MW, basis not stated",operating,2017.0,NTR PLC [100%],Natural Power,53.8852,-6.9174,gem_wind
+259419,Tournafulla wind farm,Wind,20.0,"MW, basis not stated",operating,2018.0,SSE Renewables [100%],,52.3844,-9.1488,gem_wind
+259420,Tullabrack wind farm,Wind,14.0,"MW, basis not stated",operating,2017.0,Temporis Capital Ltd [100%],EnergyPro,52.6853,-9.4863,gem_wind
+259421,Tullahennel wind farm,Wind,37.0,"MW, basis not stated",operating,2018.0,GE Power [100%],,52.546,-9.475,gem_wind
+259422,Tullynahaw wind farm,Wind,22.0,"MW, basis not stated",operating,2010.0,ESB Group [100%],,54.1167,-8.1336,gem_wind
+259424,Tursillagh wind farm,Wind,15.0,"MW, basis not stated",operating,2000.0,Saorgus Energy Ltd [100%],,52.3145,-9.5996,gem_wind
+259425,Versicherungskammer wind farm,Wind,17.5,"MW, basis not stated",construction,,Versicherungskammer Group [100%],,53.1158,-9.2717,gem_wind
+259426,Woodhouse wind farm,Wind,20.0,"MW, basis not stated",operating,2015.0,ESB Group [100%],,52.0813,-7.7764,gem_wind
+259427,Yellow River wind farm,Wind,100.0,"MW, basis not stated",operating,2024.0,SSE Renewables [100%],,53.3496,-7.199,gem_wind
+267613,Cathaleen's Fall hydroelectric plant,Hydro,45.0,"MW, basis not stated",operating,1952.0,ESB Group,ESB Group,54.4995,-8.1741,gem_hydro
+267614,Poulaphuca hydroelectric plant,Hydro,38.0,"MW, basis not stated",operating,1944.0,Electricity Supply Board [100%],Electricity Supply Board,53.1204,-6.5836,gem_hydro
+271241,Dublin Waste power station,"Other (biomass, waste, geothermal, ...)",68.0,"MW, basis not stated",operating,2017.0,Universities Superannuation Scheme Ltd [50%]; Encyclis Ltd [50%],Kanadevia Inova,53.3387,-6.2004,gem_bioenergy
+271261,Edenderry power station,"Other (biomass, waste, geothermal, ...)",38.4,"MW, basis not stated",operating,2000.0,Bord na Móna PLC [100%],Bord na Móna,53.291114,-7.085613,gem_bioenergy
+272637,Meath power station,"Other (biomass, waste, geothermal, ...)",17.0,"MW, basis not stated",operating,2011.0,Indaver NV [100%],Indaver,53.676937,-6.391983,gem_bioenergy
+273543,Tarbert power station,"Other (biomass, waste, geothermal, ...)",300.0,"MW, basis not stated",construction,2027.0,SSE Thermal Ltd [100%],,52.5895593,-9.3634468,gem_bioenergy
+278409,Castlelost Flexgen power station,Gas,275.0,"MW, basis not stated",operating,2024.0,Lumcloon Energy Ltd [100%],,53.3994,-7.3207,gem_gogpt
+278410,Corduff Flexgen power station,Gas,63.5,"MW, basis not stated",operating,2024.0,Electricity Supply Board [100%],,53.3911,-6.3748,gem_gogpt
+278413,Echelon DUB10 power station,Gas,266.4,"MW, basis not stated",operating,2026.0,Echelon Data Centres Ltd [100%],,53.330866,-6.3835984,gem_gogpt
+278414,Echelon DUB20 power station,Gas,249.0,"MW, basis not stated",construction,2027.0,Echelon Data Centres Ltd [100%],,52.8114688,-6.1740655,gem_gogpt
+278415,Grange Castle Echelon power station,Gas,120.0,"MW, basis not stated",operating,2025.0,Echelon Data Centres Ltd [100%],,53.3283366,-6.4341545,gem_gogpt
+278416,Great Island power station,Gas,460.0,"MW, basis not stated",operating,2015.0,SSE Thermal Ltd [100%],,52.281,-6.991,gem_gogpt
+278419,Microsoft Dublin Data Center power station,Oil,258.2,"MW, basis not stated",operating,2026.0,Microsoft Ireland Operations Ltd [100%],,53.32254,-6.44026,gem_gogpt
+278420,Moneypoint power station,Oil,915.0,"MW, basis not stated",operating,2025.0,Electricity Supply Board [100%],,52.60795,-9.424255,gem_gogpt
+278421,Monksland power station,Gas,100.0,"MW, basis not stated",construction,2026.0,Greener Ideas Ltd [100%],,53.42285,-7.98857,gem_gogpt
+278422,North Wall power station,Gas,210.0,"MW, basis not stated",operating,2023.0,Electricity Supply Board [100%],,53.3502,-6.2111,gem_gogpt
+278424,Profile Park power station,Gas,100.0,"MW, basis not stated",construction,2026.0,Greener Ideas Ltd [100%],,53.3146967,-6.4425247,gem_gogpt
+278425,Rhode power station,Gas,104.0,"MW, basis not stated",operating,2004.0,SSE Thermal Ltd [100%],,53.359139,-7.213056,gem_gogpt
+278426,Ringsend Flexgen power station,Gas,65.0,"MW, basis not stated",operating,,Electricity Supply Board [100%],,53.338684,-6.2048617,gem_gogpt
+278428,Shannonbridge power station,Oil,264.0,"MW, basis not stated",operating,2024.0,Electricity Supply Board [100%],,53.2723,-8.0393,gem_gogpt
+278433,Winthrop Dublin power station,Gas,59.4,"MW, basis not stated",operating,2024.0,,Winthrop,53.31793,-6.46189,gem_gogpt
+281937,Ballynilard Solar Farm,Solar PV,4.0,"MW, basis not stated",,2025.0,,Elgin Energy,52.468762,-8.190087,osm

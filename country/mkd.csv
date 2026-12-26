@@ -1,0 +1,25 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+65478,Oslomej solar farm,Solar PV,118.7,"MW, basis not stated",construction,,Renalfa IPP; Fortis Energy Electric [100%],,41.56973,21.011052,"gem_gspt, osm"
+65540,Skopje solar farm,Solar PV,17.0,"MW, basis not stated",operating,2022.0,GEN-I doo [100%],,41.813326,22.00536,"gem_gspt, osm"
+140067,Bitola power station,Coal,699.0,"MW, basis not stated",operating,1982.0,REK Bitola [100%],,41.05832,21.484266,"gem_coal, gppd"
+140068,Globocica hydroelectric plant,Hydro,42.0,"MW, basis not stated",operating,1965.0,Elektrani na Severna Makedonija AD,Elektrani na Severna Makedonija,41.3371,20.6347,"gem_hydro, gppd"
+140069,Kalimantsi Hydroelectric Power Plant Macedonia,Hydro,12.6,"MW, basis not stated",,,,,41.9712,22.5781,gppd
+140070,Kozjak hydroelectric plant (North Macedonia),Hydro,82.0,"MW, basis not stated",operating,2004.0,Elektrani na Severna Makedonija AD [100%],,41.8805,21.1918,"gem_hydro, gppd"
+140071,Matka Hydroelectric Power Plant Macedonia,Hydro,9.6,"MW, basis not stated",,,,,41.9528,21.2982,gppd
+140072,Oslomej power station,Coal,125.0,"MW, basis not stated",operating,1980.0,REK Oslomej [100%],,41.582,21.0,"gem_coal, gppd"
+140074,Spilje hydroelectric plant,Hydro,84.0,"MW, basis not stated",operating,1969.0,Elektrani na Severna Makedonija AD [100%],,41.4934,20.5031,"gem_hydro, gppd"
+140075,Sveta Petka hydroelectric plant,Hydro,36.0,"MW, basis not stated",operating,2012.0,Elektrani na Severna Makedonija AD,Elektrani na Severna Makedonija,41.9249,21.2647,"gem_hydro, gppd"
+140076,Tikveš hydroelectric plant,Hydro,114.0,"MW, basis not stated",operating,1966.0,Elektrani na Severna Makedonija AD [100%],,41.4046,21.9367,"gem_hydro, gppd"
+140077,Vrben Hydroelectric Power Plant Macedonia,Hydro,12.8,"MW, basis not stated",,,,,41.7166,20.7219,gppd
+140078,Vrutok hydroelectric plant,Hydro,166.0,"MW, basis not stated",operating,1957.0,Elektrani na Severna Makedonija AD [100%],,41.7706,20.8383,"gem_hydro, gppd"
+181348,Elektra,Data center,,,,,,,42.149829,21.298592,osm_dc
+177726,,Data center,,,,,,ФИНКИ,42.004205,21.409337,osm_dc
+185056,:IW Connect,Data center,,,,,,,41.026922,21.304064,osm_dc
+232677,Novaci solar farm,Solar PV,55.0,"MW, basis not stated",operating,2023.0,Mey Energy,,41.0283,21.4859,gem_gspt
+260290,Bogdanci (ESM) wind farm,Wind,37.0,"MW, basis not stated",operating,2015.0,Elektrani na Severna Makedonija AD [100%],Elektrani na Severna Makedonija,41.2284,22.5594,gem_wind
+260291,Bogoslovec wind farm,Wind,36.0,"MW, basis not stated",operating,2023.0,BNB Kompani [65%]; Green for Growth Fund (GGF) [35%],,41.7993,22.0346,gem_wind
+260292,Goldwind wind farm,Wind,43.0,"MW, basis not stated",construction,,Goldwind,,42.0009,21.4335,gem_wind
+260293,Perun wind farm,Wind,30.0,"MW, basis not stated",construction,,,,41.197,22.5387,gem_wind
+260294,Štip wind farm,Wind,400.0,"MW, basis not stated",construction,,Alcazar Energy,,41.725,22.4074,gem_wind
+279057,Negotino power station,Oil,198.0,"MW, basis not stated",operating,1978.0,Elektrani na Severna Makedonija AD [0%]; TEC Negotino JSC [100%],,41.483333,22.1,gem_gogpt
+279058,Skopje CHP power station,Gas,220.0,"MW, basis not stated",operating,2012.0,TE-TO AD Skopje [100%],,41.994516,21.452828,gem_gogpt

@@ -1,0 +1,79 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+8769,Canoa Solar Park,Solar PV,25.0,MWac,operating,2020.0,,Emerald Solar Energy,18.344686,-71.129477,"gem_gspt, gppd, osm"
+8770,Montecristi Solar Park,Solar PV,58.0,MWdc,operating,2018.0,Blue Elephant Energy AG (BEE) [100%],Blue Elephant Energy AG (BEE),19.707268,-71.378536,"gem_gspt, gppd, osm"
+8771,Monte Plata Solar Plant,Solar PV,72.2,"MW, basis not stated",operating,2016.0,MPC Caribbean Clean Energy [100%],MPC Caribbean Clean Energy,18.819178,-69.790063,"gem_gspt, gppd, osm"
+24040,,Solar PV,1.5,"MW, basis not stated",,,,,18.354018,-70.830574,osm
+24045,Aeropuerto Internacional del Cibao solar farm,Solar PV,3.0,MWdc,operating,2019.0,Aeropuerto Internacional Cibao SA [100%],Aeropuerto Internacional Cibao,19.404124,-70.607293,"gem_gspt, osm"
+24047,Calabaza solar farm,Solar PV,50.6,MWac,operating,2023.0,Grupo Rensa [100%],,18.308631,-70.392881,"gem_gspt, osm"
+24048,Bayasol Photovoltaic solar farm,Solar PV,50.0,MWac,operating,2021.0,AES Corp [100%],AES,18.325527,-70.441257,"gem_gspt, osm"
+24049,Parque Fotovoltaico Santanasol,Solar PV,65.0,"MW, basis not stated",,,,,18.280438,-70.233879,osm
+24050,Girasol Solar Park,Solar PV,120.0,MWac,operating,2021.0,Empresa Generadora de Electricidad Haina SA [100%],Empresa Generadora de Electricidad Haina,18.334605,-70.195118,"gem_gspt, osm"
+24057,Parque Solar Fotovoltaico Martí,Solar PV,43.0,"MW, basis not stated",,2025.0,,,18.629231,-69.921805,osm
+24058,La Victoria Solar Facility,Solar PV,58.0,MWac,operating,2024.0,Isofoton [100%],Isofoton,18.612734,-69.85524,"gem_gspt, osm"
+24067,Maranatha Santo Domingo Este solar farm,Solar PV,10.0,"MW, basis not stated",operating,,Maranatha Energy Investment [100%],,18.491077,-69.756455,"gem_gspt, osm"
+24068,Mirasol solar farm,Solar PV,100.0,MWac,construction,,AES Corp [100%],AES Dominicana Renewable Energy,18.563232,-69.713624,"gem_gspt, osm"
+24072,Mata De Palma Washington Solar Park,Solar PV,150.0,MWac,operating,2019.0,Gamesa Electric [100%]; Washington Capital Global Finance,Gamesa Electric; WCGF Solar; Energia Renovable BAS,18.650035,-69.596814,"gem_gspt, osm"
+24073,Quisqueya Solar,Solar PV,1.5,"MW, basis not stated",,2015.0,,EgeHaina,18.490644,-69.349259,osm
+24236,FV3 solar farm,Solar PV,24.6,MWdc,operating,2023.0,Consorcio Energético Punta Cana-Macao SA [100%],,18.68618,-68.488263,"gem_gspt, osm"
+135970,Andrés power station,Gas,319.0,"MW, basis not stated",operating,2003.0,Estrella-Linda Group [15%]; AES Andrés DR SA [85%],AES Andrés DR,18.4074,-69.6343,"gem_gogpt, gppd"
+135971,Barahona power station,Coal,52.0,"MW, basis not stated",operating,2001.0,Empresa Generadora de Electricidad Haina SA [100%],,18.221103,-71.086721,"gem_coal, gppd"
+135972,Río Haina power station,Oil,100.0,"MW, basis not stated",operating,1998.0,Empresa Generadora de Electricidad Haina SA [100%],,18.424206,-70.020622,"gem_gogpt, gppd"
+135973,Itabo power station,Coal,260.0,"MW, basis not stated",operating,1984.0,Empresa Generadora de Electricidad Itabo SA [100%],,18.405797,-70.027169,"gem_coal, gppd"
+135974,Jiguey 1,Hydro,49.49,"MW, basis not stated",,,EGEHID,,18.5464,-70.3772,gppd
+135975,Los Cocos wind farm,Wind,87.3,"MW, basis not stated",operating,2011.0,Empresa Generadora de Electricidad Haina SA [100%],Empresa Generadora de Electricidad Haina,17.8842,-71.2705,"gem_wind, gppd"
+135976,Metaldom,Oil,42.0,"MW, basis not stated",,,EGE-Haina,,18.4361,-69.947,gppd
+135977,Monte Rio power station,Oil,101.4,"MW, basis not stated",operating,2003.0,Lear Investments SA [100%],,18.35137,-70.8325,"gem_gogpt, gppd"
+135978,Palomino hydroelectric plant,Hydro,90.0,"MW, basis not stated",operating,2012.0,Empresa de Generación Hidroeléctrica Dominicana (EGEHID) [100%],,18.8078,-70.9872,"gem_hydro, gppd"
+135979,Quisqueya 2,Oil,430.0,"MW, basis not stated",,,EGE-Haina,,18.4931,-69.3509,gppd
+135980,Sultana del Este power station,Oil,153.9,"MW, basis not stated",operating,2001.0,Empresa Generadora de Electricidad Haina SA [100%],,18.44793,-69.313378,"gem_gogpt, gppd"
+135981,Tavera hydroelectric plant,Hydro,80.0,"MW, basis not stated",operating,1973.0,Empresa de Generación Hidroeléctrica Dominicana (EGEHID) [100%],,19.2879,-70.7238,"gem_hydro, gppd"
+181781,Microsoft,Data center,,,,,,Microsoft,18.472581,-69.941186,osm_dc
+205381,Brazo Derecho solar farm,Solar PV,3.0,MWdc,operating,2024.0,Empresa de Generación Hidroeléctrica Dominicana (EGEHID),,19.5755,-70.9913,gem_gspt
+205382,CEPM solar farm,Solar PV,7.2,MWac,operating,2022.0,Consorcio Energético Punta Cana-Macao SA,,18.5442,-68.561,gem_gspt
+205385,Cotoperí solar farm,Solar PV,144.3,MWac,operating,2025.0,Grupo País [49%]; Acciona SA [51%],Cotoperí Solar FV,18.536,-68.8747,gem_gspt
+205386,El Soco solar farm,Solar PV,50.0,MWac,operating,2022.0,Koror Business SRL [100%],Dominion Energy,18.4472,-69.1874,gem_gspt
+205387,Esperanza solar farm,Solar PV,90.0,MWdc,operating,2023.0,Empresa Generadora de Electricidad Haina SA [100%],Empresa Generadora de Electricidad Haina,19.5834,-70.9628,gem_gspt
+205389,FV6 solar farm,Solar PV,79.8,MWac,construction,,Energía Turística Enertur SA [100%],,18.5897,-68.9749,gem_gspt
+205392,Los Negros solar farm,Solar PV,25.0,MWdc,operating,2023.0,Phinie and CO Development SRL [100%],,18.3533,-70.8619,gem_gspt
+205395,Matrisol solar farm,Solar PV,50.0,MWac,operating,2023.0,Akuo Energy SAS [100%],,19.5357,-70.0004,gem_gspt
+205399,Parque Industrial ITABO solar farm,Solar PV,1.0,"MW, basis not stated",operating,,Parque Industrial ITABO [100%],,18.3878,-70.0389,gem_gspt
+205400,Sajoma solar farm,Solar PV,80.0,MWdc,operating,2024.0,Empresa Generadora de Electricidad Haina SA [100%],Empresa Generadora de Electricidad Haina,19.3429,-70.9261,gem_gspt
+205402,Sumidero solar farm,Solar PV,53.8,MWac,construction,,Consorcio Energético Punta Cana-Macao SA,,18.8311,-68.6602,gem_gspt
+254957,Agua Clara wind farm,Wind,50.0,"MW, basis not stated",operating,2019.0,AES Corp [100%],AES,19.6932,-71.2212,gem_wind
+254958,Esperanza (Dominican Republic) wind farm,Wind,50.0,"MW, basis not stated",construction,2026.0,,,19.5802,-70.9478,gem_wind
+254959,Granadillos wind farm,Wind,50.0,"MW, basis not stated",operating,,InverAvante [100%],InverAvante,19.8753,-71.4999,gem_wind
+254960,Guanillo wind farm,Wind,50.0,"MW, basis not stated",operating,2019.0,Parques Eólicos del Caribe SA [100%],,19.8996,-71.4984,gem_wind
+254961,La Isabela wind farm,Wind,50.0,"MW, basis not stated",operating,,Dominicana Renovables SL [100%],,19.8932,-70.963,gem_wind
+254962,Larimar wind farm,Wind,98.0,"MW, basis not stated",operating,2016.0,Empresa Generadora de Electricidad Haina SA [100%],Empresa Generadora de Electricidad Haina,17.8983,-71.2451,gem_wind
+254964,Los Guzmancito wind farm,Wind,98.0,"MW, basis not stated",operating,2019.0,Poseidón Renewable Energy Corp [100%],Poseidón Renewable Energy,19.8862,-70.8579,gem_wind
+254965,Matafongo wind farm,Wind,34.0,"MW, basis not stated",operating,2019.0,InterEnergy [100%],InterEnergy,18.2643,-70.4909,gem_wind
+254966,Pecasa wind farm,Wind,50.0,"MW, basis not stated",operating,2019.0,Akuo Energy SAS [100%],Parques Eólicos del Caribe,19.7845,-71.3396,gem_wind
+254967,Puerto Plata-Imbert wind farm,Wind,46.0,"MW, basis not stated",operating,,Jasper Caribbean Windpower [100%],Jasper Caribbean Windpower,19.7446,-70.4178,gem_wind
+264094,Quilvio Cabrera wind farm,Wind,8.2,"MW, basis not stated",operating,2011.0,Empresa Generadora de Electricidad Haina SA [100%],,19.6264,-69.9035,gem_wind
+266899,Jigüey hydroelectric plant,Hydro,98.0,"MW, basis not stated",operating,1992.0,Empresa de Generación Hidroeléctrica Dominicana (EGEHID) [100%],,18.5112,-70.3321,gem_hydro
+266900,Las Placetas hydroelectric plant,Hydro,204.0,"MW, basis not stated",construction,,Empresa de Generación Hidroeléctrica Dominicana (EGEHID) [100%],,19.4504,-70.6909,gem_hydro
+266901,Monción hydroelectric plant,Hydro,52.0,"MW, basis not stated",operating,2002.0,Empresa de Generación Hidroeléctrica Dominicana (EGEHID),Empresa de Generación Hidroeléctrica Dominicana (EGEHID),19.428,-71.089,gem_hydro
+266903,Pinalito hydroelectric plant,Hydro,50.0,"MW, basis not stated",operating,2008.0,Corporación Dominicana de Empresas Eléctricas Estatales,,18.9165,-70.625,gem_hydro
+266905,Valdesia hydroelectric plant,Hydro,54.0,"MW, basis not stated",operating,1975.0,Empresa de Generación Hidroeléctrica Dominicana (EGEHID),Empresa de Generación Hidroeléctrica Dominicana (EGEHID),18.3917,-70.2762,gem_hydro
+271162,Cristóbal Colón Sugar power station,"Other (biomass, waste, geothermal, ...)",7.0,"MW, basis not stated",operating,2006.0,Consorcio Azucarero de Empresas Industriales SA [100%],Consorcio Azucarero de Empresas Industriales,18.4708509,-69.3301562,gem_bioenergy
+272073,Ingenio Barahona Biomass power station,"Other (biomass, waste, geothermal, ...)",7.0,"MW, basis not stated",operating,2022.0,Consorcio Azucarero Central SA [100%],,18.2202074,-71.0864441,gem_bioenergy
+273083,San Pedro power station (Dominican Republic),"Other (biomass, waste, geothermal, ...)",30.0,"MW, basis not stated",operating,2017.0,San Pedro Bio Energy SA [100%],San Pedro Bio Energy,18.4663,-69.3307,gem_bioenergy
+275483,Punta Catalina power station,Coal,752.0,"MW, basis not stated",operating,2019.0,Empresa de Generación Eléctrica Punta Catalina SA [100%],,18.232641,-70.237669,gem_coal
+277649,Bavaro power station,Gas,51.0,"MW, basis not stated",operating,2019.0,Consorcio Energético Punta Cana-Macao SA [100%],,18.663841,-68.433317,gem_gogpt
+277650,Estrella del Mar II power station,Gas,111.0,"MW, basis not stated",operating,2012.0,Transcontinental Capital Corporation (Bermuda) Ltd [100%],,18.483971,-69.883154,gem_gogpt
+277651,Estrella del Mar III power station,Gas,150.0,"MW, basis not stated",operating,2022.0,Transcontinental Capital Corporation (Bermuda) Ltd [100%],,18.48307,-69.88298,gem_gogpt
+277652,Falcondo mine power station,Oil,198.0,"MW, basis not stated",operating,1972.0,Falconbridge Dominica SA [100%],,18.927174,-70.35488,gem_gogpt
+277653,La Vega power station,Oil,87.5,"MW, basis not stated",operating,2001.0,Naturgy Energy Group SA [100%],,19.24821,-70.55008,gem_gogpt
+277654,Los Mina power station,Gas,359.0,"MW, basis not stated",operating,2017.0,Estrella-Linda Group [15%]; Dominican Power Partners [85%],Dominican Power Partners,18.499396,-69.868562,gem_gogpt
+277655,Los Orígenes power station,Gas,60.7,"MW, basis not stated",operating,2015.0,Los Orígenes Power Plant SRL [100%],,18.467603,-69.318922,gem_gogpt
+277656,Manzanillo Energy power station,Gas,420.0,"MW, basis not stated",construction,2027.0,Manzanillo Energy SAS [33%]; Coastal Petroleum Dominicana SA [33%]; Lindsayca Inc [33%],Consorcio Manzanillo Energy,19.6952879,-71.7378236,gem_gogpt
+277657,Manzanillo Gas & Power power station,Gas,420.0,"MW, basis not stated",construction,2027.0,Manzanillo Gas & Power SA [100%],Manzanillo Gas & Power,19.699116,-71.7363615,gem_gogpt
+277658,Manzanillo Power Land power station,Gas,414.0,"MW, basis not stated",operating,2026.0,Coastal Petroleum Dominicana SA [100%],,19.6765,-71.7016,gem_gogpt
+277660,Palamara power station,Oil,107.0,"MW, basis not stated",operating,2001.0,Naturgy Energy Group SA [100%],,18.555709,-70.012859,gem_gogpt
+277661,Pimentel 3 power station,Gas,51.0,"MW, basis not stated",operating,2011.0,Laesa Ltd [100%],,19.20378,-70.09403,gem_gogpt
+277662,Powership Azua power station,Gas,176.6,"MW, basis not stated",operating,2023.0,Karpowership Dominican Republic SAS [100%],,18.346437,-70.83867,gem_gogpt
+277663,Quisqueya 1 power station,Gas,225.0,"MW, basis not stated",operating,2020.0,Pueblo Viejo Dominicana Jersey 2 Ltd [100%],,18.49377,-69.35089,gem_gogpt
+277664,Quisqueya 2 power station,Gas,225.0,"MW, basis not stated",operating,2020.0,Empresa Generadora de Electricidad Haina SA [100%],,18.492199,-69.350228,gem_gogpt
+277666,San Felipe power station,Gas,470.0,"MW, basis not stated",construction,2027.0,Generadora San Felipe Ltd [100%],,18.410773,-69.63607,gem_gogpt
+277667,San Pedro de Macorís power station,Gas,430.0,"MW, basis not stated",operating,2020.0,Compañía de Electricidad de San Pedro de Macorís [100%],Compañía de Electricidad de San Pedro de Macorís,18.494942,-69.341686,gem_gogpt
+277668,Siba power station,Gas,266.1,"MW, basis not stated",operating,2026.0,Empresa Generadora de Electricidad Haina SA [34%]; Soluciones en Gas Natural SA [33%]; Monte Río Power Corporation Ltd [33%],SIBA Energy Corp,18.45692,-69.62015,gem_gogpt

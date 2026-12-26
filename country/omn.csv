@@ -1,0 +1,56 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11980,Mina Al Fahal,Solar PV,4.4,"MW, basis not stated",,,,,23.6294,58.5158,gppd
+11981,Miraah CSP,Solar thermal (CSP),1000.0,"MW, basis not stated",,2018.0,,,18.35,55.71,gppd
+11982,Miraah CSP1,Solar PV,113.4,"MW, basis not stated",,,,,18.35,55.71,gppd
+26752,Amin Solar PV Power Plant,Solar PV,105.0,MWac,operating,2020.0,Bahwan Renewable Energy Co LLC [10%]; Marubeni Corp [50%]; OQ Gas Networks SAOC [30%]; Nebras Power QPSC [10%],Amin Renewable Energy,18.495759,55.807946,"gem_gspt, osm"
+26754,Sharqiyah Desalination solar farm,Solar PV,17.0,"MW, basis not stated",,,,Total Energies,21.931072,59.632119,osm
+26755,Sur solar farm,Solar PV,17.0,MWdc,operating,,Oman Energy and Water Procurement Firm (OPWP) [100%],Veolia Víz Tanacsado; TotalEnergies,22.623747,59.449036,"gem_gspt, osm"
+26774,Ibri 2 Solar,Solar PV,500.0,MWdc,operating,2022.0,ACWA Power Co [70%]; Al Gihaz Holding [30%],NOMAC,23.3691,56.23774,"gem_gspt, osm"
+26792,Sohar Solar Qabas,Solar PV,25.0,MWac,operating,2021.0,Public Authority of Special Economic Zones and Free Zones [100%],Shell Development Oman (SDO),24.445551,56.530486,"gem_gspt, osm"
+26820,Manah solar farm,Solar PV,1000.0,"MW, basis not stated",operating,2024.0,Oman Energy and Water Procurement Firm (OPWP) [100%],Sembcorp Industries; JinkoPower Technologies,22.609384,57.671405,"gem_gspt, osm"
+140988,Barka I Independent Water and power plant,Gas,456.0,"MW, basis not stated",operating,2003.0,Barka Water and Power Company SAOG [100%],,23.7073,57.9845,"gem_gogpt, gppd"
+140989,AL GHUBRAH,Gas,480.0,"MW, basis not stated",,1976.0,,,23.6031,58.4164,gppd
+140990,Al Kamil power plant,Gas,285.0,"MW, basis not stated",operating,2003.0,Al Kamil Power Company SAOG [100%],,22.3903,59.0695,"gem_gogpt, gppd"
+140991,Manah power plant,Gas,261.0,"MW, basis not stated",operating,1996.0,Nama Holding SAOC [100%],,22.7067,57.5779,"gem_gogpt, gppd"
+140992,Rusail power plant,Gas,186.0,"MW, basis not stated",operating,1997.0,Al Rusail Power Company SAOC [100%],,23.5542,58.1993,"gem_gogpt, gppd"
+140993,Barka II Independent Water and power plant,Gas,688.0,"MW, basis not stated",operating,2009.0,SMN Barka Power Company SAOC [100%],,23.707,57.9816,"gem_gogpt, gppd"
+140994,Sohar III power plant,Gas,1741.0,"MW, basis not stated",operating,2019.0,Shinas Generating Company SAOC [100%],,24.4885,56.6135,"gem_gogpt, gppd"
+140995,Sohar Aluminum power plant,Gas,1000.0,"MW, basis not stated",operating,2008.0,Sohar Aluminium [100%],,24.467949,56.637836,"gem_gogpt, gppd"
+140996,Wadi Jizzi,Gas,325.0,"MW, basis not stated",,1985.0,,,24.308,56.4235,gppd
+232683,Al Mazyunah solar farm,Solar PV,558.0,"MW, basis not stated",operating,2015.0,Nama [100%],Tanweer,17.8391,52.6576,gem_gspt
+232685,Block 60 solar project,Solar PV,35.0,"MW, basis not stated",construction,,,,21.201,55.826,gem_gspt
+232686,GameChange-Duqm solar farm,Solar PV,450.0,MWdc,construction,,,,19.6398,57.6607,gem_gspt
+232688,Liwa solar farm,Solar PV,93.0,MWdc,construction,,OQ SAOC [100%],,24.0241,56.8456,gem_gspt
+232690,Paew solar farm,Solar PV,100.0,"MW, basis not stated",construction,2026.0,Energy Development Oman SAOC; Petroleum Development Oman LLC,,21.4509,56.939,gem_gspt
+232691,Saih Nahaydah solar farm,Solar PV,105.0,MWac,construction,2026.0,OQ SAOC [51%]; TotalEnergies SE [49%],TotalEnergies; OQ,21.453,56.9717,gem_gspt
+260356,Dhofar wind farm,Wind,50.0,"MW, basis not stated",operating,2019.0,Abu Dhabi Future Energy Co [100%],Tanweer Alliances,17.997,54.6615,gem_wind
+260357,Hyport Duqm wind farm,Wind,650.0,"MW, basis not stated",construction,2029.0,Energy Development Oman SAOC [100%],DEME Concessions; OQ,19.6643,57.7261,gem_wind
+260358,Riyah I wind farm,Wind,100.0,"MW, basis not stated",construction,2026.0,Petroleum Development Oman LLC,TotalEnergies,18.5558,55.8672,gem_wind
+260359,Riyah II wind farm,Wind,100.0,"MW, basis not stated",construction,2026.0,Petroleum Development Oman LLC,TotalEnergies,18.5559,55.8654,gem_wind
+279062,Amal power plant,Gas,252.0,"MW, basis not stated",operating,2012.0,Petroleum Development Oman LLC [100%],,18.333796,55.68432,gem_gogpt
+279065,Barka III Independent power plant,Gas,766.0,"MW, basis not stated",operating,2013.0,Al Suwadi Power Company SAOG [100%],,23.707375,57.977055,gem_gogpt
+279066,Duqm Independent Water and power plant,Gas,326.0,"MW, basis not stated",operating,2021.0,Jubail Water and Power Co [51%]; Gulf Development PCL [45%]; Oman Oil Facilities Development Company LLC [3%],,19.530361,57.615728,gem_gogpt
+279067,Haima West power station,Gas,67.0,"MW, basis not stated",operating,2002.0,Petroleum Development Oman LLC [100%],,19.954732,56.267661,gem_gogpt
+279068,Ibri Independent power plant,Gas,1539.0,"MW, basis not stated",operating,2019.0,Ad Dhahirah Generation Company SAOC [100%],,23.365562,56.283718,gem_gogpt
+279069,Khasab New power plant,Oil,84.0,"MW, basis not stated",operating,2018.0,Nama Holding SAOC [100%],,26.0883,56.23274,gem_gogpt
+279070,Lekhwair power station,Gas,110.0,"MW, basis not stated",operating,2020.0,Petroleum Development Oman LLC [100%],,22.842128,55.4021,gem_gogpt
+279072,Masirah New power plant,Oil,57.6,"MW, basis not stated",operating,,Nama Holding SAOC [100%],,20.467862,58.801624,gem_gogpt
+279073,Misfah Independent power plant,Gas,1700.0,"MW, basis not stated",construction,2029.0,Nama Power and Water Procurement Company SAOC [100%],,23.601729,58.28701,gem_gogpt
+279074,Mukhaizna power plant,Gas,252.0,"MW, basis not stated",operating,2007.0,Petroleum Development Oman LLC [100%],,19.3422,56.461109,gem_gogpt
+279075,Musandam power plant,Gas,120.0,"MW, basis not stated",operating,2017.0,Musandam Power Company SAOG [100%],,26.056121,56.089118,gem_gogpt
+279076,New Duqm Independent Water and power plant,Gas,877.0,"MW, basis not stated",construction,2029.0,,,19.640338,57.675162,gem_gogpt
+279077,New Qalhat LNG power station,Gas,119.7,"MW, basis not stated",operating,2021.0,Oman LNG LLC [100%],,22.65971,59.405567,gem_gogpt
+279078,Qalhat LNG power station,Gas,280.0,"MW, basis not stated",operating,2005.0,Oman LNG LLC [100%],,22.65971,59.405567,gem_gogpt
+279079,Qarn Alam power plant,Gas,523.0,"MW, basis not stated",operating,2004.0,Petroleum Development Oman LLC [100%],,21.297364,57.098022,gem_gogpt
+279080,Rabab Harweel Project power plant,Gas,150.0,"MW, basis not stated",operating,2019.0,Petroleum Development Oman LLC [100%],,18.028623,54.640978,gem_gogpt
+279082,Saih Rawl power plant,Gas,185.0,"MW, basis not stated",operating,2019.0,Petroleum Development Oman LLC [100%],,21.359443,56.731778,gem_gogpt
+279083,Salalah 2 Independent power plant,Gas,450.0,"MW, basis not stated",operating,2018.0,Dhofar O&M Co LLC [100%],,16.938682,53.972467,gem_gogpt
+279084,Salalah Independent Water and power plant,Gas,445.0,"MW, basis not stated",operating,2012.0,Sembcorp Salalah Power & Water Co [100%],,17.038657,54.490113,gem_gogpt
+279086,Sohar II power plant,Gas,766.0,"MW, basis not stated",operating,2013.0,Al Batinah Power Company SAOG [100%],,24.470496,56.634902,gem_gogpt
+279088,Sohar power plant,Gas,597.0,"MW, basis not stated",operating,2007.0,Sohar Power Company SAOG [100%],,24.472185,56.633203,gem_gogpt
+279089,Sur Independent power plant,Gas,2000.0,"MW, basis not stated",operating,2014.0,Phoenix Power Company SAOG [100%],,22.655898,59.416961,gem_gogpt
+281561,Hubara Power Station,Gas,90.0,"MW, basis not stated",operating,2000.0,Petroleum Development Oman LLC [100%],Petroleum Development Oman,23.491909,57.834156,gem_gogpt
+281562,Marmul Power Plant,Gas,60.0,"MW, basis not stated",operating,,Petroleum Development Oman LLC [100%],Petroleum Development Oman,18.157378,55.265805,gem_gogpt
+281563,Saih Al-Khairat New Power Station,Oil,48.0,"MW, basis not stated",operating,2015.0,Oman Electricity Transmission Company SAOC [100%],,18.28483,53.954976,gem_gogpt
+281564,Salalah Power Plant,Gas,256.0,"MW, basis not stated",operating,2003.0,Dhofar Generating Company SAOG [100%],Dhofar Generating Company,17.054642,54.094055,gem_gogpt
+281565,Yibal Khuff Power Plant,Gas,92.8,"MW, basis not stated",operating,2021.0,Petroleum Development Oman LLC [100%],Petroleum Development Oman,22.158053,56.034047,gem_gogpt

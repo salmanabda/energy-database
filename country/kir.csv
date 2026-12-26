@@ -1,0 +1,3 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+37047,South Tarawa Water and Sanitation Project-funded solar farm,Solar PV,2.5,"MW, basis not stated",operating,2022.0,,,1.384728,173.14446,"gem_gspt, osm"
+232069,South Tarawa solar farm,Solar PV,7.5,"MW, basis not stated",construction,,,,1.3885,173.1383,gem_gspt

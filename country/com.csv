@@ -1,0 +1,9 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+128165,Parc Solaire du Dahu,Solar PV,3.0,"MW, basis not stated",,,,,-11.863315,43.487092,osm
+205154,Domoni solar farm,Solar PV,2.5,"MW, basis not stated",operating,2021.0,,,-12.2587,44.5275,gem_gspt
+205155,Fomboni solar farm,Solar PV,1.5,"MW, basis not stated",operating,2021.0,,,-12.2818,43.7326,gem_gspt
+205156,Iconi solar farm,Solar PV,2.0,"MW, basis not stated",operating,2020.0,,,-11.7437,43.25,gem_gspt
+205157,Mitsamiouli solar farm,Solar PV,4.0,"MW, basis not stated",operating,2020.0,,,-11.39,43.298,gem_gspt
+205158,Moroni (ADFD) solar farm,Solar PV,6.3,"MW, basis not stated",operating,2025.0,,,-11.6903,43.2613,gem_gspt
+205159,Moroni solar farm,Solar PV,5.0,"MW, basis not stated",operating,2021.0,,,-11.6975,43.2569,gem_gspt
+205160,Sima solar farm,Solar PV,1.0,"MW, basis not stated",operating,2022.0,,,-12.2005,44.2752,gem_gspt

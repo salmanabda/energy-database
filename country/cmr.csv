@@ -1,0 +1,20 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+24738,Douala Ii Wouri solar project,Solar PV,1.1,MWac,operating,2019.0,,,4.015959,9.715371,"gem_gspt, osm"
+24833,Guider solar farm,Solar PV,17.9,MWac,operating,2023.0,Scatec ASA,,9.879821,13.923566,"gem_gspt, osm"
+24834,Maroua solar farm,Solar PV,17.9,MWdc,operating,2023.0,Scatec ASA,Scatec,10.644727,14.34654,"gem_gspt, osm"
+131596,Bafoussam,Oil,10.62,"MW, basis not stated",,,,,5.4667,10.4167,gppd
+131597,Douala Bassa,Oil,14.14,"MW, basis not stated",,,,,4.05,9.7,gppd
+131598,Edea hydroelectric plant,Hydro,276.0,"MW, basis not stated",operating,1953.0,Republic of Cameroon [5%]; Eneo employees [5%]; unknown [39%]; Actis Group [51%],,3.8127,10.1278,"gem_hydro, gppd"
+131599,Garoua,Oil,16.0,"MW, basis not stated",,,,,9.3,13.4,gppd
+131600,Kribi power station,Gas,216.0,"MW, basis not stated",operating,2013.0,Globeleq Africa Investments Ltd [100%],,3.033904,9.974822,"gem_gogpt, gppd"
+131601,Lagdo hydroelectric plant,Hydro,72.0,"MW, basis not stated",operating,1982.0,Government of Cameroon; ENEO Cameroon SA,,9.0607,13.6871,"gem_hydro, gppd"
+131602,Limbe,Oil,10.62,"MW, basis not stated",,,,,4.0167,9.2,gppd
+131603,Song Loulou hydroelectric plant,Hydro,396.0,"MW, basis not stated",operating,1981.0,Eneo employees [5%]; State of Cameroon [5%]; unknown [39%]; Actis Group [51%],,4.0787,10.4639,"gem_hydro, gppd"
+190531,Garoua solar farm,Solar PV,30.0,"MW, basis not stated",operating,2023.0,EB Solaire [100%],,9.3271,13.3621,gem_gspt
+190534,Yaoundé solar farm,Solar PV,10.0,"MW, basis not stated",operating,,ENEO Cameroon SA,,3.8481,11.5177,gem_gspt
+248801,Cameroon wind farm,Wind,100.0,"MW, basis not stated",operating,,,,4.8918,12.3598,gem_wind
+265474,Lom Pangar hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,2023.0,,,5.382,13.5025,gem_hydro
+265475,Memve'ele hydroelectric plant,Hydro,211.0,"MW, basis not stated",operating,2019.0,Government of Cameroon,,2.3959,10.3993,gem_hydro
+265476,Nachtigal hydroelectric plant,Hydro,420.0,"MW, basis not stated",operating,2025.0,Republic of Cameroon [15%]; International Finance Corp [20%]; Stoa Infra & Energy [10%]; Africa50 Infrastructure Fund [15%]; EDF Energy Ltd [40%],,4.3541,11.6152,gem_hydro
+277069,Ahala power station,Oil,60.0,"MW, basis not stated",operating,2015.0,ENEO Cameroon SA [100%],,3.798884,11.505469,gem_gogpt
+277070,Dibabmba power station,Oil,88.0,"MW, basis not stated",operating,2009.0,Globeleq Africa Investments Ltd [100%],,3.967229,9.817752,gem_gogpt

@@ -1,0 +1,5 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+183533,Bluenap Americas,Data center,,,,,,,12.177872,-68.955183,osm_dc
+254827,NuKoraal Tabak wind farm,Wind,22.5,"MW, basis not stated",operating,2025.0,Aspiravi NV [100%],,12.1494,-68.8172,gem_wind
+254828,Playa Kanoa wind farm,Wind,15.0,"MW, basis not stated",operating,2012.0,NuCapital Inc [100%],NuCapital,12.1749,-68.8662,gem_wind
+254829,Tera Kórá wind farm,Wind,32.0,"MW, basis not stated",operating,2012.0,Aspiravi NV; NuCapital Inc,NuCapital,12.2315,-69.0207,gem_wind

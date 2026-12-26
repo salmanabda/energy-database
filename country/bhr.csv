@@ -1,0 +1,14 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+6717,Awali solar project,Solar PV,4.1,MWac,operating,2014.0,,,26.072189,50.573074,"gem_gspt, gppd, osm"
+129018,Al-Dur Power and Water Station,Gas,2726.0,"MW, basis not stated",operating,2012.0,Engie Energy Services International SA [55%]; ACWA Power Co [45%]; ACWA Power Co [45%]; ACWA Power Co [60%]; Almoayyed Contracting Group WLL [10%]; Mitsui & Co Ltd [30%],Al Ezzel Power Company; NOMAC,25.969278,50.608007,"gem_gogpt, gppd"
+129019,Al Ezzel power station,Gas,942.0,"MW, basis not stated",operating,2007.0,Al Ezzel Power Company BSC [55%]; ACWA Power Co [45%],Al Ezzel Power Company,26.21753,50.6595,"gem_gogpt, gppd"
+129020,Aluminium Bahrain (ALBA) power station,Gas,3926.9,"MW, basis not stated",operating,1992.0,Aluminium Bahrain BSC [100%],Aluminium Bahrain,26.092532,50.597067,"gem_gogpt, gppd"
+129021,Hawar Power ad Water Station,Oil,7.3,"MW, basis not stated",,1985.0,,,26.1981,50.5919,gppd
+129022,Al Hidd Power and Water Station,Gas,987.0,"MW, basis not stated",operating,2003.0,ACWA Power Co [30%]; Hidd Power Company BSC [70%],,26.2223,50.6621,"gem_gogpt, gppd"
+129023,Riffa Power and Water Station,Gas,700.0,"MW, basis not stated",operating,1978.0,The Electricity and Water Authority [100%],The Electricity and Water Authority,26.120268,50.589518,"gem_gogpt, gppd"
+129024,Sitra Power an Water Station,Gas,1205.0,"MW, basis not stated",,,,,26.1833,50.6237,gppd
+184129,Batelco Hamala Data Center,Data center,,,,,,Batelco,26.156458,50.47474,osm_dc
+184130,Amazon Web Services,Data center,,,,,,Amazon Web Services,26.154521,50.474026,osm_dc
+185110,Amazon Web Services,Data center,,,,,,Amazon Web Services,26.050422,50.503772,osm_dc
+185518,Amazon Web Services,Data center,,,,,,Amazon Web Services,26.069382,50.605102,osm_dc
+187617,Al Dur solar farm,Solar PV,95.0,"MW, basis not stated",construction,2026.0,,,25.9743,50.6103,gem_gspt

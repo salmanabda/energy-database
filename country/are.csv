@@ -1,0 +1,85 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+12787,Mohammed Bin Rashid Al Maktoum Solar Park,Solar PV,2763.0,"MW, basis not stated",operating,2013.0,Dubai Electricity and Water Authority PJSC [100%]; ACWA Power Co; Dubai Electricity and Water Authority PJSC,Dubai Electricity and Water Authority; Shuaa Energy 1; Shuaa Energy 2; Silk Road Fund; ACWA Power; Dubai Electricity and Water Authority; ACWA Power; Gulf Investment; Abu Dhabi Future Energy,24.731756,55.441043,"gem_gspt, gppd, osm"
+12790,Masdar City 10MW Solar Photovoltaic Farm,Solar PV,10.0,"MW, basis not stated",,2013.0,Masdar,,24.434142,54.608211,"gppd, osm"
+12791,Shams,Solar PV,100.0,"MW, basis not stated",,2013.0,Masdar (60%)  Abengoa Solar (20%)  Total SA (20%),,23.5711,53.7143,gppd
+12792,Phase 1,Solar PV,13.0,"MW, basis not stated",,2013.0,DEWA,Dubai Electricity & Water Authority (DEWA),24.765522,55.373283,"gppd, osm"
+26710,Sir Bani Yas Island Solar Farm,Solar PV,14.0,"MW, basis not stated",,2023.0,,Masdar,24.336784,52.562151,osm
+26756,Al Dhafra solar farm,Solar PV,2000.0,MWdc,operating,2022.0,Masdar Clean Energy [20%]; EDF Renewables [20%]; Jinko Power Technology Co Ltd [20%]; Abu Dhabi National Energy Company PJSC [40%],Abu Dhabi National Energy Company; Abu Dhabi Future Energy; Jinko Power Technology; EDF Renewables,24.140874,54.516931,"gem_gspt, osm"
+26782,Noor Abu Dhabi solar farm,Solar PV,1177.0,MWdc,operating,2019.0,Abu Dhabi National Energy Company PJSC [60%]; Marubeni Corp [20%]; Jinko Power Technology Co Ltd [20%],Sweihan PV Power,24.544846,55.444577,"gem_gspt, osm"
+26783,Phase 5 - Field A,Solar PV,300.0,"MW, basis not stated",,,,,24.708499,55.405715,osm
+26784,Phase 5 - Field B,Solar PV,300.0,"MW, basis not stated",,,,,24.708494,55.414793,osm
+26785,Phase 5 - Field C,Solar PV,300.0,"MW, basis not stated",,,,,24.708493,55.423849,osm
+26786,Phase 6,Solar PV,1800.0,"MW, basis not stated",,,,Masdar,24.708742,55.44506,osm
+26798,Camelicious Solar Power Plant,Solar PV,4.0,"MW, basis not stated",,,,,25.033103,55.418823,osm
+143938,Umm Al Nar West and East Integrated Water and power plant,Gas,1706.0,"MW, basis not stated",operating,2007.0,Engie Energie Services SA [20%]; Abu Dhabi National Energy Company PJSC [60%]; JERA Co Inc [20%],Arabian Power Company,24.434804,54.487617,"gem_gogpt, gppd"
+143939,Ajman,Gas,116.0,"MW, basis not stated",,1980.0,FEWA,,25.402,55.45,gppd
+143940,Mirfa Independent Water and Power Project,Gas,1697.0,"MW, basis not stated",operating,2017.0,Mirfa International Power and Water Company PJSC [100%],,24.121,53.447,"gem_gogpt, gppd"
+143941,Al Aweer H Power and Desalination Station,Gas,2811.2,"MW, basis not stated",operating,1998.0,Dubai Electricity and Water Authority PJSC [100%],,25.1493,55.4268,"gem_gogpt, gppd"
+143943,Fujairah F1 Integrated Water and power plant,Gas,882.0,"MW, basis not stated",operating,2004.0,Emirates Sembcorp Water & Power Co [100%],Emirates Sembcorp Water & Power,25.31416,56.3728,"gem_gogpt, gppd"
+143944,Fujairah F2 Integrated Water and power plant,Gas,2166.0,"MW, basis not stated",operating,2011.0,Fujairah Asia Power Company PJSC [100%],,25.301931,56.370353,"gem_gogpt, gppd"
+143945,Hamriyah power station,Gas,527.0,"MW, basis not stated",operating,2006.0,Sharjah Electricity & Water Authority [100%],,25.459488,55.478473,"gem_gogpt, gppd"
+143946,Jebel Ali D Power and Desalination Station,Gas,1027.0,"MW, basis not stated",operating,2000.0,Dubai Electricity and Water Authority PJSC [100%],,25.0659,55.1235,"gem_gogpt, gppd"
+143947,Jebel Ali E Power and Desalination Station,Gas,616.0,"MW, basis not stated",operating,1989.0,Dubai Electricity and Water Authority PJSC [100%],,25.06411,55.12033,"gem_gogpt, gppd"
+143948,Jebel Ali G Power and Desalination Station,Gas,818.0,"MW, basis not stated",operating,1993.0,Dubai Electricity and Water Authority PJSC [100%],,25.0553,55.1151,"gem_gogpt, gppd"
+143949,Jebel Ali K Power and Desalination Station,Gas,948.0,"MW, basis not stated",operating,2002.0,Dubai Electricity and Water Authority PJSC [100%],,25.0587,55.1168,"gem_gogpt, gppd"
+143950,Jebel Ali L Power and Desalination Station,Gas,2401.0,"MW, basis not stated",operating,2005.0,Dubai Electricity and Water Authority PJSC [100%],,25.0493,55.1116,"gem_gogpt, gppd"
+143952,Jebel Ali M Power and Desalination Station,Gas,2884.6,"MW, basis not stated",operating,2013.0,Dubai Electricity and Water Authority PJSC [100%],,25.046427,55.105557,"gem_gogpt, gppd"
+143953,Khorfakkan power station,Gas,152.0,"MW, basis not stated",operating,1987.0,Sharjah Electricity & Water Authority [100%],,25.364258,56.341015,"gem_gogpt, gppd"
+143954,Layyah power station,Gas,1921.0,"MW, basis not stated",operating,1981.0,Sharjah Electricity & Water Authority [100%],,25.3527,55.3705,"gem_gogpt, gppd"
+143956,Shuweihat S1 power plant,Gas,1615.0,"MW, basis not stated",operating,2004.0,Shuweihat CMS International Power Company PJSC [100%],,24.165085,52.569724,"gem_gogpt, gppd"
+143957,Taweelah B Power and Desalination Station,Gas,2254.9,"MW, basis not stated",operating,1997.0,Taweelah Asia Power Company PJSC [100%],,24.76581,54.686594,"gem_gogpt, gppd"
+143958,Taweelah A1 power plant,Gas,1672.5,"MW, basis not stated",operating,2009.0,Total Tractebel Emirates O&M Co SA [100%],Total Tractebel Emirates O&M,24.760381,54.679744,"gem_gogpt, gppd"
+143960,Wasit power station,Gas,1104.0,"MW, basis not stated",operating,1998.0,Sharjah Electricity & Water Authority [100%],,25.3732,55.4611,"gem_gogpt, gppd"
+143961,Al-Zawra power plant,Gas,200.0,"MW, basis not stated",operating,1980.0,Etihad Water and Electricity [100%],,25.447778,55.474722,"gem_gogpt, gppd"
+152610,,Storage (BESS),40.0,"MW, basis not stated",,,,Abu Dhabi Water and Electricity Authority,24.318486,54.512563,osm
+176008,datamena DXA Datacenter,Data center,,,,,,datamena,25.028096,55.185234,osm_dc
+181578,AL NASR TYPING CENTER,Data center,,,,,,,25.578005,55.560572,osm_dc
+181814,Stargate AI DataCenter,Data center,,,,,,,24.150968,54.445456,osm_dc
+182954,,Data center,,,,,,,25.028102,55.185134,osm_dc
+176006,Equinix Dubai DX1,Data center,,,,,,Equinix,25.025968,55.186783,osm_dc
+179169,Equinix Abu Dhabi AD1,Data center,,,,,,Equinix,24.418929,54.622309,osm_dc
+184079,,Data center,,,,,,,25.028072,55.119992,osm_dc
+184466,Amazon Web Services,Data center,,,,,,Amazon Web Services,24.893128,55.109861,osm_dc
+185519,Gulf Data Hub ICAD 1,Data center,,,,,,Gulf Data Hub,24.264637,54.458874,osm_dc
+185520,Gulf Data Hub ICAD 2,Data center,,,,,,Gulf Data Hub,24.264017,54.459709,osm_dc
+185521,Amazon Web Services,Data center,,,,,,Amazon Web Services,24.268726,54.463361,osm_dc
+185522,Amazon Web Services,Data center,,,,,,Amazon Web Services,24.708789,54.741831,osm_dc
+185551,Stargate UAE Abu Dhabi,Data center,,,,,,,24.147638,54.462199,"osm_dc, wikidata_dc"
+180494,Khazna Data Centers,Data center,,,,,,Khazna Data Centers,25.026383,55.120466,osm_dc
+180495,Khazna Data Centers,Data center,,,,,,Khazna Data Centers,25.026707,55.124123,osm_dc
+180327,,Data center,,,,,,,25.02658,55.185365,osm_dc
+186391,MinersHub,Data center,,,,2016.0,,,24.985275,55.175053,wikidata_dc
+239744,Abu Dhabi solar farm,Solar PV,1177.0,MWdc,construction,2027.0,Emirates Water and Electricity Company PJSC; Masdar Clean Energy,Sweihan PV Power Company,24.488,54.7041,gem_gspt
+239745,Abu Dhabi solar project I,Solar PV,16.1,MWac,operating,2024.0,,,24.4011,54.6905,gem_gspt
+239746,Al Ajban PV solar farm,Solar PV,1500.0,MWdc,construction,2026.0,60%,Masdar Clean Energy; Korea Western Power; EDF Renewables,24.5696,55.2786,gem_gspt
+239748,Al Saja Landfill solar farm,Solar PV,60.0,"MW, basis not stated",construction,,Bee'ah; Sharjah Electricity & Water Authority; Masdar Clean Energy,Emirates Waste to Energy,25.295,55.6536,gem_gspt
+239749,Al Taweelah solar farm,Solar PV,70.0,MWdc,operating,2024.0,Abu Dhabi National Energy Company PJSC [30%]; Mubadala Capital LLC [30%]; ACWA Power Co [40%],ACWA Power,24.7167,54.8501,gem_gspt
+239750,Dubai solar project II,Solar PV,1.3,MWac,operating,2024.0,,,25.0316,55.0961,gem_gspt
+239751,Dubai solar project V,Solar PV,7.1,MWac,operating,2017.0,,,24.9192,55.0575,gem_gspt
+239752,Emerge-SNOC solar farm,Solar PV,60.0,MWdc,operating,2025.0,Electricité de France SA; Abu Dhabi Future Energy Co; Sharjah National Oil  Corp,,25.3379,55.6555,gem_gspt
+239753,Masdar-Abu Dhabi solar farm,Solar PV,5200.0,MWdc,construction,2027.0,Masdar Clean Energy (مصدر),,24.4589,54.3753,gem_gspt
+239756,Shams Dubai solar farm,Solar PV,299.0,MWdc,operating,2021.0,Dubai Electricity and Water Authority PJSC [100%],Dubai Electricity and Water Authority,25.0722,55.257,gem_gspt
+239757,Sweihan Al Ain solar project,Solar PV,3.0,MWac,operating,2024.0,,,24.3928,55.4404,gem_gspt
+262516,Al Sila wind farm,Wind,27.0,"MW, basis not stated",operating,2023.0,Abu Dhabi Future Energy Co,,23.9335,51.8993,gem_wind
+262517,Delma Island wind farm,Wind,27.0,"MW, basis not stated",operating,2023.0,Abu Dhabi Future Energy Co,,24.5255,52.2919,gem_wind
+262518,Sir Bani Yas Island wind farm,Wind,45.0,"MW, basis not stated",operating,2023.0,Abu Dhabi Tourism Development and Investment Co; Masdar Clean Energy,,24.3422,52.5611,gem_wind
+269490,Al Hattawi Dam hydroelectric plant,Hydro,250.0,"MW, basis not stated",operating,2025.0,Dubai Electricity and Water Authority (DEWA) [100%],Strabag; Ozkar; Strabag Dubai; Andritz Hydro,24.7836,56.1142,gem_hydro
+271238,Dubai Waste Management Centre power station,"Other (biomass, waste, geothermal, ...)",190.0,"MW, basis not stated",operating,2023.0,Municipality of Dubai [100%],Dubai Waste Management,25.1588,55.4434,gem_bioenergy
+273355,Sharjah Waste-to-Energy Plant,"Other (biomass, waste, geothermal, ...)",30.0,"MW, basis not stated",operating,2022.0,Emirates Waste to Energy Co [100%],Emirates Waste to Energy,25.3086,55.6539,gem_bioenergy
+274035,Barakah nuclear power plant,Nuclear,5668.0,"MW, basis not stated",operating,2021.0,Emirates Nuclear Energy Corp [100%],Nawah Energy,23.9695,52.2361,gem_nuclear
+280042,Al Hamra Independent Power Plant,Gas,100.0,"MW, basis not stated",operating,2012.0,Utico Middle East FZCO [100%],Utico Middle East,25.686305,55.798446,gem_gogpt
+280043,Al Nakheel power station,Gas,387.0,"MW, basis not stated",operating,2003.0,Etihad Water and Electricity [100%],,25.796913,55.956615,gem_gogpt
+280045,Dhafra Power Plant,Gas,1000.0,"MW, basis not stated",construction,2023.0,Abu Dhabi National Energy Company PJSC [100%],,24.269258,54.463426,gem_gogpt
+280046,Emirates Aluminum Smelter Complex power station,Gas,3730.0,"MW, basis not stated",operating,2009.0,Emirates Global Aluminium PJSC [100%],,24.726727,54.680249,gem_gogpt
+280047,Emirates Global Aluminum Smelter power station,Gas,2990.0,"MW, basis not stated",operating,1979.0,Emirates Global Aluminium PJSC [100%],,25.044801,55.155846,gem_gogpt
+280050,Fujairah F3 Integrated Water and power plant,Gas,2400.0,"MW, basis not stated",operating,2025.0,F3 Holding Co [100%],F3 Holding,25.301931,56.370353,gem_gogpt
+280051,Hamriyah IPP power station,Gas,1800.0,"MW, basis not stated",operating,2021.0,Sharjah Hamriyah Independent Power Co [100%],Sharjah Hamriyah Independent Power,25.459488,55.478473,gem_gogpt
+280053,Hassyan Clean-Coal Power Project,Gas,2400.0,"MW, basis not stated",operating,2022.0,Hassyan Energy Phase I PSC [100%],Hassyan Energy Phase I,24.911516,54.915494,gem_gogpt
+280062,Ruwais General Utilities Plant,Gas,922.8,"MW, basis not stated",operating,2001.0,ADNOC Gas Processing [100%],,24.13497,52.73181,gem_gogpt
+280063,Ruwais LNG Facilities power station,Gas,75.0,"MW, basis not stated",construction,2028.0,Abu Dhabi National Oil Co [100%],,24.102183,52.748485,gem_gogpt
+280065,Shuweihat S2 power plant,Gas,1641.0,"MW, basis not stated",operating,2011.0,Ruwais Power Company PJSC [100%],,24.156936,52.569199,gem_gogpt
+280066,Shuweihat S3 power plant,Gas,1647.0,"MW, basis not stated",operating,2014.0,Sumitomo Corp [45%]; Korea Electric Power Corp [55%],Shuweihat Asia Power,24.1535,52.566208,gem_gogpt
+280070,Volta Cogeneration Power Station,Gas,300.0,"MW, basis not stated",construction,2028.0,TAQA [50%]; Abu Dhabi Company for Onshore Oil Operations [50%],,24.495736,54.363969,gem_gogpt
+280072,Zirku ADMA-OPCO power station,Gas,330.0,"MW, basis not stated",operating,2018.0,Abu Dhabi Marine Operating Co [100%],,24.890061,53.065688,gem_gogpt
+281629,Independent Khor Khuwair Power Plant,Gas,44.0,"MW, basis not stated",operating,2009.0,Utico Middle East FZCO [100%],Utico Middle East,25.966676,56.06225,gem_gogpt
+281630,Kalba power station,Gas,116.0,"MW, basis not stated",operating,2019.0,Sharjah Electricity & Water Authority [100%],Sharjah Electricity & Water Authority,25.056384,56.3496,gem_gogpt

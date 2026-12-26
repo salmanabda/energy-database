@@ -1,0 +1,678 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+12056,About the Future solar project,Solar PV,2.3,"MW, basis not stated",operating,2016.0,,The Navigator Company,38.498276,-8.804945,"gem_gspt, gppd, osm"
+12057,Acil 1 solar project,Solar PV,2.2,"MW, basis not stated",operating,2013.0,,"Finerge;Sol Cativante II, S.A.",38.701681,-8.621801,"gem_gspt, gppd, osm"
+12058,Acil 2 solar project,Solar PV,2.2,"MW, basis not stated",operating,2013.0,,"Finerge;Sol Cativante IV, Lda.",38.728402,-8.595251,"gem_gspt, gppd, osm"
+12059,Alfouvar solar project,Solar PV,2.0,"MW, basis not stated",operating,2013.0,,Comenta em Relevo,38.860883,-9.272384,"gem_gspt, gppd, osm"
+12060,Almodôvar solar project,Solar PV,1.1,"MW, basis not stated",operating,,,"Geef - Gestão De Energia Fotovoltaica, Lda.",37.524606,-8.058749,"gem_gspt, gppd, osm"
+12061,Amareleja Solar Park,Solar PV,46.0,MWdc,operating,2008.0,Acciona SA [100%],Amper Central Solar,38.188386,-7.212135,"gem_gspt, gppd, osm"
+12062,Avalades solar project,Solar PV,15.8,MWdc,operating,2012.0,Glennmont Partners,"Glennmont;CEF Energia Iberica, S.A",37.160652,-8.271188,"gem_gspt, gppd, osm"
+12063,Évora 2 solar farm,Solar PV,1.2,MWdc,operating,2014.0,Capwatt,Capwatt,38.533936,-7.915735,"gem_gspt, gppd, osm"
+12064,Central Solar de Cabrela,Solar PV,13.2,"MW, basis not stated",,2014.0,,Neoen,38.617947,-8.461924,"gppd, osm"
+12065,Central Solar de Santa Vitória do Ameixial,Solar PV,5.0,"MW, basis not stated",,2016.0,,,38.884152,-7.655306,"gppd, osm"
+12066,Canha solar project,Solar PV,6.7,MWdc,operating,2013.0,Finerge SA,"Santander;C.S.N.S.P. 451, SA",38.726981,-8.619755,"gem_gspt, gppd, osm"
+12067,Parque Fotovoltaico do Caniçal (Primeira Fase),Solar PV,6.6,"MW, basis not stated",,2010.0,,Nutroton,32.746896,-16.736351,"gppd, osm"
+12068,Casal dos Cabeços solar project,Solar PV,2.3,"MW, basis not stated",operating,2014.0,,Infraventus;Reflexos Púrpura,39.571254,-8.408542,"gem_gspt, gppd, osm"
+12069,Castanhos solar project,Solar PV,1.3,"MW, basis not stated",operating,2010.0,,,37.5801,-7.8393,"gem_gspt, gppd"
+12070,Condeixa solar farm,Solar PV,2.4,MWac,operating,,Anadia Green,"Anadia Green, SA",40.116997,-8.539506,"gem_gspt, gppd, osm"
+12071,Coruche 1A solar project,Solar PV,2.0,"MW, basis not stated",operating,2014.0,,,38.9188,-8.6193,"gem_gspt, gppd"
+12072,Coruche 1B solar project,Solar PV,2.0,"MW, basis not stated",operating,2014.0,,,38.9188,-8.6193,"gem_gspt, gppd"
+12073,Coruche 1C solar project,Solar PV,2.0,"MW, basis not stated",operating,2014.0,,,38.9188,-8.6193,"gem_gspt, gppd"
+12075,Coruche 1 solar project,Solar PV,7.0,MWdc,operating,2014.0,Hypesolar Photovoltaic,,38.917,-8.452,"gem_gspt, gppd"
+12076,Eresolar solar farm,Solar PV,5.0,MWdc,operating,2015.0,Infrasol Infraventus Solar SA,Infraventus,38.551291,-7.849814,"gem_gspt, gppd, osm"
+12077,Estarreja solar project,Solar PV,2.5,"MW, basis not stated",operating,2014.0,,EDP Renováveis,40.82472,-8.555336,"gem_gspt, gppd, osm"
+12078,Estoi 1 solar project,Solar PV,1.0,"MW, basis not stated",operating,2013.0,,,37.0764,-7.8545,"gem_gspt, gppd"
+12079,Estoi 3 solar project,Solar PV,1.0,"MW, basis not stated",operating,2015.0,,,37.0764,-7.8545,"gem_gspt, gppd"
+12080,Estoi 2 solar project,Solar PV,1.0,"MW, basis not stated",operating,2014.0,,,37.0764,-7.8545,"gem_gspt, gppd"
+12081,Fanhões solar project,Solar PV,2.0,"MW, basis not stated",operating,2014.0,,,38.8747,-9.1097,"gem_gspt, gppd"
+12082,Ferreira Do Alentejo solar farm,Solar PV,12.7,MWdc,operating,2009.0,Generg,"Generg Sol do Alentejo - Energias Renováveis, Sociedade Unipessoal Lda.",38.0343,-8.124007,"gem_gspt, gppd, osm"
+12084,Central Fotovoltaica de Ferreiras,Solar PV,6.0,"MW, basis not stated",,2012.0,,"Glennmont - CEF Energia Iberica, S.A",37.12308,-8.263373,"gppd, osm"
+12085,Flamenguinha solar project,Solar PV,2.0,"MW, basis not stated",operating,2013.0,,"Finerge;Sol Cativante III, S.A.",38.616343,-8.446769,"gem_gspt, gppd, osm"
+12086,Galelas solar project,Solar PV,2.0,"MW, basis not stated",operating,2013.0,,"Finerge;Sol Cativante III, S.A.",38.882366,-9.141472,"gem_gspt, gppd, osm"
+12087,Torre de Coelheiros solar project,Solar PV,5.0,MWdc,operating,2015.0,Infrasol Infraventus Solar SA,,38.512706,-7.902139,"gem_gspt, gppd, osm"
+12088,Interior Alentejano solar project,Solar PV,2.2,"MW, basis not stated",operating,2008.0,,"GOSOLAR, Lda.",37.607018,-8.087732,"gem_gspt, gppd, osm"
+12089,Pedras do Mocho solar farm,Solar PV,2.7,MWdc,operating,2015.0,,EDPR Renewable Energy Sources of Greece 1 Sole Proprietorship,37.110534,-8.695278,"gem_gspt, gppd, osm"
+12090,Parque Fotovoltaico do Loiral,Solar PV,7.2,"MW, basis not stated",,2012.0,,PV Loiral - Produção de Energia;Paúl Solar,32.742278,-17.112545,"gppd, osm"
+12092,Luz-On solar project,Solar PV,1.2,"MW, basis not stated",operating,2014.0,,,37.4428,-7.7474,"gem_gspt, gppd"
+12093,MARL Energia solar project,Solar PV,7.0,MWdc,operating,2009.0,FomentInvest SGPS,"MARL Energia - Central Fotovoltaica, S. A.",38.867974,-9.106763,"gem_gspt, gppd, osm"
+12095,Malhada Velha solar farm,Solar PV,15.0,MWdc,operating,2010.0,PV Feira,PV Feira,38.084502,-8.222426,"gem_gspt, gppd, osm"
+12096,Malhapão solar project,Solar PV,2.2,"MW, basis not stated",operating,2013.0,,Finerge,38.858444,-9.178107,"gem_gspt, gppd, osm"
+12097,Marinha solar project,Solar PV,2.2,"MW, basis not stated",operating,2014.0,,Grupo Salvador Caetano,40.855497,-8.640498,"gem_gspt, gppd, osm"
+12098,Capwatt Martim Longo 1 solar project,Solar PV,1.1,"MW, basis not stated",operating,2014.0,,Capwatt,37.441534,-7.74966,"gem_gspt, gppd, osm"
+12099,Capwatt Martim Longo 2 solar project,Solar PV,1.1,"MW, basis not stated",operating,2014.0,,,37.441,-7.753,"gem_gspt, gppd"
+12101,Monte da Chaminé solar project,Solar PV,1.4,"MW, basis not stated",operating,2009.0,,CYCLOID – Produção de Energias Renováveis Lda.,38.03787,-8.132851,"gem_gspt, gppd, osm"
+12103,Olva solar project,Solar PV,2.4,"MW, basis not stated",operating,2008.0,,"Central Fotovoltaica Sol Poente, Unipessoal Lda.",37.5816,-7.833418,"gem_gspt, gppd, osm"
+12104,Ourique solar farm,Solar PV,62.0,"MW, basis not stated",operating,2019.0,Aquila Capital [50%],Aquila Capital,37.656002,-8.198995,"gem_gspt, gppd, osm"
+12105,Palmela solar project,Solar PV,1.6,"MW, basis not stated",operating,2011.0,,Joaquim Cunha Duarte - Energias Lda.,38.571244,-8.955523,"gem_gspt, gppd, osm"
+12106,Paul solar project,Solar PV,2.0,"MW, basis not stated",operating,2012.0,,,32.732697,-17.102737,"gem_gspt, gppd, osm"
+12107,Central Fotovoltaica de Porteirinhos,Solar PV,6.2,"MW, basis not stated",,2010.0,,"Generg Sol do Alentejo 2 - Energias Renováveis, Sociedade Unipessoal Lda.",37.563759,-8.069066,"gppd, osm"
+12108,Porto Santo solar project,Solar PV,2.0,"MW, basis not stated",operating,2010.0,,"Eneratlântica Energias, S.A",33.071669,-16.363827,"gem_gspt, gppd, osm"
+12109,Quinta do Louseiro solar project,Solar PV,1.1,"MW, basis not stated",operating,2012.0,,CYCLOID – Produção de Energias Renováveis Lda.,38.50962,-7.778621,"gem_gspt, gppd, osm"
+12111,Riba d`Ave solar project,Solar PV,2.4,"MW, basis not stated",operating,2014.0,,DST Renováveis,41.411321,-8.416028,"gem_gspt, gppd, osm"
+12112,Sacavém solar project,Solar PV,2.0,"MW, basis not stated",operating,2014.0,,,38.874007,-9.108402,"gem_gspt, gppd, osm"
+12113,Salgueirinha solar project,Solar PV,4.0,"MW, basis not stated",operating,2014.0,,"SUN4EVERYBODY-Unipessoal, LDA",38.647442,-8.892086,"gem_gspt, gppd, osm"
+12114,Santo Varão solar project,Solar PV,2.0,"MW, basis not stated",operating,2014.0,,Hypesolar Fotovoltaica,40.169784,-8.595451,"gem_gspt, gppd, osm"
+12115,Seixal 1 solar project,Solar PV,2.0,"MW, basis not stated",operating,2014.0,,Glennmont,38.592124,-9.162551,"gem_gspt, gppd, osm"
+12116,Verdizela solar project,Solar PV,8.8,MWdc,operating,2014.0,Finerge SA,Neoen,38.596667,-9.162699,"gem_gspt, gppd, osm"
+12118,Hercules solar farm (Portugal),Solar PV,10.8,MWdc,operating,2006.0,Voltalia SA [100%],Voltalia,38.028846,-7.620028,"gem_gspt, gppd, osm"
+12119,Apra B solar project,Solar PV,6.7,"MW, basis not stated",operating,2013.0,,Glenmont Sol Cativante VII,37.152376,-7.955975,"gem_gspt, gppd, osm"
+12120,Apra A solar project,Solar PV,4.5,"MW, basis not stated",operating,2014.0,,Finerge;Sol Cativante VII,37.150586,-7.957583,"gem_gspt, gppd, osm"
+12121,Riccardo Totta Solar Plant,Solar PV,219.0,MWdc,operating,2021.0,WElink Group; China Triumph International Engineering CO LTD (CTIEC),WElink Energy/Solara4,37.394703,-7.704267,"gem_gspt, gppd, osm"
+12123,Tejo Rei solar project,Solar PV,2.2,"MW, basis not stated",operating,2013.0,,Finerge,38.875064,-9.106668,"gem_gspt, gppd, osm"
+12124,Trajouce 1 solar project,Solar PV,2.0,"MW, basis not stated",operating,2014.0,,,38.737,-9.3339,"gem_gspt, gppd"
+12125,Trajouce 2 solar project,Solar PV,2.0,"MW, basis not stated",operating,2014.0,,,38.737,-9.3339,"gem_gspt, gppd"
+12126,Vale Matancas,Solar PV,7.2,"MW, basis not stated",,,,,38.41,-8.42,gppd
+12127,Vale de Moura,Solar PV,28.8,"MW, basis not stated",,,,,38.13,-7.255,gppd
+47700,Projeto Graciosa (central fotovoltaica) solar project,Solar PV,1.0,"MW, basis not stated",operating,2016.0,,Graciólica,39.07452,-27.9867,"gem_gspt, osm"
+47802,Lagos Solar,Solar PV,49.0,MWdc,operating,2022.0,WiNRG GmbH [100%],Hyperion Renewables,37.154874,-8.708488,"gem_gspt, osm"
+47805,Central Fotovoltaica da Mexilhoeira Grande,Solar PV,2.35,"MW, basis not stated",,2015.0,,Savana Quente,37.23837,-8.629013,osm
+47809,Cotovio solar farm,Solar PV,49.0,MWdc,operating,2021.0,Smartenergy; EKZ Renewables AG,Voltalia,37.194885,-8.516723,"gem_gspt, osm"
+47813,São Teotónio solar farm,Solar PV,6.8,MWdc,operating,2022.0,Exus Management Partners (Exus),Exus Management Partners,37.494884,-8.673681,"gem_gspt, osm"
+47824,Morgavel solar farm,Solar PV,46.0,MWac,operating,2023.0,RWE Renewables [100%],RWE Renewables,37.911879,-8.769325,"gem_gspt, osm"
+47826,Central Fotovoltaica Casa Nova,Solar PV,12.0,"MW, basis not stated",,2019.0,,Corporacion Masaveu,37.91526,-8.467681,osm
+47828,Ermidas do Sado solar farm,Solar PV,5.0,MWdc,operating,2024.0,,Hyperion Renewables,38.020007,-8.413553,"gem_gspt, osm"
+47829,Barros solar farm,Solar PV,6.6,MWdc,operating,2019.0,Aquila Capital,Unipessoal LDA,38.076044,-8.450916,"gem_gspt, osm"
+47832,,Solar PV,2.9,"MW, basis not stated",,2022.0,,ANA Aeroportos de Portugal,37.019795,-7.980801,osm
+47836,Paderne solar farm,Solar PV,17.4,MWdc,operating,2022.0,NextEnergy Capital [100%],NextEnergy Capital,37.147122,-8.215407,"gem_gspt, osm"
+47837,Montechoro solar farm,Solar PV,36.6,MWdc,operating,2024.0,Iberdrola SA [100%],Iberdrola,37.145909,-8.214089,"gem_gspt, osm"
+47838,Foral solar farm,Solar PV,43.0,MWdc,construction,,Neoen SA [100%],Neoen,37.198957,-8.249125,"gem_gspt, osm"
+47841,Santa Bárbara de Nexe solar farm,Solar PV,13.0,MWdc,construction,2024.0,Génese Natural Lda,Génese Natural,37.081995,-7.948892,"gem_gspt, osm"
+47870,Cachopo solar project,Solar PV,2.0,"MW, basis not stated",operating,2017.0,,"Expoentesplendor Unipessoal, LDA",37.375006,-7.818376,"gem_gspt, osm"
+47873,Suncoutim solar project,Solar PV,1.3,"MW, basis not stated",operating,2014.0,,SUNCOUTIM,37.440321,-7.745581,"gem_gspt, osm"
+47874,Viçoso solar farm,Solar PV,48.0,MWdc,operating,2022.0,Galp Energia SGPS SA [100%],Galp Energia; European Investment Bank,37.452101,-7.666548,"gem_gspt, osm"
+47876,Sao Marcos solar farm,Solar PV,49.0,MWdc,operating,2023.0,Galp Energia SGPS SA [100%],Galp New Energies,37.449374,-7.577303,"gem_gspt, osm"
+47882,Central Fotovoltaica de Aljustrel,Solar PV,19.6,"MW, basis not stated",,2020.0,,Energi Innovation,37.813742,-8.262175,osm
+47897,Almina solar farm,Solar PV,24.4,MWdc,operating,2023.0,,GreenVolt,37.880066,-8.17793,"gem_gspt, osm"
+47916,Herdade da Serra solar farm,Solar PV,46.0,MWdc,operating,2020.0,WIRTGEN Invest Holding GmbH,,38.061155,-8.0489,"gem_gspt, osm"
+47929,Central Fotovoltaica Trindade,Solar PV,13.0,"MW, basis not stated",,2025.0,,"EDF EN Portugal, Unipessoal Lda.",37.953074,-7.897888,osm
+47933,Central Fotovoltaica de Beja,Solar PV,3.5,"MW, basis not stated",,2023.0,,,37.964947,-7.886333,osm
+47938,Central Fotovoltaica de Serpa,Solar PV,10.0,"MW, basis not stated",,2007.0,,"EDF EN Portugal, Unipessoal Lda.",37.933537,-7.583861,osm
+47939,Central Fotovoltaica de Serpa Norte,Solar PV,1.0,"MW, basis not stated",,,,Empresa de Desenvolvimento e Infra-estruturas do Alqueva,37.959583,-7.600067,osm
+47956,Central Fotovoltaica de Brinches Norte,Solar PV,1.0,"MW, basis not stated",,2025.0,,EDIA,38.076651,-7.582609,osm
+47958,Insua solar farm,Solar PV,48.5,MWdc,operating,2022.0,GRS Energy,Chint Solar,38.163234,-7.570083,"gem_gspt, osm"
+47959,Albercas solar farm,Solar PV,28.0,MWdc,operating,2023.0,Galp Energia SGPS SA [100%],Galp New Energies,37.456577,-7.541192,"gem_gspt, osm"
+47996,Central Fotovoltaica de Mafra,Solar PV,4.3,"MW, basis not stated",,2024.0,,,38.891941,-9.255881,osm
+48005,Palmela solar farm,Solar PV,40.0,MWdc,operating,2023.0,NextEnergy Capital [100%],NextEnergy,38.606152,-8.958407,"gem_gspt, osm"
+48007,Central Solar Fotovoltaica de Algeruz II,Solar PV,27.35,"MW, basis not stated",,2022.0,,Iberdrola,38.558267,-8.814734,osm
+48014,Central Fotovoltaica de Bicas,Solar PV,4.8,"MW, basis not stated",,2024.0,,,38.293501,-8.628466,osm
+48015,Sado (Brisa) solar farm,Solar PV,12.5,MWac,operating,2021.0,Finerge SA,Brisa Esparsa Energias Renovaveis,38.319088,-8.644815,"gem_gspt, osm"
+48018,"NAVIGATOR PULP Setúbal, S.A. solar project",Solar PV,1.9,"MW, basis not stated",operating,2021.0,,The Navigator Company,38.494757,-8.805262,"gem_gspt, osm"
+48021,Central Solar de Vale Matanças,Solar PV,7.2,"MW, basis not stated",,2018.0,,Foresight Group,38.407725,-8.486208,osm
+48025,Conde solar farm,Solar PV,14.0,MWdc,operating,2022.0,Iberdrola SA [100%],Iberdrola,38.633736,-8.978598,"gem_gspt, osm"
+48026,Pinhal Novo solar farm,Solar PV,11.8,MWdc,operating,2023.0,Voltalia SA [100%],VOLTALIA,38.657087,-8.909891,"gem_gspt, osm"
+48029,Garrido Pinhal Novo solar project,Solar PV,9.0,"MW, basis not stated",operating,2023.0,,,38.659239,-8.915386,"gem_gspt, osm"
+48033,Pessegueiro (Pinhal Novo) solar farm,Solar PV,63.5,MWdc,operating,2023.0,EKZ Renewables AG,Smartenergy,38.658164,-8.882763,"gem_gspt, osm"
+48035,Alcochete (Voltalia) solar farm,Solar PV,23.8,MWdc,operating,2023.0,Voltalia SA [100%],Iberdrola,38.700287,-8.889631,"gem_gspt, osm"
+48045,Calhandriz solar farm,Solar PV,10.0,MWac,operating,2025.0,Cluster Green Lda,Cluster Green,38.91189,-9.068838,"gem_gspt, osm"
+48049,Inov Lx solar project,Solar PV,2.0,"MW, basis not stated",operating,,,"LRCC - La Rad Campo Charro - Energias Renováveis, S. A.",38.922069,-9.079406,"gem_gspt, osm"
+48064,Central Fotovoltaica da Exide,Solar PV,3.8,"MW, basis not stated",,2020.0,,Exide Technologies,38.990373,-8.965742,osm
+48080,Infantado solar farm,Solar PV,14.3,MWdc,operating,2020.0,,Exus Management Partners,38.786466,-8.746586,"gem_gspt, osm"
+48086,Vendas Novas solar farm,Solar PV,9.0,MWdc,construction,2024.0,,Power&Sol - Energias Renováveis S.A,38.64113,-8.449479,"gem_gspt, osm"
+48093,Hyperion Santo Estevão,Solar PV,16.0,"MW, basis not stated",,2026.0,,Hyperion Renewables,38.891305,-8.711189,osm
+48100,Salvaterra De Magos (Rosseti) solar farm,Solar PV,30.0,"MW, basis not stated",operating,2021.0,Rosseti Engenharia [100%],TotalEnergies,39.023949,-8.672574,"gem_gspt, osm"
+48104,Coruche 2 solar project,Solar PV,2.2,"MW, basis not stated",operating,2014.0,,Neoen,38.920196,-8.45421,"gem_gspt, osm"
+48121,Triana (Eurowind) solar farm,Solar PV,22.0,MWdc,operating,2023.0,Eurowind Energy A/S [100%],Eurowind Energy,39.07878,-8.971662,"gem_gspt, osm"
+48122,Cartaxo solar project,Solar PV,9.7,MWdc,operating,2020.0,WIRTGEN Invest Holding GmbH,Hyperion Renewables,39.127792,-8.809544,"gem_gspt, osm"
+48137,Cadaval solar farm,Solar PV,2.0,MWdc,operating,2022.0,,"VALPERAL - Sociedade Agropecuária, Lda",39.2774,-9.063289,"gem_gspt, osm"
+48155,Central Solar Lusical,Solar PV,3.2,"MW, basis not stated",,,,TotalEnergies,39.444518,-8.841484,osm
+48195,Alcanhões solar farm,Solar PV,23.0,MWdc,operating,2021.0,WiNRG GmbH,Hyperion Renewables,39.27626,-8.651416,"gem_gspt, osm"
+48255,UPP Porto de Mós,Solar PV,2.0,"MW, basis not stated",,2024.0,,TECNEIRA,39.60892,-8.86083,osm
+48276,Azambuja solar farm,Solar PV,6.0,MWdc,operating,2020.0,Aquila Capital,Aquila Capital,39.544577,-8.684604,"gem_gspt, osm"
+48290,UPPs Ourém,Solar PV,5.0,"MW, basis not stated",,2025.0,,,39.645554,-8.567314,osm
+48336,Alta Concentração de Évora solar project,Solar PV,1.3,"MW, basis not stated",operating,2018.0,,Hyperion Energy Portugal Lda,38.524136,-7.832603,"gem_gspt, osm"
+48337,Vale De Moura solar farm,Solar PV,29.0,MWdc,operating,2019.0,Hyperion Renewables [100%],Hyperion Energy Portugal Lda;Hyperion Energy Investments SGPS SA,38.517253,-7.831711,"gem_gspt, osm"
+48352,Central Fotovoltaica de Montemor,Solar PV,12.0,"MW, basis not stated",,2024.0,,,38.709894,-8.277525,osm
+48367,Mendo Marco solar farm,Solar PV,24.0,MWdc,operating,2021.0,Solaria Corp [100%],Solaria,38.766497,-7.904682,"gem_gspt, osm"
+48375,Fonte Figueira solar farm,Solar PV,7.2,MWdc,operating,2021.0,Exus Management Partners (Exus),,38.90312,-7.691073,"gem_gspt, osm"
+48386,Alqueva Dam Floating solar farm,Solar PV,5.0,MWdc,operating,2022.0,EDPR Renewable Energy Sources of Greece 1 Sole Proprietorship [100%],EDPR Renewable Energy Sources of Greece 1 Sole Proprietorship,38.199382,-7.497602,"gem_gspt, osm"
+48392,Moura Amareleja solar farm,Solar PV,14.0,MWdc,operating,2020.0,Hyperion Renewables,Hyperion Renewables,38.214273,-7.256816,"gem_gspt, osm"
+48396,Terena solar farm,Solar PV,8.4,MWdc,operating,2024.0,RPower Holdings Inc,R.Power S:A:,38.549877,-7.42687,"gem_gspt, osm"
+48399,Central Fotovoltaica da Herdade de Canhões,Solar PV,13.7,"MW, basis not stated",,2022.0,,Solaria,38.580967,-7.434132,osm
+48401,Freixial solar farm,Solar PV,15.0,MWdc,operating,2021.0,,Freixial Renováveis,38.703371,-7.457688,"gem_gspt, osm"
+48416,Central Fotovoltaica da Esteveira,Solar PV,24.0,"MW, basis not stated",,2022.0,,Exus Management Partners,38.850744,-7.427813,osm
+48481,Hyperion Renewables Abrantes,Solar PV,24.0,"MW, basis not stated",,2026.0,,Hyperion Renewables,39.410294,-8.172112,osm
+48494,Tendeiros solar farm,Solar PV,24.0,MWdc,operating,2023.0,Exus Management Partners (Exus) [100%],Corporacion Masaveu,39.433301,-7.586979,"gem_gspt, osm"
+48503,Parque Solar Fotovoltaico Pracana/Padrão,Solar PV,48.0,"MW, basis not stated",,2025.0,,Energias de Portugal,39.563522,-7.822975,osm
+48518,Monte de Agosto solar farm,Solar PV,12.0,MWdc,operating,2023.0,ACR Energias Renovables,Exus Management Partners,39.122092,-7.383618,"gem_gspt, osm"
+48553,UPP Monte Redondo,Solar PV,1.0,"MW, basis not stated",,2023.0,,TECNEIRA,39.886923,-8.819551,osm
+48565,"Navigator Figueira, S.A. solar project",Solar PV,2.6,"MW, basis not stated",operating,2021.0,,The Navigator Company,40.064393,-8.852715,"gem_gspt, osm"
+48580,Soure solar farm,Solar PV,23.0,MWdc,operating,2024.0,Enerland [100%],,40.049106,-8.580846,"gem_gspt, osm"
+48582,Monte de Vez solar farm,Solar PV,21.0,MWdc,operating,2024.0,EDP Renováveis [100%],EDP Renováveis,39.997498,-8.398719,"gem_gspt, osm"
+48586,Santo Varão 2 solar farm,Solar PV,5.4,MWdc,operating,2022.0,Prosolia Energy,Prosolia Energy,40.168113,-8.592832,"gem_gspt, osm"
+48587,Barcos solar farm,Solar PV,48.0,MWdc,construction,2024.0,Aquila Capital,Vertente Planetaria Unipessoal,40.133028,-8.443166,"gem_gspt, osm"
+48589,Antuzede solar farm,Solar PV,9.0,MWdc,operating,2023.0,Voltalia SA [100%],VOLTALIA,40.256464,-8.47176,"gem_gspt, osm"
+48604,Sotelha,Solar PV,12.0,"MW, basis not stated",,,,,40.507486,-8.615281,osm
+48613,Central Solar Fotovoltaica de Esgueira,Solar PV,5.0,"MW, basis not stated",,2026.0,,Eurowind Energy,40.622686,-8.58029,osm
+48626,UPAC Sicor solar project,Solar PV,1.0,"MW, basis not stated",operating,2018.0,,Sicor,40.94948,-8.625072,"gem_gspt, osm"
+48634,IKEA Loja Matosinhos solar project,Solar PV,1.2,"MW, basis not stated",operating,2016.0,,IKEA,41.210249,-8.688079,"gem_gspt, osm"
+48644,Central Fotovoltaica do Parque Aventura,Solar PV,3.25,"MW, basis not stated",,2013.0,,Lipor,41.199404,-8.552686,osm
+48645,Central Fotovoltaica da Central de Valorização Orgânica,Solar PV,1.1,"MW, basis not stated",,2013.0,,Lipor,41.198859,-8.548747,osm
+48648,Inov OP solar project,Solar PV,2.0,"MW, basis not stated",operating,,,"LRCC - La Rad Campo Charro - Energias Renováveis, S. A.",41.301655,-8.577492,"gem_gspt, osm"
+48649,Central Fotovoltaica do Muro,Solar PV,28.37,"MW, basis not stated",,2026.0,,BNZ,41.305012,-8.576995,osm
+48651,UPAC Brasmar solar project,Solar PV,1.0,"MW, basis not stated",operating,2022.0,,Brasmar,41.333933,-8.621298,"gem_gspt, osm"
+48679,Central Fotovoltaica das Minas da Panasqueira,Solar PV,2.52,"MW, basis not stated",,,,"Beralt Tin and Wolfram Portugal, S. A.",40.158073,-7.744211,osm
+48682,Central Fotovoltaica de Doninhas,Solar PV,12.1,"MW, basis not stated",,2024.0,,"TotalEnergies Renewables Portugal Sol & Vento, S. A.",40.666343,-8.352422,osm
+48694,UPPs SEIA,Solar PV,3.0,"MW, basis not stated",,2023.0,,TECNEIRA,40.479467,-7.691523,osm
+48705,Central Solar Fotovoltaica de Monte Brito,Solar PV,7.4,"MW, basis not stated",,,,,39.868821,-7.436869,osm
+48724,Mina de Orgueirel Hybrid solar farm,Solar PV,9.2,MWdc,operating,2023.0,EDPR Renewable Energy Sources of Greece 1 Sole Proprietorship [100%],EDPR Renewable Energy Sources of Greece 1 Sole Proprietorship,40.308733,-7.143407,"gem_gspt, osm"
+48735,Oliveira de Frades solar farm,Solar PV,1.2,"MW, basis not stated",operating,2023.0,Voltalia SA [100%],,40.712288,-8.214024,"gem_gspt, osm"
+48749,Bustelo solar farm,Solar PV,23.8,MWdc,operating,2025.0,Sonnedix [100%],Sonnedix,41.196724,-8.230827,"gem_gspt, osm"
+48751,Lordelo solar farm,Solar PV,14.7,"MW, basis not stated",operating,,Sonnedix [100%],Sonnedix,41.258217,-8.372697,"gem_gspt, osm"
+48791,Larinho solar farm,Solar PV,10.9,MWdc,operating,2021.0,Q Energy,,41.195114,-7.006441,"gem_gspt, osm"
+49931,Betty solar farm,Solar PV,23.0,MWdc,operating,2022.0,Edisun Power Europe AG,Edisun Power Europe,41.339093,-6.567589,"gem_gspt, osm"
+49932,Mogadouro Solar,Solar PV,49.0,MWdc,operating,2020.0,Edisun Power Europe AG; Smartenergy,Salvador Caetano,41.344645,-6.558907,"gem_gspt, osm"
+52880,Parque Fotovoltaico do Caniçal,Solar PV,6.6,"MW, basis not stated",,2010.0,,Nutroton,32.745996,-16.731562,osm
+52895,Parque Solar de Alcoutim,Solar PV,144.0,"MW, basis not stated",,,,Galp,37.452194,-7.605484,osm
+52896,Pereiro solar farm,Solar PV,18.7,MWdc,operating,2023.0,Galp Energia SGPS SA [100%],,37.448526,-7.611283,"gem_gspt, osm"
+52911,Casais da Marmeleira solar farm,Solar PV,12.1,"MW, basis not stated",operating,2022.0,Solaria Corp [100%],Solaria,39.025874,-8.993247,"gem_gspt, osm"
+52913,Cerca solar farm,Solar PV,202.0,MWdc,operating,2024.0,EDP Renováveis [100%],Fotovoltaica Lote A,39.076128,-8.962017,"gem_gspt, osm"
+52914,Carregado solar farm,Solar PV,64.0,MWdc,construction,,Iberdrola SA [100%],Iberdrola,39.124648,-8.965882,"gem_gspt, osm"
+52915,Rio Maior solar farm,Solar PV,204.0,MWdc,operating,2025.0,Neoen SA; Aura Power,Neoen,39.179833,-8.916273,"gem_gspt, osm"
+52916,Torre Bela solar farm,Solar PV,68.0,MWdc,operating,2025.0,Neoen SA [100%],Neoen,39.191734,-8.921436,"gem_gspt, osm"
+52917,Escalabis solar farm,Solar PV,210.0,MWdc,operating,2024.0,,NextEnergy Capital,39.205695,-8.798142,"gem_gspt, osm"
+52918,Gloría solar farm,Solar PV,24.0,MWdc,operating,2020.0,Exus Management Partners (Exus),Exus Management Partners,39.071678,-8.658616,"gem_gspt, osm"
+52920,Aguarela do Mundo solar project,Solar PV,1.5,"MW, basis not stated",operating,2018.0,,Aguarela do Mundo Águas Nascentes,39.312151,-8.438058,"gem_gspt, osm"
+52921,Casal da Cortiça solar farm,Solar PV,27.0,MWdc,operating,2024.0,Aura Power [100%],Encavis,39.699404,-8.819545,"gem_gspt, osm"
+52924,Horta das Figueiras solar farm,Solar PV,25.0,MWdc,operating,2019.0,Aquila Capital [100%],Aquila Capital,38.536636,-7.925381,"gem_gspt, osm"
+52925,Monte das Flores solar project,Solar PV,2.9,"MW, basis not stated",operating,2017.0,,EDP Renováveis,38.541412,-7.961912,"gem_gspt, osm"
+52930,Central Solar de São Bento do Ameixal 2,Solar PV,1.379,"MW, basis not stated",,2017.0,,Infraventus;Nascente Contagiante,38.836807,-7.652705,osm
+52935,Moura (WinNRG) solar farm,Solar PV,49.0,MWdc,operating,2021.0,WIRTGEN Invest Holding GmbH [100%],WiNRG,38.196798,-7.413403,"gem_gspt, osm"
+52940,Santas solar farm,Solar PV,180.0,MWdc,operating,2024.0,Akuo Energy SAS [100%],Akuo Energy,38.920237,-7.459897,"gem_gspt, osm"
+52941,Central Fotovoltaica do Alcaide,Solar PV,25.0,"MW, basis not stated",,2026.0,,"Central Solar de Alcaide, Lda.",38.827344,-7.21922,osm
+52942,Monte Falcato (Solaria) solar farm,Solar PV,14.1,MWdc,operating,2022.0,Solaria Corp [100%],Prodigy Orbit,38.839522,-7.159691,"gem_gspt, osm"
+52950,Sertã solar farm,Solar PV,4.8,MWdc,operating,,,R.Power,39.754816,-8.06878,"gem_gspt, osm"
+52951,Nisa solar farm,Solar PV,50.0,MWdc,operating,2019.0,ExpoenteFokus Lda,Palea Solar Farm,39.540899,-7.682062,"gem_gspt, osm"
+52952,Albispark solar farm,Solar PV,30.1,MWdc,operating,2023.0,Prosolia Energy,Albispark,39.825064,-7.560414,"gem_gspt, osm"
+52954,Central Fotovoltaica dos Fortios,Solar PV,12.65,"MW, basis not stated",,,,,39.324174,-7.446434,osm
+52960,Pombal solar farm,Solar PV,23.0,MWdc,operating,2024.0,Sonnedix,Esi Solar 1,39.947412,-8.65318,"gem_gspt, osm"
+52961,Quinta da Cruz solar farm,Solar PV,17.4,MWdc,operating,2022.0,Lusiaves Group,Lusiaves,40.029405,-8.622283,"gem_gspt, osm"
+52962,UPAC Sr.Bacalhau I solar project,Solar PV,1.0,"MW, basis not stated",operating,2022.0,,Capwatt,40.639525,-8.695446,"gem_gspt, osm"
+52965,IKEA Industry Portugal - Penamaior solar project,Solar PV,5.8,"MW, basis not stated",operating,2018.0,,IKEA,41.279239,-8.428208,"gem_gspt, osm"
+52967,Vila Nova de Famalicão solar farm,Solar PV,49.0,MWdc,construction,2025.0,,BNZ,41.401561,-8.558518,"gem_gspt, osm"
+52968,UPP Pedrógão - TECNEIRA,Solar PV,1.0,"MW, basis not stated",,2023.0,,TECNEIRA,39.90822,-8.185758,osm
+52969,Central Fotovoltaica de Cabeço Santo,Solar PV,47.0,"MW, basis not stated",,,,Paraimo Green,40.497724,-8.305159,osm
+52970,Tábua solar farm,Solar PV,48.0,MWac,operating,2023.0,Greenvolt - Energias Renováveis SA,GreenVolt,40.324673,-7.986921,"gem_gspt, osm"
+52973,Fundão solar farm,Solar PV,126.0,MWdc,operating,2024.0,Dos Grados Capital; Prosolia Energy,Days of Luck Uniupessoal,40.189955,-7.465187,"gem_gspt, osm"
+52974,Boidobra solar farm,Solar PV,43.0,MWdc,construction,,Prosolia Energy [100%],Lantania,40.261143,-7.473098,"gem_gspt, osm"
+52975,Central Solar Fotovoltaica Quinta do Prazo,Solar PV,14.0,"MW, basis not stated",,,,Eurowind Energy,40.264193,-7.454494,osm
+52976,Cabeço Vermelho solar farm,Solar PV,82.0,MWdc,operating,2024.0,P2K Renováveis Lda,P2K Renoaveis,40.148959,-7.271297,"gem_gspt, osm"
+52977,Hyperion Renewables Celorico B,Solar PV,21.0,"MW, basis not stated",,,,,40.577115,-7.467806,osm
+52978,Douro (Sonnedix) solar farm,Solar PV,150.0,"MW, basis not stated",operating,2025.0,Sonnedix [100%],Sonnedix,41.023767,-7.672991,"gem_gspt, osm"
+52980,Valpaços solar farm,Solar PV,40.0,MWdc,operating,2023.0,Green Venture [100%],Simplewatt,41.634989,-7.329929,"gem_gspt, osm"
+141366,Abogalheira wind farm,Wind,3.3,"MW, basis not stated",operating,2006.0,EDP Renováveis Portugal SA,,41.1983,-8.0347,"gem_wind, gppd"
+141367,Abrunheira (Ecoparque),"Other (biomass, waste, geothermal, ...)",2.8,"MW, basis not stated",,2012.0,,,38.937,-9.2859,gppd
+141368,Achada wind farm,Wind,6.9,"MW, basis not stated",operating,2005.0,Nadara Ltd,,39.1089,-9.1932,"gem_wind, gppd"
+141369,Agilde,Hydro,2.0,"MW, basis not stated",,2012.0,,,41.3545,-8.1028,gppd
+141370,Alagoa De Cima wind farm,Wind,14.0,"MW, basis not stated",operating,2004.0,EDP Renováveis [100%],Eólica de Alagoa,41.8401,-8.4201,"gem_wind, gppd"
+141371,Almargem wind farm,Wind,6.0,"MW, basis not stated",operating,2007.0,Finerge SA,,38.8421,-9.2677,"gem_wind, gppd"
+141372,Alrota wind farm,Wind,5.0,"MW, basis not stated",operating,2008.0,Capwatt,,38.9345,-9.1475,"gem_wind, gppd"
+141373,Alto Arganil wind farm,Wind,36.0,"MW, basis not stated",operating,2009.0,EDP Renováveis [100%],EDP Renováveis Portugal,40.2008,-7.7959,"gem_wind, gppd"
+141374,Alto Douro wind farm,Wind,253.2,"MW, basis not stated",operating,2010.0,Finerge SA [100%],Eólica do Alto Douro,41.0696,-7.5769,"gem_wind, gppd"
+141375,Alto Lindoso hydroelectric plant,Hydro,630.0,"MW, basis not stated",operating,1992.0,EDP SA [100%],,41.8721,-8.2029,"gem_hydro, gppd"
+141376,Ventominho wind farm,Wind,292.6,"MW, basis not stated",operating,2007.0,Finerge SA,EDF Renewables,42.0183,-8.2439,"gem_wind, gppd"
+141377,Alto Rabagão hydroelectric plant,Hydro,68.0,"MW, basis not stated",operating,1964.0,EDP SA,EDP,41.738,-7.8534,"gem_hydro, gppd"
+141378,Alto Da Coutada wind farm,Wind,187.6,"MW, basis not stated",operating,2013.0,EDP Renováveis Portugal SA; EDP Renováveis [100%],Eólica da Coutada,41.5452,-7.5546,"gem_wind, gppd"
+141379,Alto Da Folgorosa wind farm,Wind,18.0,"MW, basis not stated",operating,2009.0,EDP Renováveis [100%],Viesgo Renovables,39.1325,-9.1337,"gem_wind, gppd"
+141380,Alto Da Vaca wind farm,Wind,2.4,"MW, basis not stated",operating,2002.0,Finerge SA,,41.6651,-8.0898,"gem_wind, gppd"
+141381,Alto Do Côto wind farm,Wind,4.5,"MW, basis not stated",operating,2003.0,Finerge SA,,40.9858,-8.0918,"gem_wind, gppd"
+141382,Alto Do Marco wind farm,Wind,14.4,"MW, basis not stated",operating,2011.0,Finerge SA [100%]; Finerge SA,Parque Eólico de Gevancas,41.4086,-7.799,"gem_wind, gppd"
+141383,Alto Do Monção wind farm,Wind,32.0,"MW, basis not stated",operating,2007.0,Iberdrola Renovables Energia SA [100%],Iberdrola Renovables Energia,40.5033,-8.2657,"gem_wind, gppd"
+141384,Alto Do Seixal wind farm (Portugal),Wind,1.6,"MW, basis not stated",operating,2006.0,,,41.7159,-7.7969,"gem_wind, gppd"
+141386,Alto Dos Forninhos wind farm,Wind,8.2,"MW, basis not stated",operating,2014.0,Energetix,,39.2948,-7.3567,"gem_wind, gppd"
+141387,Alva,Hydro,1.5,"MW, basis not stated",,2001.0,,,40.2938,-7.9245,gppd
+141388,Alvadia,Hydro,10.0,"MW, basis not stated",,1993.0,,,41.4564,-7.8103,gppd
+141389,Alvaiázere wind farm,Wind,21.6,"MW, basis not stated",operating,2010.0,Finerge SA [100%],Sealve - Sociedade Eléctrica de Alvaiázere,39.8289,-8.4128,"gem_wind, gppd"
+141390,Alvito,Hydro,3.4,"MW, basis not stated",,2010.0,,,38.2788,-7.9093,gppd
+141391,Alvão wind farm,Wind,23.0,"MW, basis not stated",operating,2002.0,Finerge SA [100%],EEA - Empreendimento Eólico de Alvadia,41.3656,-7.8178,"gem_wind, gppd"
+141392,Além-Fazenda,Hydro,1.5,"MW, basis not stated",,1966.0,,,39.4699,-31.1415,gppd
+141393,Amaral wind farm,Wind,10.0,"MW, basis not stated",operating,2004.0,EDP Renováveis [100%],EDP Renováveis Portugal,39.0259,-9.0442,"gem_wind, gppd"
+141394,Amieiro/Galego,Hydro,1.2,"MW, basis not stated",,2004.0,,,41.3736,-8.4142,gppd
+141395,Arada-Montemuro wind farm,Wind,135.3,"MW, basis not stated",operating,2008.0,Finerge SA,Eólica da Arada,40.9654,-8.0294,"gem_wind, gppd"
+141396,Arcela wind farm,Wind,12.0,"MW, basis not stated",operating,2005.0,Ventient Energy [100%],Monte Agraço - Energias Alternativas,38.9898,-9.1532,"gem_wind, gppd"
+141397,Archeira 2 wind farm,Wind,4.0,"MW, basis not stated",operating,2004.0,Iberdrola Energía Noroeste SA de CV,,39.0372,-9.2245,"gem_wind, gppd"
+141398,Aregos,Hydro,3.1,"MW, basis not stated",,1958.0,,,41.0939,-8.0278,gppd
+141399,Arga wind farm,Wind,42.9,"MW, basis not stated",operating,2008.0,EDF Renewables [100%]; Finerge SA,Empreendimentos Eólicos da Espiga,41.8246,-8.7108,"gem_wind, gppd"
+141400,Arruda wind farm,Wind,6.0,"MW, basis not stated",operating,2006.0,EDP Renováveis Portugal SA,,38.9697,-9.1666,"gem_wind, gppd"
+141401,Assobio,Hydro,1.0,"MW, basis not stated",,2004.0,,,41.125,-7.9475,gppd
+141402,Aveiro (Aterro Sanitário),"Other (biomass, waste, geothermal, ...)",1.2,"MW, basis not stated",,2007.0,,,40.6566,-8.5973,gppd
+141403,Aveiro (CITVRSU),"Other (biomass, waste, geothermal, ...)",3.2,"MW, basis not stated",,2012.0,,,40.5983,-8.5601,gppd
+141404,Azinheira wind farm,Wind,16.8,"MW, basis not stated",operating,2007.0,Finerge SA [100%]; Finerge SA,Parque Eólico do Vale do Abade,41.427,-8.0581,"gem_wind, gppd"
+141405,Açor wind farm,Wind,24.0,"MW, basis not stated",operating,2004.0,EDP Renováveis [100%],EDP Renováveis Portugal,40.1975,-7.8016,"gem_wind, gppd"
+141406,Bairro wind farm,Wind,22.0,"MW, basis not stated",operating,2009.0,ENEOP2 [100%],ENEOP2,39.5866,-8.5783,"gem_wind, gppd"
+141407,Baixo Alentejo-Mértola wind farm,Wind,44.0,"MW, basis not stated",operating,2014.0,Trustenergy SA [100%],Trustenergy,37.4937,-7.8562,"gem_wind, gppd"
+141408,Baião wind farm,Wind,6.3,"MW, basis not stated",operating,2009.0,Finerge SA,,41.1865,-7.9592,"gem_wind, gppd"
+141409,Barlavento (Aterro Sanitário),"Other (biomass, waste, geothermal, ...)",1.7,"MW, basis not stated",,2004.0,,,37.2122,-8.5278,gppd
+141410,Barroca,Hydro,2.0,"MW, basis not stated",,2005.0,,,40.1115,-7.7297,gppd
+141411,Barão De São João wind farm,Wind,61.0,"MW, basis not stated",operating,2009.0,EDP Renováveis [100%],Viesgo Renovables; Parque Eólico do Barlavento,37.1342,-8.7983,"gem_wind, gppd"
+141412,Beira Interior wind farm,Wind,57.5,"MW, basis not stated",operating,2014.0,Ventient Energy [100%],Ventient Energy,40.8122,-7.3521,"gem_wind, gppd"
+141413,Beiras wind farm,Wind,91.0,"MW, basis not stated",operating,2010.0,EDP Renováveis [100%],Eólica das Serras das Beiras,40.2408,-7.7567,"gem_wind, gppd"
+141414,Belver hydroelectric plant,Hydro,81.0,"MW, basis not stated",operating,1951.0,EDP SA [100%],,39.4812,-7.9983,"gem_hydro, gppd"
+141415,Bica da Cana,Wind,3.0,"MW, basis not stated",,1993.0,,,32.7488,-17.0516,gppd
+141416,Bigorne wind farm,Wind,7.0,"MW, basis not stated",operating,2002.0,Nadara Ltd,,41.0565,-7.8919,"gem_wind, gppd"
+141417,Boavista,Hydro,3.8,"MW, basis not stated",,1995.0,,,41.358,-8.4491,gppd
+141418,Bolores wind farm,Wind,5.2,"MW, basis not stated",operating,2003.0,EDP Renováveis Portugal SA,,38.86,-9.2265,"gem_wind, gppd"
+141419,Bordeira wind farm,Wind,24.0,"MW, basis not stated",operating,2009.0,EDP Renováveis [100%],EDP Renováveis Portugal,37.2335,-8.8041,"gem_wind, gppd"
+141420,Bornes wind farm,Wind,70.0,"MW, basis not stated",operating,2009.0,Ventient Energy [100%],Parque Eólico da Serra de Bornes,41.4638,-6.9626,"gem_wind, gppd"
+141421,Borninhos wind farm,Wind,2.0,"MW, basis not stated",operating,2004.0,Nadara Ltd,,41.4829,-6.9375,"gem_wind, gppd"
+141422,Bouçoais-Sonim,Hydro,9.9,"MW, basis not stated",,2006.0,,,41.7277,-7.1954,gppd
+141423,Bouçã hydroelectric plant,Hydro,44.0,"MW, basis not stated",operating,1955.0,EDP SA [100%],EDP,39.8533,-8.2188,"gem_hydro, gppd"
+141424,Bragadas,Hydro,10.1,"MW, basis not stated",,1999.0,,,41.5413,-7.7891,gppd
+141425,Bragado,Hydro,3.1,"MW, basis not stated",,1998.0,,,41.5814,-7.6801,gppd
+141426,Braval (Ecoparque),"Other (biomass, waste, geothermal, ...)",1.1,"MW, basis not stated",,2011.0,,,41.5807,-8.3141,gppd
+141427,Bravo wind farm,Wind,16.0,"MW, basis not stated",operating,2009.0,Trustenergy SA [100%],Trustenergy,39.9092,-8.0458,"gem_wind, gppd"
+141428,Bruceira,Hydro,1.6,"MW, basis not stated",,1928.0,,,39.5264,-7.6103,gppd
+141429,Bugalheira,Hydro,1.4,"MW, basis not stated",,1991.0,,,37.5497,-8.7131,gppd
+141430,Bulgueira wind farm,Wind,2.4,"MW, basis not stated",operating,2023.0,Hidroerg [100%],Eólicas do Alto Tâmega e Barroso LDA (ATBERG),41.5289,-7.7193,"gem_wind, gppd"
+141431,Bustelo wind farm,Wind,18.0,"MW, basis not stated",operating,2009.0,CTG Group [49%]; EDP Renováveis [51%],Parques Eólicos,41.0032,-7.9955,"gem_wind, gppd"
+141432,Cabeço Alto wind farm,Wind,12.0,"MW, basis not stated",operating,2000.0,Ventient Energy [100%],Parque Eólico da Serra do Larouco,41.8734,-7.8387,"gem_wind, gppd"
+141433,Cabeço Da Rainha wind farm,Wind,30.0,"MW, basis not stated",operating,2000.0,EDP Renováveis [100%],EDP Renováveis Portugal,39.8441,-7.9359,"gem_wind, gppd"
+141435,Cabeço do Carvalho,Wind,1.11,"MW, basis not stated",,1996.0,,,33.0586,-16.3636,gppd
+141436,Cabril wind farm,Wind,24.2,"MW, basis not stated",operating,2002.0,Finerge SA [50%]; Guild Investments Ltd [50%],Eólica da Cabreira,40.9832,-8.0449,"gem_wind, gppd"
+141437,Cadafaz wind farm,Wind,12.0,"MW, basis not stated",operating,2001.0,EDP Renováveis [100%]; EDP Renováveis,EDP Renováveis Portugal,40.1301,-8.0501,"gem_wind, gppd"
+141438,Cadraço wind farm,Wind,1.2,"MW, basis not stated",operating,2004.0,Acciona Energía SAU,,40.5561,-8.1948,"gem_wind, gppd"
+141439,Caldas wind farm,Wind,10.0,"MW, basis not stated",operating,2005.0,EDP Renováveis [100%],EDP Renováveis Portugal,39.2948,-9.0126,"gem_wind, gppd"
+141440,Caldeirão hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,1994.0,EDP SA,,40.5317,-7.3296,"gem_hydro, gppd"
+141441,Calheta,Hydro,4.7,"MW, basis not stated",,1953.0,,,32.7289,-17.1751,gppd
+141442,Centro - Candal/Coelheira wind farm,Wind,40.0,"MW, basis not stated",operating,2006.0,Cambenerg - Ambiente e Energia SA,Eólica do Centro Empreendimentos Eléctricos,40.825,-8.1401,"gem_wind, gppd"
+141443,Candemil,Hydro,2.0,"MW, basis not stated",,2011.0,,,41.2468,-7.9745,gppd
+141444,Canedo,Hydro,10.0,"MW, basis not stated",,2008.0,,,41.6204,-7.7394,gppd
+141445,Caneiro,Hydro,1.6,"MW, basis not stated",,2002.0,,,41.3728,-8.3444,gppd
+141446,Caniçada hydroelectric plant,Hydro,62.0,"MW, basis not stated",operating,1954.0,EDP SA,EDP,41.6529,-8.2309,"gem_hydro, gppd"
+141447,Caramulo wind farm,Wind,114.0,"MW, basis not stated",operating,2007.0,Novenergia [100%]; Total Eren SA [100%]; Generg,Generg,40.6198,-8.1508,"gem_wind, gppd"
+141448,Caravelas,Wind,1.2,"MW, basis not stated",,2000.0,,,41.3549,-7.7709,gppd
+141449,Carregal,Hydro,5.5,"MW, basis not stated",,1996.0,,,40.8072,-8.2438,gppd
+141450,Carreço-Outeiro wind farm,Wind,21.0,"MW, basis not stated",operating,2005.0,Novenergia [100%],Generg,41.7579,-8.8176,"gem_wind, gppd"
+141451,Carreço-Outeiro II wind farm,Wind,13.8,"MW, basis not stated",operating,2010.0,Trustenergy SA [100%]; Trustenergy SA,Trustenergy,41.7567,-8.8083,"gem_wind, gppd"
+141452,Casais wind farm,Wind,2.0,"MW, basis not stated",operating,2007.0,,,41.0083,-8.0822,"gem_wind, gppd"
+141453,Casal,Hydro,1.1,"MW, basis not stated",,1994.0,,,41.5444,-8.0167,gppd
+141454,Castanheira wind farm (Portugal),Wind,4.0,"MW, basis not stated",operating,2004.0,Gesfinu SGPS SA,,41.3894,-6.6085,"gem_wind, gppd"
+141455,Catapereiro,Hydro,7.2,"MW, basis not stated",,2002.0,,,41.0912,-7.2715,gppd
+141456,Catefica wind farm,Wind,18.0,"MW, basis not stated",operating,2005.0,Iberdrola Renovables Energia SA [100%],Iberdrola Renovables Energia,39.0501,-9.2301,"gem_wind, gppd"
+141457,Cefra,Hydro,1.1,"MW, basis not stated",,1995.0,,,41.5053,-7.9694,gppd
+141458,Cela wind farm,Wind,2.0,"MW, basis not stated",operating,2006.0,Cavalum,,39.5383,-9.0498,"gem_wind, gppd"
+141459,Cercosa,Hydro,4.2,"MW, basis not stated",,1992.0,,,40.6703,-8.2469,gppd
+141460,Chaminé wind farm,Wind,6.9,"MW, basis not stated",operating,2004.0,Generg,,37.8659,-8.7512,"gem_wind, gppd"
+141461,Chiqueiro wind farm,Wind,4.0,"MW, basis not stated",operating,2007.0,Nadara Ltd,,40.154,-7.7752,"gem_wind, gppd"
+141462,Chã Do Guilhado wind farm,Wind,2.0,"MW, basis not stated",operating,2009.0,Hidroerg,,41.503,-7.6186,"gem_wind, gppd"
+141463,Chão Falcão wind farm,Wind,90.0,"MW, basis not stated",operating,2005.0,Ventient Energy [100%],Parque Eólico de Chão Falcão,39.6093,-8.7551,"gem_wind, gppd"
+141464,Cinfães wind farm,Wind,8.0,"MW, basis not stated",operating,2009.0,EDP Renováveis [100%],,41.0252,-8.0892,"gem_wind, gppd"
+141465,Coentral-Safra wind farm,Wind,50.4,"MW, basis not stated",operating,2007.0,EDP Renováveis [100%],EDP Renováveis Portugal,40.108,-8.177,"gem_wind, gppd"
+141466,Cogeração Amorim,"Other (biomass, waste, geothermal, ...)",1.1,"MW, basis not stated",,2004.0,,,40.9821,-8.5465,gppd
+141467,Cogeração Caima,"Other (biomass, waste, geothermal, ...)",9.0,"MW, basis not stated",,2001.0,,,39.4723,-8.3327,gppd
+141468,Celbi power station,"Other (biomass, waste, geothermal, ...)",71.0,"MW, basis not stated",operating,1987.0,Greenvolt - Energias Renováveis SA [50%]; Altri SGPS SA [50%],,40.0542,-8.8705,"gem_bioenergy, gppd"
+141469,Celtejo Cogeneration power station,"Other (biomass, waste, geothermal, ...)",23.7,"MW, basis not stated",operating,1992.0,Biotek SA [100%],,39.662221,-7.671955,"gem_bioenergy, gppd"
+141470,Viana Mill power station,"Other (biomass, waste, geothermal, ...)",25.0,"MW, basis not stated",operating,2002.0,Ds Smith Paper Viana [100%],,41.6998,-8.715,"gem_bioenergy, gppd"
+141471,Cogeração SIAF,"Other (biomass, waste, geothermal, ...)",4.0,"MW, basis not stated",,1996.0,,,40.5848,-7.7916,gppd
+141472,Figueira da Foz Industrial Complex power station,"Other (biomass, waste, geothermal, ...)",95.0,"MW, basis not stated",operating,2004.0,The Navigator Co [100%],,40.0576,-8.8595,"gem_bioenergy, gppd"
+141473,Cacia Cogeneration power station,"Other (biomass, waste, geothermal, ...)",35.1,"MW, basis not stated",operating,2005.0,The Navigator Co [100%],,40.6873519,-8.5898752,"gem_bioenergy, gppd"
+141474,Setubal power station,"Other (biomass, waste, geothermal, ...)",53.9,"MW, basis not stated",operating,2004.0,The Navigator Co [100%],,38.493492,-8.810782,"gem_bioenergy, gppd"
+141475,Coimbra (CITVRSU),"Other (biomass, waste, geothermal, ...)",3.2,"MW, basis not stated",,2012.0,,,40.2878,-8.4725,gppd
+141476,Corvete,Hydro,2.4,"MW, basis not stated",,1972.0,,,41.3965,-8.1793,gppd
+141477,Costa Vicentina wind farm,Wind,10.0,"MW, basis not stated",operating,2005.0,Acciona SA [100%],Parque Eólico da Costa Vicentina,37.8536,-8.7293,"gem_wind, gppd"
+141478,Covas do Barroso,Hydro,6.6,"MW, basis not stated",,1996.0,,,41.6305,-7.7949,gppd
+141479,Degracias wind farm,Wind,20.0,"MW, basis not stated",operating,2005.0,Ventient Energy [100%],Entreventos - Energias Renováveis,40.0227,-8.5163,"gem_wind, gppd"
+141480,Desterro,Hydro,13.2,"MW, basis not stated",,1959.0,,,40.3984,-7.6869,gppd
+141481,Diarão Da Rua wind farm,Wind,2.6,"MW, basis not stated",operating,2004.0,Acciona Energía SAU,,40.3519,-7.1824,"gem_wind, gppd"
+141482,Enerfer 1 wind farm,Wind,8.0,"MW, basis not stated",operating,2012.0,Enerpal SA,,39.7666,-7.5785,"gem_wind, gppd"
+141483,Ermal,Hydro,10.0,"MW, basis not stated",,1937.0,,,41.5781,-8.1528,gppd
+141484,Ermida,Hydro,8.5,"MW, basis not stated",,1993.0,,,40.9205,-7.963,gppd
+141486,Espiga wind farm,Wind,6.0,"MW, basis not stated",operating,2005.0,Finerge SA,,41.8366,-8.8321,"gem_wind, gppd"
+141487,Espinhaço Do Cão wind farm,Wind,10.0,"MW, basis not stated",operating,2009.0,EDP Renováveis [100%],Viesgo Renovables,37.2201,-8.7834,"gem_wind, gppd"
+141488,Fagilde,Hydro,2.4,"MW, basis not stated",,1998.0,,,40.6292,-7.8255,gppd
+141489,Fajã da Nogueira,Hydro,2.4,"MW, basis not stated",,1971.0,,,32.7432,-16.9069,gppd
+141490,Fajã dos Padres,Hydro,1.7,"MW, basis not stated",,1993.0,,,32.6547,-17.0218,gppd
+141491,Fanhões wind farm,Wind,18.0,"MW, basis not stated",operating,2005.0,EDP Renováveis [100%],EDP Renováveis Portugal,38.8801,-9.1401,"gem_wind, gppd"
+141492,Feiticeiro hydroelectric plant,Hydro,38.0,"MW, basis not stated",operating,2015.0,Movhera,,41.202,-7.0936,"gem_hydro, gppd"
+141493,Felgar wind farm,Wind,8.0,"MW, basis not stated",operating,2007.0,,,41.1699,-6.984,"gem_wind, gppd"
+141494,Figueiral,Wind,1.5,"MW, basis not stated",,2002.0,,,36.9486,-25.131,gppd
+141495,Fonte Da Mesa wind farm,Wind,12.0,"MW, basis not stated",operating,1996.0,EDP Renováveis [100%]; EDP Renováveis,EDP Renováveis Portugal,41.0863,-7.8701,"gem_wind, gppd"
+141496,Fonte Da Mesa II wind farm,Wind,10.0,"MW, basis not stated",operating,2010.0,ENEOP [100%],ENEOP,41.0863,-7.8701,"gem_wind, gppd"
+141497,Fonte Da Quelha wind farm,Wind,14.0,"MW, basis not stated",operating,2005.0,EDP Renováveis [100%],EDP Renováveis Portugal,41.0146,-8.0996,"gem_wind, gppd"
+141499,Venda Nova III hydroelectric plant,Hydro,780.0,"MW, basis not stated",operating,2017.0,EDP SA [100%],EDPR Renewable Energy Sources of Greece 1 Sole Proprietorship,41.6932,-8.0279,"gem_hydro, gppd"
+141500,France,Hydro,7.0,"MW, basis not stated",,1974.0,,,41.8792,-8.7061,gppd
+141501,Freigil,Hydro,4.6,"MW, basis not stated",,1988.0,,,41.075,-8.0233,gppd
+141502,Freita I wind farm,Wind,18.0,"MW, basis not stated",operating,2006.0,Ventient Energy [100%],Iberwind II Produção - Sociedade Unipessoal,41.0146,-8.0996,"gem_wind, gppd"
+141503,Freita II wind farm,Wind,18.0,"MW, basis not stated",operating,2006.0,Enerplus Produção de Energia Eléctrica Lda [100%],Enerplus Produção de Energia Eléctrica,40.8793,-8.2447,"gem_wind, gppd"
+141504,Fráguas,Hydro,3.2,"MW, basis not stated",,1993.0,,,40.8378,-7.7843,gppd
+141505,Fábrica Têxtil de Vizela,Hydro,1.2,"MW, basis not stated",,2004.0,,,41.3769,-8.3283,gppd
+141506,Gameiro,Hydro,1.4,"MW, basis not stated",,1962.0,,,38.955,-8.1102,gppd
+141507,Gardunha wind farm,Wind,135.0,"MW, basis not stated",operating,2008.0,Novenergia [100%]; Total Eren SA [100%],Generg,40.0666,-7.6691,"gem_wind, gppd"
+141508,Gevancas II wind farm,Wind,11.5,"MW, basis not stated",operating,2013.0,Finerge SA [100%]; Finerge SA,Parque Eólico de Gevancas,41.4061,-7.7926,"gem_wind, gppd"
+141509,GI wind farm,Wind,6.4,"MW, basis not stated",operating,2000.0,Auditerg,,38.9687,-9.0855,"gem_wind, gppd"
+141510,Graminhais,Wind,9.0,"MW, basis not stated",,2012.0,,,37.7976,-25.2569,gppd
+141511,Granja do Tedo,Hydro,2.2,"MW, basis not stated",,2008.0,,,41.0642,-7.6148,gppd
+141512,Guarda wind farm,Wind,8.0,"MW, basis not stated",operating,2008.0,Centrais Eólicas Reunidas SA,,40.5539,-7.2846,"gem_wind, gppd"
+141513,Guerreiros wind farm,Wind,21.8,"MW, basis not stated",operating,2008.0,EDP Renováveis [100%]; EDP Renováveis,EDP Renováveis Portugal,37.2254,-8.7583,"gem_wind, gppd"
+141514,Guilhofrei,Hydro,4.0,"MW, basis not stated",,1939.0,,,41.5811,-8.1428,gppd
+141515,Idanha-a-Nova,Hydro,2.5,"MW, basis not stated",,1970.0,,,39.9447,-7.2011,gppd
+141516,Igreja Nova wind farm,Wind,7.2,"MW, basis not stated",operating,1999.0,Nadara Ltd,,38.9098,-9.276,"gem_wind, gppd"
+141517,Incineradora da Terceira,"Other (biomass, waste, geothermal, ...)",2.8,"MW, basis not stated",,2016.0,,,38.6818,-27.1806,gppd
+141518,Inverno da Calheta,Hydro,7.3,"MW, basis not stated",,1992.0,,,32.7215,-17.1789,gppd
+141519,Janeiro de Cima,Hydro,7.9,"MW, basis not stated",,1995.0,,,40.0655,-7.8055,gppd
+141520,Joguinho wind farm,Wind,26.0,"MW, basis not stated",operating,2006.0,EDP Renováveis [100%],Viesgo Renovables,39.1101,-9.1601,"gem_wind, gppd"
+141521,Lipor II power station,"Other (biomass, waste, geothermal, ...)",26.5,"MW, basis not stated",operating,2000.0,Greater Porto Intermunicipal Waste Management Service [100%],Port'Ambiente,41.227491,-8.650258,"gem_bioenergy, gppd"
+141522,Lagoa Funda wind farm,Wind,12.0,"MW, basis not stated",operating,2011.0,Ventient Energy [100%],Parque Eólico Vila do Bispo,37.1196,-8.8854,"gem_wind, gppd"
+141523,Lagoa De D João E Feirão wind farm,Wind,39.5,"MW, basis not stated",operating,2008.0,Finerge SA [100%]; Finerge SA,Empreendimentos Eólicos do Douro,41.0331,-7.9346,"gem_wind, gppd"
+141524,Lameira wind farm,Wind,10.0,"MW, basis not stated",operating,2005.0,Energiekontor AG [100%],Energiekontor Montemuro,40.9617,-8.036,"gem_wind, gppd"
+141525,Lares power station,Gas,826.0,"MW, basis not stated",operating,2009.0,EDP SA [100%],,40.1245,-8.775,"gem_gogpt, gppd"
+141526,Leiria (Central de Valorização Orgânica),"Other (biomass, waste, geothermal, ...)",1.7,"MW, basis not stated",,2011.0,,,39.7321,-8.8828,gppd
+141527,Leomil wind farm,Wind,16.0,"MW, basis not stated",operating,2008.0,Ventient Energy [100%],Iberwind II Produção - Sociedade Unipessoal,40.9575,-7.659,"gem_wind, gppd"
+141528,Lindoso,Hydro,44.1,"MW, basis not stated",retired,1922.0,,,41.8595,-8.2704,gppd
+141529,Lipor - Valongo,"Other (biomass, waste, geothermal, ...)",2.6,"MW, basis not stated",,2009.0,,,41.1995,-8.5458,gppd
+141530,Loiral,Wind,5.1,"MW, basis not stated",,2009.0,,,32.7452,-17.1036,gppd
+141531,Loiral II,Wind,6.0,"MW, basis not stated",,2011.0,,,32.7422,-17.0974,gppd
+141532,Lomba De Seixa wind farm,Wind,13.0,"MW, basis not stated",operating,2000.0,Ventient Energy [100%],Parque Eólico da Serra do Larouco,41.8301,-7.7901,"gem_wind, gppd"
+141534,Lomba Do Vale wind farm,Wind,25.2,"MW, basis not stated",operating,2010.0,Finerge SA [100%]; Finerge SA,Eólica dos Candeeiros - Parques Eólicos Unipessoal,41.6026,-7.9896,"gem_wind, gppd"
+141535,Lourido,Hydro,2.8,"MW, basis not stated",,2012.0,,,41.3948,-8.1974,gppd
+141536,Lourinhã wind farm,Wind,41.4,"MW, basis not stated",operating,2013.0,Finerge SA,Finerge,39.2962,-9.2605,"gem_wind, gppd"
+141538,Lousã wind farm,Wind,35.0,"MW, basis not stated",operating,2007.0,Ventient Energy [100%],Parque Eólico de Trevim,40.1005,-8.1801,"gem_wind, gppd"
+141539,Lousã 2 wind farm,Wind,60.0,"MW, basis not stated",operating,2009.0,Ventient Energy [100%],Parque Eólico de Trevim,40.0598,-8.2073,"gem_wind, gppd"
+141540,Madrinha wind farm,Wind,10.0,"MW, basis not stated",operating,2006.0,EDP Renováveis [100%],EDP Renováveis Portugal,37.3067,-8.6188,"gem_wind, gppd"
+141541,Mafômedes wind farm,Wind,4.2,"MW, basis not stated",operating,2008.0,Energiekontor AG,,41.1221,-7.9245,"gem_wind, gppd"
+141542,Mairos 1 wind farm,Wind,2.6,"MW, basis not stated",operating,2006.0,,,41.8436,-7.3374,"gem_wind, gppd"
+141543,Mahladas Góis wind farm,Wind,9.9,"MW, basis not stated",operating,2001.0,Nadara Ltd,,40.0909,-8.0588,"gem_wind, gppd"
+141544,Malhadizes wind farm,Wind,12.0,"MW, basis not stated",operating,2005.0,Ventient Energy [100%],Parque Eólico da Lousã,40.0152,-8.2972,"gem_wind, gppd"
+141545,Malhanito wind farm,Wind,66.0,"MW, basis not stated",operating,2013.0,Ventient Energy [100%],Ventient Energy,37.3238,-7.7921,"gem_wind, gppd"
+141546,Manteigas,Hydro,6.5,"MW, basis not stated",,2000.0,,,40.3885,-7.5445,gppd
+141547,Maranhão,Hydro,6.1,"MW, basis not stated",,1958.0,,,39.0152,-7.9756,gppd
+141548,Maravilha 1 wind farm,Wind,6.0,"MW, basis not stated",operating,2009.0,EDP Renováveis Portugal SA,,39.0707,-9.2235,"gem_wind, gppd"
+141549,Maravilha 2 wind farm,Wind,4.0,"MW, basis not stated",operating,2009.0,EDP Renováveis Portugal SA,,39.0565,-9.1992,"gem_wind, gppd"
+141550,Marvila wind farm,Wind,32.0,"MW, basis not stated",operating,2008.0,EKZ Renewables AG [100%],EKZ Renewables,39.5701,-8.6888,"gem_wind, gppd"
+141551,Mato da Cruz (Aterro Sanitário),"Other (biomass, waste, geothermal, ...)",1.7,"MW, basis not stated",,2011.0,,,38.9186,-9.0712,gppd
+141552,Meadas wind farm,Wind,9.0,"MW, basis not stated",operating,2005.0,Generg,,41.113,-7.854,"gem_wind, gppd"
+141553,Meia Serra (Estação de Tratamento de Resíduos),"Other (biomass, waste, geothermal, ...)",8.0,"MW, basis not stated",,2003.0,,,32.6507,-16.9046,gppd
+141554,Meimoa,Hydro,5.7,"MW, basis not stated",,2010.0,,,40.2597,-7.1389,gppd
+141556,Meroicinha wind farm,Wind,24.0,"MW, basis not stated",operating,2003.0,Ventient Energy [100%]; Nadara Ltd,Alto Marão - Energia Eólica Unipessoal,41.3501,-7.7901,"gem_wind, gppd"
+141557,Mesa do Galo I,Hydro,1.6,"MW, basis not stated",,1996.0,,,41.6587,-7.9797,gppd
+141558,Milagres wind farm (Portugal),Wind,6.0,"MW, basis not stated",operating,2009.0,EDP Renováveis Portugal SA,,39.0353,-9.1401,"gem_wind, gppd"
+141559,Moinho Velho wind farm,Wind,1.8,"MW, basis not stated",operating,2004.0,Finerge SA,,38.9839,-9.1055,"gem_wind, gppd"
+141560,Moinho De Manique wind farm,Wind,2.6,"MW, basis not stated",operating,2004.0,Acciona Energía SAU,,38.8956,-9.2376,"gem_wind, gppd"
+141561,Moinho Dos Chãos wind farm,Wind,1.8,"MW, basis not stated",operating,1992.0,Aerogeradores de Portugal SA,,37.9563,-8.8389,"gem_wind, gppd"
+141562,Montargil,Hydro,3.6,"MW, basis not stated",,1970.0,,,39.0542,-8.1766,gppd
+141563,Montezinho,Hydro,1.4,"MW, basis not stated",,1996.0,,,41.9376,-6.7752,gppd
+141564,Montijo wind farm,Wind,2.0,"MW, basis not stated",operating,2005.0,Acciona Energía SAU,,39.0223,-9.1393,"gem_wind, gppd"
+141565,Mosqueiros wind farm,Wind,20.0,"MW, basis not stated",operating,2008.0,Generg,Trustenergy,40.4461,-7.3587,"gem_wind, gppd"
+141567,Mosteiro wind farm,Wind,10.9,"MW, basis not stated",operating,2004.0,EDP Renováveis Portugal SA,,40.3094,-7.1472,"gem_wind, gppd"
+141568,Mougeiras wind farm,Wind,8.0,"MW, basis not stated",operating,2009.0,Trustenergy SA,,39.9052,-7.8285,"gem_wind, gppd"
+141569,Mourisca wind farm,Wind,47.0,"MW, basis not stated",operating,2007.0,Trustenergy SA [100%]; Trustenergy SA,Trustenergy,40.9472,-7.8051,"gem_wind, gppd"
+141570,Nave wind farm,Wind,47.0,"MW, basis not stated",operating,2007.0,Trustenergy SA [100%]; Trustenergy SA,Trustenergy,40.9451,-7.7542,"gem_wind, gppd"
+141571,Negrelo E Guilhado wind farm,Wind,22.0,"MW, basis not stated",operating,2009.0,EDP Renováveis [100%]; EDP Renováveis,Eólica de Montenegrelo,41.475,-7.6272,"gem_wind, gppd"
+141572,Norte (ETAR),"Other (biomass, waste, geothermal, ...)",1.4,"MW, basis not stated",,2009.0,,,39.8952,-8.9101,gppd
+141573,Nunes,Hydro,8.7,"MW, basis not stated",,1995.0,,,41.825,-6.9544,gppd
+141574,Odivelas,Hydro,2.5,"MW, basis not stated",,2010.0,,,38.1852,-8.1153,gppd
+141575,Oeste (Aterro Sanitário),"Other (biomass, waste, geothermal, ...)",1.1,"MW, basis not stated",,2011.0,,,39.1119,-9.0854,gppd
+141576,Ortiga wind farm,Wind,13.0,"MW, basis not stated",operating,2006.0,EDP Renováveis [100%],EDP Renováveis Portugal,40.0051,-8.2365,"gem_wind, gppd"
+141577,Outeiro wind farm,Wind,30.0,"MW, basis not stated",operating,2005.0,Acciona SA [100%],Parque Eólico do Outeiro,41.334,-7.8362,"gem_wind, gppd"
+141578,Ovadas,Hydro,5.6,"MW, basis not stated",,1993.0,,,41.0558,-8.2487,gppd
+141579,Padrela wind farm,Wind,7.5,"MW, basis not stated",operating,2004.0,EDP Renováveis Portugal SA,,41.4384,-7.6498,"gem_wind, gppd"
+141580,Pagade,Hydro,1.9,"MW, basis not stated",,1993.0,,,41.8842,-8.6785,gppd
+141581,Palhal,Hydro,2.6,"MW, basis not stated",,1991.0,,,40.7428,-8.4608,gppd
+141582,Palmela (Ecoparque),"Other (biomass, waste, geothermal, ...)",2.4,"MW, basis not stated",,2011.0,,,38.616,-8.9804,gppd
+141583,Pampilhosa wind farm,Wind,111.0,"MW, basis not stated",operating,2006.0,Ventient Energy [100%],Parque de Pampilhosa de Serra - Energia Eólica,40.1143,-7.9465,"gem_wind, gppd"
+141584,Paradela hydroelectric plant,Hydro,54.0,"MW, basis not stated",operating,1956.0,EDP SA,EDP,41.7688,-7.9501,"gem_hydro, gppd"
+141585,Paredes,Hydro,3.4,"MW, basis not stated",,1996.0,,,40.7523,-8.173,gppd
+141586,Passarinho wind farm,Wind,12.0,"MW, basis not stated",operating,2005.0,Acciona Energía SAU,,38.982,-9.174,"gem_wind, gppd"
+141587,Paul da Serra,Wind,6.0,"MW, basis not stated",,2010.0,,,32.7644,-17.0651,gppd
+141588,Paul da Serra (ENEREEM),Wind,3.3,"MW, basis not stated",,2003.0,,,32.759,-17.0682,gppd
+141589,Paus,Hydro,4.0,"MW, basis not stated",,1993.0,,,41.9146,-8.5902,gppd
+141590,Pedras wind farm,Wind,10.0,"MW, basis not stated",operating,2009.0,Empresa de Electricidade da Madeira SA [92%]; Aream & Co [7%],Enereem Energias Renováveis,32.742,-17.0557,"gem_wind, gppd"
+141591,Pedrógão,Hydro,10.0,"MW, basis not stated",,2006.0,,,38.1101,-7.6296,gppd
+141592,Elecgas Pego power station,Gas,836.0,"MW, basis not stated",operating,2011.0,ElecGas SA [100%],,39.4689,-8.1113,"gem_gogpt, gppd"
+141593,Pego do Altar,Hydro,2.0,"MW, basis not stated",,1949.0,,,38.418,-8.3919,gppd
+141594,Pego power station,Coal,682.0,"MW, basis not stated",retired,1994.0,Tejo Energia SA,,39.468,-8.1097,gppd
+141595,Pena Suar wind farm,Wind,18.1,"MW, basis not stated",operating,1998.0,EDP Renováveis [100%],Novas Energias,41.2501,-7.8901,"gem_wind, gppd"
+141596,Penacova,Hydro,9.6,"MW, basis not stated",,2001.0,,,40.2975,-8.2487,gppd
+141597,Penafiel (Aterro Sanitário),"Other (biomass, waste, geothermal, ...)",1.0,"MW, basis not stated",,2009.0,,,41.0714,-8.3522,gppd
+141598,Penamacor wind farm,Wind,140.0,"MW, basis not stated",operating,2006.0,Saeta Yield SA [100%],Lestenergia - Exploração de Parques Eólicos,40.1701,-7.1701,"gem_wind, gppd"
+141599,Penedo Ruivo wind farm,Wind,13.0,"MW, basis not stated",operating,2006.0,Energiekontor AG [100%],EnergieKontor Penedo Ruivo,41.2358,-7.9083,"gem_wind, gppd"
+141600,Penhas Altas,Hydro,1.6,"MW, basis not stated",,1998.0,,,41.231,-8.4136,gppd
+141601,Penide,Hydro,4.9,"MW, basis not stated",,1951.0,,,41.5489,-8.5372,gppd
+141602,Perdigão wind farm,Wind,2.0,"MW, basis not stated",operating,2007.0,Generg,,39.7053,-7.7378,"gem_wind, gppd"
+141603,Pereira,Hydro,5.2,"MW, basis not stated",,2006.0,,,40.9199,-7.9648,gppd
+141604,Pico Alto wind farm,Wind,6.0,"MW, basis not stated",operating,2007.0,EDP Renováveis Portugal SA,,37.2633,-8.2332,"gem_wind, gppd"
+141605,Pico Vermelho geothermal power plant,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",operating,2006.0,EDA Renováveis SA [100%],EDA Renováveis,37.8021,-25.5059,"gem_geothermal, gppd"
+141606,Pico da Urze,Wind,1.8,"MW, basis not stated",,1991.0,,,38.6092,-27.9439,gppd
+141607,Picotinhos-Valérios wind farm,Wind,2.0,"MW, basis not stated",operating,2006.0,Cavalum,,38.8883,-9.2005,"gem_wind, gppd"
+141608,Pinhal Interior wind farm,Wind,156.6,"MW, basis not stated",operating,2006.0,Generg [100%],Generg,39.9416,-7.9655,"gem_wind, gppd"
+141609,Pinheiro wind farm,Wind,22.0,"MW, basis not stated",operating,2002.0,Finerge SA [50%]; Guild Investments Ltd [50%],Eólica da Cabreira,40.7301,-8.2101,"gem_wind, gppd"
+141610,Pinhel,Hydro,6.8,"MW, basis not stated",,2004.0,,,40.8243,-7.0832,gppd
+141611,Planalto Beirão (Aterro Sanitário),"Other (biomass, waste, geothermal, ...)",3.9,"MW, basis not stated",,2010.0,,,40.4708,-8.157,gppd
+141612,Ponte Europa,Hydro,1.0,"MW, basis not stated",,2007.0,,,41.4807,-7.1878,gppd
+141613,Ponte da Esperança,Hydro,2.8,"MW, basis not stated",,1942.0,,,41.5767,-8.1681,gppd
+141614,Ponte de Jugais,Hydro,20.3,"MW, basis not stated",,1923.0,,,40.3848,-7.705,gppd
+141615,Ponte do Bico,Hydro,2.2,"MW, basis not stated",,1994.0,,,41.6062,-8.4271,gppd
+141616,Portal Da Freita wind farm,Wind,1.1,"MW, basis not stated",operating,1998.0,Acciona Energía SAU,,41.2675,-7.8965,"gem_wind, gppd"
+141617,Portela Do Pereiro wind farm,Wind,7.2,"MW, basis not stated",operating,2014.0,EKZ Renewables AG,,39.4988,-8.8972,"gem_wind, gppd"
+141618,Pracana wind farm,Wind,2.0,"MW, basis not stated",operating,2006.0,Acciona Energía SAU,,39.5703,-7.826,"gem_wind, gppd"
+141619,Pracana hydroelectric plant,Hydro,41.0,"MW, basis not stated",operating,1993.0,EDP SA [100%],EDP,39.565,-7.8122,"gem_hydro, gppd"
+141620,Prado Novo,Hydro,2.9,"MW, basis not stated",,1996.0,,,41.902,-6.7389,gppd
+141621,Prados wind farm,Wind,39.0,"MW, basis not stated",operating,2014.0,Trustenergy SA [100%],Trustenergy,40.5384,-7.3826,"gem_wind, gppd"
+141622,Praia Norte wind farm,Wind,2.0,"MW, basis not stated",operating,2012.0,Enercon,,41.6875,-8.8453,"gem_wind, gppd"
+141623,Pó wind farm,Wind,9.1,"MW, basis not stated",operating,2006.0,EDP Renováveis Portugal SA,,39.3034,-9.2146,"gem_wind, gppd"
+141624,Quinta do Lorde,Wind,2.55,"MW, basis not stated",,2009.0,,,32.7279,-17.0637,gppd
+141625,Rabaçal wind farm,Wind,2.0,"MW, basis not stated",operating,2005.0,Nadara Ltd,,40.2901,-8.5042,"gem_wind, gppd"
+141626,Raia wind farm,Wind,128.8,"MW, basis not stated",operating,2011.0,Finerge SA [100%],Finerge,40.4192,-7.2627,"gem_wind, gppd"
+141627,Raiva,Hydro,24.0,"MW, basis not stated",,1982.0,,,40.3096,-8.2488,gppd
+141628,Raposa (Aterro Sanitário),"Other (biomass, waste, geothermal, ...)",1.1,"MW, basis not stated",,2011.0,,,39.1192,-8.6007,gppd
+141629,Raposeira wind farm,Wind,5.5,"MW, basis not stated",operating,2014.0,,,37.0964,-8.8617,"gem_wind, gppd"
+141630,Rebordelo,Hydro,10.0,"MW, basis not stated",,2006.0,,,41.7556,-7.1764,gppd
+141631,Ribabelide wind farm,Wind,14.0,"MW, basis not stated",operating,2008.0,Acciona SA [100%],Empreendimentos Eólicos do Douro,41.0146,-7.8735,"gem_wind, gppd"
+141632,Ribadouro,Hydro,3.1,"MW, basis not stated",,1993.0,,,41.0991,-8.0826,gppd
+141633,Ribamar wind farm,Wind,6.0,"MW, basis not stated",operating,2004.0,Energetix,,39.0055,-9.4053,"gem_wind, gppd"
+141634,Ribatejo power station,Gas,1176.0,"MW, basis not stated",operating,2003.0,EDP SA [100%],,39.0118,-8.9521,"gem_gogpt, gppd"
+141635,Ribeira Grande geothermal power plant,"Other (biomass, waste, geothermal, ...)",14.0,"MW, basis not stated",operating,1994.0,,EDA Renováveis,37.7833,-25.5006,"gem_geothermal, gppd"
+141636,Ribeira da Janela,Hydro,3.2,"MW, basis not stated",,1965.0,,,32.8555,-17.1546,gppd
+141637,Ribeiradio hydroelectric plant,Hydro,74.0,"MW, basis not stated",operating,2015.0,EDP SA,EDP,40.7422,-8.3194,"gem_hydro, gppd"
+141638,Ronfe,Hydro,1.0,"MW, basis not stated",,1913.0,,,41.4384,-8.3741,gppd
+141639,Roxo,Hydro,1.7,"MW, basis not stated",,2010.0,,,37.9303,-8.0812,gppd
+141640,Ruães,Hydro,1.8,"MW, basis not stated",,1998.0,,,41.5842,-8.4802,gppd
+141641,Sabugueiro I,Hydro,12.8,"MW, basis not stated",,1947.0,,,40.3967,-7.6625,gppd
+141642,Sabugueiro II,Hydro,10.0,"MW, basis not stated",,1993.0,,,40.3964,-7.6622,gppd
+141643,Salamonde hydroelectric plant,Hydro,42.0,"MW, basis not stated",operating,1953.0,EDP SA,EDP,41.6917,-8.0912,"gem_hydro, gppd"
+141644,Salgueiros-Guilhado wind farm,Wind,13.0,"MW, basis not stated",operating,2013.0,EDP Renováveis [100%],Eólica dos Altos de Salgueiros-Guilhado,41.4901,-7.601,"gem_wind, gppd"
+141645,Salão,Wind,4.25,"MW, basis not stated",,2013.0,,,38.5969,-28.6701,gppd
+141646,Santa Helena wind farm,Wind,4.0,"MW, basis not stated",operating,2005.0,Gesfinu SGPS SA,,41.0054,-7.8073,"gem_wind, gppd"
+141647,Santa Luzia,Hydro,24.4,"MW, basis not stated",,1943.0,,,40.0897,-7.8579,gppd
+141648,Santa Quitéria,Hydro,1.7,"MW, basis not stated",,1993.0,,,32.6616,-16.9503,gppd
+141649,Sardinha wind farm,Wind,26.0,"MW, basis not stated",operating,2008.0,Acciona SA [100%],NOTOS Produção de Energia Eléctrica,38.8741,-9.2219,"gem_wind, gppd"
+141650,Seixal (Ecoparque),"Other (biomass, waste, geothermal, ...)",1.9,"MW, basis not stated",,2004.0,,,38.6105,-9.1477,gppd
+141651,Seixinhos wind farm,Wind,10.0,"MW, basis not stated",operating,2006.0,Energiekontor AG [100%],Energiekontor Portugal Marão,41.2155,-7.8909,"gem_wind, gppd"
+141652,Senhora Da Vitória wind farm,Wind,12.0,"MW, basis not stated",operating,2004.0,Ventient Energy [100%],Iberwind II Produção - Sociedade Unipessoal,39.6316,-9.0744,"gem_wind, gppd"
+141653,Senhora de Monforte,Hydro,10.0,"MW, basis not stated",,1993.0,,,40.8174,-7.0293,gppd
+141654,Senhora Do Castelo wind farm,Wind,5.2,"MW, basis not stated",operating,2003.0,Acciona Energía SAU,,41.0329,-8.1526,"gem_wind, gppd"
+141656,Senhora do Porto,Hydro,8.8,"MW, basis not stated",,1945.0,,,41.5558,-8.2189,gppd
+141657,Senhora do Salto,Hydro,3.8,"MW, basis not stated",,1993.0,,,41.1274,-8.4324,gppd
+141658,Senhora Do Socorro wind farm,Wind,8.0,"MW, basis not stated",operating,2006.0,Acciona Energía SAU,,39.0207,-9.2074,"gem_wind, gppd"
+141659,Seramena wind farm,Wind,2.0,"MW, basis not stated",operating,2009.0,Acciona Energía SAU,,39.0004,-9.1404,"gem_wind, gppd"
+141660,Sermonde (Aterro Sanitário),"Other (biomass, waste, geothermal, ...)",4.5,"MW, basis not stated",,2004.0,,,41.0461,-8.5913,gppd
+141661,Serpa,Hydro,1.7,"MW, basis not stated",,2010.0,,,37.9921,-7.6045,gppd
+141662,Serra Alta wind farm,Wind,2.0,"MW, basis not stated",operating,2009.0,Cavalum,,40.3179,-6.8966,"gem_wind, gppd"
+141663,Serra D'El Rei wind farm,Wind,26.0,"MW, basis not stated",operating,2006.0,EDP Renováveis [100%]; EDP Renováveis,EDP Renováveis,39.3217,-9.2659,"gem_wind, gppd"
+141664,Serra Da Amêndoa wind farm,Wind,19.5,"MW, basis not stated",operating,2002.0,Finerge SA [100%]; Finerge SA,WTG Energias,39.6222,-8.0282,"gem_wind, gppd"
+141665,Serra Da Boa Viagem wind farm,Wind,6.0,"MW, basis not stated",operating,2010.0,,,40.197,-8.8565,"gem_wind, gppd"
+141666,Serra Da Boneca - Torrão wind farm,Wind,2.0,"MW, basis not stated",operating,2007.0,Cavalum,,41.0727,-8.3425,"gem_wind, gppd"
+141667,Serra Da Boneca 2 wind farm,Wind,8.0,"MW, basis not stated",operating,2005.0,,,41.0594,-8.34,"gem_wind, gppd"
+141668,Serra Da Cabreira wind farm,Wind,20.0,"MW, basis not stated",operating,2004.0,Finerge SA [50%]; Guild Investments Ltd [50%],Eólica da Cabreira,41.645,-8.044,"gem_wind, gppd"
+141669,Serra Da Capucha wind farm,Wind,12.0,"MW, basis not stated",operating,2005.0,Finerge SA [50%]; TP - Sociedade Térmica Portuguesa SA [50%]; TP - Sociedade Térmica Portuguesa SA [50%]; Finerge SA [50%],,39.0601,-9.2601,"gem_wind, gppd"
+141670,Serra da Escusa,Wind,2.0,"MW, basis not stated",,2005.0,,,38.9675,-9.2438,gppd
+141671,Serra Da Boneca Lage wind farm,Wind,4.2,"MW, basis not stated",operating,2021.0,Finerge SA,,39.6272,-7.9856,"gem_wind, gppd"
+141672,Serra De Alvoaça wind farm,Wind,36.0,"MW, basis not stated",operating,2007.0,EDP Renováveis [100%],Novas Energias,40.2642,-7.6977,"gem_wind, gppd"
+141673,Serra De Todo O Mundo wind farm,Wind,12.0,"MW, basis not stated",operating,2004.0,Ventient Energy [100%]; Nadara Ltd,Iberwind II Produção - Sociedade Unipessoal,39.2926,-9.0279,"gem_wind, gppd"
+141674,Serra de Água,Hydro,4.9,"MW, basis not stated",,1953.0,,,32.7435,-17.019,gppd
+141675,Serra Do Alvão wind farm,Wind,42.0,"MW, basis not stated",operating,2009.0,Iberdrola Renovables Energia SA [100%],Iberdrola Renovables Energia,41.4167,-7.7355,"gem_wind, gppd"
+141676,Serra Do Barroso wind farm,Wind,52.0,"MW, basis not stated",operating,2003.0,EDP Renováveis [100%]; EDP Renováveis,Eólica da Serra das Alturas; Eólica do Alto do Mourisco,41.6856,-7.8728,"gem_wind, gppd"
+141679,Serra do Cume,Wind,9.0,"MW, basis not stated",,2008.0,,,38.693,-27.1043,gppd
+141680,Serra do Cume Norte,Wind,3.6,"MW, basis not stated",,2013.0,,,38.6976,-27.103,gppd
+141681,Serra Do Leiranco wind farm,Wind,32.6,"MW, basis not stated",operating,2014.0,Ventient Energy [100%],Ventient Energy,41.7415,-7.6535,"gem_wind, gppd"
+141682,Serra Do Mú wind farm,Wind,30.4,"MW, basis not stated",operating,2008.0,EDP Renováveis [100%],EDP Renováveis Portugal,37.3759,-8.0889,"gem_wind, gppd"
+141683,Serra Do Ralo wind farm,Wind,36.0,"MW, basis not stated",operating,2006.0,Trustenergy SA [100%]; Trustenergy SA,Trustenergy,40.5828,-7.398,"gem_wind, gppd"
+141684,Candeeiros wind farm,Wind,121.0,"MW, basis not stated",operating,2006.0,Ventient Energy [100%],Iberwind II Produção - Sociedade Unipessoal,39.3901,-8.9457,"gem_wind, gppd"
+141685,Sicó wind farm,Wind,20.0,"MW, basis not stated",operating,2009.0,Finerge SA [100%],Electrical Equipment Safety System (EESS),39.9279,-8.5633,"gem_wind, gppd"
+141686,Sines power station,Coal,1250.0,"MW, basis not stated",retired,1985.0,EDP Produção,EDP - Gestão da Produção de Energia SA,37.9322,-8.8038,gppd
+141687,Sirigo wind farm,Wind,4.0,"MW, basis not stated",operating,2005.0,Hidroerg,,40.9637,-7.3903,"gem_wind, gppd"
+141688,Sistema Alforfa,Hydro,7.2,"MW, basis not stated",,1997.0,,,40.2758,-7.6118,gppd
+141689,Sobrado wind farm,Wind,8.0,"MW, basis not stated",operating,2009.0,Energiekontor AG,,40.9662,-8.0388,"gem_wind, gppd"
+141690,Sobral wind farm,Wind,14.0,"MW, basis not stated",operating,2007.0,Tecneira [100%],Tecneira,38.9712,-9.1761,"gem_wind, gppd"
+141691,Socorridos,Hydro,24.0,"MW, basis not stated",,1990.0,,,32.6632,-16.9601,gppd
+141692,Sordo,Hydro,8.5,"MW, basis not stated",,1995.0,,,41.1697,-7.7886,gppd
+141693,Sotavento (Aterro Sanitário),"Other (biomass, waste, geothermal, ...)",1.2,"MW, basis not stated",,2011.0,,,37.1605,-7.5836,gppd
+141694,Soutinho,Hydro,3.2,"MW, basis not stated",,1993.0,,,40.6024,-8.2945,gppd
+141695,São Cristóvão wind farm,Wind,4.0,"MW, basis not stated",operating,2007.0,Nadara Ltd,,41.0724,-7.8778,"gem_wind, gppd"
+141696,São João wind farm,Wind,22.0,"MW, basis not stated",operating,2007.0,EDP Renováveis [100%],Malhadizes - Energia Eólica,40.0216,-8.2888,"gem_wind, gppd"
+141697,São Macario wind farm,Wind,12.0,"MW, basis not stated",operating,2007.0,Ventient Energy [100%],Iberwind II Produção - Sociedade Unipessoal,40.8716,-8.0765,"gem_wind, gppd"
+141699,São Mamede wind farm,Wind,6.9,"MW, basis not stated",operating,2006.0,Nadara Ltd,,38.9738,-9.2274,"gem_wind, gppd"
+141700,São Paio wind farm,Wind,12.2,"MW, basis not stated",operating,2005.0,EDF Renewables [100%]; Finerge SA,Empreendimentos Eólicos do Vale do Minho SA (EEVM),41.9125,-8.7113,"gem_wind, gppd"
+141701,São Pedro wind farm,Wind,12.0,"MW, basis not stated",operating,2005.0,Finerge SA [50%]; Guild Investments Ltd [50%]; Finerge SA,Eólica de Montemuro,40.9949,-8.0911,"gem_wind, gppd"
+141702,São Pedro do Sul,Hydro,9.6,"MW, basis not stated",,1994.0,,,40.7604,-8.0438,gppd
+141703,Talhadas,Hydro,5.2,"MW, basis not stated",,1992.0,,,40.647,-8.3177,gppd
+141704,Tapada do Outeiro power station,Gas,990.0,"MW, basis not stated",operating,1998.0,TrustEnergy BV [100%],,41.07,-8.4587,"gem_gogpt, gppd"
+141705,Teixeró wind farm,Wind,14.0,"MW, basis not stated",operating,2004.0,Energia Verde – Produção de Energia Lda [100%],Energia Verde – Produção de Energia,41.1953,-7.8894,"gem_wind, gppd"
+141706,Teixo,Hydro,7.0,"MW, basis not stated",,2008.0,,,40.5763,-8.2807,gppd
+141707,Tendais wind farm,Wind,12.0,"MW, basis not stated",operating,2007.0,Enerbigorne - Projectos de Energia SA [100%],Enerbigorne - Projectos de Energia,41.0372,-8.1198,"gem_wind, gppd"
+141708,Termoeléctrica Centroliva,"Other (biomass, waste, geothermal, ...)",6.0,"MW, basis not stated",,1998.0,,,39.6566,-7.657,gppd
+141709,Termoeléctrica Terras de Sta. Maria,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",,2008.0,,,40.886,-8.4285,gppd
+141711,Termoeléctrica da PALSER,"Other (biomass, waste, geothermal, ...)",3.0,"MW, basis not stated",,2010.0,,,39.8163,-8.1062,gppd
+141712,Termoeléctrica de Belmonte,"Other (biomass, waste, geothermal, ...)",2.0,"MW, basis not stated",,2010.0,,,40.3659,-7.3541,gppd
+141714,Termoeléctrica de Constância,"Other (biomass, waste, geothermal, ...)",13.7,"MW, basis not stated",,2009.0,,,39.4723,-8.3327,gppd
+141715,Termoeléctrica de Mortágua,"Other (biomass, waste, geothermal, ...)",9.0,"MW, basis not stated",,1999.0,,,40.3778,-8.1864,gppd
+141718,Terra Fria wind farm,Wind,104.0,"MW, basis not stated",operating,2010.0,Trustenergy SA [100%],Trustenergy,41.7783,-7.8747,"gem_wind, gppd"
+141719,Terragido,Hydro,8.5,"MW, basis not stated",,1992.0,,,41.2872,-7.7495,gppd
+141720,Terras Altas De Fafe wind farm,Wind,124.0,"MW, basis not stated",operating,2005.0,Trustenergy SA [100%],Trustenergy,41.4841,-8.0672,"gem_wind, gppd"
+141721,Terras do Canto,Wind,2.4,"MW, basis not stated",,2005.0,,,38.4624,-28.2638,gppd
+141722,Terreiro das Bruxas,Wind,1.0,"MW, basis not stated",,2006.0,,,40.3045,-7.1641,gppd
+141723,Testos wind farm,Wind,28.0,"MW, basis not stated",operating,2008.0,EDP Renováveis [100%],EDP Renováveis Portugal,40.9903,-7.8503,"gem_wind, gppd"
+141724,Tocha wind farm,Wind,41.0,"MW, basis not stated",operating,2012.0,EDP Renováveis [100%],EDP Renováveis,40.324,-8.8092,"gem_wind, gppd"
+141725,Torga,Hydro,8.5,"MW, basis not stated",,1993.0,,,41.7061,-7.1175,gppd
+141726,Toutiço wind farm,Wind,124.0,"MW, basis not stated",operating,2008.0,Finerge SA [100%],PEA - Parque Eólico da Serra Unipessoal,40.1718,-7.8336,"gem_wind, gppd"
+141727,Touvedo,Hydro,22.0,"MW, basis not stated",,1993.0,,,41.8126,-8.3538,gppd
+141728,Trancoso wind farm,Wind,28.0,"MW, basis not stated",operating,2008.0,Novenergia [100%],Generg,40.8566,-7.3813,"gem_wind, gppd"
+141729,Trandeiras wind farm,Wind,18.0,"MW, basis not stated",operating,2003.0,Energiekontor AG [100%],Energiekontor Portugal – Energia Eólica,41.5467,-7.6897,"gem_wind, gppd"
+141730,Trutas,Hydro,2.2,"MW, basis not stated",,2009.0,,,41.8478,-6.9361,gppd
+141731,Túneis,Hydro,1.7,"MW, basis not stated",,1951.0,,,37.7465,-25.3072,gppd
+141732,Ucanha,Hydro,5.7,"MW, basis not stated",,2001.0,,,41.054,-7.7462,gppd
+141733,Vale Grande wind farm,Wind,12.0,"MW, basis not stated",operating,2011.0,Ventinveste Eólica SGPS SA [100%],Ventinveste Eólica,40.1884,-7.9137,"gem_wind, gppd"
+141734,Vale Soeiro,Hydro,4.4,"MW, basis not stated",,1993.0,,,40.8988,-7.9438,gppd
+141735,Vale De Estrela wind farm,Wind,26.0,"MW, basis not stated",operating,2014.0,Trustenergy SA [100%],Trustenergy,40.4926,-7.3042,"gem_wind, gppd"
+141736,Vale De Galegos wind farm,Wind,28.0,"MW, basis not stated",operating,2013.0,ENEOP2 [100%],ENEOP2,39.0467,-9.3097,"gem_wind, gppd"
+141737,Vale de Madeira,Hydro,1.35,"MW, basis not stated",,2008.0,,,40.7981,-7.0148,gppd
+141738,Vale do Gaio,Hydro,1.0,"MW, basis not stated",,1949.0,,,38.2478,-8.2951,gppd
+141739,Vales,Hydro,3.2,"MW, basis not stated",,2009.0,,,41.4419,-7.4985,gppd
+141740,Valorsul Waste-to-Energy power station,"Other (biomass, waste, geothermal, ...)",50.0,"MW, basis not stated",operating,2000.0,Valorsul SA [100%],Valorsul,38.8279,-9.0817,"gem_bioenergy, gppd"
+141741,Valorsul (Central de Valorização Orgânica),"Other (biomass, waste, geothermal, ...)",1.7,"MW, basis not stated",,2005.0,,,38.7834,-9.2405,gppd
+141742,Varosa,Hydro,25.0,"MW, basis not stated",,1934.0,,,41.1208,-7.7761,gppd
+141743,Velada,Hydro,1.9,"MW, basis not stated",,1935.0,,,39.5914,-7.7092,gppd
+141744,Venda Nova hydroelectric plant,Hydro,90.0,"MW, basis not stated",operating,1951.0,EDP SA [100%],,41.6793,-7.9824,"gem_hydro, gppd"
+141745,Vergão wind farm,Wind,12.0,"MW, basis not stated",operating,2018.0,Novenergia [100%],Generg,39.7553,-7.9897,"gem_wind, gppd"
+141746,Viana do Castelo (Aterro Sanitário),"Other (biomass, waste, geothermal, ...)",2.0,"MW, basis not stated",,2010.0,,,41.6467,-8.7682,gppd
+141747,Videira wind farm,Wind,6.0,"MW, basis not stated",operating,2005.0,Finerge SA,,39.8729,-8.4022,"gem_wind, gppd"
+141748,Vidual,Wind,1.0,"MW, basis not stated",,2006.0,,,40.1291,-7.7945,gppd
+141749,Vila Cova,Hydro,23.4,"MW, basis not stated",,2001.0,,,40.3797,-7.7283,gppd
+141750,Vila Cova wind farm,Wind,34.0,"MW, basis not stated",operating,2015.0,Ventient Energy [100%],Ventient Energy,41.3076,-7.8999,"gem_wind, gppd"
+141751,Vila Franca De Xira wind farm,Wind,13.0,"MW, basis not stated",operating,2009.0,Finerge SA [100%],Finerge,38.8878,-9.1189,"gem_wind, gppd"
+141752,Vila Lobos wind farm,Wind,10.0,"MW, basis not stated",operating,2017.0,Ventient Energy [100%],Parque Eólico da Serra das Meadas,41.0693,-7.8813,"gem_wind, gppd"
+141753,Vila Nova wind farm,Wind,30.0,"MW, basis not stated",operating,2004.0,EDP Renováveis [100%],EDP Renováveis Portugal,40.0466,-8.2752,"gem_wind, gppd"
+141754,Vila Nova II wind farm,Wind,28.6,"MW, basis not stated",operating,2009.0,EDP Renováveis [100%],Eólica do Espigão; EDP Renováveis Portugal,40.0537,-8.2523,"gem_wind, gppd"
+141755,Vila Viçosa,Hydro,4.0,"MW, basis not stated",,1993.0,,,40.9952,-8.2106,gppd
+141756,Picos Verdes wind farm,Wind,2.1,"MW, basis not stated",operating,2017.0,,,37.0988,-8.8613,"gem_wind, gppd"
+141757,Vila Do Bispo wind farm,Wind,10.0,"MW, basis not stated",operating,2003.0,Unit Energy Energias Renováveis SA [100%],Unit Energy Energias Renováveis,37.0977,-8.8714,"gem_wind, gppd"
+141758,Vilar-Tabuaço hydroelectric plant,Hydro,58.0,"MW, basis not stated",operating,1965.0,EDP SA,EDP,40.9869,-7.5358,"gem_hydro, gppd"
+141759,Vilarchão wind farm,Wind,2.0,"MW, basis not stated",operating,2005.0,,,41.6443,-8.0548,"gem_wind, gppd"
+141760,Viso wind farm,Wind,1.6,"MW, basis not stated",operating,2006.0,Cavalum,,41.4083,-8.0674,"gem_wind, gppd"
+141761,Windplus,Wind,2.0,"MW, basis not stated",,2011.0,,,41.4313,-8.8423,gppd
+141762,Águas Frias,Hydro,2.4,"MW, basis not stated",,2002.0,,,40.8094,-8.0508,gppd
+153164,Central de Armazenamento de Energia da Ilha Terceira,Storage (BESS),15.0,"MW, basis not stated",,,,Eletricidade dos Açores,38.670025,-27.213449,osm
+153165,Central de Baterias Graciólica,Storage (BESS),7.425,"MW, basis not stated",,,,Graciólica,39.07387,-27.988418,osm
+153166,Central de Baterias da Vitória,Storage (BESS),15.0,"MW, basis not stated",,2022.0,,Empresa de Electricidade da Madeira,32.648234,-16.967202,osm
+171440,Sistema de Armazenamento de Energia da Ilha de São Miguel,Storage (BESS),20.0,"MW, basis not stated",,,,,37.781776,-25.612008,osm
+171442,Central Solar Sonnedix Acail,Solar PV,28.3,MWdc,,2026.0,,Sonnedix,40.871617,-8.565499,osm
+171444,Central Solar Sonnedix Felgueiras,Solar PV,39.9,MWdc,,2026.0,,Sonnedix,41.323552,-8.246382,osm
+172354,Central Fotovoltaica de Charneca das Lebres,Solar PV,15.3,MWdc,,2025.0,,EDP,37.229082,-8.799551,osm
+172734,Central Fotovoltaica de Alcochete (Hyperion),Solar PV,20.44,MWdc,,2026.0,,Hyperion Renewables,38.735588,-8.829789,osm
+173432,Central de Baterias do Caniçal,Storage (BESS),18.7,"MW, basis not stated",,,,,32.744109,-16.73574,osm
+173433,Central de Baterias do Porto Santo II,Storage (BESS),8.92,"MW, basis not stated",,2024.0,,,33.070327,-16.343075,osm
+173529,Central de Baterias do Porto Santo I,Storage (BESS),4.3,"MW, basis not stated",,2022.0,,,33.070869,-16.343187,osm
+181347,MEO PT,Data center,,,,,,MEO,38.05943,-8.113806,osm_dc
+181632,Minho Advanced Computing Centre,Data center,,,,,,Fundação para a Ciência e Tecnologia,41.403773,-8.391575,osm_dc
+181701,,Data center,,,,,,,41.177117,-8.642705,osm_dc
+181702,,Data center,,,,,,,41.163623,-8.638777,osm_dc
+175214,Equinix LS1,Data center,,,,,Equinix,Equinix,38.78791,-9.123328,osm_dc
+180941,NOS Imopolis II,Data center,,,,,,NOS,38.725119,-9.230542,osm_dc
+182571,NOS Imopolis I,Data center,,,,,,NOS,38.726022,-9.230628,osm_dc
+182952,Seixal Colocation Site,Data center,,,,,,TATA Communications,38.600002,-9.159857,osm_dc
+183521,Data Center Portugal Telecom da Covilhã,Data center,,,,,,Portugal Telecom,40.265479,-7.479523,osm_dc
+180257,Datacenter de Riba d'Ave,Data center,,,,,,REN;NOS,41.40368,-8.391602,osm_dc
+184673,,Data center,,,,,,,41.177722,-8.595026,osm_dc
+184674,,Data center,,,,,,,41.177721,-8.595138,osm_dc
+184675,,Data center,,,,,,,41.177788,-8.595133,osm_dc
+184676,,Data center,,,,,,,41.177885,-8.597519,osm_dc
+184856,Data Center IPT,Data center,,,,,,,39.599728,-8.388629,osm_dc
+180253,Start SIN01,Data center,,,,,,,37.934836,-8.812665,osm_dc
+185629,,Data center,,,,,,Altice,38.781267,-9.324495,osm_dc
+237669,Alcochete solar farm,Solar PV,45.6,MWdc,operating,2023.0,Iberdrola SA [100%],Iberdrola,38.6948,-8.8933,gem_gspt
+237671,Aljustrel solar project,Solar PV,13.7,"MW, basis not stated",operating,2020.0,,,37.8516,-8.3039,gem_gspt
+237684,Benfica 3 solar farm,Solar PV,19.0,MWdc,operating,2020.0,Aquila [100%],,38.8391,-7.6562,gem_gspt
+237709,Coruche 3 solar project,Solar PV,9.6,MWdc,operating,2014.0,Finerge SA,,38.923,-8.456,gem_gspt
+237716,Esteveira solar farm,Solar PV,24.0,MWdc,operating,2022.0,Exus Management Partners (Exus),,38.8714,-7.4951,gem_gspt
+237728,Garrido Antuzede solar project,Solar PV,9.0,"MW, basis not stated",operating,2023.0,,,40.26,-8.47,gem_gspt
+237730,Gemunde solar farm,Solar PV,48.9,MWdc,operating,2025.0,BNZ [100%],Compatible Potencial,41.4018,-8.5653,gem_gspt
+237750,Margalha solar farm,Solar PV,120.0,MWac,construction,,,,39.4407,-7.9016,gem_gspt
+237753,Mexilhoeira Grande solar project,Solar PV,2.4,"MW, basis not stated",operating,2016.0,,,37.1323,-8.5455,gem_gspt
+237762,Montemor-o-Novo solar project,Solar PV,2.2,"MW, basis not stated",operating,2013.0,,,38.6161,-8.4452,gem_gspt
+237772,PV Concentração Malhada Velha 2 solar project,Solar PV,5.0,"MW, basis not stated",operating,2014.0,,,38.0299,-7.6229,gem_gspt
+237795,Santo Varão 1 solar farm,Solar PV,2.0,MWdc,operating,2014.0,Hypesolar Photovoltaic,,40.1837,-8.6797,gem_gspt
+237800,Seixal 2 solar project,Solar PV,8.8,"MW, basis not stated",operating,2014.0,,,38.6414,-9.1059,gem_gspt
+237818,Vale Serrão solar farm,Solar PV,2.4,MWdc,operating,2023.0,Voltalia SA [100%],,39.7077,-7.8734,gem_gspt
+237819,Vale do Gaio solar project,Solar PV,19.0,MWac,operating,2022.0,,,38.246,-8.313,gem_gspt
+260664,Alto Do Talefe wind farm,Wind,14.0,"MW, basis not stated",operating,2005.0,EDP Renováveis [100%],EDP Renováveis Portugal,41.6464,-8.0492,gem_wind
+260697,Douro Sul wind farm,Wind,180.5,"MW, basis not stated",operating,2016.0,Ventinveste Eólica SGPS SA; Ventinveste Eólica SGPS SA [100%],Parque Eólico do Douro Sul,40.9692,-7.6838,gem_wind
+260705,Gardunha II wind farm,Wind,25.0,"MW, basis not stated",construction,,Generg [100%],,40.1774,-7.4885,gem_wind
+260708,Guardão wind farm,Wind,29.0,"MW, basis not stated",operating,2016.0,Energiekontor AG [100%],Energiekontor Portugal – Energia Eólica,40.5317,-8.2122,gem_wind
+260724,Maúnça wind farm,Wind,20.0,"MW, basis not stated",operating,2018.0,Onex Renewables [100%],Exus Management Partners (Exus),39.6658,-8.736,gem_wind
+260735,Penacova wind farm,Wind,47.0,"MW, basis not stated",operating,2019.0,Onex Renewables [100%],Exus Management Partners (Exus),40.3247,-8.3233,gem_wind
+260738,Picos-Vale Do Chão wind farm,Wind,23.0,"MW, basis not stated",operating,2015.0,Ventinveste Eólica SGPS SA [100%],Parque Eólico de Vale do Chão,40.0755,-8.1415,gem_wind
+260741,Pisco wind farm,Wind,50.0,"MW, basis not stated",operating,2015.0,IKEA [100%],IKEA,40.7732,-7.4225,gem_wind
+260765,Sincelo wind farm,Wind,84.0,"MW, basis not stated",operating,2021.0,Onex Renewables [100%],Exus Management Partners (Exus),40.6073,-7.1847,gem_wind
+260767,Tâmega wind farm,Wind,300.0,"MW, basis not stated",construction,,Iberdrola Renovables Energia SA [100%],Iberdrola Renovables Energia,41.8097,-7.4126,gem_wind
+260782,Vigia wind farm,Wind,29.0,"MW, basis not stated",operating,2018.0,Onex Renewables [100%],Exus Management Partners (Exus),40.9936,-7.7885,gem_wind
+260789,Windfloat Atlantic Offshore wind farm,Wind,25.0,"MW, basis not stated",operating,2020.0,Repsol SA; ENGIE SA; EDPR Renewable Energy Sources of Greece 1 Sole Proprietorship; Principle Power Inc,WindPlus Consortium,41.6865,-9.0574,gem_wind
+264311,Cabeço Gordo wind farm,Wind,6.0,"MW, basis not stated",operating,2024.0,,Blue Future 2 Energias Renováveis,39.6042,-8.8176,gem_wind
+264320,Corte Dos Álamos wind farm,Wind,6.0,"MW, basis not stated",operating,2015.0,EDP Renováveis Portugal SA,,37.2191,-8.721,gem_wind
+264354,Riablades wind farm,Wind,3.7,"MW, basis not stated",operating,2019.0,,,40.5637,-8.6121,gem_wind
+268673,Aguieira hydroelectric plant,Hydro,336.0,"MW, basis not stated",operating,1981.0,EDP SA [100%],,40.3406,-8.1967,gem_hydro
+268674,Alqueva I hydroelectric plant,Hydro,259.0,"MW, basis not stated",operating,2003.0,EDP SA [100%],,38.1973,-7.4968,gem_hydro
+268675,Alqueva II hydroelectric plant,Hydro,256.0,"MW, basis not stated",operating,2012.0,EDP SA [100%],,38.1941,-7.497,gem_hydro
+268678,Alto Tâmega hydroelectric plant,Hydro,160.0,"MW, basis not stated",operating,2024.0,Iberdrola SA [100%],,41.5739,-7.7311,gem_hydro
+268679,Baixo Sabor Montante hydroelectric plant,Hydro,153.0,"MW, basis not stated",operating,2016.0,ENGIE SA [40%]; Crédit Agricole Assurances SA [35%]; Mirova [25%],,41.2279,-7.0146,gem_hydro
+268681,Bemposta hydroelectric plant,Hydro,240.0,"MW, basis not stated",operating,1964.0,ENGIE SA [40%]; Crédit Agricole Assurances SA [35%]; Mirova [25%],,41.3011,-6.4697,gem_hydro
+268682,Bemposta II hydroelectric plant,Hydro,203.0,"MW, basis not stated",operating,2011.0,ENGIE SA [40%]; Crédit Agricole Assurances SA [35%]; Mirova [25%],,41.3007,-6.4698,gem_hydro
+268684,Cabril hydroelectric plant,Hydro,108.0,"MW, basis not stated",operating,1954.0,EDP SA [100%],,39.9178,-8.1328,gem_hydro
+268687,Carrapatelo hydroelectric plant,Hydro,201.0,"MW, basis not stated",operating,1971.0,EDP SA [100%],,41.0856,-8.1308,gem_hydro
+268688,Castelo De Bode hydroelectric plant,Hydro,159.0,"MW, basis not stated",operating,1951.0,EDP SA [100%],,39.5428,-8.3186,gem_hydro
+268689,Crestuma-Lever hydroelectric plant,Hydro,117.0,"MW, basis not stated",operating,1985.0,EDP SA [100%],,41.0728,-8.4867,gem_hydro
+268690,Daivões hydroelectric plant,Hydro,118.0,"MW, basis not stated",operating,2022.0,Iberdrola SA [100%],,41.5239,-7.8651,gem_hydro
+268692,Foz Tua hydroelectric plant,Hydro,268.0,"MW, basis not stated",operating,2017.0,ENGIE SA [40%]; Crédit Agricole Assurances SA [35%]; Mirova [25%],,41.2188,-7.4229,gem_hydro
+268693,Fratel hydroelectric plant,Hydro,132.0,"MW, basis not stated",operating,1974.0,EDP SA [100%],,39.5433,-7.8025,gem_hydro
+268694,Gouvães hydroelectric plant,Hydro,880.0,"MW, basis not stated",operating,2022.0,Iberdrola SA [100%],,41.4938,-7.727,gem_hydro
+268695,Miranda Douro hydroelectric plant,Hydro,180.0,"MW, basis not stated",operating,1960.0,ENGIE SA [40%]; Crédit Agricole Assurances SA [35%]; Mirova [25%],,41.4898,-6.2639,gem_hydro
+268696,Miranda II hydroelectric plant,Hydro,189.0,"MW, basis not stated",operating,1995.0,ENGIE SA [40%]; Crédit Agricole Assurances SA [35%]; Mirova [25%],,41.4889,-6.2639,gem_hydro
+268698,Picote hydroelectric plant,Hydro,195.0,"MW, basis not stated",operating,1958.0,ENGIE SA [40%]; Crédit Agricole Assurances SA [35%]; Mirova [25%],,41.3783,-6.3516,gem_hydro
+268699,Picote II hydroelectric plant,Hydro,245.0,"MW, basis not stated",operating,2011.0,ENGIE SA [40%]; Crédit Agricole Assurances SA [35%]; Mirova [25%],,41.3783,-6.3516,gem_hydro
+268700,Pocinho hydroelectric plant,Hydro,186.0,"MW, basis not stated",operating,1983.0,EDP SA [100%],,41.135,-7.1142,gem_hydro
+268702,Régua hydroelectric plant,Hydro,180.0,"MW, basis not stated",operating,1973.0,EDP SA [100%],,41.1461,-7.7397,gem_hydro
+268705,Salamonde II hydroelectric plant,Hydro,220.0,"MW, basis not stated",operating,2005.0,EDP SA [100%],,41.6919,-8.0919,gem_hydro
+268706,Torrão hydroelectric plant,Hydro,140.0,"MW, basis not stated",operating,1988.0,EDP SA [100%],,41.0969,-8.2611,gem_hydro
+268707,Valeira hydroelectric plant,Hydro,240.0,"MW, basis not stated",operating,1976.0,EDP SA [100%],,41.1603,-7.375,gem_hydro
+268709,Venda Nova II hydroelectric plant,Hydro,191.0,"MW, basis not stated",operating,2005.0,EDP SA [100%],,41.6932,-8.0279,gem_hydro
+268712,Vilarinho Das Furnas hydroelectric plant,Hydro,125.0,"MW, basis not stated",operating,1972.0,EDP SA [100%],,41.7633,-8.2097,gem_hydro
+272676,Mondego power station,"Other (biomass, waste, geothermal, ...)",75.9,"MW, basis not stated",operating,2009.0,Greenvolt - Energias Renováveis SA [100%],Sociedade Bioelétrica do Mondego,40.0527,-8.8756,gem_bioenergy
+279200,Caldeirão power station,Oil,68.0,"MW, basis not stated",operating,2004.0,Electricidade dos Açores SA [100%],,37.7812,-25.6137,gem_gogpt
+279201,Caniçal power station,Oil,72.0,"MW, basis not stated",operating,2005.0,Atlantic Islands Electricity SA [100%],,32.6473,-16.9679,gem_gogpt
+279202,Carrico Refinery power station,Gas,32.0,"MW, basis not stated",operating,2009.0,Carriço Cogeração Sociedade de Geração de Electricidade e Calor SA [100%],,39.98321,-8.85129,gem_gogpt
+279204,Figueira da Foz Industrial Complex power station,Gas,67.0,"MW, basis not stated",operating,2000.0,The Navigator Co [100%],,40.0576,-8.8595,gem_gogpt
+279205,Fisigen power station,Gas,24.0,"MW, basis not stated",operating,2010.0,EDP SA [100%],,40.8666,-8.4151,gem_gogpt
+279206,Indorama Sines power station,Gas,41.0,"MW, basis not stated",operating,,Indorama Ventures Portugal PTA - Unipessoal Lda [100%],,37.98091,-8.82143,gem_gogpt
+279209,Setubal Mill power station,Gas,80.0,"MW, basis not stated",operating,2009.0,The Navigator Co [100%],,40.686,-8.5894,gem_gogpt
+279210,Sines Polimeros power station,Gas,43.0,"MW, basis not stated",operating,1981.0,Repsol Polimeros SA [100%],,37.9583,-8.8048,gem_gogpt
+279211,Sines Refinery power station,Oil,91.0,"MW, basis not stated",operating,2009.0,Galp Energia SGPS SA [100%],,38.7565,-9.1754,gem_gogpt
+279213,Terceira power station,Oil,62.0,"MW, basis not stated",operating,,Energetus - Instalaçōes Industriais SA [100%],,38.7154,-27.0699,gem_gogpt
+279214,Viana Mill power station,Gas,71.0,"MW, basis not stated",operating,2008.0,Ds Smith Paper Viana [100%],,41.6998,-8.715,gem_gogpt
+279215,Vitória power station,Oil,172.5,"MW, basis not stated",operating,1980.0,Empresa de Electricidade da Madeira SA [100%],,32.648,-16.9676,gem_gogpt

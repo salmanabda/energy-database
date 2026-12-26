@@ -1,0 +1,15 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11978,Centrale solaire de Malbaza,Solar PV,7.0,"MW, basis not stated",,2018.0,,,13.969083,5.521425,"gppd, osm"
+24778,Gourou Banda Solar Power Station,Solar PV,50.0,"MW, basis not stated",,,,,13.419802,2.113334,osm
+24784,Centrale PV,Solar PV,1.0,"MW, basis not stated",,,,,15.054471,5.763696,osm
+24872,Centrale Solaire Hybride de Dirkou,Solar PV,1.7,"MW, basis not stated",,,,,18.999337,12.883549,osm
+140633,Anou Araren Mine,Coal,37.6,"MW, basis not stated",,,,,17.2893,7.8392,gppd
+140634,Arlit Mine,Oil,14.52,"MW, basis not stated",,,,,18.8167,7.3333,gppd
+140635,D'akouta Mine,Oil,12.0,"MW, basis not stated",,,,,18.8167,7.3333,gppd
+140636,Goudel,Oil,14.58,"MW, basis not stated",,,,,13.5333,2.0667,gppd
+140637,Niamey Issoufou power station,Oil,89.0,"MW, basis not stated",operating,2021.0,NIGELEC [50%]; Istithmar West Africa Ltd [50%],,13.524696,2.09108,"gem_gogpt, gppd"
+140638,Soraz,Oil,54.0,"MW, basis not stated",,,,,14.1888,8.7859,gppd
+276080,Badaguichiri Cement Plant power station,Coal,30.0,"MW, basis not stated",operating,2023.0,Taizhou Wangkang Trading Co Ltd [100%],,14.505942,5.408871,gem_coal
+279028,Gorou Banda power plant,Oil,100.0,"MW, basis not stated",operating,2017.0,,,13.43103,2.11993,gem_gogpt
+281559,Soraz Zinder Refinery power plant,Oil,25.0,"MW, basis not stated",operating,,,,13.801901,8.985184,gem_gogpt
+281560,Zinder power plant,Oil,23.0,"MW, basis not stated",operating,2022.0,Winenerji AŞ [100%],NIGELEC,13.80042,8.95066,gem_gogpt

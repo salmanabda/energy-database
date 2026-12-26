@@ -1,0 +1,186 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+8325,El Paso PV Solar Park,Solar PV,68.0,MWac,operating,2023.0,Enel Green Power SpA [100%],Enel Green Power Colombia,9.78384,-73.722228,"gem_gspt, gppd, osm"
+8326,Aldor solar farm,Solar PV,1.5,MWac,operating,2020.0,,Green Yellow Energia De Colombia,3.554567,-76.498422,"gem_gspt, gppd, osm"
+23611,,Solar PV,1.8,"MW, basis not stated",,,,,3.124849,-76.462086,osm
+23612,,Solar PV,3.7,"MW, basis not stated",,,,,3.168551,-76.452237,osm
+23619,Palmaseca solar farm,Solar PV,28.0,MWac,operating,2024.0,,Energías Renovables del Valle,3.521822,-76.435723,"gem_gspt, osm"
+23621,Quantum solar farm,Solar PV,19.9,MWac,operating,2023.0,Celsia Colombia SA ESP,Solger,3.592316,-76.43117,"gem_gspt, osm"
+23622,Buga 1 solar farm,Solar PV,9.9,"MW, basis not stated",operating,2023.0,Celsia Colombia SA ESP [100%],,3.935409,-76.304657,"gem_gspt, osm"
+23623,,Solar PV,9.0,"MW, basis not stated",,,,,4.038869,-76.186012,osm
+23625,,Solar PV,8.8,"MW, basis not stated",,,,,4.285773,-76.083997,osm
+23626,La Victoria solar farm (Colombia),Solar PV,39.8,MWac,operating,2023.0,Empresa De Energia Del Pacifico SA [100%],Empresa De Energia Del Pacifico,4.463175,-76.03126,"gem_gspt, osm"
+23629,,Solar PV,25.0,"MW, basis not stated",,,,,4.040656,-74.976464,osm
+23630,South Tolima 1 Bioenergía solar project,Solar PV,9.9,MWac,operating,2020.0,,Celsia,4.156361,-74.882143,"gem_gspt, osm"
+23631,Flandes PV Solar Plant,Solar PV,19.9,MWac,operating,2023.0,Celsia Colombia SA ESP [100%],Celsia Colombia,4.243612,-74.877099,"gem_gspt, osm"
+23632,Celsia Solar Dulima,Solar PV,20.0,"MW, basis not stated",,2023.0,,Celsia,4.248832,-74.859332,osm
+23633,Celsia Solar Yuma,Solar PV,10.0,"MW, basis not stated",,2023.0,,Celsia,4.256566,-74.861089,osm
+23634,Celsia Solar Lanceros,Solar PV,10.0,"MW, basis not stated",,2023.0,,Celsia,4.214258,-74.739174,osm
+23636,,Solar PV,3.1,"MW, basis not stated",,,,,4.718542,-75.923365,osm
+23637,,Solar PV,3.7,"MW, basis not stated",,,,,4.814278,-75.749416,osm
+23638,,Solar PV,3.7,"MW, basis not stated",,,,,4.816095,-75.74489,osm
+23643,,Solar PV,13.0,"MW, basis not stated",,,,,5.207085,-74.865174,osm
+23644,,Solar PV,8.6,"MW, basis not stated",,,,,5.146993,-74.691394,osm
+23645,,Solar PV,8.6,"MW, basis not stated",,,,,5.151191,-74.687376,osm
+23646,,Solar PV,12.0,"MW, basis not stated",,,,,5.183184,-74.697118,osm
+23647,Portón Del Sol PV Solar Park,Solar PV,102.0,MWac,operating,2023.0,Enerfin Servicios SA [100%],Parque Solara Portón del Sol,5.412024,-74.71496,"gem_gspt, osm"
+23648,Tepuy solar farm,Solar PV,83.0,MWac,operating,2024.0,,Empresas Municipales de Cali (Emcali),5.388549,-74.723747,"gem_gspt, osm"
+23689,Montelíbano Solar S.A.S. E.S.P,Solar PV,11.0,"MW, basis not stated",,,,,7.968096,-75.371017,osm
+23690,,Solar PV,4.1,"MW, basis not stated",,,,,7.980666,-75.21818,osm
+23691,Aquasol Floating solar farm,Solar PV,1.4,"MW, basis not stated",operating,2023.0,,Empresa Urrá,8.006927,-76.204829,"gem_gspt, osm"
+23692,Pétalo Del Córdoba solar farm,Solar PV,9.9,MWac,operating,2024.0,Green Yellow Energia De Colombia SAS,Black Orchid Solar,8.358619,-75.574608,"gem_gspt, osm"
+23694,Planeta Rica Solar Park,Solar PV,19.9,MWac,operating,2024.0,Akuo Energy SAS; MPC Energy Solutions,Solarpack,8.436503,-75.602245,"gem_gspt, osm"
+23695,La Unión Solar Park (Colombia),Solar PV,99.9,MWac,operating,2024.0,Solarpack [100%],Solarpack,8.691399,-75.791856,"gem_gspt, osm"
+23696,,Solar PV,10.0,"MW, basis not stated",,,,,8.843252,-76.032547,osm
+23698,,Solar PV,8.8,"MW, basis not stated",,,,,8.010303,-75.299778,osm
+23699,,Solar PV,32.0,"MW, basis not stated",,,,,8.491897,-74.857128,osm
+23700,El Campano Solar Park,Solar PV,99.9,MWac,construction,2027.0,Atlas Renewable Energy [100%],,9.100136,-75.419778,"gem_gspt, osm"
+23702,La Tolua PV Solar Park,Solar PV,20.0,MWac,operating,2023.0,Atlántica Colombia SASESP,Parque Fotovoltaico La Toluca,9.147563,-75.416838,"gem_gspt, osm"
+23703,Parque Solar Sincé Ventus – Sucre Colombia,Solar PV,19.9,"MW, basis not stated",,,,,9.223352,-75.11206,osm
+23704,Ikotia solar park,Solar PV,7.9,MWdc,construction,,Frontera Energy,,3.475448,-72.19445,"gem_gspt, osm"
+23705,Castilla Solar Park,Solar PV,20.0,MWac,operating,2019.0,Ecopetrol SA [100%],Ecopetrol,3.889529,-73.689246,"gem_gspt, osm"
+23706,San Fernando Solar Park,Solar PV,60.8,MWac,operating,2021.0,Ecopetrol SA [100%],Ecopetrol,3.87684,-73.680543,"gem_gspt, osm"
+23709,,Solar PV,8.4,"MW, basis not stated",,,,,4.375493,-73.226683,osm
+23711,Autoconsumo Del Bloque Llanos 34 - Geopark solar farm,Solar PV,10.0,MWac,operating,2022.0,,Klarzen Green Technology,4.433228,-72.632259,"gem_gspt, osm"
+23713,Jeques solar farm,Solar PV,9.9,MWac,operating,2024.0,,ABO Wind Renovables Colombia,5.239592,-73.781334,"gem_gspt, osm"
+23714,,Solar PV,3.2,"MW, basis not stated",,,,,5.346893,-73.708659,osm
+23719,,Solar PV,14.0,"MW, basis not stated",,,,,8.068685,-73.197076,osm
+23720,Sunnorte Solar Plant,Solar PV,35.0,MWac,operating,2023.0,Grupo Ecoener SA [100%],Genersol,8.224472,-73.32336,"gem_gspt, osm"
+23721,La Mata solar farm (Colombia),Solar PV,80.0,MWac,operating,2024.0,,Solarpack,8.588575,-73.615994,"gem_gspt, osm"
+23722,La Loma Solar Park,Solar PV,150.0,MWac,operating,2024.0,Enel Green Power SpA [100%],Enel Green Power Colombia,9.602492,-73.636109,"gem_gspt, osm"
+23723,Cañahuate solar farm,Solar PV,54.0,MWac,operating,2024.0,,Drummond Energy,9.598264,-73.536074,"gem_gspt, osm"
+23728,Cartagena Refinery solar farm,Solar PV,22.1,"MW, basis not stated",construction,,Ecopetrol SA,,10.315864,-75.504082,"gem_gspt, osm"
+23731,,Solar PV,13.0,"MW, basis not stated",,,,,10.321624,-75.485904,osm
+23733,YurbaQua,Solar PV,1.37,MWdc,,,,,10.389057,-75.446638,osm
+23736,Fundacion (Latamsolar) solar farm,Solar PV,100.0,MWac,operating,2024.0,Enel SpA,Latamsolar Energias Renovables,10.484327,-74.230277,"gem_gspt, osm"
+23740,Bolivar PV Solar Forest,Solar PV,99.5,MWac,operating,2024.0,ISAGEN Energía Productiva [100%],ISAGEN Energía Productiva,10.579164,-74.888548,"gem_gspt, osm"
+23742,Guayepo PV Solar Park,Solar PV,462.4,MWdc,operating,2024.0,Enel Green Power SpA [100%],Enel Green Power Colombia,10.609923,-74.805085,"gem_gspt, osm"
+23743,Atlantico Baranoa solar farm,Solar PV,19.3,MWac,operating,2025.0,,Technoelite Green Energy,10.780223,-74.887125,"gem_gspt, osm"
+23745,Caracolí Solar Plant,Solar PV,50.0,MWac,operating,2024.0,Canadian Solar,Sol de las Ciénagas,10.839059,-74.838524,"gem_gspt, osm"
+23753,Granja Solar Universidad del Norte - Promigas,Solar PV,3.12,"MW, basis not stated",,,,Renewable Energy Systems,11.023783,-74.850931,osm
+23754,,Solar PV,1.7,"MW, basis not stated",,,,,11.034707,-74.827071,osm
+23755,,Solar PV,13.0,"MW, basis not stated",,,,,10.883924,-74.158198,osm
+24337,Granja Solar Energía de Pereira,Solar PV,6.24,"MW, basis not stated",,,,Empresa de Energía de Pereira S.A. ESP,4.815297,-75.747736,osm
+24342,Guayepo III solar farm,Solar PV,200.0,MWac,operating,2025.0,Enel Colombia SA ESP,Guayepo Solar,10.564991,-74.804854,"gem_gspt, osm"
+135780,Calderas,Hydro,26.0,"MW, basis not stated",,,Isagen S.A.,,7.7918,-74.7732,gppd
+135781,La Tasajera hydroelectric plant,Hydro,306.0,"MW, basis not stated",operating,1993.0,Empresas Públicas de Medellín ESP [100%],Empresas Públicas de Medellín,6.3771,-75.4478,"gem_hydro, gppd"
+135782,Cartagena,Oil,188.0,"MW, basis not stated",,,ENDESA,,10.3555,-75.5109,gppd
+135783,Guadalupe 3 hydroelectric plant,Hydro,270.0,"MW, basis not stated",operating,1962.0,Empresas Públicas de Medellín ESP [100%],Empresas Públicas de Medellín,6.793,-75.2273,"gem_hydro, gppd"
+135784,Guatapé hydroelectric plant,Hydro,560.0,"MW, basis not stated",operating,1971.0,Empresas Públicas de Medellín ESP [100%],Empresas Públicas de Medellín,6.3201,-75.1659,"gem_hydro, gppd"
+135785,Chivor hydroelectric plant,Hydro,1000.0,"MW, basis not stated",operating,1970.0,AES Colombia [100%],AES Colombia,4.9008,-73.2969,"gem_hydro, gppd"
+135786,Guavio hydroelectric plant,Hydro,1250.0,"MW, basis not stated",operating,1990.0,Enel Generación [100%],,4.7247,-73.4831,"gem_hydro, gppd"
+135787,Gecelca 3 power station,Coal,434.0,"MW, basis not stated",operating,2015.0,Gecelca SA ESP [100%],,7.99111,-75.59456,"gem_coal, gppd"
+135788,Jaguas hydroelectric plant,Hydro,170.0,"MW, basis not stated",operating,1988.0,ISAGEN Energía Productiva [100%],ISAGEN Energía Productiva,6.3486,-75.005,"gem_hydro, gppd"
+135789,Termosierra power station,Gas,460.0,"MW, basis not stated",operating,2001.0,Empresas Públicas de Medellín ESP [100%],,6.23605,-74.561158,"gem_gogpt, gppd"
+135790,Miel 1 hydroelectric plant,Hydro,396.0,"MW, basis not stated",operating,2002.0,ISAGEN Energía Productiva [100%],ISAGEN Energía Productiva,5.5606,-74.8866,"gem_hydro, gppd"
+135791,Porce 3 hydroelectric plant,Hydro,660.0,"MW, basis not stated",operating,2011.0,Empresas Públicas de Medellín ESP [100%],Empresas Públicas de Medellín,6.9386,-75.1386,"gem_hydro, gppd"
+135792,San Carlos hydroelectric plant,Hydro,1240.0,"MW, basis not stated",operating,1984.0,ISAGEN Energía Productiva [100%],ISAGEN Energía Productiva,6.2137,-74.8161,"gem_hydro, gppd"
+135793,Sogamoso hydroelectric plant,Hydro,820.0,"MW, basis not stated",operating,2015.0,ISAGEN Energía Productiva [100%],ISAGEN Energía Productiva,7.1011,-73.4075,"gem_hydro, gppd"
+135794,Termobarranquilla power station,Gas,918.0,"MW, basis not stated",operating,1980.0,Termobarranquilla SA ESP [100%],,10.937252,-74.764098,"gem_gogpt, gppd"
+135795,Termocentro power station,Gas,300.0,"MW, basis not stated",operating,2000.0,Rattan Holding SA [100%],Generadora Termocentro,6.444481,-74.380683,"gem_gogpt, gppd"
+135796,Termo Flores power station,Gas,610.0,"MW, basis not stated",operating,1993.0,EnfraGen LLC [100%],Prime Termoflores,11.026,-74.8125,"gem_gogpt, gppd"
+135797,Termoguajira power station,Coal,275.0,"MW, basis not stated",operating,1983.0,Gecelca SA ESP [100%],,11.262213,-73.415568,"gem_coal, gppd"
+135798,Termopaipa power station,Coal,343.0,"MW, basis not stated",operating,1963.0,Gensa SA ESP [100%]; Compañía Eléctrica de Sochagota SASESP [100%],,5.761639,-73.157375,"gem_coal, gppd"
+135799,Termotasajero power station,Coal,335.0,"MW, basis not stated",operating,1985.0,Termotasajero SA ESP [100%],,7.8473,-72.6328,"gem_coal, gppd"
+135800,Termovalle power station,Gas,241.0,"MW, basis not stated",operating,1998.0,EnfraGen LLC [100%],Prime Termovalle,3.564867,-76.453229,"gem_gogpt, gppd"
+135801,Termozipa power station,Coal,226.0,"MW, basis not stated",operating,1964.0,Enel Colombia SA ESP [100%],,4.970817,-73.947258,"gem_coal, gppd"
+135802,Troneras Central hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,1964.0,Grupo EPM,,6.7244,-75.2817,"gem_hydro, gppd"
+181731,Sala E,Data center,,,,,,,4.074744,-73.583882,osm_dc
+178315,,Data center,,,,,,,4.754528,-74.064846,osm_dc
+184119,KIO Data Centers BOG1,Data center,,,,,,,4.674901,-74.155087,osm_dc
+180113,Equinix BG2,Data center,,,,,,Equinix,4.671006,-74.161406,osm_dc
+184838,VIVE DIGITAL,Data center,,,,,,,4.820382,-72.286484,osm_dc
+185095,,Data center,,,,,,,4.684658,-74.086022,osm_dc
+185155,,Data center,,,,,,,6.2893,-73.145227,osm_dc
+185227,,Data center,,,,,,,7.095757,-73.126882,osm_dc
+185302,Araguaney,Data center,,,,,,Telefonica,5.4159,-72.294786,osm_dc
+185324,CENTRO CONCILIACION DE LA UNIVERSIDAD DE SANTANDER,Data center,,,,,,,10.478405,-73.247339,osm_dc
+185325,Programa desarrollo y paz del Cesar,Data center,,,,,,,10.478457,-73.24748,osm_dc
+185492,,Data center,,,,,,,5.342448,-72.39081,osm_dc
+186109,TELECOM,Data center,,,,,,,9.71563,-75.122022,osm_dc
+205071,Alejandría (Cordoba) solar farm,Solar PV,9.9,MWac,operating,2023.0,,Parque Solar Colombia Ii,8.4091,-75.5856,gem_gspt
+205072,Alma 2 solar farm,Solar PV,9.8,MWac,operating,2025.0,Negratín [100%],,6.9906,-70.6892,gem_gspt
+205074,Arenal (Nehemías) solar farm,Solar PV,2.0,MWac,operating,2022.0,,Planta Solar Nehemías,10.3987,-75.1516,gem_gspt
+205076,Atlantico Sabanalarga Solar PV Park,Solar PV,199.5,MWac,construction,,Enel Colombia SA ESP [100%],,6.9016,-75.7935,gem_gspt
+205078,Baranoa (Cecropia) solar farm,Solar PV,19.9,MWac,operating,2025.0,,Fotovoltaico Cecropia,10.7929,-74.9149,gem_gspt
+205079,Barzalosa solar farm,Solar PV,100.0,MWac,construction,2028.0,DVP Solar,Barzalosa,4.3982,-74.8285,gem_gspt
+205081,Brisas solar farm,Solar PV,23.0,MWac,operating,2023.0,,AES,3.1155,-75.2754,gem_gspt
+205082,Buenavista (Green Caribbean) solar farm,Solar PV,7.0,MWac,operating,2025.0,,Green Caribbean,5.513,-73.9421,gem_gspt
+205084,Campo Cpe6 – Frontera Energy solar farm,Solar PV,7.9,MWac,operating,2022.0,,Klarzen Green Technology,4.3116,-72.0826,gem_gspt
+205087,Cartago Solar Park,Solar PV,99.0,MWac,construction,,Continua Energías Positivas [100%],Trina Solar,4.7504,-75.9141,gem_gspt
+205090,Centro Solar solar farm,Solar PV,9.9,MWac,operating,2025.0,,Grenergy Colombia,8.4091,-75.5856,gem_gspt
+205092,Delphi Helios Meta solar farm,Solar PV,9.9,MWac,operating,2020.0,,Delphi Capital Partners,4.1395,-73.6317,gem_gspt
+205093,Dinamarca II solar farm,Solar PV,9.9,MWac,operating,2024.0,,Parque Solar Colombia Viii,3.3464,-73.8892,gem_gspt
+205094,Dulima PV Solar Plant,Solar PV,19.9,MWac,operating,2023.0,Celsia Colombia SA ESP [100%],Celsia Colombia,4.0999,-72.9088,gem_gspt
+205096,El Guamo solar farm,Solar PV,9.0,MWac,operating,2023.0,,Tecnología Solar de Colombia,4.0277,-74.9739,gem_gspt
+205097,El Guayacán solar farm,Solar PV,8.0,MWac,operating,,,El Guayacán Solar,9.3212,-75.2946,gem_gspt
+205098,El Jardin solar farm solar farm,Solar PV,9.9,MWac,operating,2025.0,,Prodiel Colombia,10.4684,-73.2586,gem_gspt
+205100,Escobal solar farm,Solar PV,99.0,MWac,construction,2026.0,Celsia Colombia SA ESP [100%],Celsia Colombia,4.3883,-75.066,gem_gspt
+205104,Groupe Seb Rionegro solar farm,Solar PV,1.3,MWac,operating,2019.0,,Green Yellow Energia De Colombia,6.1468,-75.3776,gem_gspt
+205107,Hidrocasanare 2 Mw solar project,Solar PV,2.0,MWac,operating,2025.0,,Hidrocarburos Del Casanare Sas,5.3357,-72.3937,gem_gspt
+205111,Jumi solar farm,Solar PV,9.9,MWac,operating,2023.0,,Xantia-Xamuels,10.8984,-74.884,gem_gspt
+205112,La Cira Infantas solar farm,Solar PV,44.8,MWac,operating,2024.0,Ecopetrol SA [100%],Ecopetrol,6.8749,-73.7821,gem_gspt
+205115,La Mena solar farm,Solar PV,9.9,MWac,operating,2024.0,,Parque Solar Colombia V,3.7103,-73.2422,gem_gspt
+205121,Las Marías solar farm,Solar PV,99.5,MWac,construction,2027.0,Solar Las Marías SASESP [100%],Solar Las Marías,2.0136,-77.0134,gem_gspt
+205123,Los Llanos Solar Forest,Solar PV,97.5,MWac,operating,2020.0,ISAGEN Energía Productiva [100%],ISAGEN Energía Productiva,4.218,-72.0221,gem_gspt
+205124,Nisperos solar farm,Solar PV,19.9,MWac,construction,,,,10.7925,-74.9162,gem_gspt
+205125,Numbana solar farm,Solar PV,9.9,MWac,operating,2024.0,,Abo Wind Renovables Colombia SAS,4.0291,-74.9702,gem_gspt
+205127,Palmira Oriente solar farm,Solar PV,9.9,MWac,operating,2025.0,,Solger,3.5328,-76.2989,gem_gspt
+205128,Parque Solar Fotovoltaico Bugambiles,Solar PV,9.9,MWac,operating,2025.0,,Fotovoltaico El Caracoli S.A.S,10.7759,-74.8954,gem_gspt
+205129,"Parque Solar Fotovoltaico Chicalá 9,9 Mw",Solar PV,9.9,MWac,operating,,,Fotovoltaico Chicala,10.6307,-74.9209,gem_gspt
+205133,Proyecto Fotovoltaico Cóndor solar project,Solar PV,9.9,MWac,operating,2024.0,,,5.5153,-73.8377,gem_gspt
+205134,Pétalo De Cesar PV Solar Plant,Solar PV,14.0,"MW, basis not stated",operating,2020.0,,Black Orchid Solar,4.0999,-72.9088,gem_gspt
+205138,Rionegro Base de la Fuerza Aérea Colombiana solar farm,Solar PV,1.0,"MW, basis not stated",operating,2022.0,,,6.166,-75.4203,gem_gspt
+205139,Rovira solar farm,Solar PV,3.2,MWac,operating,2025.0,,Renovables Latam Sucursal Colombia,4.2393,-75.2414,gem_gspt
+205140,San Felipe Tolima Solar Park,Solar PV,90.0,MWac,construction,,Continua Energías Positivas [100%],Trina Solar,5.1275,-74.8981,gem_gspt
+205141,San Felipe solar farm,Solar PV,9.9,MWac,operating,2023.0,,Enertolima Inversiones Sociedad Por Acciones ESP - Eninsa,5.1005,-74.8989,gem_gspt
+205143,San Isidro (Grupo Familia) solar farm,Solar PV,19.1,MWac,operating,2024.0,Grupo Familia,Axis JC,3.2283,-76.3801,gem_gspt
+205144,Shangrila PV Solar Park,Solar PV,160.0,MWac,operating,2025.0,Atlas Renewable Energy,Atlas Renewable Energy,4.0999,-72.9088,gem_gspt
+205145,Sierra Flor solar farm,Solar PV,9.9,MWac,operating,2019.0,,Enersinc,9.301,-75.3888,gem_gspt
+205149,Termotasajero Dos Solar solar farm,Solar PV,4.1,MWac,operating,2021.0,,Termotasajero Dos,5.3011,-74.0698,gem_gspt
+205150,Tierra Linda I solar farm,Solar PV,9.9,MWac,operating,2023.0,Atlántica Colombia SASESP,Parque Solar Tierra Linda,9.1005,-75.4198,gem_gspt
+205151,Tucanes solar farm,Solar PV,12.5,MWdc,operating,2022.0,,Grenergy Colombia,4.498,-75.7797,gem_gspt
+205152,Versalles solar farm,Solar PV,9.9,MWac,operating,2024.0,,Parque Solar Vii,3.3464,-73.8892,gem_gspt
+254777,Guajira wind farm,Wind,20.0,"MW, basis not stated",operating,2022.0,ISAGEN Energía Productiva [100%],ISAGEN Energía Productiva,12.2256,-72.0631,gem_wind
+254778,Vientos De Galerazamba wind farm,Wind,69.9,"MW, basis not stated",operating,2020.0,Parque Eólico Vientos Galerazamba SAS [100%],Parque Eólico Vientos Galerazamba,10.6524,-75.2707,gem_wind
+254779,WESP 01 wind farm,Wind,12.0,"MW, basis not stated",operating,,ISAGEN Energía Productiva [100%],ISAGEN Energía Productiva,11.9917,-71.6769,gem_wind
+264089,Carreto wind farm,Wind,9.9,"MW, basis not stated",construction,,CELSIA SA,CELSIA,10.7997,-75.1036,gem_wind
+264090,El Morro wind farm,Wind,8.0,"MW, basis not stated",operating,,Grupo Argos SA [100%],Grupo Argos,6.4098,-74.7568,gem_wind
+266819,Alto Anchicaya hydroelectric plant,Hydro,353.0,"MW, basis not stated",operating,1974.0,Celsia Colombia SA ESP [100%],Celsia Colombia,3.608,-76.8917,gem_hydro
+266820,Bajo Anchicaya hydroelectric plant,Hydro,75.0,"MW, basis not stated",operating,1955.0,Celsia Colombia SA ESP,,3.5402,-76.8551,gem_hydro
+266821,Betania hydroelectric plant,Hydro,540.0,"MW, basis not stated",operating,1987.0,Enel Generación [100%],Enel Generación,2.7082,-75.4298,gem_hydro
+266822,Calima hydroelectric plant,Hydro,132.0,"MW, basis not stated",operating,1966.0,Celsia Colombia SA ESP [100%],Celsia Colombia,3.8803,-76.5599,gem_hydro
+266823,Carlos Lleras Restrepo hydroelectric plant,Hydro,78.0,"MW, basis not stated",operating,2015.0,Hidralpor SAS ESP [100%],,6.5197,-75.2528,gem_hydro
+266825,Cucuana hydroelectric plant,Hydro,58.0,"MW, basis not stated",operating,2015.0,Epsa SA ESP,,4.7619,-73.107,gem_hydro
+266826,Dario Valencia hydroelectric plant,Hydro,150.0,"MW, basis not stated",operating,1973.0,Enel Generación [100%],Enel Generación,4.602,-74.4315,gem_hydro
+266827,El Paraiso hydroelectric plant,Hydro,276.0,"MW, basis not stated",operating,1986.0,Enel Generación [100%],Enel Generación,4.5719,-74.4011,gem_hydro
+266828,El Quimbo hydroelectric plant,Hydro,396.0,"MW, basis not stated",operating,2015.0,Enel Generación [100%],Enel Generación,2.4507,-75.565,gem_hydro
+266829,Escuela de Minas hydroelectric plant,Hydro,55.0,"MW, basis not stated",operating,2019.0,Hidralpor SAS ESP,,6.2396,-75.3087,gem_hydro
+266830,Guaca hydroelectric plant,Hydro,324.0,"MW, basis not stated",operating,1985.0,Grupo Energía Bogotá SA ESP [51%]; Enel Generación [48%],Enel Generación,4.5899,-74.4601,gem_hydro
+266832,Guadalupe 4 hydroelectric plant,Hydro,216.0,"MW, basis not stated",operating,1985.0,Empresas Públicas de Medellín ESP [100%],Empresas Públicas de Medellín,6.5205,-75.2518,gem_hydro
+266835,Hidroituango hydroelectric plant,Hydro,1200.0,"MW, basis not stated",operating,2022.0,Empresas Públicas de Medellín ESP [100%],Empresas Públicas de Medellín,7.1347,-75.6624,gem_hydro
+266836,Hidroprado hydroelectric plant,Hydro,51.0,"MW, basis not stated",operating,1973.0,CELSIA SA,,3.7442,-74.8901,gem_hydro
+266840,Playas hydroelectric plant,Hydro,204.0,"MW, basis not stated",operating,1988.0,Empresas Públicas de Medellín ESP [100%],Empresas Públicas de Medellín,6.2923,-74.9408,gem_hydro
+266841,Porce 2 hydroelectric plant,Hydro,405.0,"MW, basis not stated",operating,2001.0,Empresas Públicas de Medellín ESP [100%],Empresas Públicas de Medellín,6.8056,-75.1491,gem_hydro
+266843,Río Amoyá hydroelectric plant,Hydro,80.0,"MW, basis not stated",operating,2013.0,ISAGEN Energía Productiva [100%],,3.8061,-75.5931,gem_hydro
+266844,Salvajina hydroelectric plant,Hydro,285.0,"MW, basis not stated",operating,1985.0,Celsia Colombia SA ESP [100%],Celsia Colombia,2.9435,-76.7079,gem_hydro
+266846,San Francisco hydroelectric plant (Colombia),Hydro,135.0,"MW, basis not stated",operating,1969.0,Central Hidroeléctrica de Caldas SA ESP [100%],Central Hidroeléctrica de Caldas,5.0503,-75.7427,gem_hydro
+266847,San Miguel hydroelectric plant,Hydro,52.0,"MW, basis not stated",operating,2015.0,Isagen,,5.9918,-75.0686,gem_hydro
+266850,Urra 1 hydroelectric plant,Hydro,340.0,"MW, basis not stated",operating,2000.0,Emprea Urrá SA [100%],Emprea Urrá,8.012,-76.2021,gem_hydro
+271269,El Alcaraván power station,"Other (biomass, waste, geothermal, ...)",35.0,"MW, basis not stated",operating,2017.0,Bioenergy SA [100%],Bioenergy,4.1772,-72.6057,gem_bioenergy
+272062,Incauca 2 power station,"Other (biomass, waste, geothermal, ...)",52.0,"MW, basis not stated",operating,2023.0,,,3.2769786,-76.318767,gem_bioenergy
+272064,Incipiente Cogeneration power station,"Other (biomass, waste, geothermal, ...)",19.0,"MW, basis not stated",operating,2016.0,Manuelita SA [100%],Manuelita,3.5867695,-76.3053941,gem_bioenergy
+272123,Ipsa Cogeneration power station,"Other (biomass, waste, geothermal, ...)",34.0,"MW, basis not stated",operating,2009.0,Ingenio Providencia SA [100%],,3.631995,-76.2899786,gem_bioenergy
+272985,Refoenergy Eucalyptus Biomass power station,"Other (biomass, waste, geothermal, ...)",30.0,"MW, basis not stated",operating,2025.0,Reforestadora de la Costa SAS [50%]; EDF Energy Ltd [50%],,4.6785405,-72.9317127,gem_bioenergy
+273002,Riopaila power station,"Other (biomass, waste, geothermal, ...)",36.0,"MW, basis not stated",operating,2015.0,Riopaila Energía SASESP [100%],Riopaila Energía,4.319,-76.0888,gem_bioenergy
+273008,Risaralda Biomass power station,"Other (biomass, waste, geothermal, ...)",34.5,"MW, basis not stated",operating,2002.0,Ingenio Risaralda SA [100%],Ingenio Risaralda,4.9069161,-75.8966071,gem_bioenergy
+273451,Smurfit power station,"Other (biomass, waste, geothermal, ...)",21.0,"MW, basis not stated",operating,2009.0,Smurfit Westrock PLC [100%],,11.0300869,-74.811342,gem_bioenergy
+277582,Cartagena power station,Gas,203.0,"MW, basis not stated",operating,1973.0,Nitro Energy Colombia SASESP [33%]; Comercializadora Internacional Milpa SA [33%]; Structure SAS Banca de Inversión SAS [33%],SMN Termocartagena,10.3555,-75.5109,gem_gogpt
+277583,El Tesorito power station,Gas,209.0,"MW, basis not stated",operating,2022.0,Celsia Colombia SA ESP [100%],Termoeléctrica El Tesorito,8.646644,-75.45943,gem_gogpt
+277584,Mamonal power station,Gas,100.0,"MW, basis not stated",operating,1993.0,Proeléctrica & CIA SCA ESP [100%],Proeléctrica & CIA,10.350741,-75.493065,gem_gogpt
+277585,Merilectrica power station,Gas,167.0,"MW, basis not stated",operating,1998.0,Celsia Colombia SA ESP [100%],,7.0543,-73.82,gem_gogpt
+277588,Termocandelaria power station,Gas,566.0,"MW, basis not stated",operating,2023.0,Termocandelaria Power SA [100%],,10.3585,-75.4856,gem_gogpt
+277589,Termocaribe III power station,Oil,52.0,"MW, basis not stated",operating,2024.0,Termo Caribe SASESP [100%],Termo Caribe,10.444783,-75.398107,gem_gogpt
+277591,Termodorada power station,Gas,50.0,"MW, basis not stated",operating,1997.0,Central Hidroeléctrica de Caldas SA ESP [100%],,5.445266,-74.674434,gem_gogpt
+277592,Termoemcali power station,Gas,240.0,"MW, basis not stated",operating,1999.0,TermoemCali I SA ESP [100%],TermoemCali I,3.559812,-76.468675,gem_gogpt
+277593,Termonorte power station,Gas,93.0,"MW, basis not stated",operating,2018.0,Termonorte Colombia SASESP [100%],Termonorte Colombia,11.259618,-74.103376,gem_gogpt
+277596,Termoyopal power station,Gas,150.0,"MW, basis not stated",operating,2020.0,Termoyopal SA [100%],,5.444559,-72.453533,gem_gogpt

@@ -1,0 +1,4 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+270591,Addu City WtE power station,"Other (biomass, waste, geothermal, ...)",1.5,"MW, basis not stated",operating,2026.0,,,-0.6257211,73.100844,gem_bioenergy
+278805,Hulhumale power station,Gas,80.0,"MW, basis not stated",operating,2019.0,State Electric Co Ltd [100%],,4.20408,73.538049,gem_gogpt
+278806,Male’ power station,Oil,62.0,"MW, basis not stated",operating,1990.0,State Electric Co Ltd [100%],,4.170037,73.514063,gem_gogpt

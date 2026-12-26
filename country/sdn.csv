@@ -1,0 +1,32 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+26606,North Cement Factory Solar Power Plant,Solar PV,54.0,"MW, basis not stated",operating,2022.0,Mass Group Holding Ltd,,17.612329,34.001093,"gem_gspt, osm"
+143266,Atbara,Oil,15.1,"MW, basis not stated",,,,,17.7,34.0,gppd
+143267,El Jaili,Gas,319.0,"MW, basis not stated",,,,,16.12,32.692,gppd
+143268,El Obeid,Oil,14.3,"MW, basis not stated",,,,,13.1833,30.2167,gppd
+143269,Jebel Aulia Dam,Hydro,15.2,"MW, basis not stated",,,,,15.2396,32.4649,gppd
+143270,Jebel Aulia Dam,Hydro,15.2,"MW, basis not stated",,,,,15.2381,32.4857,gppd
+143271,Kenana,Oil,50.0,"MW, basis not stated",,,,,14.0333,33.1667,gppd
+143272,Khartoum North,Oil,351.0,"MW, basis not stated",mothballed,,,,15.65,32.563,gppd
+143273,Khasm El Girba,Hydro,11.01,"MW, basis not stated",,,,,14.9222,35.9083,gppd
+143275,Kilo-X Nec,Oil,33.5,"MW, basis not stated",,,,,15.6482,32.563,gppd
+143276,Kuku,Oil,23.0,"MW, basis not stated",,,,,5.8864,31.6856,gppd
+143277,Melut Sugar Factory,"Other (biomass, waste, geothermal, ...)",26.0,"MW, basis not stated",,,,,10.4333,32.2,gppd
+143278,Merowe Dam hydroelectric plant,Hydro,1250.0,"MW, basis not stated",operating,2009.0,Ministry of Irrigation and Water Resources [100%],Sinohydro,18.6689,32.0503,"gem_hydro, gppd"
+143279,Nyala Power Plant,Oil,15.5,"MW, basis not stated",operating,,Sudanese Thermal Power Generating Company Ltd [100%],,12.059319,24.899161,"gem_gogpt, gppd"
+143280,Port Sudan,Oil,38.1,"MW, basis not stated",,,,,19.6158,37.2164,gppd
+143281,Rahad,Oil,12.6,"MW, basis not stated",,,,,12.7167,30.65,gppd
+143282,Roseires Dam hydroelectric plant,Hydro,280.0,"MW, basis not stated",operating,1966.0,Ministry of Irrigation and Water Resources [100%],,11.7981,34.3875,"gem_hydro, gppd"
+143283,Sennar,Hydro,15.0,"MW, basis not stated",,,,,13.5667,33.6333,gppd
+143284,White Nile Sugar Factory power station,"Other (biomass, waste, geothermal, ...)",62.0,"MW, basis not stated",operating,2012.0,unknown [70%]; Kenana Sugar Co [30%],White Nile Sugar,14.0721,32.4686,"gem_bioenergy, gppd"
+269046,Rumela hydroelectric plant,Hydro,320.0,"MW, basis not stated",operating,2018.0,Ministry of Irrigation and Water Resources [100%],,14.2767,35.8969,gem_hydro
+270767,Assalaya Cogen power plant,"Other (biomass, waste, geothermal, ...)",19.8,"MW, basis not stated",operating,,,,13.2578445,32.7453985,gem_bioenergy
+271276,El Guneid power station,"Other (biomass, waste, geothermal, ...)",6.0,"MW, basis not stated",operating,1962.0,,,14.7907152,33.3027728,gem_bioenergy
+272396,Kenana power station,"Other (biomass, waste, geothermal, ...)",76.0,"MW, basis not stated",operating,,Kenana Sugar Co [100%],,13.0743,32.9279,gem_bioenergy
+272761,New Halfa power station,"Other (biomass, waste, geothermal, ...)",6.0,"MW, basis not stated",operating,1966.0,,,15.3252046,35.6085778,gem_bioenergy
+273166,Sennar power plant,"Other (biomass, waste, geothermal, ...)",6.0,"MW, basis not stated",operating,1976.0,,,13.5656926,33.5651636,gem_bioenergy
+279806,Garri 4 Power Plant,Oil,110.0,"MW, basis not stated",operating,2010.0,Sudanese Thermal Power Generating Company Ltd [100%],,16.117416,32.701705,gem_gogpt
+279807,Karadeniz Powership,Oil,150.0,"MW, basis not stated",operating,2018.0,Karadeniz Holding AŞ [100%],Karpowership,19.609512,37.228398,gem_gogpt
+279809,Kosti power plant,Oil,500.0,"MW, basis not stated",operating,2016.0,Sudanese Thermal Power Generating Company Ltd [100%],,13.208986,32.823243,gem_gogpt
+279810,Port Sudan power station,Gas,374.0,"MW, basis not stated",operating,2017.0,Sudanese Thermal Power Generating Company Ltd [100%],,19.626296,37.217713,gem_gogpt
+281592,El Geneina Power Plant,Oil,14.4,"MW, basis not stated",operating,,Sudanese Thermal Power Generating Company Ltd [100%],Sudanese Thermal Power Generating Company,13.448166,22.465361,gem_gogpt
+281593,New Nyala Power Plant,Oil,30.0,"MW, basis not stated",operating,2018.0,Sudanese Thermal Power Generating Company Ltd [100%],Sudanese Thermal Power Generating Company,12.059319,24.899161,gem_gogpt

@@ -1,0 +1,4 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+14746,Dandan solar farm,Solar PV,37.2,MWdc,operating,2015.0,CleanCapital Holdings,Clean Capital,13.303079,144.749675,"gem_gspt, gppd, osm"
+36397,Mangilao solar farm,Solar PV,60.0,MWdc,operating,2022.0,Foss and Co; Korea Electric Power Corp,KEPCO Mangilao Solar,13.486773,144.861162,"gem_gspt, osm"
+278050,Ukudu power station,Gas,198.0,"MW, basis not stated",operating,2025.0,Guam Ukudu Power LLC [100%],,13.52612,144.817776,gem_gogpt

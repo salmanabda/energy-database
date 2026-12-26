@@ -1,0 +1,118 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11275,Ashalim PV solar farm,Solar PV,77.0,MWdc,operating,2018.0,Clal Sun Ltd [50%]; EDF Renewables [50%]; EDF Renewables [100%],Ashalim Solar Park,30.960942,34.66417,"gem_gspt, gppd, osm"
+11276,Ashalim Sun,Solar thermal (CSP),121.0,"MW, basis not stated",,2018.0,Bright Source Energy,,30.9634,34.7275,gppd
+11277,Brur Hayil Photovoltaic Facility,Solar PV,8.8,"MW, basis not stated",,2013.0,Belectric GmbH,EDF Renewables,31.555899,34.654608,"gppd, osm"
+11278,Pardes Hana - Karkur solar project,Solar PV,1.515,MWdc,operating,2017.0,Energix Renewable Energies Ltd.,,32.4724,34.9452,"gem_gspt, gppd"
+11279,Ein Evrona Solar Power Plant,Solar PV,6.0,"MW, basis not stated",,2014.0,Solaer,,29.624349,34.982078,"gppd, osm"
+11280,Ein HaShlosha,Solar PV,5.0,"MW, basis not stated",,,,,31.321554,34.568366,"gppd, osm"
+11281,Eliphaz solar project,Solar PV,7.0,MWdc,operating,2013.0,,,29.792114,35.031286,"gem_gspt, gppd, osm"
+11282,Gvulot Photovoltaic Facility,Solar PV,10.0,"MW, basis not stated",,2014.0,Belectric GmbH,EDF Renewables,31.205883,34.461697,"gppd, osm"
+11283,Grofit solar project,Solar PV,6.4,MWdc,operating,2013.0,,,29.934495,35.069424,"gem_gspt, gppd, osm"
+11284,Halutziot solar farm,Solar PV,87.0,MWdc,operating,2023.0,Enlight Renewable Energy [100%],Enlight,31.232281,34.454843,"gem_gspt, gppd, osm"
+11286,Hazeva,Solar PV,4.5,"MW, basis not stated",,,Eren Group,,30.8069,35.2466,gppd
+11287,Kerem Shalom,Solar PV,6.4,"MW, basis not stated",,2014.0,,EDF Renewables,31.226429,34.288476,"gppd, osm"
+11289,Ketura Solar,Solar PV,40.0,MWdc,operating,2015.0,EDF Renewables [100%],Arava Power,29.965227,35.074462,"gem_gspt, gppd, osm"
+11290,Lahav,Solar PV,3.2,"MW, basis not stated",,2014.0,Belectric GmbH,,31.3764,34.8691,gppd
+11291,Maslul,Solar PV,8.9,"MW, basis not stated",,,,,31.318816,34.568739,"gppd, osm"
+11292,Solar Field,Solar PV,6.0,"MW, basis not stated",,,,,31.329086,34.91882,"gppd, osm"
+11293,Meitarim,Solar PV,5.0,"MW, basis not stated",,2015.0,Energix Renewable Energies Limited,,31.365915,35.004658,"gppd, osm"
+11295,Mishmar HaNegev,Solar PV,7.8,"MW, basis not stated",,,,EDF Renewables,31.370987,34.716039,"gppd, osm"
+11296,Mitzpe Ramon,Solar PV,7.0,"MW, basis not stated",,,,,30.627367,34.811883,"gppd, osm"
+11297,Mivtahim,Solar PV,10.0,"MW, basis not stated",,,,,31.224479,34.401175,"gppd, osm"
+11298,Nahal Oz Photovoltaic Facility,Solar PV,6.0,"MW, basis not stated",,,,EDF Renewables,31.468736,34.493528,"gppd, osm"
+11299,Neot Semadar Solar Power Plant,Solar PV,7.9,"MW, basis not stated",,2014.0,Belectric GmbH,,30.04895,35.046143,"gppd, osm"
+11300,Nevatim 1 solar project,Solar PV,18.0,MWdc,operating,2015.0,,,31.223132,34.868399,"gem_gspt, gppd, osm"
+11301,Nevatim 2 solar project,Solar PV,12.7,MWac,operating,2018.0,,,31.225125,34.863871,"gem_gspt, gppd, osm"
+11302,Neot Hovav solar farm,Solar PV,38.0,MWdc,operating,2014.0,Energix Renewable Energies Ltd [100%],,31.14558,34.755298,"gem_gspt, gppd, osm"
+11303,Samar,Solar PV,10.9,"MW, basis not stated",,,,,29.83,35.015,gppd
+11304,Sde Boker,Solar PV,5.0,"MW, basis not stated",,,,,30.873293,34.806156,"gppd, osm"
+11305,Shoval Photovoltaic facility,Solar PV,6.3,"MW, basis not stated",,,,,31.408507,34.735556,"gppd, osm"
+11306,Talme Bilu Photovoltaic Facility,Solar PV,10.0,"MW, basis not stated",,2013.0,Belectric GmbH,,31.427031,34.639729,"gppd, osm"
+11307,Talmey Eliyahu Photovoltaic Facility,Solar PV,10.0,"MW, basis not stated",,2013.0,Belectric GmbH,EDF Renewables,31.21506,34.453875,"gppd, osm"
+11308,Talmei Yosef Photovoltaic Plant,Solar PV,9.0,"MW, basis not stated",,2013.0,Belectric GmbH,Ellomay,31.192562,34.368088,"gppd, osm"
+11309,Tsukim solar project,Solar PV,10.8,MWdc,operating,2016.0,,,30.8302,35.0415,"gem_gspt, gppd"
+11311,Zmorot solar farm,Solar PV,50.0,MWdc,operating,2016.0,EDF Renewables [100%],EDF Renewables,31.246853,34.710386,"gem_gspt, gppd, osm"
+26666,Timna solar farm,Solar PV,60.0,MWdc,operating,2021.0,EDF Renewables [100%],EDF Renewables,29.754344,35.006623,"gem_gspt, osm"
+88954,Faran solar farm,Solar PV,20.6,"MW, basis not stated",operating,2024.0,Enlight Renewable Energy  [100%],,30.381087,35.14979,"gem_gspt, osm"
+88975,Revivim solar project,Solar PV,12.0,MWdc,operating,2019.0,,,31.038039,34.731032,"gem_gspt, osm"
+88993,Peduyim Photovoltaic Facility,Solar PV,14.0,"MW, basis not stated",,,,EDF Renewables,31.310596,34.599836,osm
+89002,Kfar Maymon Photovoltaic Facility,Solar PV,7.0,"MW, basis not stated",,,,EDF Renewables,31.43868,34.52647,osm
+89012,Sdot Negev Regional Council solar project,Solar PV,7.3,MWac,operating,2024.0,,,31.43655,34.614811,"gem_gspt, osm"
+89064,Mefalsim Photovoltaic facility,Solar PV,10.8,"MW, basis not stated",,,,,31.492566,34.564142,osm
+89067,Yachini Photovoltaic facility,Solar PV,67.0,"MW, basis not stated",,,,,31.482037,34.610791,osm
+89071,Tlamim Photovoltaic Facility,Solar PV,8.8,"MW, basis not stated",,,,,31.569914,34.669809,osm
+89078,Berekhya A solar project,Solar PV,12.5,MWdc,operating,2019.0,,,31.663696,34.64433,"gem_gspt, osm"
+89079,Hodaya solar project,Solar PV,13.0,MWdc,operating,2022.0,,,31.669561,34.64544,"gem_gspt, osm"
+89094,Avigdor Photovoltaic Facility,Solar PV,5.7,"MW, basis not stated",,2021.0,,EDF Renewables,31.701802,34.739866,osm
+89127,Habonim floating solar farm,Solar PV,20.0,MWdc,operating,2021.0,Shikun & Binui Energy Ltd [100%],,32.640411,34.941538,"gem_gspt, osm"
+89135,,Solar PV,7.0,"MW, basis not stated",,,,Kibbutz Beit Ha'Emek;Doral Group,32.966617,35.144091,osm
+89246,,Solar PV,16.0,"MW, basis not stated",,,,,32.515903,35.516152,osm
+89249,Ta’anach solar farm,Solar PV,150.0,MWdc,operating,2025.0,Teralight Ltd [51%]; Migdal Group [49%],,32.553715,35.283284,"gem_gspt, osm"
+89280,Kidmat Tsvi Photovoltaic Facility,Solar PV,7.0,"MW, basis not stated",,,,enlight,33.02052,35.698975,osm
+89334,Kfar Blum solar project,Solar PV,8.2,MWac,operating,2021.0,,,33.168818,35.594064,"gem_gspt, osm"
+90513,Mashabai Sadeh solar farm,Solar PV,60.0,MWdc,operating,2018.0,EDF Renewables [100%],EDF Renewables,31.011299,34.759962,"gem_gspt, osm"
+90518,Gevim solar farm,Solar PV,27.0,MWdc,operating,2022.0,,EDF Renewables,31.499926,34.60233,"gem_gspt, osm"
+90523,מתקן פוטו-וולטאי שדה משה,Solar PV,7.5,"MW, basis not stated",,,,,31.61739,34.801053,osm
+90525,Zmorot Photovoltaic Facility,Solar PV,50.0,"MW, basis not stated",,,,EDF Renewables,31.713291,34.677355,osm
+90529,Lavi solar project,Solar PV,12.0,MWdc,operating,2022.0,,,32.793831,35.443416,"gem_gspt, osm"
+139534,Alon Tavor power station,Gas,823.0,"MW, basis not stated",operating,1992.0,MRC Alon Tavor Power Ltd [100%],,32.6339,35.3676,"gem_gogpt, gppd"
+139535,Ashdod Energy power station,Gas,55.0,"MW, basis not stated",operating,2015.0,Edeltech Ltd [100%],Edeltech,31.1472,34.7876,"gem_gogpt, gppd"
+139536,Atarot,Gas,70.0,"MW, basis not stated",,1997.0,Israel Electric corporation,,31.782,35.2196,gppd
+139537,Dead Sea Works power station,Gas,230.0,"MW, basis not stated",operating,2018.0,Dead Sea Works Ltd [100%],,31.0303,35.3644,"gem_gogpt, gppd"
+139538,Dorad power station,Gas,860.0,"MW, basis not stated",operating,2014.0,Dorad Energy Ltd [100%],,31.635964,34.531124,"gem_gogpt, gppd"
+139539,Eilat power plant,Gas,50.0,"MW, basis not stated",operating,1996.0,Israel Electric Corp Ltd [100%],,29.574712,34.946128,"gem_gogpt, gppd"
+139540,Eshkol power station,Gas,1683.0,"MW, basis not stated",operating,1974.0,Dalia Energy Companies Ltd [100%],,31.8388,34.6551,"gem_gogpt, gppd"
+139541,Gezer power station,Gas,1300.0,"MW, basis not stated",operating,1999.0,Israel Electric Corp Ltd [100%],,31.9153,34.9188,"gem_gogpt, gppd"
+139542,Hagit power station,Gas,1402.0,"MW, basis not stated",operating,2002.0,Shikun & Binui Energy Ltd [25%]; East Hagit Power Plant General Partner Ltd [25%]; Edeltech Renewable Energy Ltd [25%]; Edeltech Energy & Infrastructure Ltd [25%]; Israel Electric Corp Ltd [100%],,32.6172,35.0431,"gem_gogpt, gppd"
+139543,Haifa power station,Gas,1022.0,"MW, basis not stated",operating,2007.0,Israel Electric Corp Ltd [100%],Israel Electric Corp Ltd,32.811807,35.019611,"gem_gogpt, gppd"
+139545,Afcon wind farm,Wind,22.0,"MW, basis not stated",operating,2017.0,Afcon Holdings Group [100%],,32.4687,35.4268,"gem_wind, gppd"
+139546,Nesher Ramla power station,Gas,120.0,"MW, basis not stated",operating,2014.0,Mashav Energy [100%],,31.9138,34.8912,"gem_gogpt, gppd"
+139547,Orot Rabin power station,Coal,2650.0,"MW, basis not stated",operating,1981.0,Israel Electric Corp Ltd [100%],IEC,32.469902,34.886297,"gem_coal, gppd"
+139548,Ramat Hovav power station,Gas,1157.0,"MW, basis not stated",operating,1989.0,Shikun & Binui Energy Ltd [50%]; Edeltech Ltd [50%],The Israel Electric,31.1536,34.8146,"gem_gogpt, gppd"
+139549,Ramat Negev Energy power station,Gas,120.0,"MW, basis not stated",operating,2015.0,Edeltech Ltd [100%],,31.1498,34.7895,"gem_gogpt, gppd"
+139550,Reading,Gas,428.0,"MW, basis not stated",retired,1970.0,The Israel Electric,,32.1049,34.7785,gppd
+139551,Rutenberg,Coal,2250.0,"MW, basis not stated",retired,1990.0,The Israel Electric,Israel Electric Corporation,31.6299,34.5216,gppd
+139553,Sorek power station,Gas,140.0,"MW, basis not stated",operating,2016.0,Delek The Israel Fuel Corporation Ltd [100%],,31.9367,34.7118,"gem_gogpt, gppd"
+139554,Tzafit power station,Gas,590.0,"MW, basis not stated",operating,1990.0,Israel Electric Corp Ltd [100%],,31.7123,34.8423,"gem_gogpt, gppd"
+139555,Tzafit (Dalia) power station,Gas,900.0,"MW, basis not stated",operating,2015.0,Dalia Power Energies [100%],Alstom (now GE Power),31.7148,34.8422,"gem_gogpt, gppd"
+176619,,Data center,,,,,,,32.092984,34.858558,osm_dc
+182760,RAD data communication,Data center,,,,,,,31.804712,35.212415,osm_dc
+179804,סרברפארם,Data center,,,,,,,32.221323,34.87343,osm_dc
+184491,,Data center,,,,,,,32.310325,34.960658,osm_dc
+184858,,Data center,,,,,,,31.771793,34.992403,osm_dc
+185144,,Data center,,,,,,,32.020589,34.960258,osm_dc
+220184,Arad Valley solar farm,Solar PV,82.0,MWdc,operating,2023.0,Enlight Renewable Energy [100%]; Enlight Renewable Energy [50%],,31.2643,35.1384,gem_gspt
+220186,Bar-on solar farm,Solar PV,21.0,"MW, basis not stated",operating,2025.0,Enlight Renewable Energy [100%],,33.0133,35.7483,gem_gspt
+220195,Hof Ashkelon Regional Council solar project III,Solar PV,5.2,MWac,operating,2020.0,,,31.5842,34.5552,gem_gspt
+220199,Lohamei HaGeta’ot solar project,Solar PV,19.3,MWdc,operating,2022.0,,,32.961,35.108,gem_gspt
+220200,Ma'ayan Tzvi solar farm,Solar PV,31.0,"MW, basis not stated",operating,2023.0,Teralight Ltd [100%],,32.6007,34.9315,gem_gspt
+220206,Revivim solar farm,Solar PV,23.0,MWdc,operating,2023.0,Enlight Renewable Energy [100%],,31.0111,34.761,gem_gspt
+220208,Sde Nitzan solar farm,Solar PV,23.0,"MW, basis not stated",operating,2023.0,Enlight Renewable Energy [100%],,31.1922,34.4982,gem_gspt
+220210,Shoresh solar farm,Solar PV,27.0,MWdc,operating,2020.0,,,32.7697,34.9689,gem_gspt
+220214,Zeélim solar farm,Solar PV,120.0,MWac,operating,2019.0,Shikun & Binui Energy Ltd [100%],Shikun & Binui Energy,31.2018,34.5398,gem_gspt
+259429,Emek HaBacha wind farm,Wind,102.0,"MW, basis not stated",operating,2022.0,Enlight Renewable Energy  [100%],,33.1632,35.8073,gem_wind
+259430,Genesis Spirit wind farm,Wind,207.0,"MW, basis not stated",operating,2023.0,unknown [46%]; Enlight Renewable Energy  [54%],,32.9524,35.8539,gem_wind
+267616,Kokhav Hayarden hydroelectric plant,Hydro,344.0,"MW, basis not stated",operating,2025.0,CK Hutchison Holdings Ltd; Noy fund,,32.5083,35.4935,gem_hydro
+267617,Manara hydroelectric plant,Hydro,156.0,"MW, basis not stated",construction,2026.0,Ampa Investments Ltd [16%]; Ellomay Capital Ltd [83%],,33.1898,35.5555,gem_hydro
+267618,Mount Gilboa hydroelectric plant,Hydro,300.0,"MW, basis not stated",operating,2020.0,Electra Group [100%],,32.4781,35.4384,gem_hydro
+278435,Alon Tavor cogeneration power station,Gas,73.0,"MW, basis not stated",operating,2018.0,Rapac Communication and Infrastructure Ltd [100%],,32.63272,35.3642,gem_gogpt
+278437,Ashdod Desalination power plant,Gas,129.5,"MW, basis not stated",construction,,BlueGen Ltd [33%]; Shapir Engineering and Marine Ltd [33%],Ashdod desalination operation Ltd,31.832732,34.655591,gem_gogpt
+278439,Ashdod Refinery power station,Gas,105.0,"MW, basis not stated",operating,2009.0,Paz Retail And Energy Ltd [100%],,31.841737,34.685617,gem_gogpt
+278440,Ashkelon Delek power station,Gas,87.0,"MW, basis not stated",operating,2008.0,Delek The Israel Fuel Corporation Ltd [100%],,31.635071,34.524457,gem_gogpt
+278441,Be'er Tuvia power station,Gas,450.0,"MW, basis not stated",operating,2021.0,Israel Power Management [100%],,31.721631,34.752921,gem_gogpt
+278444,Eastern power station,Gas,1394.0,"MW, basis not stated",construction,1995.0,Reindeer Energy Ltd [100%],,32.184614,34.941305,gem_gogpt
+278447,Etgal Ashdod power station,Gas,186.0,"MW, basis not stated",operating,2023.0,Shikun & Binui Energy Ltd [100%],,31.8384287,34.6593574,gem_gogpt
+278449,Hadera OPC power station,Gas,148.0,"MW, basis not stated",operating,2020.0,OPC Energy Ltd [100%],,32.453057,34.913859,gem_gogpt
+278450,Hadera Paper power plant,Gas,120.0,"MW, basis not stated",operating,2017.0,Infinya Ltd [100%],,32.457634,34.917378,gem_gogpt
+278452,Haifa Refinery power station,Gas,118.0,"MW, basis not stated",operating,2015.0,Oil Refineries Ltd [100%],,32.794356,34.982615,gem_gogpt
+278454,Kesem Energy power,Gas,780.0,"MW, basis not stated",construction,2029.0,Kesem Energy [100%],,32.11749,34.943218,gem_gogpt
+278455,Kiryat Gat power plant,Gas,73.0,"MW, basis not stated",operating,2019.0,Sugat Industries Ltd [50%]; Alon USA Energy Inc [50%],,31.598338,34.779548,gem_gogpt
+278457,Orot Rabin power station,Gas,1260.0,"MW, basis not stated",operating,2024.0,Israel Electric Corp Ltd [100%],,32.469902,34.886297,gem_gogpt
+278458,Ramat Gabriel power station,Gas,73.0,"MW, basis not stated",operating,2018.0,Rapac Communication and Infrastructure Ltd [100%],,32.687279,35.251222,gem_gogpt
+278461,Rotem OPC power station,Gas,466.0,"MW, basis not stated",operating,2013.0,OPC Energy Ltd [100%],,31.055076,35.175162,gem_gogpt
+278462,Rutenberg power station,Gas,2250.0,"MW, basis not stated",construction,1990.0,Israel Electric Corporation (IEC),Israel Electric Corporation (IEC),31.630697,34.520237,gem_gogpt
+278463,Sorek PPP power station,Gas,1400.0,"MW, basis not stated",construction,2029.0,Israel Electric Corp Ltd [100%],Edeltech,31.943679,34.733145,gem_gogpt
+278465,Sorek-2 cogeneration power station,Gas,87.0,"MW, basis not stated",construction,,OPC Energy Ltd [100%],,31.943541,34.732901,gem_gogpt
+278468,Zomet power station,Gas,402.0,"MW, basis not stated",operating,2023.0,OPC Energy Ltd [100%],,31.609654,34.74192,gem_gogpt
+282378,ISR1,Data center,,,,,,Serverfarm,32.0853,34.781806,dc_agent
+282379,ISR2,Data center,,,,,,Serverfarm,32.0853,34.781806,dc_agent

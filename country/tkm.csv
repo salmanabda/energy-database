@@ -1,0 +1,17 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+143886,Abadan State power station,Gas,246.0,"MW, basis not stated",operating,1998.0,Turkmenenergo [100%],,38.059377,58.165243,"gem_gogpt, gppd"
+143887,Ashgabat State power station,Gas,254.0,"MW, basis not stated",operating,2006.0,Turkmenenergo [100%],,37.82868,58.383856,"gem_gogpt, gppd"
+143888,Balkanabad power station,Gas,254.0,"MW, basis not stated",operating,2010.0,Turkmenenergo [100%],,39.5105,54.3273,"gem_gogpt, gppd"
+143889,Dashoguz State power station,Gas,254.0,"MW, basis not stated",operating,2007.0,Turkmenenergo [100%],,41.858484,59.912417,"gem_gogpt, gppd"
+143890,Mary Thermal Power Plant Turkmenistan,Oil,1685.0,"MW, basis not stated",,,,,37.5,61.8417,gppd
+143891,Turkmenbashi Heat and Power Plant Turkmenistan,Oil,590.0,"MW, basis not stated",,,,,40.0101,52.9255,gppd
+143892,Turkmenbashi oil processing complex power station,Gas,140.0,"MW, basis not stated",operating,2023.0,Turkmennebit [100%],,40.02169,52.96461,"gem_gogpt, gppd"
+279959,Akhal power station,Gas,506.0,"MW, basis not stated",operating,2010.0,Turkmenenergo [100%],,37.94198,58.56243,gem_gogpt
+279961,Avazin power station,Gas,254.2,"MW, basis not stated",operating,2010.0,Turkmenenergo [100%],,40.011028,52.845721,gem_gogpt
+279964,Dervezin State power station,Gas,504.0,"MW, basis not stated",operating,2015.0,Turkmenenergo [100%],,38.1504,58.3937,gem_gogpt
+279965,Kiyanly power station,Gas,1574.0,"MW, basis not stated",construction,2027.0,Turkmenenergo [100%],,40.162986,52.770919,gem_gogpt
+279966,Lebap power station,Gas,582.0,"MW, basis not stated",operating,2014.0,Turkmenenergo [100%],,38.9763077,63.4660952,gem_gogpt
+279967,Mary power station,Gas,3259.0,"MW, basis not stated",operating,1973.0,Turkmenenergo [100%],,37.550344,61.841215,gem_gogpt
+279968,Seydi CHP power station,Gas,160.0,"MW, basis not stated",operating,1992.0,Turkmenenergo [100%],,39.4294,62.855,gem_gogpt
+279969,Turkmenbashi CHP power station,Gas,420.0,"MW, basis not stated",operating,1984.0,Turkmenenergo [100%],,40.009874,52.927035,gem_gogpt
+279971,Watan power station,Gas,254.0,"MW, basis not stated",operating,2016.0,Turkmenenergo [100%],,37.930342,65.640553,gem_gogpt

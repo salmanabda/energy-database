@@ -1,0 +1,28 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+152432,Al-Hiswa 1 power station,Oil,60.0,"MW, basis not stated",operating,2008.0,Public Electricity Corp [100%],,12.8271,44.9227,"gem_gogpt, gppd"
+152433,Al-Mansoura power station,Oil,138.9,"MW, basis not stated",operating,1982.0,Public Electricity Corp [100%],,12.852749,44.975476,"gem_gogpt, gppd"
+152434,Al Mukah power station,Oil,160.0,"MW, basis not stated",operating,1987.0,Public Electricity Corporation,,13.359403,43.252319,"gem_gogpt, gppd"
+152435,Dhahban power station,Oil,96.0,"MW, basis not stated",operating,1980.0,Ministry of Electricity and Energy (Yemen) [100%],,15.430517,44.186514,"gem_gogpt, gppd"
+152436,Shahynaz power plant,Oil,40.0,"MW, basis not stated",operating,1988.0,Ministry of Electricity and Energy (Yemen) [100%],,12.816683,45.028524,"gem_gogpt, gppd"
+152437,Marib power station,Gas,468.0,"MW, basis not stated",operating,2010.0,Public Electricity Corp [100%],,15.552,45.7717,"gem_gogpt, gppd"
+152438,Ras Kanatib power station,Oil,150.0,"MW, basis not stated",operating,1984.0,Ministry of Electricity and Energy (Yemen) [100%],,14.790147,42.971892,"gem_gogpt, gppd"
+248133,Aden solar farm,Solar PV,120.0,"MW, basis not stated",operating,2024.0,Abu Dhabi Future Energy Co; Yemen Energy Ministry,,12.8805,44.8764,gem_gspt
+248134,Al-Hussein solar power plant,Solar PV,40.0,"MW, basis not stated",operating,2023.0,,,14.7784,43.0184,gem_gspt
+248135,Al-Khawkhah solar farm,Solar PV,10.0,"MW, basis not stated",construction,,,,13.8084,43.2477,gem_gspt
+248136,Hays solar farm,Solar PV,10.0,"MW, basis not stated",construction,,,,13.9282,43.4807,gem_gspt
+248137,Mocha solar farm,Solar PV,20.0,"MW, basis not stated",operating,,,,13.3212,43.247,gem_gspt
+248138,Shabwah solar farm,Solar PV,53.0,"MW, basis not stated",operating,2025.0,,,14.5592,46.8033,gem_gspt
+281372,Aden power station,Gas,264.0,"MW, basis not stated",operating,2021.0,Masila Petroleum Exploration & Production Co [100%],,12.824678,44.919038,gem_gogpt
+281373,Al Mansoura- Al Saadi power station,Oil,60.0,"MW, basis not stated",operating,,Al-Saadi Group [100%],,12.862119,44.953769,gem_gogpt
+281375,Al Rayyan power station,Oil,70.0,"MW, basis not stated",operating,,Ministry of Electricity and Energy (Yemen) [100%],,14.673473,49.333641,gem_gogpt
+281376,Al-Harshiyat power station,Oil,75.0,"MW, basis not stated",operating,2010.0,Hadramout Investment Power Company Ltd [100%],,14.596726,49.191947,gem_gogpt
+281378,Al-Hiswa 2 power station,Oil,210.0,"MW, basis not stated",operating,1986.0,Ministry of Electricity and Energy (Yemen) [100%],,12.831603,44.920152,gem_gogpt
+281380,AlJazeera Power station,Gas,50.0,"MW, basis not stated",operating,2010.0,,,15.723291,48.804129,gem_gogpt
+281381,Altaaqa Global temporary power station,Gas,54.0,"MW, basis not stated",operating,2013.0,Altaaqa Global Energy Services [100%],,12.785249,45.024142,gem_gogpt
+281383,Hezyaz power station,Oil,123.0,"MW, basis not stated",operating,2002.0,Public Electricity Corp [100%],,15.24454,44.270336,gem_gogpt
+281385,Qario Power station,Oil,75.0,"MW, basis not stated",operating,,Ministry of Electricity and Energy (Yemen) [100%],,14.787538,49.081147,gem_gogpt
+281387,Shabwa power station,Gas,60.0,"MW, basis not stated",construction,2027.0,Public Electricity Corp [100%],,16.05,48.5333,gem_gogpt
+281668,Al-Ahram power station,Oil,40.0,"MW, basis not stated",operating,,Jaied MHA Holding FZCO [100%],Al Ahram Taqa FZCO,12.922418,44.993329,gem_gogpt
+281669,Bagrish power station,Oil,40.0,"MW, basis not stated",operating,,Mukalla Raysult Cement Co [100%],,12.818584,45.039651,gem_gogpt
+281670,El Saktory power station Yemen,Oil,40.0,"MW, basis not stated",operating,2021.0,Ministry of Electricity and Energy (Yemen) [100%],,14.768271,49.607522,gem_gogpt
+281671,PetroMasila power station,Gas,109.0,"MW, basis not stated",operating,2018.0,Ministry of Electricity and Energy (Yemen) [100%],Masila Petroleum Exploration & Production,12.825796,44.919628,gem_gogpt

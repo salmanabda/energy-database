@@ -1,0 +1,10 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+143758,Cove Power Station,Gas,65.6,"MW, basis not stated",operating,2009.0,Electricity Commission (Trinidad and Tobago) [100%],,11.14238,-60.79241,"gem_gogpt, gppd"
+143759,Penal power station,Gas,234.0,"MW, basis not stated",operating,2016.0,Power Generation Company of Trinidad and Tobago Ltd [100%],,10.147188,-61.47379,"gem_gogpt, gppd"
+143760,Point Lisas power station,Gas,812.0,"MW, basis not stated",operating,1977.0,Power Generation Company of Trinidad and Tobago Ltd [100%],,10.418446,-61.486638,"gem_gogpt, gppd"
+143761,Port of Spain,Oil,260.0,"MW, basis not stated",,,Power Generation Company of Trinidad and Tobago,,10.6565,-61.5182,gppd
+143762,Scarborough,Oil,11.0,"MW, basis not stated",,,Power Generation Company of Trinidad and Tobago,,11.1847,-60.7378,gppd
+143763,Union Estate power station,Gas,720.0,"MW, basis not stated",operating,2012.0,Trinidad Generation Unlimited [100%],Trinidad Generation Unlimited (TGU),10.217123,-61.625522,"gem_gogpt, gppd"
+183016,Microsoft,Data center,,,,,,Microsoft,10.671774,-61.539361,osm_dc
+239330,Brechin Castle Solar Project,Solar PV,92.0,MWac,construction,,Shell Energy Operations Pty Ltd; Lightsource BP,Lightsource BP,10.4065,-61.4628,gem_gspt
+279942,Trinity power station,Gas,225.0,"MW, basis not stated",operating,1999.0,Trinity Power Ltd [100%],,10.4038,-61.461059,gem_gogpt

@@ -1,0 +1,195 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11893,Bukit Palong Solar Power Plant,Solar PV,3.0,"MW, basis not stated",,,Gaya Dunia Sdn Bhd,,2.5823,101.8313,gppd
+11894,Gebeng solar farm,Solar PV,38.0,MWdc,operating,2019.0,reNIKOLA Sdn Bhd [100%],reNIKOLA,3.99279,103.368216,"gem_gspt, gppd, osm"
+11895,Gemas Solar Power Plant,Solar PV,10.2,"MW, basis not stated",,,Yingli Solar,,2.5956,102.6216,gppd
+11896,Hijau Solar Power Plant,Solar PV,8.0,"MW, basis not stated",,,Gading Kencana Sdn Bhd,,2.340992,102.216963,"gppd, osm"
+11897,Jasin solar farm,Solar PV,65.0,MWdc,operating,2019.0,Scatec ASA [49%]; ITRAMAS Corporation Sdn Bhd [51%],Scatec,2.296174,102.358493,"gem_gspt, gppd, osm"
+11898,Mukim Tanjung solar farm,Solar PV,50.0,MWac,operating,2018.0,TNB Sepang Solar Sdn Bhd [100%],TNB Renewables Sdn Bhd,2.786364,101.6161,"gem_gspt, gppd, osm"
+11899,Kuala Lumpur KUL solar project,Solar PV,19.0,MWdc,operating,2013.0,Kuala Lumpur International Airport (KLIA),,2.779277,101.714166,"gem_gspt, gppd, osm"
+11900,Kuala Perlis Solar Power Plant,Solar PV,6.0,"MW, basis not stated",,,Ambang Fiesta Sdn Bhd,,6.411586,100.138801,"gppd, osm"
+11901,Kuala Sawah Solar Power Plant,Solar PV,5.3,"MW, basis not stated",,,Cypark Renewable Energy Sdn Bhd,,2.6355,101.9404,gppd
+11902,Kudat solar farm,Solar PV,48.0,MWac,operating,2018.0,Tadau Energy Sdn Bhd [100%],,6.944647,116.829246,"gem_gspt, gppd, osm"
+11903,Merchang solar farm,Solar PV,66.0,MWdc,operating,2019.0,Scatec ASA [49%]; ITRAMAS Corporation Sdn Bhd [51%],Scatec,4.919326,103.340736,"gem_gspt, gppd, osm"
+11904,Pajam Landfill / Solar Farm,Solar PV,13.0,"MW, basis not stated",,,Cypark Suria (Pajam) Sdn Bhd,,2.836726,101.848706,"gppd, osm"
+11905,Pontian solar project,Solar PV,2.3,MWac,operating,2017.0,Rentak Raya Sdn Bhd,,1.472245,103.392947,"gem_gspt, gppd, osm"
+11906,Sepang 5,Solar PV,5.0,"MW, basis not stated",,,,,2.715,101.75,gppd
+31864,,Solar PV,12.995,MWdc,,2020.0,,WD Solar Sdn Bhd,2.816502,101.668661,osm
+31890,Zec solar farm,Solar PV,29.0,MWac,operating,2019.0,,Teknik Janakuasa SDN BHD (TJSB),1.674989,103.737416,"gem_gspt, osm"
+31891,UiTM II solar farm,Solar PV,31.0,MWdc,operating,2020.0,UiTM Energy & Facilities Sdn Bhd [100%],UiTM Solar Power Dua SDN BHD (USPDSB),1.526538,103.865904,"gem_gspt, osm"
+31893,LSS Ayer Keroh,Solar PV,8.0,"MW, basis not stated",,2014.0,,Gading Kencana Development Sdn Bhd,2.29332,102.343932,osm
+31908,Redsol solar farm,Solar PV,47.0,MWdc,operating,2020.0,Scatec ASA; Fumase (Malaysia) Sdn Bhd,,5.051196,100.646904,"gem_gspt, osm"
+31909,Pulau Burung solar farm,Solar PV,20.0,MWac,operating,2018.0,,PLB Green Solar Sdn Bhd,5.198638,100.430999,"gem_gspt, osm"
+31919,LSS4 Tali Ayer,Solar PV,50.0,"MW, basis not stated",,,,,5.110496,100.505598,osm
+31920,Kerian solar farm,Solar PV,136.0,MWdc,operating,2022.0,TTL Energy Sdn Bhd; ENGIE SA,,5.076202,100.638998,"gem_gspt, osm"
+31923,JAKS Solar,Solar PV,50.0,"MW, basis not stated",,,,,5.176508,100.530093,osm
+31928,Kuala Ketil solar farm,Solar PV,50.0,MWac,operating,2019.0,Edra Power Holdings Sdn Bhd [100%],CGN Energy International Holding,5.580715,100.651955,"gem_gspt, osm"
+31929,RE Kuala Muda,Solar PV,30.0,"MW, basis not stated",,,,,5.656213,100.574862,osm
+31930,Suria Sungai Petani solar farm,Solar PV,116.0,MWdc,operating,2021.0,Solarpack Suria Sungai Petani Sdn Bhd [100%],Solarpack,5.647435,100.612706,"gem_gspt, osm"
+31931,Uzma Kuala Muda LSS4,Solar PV,50.0,"MW, basis not stated",,,,Uzma Kuala Muda Sdn Bhd,5.680847,100.584771,osm
+31934,Gurun solar farm,Solar PV,65.0,MWdc,operating,2018.0,Scatec ASA [49%]; ITRAMAS Corporation Sdn Bhd [51%],Scatec,5.862601,100.538383,"gem_gspt, osm"
+31939,5MW Solar Farm,Solar PV,5.0,"MW, basis not stated",,2016.0,,Cenergi,6.649611,100.260974,osm
+31962,Bidor solar farm,Solar PV,30.0,"MW, basis not stated",operating,2018.0,Gading Kencana SDN [100%],Gading Kencana Development Sdn Bhd,4.08313,101.247308,"gem_gspt, osm"
+31963,Ranhill solar farm,Solar PV,50.0,MWac,operating,2024.0,Ranhill Utilities Bhd [100%],Ranhill Utilities,4.127324,101.295227,"gem_gspt, osm"
+31972,Teluk Kalong solar farm,Solar PV,24.0,MWdc,operating,2018.0,EPIC Solar Sdn Bhd [100%],EPIC Solar Sdn. Bhd.,4.276119,103.440542,"gem_gspt, osm"
+31974,Sungai Siput solar farm,Solar PV,49.0,MWac,operating,2019.0,Mudajaya Group Bhd [100%],Sinar Kamiri SDN BHD (SINAR KAMIRI),4.872112,101.073207,"gem_gspt, osm"
+31977,Machang solar farm,Solar PV,45.0,MWdc,operating,2023.0,RE Machang Sdn Bhd,,5.730072,102.164611,"gem_gspt, osm"
+31981,Mukim Sura solar farm,Solar PV,30.0,MWdc,operating,2018.0,,,4.64781,103.389299,"gem_gspt, osm"
+31984,Coara Marang solar farm,Solar PV,116.0,MWdc,operating,2022.0,Coara Solar Sdn Bhd; ib vogt gmbH,,4.971185,103.32177,"gem_gspt, osm"
+32573,LSS Bukit Kalam,Solar PV,10.0,"MW, basis not stated",,,,,5.317893,115.209451,osm
+32574,LSS Tanjung Kubong,Solar PV,5.0,"MW, basis not stated",,,,,5.381078,115.243921,osm
+32575,Kuala Penyu Solar Power Plant,Solar PV,1.7,"MW, basis not stated",,,,,5.494515,115.555681,osm
+32576,Keningau Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,,,5.386429,116.209466,osm
+32577,Papar Solar Power Plant,Solar PV,1.0,"MW, basis not stated",,,,,5.751694,115.918184,osm
+36221,LSSPV Bakateam,Solar PV,30.0,"MW, basis not stated",,,,,5.316639,100.411865,osm
+36222,Junjong solar farm,Solar PV,21.0,"MW, basis not stated",operating,2023.0,Energy ES Sdn Bhd [100%],,5.300284,100.540983,"gem_gspt, osm"
+36224,Sungai Petani (Leader) solar farm,Solar PV,29.0,MWac,operating,2018.0,Leader Solar Energy [100%],Leader Solar Energy,5.611437,100.448194,"gem_gspt, osm"
+36225,LSS Bukit Keteri South,Solar PV,30.0,"MW, basis not stated",,,,,6.494343,100.250681,osm
+36226,3.0MWp Rooftop Solar,Solar PV,3.0,"MW, basis not stated",,2021.0,,Cenergi,6.486688,100.423023,osm
+36228,Kinta solar project,Solar PV,10.0,MWac,operating,2019.0,,,4.476485,101.152498,"gem_gspt, osm"
+36229,UiTM I solar farm,Solar PV,61.0,MWdc,operating,2019.0,UiTM Energy & Facilities Sdn Bhd [100%],UiTM Solar Power Dua SDN BHD (USPDSB),3.71809,103.081506,"gem_gspt, osm"
+36245,Tadau LSS,Solar PV,50.0,"MW, basis not stated",,,,,6.912336,116.803121,osm
+140095,Batang Ai hydroelectric plant,Hydro,108.0,"MW, basis not stated",operating,1985.0,Sarawak Energy Bhd [100%],Sarawak Energy Berhad (SEB) Power,1.1472,111.8742,"gem_hydro, gppd"
+140096,Bersia hydroelectric plant,Hydro,72.0,"MW, basis not stated",operating,1983.0,Tenaga Nasional Bhd [100%],,5.4297,101.2092,"gem_hydro, gppd"
+140097,Connaught Bridge power station,Gas,375.0,"MW, basis not stated",operating,2016.0,TNB Connaught Bridge Sdn Bhd [100%],,3.0433,101.4696,"gem_gogpt, gppd"
+140098,Lumut GB3 power station,Gas,640.0,"MW, basis not stated",operating,2001.0,Employees Provident Fund of Malaysia [5%]; Tenaga Nasional Bhd [20%]; Malakoff Corporation Bhd [75%],,4.3923,100.5897,"gem_gogpt, gppd"
+140099,Gelugor,Gas,330.0,"MW, basis not stated",retired,,,,5.3803,100.3147,gppd
+140100,Kuala Langat power station,Gas,720.0,"MW, basis not stated",operating,1996.0,Worldwide Holdings Bhd [25%]; Kuala Langat Power Plant Sdn Bhd [75%],,2.79773,101.649744,"gem_gogpt, gppd"
+140101,Hulu Terengganu hydroelectric plant,Hydro,265.0,"MW, basis not stated",operating,2015.0,Tenaga Nasional Bhd [100%],,5.1519,102.6075,"gem_hydro, gppd"
+140102,Jimah East power station,Coal,2000.0,"MW, basis not stated",operating,2019.0,Jimah East Power Sdn Bhd [100%],,2.590259,101.724593,"gem_coal, gppd"
+140103,New Kapar power plant,Gas,2100.0,"MW, basis not stated",construction,2031.0,TNB Power Generation Sdn Bhd [50%]; Widad Business Group Sdn Bhd [50%],,3.124999,101.325455,"gem_gogpt, gppd"
+140104,Kenering hydroelectric plant,Hydro,120.0,"MW, basis not stated",operating,1984.0,Tenaga Nasional Bhd [100%],,5.2157,101.0982,"gem_hydro, gppd"
+140105,Sultan Mahmud Kenyir hydroelectric plant,Hydro,400.0,"MW, basis not stated",operating,1985.0,Tenaga Nasional Bhd [100%],,5.024,102.9102,"gem_hydro, gppd"
+140106,Miri power station,Gas,104.0,"MW, basis not stated",operating,1972.0,Sarawak Energy Bhd [100%],,4.421462,114.01836,"gem_gogpt, gppd"
+140107,Manjung power station,Coal,4100.0,"MW, basis not stated",operating,2002.0,TNB Janamanjung Sdn Bhd [100%],,4.1586,100.6423,"gem_coal, gppd"
+140108,Melawa (SESB),Oil,44.0,"MW, basis not stated",,,,,6.0887,116.1574,gppd
+140109,Mukah coal power station,Coal,270.0,"MW, basis not stated",operating,2009.0,Sarawak Energy Bhd [100%],,2.968499,112.323865,"gem_coal, gppd"
+140110,Pahlawan power station,Gas,322.0,"MW, basis not stated",operating,1999.0,Pahlawan Power Sdn Bhd [100%],,2.2238,102.1519,"gem_gogpt, gppd"
+140111,Paka,Gas,1136.0,"MW, basis not stated",retired,1995.0,,,4.6017,103.4495,gppd
+140112,Pergau hydroelectric plant,Hydro,600.0,"MW, basis not stated",operating,1997.0,Tenaga Nasional Bhd [100%],,5.6235,101.7061,"gem_hydro, gppd"
+140113,Prai power station,Gas,350.0,"MW, basis not stated",operating,2003.0,Malakoff Corporation Bhd [100%],,5.3752,100.374,"gem_gogpt, gppd"
+140114,Putrajaya power station,Gas,270.0,"MW, basis not stated",operating,1993.0,Tenaga Nasional Bhd [100%],,2.9659,101.6847,"gem_gogpt, gppd"
+140115,Ranhill Powertron power station,Gas,380.0,"MW, basis not stated",operating,2007.0,Ranhill Holdings Bhd [100%],,6.0918,116.163,"gem_gogpt, gppd"
+140117,Sungai Piah Lower hydroelectric plant,Hydro,54.0,"MW, basis not stated",operating,1999.0,Tenaga Nasional Bhd [100%],,4.3945,101.1947,"gem_hydro, gppd"
+140118,Sandakan Power Corporation(IPP),Oil,34.0,"MW, basis not stated",,,,,5.8124,118.0642,gppd
+140119,Lumut SEV power station,Gas,1304.0,"MW, basis not stated",operating,1996.0,Employees Provident Fund of Malaysia [6%]; Malakoff Corporation Bhd [93%],,4.3908,100.5894,"gem_gogpt, gppd"
+140120,Seguntor Bio Energy (IPP),"Other (biomass, waste, geothermal, ...)",12.0,"MW, basis not stated",,,,,5.8402,118.1179,gppd
+140121,Sejingkat power station,Coal,210.0,"MW, basis not stated",operating,1997.0,Sejingkat Power Corp Sdn Bhd [100%],,1.637733,110.465402,"gem_coal, gppd"
+140122,Sepangar Bay Power Corporation (IPP) power station,Gas,113.8,"MW, basis not stated",operating,2006.0,Sepangar Bay Power Corporation Sdn Bhd [100%],,6.0909,116.1667,"gem_gogpt, gppd"
+140123,Serudong Power,Oil,36.0,"MW, basis not stated",,,,,4.2826,117.889,gppd
+140124,Sultan Aziz power station,Coal,1600.0,"MW, basis not stated",operating,1988.0,Kapar Energy Ventures Sdn Bhd [100%],,3.117221,101.320369,"gem_coal, gppd"
+140126,Prai (TNB) power station,Gas,1072.0,"MW, basis not stated",operating,2016.0,TNB Prai Sdn Bhd [100%],,5.3744,100.3746,"gem_gogpt, gppd"
+140127,Tanjung Bin power station,Coal,3100.0,"MW, basis not stated",operating,2006.0,Malakoff Corporation Bhd [100%],,1.334,103.5422,"gem_coal, gppd"
+140128,Tawau Power Station (SESB),Oil,64.0,"MW, basis not stated",,,,,4.2826,117.888,gppd
+140129,Perlis power station,Gas,1500.0,"MW, basis not stated",construction,,Teknologi Tenaga Perlis Consortium Sdn Bhd [100%],,6.3404,100.1568,"gem_gogpt, gppd"
+140130,Temenggor hydroelectric plant,Hydro,348.0,"MW, basis not stated",operating,1977.0,Tenaga Nasional Bhd [100%],,5.4056,101.2983,"gem_hydro, gppd"
+140131,Tenom Pangi hydroelectric plant,Hydro,75.0,"MW, basis not stated",operating,1984.0,Sabah Electricity Sdn Bhd [100%],,5.1156,115.9125,"gem_hydro, gppd"
+140133,Tuanku Jaafar power station,Gas,1500.0,"MW, basis not stated",operating,2005.0,Tenaga Nasional Bhd [100%],,2.533,101.7912,"gem_gogpt, gppd"
+140135,YTL Paka,Gas,780.0,"MW, basis not stated",retired,,,,4.6017,103.4495,gppd
+181219,Server Room B2,Data center,,,,,,,5.405762,103.091325,osm_dc
+181492,MAF War Gaming Simulation Center,Data center,,,,,,,3.174386,101.729392,osm_dc
+181752,IRIX DC,Data center,,,,,,,1.709689,110.353414,osm_dc
+181844,Gp3 Data Center,Data center,,,,,,,1.488095,103.594436,osm_dc
+181859,Basis Bay,Data center,,,,,,,3.090599,101.579173,osm_dc
+179510,Vantage Data Centres Malaysia,Data center,,,,,,,2.904039,101.651685,osm_dc
+177782,TMONE Klang Valley Data Center,Data center,,,,,,,2.932535,101.657319,osm_dc
+184299,NEXTDC Kuala Lumpur Data Centre (KL1),Data center,,,,,,NEXTDC Sdn Bhd,3.094693,101.628426,osm_dc
+184422,AIMS,Data center,,,,,,,2.937752,101.657358,osm_dc
+184719,Microsoft Datacenter KUL03,Data center,,,,,,Microsoft,2.899477,101.648278,osm_dc
+185228,Equinix KL02 Data Center,Data center,,,,,,Equinix,2.906124,101.644016,osm_dc
+185229,"Damac Digital, Daria Data Centre KUL01",Data center,,,,,,,2.906399,101.646593,osm_dc
+185230,Bridge Data Centres - MY02-C2,Data center,,,,,,,2.912259,101.646838,osm_dc
+185231,Data Center KUL75,Data center,,,,,,,2.903599,101.655648,osm_dc
+185232,Vantage Data Centers KUL2 Campus,Data center,,,,,,,2.904005,101.649727,osm_dc
+185233,Data Center KUL21,Data center,,,,,,,2.898247,101.655961,osm_dc
+185303,,Data center,,,,,,,1.703383,103.413404,osm_dc
+185304,,Data center,,,,,,,1.693983,103.419047,osm_dc
+185305,,Data center,,,,,,,1.692135,103.412377,osm_dc
+185306,,Data center,,,,,,,1.693099,103.417925,osm_dc
+185307,,Data center,,,,,,,1.692396,103.417064,osm_dc
+185308,,Data center,,,,,,,1.697726,103.411731,osm_dc
+185309,,Data center,,,,,,,1.698487,103.412533,osm_dc
+180643,,Data center,,,,,,,1.69994,103.412861,osm_dc
+185311,,Data center,,,,,,,1.697562,103.407665,osm_dc
+185312,,Data center,,,,,,,1.704604,103.412434,osm_dc
+185313,,Data center,,,,,,,1.702992,103.4103,osm_dc
+185314,,Data center,,,,,,,1.701918,103.408993,osm_dc
+185315,,Data center,,,,,,,1.698816,103.410693,osm_dc
+185316,,Data center,,,,,,,1.694238,103.420834,osm_dc
+185376,"Google Data Center, Elmina Business Park",Data center,,,,,,,3.223075,101.520293,"osm_dc, wikidata_dc"
+185579,,Data center,,,,,,,3.060153,101.672312,osm_dc
+180385,Vantage Data Centres Malaysia,Data center,,,,,,,2.904997,101.650871,osm_dc
+178872,Basis Bay,Data center,,,,,,,2.905637,101.651392,osm_dc
+180408,Equinix Data Center - Kuala Lumpur,Data center,,,,,,Equinix,2.904138,101.650903,osm_dc
+186065,Pi DC Datacenter,Data center,,,,,,,2.908027,101.64619,osm_dc
+177428,Bridge Data Centre - KUL20,Data center,,,,,,,2.913721,101.649762,osm_dc
+186431,YTL Johor,Data center,113.0,MW IT load (data center),,,,,1.450533,103.879968,epoch_dc
+232155,Batang Ai floating solar farm,Solar PV,50.0,"MW, basis not stated",operating,2024.0,Trina Solar Co Ltd; Sarawak Energy Bhd,,1.2134,111.6726,gem_gspt
+232160,Danau Tok Uban (Cypark) solar farm,Solar PV,30.0,MWac,operating,2022.0,Kelantan Utilities Mubaarakan Holdings SDN BHD (KUM); Cypark Resources Bhd,,6.1646,102.2829,gem_gspt
+232161,Danau Tok Uban floating solar farm,Solar PV,60.0,MWac,operating,2025.0,Cypark Resources Bhd; Cove Suria SDN BHD (CSSB),,5.9389,102.1303,gem_gspt
+232166,Kenyir solar farm,Solar PV,30.0,MWdc,operating,2020.0,Kenyir [51%]; Gunkul Engineering Public Co Ltd [49%],,4.8108,103.0252,gem_gspt
+232170,Kuala Langat (Advancecon) solar farm,Solar PV,26.0,MWac,operating,2024.0,Advancecon Solar Sdn Bhd [100%],,3.084,101.7442,gem_gspt
+232173,Lahad Datu solar project,Solar PV,2.9,MWac,operating,2024.0,,,4.775,117.934,gem_gspt
+232175,Manjung solar farm,Solar PV,25.0,MWac,operating,2023.0,Suriamas Energy (Maritime) Sdn Bhd [100%],,4.1691,100.6284,gem_gspt
+232176,Marang LSS3 Cypark solar farm,Solar PV,100.0,MWac,operating,2022.0,Cypark Resources Bhd [100%],,5.0263,103.2157,gem_gspt
+232180,Nextenaga solar farm,Solar PV,30.0,MWac,operating,2023.0,Nexuscorpgroup Sdn Bhd [100%],,3.3471,101.4208,gem_gspt
+232181,Pahang solar project II,Solar PV,4.6,MWac,operating,2024.0,,,2.5759,103.5196,gem_gspt
+232182,Pekan (Hanwha Energy) solar farm,Solar PV,155.0,"MW, basis not stated",operating,2022.0,Hanwha Energy Corp [100%],Tenaga Nasional,3.5429,103.3984,gem_gspt
+232183,Pekan (ReNIKOLA) solar farm,Solar PV,45.0,MWdc,operating,2021.0,reNIKOLA Sdn Bhd [100%],reNIKOLA,3.5429,103.3984,gem_gspt
+232184,Perak solar project VI,Solar PV,2.6,MWac,operating,2024.0,,,3.8553,100.8355,gem_gspt
+232189,Serendah solar farm,Solar PV,20.0,"MW, basis not stated",operating,2024.0,unknown [49%]; TC Sunergy Sdn Bhd [51%],,3.3468,101.5573,gem_gspt
+232190,Shah Alam solar project III,Solar PV,1.2,MWac,operating,2018.0,,,3.0191,101.5458,gem_gspt
+232191,Sik solar farm,Solar PV,30.0,MWac,operating,2020.0,Cypark Resources Bhd [100%],,5.888,100.722,gem_gspt
+232197,TNB Bukit Selambau Dua (TBSS2) solar farm,Solar PV,75.0,MWdc,operating,2023.0,,TNB Bukit Selambau Solar Dua Sdn Bhd (TBSS2),5.6695,100.6257,gem_gspt
+268070,Bakun hydroelectric plant,Hydro,2400.0,"MW, basis not stated",operating,2011.0,Sarawak Energy Bhd [100%],Sarawak Energy,2.7634,114.0551,gem_hydro
+268071,Baleh hydroelectric plant,Hydro,1285.0,"MW, basis not stated",construction,2030.0,Sarawak Energy Bhd [100%],Sarawak Energy Berhad (SEB) Power,1.8058,113.7724,gem_hydro
+268074,Chenderoh hydroelectric plant,Hydro,41.0,"MW, basis not stated",operating,1930.0,Tenaga Nasional Bhd [100%],TNB Power Generation Sdn Bhd (Genco),4.9611,100.9785,gem_hydro
+268077,Murum hydroelectric plant,Hydro,944.0,"MW, basis not stated",operating,2013.0,Sarawak Energy Bhd [100%],,2.6493,114.3675,gem_hydro
+268078,Nenggiri hydroelectric plant,Hydro,300.0,"MW, basis not stated",construction,2027.0,TNB Power Generation Sdn Bhd [100%],TNBPG Hydro Nenggiri SDN BHD (THNSB),4.1501,101.934,gem_hydro
+268080,Sultan Idris II Woh hydroelectric plant,Hydro,150.0,"MW, basis not stated",operating,1965.0,Tenaga Nasional Bhd [100%],,4.2375,101.3264,gem_hydro
+268081,Sultan Idris Woh hydroelectric plant,Hydro,150.0,"MW, basis not stated",operating,1967.0,Tenaga Nasional Bhd [100%],,4.231,101.3229,gem_hydro
+268083,Sultan Yussuf Jor hydroelectric plant,Hydro,100.0,"MW, basis not stated",operating,1963.0,Tenaga Nasional Bhd [100%],,4.3736,101.3364,gem_hydro
+268087,Ulu Jelai hydroelectric plant,Hydro,372.0,"MW, basis not stated",operating,2016.0,Tenaga Nasional Bhd [100%],TNB Power Generation,4.4351,101.5438,gem_hydro
+270597,Agni Power power station,"Other (biomass, waste, geothermal, ...)",13.0,"MW, basis not stated",operating,,,,3.0628879,101.5217388,gem_bioenergy
+270816,Bandar Baru power station,"Other (biomass, waste, geothermal, ...)",13.0,"MW, basis not stated",operating,,,,2.8212583,102.3509963,gem_bioenergy
+270854,Bell ECO power station,"Other (biomass, waste, geothermal, ...)",11.0,"MW, basis not stated",operating,,Bell Eco Power Sdn Bhd [100%],,1.8573706,102.9668711,gem_bioenergy
+270957,Bumbiopower (Pantai Remis) power station,"Other (biomass, waste, geothermal, ...)",11.5,"MW, basis not stated",operating,,,,3.3883464,114.6047468,gem_bioenergy
+271218,DFB power station,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",operating,,,,3.8311222,102.0432377,gem_bioenergy
+271355,FNI Biofiel Sdn Bhd power station,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",operating,,,,3.5057188,114.8791123,gem_bioenergy
+271370,FTJ power station,"Other (biomass, waste, geothermal, ...)",12.5,"MW, basis not stated",operating,,FTJ Bio Power Sdn Bhd [100%],,3.8182616,102.5035549,gem_bioenergy
+271645,Gula Padang Terap power station,"Other (biomass, waste, geothermal, ...)",10.3,"MW, basis not stated",operating,,,,6.3229677,100.6707166,gem_bioenergy
+272116,IOI power station,"Other (biomass, waste, geothermal, ...)",15.0,"MW, basis not stated",operating,,,,5.7962463,118.0294559,gem_bioenergy
+272173,Jengka power station,"Other (biomass, waste, geothermal, ...)",12.5,"MW, basis not stated",operating,,FGV Palm Industries Sdn Bhd [60%]; Tenaga Nasional Bhd [40%],,3.8182022,102.5035646,gem_bioenergy
+272175,Jeram WtE power station,"Other (biomass, waste, geothermal, ...)",25.0,"MW, basis not stated",operating,2026.0,Worldwide Holdings Bhd [100%],,3.1913943,101.3688704,gem_bioenergy
+272455,Kunak power station,"Other (biomass, waste, geothermal, ...)",14.0,"MW, basis not stated",operating,,TSH Bio-Energy Sdn Bhd [100%],,4.4676588,118.1849153,gem_bioenergy
+272465,Ladang Tanah Merah (Cypark) power station,"Other (biomass, waste, geothermal, ...)",19.7,"MW, basis not stated",operating,2022.0,Cypark Resources Bhd [100%],,2.6627946,101.8228889,gem_bioenergy
+272474,Lahad Datu Mill power station,"Other (biomass, waste, geothermal, ...)",7.5,"MW, basis not stated",operating,2004.0,FGV Palm Industries Sdn Bhd [100%],,5.0263521,118.3415344,gem_bioenergy
+272591,Maju Intan power station,"Other (biomass, waste, geothermal, ...)",12.5,"MW, basis not stated",operating,,Etagreen Management Sdn Bhd [100%],,3.9684505,101.033702,gem_bioenergy
+272592,Majunaka Eco Energy power station,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",operating,,Majunaka Eco Energy Sdn Bhd [100%],,6.1392042,100.653606,gem_bioenergy
+273069,Sandakan 2 power station,"Other (biomass, waste, geothermal, ...)",13.4,"MW, basis not stated",operating,2009.0,,,5.6092887,118.0579905,gem_bioenergy
+273070,Sandakan 4 power station,"Other (biomass, waste, geothermal, ...)",15.0,"MW, basis not stated",operating,,,,5.6174889,118.0154185,gem_bioenergy
+273071,Sandakan Kina Steam Plant,"Other (biomass, waste, geothermal, ...)",11.4,"MW, basis not stated",operating,,,,5.8766699,118.0072316,gem_bioenergy
+273158,Seguntor power station,"Other (biomass, waste, geothermal, ...)",13.5,"MW, basis not stated",operating,,,,5.8635083,117.9867945,gem_bioenergy
+273375,Sibu Subur power station,"Other (biomass, waste, geothermal, ...)",12.0,"MW, basis not stated",operating,,Subur Tiasa Holdings Bhd [100%],,2.2390354,111.8647208,gem_bioenergy
+273549,Tawau power station,"Other (biomass, waste, geothermal, ...)",12.0,"MW, basis not stated",operating,2005.0,TSH Resources Bhd [100%],,4.2509271,117.9340668,gem_bioenergy
+273557,Teluk Intan powe station,"Other (biomass, waste, geothermal, ...)",12.5,"MW, basis not stated",operating,2014.0,,Etagreen Management,4.2465481,101.3031725,gem_bioenergy
+273725,VibroPower Green Energy power station,"Other (biomass, waste, geothermal, ...)",12.5,"MW, basis not stated",operating,,VibroPower Green Energy Sdn Bhd [100%],,3.0444609,101.5316235,gem_bioenergy
+276043,Balingian New power station,Coal,600.0,"MW, basis not stated",operating,2019.0,Sarawak Energy Bhd [100%],,2.740897,112.47292,gem_coal
+276045,Jimah power station,Coal,1400.0,"MW, basis not stated",operating,2009.0,Jimah Energy Ventures Sdn Bhd [100%],,2.5925458,101.7245047,gem_coal
+278773,Alor Gajah (Melaka) power station,Gas,2242.2,"MW, basis not stated",operating,2021.0,Edra Energy Sdn Bhd [100%],,2.382211,102.211561,gem_gogpt
+278775,Eastern Steel Kemaman plant power station,Gas,155.0,"MW, basis not stated",operating,,Eastern Steel Sdn Bhd [100%],,4.285062,103.432551,gem_gogpt
+278776,Kibing Solar Sabah power station,Gas,64.0,"MW, basis not stated",operating,2023.0,SBH Kibing Solar New Materials M Sdn Bhd [100%],,6.10049,116.18193,gem_gogpt
+278777,Kimanis SPR power station,Gas,100.0,"MW, basis not stated",operating,2014.0,SPR Energy Sdn Bhd [100%],,5.657655,115.909262,gem_gogpt
+278778,Kimanis power station,Gas,285.0,"MW, basis not stated",operating,2014.0,Kimanis Power Sdn Bhd [100%],,5.6483,115.8897,gem_gogpt
+278780,Kulim power station,Gas,310.0,"MW, basis not stated",operating,1996.0,N.U.R. Power Sdn Bhd [100%],,5.4312,100.6005,gem_gogpt
+278781,Labuan power station,Gas,120.4,"MW, basis not stated",construction,2028.0,Rancha Power Sdn Bhd [100%],Rancha Power,5.31645,115.22129,gem_gogpt
+278784,Melaka Refinery power station,Gas,150.0,"MW, basis not stated",operating,2008.0,Petroliam Nasional Bhd [100%],,2.2704,102.1306,gem_gogpt
+278785,Miri combined cycle power station,Gas,500.0,"MW, basis not stated",construction,2027.0,PETROS Power Sdn Bhd [100%],,3.605331,113.74337,gem_gogpt
+278789,Palua Indah power station,Gas,1200.0,"MW, basis not stated",operating,2025.0,Worldwide Holdings Bhd [75%]; Korea Electric Power Corp [25%],,2.940219,101.262108,gem_gogpt
+278790,Pasir Gudang SIPP power station,Gas,1440.0,"MW, basis not stated",operating,2021.0,Southern Power Generation Sdn Bhd [100%],,1.447111,103.883145,gem_gogpt
+278791,Patau-Patau power station,Gas,112.0,"MW, basis not stated",operating,1992.0,Sabah Electricity Sdn Bhd [100%],,5.31694,115.142799,gem_gogpt
+278792,Pengerang Co-generation plant,Gas,1900.0,"MW, basis not stated",operating,2017.0,Pengerang Power Sdn Bhd [100%],,1.376965,104.174396,gem_gogpt
+278794,Powertek power station,Gas,440.0,"MW, basis not stated",operating,1995.0,Powertek Bhd [100%],,2.345587,102.050544,gem_gogpt
+278799,Samalaju Combined Cycle power plant,Gas,1000.0,"MW, basis not stated",construction,,State of Sarawak [100%],,3.53764,113.31502,gem_gogpt
+278801,Sultan Aziz power station,Gas,564.0,"MW, basis not stated",operating,1985.0,Malakoff Corporation Bhd [40%]; Tenaga Nasional Bhd [60%],,3.117221,101.320369,gem_gogpt
+278802,Tanjung Kidurong power station,Gas,1159.0,"MW, basis not stated",operating,2010.0,Sarawak Energy Bhd [100%],,3.2899,113.0942,gem_gogpt
+278803,Telok Gong 2 power station,Gas,720.0,"MW, basis not stated",operating,2002.0,Panglima Power Sdn Bhd [100%],,2.346181,102.050754,gem_gogpt

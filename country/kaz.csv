@@ -1,0 +1,114 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11885,Burnoye solar farm,Solar PV,100.0,MWdc,operating,2015.0,Samruk Kazyna - United Green Energy LLP,,42.714279,70.821661,"gem_gspt, gppd, osm"
+11886,Gulshat solar farm,Solar PV,40.0,MWac,operating,2018.0,Risen Energy Co Ltd [100%],,46.6701,74.3351,"gem_gspt, gppd"
+11887,Saran solar farm,Solar PV,100.0,MWdc,operating,2018.0,Solarnet Investment GmbH [100%],Goldbeck Solar,49.809312,72.871948,"gem_gspt, gppd, osm"
+11889,Zhangiz-Tobe solar farm,Solar PV,30.0,MWdc,operating,2019.0,Universal Energy Co Ltd [100%],,49.225585,81.187849,"gem_gspt, gppd, osm"
+95496,Zadarya solar project,Solar PV,14.0,MWac,operating,2019.0,,,42.407472,68.759927,"gem_gspt, osm"
+95501,Shymkent Ordabasy District solar project,Solar PV,2.9,MWac,operating,2017.0,,,42.398541,69.357381,"gem_gspt, osm"
+95512,Aisha Kunshuak solar farm,Solar PV,70.0,"MW, basis not stated",operating,2022.0,AEC ASA,,42.868151,71.097843,"gem_gspt, osm"
+95821,Nomad solar farm,Solar PV,28.0,MWdc,operating,2019.0,Total Eren SA [100%],,45.097278,64.691011,"gem_gspt, osm"
+95826,Shoktas solar farm,Solar PV,50.0,MWdc,operating,2021.0,Hevel Group [100%],,43.440373,68.527792,"gem_gspt, osm"
+95827,Kentau (Hevel) solar farm,Solar PV,35.0,MWdc,operating,2021.0,Hevel Group [100%],,43.47211,68.528093,"gem_gspt, osm"
+95828,Chulakkurgan solar farm,Solar PV,50.0,MWdc,operating,2020.0,Risen Energy Co Ltd [100%],,43.748014,69.234048,"gem_gspt, osm"
+95829,Shu Solar Plant,Solar PV,100.0,"MW, basis not stated",,,,,43.589022,73.705709,osm
+95831,Akadyr solar farm,Solar PV,76.0,MWdc,operating,2019.0,Goldbeck Solar [100%],Goldbeck Solar,48.287071,72.909238,"gem_gspt, osm"
+95834,Kaskelen solar farm,Solar PV,50.0,MWdc,operating,2020.0,Universal Energy Co Ltd [100%],,43.620481,76.972141,"gem_gspt, osm"
+95835,Nurgisa solar farm,Solar PV,100.0,MWdc,operating,2019.0,Universal Energy Co Ltd [100%],,43.967744,77.114134,"gem_gspt, osm"
+95838,Гүлшат күн электр станциясы,Solar PV,40.0,"MW, basis not stated",,2019.0,,,46.637738,74.323205,osm
+95839,Balkhash Solar PV Park,Solar PV,100.0,"MW, basis not stated",,,,,46.940689,75.004963,osm
+95840,Nura solar farm,Solar PV,100.0,MWdc,operating,2020.0,Hevel Group [100%],,50.793839,71.452912,"gem_gspt, osm"
+139944,Aksu power station,Coal,2210.0,"MW, basis not stated",operating,1968.0,Eurasian Energy Corporation JSC [100%],,52.120048,76.875002,"gem_coal, gppd"
+139946,Almaty-2 power station,Coal,510.0,"MW, basis not stated",operating,1980.0,Almaty Power Plants JSC [100%],,43.29292,76.798519,"gem_coal, gppd"
+139947,Almaty-3 power station,Coal,173.0,"MW, basis not stated",operating,1962.0,Almaty Power Plants JSC [100%],,43.42417,77.00667,"gem_coal, gppd"
+139948,Astana-2 power station,Coal,600.0,"MW, basis not stated",operating,1979.0,Astana-Energy JSC [100%],,51.188293,71.510303,"gem_coal, gppd"
+139949,Atyrau CHP power station,Gas,350.0,"MW, basis not stated",operating,1969.0,Atyrau Thermal Power Plant JSC [100%],,47.081773,51.942246,"gem_gogpt, gppd"
+139950,Ekibastuz-1 power station,Coal,4040.0,"MW, basis not stated",operating,1980.0,Ekibastuz GRES-1 LLP [100%],,51.886137,75.376928,"gem_coal, gppd"
+139951,Ekibastuz-2 power station,Coal,1000.0,"MW, basis not stated",operating,1990.0,Ekibastuz GRES-2 JSC [100%],,52.023972,75.47625,"gem_coal, gppd"
+139952,Bukhtarma hydroelectric plant,Hydro,675.0,"MW, basis not stated",operating,1968.0,Samruk-Energo JSC [100%],Bukhtarma Hydroelectric Plant,49.6608,83.3481,"gem_hydro, gppd"
+139953,Kapshagay hydroelectric plant,Hydro,364.0,"MW, basis not stated",operating,1970.0,Samruk-Energo JSC [100%],JSC Almaty Electric Stations,43.9222,77.0978,"gem_hydro, gppd"
+139956,Karaganda-2 power station,Coal,435.0,"MW, basis not stated",operating,1973.0,Qarmet JSC [100%],,50.04667,73.053235,"gem_coal, gppd"
+139957,Karaganda-3 power station,Coal,670.0,"MW, basis not stated",operating,1977.0,Karaganda Energy Center LLP [100%],,49.916732,73.237172,"gem_coal, gppd"
+139958,Kazakhmys Balkhash power station,Coal,120.0,"MW, basis not stated",operating,1953.0,Kazakhmys Energy LLP [100%],,46.828965,74.949256,"gem_coal, gppd"
+139959,Kumkol,Gas,100.0,"MW, basis not stated",,2004.0,PetroKazakhstan,,46.4259,68.7007,gppd
+139961,OJSC Zhambyl GRES,Coal,1230.0,"MW, basis not stated",,,JSC Samruk Energy,,42.9,71.3667,gppd
+139963,Pavlodar-2 power station,Coal,60.0,"MW, basis not stated",operating,1963.0,Pavlodarenergo JSC [100%],,52.322482,76.966342,"gem_coal, gppd"
+139964,Pavlodar-3 power station,Coal,565.0,"MW, basis not stated",operating,1975.0,Pavlodarenergo JSC [100%],,52.366612,76.934487,"gem_coal, gppd"
+139965,Petropavlovsk-2 power station,Coal,541.0,"MW, basis not stated",operating,1962.0,Sevkazenergo JSC [100%],,54.897942,69.187372,"gem_coal, gppd"
+139966,Ridder power station,Coal,30.0,"MW, basis not stated",operating,1958.0,Ridder TETS JSC [100%],,50.354659,83.488417,"gem_coal, gppd"
+139967,Shulbi hydroelectric plant,Hydro,702.0,"MW, basis not stated",operating,1987.0,Samruk-Energo JSC [100%],AES Shulbinsk Hydroelectric Plant,50.3989,81.0675,"gem_hydro, gppd"
+139968,Sogrinsk power station,Coal,50.0,"MW, basis not stated",operating,2012.0,Sogrinskaya TETS LLP [100%],,50.029566,82.769842,"gem_coal, gppd"
+139969,Oskemen hydroelectric plant,Hydro,331.0,"MW, basis not stated",operating,1952.0,Samruk-Energo JSC [100%],AES Oslemen Hydroelectric Plant,49.9006,82.7181,"gem_hydro, gppd"
+139970,Ust-Kamenogorsk power station,Coal,308.0,"MW, basis not stated",operating,1966.0,Ust-Kamenogorsk TETS LLP [100%],,49.982959,82.614333,"gem_coal, gppd"
+139971,Zhezkazgan power station,Coal,252.0,"MW, basis not stated",operating,1959.0,Kazakhmys Energy LLP [100%],,47.786036,67.744086,"gem_coal, gppd"
+181486,Data Center Uralsk,Data center,,,,,,,51.283834,51.47622,osm_dc
+181760,Freedom Data Centers,Data center,,,,,,,47.115225,51.981773,osm_dc
+185163,,Data center,,,,,,,51.619027,75.465091,osm_dc
+185360,Atyrau Data Center,Data center,,,,,,,47.115045,51.981889,osm_dc
+185814,Транстелеком,Data center,,,,,,,49.821357,73.156038,osm_dc
+185817,QazCloud,Data center,,,,,,,50.999745,71.37786,osm_dc
+232037,Baikonur solar farm,Solar PV,50.0,MWac,operating,2019.0,Samruk Kazyna - United Green Energy LLP [100%],,45.6322,63.3209,gem_gspt
+232038,Balkhash solar farm,Solar PV,50.0,MWac,operating,2022.0,Kaz Green Energy [100%],,46.801,74.9417,gem_gspt
+232042,Jambyl solar farm,Solar PV,20.0,"MW, basis not stated",operating,2024.0,Hevel Kazakshtan LLP [100%],,44.1577,71.6302,gem_gspt
+232049,Otrar (Eni) solar farm,Solar PV,50.0,MWac,operating,2023.0,Arm Wind LLP [100%],,42.7811,68.3671,gem_gspt
+232051,Saryagash solar farm,Solar PV,20.0,MWdc,operating,2019.0,EcoProTech-Astana LLP [100%],,41.748,69.0348,gem_gspt
+232054,Shymkent solar farm,Solar PV,20.0,"MW, basis not stated",operating,2021.0,Hevel Group [100%],,42.3065,69.3554,gem_gspt
+232055,Suzak solar farm,Solar PV,63.0,MWdc,operating,2020.0,Risen Energy Co Ltd [100%],,45.1678,67.4951,gem_gspt
+232057,Zhanaozen solar farm,Solar PV,50.0,"MW, basis not stated",operating,2025.0,Eni SpA; National Company KazMunayGas JSC,,43.367,52.8962,gem_gspt
+259955,Abay wind farm,Wind,150.0,"MW, basis not stated",operating,2022.0,Universal Energy Co Ltd [100%],Eneverse Kunkuat,46.9522,79.6754,gem_wind
+259956,Arkalyk (Aqmola) wind farm,Wind,17.0,"MW, basis not stated",operating,2023.0,Arkalyk Wind Power Plant LLP [100%],,50.3262,66.8606,gem_wind
+259957,Arkalyk (Kostanay) wind farm,Wind,48.0,"MW, basis not stated",operating,2023.0,Kazwind Energy [100%],,50.3237,66.8648,gem_wind
+259958,Astana EXPO-2017 wind farm,Wind,100.0,"MW, basis not stated",operating,2019.0,TsATEK Green Energy [100%],,51.2601,71.8622,gem_wind
+259959,Badamsha wind farm,Wind,96.0,"MW, basis not stated",operating,2020.0,Arm Wind LLP [100%],,50.4884,58.256,gem_wind
+259960,Borey wind farm,Wind,100.0,"MW, basis not stated",operating,2022.0,China Power International Ltd [100%],Borey Energo,51.2904,72.0723,gem_wind
+259961,Dzhungarskiye Vorota wind farm,Wind,50.0,"MW, basis not stated",operating,2023.0,EcoWatt AKA LLP [100%],,46.1436,80.455,gem_wind
+259962,Energo Trust wind farm,Wind,50.0,"MW, basis not stated",operating,2023.0,Energo Trust LLP [100%],,51.2904,72.0723,gem_wind
+259963,Ereymentau (First Wind Power Plant) wind farm,Wind,45.0,"MW, basis not stated",operating,2015.0,Samruk-Energo JSC [100%],First Wind Power Station,51.596,73.0824,gem_wind
+259964,Fort Shevchenko (KT Rare-Metal Unexstroy) wind farm,Wind,43.0,"MW, basis not stated",operating,2019.0,UNEXSTROY Co; KT Rare-Metal Company LLP,,44.4578,50.3159,gem_wind
+259965,Golden Energy wind farm,Wind,30.0,"MW, basis not stated",operating,2020.0,Golden Energy Corp [100%],,51.5542,72.954,gem_wind
+259966,Jasil Jel Energy wind farm,Wind,15.0,"MW, basis not stated",operating,2024.0,Jasil Jel Energy LLP [100%],,51.2904,72.0723,gem_wind
+259967,Khromtau wind farm,Wind,155.0,"MW, basis not stated",operating,2025.0,Eurasian Resources Group SARL [100%],,50.307,58.4266,gem_wind
+259968,Korday (Vetro Invest) wind farm,Wind,30.7,"MW, basis not stated",operating,2015.0,Vetro Invest LLP [100%],,43.2534,74.9329,gem_wind
+259969,Korday (Vista International) wind farm,Wind,21.0,"MW, basis not stated",operating,2015.0,Vista International LLC [100%],,43.3346,74.966,gem_wind
+259970,Manash wind farm,Wind,52.0,"MW, basis not stated",operating,2020.0,VetroEnergoTechnologii LLP [100%],,47.3699,50.5119,gem_wind
+259971,Sarkylmas Kuat wind farm,Wind,50.0,"MW, basis not stated",operating,2025.0,Sarkylmas Kuat LLP [100%],,43.4479,52.1786,gem_wind
+259972,Shelek (Energia Semirechya) wind farm,Wind,60.0,"MW, basis not stated",operating,2022.0,Hydrochina Corp [50%]; Powerchina Resources Ltd [10%]; PowerChina Chengdu Engineering Corp Ltd [15%]; Samruk-Energo JSC [25%],Energia Semirechya,43.7117,78.744,gem_wind
+259973,Shokpar wind farm,Wind,100.0,"MW, basis not stated",operating,2023.0,Visor International DMCC [37%]; China Power International Holding LTD (CPIH) [63%],Shokpar Wind Power Station,45.0983,70.4992,gem_wind
+259974,Sofievskaya wind farm,Wind,39.0,"MW, basis not stated",operating,2023.0,Sofievskaya wind farm LLP [100%],,51.2904,72.0723,gem_wind
+259975,Vostok Veter wind farm,Wind,10.0,"MW, basis not stated",operating,2023.0,Vostok Veter LLP [100%],,51.5892,73.142,gem_wind
+259976,Ybyray wind farm,Wind,50.0,"MW, basis not stated",operating,2022.0,Universal Energy Co Ltd [100%],,53.2855,63.853,gem_wind
+259977,Yelikti wind farm,Wind,18.2,"MW, basis not stated",operating,2023.0,Etalon Power LLP [100%],,53.2433,69.1187,gem_wind
+259978,Zhanaozen wind farm,Wind,77.0,"MW, basis not stated",construction,2026.0,Eni SpA; National Company KazMunayGas JSC,,43.4166,52.7568,gem_wind
+259979,Zhanatas wind farm,Wind,100.0,"MW, basis not stated",operating,2021.0,Visor; State Power Investment Group Co Ltd,,43.5062,69.6403,gem_wind
+267974,Moynak hydroelectric plant,Hydro,300.0,"MW, basis not stated",operating,2011.0,Samruk-Energo JSC [100%],Moynak HPP,43.1022,78.7801,gem_hydro
+267976,Shardara hydroelectric plant,Hydro,126.0,"MW, basis not stated",operating,1967.0,Samruk-Energo JSC [100%],Shardara Hydroelectric Plant,41.2489,67.9667,gem_hydro
+276021,Karaganda Steel Works power station,Coal,185.0,"MW, basis not stated",operating,1960.0,Qarmet JSC [100%],,50.048073,73.022351,gem_coal
+276022,Karaganda-1 power station,Coal,84.0,"MW, basis not stated",operating,1942.0,Bassel Group LLS LLP [100%],,50.089267,72.918005,gem_coal
+276026,Pavlodar-1 power station,Coal,350.0,"MW, basis not stated",operating,1964.0,Aluminium of Kazakhstan JSC [100%],,52.249928,77.059423,gem_coal
+276031,Rudny power station,Coal,205.0,"MW, basis not stated",operating,1961.0,Sokolovsko-Sarbai Mining and Processing Production JSC [100%],,52.989616,63.129804,gem_coal
+276033,Stepnogorsk power station,Coal,130.0,"MW, basis not stated",operating,1966.0,Stepnogorskya TETS LLP [100%],,52.483962,72.03196,gem_coal
+276034,Topar power station,Coal,773.0,"MW, basis not stated",operating,1964.0,Topar GRES-2 LLP [100%],,49.51333,72.79861,gem_coal
+278691,Aktobe CHP power station,Gas,57.0,"MW, basis not stated",operating,2023.0,Aktobe TPP JSC [100%],,50.336398,57.140192,gem_gogpt
+278692,Aktobe Ferroalloy Plant power station,"Other (biomass, waste, geothermal, ...)",80.0,"MW, basis not stated",construction,2026.0,TNK Kazchrome JSC [100%],TNK Kazchrome,50.337841,57.134456,gem_gogpt
+278693,Akturbo power station,Gas,135.0,"MW, basis not stated",operating,1996.0,TNK Kazchrome JSC [100%],,50.336352,57.139243,gem_gogpt
+278694,Almaty-1 power station,Gas,120.0,"MW, basis not stated",operating,2017.0,Almaty Power Plants JSC [100%],,43.281259,76.930565,gem_gogpt
+278695,Almaty-2 power station,Gas,558.0,"MW, basis not stated",construction,2026.0,Almaty Power Plants JSC [100%],,43.29292,76.798519,gem_gogpt
+278696,Almaty-3 power station,Gas,540.0,"MW, basis not stated",construction,2026.0,Almaty Power Plants JSC [100%],,43.42417,77.00667,gem_gogpt
+278697,Altaaqa Global Aktobe power station,Gas,82.8,"MW, basis not stated",operating,2022.0,,,48.684705,57.620311,gem_gogpt
+278699,Eni hybrid power station,Gas,120.0,"MW, basis not stated",construction,2026.0,National Company KazMunayGas JSC [50%]; Eni SpA [50%],,43.356306,52.85355,gem_gogpt
+278700,GTPP-500 Uralsk power station,Gas,100.0,"MW, basis not stated",operating,2016.0,Batys Power LLP [100%],,51.266769,51.100892,gem_gogpt
+278701,Jiangbuer power station,Gas,50.0,"MW, basis not stated",construction,2028.0,GES MYRZATAI LLP [100%],,42.833566,71.209224,gem_gogpt
+278702,Karabatan power station,Gas,310.0,"MW, basis not stated",operating,2019.0,Karabatan Utility Solutions LLP [100%],,47.34422,52.277177,gem_gogpt
+278703,Karaganda Steel Works power station,Gas,185.0,"MW, basis not stated",construction,,Qarmet JSC [100%],,50.048073,73.022351,gem_gogpt
+278704,Karaganda-2 power station,Gas,435.0,"MW, basis not stated",construction,,Qarmet JSC [100%],,50.04667,73.053235,gem_gogpt
+278705,Kashagan power station,Gas,238.0,"MW, basis not stated",operating,2007.0,North Caspian Operating Company NV [100%],,46.205393,51.693335,gem_gogpt
+278706,Kyzylorda CHP power station,Gas,240.0,"MW, basis not stated",operating,2026.0,Aksa Energy Qyzylorda LLP [100%],,44.865748,65.45722,gem_gogpt
+278707,MAEK 2 power station,Gas,460.0,"MW, basis not stated",operating,1970.0,MAEK LLP [100%],,43.606344,51.281217,gem_gogpt
+278708,MAEK 3 power station,Gas,625.0,"MW, basis not stated",operating,1983.0,MAEK LLP [100%],,43.597002,51.289326,gem_gogpt
+278709,Shymkent CHP-3 power station,Gas,160.0,"MW, basis not stated",operating,1980.0,3-Energoortalyk JSC [100%],,42.27335,69.693644,gem_gogpt
+278710,Tengizchevroil 3 power station,Gas,242.0,"MW, basis not stated",operating,2008.0,Tengizchevroil LLP [100%],,46.152062,53.410514,gem_gogpt
+278711,Tengizchevroil Future Growth Project power station,Gas,650.0,"MW, basis not stated",operating,2025.0,Tengizchevroil LLP [100%],Tengizchevroil,46.133878,53.374988,gem_gogpt
+278712,Turkistan power station,Gas,926.5,"MW, basis not stated",construction,2027.0,PGU Turkestan LLP [100%],,42.18287,69.882497,gem_gogpt
+278713,Zhambyl GRES power station,Gas,1230.0,"MW, basis not stated",operating,1967.0,Zhambyl State District Power Plant JSC [100%],,42.844943,71.477415,gem_gogpt
+278714,Zhanazhol 3 power station,Gas,160.0,"MW, basis not stated",operating,2016.0,CNPC-AktobeMunaiGaz JSC [100%],,48.386782,57.433541,gem_gogpt
+278715,Zhezkazgan power station,Gas,75.0,"MW, basis not stated",construction,2026.0,Kazakhmys Energy LLP [100%],,47.786036,67.744086,gem_gogpt
+281533,Altaaqa Global Makat power station,Gas,40.0,"MW, basis not stated",operating,2025.0,,,47.63666,53.299113,gem_gogpt

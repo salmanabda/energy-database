@@ -1,0 +1,19 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+22597,Cuamba Solar Power Plant,Solar PV,20.0,"MW, basis not stated",,,,,-14.799913,36.504454,osm
+22599,Mocuba solar farm,Solar PV,40.0,MWdc,operating,2019.0,Electricidade de Moçambique EP [25%]; Globeleq Africa Investments Ltd [75%],,-16.82381,37.039584,"gem_gspt, osm"
+22608,Balama,Solar PV,11.25,"MW, basis not stated",,2023.0,,,-13.29923,38.667397,osm
+22609,Metoro Substation solar farm,Solar PV,41.0,MWdc,operating,2022.0,Neoen SA; Electricidade de Moçambique EP,,-13.132551,39.88153,"gem_gspt, osm"
+140463,Cahora Bassa hydroelectric plant,Hydro,2075.0,"MW, basis not stated",operating,1974.0,Redes Energéticas Nacionais (REN) [7%]; Electricidade de Moçambique EP [92%],Hidroeléctrica de Cahora Bassa,-15.5859,32.7047,"gem_hydro, gppd"
+140464,Chicamba hydroelectric plant,Hydro,44.0,"MW, basis not stated",operating,1968.0,Electricidade de Moçambique EP,,-19.1567,33.1446,"gem_hydro, gppd"
+140465,Corumana,Hydro,166.0,"MW, basis not stated",,1988.0,,,-25.2185,32.1342,gppd
+181476,Teja Services,Data center,,,,,,,-25.975504,32.425535,osm_dc
+260113,Namaacha wind farm,Wind,120.0,"MW, basis not stated",construction,,EleQtra Ltd [100%],,-26.0736,32.1755,gem_wind
+268151,Mavuzi hydroelectric plant,Hydro,52.0,"MW, basis not stated",operating,1957.0,Electricidade de Moçambique EP,,-19.526,33.493,gem_hydro
+278942,Gigawatt Mozambique power station,Gas,117.0,"MW, basis not stated",operating,2015.0,Gigawatt Mozambique SA [100%],,-25.462061,32.003788,gem_gogpt
+278943,Gigawatt Park power station,Gas,119.6,"MW, basis not stated",operating,2015.0,Gigawatt Mozambique SA [100%],,-24.651334,32.135414,gem_gogpt
+278944,Karpowership (Mozambique) Mehmet Bey power station,Gas,125.0,"MW, basis not stated",operating,2018.0,Karpowership [100%],,-14.554565,40.666173,gem_gogpt
+278945,Maputo power station,Gas,121.0,"MW, basis not stated",operating,2018.0,Electricidade de Moçambique EP [100%],,-25.9393,32.530062,gem_gogpt
+278946,Mozambique LNG power station,Gas,324.0,"MW, basis not stated",construction,,Total E&P Mozambique Area 1 Ltda [100%],,-10.848144,40.50852,gem_gogpt
+278947,Nacala LNG power station,Gas,50.0,"MW, basis not stated",construction,2026.0,GL Africa Energy Ltd [100%],GL Africa Energy,-14.565274,40.68499,gem_gogpt
+278948,Ressano Garcia power plant,Gas,175.0,"MW, basis not stated",operating,2015.0,Electricidade de Moçambique EP [46%]; Azura Power Holdings Ltd [49%],,-25.462245,32.004496,gem_gogpt
+278949,Temane power station,Gas,450.0,"MW, basis not stated",construction,2027.0,Temane Energy Consortium [100%],Globeleq Africa Investments,-21.755184,35.062531,gem_gogpt

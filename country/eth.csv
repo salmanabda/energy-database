@@ -1,0 +1,29 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+24939,Bokolmayo/Boqolmayo,Solar PV,2.0,"MW, basis not stated",,,,,4.525583,41.541476,osm
+136075,Adama wind farm,Wind,204.0,"MW, basis not stated",operating,2012.0,Ethiopian Electric Power Corp [100%],Ethiopian Electric Power,8.5449,39.2301,"gem_wind, gppd"
+136077,Awash II hydroelectric plant,Hydro,64.0,"MW, basis not stated",operating,1966.0,Ethiopian Electric Power Corp,,8.3932,39.352,"gem_hydro, gppd"
+136078,Beles hydroelectric plant,Hydro,460.0,"MW, basis not stated",operating,2010.0,Ethiopian Electric Power Corp [100%],,11.8204,36.9204,"gem_hydro, gppd"
+136079,Fincha hydroelectric plant,Hydro,134.0,"MW, basis not stated",operating,1974.0,Ethiopian Electric Power Corp [100%],,9.558,37.3663,"gem_hydro, gppd"
+136080,Fincha Amerti Neshe hydroelectric plant,Hydro,97.0,"MW, basis not stated",operating,2011.0,Ethiopian Electric Power Corp [100%],,9.5607,37.3625,"gem_hydro, gppd"
+136081,Gilgel Gibe I hydroelectric plant,Hydro,184.0,"MW, basis not stated",operating,2004.0,Ethiopian Electric Power Corp [100%],,7.8376,37.326,"gem_hydro, gppd"
+136082,Gilgel Gibe II hydroelectric plant,Hydro,420.0,"MW, basis not stated",operating,2010.0,Ethiopian Electric Power Corp [100%],,7.7567,37.5626,"gem_hydro, gppd"
+136083,Gilgel Gibe III hydroelectric plant,Hydro,1870.0,"MW, basis not stated",operating,2015.0,Ethiopian Electric Power Corp [100%],,6.8482,37.3018,"gem_hydro, gppd"
+136084,Koka hydroelectric plant,Hydro,42.0,"MW, basis not stated",operating,1960.0,Ethiopian Electric Power Corp,,8.4684,39.1588,"gem_hydro, gppd"
+136085,Melka Wekana,Hydro,153.0,"MW, basis not stated",,1983.0,,,7.1761,39.4311,gppd
+136086,Tekeze I hydroelectric plant,Hydro,300.0,"MW, basis not stated",operating,2009.0,Ethiopian Electric Power Corp [100%],,13.3493,38.7406,"gem_hydro, gppd"
+136087,Tis Abay II hydroelectric plant,Hydro,73.0,"MW, basis not stated",operating,2001.0,Ethiopian Electric Power Corp,,11.4888,37.5999,"gem_hydro, gppd"
+185607,,Data center,,,,,,,10.329884,37.745471,osm_dc
+254997,Ashegoda wind farm,Wind,120.0,"MW, basis not stated",operating,2013.0,Ethiopian Electric Power Corp [100%],Ethiopian Electric Power,13.4255,39.5735,gem_wind
+254998,Assela wind farm,Wind,100.0,"MW, basis not stated",operating,2025.0,Ethiopian Electric Power Corp [100%],Siemens Gamesa Renewable Energy,8.1726,39.2017,gem_wind
+254999,Aysha wind farm,Wind,240.0,"MW, basis not stated",operating,2017.0,Ethiopian Electric Power Corp [100%],Ethiopian Electric Power,10.6971,42.5919,gem_wind
+266958,Genale Dawa III hydroelectric plant,Hydro,254.0,"MW, basis not stated",operating,2020.0,Ethiopian Electric Power Corp [100%],,5.5105,39.7182,gem_hydro
+266962,Grand Ethiopian Renaissance hydroelectric plant,Hydro,5150.0,"MW, basis not stated",operating,2025.0,Ethiopian Electric Power Corp [100%],,11.2165,35.0936,gem_hydro
+266964,Koysha hydroelectric plant,Hydro,2160.0,"MW, basis not stated",construction,,Ethiopian Electric Power Corp [100%],,6.5743,36.5489,gem_hydro
+266965,Melka Wakena hydroelectric plant,Hydro,153.0,"MW, basis not stated",operating,1988.0,Ethiopian Electric Power Corp [100%],,7.225,39.4618,gem_hydro
+270267,Aluto Langano geothermal power plant,"Other (biomass, waste, geothermal, ...)",70.0,"MW, basis not stated",construction,,Ethiopian Electric Power Corp [100%],Ethiopian Electric Power,7.7888,38.7952,gem_geothermal
+271345,Finchaa Sugar Factory power station,"Other (biomass, waste, geothermal, ...)",31.0,"MW, basis not stated",operating,,Government of Ethiopia [100%],,9.7947,37.4199,gem_bioenergy
+272813,Omo Kuraz 2 Sugar Factory power station,"Other (biomass, waste, geothermal, ...)",60.0,"MW, basis not stated",operating,2017.0,Ethiopian Sugar Industry Group [100%],,6.0871,35.9171,gem_bioenergy
+272814,Omo Kuraz 3 Sugar Factory power station,"Other (biomass, waste, geothermal, ...)",76.0,"MW, basis not stated",operating,2018.0,Ethiopian Sugar Industry Group [100%],,5.9683,36.0102,gem_bioenergy
+272991,Reppie Waste to Energy power station,"Other (biomass, waste, geothermal, ...)",25.0,"MW, basis not stated",operating,2018.0,Ethiopian Electric Power Corp [100%],,8.9762503,38.7099572,gem_bioenergy
+273534,Tana Beles Sugar Factory power station,"Other (biomass, waste, geothermal, ...)",45.0,"MW, basis not stated",operating,2021.0,,,11.5655,36.461,gem_bioenergy
+273781,Wonji Shoa Sugar Factory power station,"Other (biomass, waste, geothermal, ...)",31.0,"MW, basis not stated",operating,2013.0,Government of Ethiopia [100%],,8.377,39.3095,gem_bioenergy

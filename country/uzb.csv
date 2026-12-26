@@ -1,0 +1,69 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+17259,Sazag'on QES 100MW,Solar PV,100.0,"MW, basis not stated",,,,,39.546891,66.686992,"gppd, osm"
+90632,Sherobod QES 457 MW,Solar PV,457.0,"MW, basis not stated",,,,,37.523097,66.867138,osm
+90633,Nur-Bukhara solar farm,Solar PV,250.0,MWac,operating,2025.0,Abu Dhabi Future Energy Co [100%],,39.324028,64.080259,"gem_gspt, osm"
+90634,Buxoro QES 500MW,Solar PV,500.0,"MW, basis not stated",,,,,39.572713,64.859906,osm
+90635,Nishon 500 MWh Solar farm,Solar PV,500.0,"MW, basis not stated",,2024.0,,,38.378055,65.680098,osm
+90641,Tutly solar farm,Solar PV,100.0,MWac,operating,2022.0,Total Eren SA [100%],Tutly Solar,39.691839,65.520251,"gem_gspt, osm"
+90651,"""Chupanata"" solar power plant",Solar PV,30.0,"MW, basis not stated",,,,,39.679031,67.038349,osm
+90657,Nur Navoi solar farm,Solar PV,100.0,MWac,operating,2021.0,Masdar Clean Energy [100%],Masdar Clean Energy,40.111635,64.987482,"gem_gspt, osm"
+90659,Nawai Hybrid Solar Power Plant 300MW,Solar PV,300.0,"MW, basis not stated",,,,,40.065657,65.143475,osm
+95459,Jizzakh solar farm,Solar PV,220.0,MWac,operating,2025.0,Masdar Clean Energy [100%],,40.126674,67.525622,"gem_gspt, osm"
+95461,Bog'don QES 500 MW,Solar PV,500.0,"MW, basis not stated",,,,,40.322177,67.552989,osm
+95463,Bo'ka QES 260 MW,Solar PV,260.0,"MW, basis not stated",,,,,40.635228,69.121353,osm
+95487,Tashkent solar farm,Solar PV,200.0,"MW, basis not stated",operating,2026.0,ACWA Power Co [100%],,41.347084,69.49456,"gem_gspt, osm"
+95504,Pap solar power plant 500 MW,Solar PV,500.0,"MW, basis not stated",,,,,40.836288,70.735695,osm
+152153,Akkavak hydroelectric plant,Hydro,39.0,"MW, basis not stated",operating,1951.0,JSC Uzbekenergo,,41.4471,69.5578,"gem_hydro, gppd"
+152154,Angren power station,Coal,286.0,"MW, basis not stated",operating,1960.0,Angren TPP JSC [100%],,41.004897,70.122799,"gem_coal, gppd"
+152155,Charvak hydroelectric plant,Hydro,666.0,"MW, basis not stated",operating,1977.0,JSC Uzbekgidroenergo [100%],,41.627,69.969,"gem_hydro, gppd"
+152156,Farkhad hydroelectric plant,Hydro,127.0,"MW, basis not stated",operating,1948.0,JSC Uzbekgidroenergo [100%],,40.1935,69.3053,"gem_hydro, gppd"
+152157,Fergana,Oil,300.0,"MW, basis not stated",,1956.0,Uzbekenergo,,40.449,71.782,gppd
+152158,Gazalkent hydroelectric plant,Hydro,120.0,"MW, basis not stated",operating,1981.0,JSC Uzbekgidroenergo [100%],,41.5787,69.8015,"gem_hydro, gppd"
+152159,Khodzhikent hydroelectric plant,Hydro,165.0,"MW, basis not stated",operating,1976.0,JSC Uzbekgidroenergo [100%],,41.5996,69.8643,"gem_hydro, gppd"
+152160,Mubarek power station,Gas,60.0,"MW, basis not stated",operating,1985.0,Thermal Power Stations JSC [100%],,39.183979,65.287496,"gem_gogpt, gppd"
+152161,Navoi power station,Gas,2151.0,"MW, basis not stated",operating,2021.0,Navoi Thermal Power Plant JSC [100%],Mitsubishi Power,40.158459,65.311909,"gem_gogpt, gppd"
+152162,Novo-Angren power station,Coal,2100.0,"MW, basis not stated",operating,1985.0,Yangi Angren IES JSC [100%],,40.9233,69.8174,"gem_coal, gppd"
+152163,Sirdaryo power station,Gas,3200.0,"MW, basis not stated",operating,1972.0,Thermal Power Stations JSC [100%],,40.229622,69.099802,"gem_gogpt, gppd"
+152164,Takhiatash power station,Gas,980.0,"MW, basis not stated",operating,1987.0,Takhiatash Thermal Power Plant JSC [100%],,42.315236,59.554756,"gem_gogpt, gppd"
+152165,Talimarjan power station,Gas,2765.0,"MW, basis not stated",operating,2004.0,Talimarjan Power Plant 1 LLC [100%]; Thermal Power Stations JSC [20%]; Thermal Power Stations JSC [100%],Talimarjan Operations & Maintenance,38.481232,65.62977,"gem_gogpt, gppd"
+152166,Tashkent power station,Gas,1780.0,"MW, basis not stated",operating,1963.0,Tashkent Thermal Power Plant JSC [100%],,41.3796,69.370217,"gem_gogpt, gppd"
+152167,Tavak hydroelectric plant,Hydro,70.0,"MW, basis not stated",operating,1941.0,JSC Uzbekenergo,,41.5542,69.6811,"gem_hydro, gppd"
+172489,Sarimay solar farm,Solar PV,100.0,MWac,operating,2025.0,Voltalia SA [100%],,41.071425,61.988329,"gem_gspt, osm"
+181534,Digital Realty,Data center,,,,,,Digital Realty,40.179185,67.833691,osm_dc
+247981,Guzar solar farm,Solar PV,300.0,MWac,construction,2027.0,Abu Dhabi Future Energy Co [100%],,38.5639,65.5311,gem_gspt
+247987,Samarkand (Masdar) solar farm,Solar PV,220.0,"MW, basis not stated",operating,2024.0,Masdar Clean Energy [100%],,39.8607,66.4464,gem_gspt
+263903,Bash wind farm,Wind,500.0,"MW, basis not stated",operating,2024.0,ACWA Power Co [65%]; China Southern Power Grid International (HK) Co Ltd [35%],ACWA Power,40.6577,64.7129,gem_wind
+263904,Charvak wind farm,Wind,20.0,"MW, basis not stated",construction,2026.0,Uzbekhydroenergo JSC,,41.6865,70.1797,gem_wind
+263905,Dzhankeldy wind farm,Wind,500.0,"MW, basis not stated",operating,2024.0,ACWA Power Co [65%]; China Southern Power Grid International (HK) Co Ltd [35%],ACWA Power,40.8838,63.3801,gem_wind
+263906,Karatau wind farm,Wind,100.0,"MW, basis not stated",operating,2025.0,ACWA Power Co [100%],ACWA Power Wind Karatau,42.0991,60.5695,gem_wind
+263907,Zarafshan wind farm,Wind,500.0,"MW, basis not stated",operating,2025.0,Masdar Clean Energy [100%],Shamol Zarafshan,41.5969,64.3174,gem_wind
+269927,Andijan hydroelectric plant,Hydro,50.0,"MW, basis not stated",operating,2010.0,JSC Uzbekgidroenergo,,40.7688,73.0625,gem_hydro
+269928,Andijan-1 hydroelectric plant,Hydro,140.0,"MW, basis not stated",operating,1985.0,JSC Uzbekgidroenergo [100%],,40.7702,73.0626,gem_hydro
+269930,Chirchik hydroelectric plant,Hydro,80.0,"MW, basis not stated",operating,1940.0,JSC Uzbekenergo,,41.5039,69.6111,gem_hydro
+269933,Gissarak hydroelectric plant,Hydro,45.0,"MW, basis not stated",operating,2010.0,JSC Uzbekgidroenergo,,39.0095,66.4582,gem_hydro
+269935,Pskem hydroelectric plant,Hydro,400.0,"MW, basis not stated",construction,2026.0,JSC Uzbekgidroenergo [100%],,41.8246,70.2662,gem_hydro
+269937,Topalang hydroelectric plant,Hydro,175.0,"MW, basis not stated",operating,2023.0,JSC Uzbekgidroenergo [100%],,38.5786,67.8008,gem_hydro
+269938,Tuyamuyun hydroelectric plant,Hydro,150.0,"MW, basis not stated",operating,1986.0,JSC Uzbekgidroenergo [100%],,41.2132,61.4054,gem_hydro
+269939,Uzbekistan Lower Chatkal hydroelectric plant,Hydro,90.0,"MW, basis not stated",construction,,JSC Uzbekgidroenergo [100%],,41.5453,70.1318,gem_hydro
+269940,Zarchob I hydroelectric plant,Hydro,37.0,"MW, basis not stated",operating,2021.0,Uzbekhydroenergo JSC,,38.5578,67.8148,gem_hydro
+269941,Zarchob II hydroelectric plant,Hydro,38.0,"MW, basis not stated",operating,2021.0,JSC Uzbekgidroenergo,,38.5324,67.8395,gem_hydro
+270653,Andijan WtE power station,"Other (biomass, waste, geothermal, ...)",1.0,"MW, basis not stated",construction,2027.0,China CAMC Engineering Co Ltd [100%],,40.6604177,72.5746534,gem_bioenergy
+272953,Qashadaryo WtE power station,"Other (biomass, waste, geothermal, ...)",1.0,"MW, basis not stated",construction,2026.0,Shanghai SUS Environment Co Ltd [100%],,38.92795,65.7527723,gem_bioenergy
+273061,Samarkand WtE power station,"Other (biomass, waste, geothermal, ...)",1.0,"MW, basis not stated",construction,2027.0,Shanghai SUS Environment Co Ltd [100%],,39.6719445,67.0449859,gem_bioenergy
+273546,Tashkent City WtE power station,"Other (biomass, waste, geothermal, ...)",1.0,"MW, basis not stated",construction,2027.0,China CAMC Engineering Co Ltd [100%],,41.3126133,69.2614368,gem_bioenergy
+273547,Tashkent Region Landfill Gas power station,"Other (biomass, waste, geothermal, ...)",16.0,"MW, basis not stated",construction,,Sejin Uz LLC [100%],,40.9207883,69.6629194,gem_bioenergy
+274099,Jizzakh nuclear power plant,Nuclear,110.0,"MW, basis not stated",construction,2029.0,Uzatom [100%],,40.708423,67.158426,gem_nuclear
+281324,ACWA Power Sirdaryo I power station,Gas,1500.0,"MW, basis not stated",operating,2024.0,Silk Road Fund [49%]; ACWA Power Sirdarya LLC [51%],,40.237699,69.111537,gem_gogpt
+281325,Bukhara power station,Gas,270.0,"MW, basis not stated",operating,2021.0,Aksa Enerji Uretim AŞ [100%],,39.766944,64.311967,gem_gogpt
+281326,Cengiz Energji Sirdaryo power station,Gas,220.0,"MW, basis not stated",operating,2022.0,Cengiz Enerji Sanayii ve Ticaret AŞ [100%],Cenergo,40.284821,68.834222,gem_gogpt
+281327,Cengiz Enerji Tashkent power station,Gas,240.0,"MW, basis not stated",operating,2022.0,Cengiz Enerji Sanayii ve Ticaret AŞ [100%],Cenergo,41.449351,69.503407,gem_gogpt
+281328,Fergana power station,Gas,280.0,"MW, basis not stated",operating,1961.0,Thermal Power Stations JSC [100%],,40.449089,71.781868,gem_gogpt
+281329,Jizzakh Combined Cycle Gas Turbine Power Plant,Gas,550.0,"MW, basis not stated",construction,2027.0,Cengiz Enerji Sanayii ve Ticaret AŞ [100%],Cenergo,40.092026,67.943349,gem_gogpt
+281332,Sirdaryo II power station,Gas,1573.0,"MW, basis not stated",construction,2026.0,ENERSOK Fe LLC [100%],ENERSOK Fe,40.242115,69.10543,gem_gogpt
+281334,Surkhandarya power station,Gas,1590.0,"MW, basis not stated",construction,2027.0,Siemens Energy AG [25%]; Stone City Energy BV [25%]; Nebras Power QPSC [35%]; Electricité de France SA [15%],Stone City Energy,37.376786,67.252094,gem_gogpt
+281337,Talimercan Combined Cycle Power Plant,Gas,430.0,"MW, basis not stated",operating,2024.0,Aksa Enerji Uretim AŞ [100%],,38.463512,65.616743,gem_gogpt
+281338,Tashkent (Aksa) power station,Gas,470.0,"MW, basis not stated",operating,2022.0,Aksa Enerji Uretim AŞ [100%],,41.383017,69.361198,gem_gogpt
+281340,Turakurgan power station,Gas,900.0,"MW, basis not stated",operating,2019.0,Thermal Power Stations JSC [100%],,40.997052,71.458276,gem_gogpt
+281341,Uz-Kor Gas Chemical power station,Gas,96.8,"MW, basis not stated",operating,2015.0,Uz-Kor Gas Chemical LLC [100%],Uz-Kor Gas Chemical,41.330526,69.26537,gem_gogpt
+281342,Yangiaryk power station,Gas,174.0,"MW, basis not stated",operating,2022.0,Odaş Elektrik Üretim Sanayi Ticaret AŞ [100%],,41.349815,60.593368,gem_gogpt
+281343,Yunusabad power station,Gas,100.1,"MW, basis not stated",operating,2025.0,Thermal Power Stations JSC [100%],,41.368528,69.259064,gem_gogpt

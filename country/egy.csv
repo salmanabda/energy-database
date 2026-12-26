@@ -1,0 +1,125 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+8787,Kuraymat ISCC,Solar PV,20.0,"MW, basis not stated",,,,,29.278,31.249,gppd
+8788,Marsa Alam Solar Power Station,Solar PV,6.0,"MW, basis not stated",,2016.0,,,25.062648,34.87282,"gppd, osm"
+8789,Shalateen Solar Power Station,Solar PV,5.0,"MW, basis not stated",,2016.0,,,23.127233,35.612411,"gppd, osm"
+8790,Sharm el Sheikh solar project,Solar PV,5.0,MWac,operating,2019.0,,,27.9334,34.2993,"gem_gspt, gppd"
+8791,Siwa Solar PV Plant,Solar PV,10.0,"MW, basis not stated",,2015.0,,Al Behira Electrical Distribution Company,29.178396,25.5154,"gppd, osm"
+8792,Toshka,Solar PV,20.0,"MW, basis not stated",,,,,23.54,30.21,gppd
+26605,Toshka solar farm,Solar PV,20.0,MWac,operating,2017.0,Al-Dahra Agricultural Co [100%],Complete Energy Solutions,22.654215,31.347954,"gem_gspt, osm"
+26609,Halayeb Solar Power Station,Solar PV,1.0,"MW, basis not stated",,2016.0,,,22.174679,36.667833,osm
+26610,Abu Ramad Solar Power Station,Solar PV,2.0,"MW, basis not stated",,2016.0,,,22.40443,36.408787,osm
+26616,Benban Solar Park,Solar PV,1800.0,MWdc,,2019.0,Infinity Power and Hassan Allam Utilities Energy,,24.425403,32.719777,osm
+26617,Abydos Kom Ombo solar farm,Solar PV,560.0,MWdc,operating,2024.0,AMEA Power [100%],Abyodos Solar Power,24.583124,32.68247,"gem_gspt, osm"
+26619,Kom Ombo Solar Plant,Solar PV,26.0,MWac,operating,2020.0,New and Renewable Energy Authority [100%],,24.614564,32.810532,"gem_gspt, osm"
+26620,ACWA Kom Ombo solar farm,Solar PV,200.0,MWac,operating,2024.0,ACWA Power Co [100%],ACWA Power,24.614229,32.794843,"gem_gspt, osm"
+26622,Obelisk Solar Power Plant,Solar PV,1100.0,MWdc,,2026.0,Scatec,Scatec,25.892816,32.288819,osm
+26635,Sukari Gold Mine Solar Power Plant,Solar PV,36.0,"MW, basis not stated",operating,2022.0,Centamin PLC; Egyptian Modernization of Mining Sector,Juwi; Centamin,24.976126,34.712902,"gem_gspt, osm"
+26735,Cairo solar project I,Solar PV,1.6,MWac,operating,2017.0,,,29.98969,31.439668,"gem_gspt, osm"
+26818,"Nabq ""Global"" solar farm phase 1",Solar PV,10.0,"MW, basis not stated",,,,,27.934791,34.295639,osm
+26819,"Nabq ""Global"" solar farm phase 2",Solar PV,10.0,"MW, basis not stated",,,,,27.932268,34.295427,osm
+136002,Abu Qir power plant,Gas,959.0,"MW, basis not stated",operating,1983.0,West Delta Electricity Production Co [100%],,31.269426,30.141202,"gem_gogpt, gppd"
+136003,Abu Sultan power plant,Gas,600.0,"MW, basis not stated",operating,1983.0,East Delta Electricity Production Co [100%],,30.402657,32.308698,"gem_gogpt, gppd"
+136004,Arish power station,Gas,250.0,"MW, basis not stated",operating,2023.0,Egyptian Electricity Holding Co [100%],East Delta Electricity Production,31.115613,33.683321,"gem_gogpt, gppd"
+136005,Assiut,Oil,90.0,"MW, basis not stated",,,,,27.1757,31.2013,gppd
+136006,Aswan High Dam hydroelectric plant,Hydro,2100.0,"MW, basis not stated",operating,1967.0,Egyptian Electricity Holding Co,Hydro Plants Electricity Production,23.9709,32.8777,"gem_hydro, gppd"
+136007,Ataka Steam power plant,Gas,600.0,"MW, basis not stated",operating,1987.0,East Delta Electricity Production Co [100%],,29.93619,32.47192,"gem_gogpt, gppd"
+136008,Banha power plant,Gas,750.0,"MW, basis not stated",operating,2014.0,Middle Delta Electricity Production Co [100%],,30.4974,31.2234,"gem_gogpt, gppd"
+136009,Cairo North power plant,Gas,1500.0,"MW, basis not stated",operating,2008.0,Cairo Electricity Production Co [100%],CEPC,30.1027,31.2684,"gem_gogpt, gppd"
+136010,South Helwan power station,Gas,1950.0,"MW, basis not stated",operating,2018.0,Upper Egypt Electricity Production Co [100%],Upper Egypt Electricity Production Company,29.848319,31.336853,"gem_gogpt, gppd"
+136011,Cairo West II power plant,Gas,2010.0,"MW, basis not stated",operating,1994.0,Cairo Electricity Production Co [100%],,30.138441,31.166644,"gem_gogpt, gppd"
+136012,Damanhour power plant,Gas,458.0,"MW, basis not stated",operating,1991.0,West Delta Electricity Production Co [100%],,31.085871,30.430427,"gem_gogpt, gppd"
+136013,Damietta power plant,Gas,1200.0,"MW, basis not stated",operating,1993.0,East Delta Electricity Production Co [100%],,31.381149,31.723732,"gem_gogpt, gppd"
+136014,West Damietta Ext. power plant,Gas,750.0,"MW, basis not stated",operating,2018.0,East Delta Electricity Production Co [100%],,31.442919,31.604721,"gem_gogpt, gppd"
+136015,El-Atf power plant,Gas,750.0,"MW, basis not stated",operating,2010.0,Middle Delta Electricity Production Co [100%],,31.1851,30.5291,"gem_gogpt, gppd"
+136016,El-Seiuf,Gas,200.0,"MW, basis not stated",,,,,31.2158,29.9953,gppd
+136017,El-Tebeen power plant,Gas,700.0,"MW, basis not stated",operating,2010.0,Cairo Electricity Production Co [100%],,29.775488,31.298197,"gem_gogpt, gppd"
+136018,Esna hydroelectric plant,Hydro,86.0,"MW, basis not stated",operating,1993.0,Egyptian Electricity Holding Co [100%],,25.3177,32.5544,"gem_hydro, gppd"
+136020,Hurghada,Oil,143.0,"MW, basis not stated",,,,,27.122,33.82,gppd
+136021,Kafr El-Dawar power plant,Gas,220.0,"MW, basis not stated",operating,1985.0,West Delta Electricity Production Co [100%],,31.1293,30.1932,"gem_gogpt, gppd"
+136022,Karmouz,Oil,23.0,"MW, basis not stated",,1980.0,,,31.176,29.914,gppd
+136023,Kuriemat power station,Gas,2754.0,"MW, basis not stated",operating,1997.0,Upper Egypt Electricity Production Co [100%],,29.274616,31.222564,"gem_gogpt, gppd"
+136024,Kuriemat ISCC power plant,Gas,150.0,"MW, basis not stated",operating,2011.0,New and Renewable Energy Authority [100%],,29.408333,31.252778,"gem_gogpt, gppd"
+136025,Mahmoudia power plant,Gas,134.0,"MW, basis not stated",operating,1995.0,Middle Delta Electricity Production Co [100%],,31.182648,30.525031,"gem_gogpt, gppd"
+136026,Matruh Power Plant,Gas,60.0,"MW, basis not stated",operating,1990.0,Egyptian Electricity Holding Co [100%],West Delta Electricity Production,31.370933,27.204603,"gem_gogpt, gppd"
+136027,Naga Hammadi hydroelectric plant,Hydro,64.0,"MW, basis not stated",operating,2008.0,Egyptian Electricity Holding Co,Egyptian Electricity Holding,26.1536,32.1473,"gem_hydro, gppd"
+136028,New Damietta power plant,Gas,250.0,"MW, basis not stated",operating,2011.0,East Delta Electricity Production Co [100%],,31.381149,31.723732,"gem_gogpt, gppd"
+136029,El-Shabab power station,Gas,1500.0,"MW, basis not stated",operating,2018.0,East Delta Electricity Production Co [100%],,30.4653,31.9234,"gem_gogpt, gppd"
+136030,North Giza power plant,Gas,2250.0,"MW, basis not stated",operating,2015.0,Cairo Electricity Production Co [100%],,30.2483,30.9471,"gem_gogpt, gppd"
+136031,Nubaria power plant,Gas,2250.0,"MW, basis not stated",operating,2006.0,Middle Delta Electricity Production Co [100%],,30.69926,30.66712,"gem_gogpt, gppd"
+136032,6 October power plant,Gas,1518.7,"MW, basis not stated",operating,2012.0,Cairo Electricity Production Co [100%],Cairo Electricity Production Company,30.053795,31.046409,"gem_gogpt, gppd"
+136033,Oyoun Mousa Gas power plant,Gas,640.0,"MW, basis not stated",operating,2001.0,East Delta Electricity Production Co [100%],,29.91153,32.5948,"gem_gogpt, gppd"
+136034,Port Said Power Plant,Gas,84.0,"MW, basis not stated",operating,2017.0,Egyptian Electricity Holding Co [100%],East Delta Electricity Production,31.241538,32.293381,"gem_gogpt, gppd"
+136035,Port Said East power plant,Gas,682.6,"MW, basis not stated",operating,2003.0,Egyptian Electricity Holding Co [100%],,31.09952,32.52024,"gem_gogpt, gppd"
+136037,Sharm El-Sheikh power plant,Oil,288.0,"MW, basis not stated",operating,2016.0,East Delta Electricity Production Co [100%],,27.893347,34.279381,"gem_gogpt, gppd"
+136038,Shoubra El-Kheima power plant,Gas,1295.0,"MW, basis not stated",operating,1984.0,Cairo Electricity Production Co [100%],,30.124257,31.237251,"gem_gogpt, gppd"
+136039,Sidi Krir power plant,Gas,2072.6,"MW, basis not stated",operating,2000.0,West Delta Electricity Production Co [100%]; InterGen NV [100%],,31.044361,29.660395,"gem_gogpt, gppd"
+136040,Suez Gulf power plant,Gas,682.6,"MW, basis not stated",operating,2003.0,Egyptian Electricity Holding Co [100%],,29.368226,32.174605,"gem_gogpt, gppd"
+136041,New Combined Talkha power plant,Gas,750.0,"MW, basis not stated",operating,2010.0,Middle Delta Electricity Production Co [100%],,31.062017,31.392628,"gem_gogpt, gppd"
+136042,Wadi Hof,Gas,100.0,"MW, basis not stated",,1985.0,,,29.8757,31.3194,gppd
+136043,Walidia,Oil,600.0,"MW, basis not stated",,,,,27.2111,31.1614,gppd
+136044,Zafarana wind farm,Wind,546.0,"MW, basis not stated",operating,2000.0,New and Renewable Energy Authority [100%],New and Renewable Energy Authority,29.1988,32.621,"gem_wind, gppd"
+181716,NutroCloud,Data center,,,,,,7tteam,30.841898,30.867859,osm_dc
+205412,Ain Sokhna solar project,Solar PV,6.0,MWac,operating,2019.0,,,29.6611,32.3266,gem_gspt
+205413,Aoi/Madkour Nac Military Complex Rooftop Solar,Solar PV,20.0,"MW, basis not stated",operating,2022.0,Administrative Capital For Urban Development [100%],Madkour Group; Arab Industrialization Organization (AOI),30.0124,31.7456,gem_gspt
+205414,Arabian Cement solar farm,Solar PV,17.6,MWdc,construction,,Integrated Renewable & Sustainable Communities (IRSC) [100%],Integrated Renewable & Sustainable Communities (IRSC),29.9689,32.553,gem_gspt
+205433,Benban-Masdar/Infinity solar farm,Solar PV,300.0,"MW, basis not stated",construction,,,,24.3991,32.7883,gem_gspt
+205435,Egypt Green solar farm,Solar PV,130.0,"MW, basis not stated",construction,,Egypt's Sovereign Fund; Scatec ASA; Fertiglobe,,28.0666,30.9672,gem_gspt
+205436,Egypt-PV solar farm,Solar PV,25.0,"MW, basis not stated",operating,2018.0,Egyptian Ministry Of Industry (MTI); Industrial Modernization Center (IMC); Regional Centre for Renewable Energy and Energy Efficiency; United Nations Development Program (UNDP); New and Renewable Energy Authority; Global Environment Facility (GEF); Egypt Electric Utility and Consumer protection Regulatory Agency,,30.0444,31.2358,gem_gspt
+205437,Farm Frites solar farm,Solar PV,10.0,"MW, basis not stated",operating,,KarmSolar [100%],KarmSolar,30.3104,31.7488,gem_gspt
+205438,Fars 2 solar farm,Solar PV,500.0,"MW, basis not stated",construction,,New and Renewable Energy Authority [100%],,24.4742,32.9356,gem_gspt
+205439,KarmSolar-Dakahlia Group solar farm,Solar PV,17.0,MWdc,operating,2022.0,KarmSolar [100%],KarmSolar,30.5836,30.3333,gem_gspt
+205441,New Fars solar farm,Solar PV,500.0,"MW, basis not stated",operating,2024.0,New and Renewable Energy Authority [100%],,24.4742,32.9356,gem_gspt
+205442,Obelisk solar farm,Solar PV,561.0,MWdc,construction,2026.0,Scatec ASA [100%],Scatec,26.0463,32.2307,gem_gspt
+205443,Photovoltaic Rooftops solar farm,Solar PV,10.0,"MW, basis not stated",operating,2019.0,Administrative Capital For Urban Development [100%],,30.012,31.7456,gem_gspt
+205447,Voltalia-TAQA Project solar farm,Solar PV,2100.0,"MW, basis not stated",construction,2028.0,Voltalia SA; Taqa Power,,29.6726,32.3362,gem_gspt
+205448,Wahat solar farm,Solar PV,900.0,"MW, basis not stated",construction,,Hassan Allam Utilities; Infinity; Masdar Clean Energy,,28.3853,28.9067,gem_gspt
+205449,West Nile PV solar farm,Solar PV,200.0,"MW, basis not stated",construction,,,,31.2971,30.6835,gem_gspt
+205450,Zafarana solar farm,Solar PV,50.0,MWac,operating,2022.0,New and Renewable Energy Authority; Belectric,Belectric,29.1153,32.6598,gem_gspt
+254970,ACWA wind farm,Wind,10000.0,"MW, basis not stated",construction,,New and Renewable Energy Authority [100%],ACWA Power,26.5583,31.6773,gem_wind
+254971,Amunet wind farm,Wind,502.0,"MW, basis not stated",operating,2025.0,AMEA Power [100%],Amunet Wind Power Company (AWPC),28.1338,33.2602,gem_wind
+254972,Damietta Green Methanol wind farm,Wind,120.0,"MW, basis not stated",construction,,Alexandria National Refining and Petrochemical Company (ANRPC); Scatec ASA,,31.4722,31.7611,gem_wind
+254973,Egypt Green wind farm,Wind,100.0,"MW, basis not stated",construction,,Fertiglobe,,28.0666,30.9672,gem_wind
+254974,Gulf of Suez Wind Project,Wind,252.0,"MW, basis not stated",operating,2024.0,New and Renewable Energy Authority [100%],,28.3553,33.0622,gem_wind
+254975,Gulf Of Ziet Wind Complex,Wind,580.0,"MW, basis not stated",operating,2018.0,New and Renewable Energy Authority [100%],New and Renewable Energy Authority,25.8577,34.4182,gem_wind
+254976,Infinity Ras Ghareb wind farm,Wind,200.0,"MW, basis not stated",construction,2027.0,Masdar Clean Energy,Infinity Power,28.3512,33.0674,gem_wind
+254977,Orascom-Engie West Sohag wind farm,Wind,3000.0,"MW, basis not stated",construction,,,,26.5563,31.6884,gem_wind
+254978,Ras Ghareb wind farm,Wind,913.0,"MW, basis not stated",operating,2019.0,ENGIE SA [40%]; Eurus Energy Holdings Corp [40%]; Orascom Construction PLC [20%]; Toyota Tsusho Corp; Eurus Energy Holdings Corp [40%]; Orascom Construction PLC [25%]; ENGIE SA [35%]; Toyota Tsusho Corp,Toyota Tsusho; Eurus Energy Holdings; ENGIE; Orascom Construction; Red Sea Wind Energy S.A.E. (RSWE),28.1338,33.2602,gem_wind
+254979,West Bakr wind farm,Wind,252.0,"MW, basis not stated",operating,2021.0,Lekela Power [100%],Lekela Power,28.1338,33.2602,gem_wind
+266943,Aswan I hydroelectric plant,Hydro,322.0,"MW, basis not stated",operating,1960.0,Egyptian Electricity Holding Co [100%],Hydro Plants Electricity Production,24.0339,32.8658,gem_hydro
+266944,Aswan II hydroelectric plant,Hydro,270.0,"MW, basis not stated",operating,1985.0,Egyptian Electricity Holding Co [100%],Hydro Plants Electricity Production,24.0344,32.8693,gem_hydro
+266947,New Asyut Dam hydroelectric plant,Hydro,32.0,"MW, basis not stated",operating,2018.0,Ministry of Irrigation and Water Resources,,27.2058,31.1879,gem_hydro
+270583,Abu Khreita power plant,"Other (biomass, waste, geothermal, ...)",123.0,"MW, basis not stated",construction,,,,30.0998704,31.2671388,gem_bioenergy
+270584,Abu Rawash power station,"Other (biomass, waste, geothermal, ...)",30.0,"MW, basis not stated",construction,2026.0,Renergy Group Partners LLC [100%],,30.042122,31.095022,gem_bioenergy
+272957,Quena Mill Steam Cogen power station,"Other (biomass, waste, geothermal, ...)",45.0,"MW, basis not stated",operating,,,,25.9121913,32.754456,gem_bioenergy
+273946,El Dabaa nuclear power plant,Nuclear,4800.0,"MW, basis not stated",construction,2028.0,Nuclear Power Plants Authority [100%],Nuclear Power Plants Authority,31.0442,28.4978,gem_nuclear
+277689,Ain Sokhna power plant,Gas,1300.0,"MW, basis not stated",operating,2015.0,East Delta Electricity Production Co [100%],,29.62108,32.354608,gem_gogpt
+277690,Al Shalaq Power Plant,Gas,160.0,"MW, basis not stated",operating,2023.0,Egyptian Electricity Holding Co [100%],,31.072585,34.179549,gem_gogpt
+277692,Assiut Mobile power plant,Oil,100.0,"MW, basis not stated",operating,2015.0,Upper Egypt Electricity Production Co [100%],,27.211552,33.68335,gem_gogpt
+277694,Ataka power plant,Gas,640.0,"MW, basis not stated",operating,2015.0,East Delta Electricity Production Co [100%],,29.931321,32.464138,gem_gogpt
+277696,Bani Ghalib Mobile power plant,Oil,50.0,"MW, basis not stated",operating,2015.0,Upper Egypt Electricity Production Co [100%],,27.199355,31.048451,gem_gogpt
+277697,Beni Suef power plant,Gas,4800.0,"MW, basis not stated",operating,2017.0,Upper Egypt Electricity Production Co [100%],,28.921806,30.984389,gem_gogpt
+277698,Burullus power plant,Gas,4800.0,"MW, basis not stated",operating,2018.0,Middle Delta Electricity Production Co [100%],,31.530299,30.807289,gem_gogpt
+277703,East Cairo Mobile power plant,Oil,50.0,"MW, basis not stated",operating,2015.0,Cairo Electricity Production Co [100%],,30.079841,31.293483,gem_gogpt
+277704,El Ameriya Refinery power station,Gas,105.0,"MW, basis not stated",operating,2000.0,Egyptian Petrochemicals Co [100%],,31.00772,29.845,gem_gogpt
+277705,El Basateen Mobil power plant,Oil,50.0,"MW, basis not stated",operating,2015.0,Cairo Electricity Production Co [100%],,29.985307,31.278591,gem_gogpt
+277709,Ethydco power station,Gas,150.0,"MW, basis not stated",operating,2017.0,Egyptian Ethylene and Derivatives Co [100%],,31.017969,29.835006,gem_gogpt
+277710,Gerga Mobile power plant,Oil,50.0,"MW, basis not stated",operating,2015.0,Upper Egypt Electricity Production Co [100%],,26.33994,31.889988,gem_gogpt
+277711,Heliopolis Mobile power plant,Oil,50.0,"MW, basis not stated",operating,2015.0,Cairo Electricity Production Co [100%],,30.112342,31.344173,gem_gogpt
+277712,Hurghada Power Station,Gas,288.0,"MW, basis not stated",operating,2017.0,Egyptian Electricity Holding Co [100%],East Delta Electricity Production,27.14944,33.820699,gem_gogpt
+277716,Luxor Project power station,Gas,2250.0,"MW, basis not stated",construction,,ACWA Power Co [100%],,25.410934,32.565571,gem_gogpt
+277718,Mallawi Mobile power plant,Oil,50.0,"MW, basis not stated",operating,2015.0,Upper Egypt Electricity Production Co [100%],,27.735889,30.8429,gem_gogpt
+277719,Midor Refinery power plant,Gas,240.0,"MW, basis not stated",operating,2000.0,MIDOR Electricity SAE [100%],,31.027605,29.762536,gem_gogpt
+277720,New Abu Qir power plant,Gas,1300.0,"MW, basis not stated",operating,2012.0,West Delta Electricity Production Co [100%],,31.269472,30.141254,gem_gogpt
+277721,New Capital power station,Gas,4800.0,"MW, basis not stated",operating,2018.0,Cairo Electricity Production Company,Cairo Electricity Production Company (CEPC),29.909117,31.755558,gem_gogpt
+277724,New Mahmoudia Gas power plant,Gas,336.0,"MW, basis not stated",operating,2016.0,Middle Delta Electricity Production Co [100%],,31.182648,30.525031,gem_gogpt
+277730,Samalut Mobile power plant,Oil,50.0,"MW, basis not stated",operating,2015.0,Upper Egypt Electricity Production Co [100%],,28.313188,30.710529,gem_gogpt
+277736,Suez power plant,Gas,650.0,"MW, basis not stated",operating,2017.0,East Delta Electricity Production Co [100%],,29.966834,32.549807,gem_gogpt
+277737,Tahrir Petrochemicals Complex power plant,Gas,300.0,"MW, basis not stated",construction,2027.0,Ministry of Petroleum and Mineral Resources (Egypt) [100%],,29.68998,32.323216,gem_gogpt
+277738,Talkha Steam power plant,Gas,420.0,"MW, basis not stated",operating,1993.0,Middle Delta Electricity Production Co [100%],,31.062017,31.392628,gem_gogpt
+277739,Talkha power plant,Gas,290.0,"MW, basis not stated",operating,1989.0,Middle Delta Electricity Production Co [100%],,31.062017,31.392628,gem_gogpt
+277740,Walidia power station,Gas,1250.0,"MW, basis not stated",operating,1992.0,Upper Egypt Electricity Production Co [100%],,27.212275,31.160844,gem_gogpt
+277741,West Assiut Mobile power plant,Oil,50.0,"MW, basis not stated",operating,2015.0,Upper Egypt Electricity Production Co [100%],,27.276016,31.288527,gem_gogpt
+277742,West Assiut power station,Gas,1500.0,"MW, basis not stated",operating,2019.0,Upper Egypt Electricity Production Co [100%],,27.182448,31.000017,gem_gogpt
+277744,West Damietta power plant,Gas,750.0,"MW, basis not stated",operating,2018.0,East Delta Electricity Production Co [100%],,31.442919,31.604721,gem_gogpt
+281430,Al Masaid Power Plant,Oil,48.6,"MW, basis not stated",operating,2018.0,Egyptian Electricity Holding Co [100%],East Delta Electricity Production,31.116837,33.704169,gem_gogpt
+281431,Arish Steam Power plant,Gas,66.0,"MW, basis not stated",operating,1995.0,Egyptian Electricity Holding Co [100%],East Delta Electricity Production,31.115857,33.683519,gem_gogpt

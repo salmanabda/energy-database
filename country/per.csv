@@ -1,0 +1,102 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11993,Majes Solar Power Plant,Solar PV,22.0,MWdc,operating,2012.0,Grupo T-Solar Global SA [100%],Grupo T-Solar Global,-16.435213,-72.222301,"gem_gspt, gppd, osm"
+11994,Moquegua (Solarpack) solar farm,Solar PV,20.0,MWdc,operating,2014.0,Solarpack [100%],Solarpack,-17.543099,-71.022588,"gem_gspt, gppd, osm"
+11995,Panamericana Solar PV Plant,Solar PV,22.0,MWdc,operating,2012.0,Solarpack [100%],Solarpack,-17.545312,-71.03487,"gem_gspt, gppd, osm"
+11996,Repartición Solar Power Plant,Solar PV,22.0,MWdc,operating,2012.0,Grupo T-Solar Global SA [100%],Grupo T-Solar Global,-16.57639,-71.818441,"gem_gspt, gppd, osm"
+11997,Rubí Solar Photovoltaic Plant,Solar PV,144.5,MWac,operating,2018.0,Enel Generación Perú SAA [100%],Enel Green Power Perú S.A.,-17.250642,-71.186666,"gem_gspt, gppd, osm"
+11998,Tacna Solar PV Plant,Solar PV,22.0,MWdc,operating,2012.0,Ardian France SA [100%],,-17.994567,-70.335489,"gem_gspt, gppd, osm"
+18765,Intipampa Solar Plant,Solar PV,40.0,MWdc,operating,2018.0,ENGIE SA [100%],ENGIE Energía Perú,-17.230285,-70.860903,"gem_gspt, osm"
+18795,Sunny solar farm,Solar PV,338.0,MWdc,operating,2025.0,Kallpa Generación SA [100%],Kallpa Generación,-16.691694,-71.824446,"gem_gspt, osm"
+18796,San Martín solar farm (Peru),Solar PV,252.4,"MW, basis not stated",operating,2025.0,Solarpack [100%],Joya Solar,-16.704793,-71.803324,"gem_gspt, osm"
+18798,Yura solar farm,Solar PV,31.1,"MW, basis not stated",operating,2025.0,Grupo Gloria,,-16.268087,-71.68641,"gem_gspt, osm"
+18821,Requena solar project (Peru),Solar PV,7.5,MWdc,operating,2024.0,Amazonas Energía Solar,,-5.087116,-73.850861,"gem_gspt, osm"
+141085,Aguaytía power station,Gas,202.6,"MW, basis not stated",operating,1998.0,Termoselva SRL [100%],,-9.028651,-75.493163,"gem_gogpt, gppd"
+141086,Santiago Antúnez De Mayolo hydroelectric plant,Hydro,798.0,"MW, basis not stated",operating,1973.0,Electroperú SA [100%],Electroperú,-12.4644,-74.7865,"gem_hydro, gppd"
+141087,Cañón Del Pato hydroelectric plant,Hydro,247.0,"MW, basis not stated",operating,1958.0,Kallpa Generación SA [100%],Orazul Energy Peru,-8.813,-77.8526,"gem_hydro, gppd"
+141088,Charcani 5 hydroelectric plant,Hydro,146.0,"MW, basis not stated",operating,1988.0,Empresa de Generación Eléctrica de Arequipa SA (EGASA) [100%],,-16.2457,-71.3472,"gem_hydro, gppd"
+141089,Chilca power station,Gas,975.0,"MW, basis not stated",operating,2012.0,ENGIE Energía Perú SA [100%],,-12.502428,-76.729021,"gem_gogpt, gppd"
+141090,Chimay hydroelectric plant,Hydro,152.0,"MW, basis not stated",operating,2000.0,Actis LLP,Actis,-11.3248,-75.3006,"gem_hydro, gppd"
+141091,El Platanal hydroelectric plant,Hydro,220.0,"MW, basis not stated",operating,2010.0,Celepsa Renovables SRL [100%],,-12.8378,-75.9771,"gem_hydro, gppd"
+141092,Fenix power station,Gas,586.7,"MW, basis not stated",operating,2014.0,Fénix Power Perú SA [100%],,-12.543746,-76.735523,"gem_gogpt, gppd"
+141093,Huanchor,Hydro,20.0,"MW, basis not stated",,2002.0,Hidroeléctrica Huanchor S.A.C.,,-11.7812,-76.308,gppd
+141094,Huinco hydroelectric plant,Hydro,258.0,"MW, basis not stated",operating,1964.0,Actis LLP,Actis,-11.7645,-76.6153,"gem_hydro, gppd"
+141095,Ilo 1,Coal,132.0,"MW, basis not stated",retired,,Energía del Sur S.A.,,-17.7762,-71.1896,gppd
+141096,Ilo 2,Gas,135.0,"MW, basis not stated",,,Energía del Sur S.A.,,-17.778,-71.1859,gppd
+141097,Kallpa power station,Gas,873.9,"MW, basis not stated",operating,2012.0,Kallpa Generación SA [100%],,-12.498338,-76.728792,"gem_gogpt, gppd"
+141098,Machupicchu 2 hydroelectric plant,Hydro,190.0,"MW, basis not stated",operating,2001.0,Empresa de Generación Eléctrica Machupicchu SA (EGEMSA) [100%],,-13.1739,-72.564,"gem_hydro, gppd"
+141099,Marcona wind farm,Wind,32.0,"MW, basis not stated",operating,2014.0,Sigma Fondo de Inversión en Infraestructura – Sigma FI [100%],Cobra Group,-15.4144,-75.0645,"gem_wind, gppd"
+141100,Matucana hydroelectric plant,Hydro,120.0,"MW, basis not stated",operating,1972.0,Actis LLP,Actis,-11.8865,-76.4556,"gem_hydro, gppd"
+141101,Pisco,Gas,75.0,"MW, basis not stated",,2010.0,Emp. de Generación Eléctrica de Arequipa S. A.,,-13.7159,-75.9695,gppd
+141102,Poechos,Hydro,26.4,"MW, basis not stated",,1975.0,Sindicato Energético S.A.,,-4.6796,-80.5204,gppd
+141103,Quitarasca hydroelectric plant,Hydro,114.0,"MW, basis not stated",operating,2016.0,ENGIE Energía Perú SA [100%],ENGIE Energía Perú,-8.8044,-77.8536,"gem_hydro, gppd"
+141104,Reserva Fria Ilo,Gas,569.0,"MW, basis not stated",,2013.0,Energía del Sur S.A.,,-17.7772,-71.1871,gppd
+141105,Restitución hydroelectric plant,Hydro,210.0,"MW, basis not stated",operating,1984.0,Electroperú SA [100%],Electroperú,-12.3537,-74.6556,"gem_hydro, gppd"
+141106,San Gabán 2 hydroelectric plant,Hydro,115.0,"MW, basis not stated",operating,2000.0,Empresa de Generación Eléctrica San Gabán SA (ESESG) [100%],,-13.7193,-70.4534,"gem_hydro, gppd"
+141107,Santa Rosa power station,Gas,446.7,"MW, basis not stated",operating,1982.0,Orygen Perú SAA [100%],,-12.039528,-77.010565,"gem_gogpt, gppd"
+141108,Talara wind farm,Wind,30.0,"MW, basis not stated",operating,2014.0,ContourGlobal Ltd [100%],ContourGlobal,-4.5647,-81.1948,"gem_wind, gppd"
+141109,Ventanilla power station,Gas,532.0,"MW, basis not stated",operating,2006.0,Orygen Perú SAA [100%],,-11.935756,-77.118021,"gem_gogpt, gppd"
+141110,Yucán hydroelectric plant,Hydro,130.0,"MW, basis not stated",operating,2005.0,ENGIE SA [100%],,-10.7222,-75.6441,"gem_hydro, gppd"
+178497,Monterrico Data Center,Data center,,,,,,NextStream,-12.084978,-76.97233,osm_dc
+177896,Centro de Datos Cirion LIM1,Data center,,,,,,Cirion Technologies,-12.089115,-76.973078,osm_dc
+181808,Fibrandes Nodo AQP,Data center,,,,,,Fibrandes,-16.402366,-71.58186,osm_dc
+181809,Nodo Moquegua,Data center,,,,,,Fibrandes,-17.205268,-70.917884,osm_dc
+178397,Centro de Datos GTD Surco,Data center,,,,,,GTD Chile,-12.125554,-76.977465,osm_dc
+178600,Centro de Datos Win Santa Catalina,Data center,,,,,,Win,-12.087681,-77.018558,osm_dc
+184202,,Data center,,,,,,,-17.988645,-70.237923,osm_dc
+185050,Centro de Entrenamiento Tecnológico,Data center,,,,,,UNMSM - Huawei,-12.052971,-77.085474,osm_dc
+185225,GTD Data Center Lurín,Data center,,,,,,,-12.257812,-76.824351,osm_dc
+185226,Cirion Centro de Datos LIM2,Data center,,,,,,,-12.258067,-76.825837,osm_dc
+232762,Clemesí Solar Plant,Solar PV,115.0,MWdc,operating,2024.0,Enel Generación Perú SAA [100%],,-17.258,-71.1976,gem_gspt
+232763,Hanaqpampa Solar Park,Solar PV,300.0,"MW, basis not stated",construction,2026.0,ENGIE SA [100%],ENGIE Energía Perú,-17.4568,-71.2322,gem_gspt
+232764,Illa solar farm,Solar PV,385.0,"MW, basis not stated",construction,2026.0,Joya Solar SAC [100%],,-16.746,-71.8015,gem_gspt
+232767,Matarani solar farm,Solar PV,97.0,MWdc,operating,2024.0,GR Cortarrama SAC [100%],,-16.7357,-71.9462,gem_gspt
+232776,Tamshiyacu solar project,Solar PV,2.1,MWdc,operating,2024.0,Amazonas Energía Solar,,-4.0063,-73.141,gem_gspt
+232777,Wayra solar farm (Peru),Solar PV,94.2,"MW, basis not stated",construction,2026.0,Enel Generación Perú SAA [100%],,-15.3408,-75.1402,gem_gspt
+260395,Cupisnique wind farm,Wind,80.0,"MW, basis not stated",operating,2014.0,ContourGlobal Ltd [100%],ContourGlobal,-7.5515,-79.4955,gem_wind
+260396,Duna wind farm,Wind,18.0,"MW, basis not stated",operating,2020.0,Grenergy [100%],Grenergy,-6.4541,-78.9854,gem_wind
+260397,Huambos wind farm,Wind,18.0,"MW, basis not stated",operating,2020.0,Grenergy [100%],Grenergy,-6.4543,-78.978,gem_wind
+260399,Muyu wind farm,Wind,217.0,"MW, basis not stated",operating,2023.0,Enel Generación Perú SAA [100%],Enel Perú,-15.4315,-75.0456,gem_wind
+260400,Pacifico wind farm (Peru),Wind,214.8,"MW, basis not stated",operating,2022.0,Grupo Ibereólica Renovables [100%],Ibereólica Caravelí,-15.4278,-74.9484,gem_wind
+260401,Punta Lomitas wind farm,Wind,296.4,"MW, basis not stated",operating,2023.0,ENGIE SA [100%],Engie Energía Perú,-14.6517,-75.9008,gem_wind
+260402,San Juan de Marcona wind farm,Wind,135.7,"MW, basis not stated",operating,2024.0,Acciona Energía SAU [100%],Energia Renovable del Sur,-15.4107,-75.0683,gem_wind
+260404,Tres Hermanas wind farm,Wind,97.0,"MW, basis not stated",operating,2016.0,Sigma Fondo de Inversión en Infraestructura – Sigma FI [100%],Cobra Group,-15.3961,-75.0702,gem_wind
+260405,Wayra wind farm (Peru),Wind,309.0,"MW, basis not stated",operating,2018.0,Enel Generación Perú SAA [100%]; Actis LLP [100%],Enel Perú,-14.829,-74.9434,gem_wind
+268611,Cahua Pativilca hydroelectric plant,Hydro,43.0,"MW, basis not stated",operating,1967.0,Statkraft AS,,-10.5736,-77.3131,gem_hydro
+268612,Callahuanca hydroelectric plant,Hydro,84.0,"MW, basis not stated",operating,1938.0,Actis LLP,,-11.8366,-76.6223,gem_hydro
+268614,Carhuaquero hydroelectric plant,Hydro,110.0,"MW, basis not stated",operating,1991.0,Orazul Energy Peru SA [100%],,-6.6108,-79.2394,gem_hydro
+268615,Cerro Del Águila hydroelectric plant,Hydro,525.0,"MW, basis not stated",operating,2016.0,Kallpa Generación SA [100%],,-12.2408,-74.7011,gem_hydro
+268616,Chaglla hydroelectric plant,Hydro,456.0,"MW, basis not stated",operating,2016.0,Empresa Generación Huallaga SA [100%],,-9.5993,-75.8866,gem_hydro
+268618,Cheves hydroelectric plant,Hydro,176.0,"MW, basis not stated",operating,2015.0,Statkraft [100%],Statkraft,-10.8849,-76.975,gem_hydro
+268620,Churo hydroelectric plant,Hydro,40.0,"MW, basis not stated",construction,,RC Hydro,,-12.4923,-75.9283,gem_hydro
+268622,Gallito Ciego hydroelectric plant,Hydro,38.0,"MW, basis not stated",operating,1997.0,Statkraft AS,,-7.2389,-79.2134,gem_hydro
+268623,Huampaní hydroelectric plant,Hydro,31.0,"MW, basis not stated",operating,,Orygen Perú SAA,,-11.9731,-76.7751,gem_hydro
+268624,Huanza hydroelectric plant,Hydro,96.0,"MW, basis not stated",operating,2014.0,Conenhua SA [100%],,-11.6566,-76.4807,gem_hydro
+268626,La Virgen hydroelectric plant,Hydro,84.0,"MW, basis not stated",operating,2021.0,Peruana de Energía SAA [100%],Peruana de Energía,-11.1611,-75.4259,gem_hydro
+268628,Malpaso hydroelectric plant (Peru),Hydro,48.0,"MW, basis not stated",operating,1936.0,Statkraft AS,Statkraft,-11.4174,-76.0356,gem_hydro
+268629,Mantaro hydroelectric plant,Hydro,798.0,"MW, basis not stated",operating,1973.0,Electroperú SA [100%],,-12.3537,-74.6556,gem_hydro
+268630,Marañon hydroelectric plant,Hydro,88.0,"MW, basis not stated",operating,2016.0,Celepsa Renovables SRL [100%],,-9.5629,-76.7504,gem_hydro
+268632,Moyopampa hydroelectric plant,Hydro,69.0,"MW, basis not stated",operating,1951.0,Actis LLP,,-11.9276,-76.6893,gem_hydro
+268635,San Gabán 1 hydroelectric plant,Hydro,110.0,"MW, basis not stated",operating,1999.0,Empresa de Generación Eléctrica San Gabán SA (ESESG) [100%],,-13.5322,-70.3836,gem_hydro
+268637,San Gabán 3 hydroelectric plant,Hydro,212.0,"MW, basis not stated",operating,2025.0,China Three Gorges CORP (CTG) [100%],,-15.497,-70.1302,gem_hydro
+268638,Santa Teresa hydroelectric plant,Hydro,100.0,"MW, basis not stated",operating,2015.0,Luz del Sur SAA [100%],,-13.1433,-72.5791,gem_hydro
+268640,Yanango hydroelectric plant,Hydro,43.0,"MW, basis not stated",operating,,Chinango SAC,,-11.1873,-75.4657,gem_hydro
+268641,Yaupi hydroelectric plant,Hydro,108.0,"MW, basis not stated",operating,1957.0,Statkraft [100%],Statkraft,-10.7432,-75.5361,gem_hydro
+270236,Poechos I hydroelectric plant,Hydro,15.0,"MW, basis not stated",operating,2004.0,Sindicato Energético (Sinersa),,-4.8394,-80.6499,gem_hydro
+270601,Agroaurora power station,"Other (biomass, waste, geothermal, ...)",38.0,"MW, basis not stated",operating,2012.0,Agroaurora SAC [100%],Agroaurora,-4.9279,-80.8491,gem_bioenergy
+270991,Caña Brava Biomass power station,"Other (biomass, waste, geothermal, ...)",14.0,"MW, basis not stated",operating,2012.0,Bioenergía del Chira SA [100%],Bioenergía del Chira,-4.8505406,-80.9285284,gem_bioenergy
+272612,Maple Ethanol power station,"Other (biomass, waste, geothermal, ...)",37.5,"MW, basis not stated",operating,2012.0,,,-4.9278435,-80.8492425,gem_bioenergy
+272856,Paramonga Aipsa Sugar power station,"Other (biomass, waste, geothermal, ...)",23.0,"MW, basis not stated",operating,,Paramonga Agro Industrial SA [100%],,-10.6741119,-77.8232639,gem_bioenergy
+273078,San Jacinto Agro power station,"Other (biomass, waste, geothermal, ...)",21.7,"MW, basis not stated",operating,2017.0,Agroindustrias San Jacinto SAS [100%],,-9.1464483,-78.2785778,gem_bioenergy
+279137,Eten power station,Oil,184.0,"MW, basis not stated",operating,2015.0,Planta de Reserva Fría de Generación Éten SA [100%],,-6.884571,-79.790077,gem_gogpt
+279139,Ilo power station,Oil,1284.0,"MW, basis not stated",operating,2013.0,ENGIE Energía Perú SA [100%],,-17.77597,-71.18928,gem_gogpt
+279140,Iquitos Nueva power station,Oil,77.7,"MW, basis not stated",operating,2018.0,Genrent del Perú SAC [100%],,-3.64202,-73.2179,gem_gogpt
+279141,Iquitos Wärtsilä power station,Oil,57.3,"MW, basis not stated",operating,1993.0,Electro Oriente SA [100%],,-3.73626,-73.24373,gem_gogpt
+279143,Las Flores power station,Gas,325.0,"MW, basis not stated",operating,2022.0,Kallpa Generación SA [100%],,-12.521695,-76.717369,gem_gogpt
+279144,Malacas power station,Oil,360.8,"MW, basis not stated",operating,1998.0,Enel Generación Piura SA [100%],,-4.538416,-81.26441,gem_gogpt
+279145,Puerto Bravo power station,Oil,616.0,"MW, basis not stated",operating,2016.0,Samay I SA [100%],,-17.039282,-71.977307,gem_gogpt
+279146,Recka power station,Oil,181.3,"MW, basis not stated",operating,2015.0,Sociedad Minera Cerro Verde SAA [100%],,-6.878065,-79.792538,gem_gogpt
+279147,Refineria Talara power station,Gas,102.0,"MW, basis not stated",operating,2024.0,GM Operaciones SAC [100%],,-4.58393,-81.28213,gem_gogpt
+279149,Santo Domingo de los Olleros power station,Gas,334.0,"MW, basis not stated",operating,2018.0,Compañía Eléctrica El Platanal SA [100%],,-12.49248,-76.716578,gem_gogpt
+281569,Paita Industrial power station,Gas,22.2,"MW, basis not stated",operating,2026.0,Generadora Paita Industrial SAC [100%],Generadora Paita Industrial,-5.06374,-81.058823,gem_gogpt
+281570,Pucallpa power station,Oil,45.6,"MW, basis not stated",operating,2016.0,Infraestructuras y Energías del Perú SAC [100%],Infraestructuras y Energías del Perú,-8.351907,-74.581314,gem_gogpt
+281571,San Nicolás (Peru) power station,Oil,69.1,"MW, basis not stated",operating,1964.0,Shougang Generación Eléctrica SAA [100%],Shougang Generación Eléctrica,-15.255293,-75.246741,gem_gogpt

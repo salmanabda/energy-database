@@ -1,0 +1,112 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+6614,Adrar Solar Plant,Solar PV,20.0,MWdc,operating,2015.0,Shariket Kahraba wa Taket Moutadjadida SPA (SKTM) [100%],Shariket Kahraba wa Taket Moutadjadida SPA (SKTM) (شركة الكهرباء و الطاقات المتجددة),27.907633,-0.317364,"gem_gspt, gppd, osm"
+6615,Ain Azel,Solar PV,20.0,"MW, basis not stated",,,,,35.88,5.475,gppd
+6616,Ain Skhouna Solar,Solar PV,30.0,MWdc,operating,2016.0,Shariket Kahraba wa Taket Moutadjadida SPA (SKTM) [100%],Shariket Kahraba wa Taket Moutadjadida SPA (SKTM),34.53225,0.804835,"gem_gspt, gppd, osm"
+6617,Ain El Ibel Solar,Solar PV,20.0,"MW, basis not stated",operating,2016.0,Shariket Kahraba wa Taket Moutadjadida SPA (SKTM) [100%] (شركة الكهرباء و الطاقات المتجددة),Shariket Kahraba wa Taket Moutadjadida SPA (SKTM) (شركة الكهرباء و الطاقات المتجددة),34.342782,3.167542,"gem_gspt, gppd, osm"
+6619,Ain El Mehl Solar,Solar PV,20.0,MWdc,operating,2017.0,Shariket Kahraba wa Taket Moutadjadida SPA (SKTM) [100%],Shariket Kahraba wa Taket Moutadjadida SPA (SKTM),34.861091,4.204071,"gem_gspt, gppd, osm"
+6621,Centrale solaire photovoltaïque de Aoulef,Solar PV,5.0,"MW, basis not stated",,2016.0,,,26.99893,1.33513,"gppd, osm"
+6622,Bir Rebaa Solar PV Plant,Solar PV,10.0,MWac,operating,2018.0,Eni SpA [50%]; Sonatrach SpA; unknown [50%],Eni; Sonatrach,31.21955,8.57484,"gem_gspt, gppd, osm"
+6623,Chelghoum El Aïd,Solar PV,15.0,"MW, basis not stated",,,,,36.225,6.11,gppd
+6624,El Kheneg solar farm,Solar PV,60.0,"MW, basis not stated",operating,2016.0,Shariket Kahraba wa Taket Moutadjadida SPA (SKTM) [100%],China Hydropower Engineering Consulting Group; Shariket Kahraba wa Taket Moutadjadida SPA (SKTM); Sinohydro and Yingli Green Energy Holding,33.727727,2.81059,"gem_gspt, gppd, osm"
+6625,HPC Ouargla solar farm,Solar PV,30.0,MWdc,operating,2017.0,Sonelgaz SpA [100%],Shariket Kahraba wa Taket Moutadjadida SPA (SKTM),32.601752,5.834327,"gem_gspt, gppd, osm"
+6626,Hassi R'mel ISCC,Solar PV,20.0,"MW, basis not stated",,,,,33.123,3.356,gppd
+6628,Hauts Plateaux Est,Solar PV,73.8,"MW, basis not stated",,,,,35.68,5.9861,gppd
+6629,Centrale solaire photovoltaïque d'In Salah,Solar PV,5.0,"MW, basis not stated",,2016.0,,,27.183284,2.504647,"gppd, osm"
+6630,El-Abiodh solar farm,Solar PV,23.0,"MW, basis not stated",operating,2016.0,Shariket Kahraba wa Taket Moutadjadida SPA (SKTM) [100%],Shariket Kahraba wa Taket Moutadjadida SPA (SKTM),32.945113,0.55485,"gem_gspt, gppd, osm"
+6631,Sedrate Leghzal Solar,Solar PV,20.0,MWdc,operating,2016.0,Sonelgaz SpA [100%],Shariket Kahraba wa Taket Moutadjadida SPA (SKTM),33.273722,-0.371958,"gem_gspt, gppd, osm"
+6632,Oued El Kebrit solar farm,Solar PV,15.0,MWdc,operating,2016.0,Shariket Kahraba wa Taket Moutadjadida SPA (SKTM) [100%],Shariket Kahraba wa Taket Moutadjadida SPA (SKTM),35.919007,7.870643,"gem_gspt, gppd, osm"
+6633,Oued el Ma,Solar PV,20.0,"MW, basis not stated",,,,,35.68,5.9861,gppd
+6634,Ras el Oued,Solar PV,20.0,"MW, basis not stated",,,,,36.01,5.035,gppd
+6635,Reggane,Solar PV,5.0,"MW, basis not stated",,,,,26.768,0.137,gppd
+6636,محطة الطاقة الشمسية الضوئية المركزية,Solar PV,13.0,"MW, basis not stated",,2018.0,,شركة الكهرباء والطاقات المتجددة,22.84935,5.450433,"gppd, osm"
+6637,Timimoun,Solar PV,9.0,"MW, basis not stated",,,,,29.22,0.223,gppd
+6638,Centrale solaire photovoltaïque de Tindouf,Solar PV,9.0,"MW, basis not stated",,2015.0,,,27.751838,-8.154302,"gppd, osm"
+6639,Centrale solaire photovoltaïque de Telagh,Solar PV,12.0,"MW, basis not stated",,2016.0,,,34.692564,-0.601202,"gppd, osm"
+6640,Centrale solaire photovoltaïque de Zaouiet Kounta,Solar PV,6.0,"MW, basis not stated",,2016.0,,,27.240466,-0.173807,"gppd, osm"
+24665,Centrale solaire photovoltaïque Kabertène,Solar PV,3.0,"MW, basis not stated",,2015.0,,SKTM,28.451381,-0.046756,osm
+24851,In Guezzam District solar project,Solar PV,5.0,"MW, basis not stated",,,,,19.619704,5.775416,osm
+24852,Bordj Badji Mokhtar Solar Hybrid Plant,Solar PV,10.0,"MW, basis not stated",operating,2024.0,Shariket Kahraba wa Taket Moutadjadida SPA (SKTM) [100%],,21.348981,0.920635,"gem_gspt, osm"
+24853,Bordj Badji Mokhtar District solar project,Solar PV,2.5,"MW, basis not stated",,,,,20.448485,1.818154,osm
+24875,Centrale solaire photovoltaïque de Timimoun,Solar PV,9.0,"MW, basis not stated",,2016.0,,SKTM (Sharikat Kahraba wa Takat Moutadjadida),29.169714,0.246782,osm
+24876,Centrale solaire photovoltaïque de Djanet,Solar PV,3.0,"MW, basis not stated",,2015.0,,Sonelgaz,24.489056,9.460329,osm
+53829,محطة الطاقة الشمسية الضوئية وادي نشو,Solar PV,1.1,"MW, basis not stated",,,,شركة كهرباء وطاقات متجددة,32.600546,3.700392,osm
+53835,Station Photovoltaïque Oued El Ma,Solar PV,2.0,"MW, basis not stated",,2018.0,,SKTM,35.680074,5.986201,osm
+128199,Ain Djasser power plant,Gas,793.6,"MW, basis not stated",operating,2010.0,Société Algérienne de Production de l'Electricité SpA [100%],,35.8678,6.025637,"gem_gogpt, gppd"
+128200,Annaba Port power plant,Gas,72.0,"MW, basis not stated",operating,2010.0,Société Algérienne de Production de l'Electricité SpA [100%],,36.897091,7.771844,"gem_gogpt, gppd"
+128201,Larbaa power plant,Gas,560.0,"MW, basis not stated",operating,2010.0,Société Algérienne de Production de l'Electricité SpA [100%],,36.598949,3.137429,"gem_gogpt, gppd"
+128202,Boufarik 1 power plant,Gas,100.0,"MW, basis not stated",operating,1978.0,Sonelgaz SpA [100%],,36.591646,2.922685,"gem_gogpt, gppd"
+128203,Boufarik 2 power plant,Gas,750.0,"MW, basis not stated",operating,2016.0,Société Algérienne de Production de l'Electricité SpA [100%],,36.596922,2.878541,"gem_gogpt, gppd"
+128204,Boutlélis power station,Gas,450.0,"MW, basis not stated",operating,2019.0,Société Algérienne de Production de l'Electricité SpA [100%],,35.5658,-0.9386,"gem_gogpt, gppd"
+128205,F'Krina power station,Gas,292.0,"MW, basis not stated",operating,2004.0,Société Algérienne de Production de l'Electricité SpA [100%],,35.7666,7.3619,"gem_gogpt, gppd"
+128206,Hadjret En Nouss power plant,Gas,1227.0,"MW, basis not stated",operating,2009.0,Sharikat Kahraba Hadjret En-Nouss SpA [100%],,36.5767,2.0797,"gem_gogpt, gppd"
+128207,Hamma 2 power plant,Gas,468.0,"MW, basis not stated",operating,2002.0,Sonelgaz SpA [100%]; Société Algérienne de Production de l'Electricité SpA [100%],,36.7489,3.0823,"gem_gogpt, gppd"
+128208,Hassi Messaoud Mobile,Gas,72.0,"MW, basis not stated",,2013.0,Sonelgaz Production de l'Electricite,,31.6703,6.0531,gppd
+128209,Hassi Messaoud Nord 3 power plant,Gas,660.0,"MW, basis not stated",operating,2015.0,Société Algérienne de Production de l'Electricité SpA [100%],,31.805889,5.996306,"gem_gogpt, gppd"
+128210,Hassi Messaoud Nord 2 power plant,Gas,200.0,"MW, basis not stated",operating,1988.0,Société Algérienne de Production de l'Electricité SpA [100%],,31.787607,6.051812,"gem_gogpt, gppd"
+128211,Hassi Messoud Ouest power plant,Gas,492.0,"MW, basis not stated",operating,1999.0,Société Algérienne de Production de l'Electricité SpA [100%],,31.7609,6.023,"gem_gogpt, gppd"
+128212,Ighil Emda hydroelectric plant,Hydro,24.0,"MW, basis not stated",operating,1952.0,Sonelgaz SpA,,36.4749,5.2705,"gem_hydro, gppd"
+128213,Jijel power station,Gas,588.0,"MW, basis not stated",operating,1992.0,Société Algérienne de Production de l'Electricité SpA [100%],,36.8139,5.876,"gem_gogpt, gppd"
+128214,Kahrama power station,Gas,345.0,"MW, basis not stated",operating,2005.0,Kahrama SpA [100%],,35.806393,-0.247637,"gem_gogpt, gppd"
+128215,Koudiet Eddraouch power plant,Gas,1200.0,"MW, basis not stated",operating,2013.0,Shariket Karhaba Koudiet Eddraouch SpA [100%],,36.885,8.0778,"gem_gogpt, gppd"
+128216,Labreg power plant,Gas,420.0,"MW, basis not stated",operating,2015.0,Société Algérienne de Production de l'Electricité SpA [100%],,34.503822,6.982111,"gem_gogpt, gppd"
+128217,Marsat El Hadjadj Steam power plant,Gas,840.0,"MW, basis not stated",operating,1982.0,Société Algérienne de Production de l'Electricité SpA [100%],,35.8,-0.1924,"gem_gogpt, gppd"
+128218,Hassasna-Mers El Hadjadj Power Plant,Gas,184.0,"MW, basis not stated",operating,,Sonelgaz SpA [100%],,35.766621,-0.167885,"gem_gogpt, gppd"
+128219,M'Sila power station,Gas,730.0,"MW, basis not stated",operating,1989.0,Société Algérienne de Production de l'Electricité SpA [100%],,35.708885,4.476781,"gem_gogpt, gppd"
+128220,Ras Djinet power plant,Gas,1872.0,"MW, basis not stated",operating,1986.0,Société Algérienne de Production de l'Electricité SpA [100%],,36.849894,3.699716,"gem_gogpt, gppd"
+128221,Ravin Blanc power plant,Gas,133.0,"MW, basis not stated",operating,1965.0,Société Algérienne de Production de l'Electricité SpA [100%],,35.7095,-0.6319,"gem_gogpt, gppd"
+128222,Relizane power plant,Gas,465.0,"MW, basis not stated",operating,2010.0,Société Algérienne de Production de l'Electricité SpA [100%],,35.7835,0.5407,"gem_gogpt, gppd"
+128223,Berrouaghia power plant,Gas,489.0,"MW, basis not stated",operating,2007.0,Shariket Kahraba Berrouaghia SpA [100%],,36.140101,2.93022,"gem_gogpt, gppd"
+128224,Skikda Combined-Cycle power plant,Gas,880.0,"MW, basis not stated",operating,2006.0,Shariket Kahraba Skikda SpA [100%],,36.8789,6.9366,"gem_gogpt, gppd"
+128225,Hassi R'Mel ISCC power station,Gas,120.0,"MW, basis not stated",operating,2011.0,Sonatrach SpA [100%],,33.125166,3.356092,"gem_gogpt, gppd"
+128226,Skikda Steam Gas power plant,Gas,262.0,"MW, basis not stated",operating,1975.0,Société Algérienne de Production de l'Electricité SpA [100%],,36.879709,6.935115,"gem_gogpt, gppd"
+128227,Terga power plant,Gas,1200.0,"MW, basis not stated",operating,2012.0,Shariket Kahraba Terga SpA [100%],,35.460867,-1.228057,"gem_gogpt, gppd"
+128228,Tiaret power plant,Gas,300.0,"MW, basis not stated",operating,1988.0,Société Algérienne de Production de l'Electricité SpA [100%],,35.3396,1.3562,"gem_gogpt, gppd"
+128229,Tilghemt I power plant,Gas,330.0,"MW, basis not stated",operating,1988.0,Société Algérienne de Production de l'Electricité SpA [100%]; Algerian Energy Company SpA [100%],,32.934046,3.264758,"gem_gogpt, gppd"
+128230,Tilghemt II power plant,Gas,368.0,"MW, basis not stated",operating,2018.0,Société Algérienne de Production de l'Electricité SpA [100%],,33.140979,3.365869,"gem_gogpt, gppd"
+172735,Parc Photovoltaïque d’El Foulia,Solar PV,300.0,"MW, basis not stated",,2026.0,,,33.706292,6.698433,osm
+181925,OneCloud,Data center,,,,,,,36.46174,4.544258,osm_dc
+186884,Beni Ounif solar farm,Solar PV,50.0,MWdc,construction,,Sonelgaz SpA,Amimer Energie,31.5687,-0.7868,gem_gspt
+186886,Biskra solar farm,Solar PV,230.0,"MW, basis not stated",construction,2026.0,Sonelgaz SpA [100%],,34.7205,5.2727,gem_gspt
+186888,Béchar solar farm,Solar PV,80.0,"MW, basis not stated",construction,,Sonelgaz SpA [100%],,31.6167,-2.2167,gem_gspt
+186890,El Oued solar farm,Solar PV,280.0,"MW, basis not stated",construction,2026.0,Sonelgaz SpA [100%],China State Construction Engineering,33.3665,6.8783,gem_gspt
+186892,Fadel solar farm,Solar PV,220.0,"MW, basis not stated",construction,,,,35.6076,6.7468,gem_gspt
+186893,Foulia solar farm,Solar PV,300.0,MWdc,construction,2026.0,Sonelgaz SpA,China State Construction Engineering,33.2873,7.1725,gem_gspt
+186894,Gara Djebilet Mine solar farm,Solar PV,200.0,"MW, basis not stated",construction,2026.0,Sonelgaz SpA,,26.8911,-7.1709,gem_gspt
+186896,Laghouat (Özgün İnşaat) solar farm,Solar PV,362.0,MWdc,construction,2026.0,,,33.8889,2.8329,gem_gspt
+186897,Laghouat solar farm,Solar PV,200.0,"MW, basis not stated",construction,,Sonelgaz SpA [100%],,33.8598,2.918,gem_gspt
+186898,M'Sila solar farm,Solar PV,220.0,"MW, basis not stated",construction,,Sonelgaz SpA [100%],,35.6869,4.5077,gem_gspt
+186899,Makman Ben Ammar Makman Ben Amer District solar project,Solar PV,3.5,MWac,operating,2024.0,,,33.7604,-0.742,gem_gspt
+186901,Ouled Djellal solar farm,Solar PV,80.0,"MW, basis not stated",construction,,Sonelgaz SpA,CWE-HXCC-YRED,34.4639,5.0551,gem_gspt
+186902,Ouled Fadel solar farm,Solar PV,80.0,"MW, basis not stated",construction,,,Sonelgaz,36.4175,5.2684,gem_gspt
+186904,Tendla solar farm,Solar PV,200.0,"MW, basis not stated",construction,,,,33.7022,5.8055,gem_gspt
+248183,Kabertene wind farm,Wind,10.0,"MW, basis not stated",operating,2014.0,Shariket Kahraba wa Taket Moutadjadida SPA (SKTM) [100%],Sonelgaz,28.4624,-0.0576,gem_wind
+265022,Darguinah hydroelectric plant,Hydro,72.0,"MW, basis not stated",operating,1952.0,Sonelgaz SpA,,36.5416,5.341,gem_hydro
+265023,Mansouria hydroelectric plant,Hydro,100.0,"MW, basis not stated",operating,1963.0,Sonelgaz SpA [100%],Sonelgaz,36.6797,5.5033,gem_hydro
+276596,Ain Arnet power plant,Gas,1014.0,"MW, basis not stated",operating,2019.0,Société Algérienne de Production de l'Electricité SpA [100%],,36.157607,5.206548,gem_gogpt
+276598,Amizour TG Mobile Central power plant,Gas,184.0,"MW, basis not stated",operating,2014.0,Sonelgaz SpA [100%],,36.651709,4.879313,gem_gogpt
+276600,BARAKI Mobile power plant,Gas,180.0,"MW, basis not stated",operating,2014.0,Société Algérienne de Production de l'Electricité SpA [100%],,36.671905,3.100839,gem_gogpt
+276601,Bab-Ezzouar power plant,Gas,96.0,"MW, basis not stated",operating,1978.0,Sonelgaz SpA [100%],,36.729681,3.187886,gem_gogpt
+276602,Bechar Mobile power plant,Gas,100.0,"MW, basis not stated",operating,2022.0,Sonelgaz SpA [100%],,31.621237,-2.171935,gem_gogpt
+276603,Bellara power station,Gas,1400.0,"MW, basis not stated",operating,2022.0,Société Algérienne de Production de l'Electricité SpA [100%],,36.739578,6.251014,gem_gogpt
+276604,Beni Abbes Mobile power plant,Gas,160.0,"MW, basis not stated",construction,,Sonelgaz SpA [100%],,30.080728,-2.271364,gem_gogpt
+276609,Djelfa power station,Gas,1200.0,"MW, basis not stated",construction,2026.0,Société Algérienne de Production de l'Electricité SpA [100%],,35.439261,2.96076,gem_gogpt
+276610,El Barkah Mobile Power Plant,Gas,160.0,"MW, basis not stated",construction,,Sonelgaz SpA [100%],,27.183923,2.435821,gem_gogpt
+276611,El Menia Mobile power plant,Gas,80.0,"MW, basis not stated",operating,2024.0,Sonelgaz SpA [100%],,30.607515,2.902705,gem_gogpt
+276612,F'KIRINA Mobile power plant,Gas,240.0,"MW, basis not stated",operating,2012.0,Société Algérienne de Production de l'Electricité SpA [100%],,35.666869,6.935115,gem_gogpt
+276617,Hassi Berkine South Gas power station,Gas,400.0,"MW, basis not stated",operating,2001.0,Sonatrach SpA [100%],,30.823292,8.03001,gem_gogpt
+276624,Kais power station,Gas,1266.0,"MW, basis not stated",operating,2019.0,Société Algérienne de Production de l'Electricité SpA [100%],,35.550316,6.869692,gem_gogpt
+276628,M'SILA Mobile power plant,Gas,240.0,"MW, basis not stated",operating,2012.0,Société Algérienne de Production de l'Electricité SpA [100%],,35.71379,4.517005,gem_gogpt
+276630,METKA Mobile power plant,Gas,114.0,"MW, basis not stated",operating,2013.0,Société Algérienne de Production de l'Electricité SpA [100%],,22.868326,5.752214,gem_gogpt
+276632,Mostaganem power station,Gas,950.0,"MW, basis not stated",operating,2024.0,Société Algérienne de Production de l'Electricité SpA [100%],,36.017915,0.127492,gem_gogpt
+276633,Naama power station,Gas,1164.0,"MW, basis not stated",operating,2021.0,Société Algérienne de Production de l'Electricité SpA [100%],,33.475212,-0.343239,gem_gogpt
+276634,Ogla Power Plant,Gas,700.0,"MW, basis not stated",construction,2026.0,Société Algérienne de Production de l'Electricité SpA [100%],,34.98942,7.95184,gem_gogpt
+276635,Oumache power station,Gas,1456.0,"MW, basis not stated",operating,2016.0,Société Algérienne de Production de l'Electricité SpA [100%],,34.441042,5.889285,gem_gogpt
+276645,Tilghemt III power plant,Gas,591.0,"MW, basis not stated",operating,2015.0,Société Algérienne de Production de l'Electricité SpA [100%],,33.136606,3.368582,gem_gogpt
+276646,Zaouiet Kounta Mobile power plant,Gas,192.0,"MW, basis not stated",operating,2019.0,Société Algérienne de Production de l'Electricité SpA [100%],,27.236386,-0.147754,gem_gogpt
+281390,Beni Mered Power Plant,Gas,48.0,"MW, basis not stated",operating,,Sonelgaz SpA [100%],,36.531579,2.847356,gem_gogpt
+281391,Bordj Badji Mokhtar Mobile power station,Gas,17.0,"MW, basis not stated",operating,2025.0,Sonelgaz SpA [100%],Sonelgaz,23.930243,1.372662,gem_gogpt
+281392,Debdeb Mobile power station,Gas,17.0,"MW, basis not stated",operating,2025.0,Sonelgaz SpA [100%],Sonelgaz,29.947143,9.214322,gem_gogpt
+281393,In Guezzam Power Plant,Gas,25.0,"MW, basis not stated",operating,2015.0,,,19.557645,5.777158,gem_gogpt
+281394,PW Mobile power plant,Gas,1050.0,"MW, basis not stated",operating,2011.0,Société Algérienne de Production de l'Electricité SpA [100%],,36.157451,1.32682,gem_gogpt
+281395,Port of Algiers power plant,Gas,80.0,"MW, basis not stated",operating,,Sonelgaz SpA [100%],,36.76632,3.059713,gem_gogpt
+281396,Tin Zaouatine Mobile power station,Gas,17.0,"MW, basis not stated",operating,2025.0,Sonelgaz SpA [100%],Sonelgaz,20.38429,2.818979,gem_gogpt

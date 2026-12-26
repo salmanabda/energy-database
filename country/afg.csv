@@ -1,0 +1,25 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+90625,Kandahar (Zularistan) solar farm,Solar PV,12.0,MWdc,operating,2019.0,Zularistan Ltd [100%],,31.463147,65.875355,"gem_gspt, osm"
+90626,Kandahar (77) solar farm,Solar PV,12.0,MWdc,operating,2015.0,77 Construction Contracting & Trading Co [100%],,31.464599,65.880957,"gem_gspt, osm"
+128184,Kajaki 1 hydroelectric plant,Hydro,52.0,"MW, basis not stated",operating,1975.0,Da Afghanistan Breshna Sherkat,,32.3229,65.1197,"gem_hydro, gppd"
+128185,Mahipar hydroelectric plant,Hydro,66.0,"MW, basis not stated",operating,1967.0,Ministry of Water & Power Afghanistan,,34.556,69.4787,"gem_hydro, gppd"
+128186,Naghlu hydroelectric plant,Hydro,94.0,"MW, basis not stated",operating,1967.0,Ministry of Energy and Water (Afghanistan) [100%],,34.6414,69.7171,"gem_hydro, gppd"
+128187,Nangarhar (Darunta) Hydroelectric Power Plant Afghanistan,Hydro,11.55,"MW, basis not stated",,,,,34.4847,70.3633,gppd
+128188,Northwest Kabul Power Plant Afghanistan,Gas,42.0,"MW, basis not stated",,,,,34.5638,69.1134,gppd
+128189,Pul-e-Khumri Hydroelectric Power Plant Afghanistan,Hydro,6.0,"MW, basis not stated",,,,,35.9416,68.71,gppd
+128190,Sarobi Dam Hydroelectric Power Plant Afghanistan,Hydro,22.0,"MW, basis not stated",,,,,34.5865,69.7757,gppd
+186864,Balkh solar farm,Solar PV,40.0,MWac,construction,,Da Afghanistan Breshna Sherkat [100%],,36.7144,67.121,gem_gspt
+186865,Dehdadi (DABS) solar farm,Solar PV,40.0,"MW, basis not stated",construction,,Da Afghanistan Breshna Sherkat,,36.6505,67.3687,gem_gspt
+186868,Kandahar solar farm,Solar PV,10.0,"MW, basis not stated",operating,2019.0,Dynasty Oil & Gas PVT LTD (DYNASTY) [100%],Dynasty Oil & Gas PVT LTD (DYNASTY),31.4648,65.8863,gem_gspt
+186869,Kang solar project,Solar PV,9.1,MWac,operating,2024.0,,,31.6247,61.7572,gem_gspt
+186870,La‘L Wa Sar Jangal solar project,Solar PV,1.3,MWac,operating,2024.0,,,34.3777,66.0618,gem_gspt
+186871,Naghlu solar farm,Solar PV,22.8,"MW, basis not stated",operating,2026.0,77 Construction Contracting & Trading Co [100%],,34.609,69.7152,gem_gspt
+186872,Shahidi Hassas solar project,Solar PV,1.0,MWac,operating,2024.0,,,32.9217,65.4369,gem_gspt
+248179,Herat wind farm,Wind,43.0,"MW, basis not stated",construction,,77 Construction Contracting & Trading Co [100%],,34.3529,62.204,gem_wind
+265010,Kajaki 2 hydroelectric plant,Hydro,100.0,"MW, basis not stated",operating,2022.0,Da Afghanistan Breshna Sherkat [100%],,32.3226,65.1184,gem_hydro
+265013,Salma hydroelectric plant,Hydro,42.0,"MW, basis not stated",operating,2016.0,Ministry of Water Resources Government of India,,34.3325,63.8239,gem_hydro
+276591,Bayat IPP power station,Gas,40.0,"MW, basis not stated",operating,2019.0,Bayat Power Electricity Services Distributor Co [100%],,36.692494,65.985089,gem_gogpt
+276592,North West Kabul thermal power plant,Oil,95.0,"MW, basis not stated",operating,,Ministry of Energy and Water (Afghanistan) [100%],,34.71811,69.307594,gem_gogpt
+276593,Tarakhil power station,Gas,105.0,"MW, basis not stated",operating,2009.0,United States Agency for International Development [100%],,34.561557,69.294854,gem_gogpt
+276594,Tuti-Maidan power plant,Gas,100.0,"MW, basis not stated",construction,2026.0,Ministry of Mines and Petroleum (Afghanistan) [100%],,37.230611,65.460133,gem_gogpt
+281389,Kandahar City power station,Oil,26.6,"MW, basis not stated",operating,2010.0,Ministry of Energy and Water (Afghanistan) [100%],Da Afghanistan Breshna Sherkat,31.661264,65.817461,gem_gogpt

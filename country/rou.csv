@@ -1,0 +1,258 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+12128,Ariceștii Rahtivani solar farm,Solar PV,37.0,MWdc,construction,,ENGIE Romania SA,,44.94439,25.877804,"gem_gspt, gppd, osm"
+12129,Balcesti,Solar PV,5.5,"MW, basis not stated",,,,,44.362224,24.137372,"gppd, osm"
+12130,Fermă panouri solare,Solar PV,5.0,"MW, basis not stated",,,,,44.92611,26.144454,"gppd, osm"
+12132,Berceni II solar project,Solar PV,9.0,MWdc,operating,2013.0,,,44.936,26.091,"gem_gspt, gppd"
+12133,Bucşani solar project,Solar PV,18.5,MWac,operating,2013.0,,,44.349751,25.635062,"gem_gspt, gppd, osm"
+12134,Butimanu,Solar PV,7.1,"MW, basis not stated",,,,,44.676309,25.880062,"gppd, osm"
+12135,Parc fotovoltaic,Solar PV,7.0,"MW, basis not stated",,,,,44.101221,24.377586,"gppd, osm"
+12136,Cluj N,Solar PV,5.0,"MW, basis not stated",,,,,46.936015,23.782414,"gppd, osm"
+12137,Cluj S,Solar PV,6.0,"MW, basis not stated",,,,,46.880636,23.783182,"gppd, osm"
+12138,Colibași,Solar PV,6.5,"MW, basis not stated",,,,,44.255011,26.237623,"gppd, osm"
+12139,Colibași II,Solar PV,5.0,"MW, basis not stated",,,,,44.258161,26.245995,"gppd, osm"
+12140,Coșereni A,Solar PV,5.0,"MW, basis not stated",,,,,44.663316,26.535476,"gppd, osm"
+12141,Deta A,Solar PV,6.0,"MW, basis not stated",,,,,45.3954,21.19915,"gppd, osm"
+12142,Doba,Solar PV,5.9,"MW, basis not stated",,,,,47.748619,22.72891,"gppd, osm"
+12143,Fierbinti,Solar PV,10.0,"MW, basis not stated",,,,,44.897,27.82,gppd
+12144,Fundulea,Solar PV,7.4,"MW, basis not stated",,,,,44.444946,26.632007,"gppd, osm"
+12145,Centrala Fotovoltaica Isaccea,Solar PV,8.7,"MW, basis not stated",,2012.0,,Gehrlicher Solar,45.248662,28.482856,"gppd, osm"
+12146,Lechința,Solar PV,5.1,"MW, basis not stated",,,,,47.02961,24.350166,"gppd, osm"
+12147,Lehliu,Solar PV,4.3,"MW, basis not stated",,,,,44.4807,26.8104,gppd
+12148,Lehliu 2,Solar PV,10.0,"MW, basis not stated",,,,,44.479216,26.815222,"gppd, osm"
+12149,CEF Măxineni,Solar PV,4.99,"MW, basis not stated",,,,,45.394854,27.671664,"gppd, osm"
+12151,Podari solar project,Solar PV,10.0,MWdc,operating,2013.0,,,44.2197,23.6843,"gem_gspt, gppd"
+12152,Păuleşti,Solar PV,8.0,"MW, basis not stated",,,,,44.963,25.955,gppd
+12153,Sebis solar project,Solar PV,15.0,MWac,operating,2013.0,,,46.428,22.108,"gem_gspt, gppd"
+12154,Miercurea Sibiului solar farm,Solar PV,23.0,MWdc,operating,2013.0,XPV Water Partners [100%],,45.898077,23.742016,"gem_gspt, gppd, osm"
+12155,Slobozia solar farm,Solar PV,38.0,MWac,operating,2013.0,Samsung Group; LJG Green Source Energy Alpha SRL,,43.874465,25.885908,"gem_gspt, gppd, osm"
+12156,Livada solar farm,Solar PV,56.0,MWdc,operating,2013.0,Stargreen Consulting SRL; Energiaprima O&M; Bester Generacion SLU,,47.867144,23.053216,"gem_gspt, gppd, osm"
+12157,Stanesti,Solar PV,5.5,"MW, basis not stated",,,,,43.903045,25.869713,"gppd, osm"
+12158,Târgu Cărbuneşti solar project,Solar PV,20.0,MWdc,operating,2013.0,,,44.933607,23.539001,"gem_gspt, gppd, osm"
+12159,Ucea De Sus solar farm,Solar PV,55.0,MWdc,operating,2014.0,Sunshine Group [100%],Green Vision Seven SR,45.706911,24.692609,"gem_gspt, gppd, osm"
+12160,Ucea de Sus E,Solar PV,6.0,"MW, basis not stated",,,,,45.752,24.716,gppd
+12161,Urziceni,Solar PV,22.6,"MW, basis not stated",,,,,44.714,26.596,gppd
+12162,Vieru,Solar PV,7.2,"MW, basis not stated",,,,,43.878167,25.794117,"gppd, osm"
+12163,Şimnicu de Sus,Solar PV,14.0,"MW, basis not stated",,,,,44.357,23.859,gppd
+79314,Calafat Dolj solar project I,Solar PV,13.8,MWac,operating,2024.0,,,43.978952,22.930368,"gem_gspt, osm"
+79326,Dolj solar project V,Solar PV,2.6,"MW, basis not stated",,,,,44.110027,23.027562,osm
+79327,Dolj solar project X,Solar PV,4.2,"MW, basis not stated",,,,,44.114927,23.05514,osm
+79328,Ferma Solară Cujmir,Solar PV,15.0,"MW, basis not stated",,,,,44.224957,22.896595,osm
+79402,CEF Lipova 1 & 2,Solar PV,11.0,"MW, basis not stated",,,,Solar Green Capital,46.082547,21.653765,osm
+79403,CEF Lipova 4,Solar PV,5.09,"MW, basis not stated",,,,Solar Green Capital,46.07272,21.675212,osm
+79411,Horia solar farm,Solar PV,40.0,MWdc,operating,2024.0,Clean Capital Energy (CCE) [100%],,46.20284,21.439032,"gem_gspt, osm"
+79415,,Solar PV,1.0,"MW, basis not stated",,,,,45.291459,21.940593,osm
+79420,Parc Fotovoltaic Ghelari,Solar PV,6.0,"MW, basis not stated",,,,None,45.721289,22.826945,osm
+79440,Ferma Solara Grojdibodu,Solar PV,10.0,"MW, basis not stated",,,,,43.766822,24.244372,osm
+79507,CEF Malu,Solar PV,3.2,"MW, basis not stated",,,,Alive Energy,43.826818,25.826416,osm
+79512,Izvoarele solar farm,Solar PV,43.0,MWac,operating,2013.0,LJG Green Source Energy Gamma SRL [100%],,43.986535,25.769098,"gem_gspt, osm"
+79554,Călugareni solar farm,Solar PV,63.0,"MW, basis not stated",operating,2023.0,Enel Green Power SpA [100%],,44.091985,25.97315,"gem_gspt, osm"
+79559,Parc fotovoltaic Iepurești,Solar PV,169.0,"MW, basis not stated",,,,Nofar Energy,44.225501,25.893818,osm
+79576,Rătești Solar Park,Solar PV,154.7,"MW, basis not stated",,2023.0,,Econergy,44.709326,25.185393,osm
+79584,CEF 8 MW PI,Solar PV,8.0,"MW, basis not stated",,,,,44.635445,25.753823,osm
+79590,Sun Terminal,Solar PV,2.058,"MW, basis not stated",,2014.0,,Sun Terminal,44.599243,25.908067,osm
+79614,CEF Ileana 2,Solar PV,40.0,"MW, basis not stated",,,,PLOSE S.R.L.,44.462995,26.654336,osm
+79633,Parc fotovoltaic Cojani,Solar PV,20.24,"MW, basis not stated",,,,Saves Enerji A.Ş,45.002948,23.541417,osm
+79658,,Solar PV,23.0,"MW, basis not stated",,,,CIS Energy,46.118537,24.243495,osm
+79661,,Solar PV,4.73,"MW, basis not stated",,2023.0,,Photon Energy,46.297638,23.714964,osm
+79671,CEF 3 Nervia,Solar PV,48.44,"MW, basis not stated",,,,Nova Power & Gas,46.551244,23.844975,osm
+79685,,Solar PV,3.2,"MW, basis not stated",,,,,46.469467,24.384177,osm
+79686,Parc Fotovoltaic Vidrasău,Solar PV,2.8,"MW, basis not stated",,,,SC Solar Energy Park M & S SRL,46.472572,24.40942,osm
+79700,Prahova solar project XX,Solar PV,1.8,MWac,operating,2025.0,,,45.011381,25.8799,"gem_gspt, osm"
+79715,CEF Băltești,Solar PV,11.2,"MW, basis not stated",,2023.0,,Solar Green Capital,45.077804,26.082455,osm
+79720,,Solar PV,3.4,"MW, basis not stated",,,,,45.10699,26.060593,osm
+79721,CEF Gornet,Solar PV,3.7,"MW, basis not stated",,,,Midia Green Energy,45.110892,26.096049,osm
+79722,CEF Baba Ana,Solar PV,11.5,"MW, basis not stated",,2023.0,,Solar Green Capital,44.956658,26.447942,osm
+79729,Stalpu 1,Solar PV,38.0,"MW, basis not stated",,,,,45.087744,26.730187,osm
+79730,Stalpu 2,Solar PV,48.0,"MW, basis not stated",,,,Solar Energy Production SRL,45.091846,26.735715,osm
+79732,Parau solar farm,Solar PV,92.0,"MW, basis not stated",operating,2024.0,Econergy [50%]; RGreen Invest [50%],Econergy;RGreen Invest,45.818013,25.180272,"gem_gspt, osm"
+79734,Stupini,Solar PV,20.0,"MW, basis not stated",,,,Primăria Municipiului Brașov,45.738274,25.59442,osm
+79740,Napelempark,Solar PV,2.2,"MW, basis not stated",,2016.0,,Sepsiszentgyörgy,45.856108,25.718772,osm
+79840,Parc fotovoltaic Salonta,Solar PV,5.5,"MW, basis not stated",,,,Simtel,46.78081,21.507288,osm
+79966,Oradea solar farm,Solar PV,87.0,"MW, basis not stated",construction,2026.0,Econergy [51%],Econergy,47.016074,21.999393,"gem_gspt, osm"
+79969,Bihor solar project XX,Solar PV,1.4,MWac,operating,2017.0,,,47.07095,22.074472,"gem_gspt, osm"
+79983,,Solar PV,101.0,"MW, basis not stated",,,,Shikun & Binui Energy Ltd,47.195605,22.806969,osm
+79984,,Solar PV,4.9,"MW, basis not stated",,2017.0,,,47.185921,22.973488,osm
+80047,,Solar PV,71.0,"MW, basis not stated",,2025.0,,Shikun & Binui Energy,47.816918,22.814183,osm
+80272,Laborator de cercetare INCDTIM,Solar PV,1.0,"MW, basis not stated",,2023.0,,Cluj inovation park,46.821885,23.578376,osm
+80276,CEF Iclod,Solar PV,5.0,"MW, basis not stated",,,,,46.968278,23.793591,osm
+80294,Glodeni solar farm,Solar PV,113.0,MWdc,operating,2024.0,DTEK Group BV,,46.652899,24.565711,"gem_gspt, osm"
+86073,CEF Bărăganul 2,Solar PV,2.4,"MW, basis not stated",,,,,44.804346,27.498783,osm
+86074,CEF Bărăganul 3,Solar PV,2.4,"MW, basis not stated",,,,,44.814889,27.478175,osm
+86075,CEF Bărăganul 1,Solar PV,4.103,"MW, basis not stated",,,,,44.795061,27.506666,osm
+86079,CEF Stăncuța 1 Sud,Solar PV,2.9,"MW, basis not stated",,,,,44.897034,27.820381,osm
+86088,CEF Galbenu,Solar PV,2.449,"MW, basis not stated",,,,,45.216289,27.147886,osm
+86090,CEF Urleasca,Solar PV,2.76,"MW, basis not stated",,,,,45.122437,27.64479,osm
+86098,CEF Stăncuța 3 Vest,Solar PV,2.9,"MW, basis not stated",,,,,44.90572,27.797063,osm
+86099,CEF Stăncuța 2 Nord,Solar PV,2.9,"MW, basis not stated",,,,,44.899966,27.820678,osm
+86100,CEF Unirea,Solar PV,2.76,"MW, basis not stated",,,,,45.105852,27.789859,osm
+86107,Parc Fotovoltaic Măcin,Solar PV,5.0,"MW, basis not stated",,,,,45.240101,28.154491,osm
+86110,Galați solar project,Solar PV,1.0,MWac,operating,2025.0,,,45.678011,27.954957,"gem_gspt, osm"
+86114,Babadag Solar Power Plant,Solar PV,80.0,"MW, basis not stated",,,,,44.900501,28.709334,osm
+86120,Centrala Fotovoltaică Beștepe,Solar PV,1.1,"MW, basis not stated",,,,,45.056438,29.001461,osm
+86140,,Solar PV,1.0,"MW, basis not stated",,,,Aeroportul Iasi,47.16956,27.624791,osm
+88193,Teiuș solar farm,Solar PV,60.0,"MW, basis not stated",operating,2025.0,Eurowind Energy A/S,Eurowind Energy,46.217769,23.699941,"gem_gspt, osm"
+88195,CEF Hoghiz,Solar PV,15.0,"MW, basis not stated",,,,Vis Solaris 2011,45.976737,25.312362,osm
+141775,Gilceag hydroelectric plant,Hydro,149.0,"MW, basis not stated",operating,1980.0,SC Hidroelectrica [100%],,45.5879,23.6279,"gem_hydro, gppd"
+141776,Lotru hydroelectric plant,Hydro,509.0,"MW, basis not stated",operating,1972.0,SC Hidroelectrica [100%],,45.447,23.7682,"gem_hydro, gppd"
+141777,Mariselu hydroelectric plant,Hydro,215.0,"MW, basis not stated",operating,1977.0,SC Hidroelectrica [100%],,46.6679,23.059,"gem_hydro, gppd"
+141778,HPP Portile de Fier I,Hydro,1161.0,"MW, basis not stated",,1972.0,,,44.6733,22.532,gppd
+141779,HPP Portile de Fier II,Hydro,245.0,"MW, basis not stated",,,,,44.3074,22.5672,gppd
+141780,Raul Mare hydroelectric plant,Hydro,210.0,"MW, basis not stated",operating,1986.0,SC Hidroelectrica [100%],,45.3391,22.7213,"gem_hydro, gppd"
+141781,HPP Ruieni,Hydro,138.0,"MW, basis not stated",,,,,45.426,22.4757,gppd
+141782,Stejaru hydroelectric plant,Hydro,151.0,"MW, basis not stated",operating,1960.0,SC Hidroelectrica [100%],,46.9386,26.1029,"gem_hydro, gppd"
+141783,Susag hydroelectric plant,Hydro,149.0,"MW, basis not stated",operating,1984.0,SC Hidroelectrica [100%],,45.6892,23.6094,"gem_hydro, gppd"
+141784,Vidraru hydroelectric plant,Hydro,219.0,"MW, basis not stated",operating,1966.0,SC Hidroelectrica [100%],,45.3666,24.6306,"gem_hydro, gppd"
+141785,Iasi-2 power station,Coal,60.0,"MW, basis not stated",retired,1986.0,SC CET Iaşi SA,,47.1473,27.7172,gppd
+141786,Isalnita power station,Coal,630.0,"MW, basis not stated",mothballed,1988.0,SC Complexul Energetic Craiova,,44.3886,23.718,gppd
+141787,Mintia-Deva power station,Coal,1075.0,"MW, basis not stated",retired,1976.0,SC Complex Energetic Hunedoara,,45.9134,22.8254,gppd
+141788,Cernavodă nuclear power plant,Nuclear,1411.0,"MW, basis not stated",operating,1996.0,Ministerul Economiei; Comertului Si Mediului De Afaceri [100%],Societatea Nationala Nuclearelectrica,44.3205,28.0598,"gem_nuclear, gppd"
+141789,Paroseni power station,Coal,150.0,"MW, basis not stated",operating,1964.0,Complexul Energetic Hunedoara SA [100%],,45.366101,23.261351,"gem_coal, gppd"
+141790,Rovinari power station,Coal,990.0,"MW, basis not stated",operating,1976.0,Complexul Energetic Oltenia SA [100%],,44.910633,23.134754,"gem_coal, gppd"
+141791,Salbatica wind farm,Wind,140.0,"MW, basis not stated",operating,2011.0,Enel Green Power SpA [100%],Enel Green Power,45.0251,28.8558,"gem_wind, gppd"
+141792,TPP  Braila,Gas,413.0,"MW, basis not stated",,,,,45.166,27.9235,gppd
+141793,Brazi power station,Gas,286.0,"MW, basis not stated",operating,1973.0,Termo Ploiesti SRL [100%],,44.88306,26.00915,"gem_gogpt, gppd"
+141794,Bucharest-Sud power station,Gas,200.0,"MW, basis not stated",operating,1966.0,Electrocentrale Bucureşti SA [100%],,44.4233,25.979,"gem_gogpt, gppd"
+141795,Bucharest-Vest power station,Gas,436.3,"MW, basis not stated",operating,1976.0,Electrocentrale Bucureşti SA [100%],,44.40582,26.15565,"gem_gogpt, gppd"
+141796,Petrom Brazi power station,Gas,920.0,"MW, basis not stated",operating,2001.0,OVM Petrom [100%],,44.880334,25.99896,"gem_gogpt, gppd"
+141797,Craiova II power station,Coal,300.0,"MW, basis not stated",operating,1987.0,Complexul Energetic Craiova SA [100%],,44.34294,23.81076,"gem_coal, gppd"
+141798,TPP Drobeta,Coal,313.0,"MW, basis not stated",,,,,44.6751,22.6878,gppd
+141799,Galati power station,Gas,375.0,"MW, basis not stated",operating,1975.0,SC Electrocentrale Galati SA [100%],,45.436,27.9814,"gem_gogpt, gppd"
+141800,Govora power station,Coal,100.0,"MW, basis not stated",operating,1986.0,SC CET Govora SA [100%],,45.039047,24.287572,"gem_coal, gppd"
+141801,Iernut power station,Gas,200.0,"MW, basis not stated",operating,1966.0,Romgaz SA [100%],,46.4677,24.1833,"gem_gogpt, gppd"
+141802,TPP Oradea,Coal,170.0,"MW, basis not stated",retired,,,,47.0842,21.8928,gppd
+141803,Bucharest Progresu power station,Gas,110.0,"MW, basis not stated",operating,1987.0,Electrocentrale Bucureşti SA [100%],,44.3717,26.10628,"gem_gogpt, gppd"
+141804,Turceni power station,Coal,660.0,"MW, basis not stated",operating,1981.0,Complexul Energetic Oltenia SA [100%],,44.669722,23.407778,"gem_coal, gppd"
+141805,Valea Nucarilor wind farm,Wind,70.0,"MW, basis not stated",operating,2011.0,Enel Green Power Romania SRL [100%],Enel Green Power,45.0451,28.9607,"gem_wind, gppd"
+141806,Fântânele – Cogealac wind farm,Wind,252.0,"MW, basis not stated",operating,2012.0,Macquarie Infrastructure and Real Assets Inc [100%],CEZ,44.6091,28.567,"gem_wind, gppd"
+173476,Nufărul,Solar PV,10.0,MWdc,,,,,44.265246,24.395028,osm
+181187,Digi (RCS & RDS) Craiova,Data center,,,,,,Digi România SA,44.317607,23.801023,osm_dc
+181385,PANOURI SOLARE REDEA DATACENTER,Data center,,,,,,,44.074474,24.295263,osm_dc
+181463,RCAST Hosting,Data center,,,,,,,45.426602,28.044302,osm_dc
+181522,,Data center,,,,,,,46.957367,25.7599,osm_dc
+181732,Orange HDC Astra,Data center,,,,,,Orange România,45.648994,25.619712,osm_dc
+237856,Bucharest solar project I,Solar PV,1.0,MWac,operating,2025.0,,,44.3627,26.1297,gem_gspt
+237859,Chișineu-Criș solar farm,Solar PV,54.0,MWdc,operating,2025.0,NEPI Rockcastle,,46.5313,21.5255,gem_gspt
+237860,Corbii Mari solar farm,Solar PV,265.0,"MW, basis not stated",construction,,Nofar Energy,,44.5437,25.5041,gem_gspt
+237864,Giurgiu (Core Value Capital) solar farm,Solar PV,50.0,"MW, basis not stated",operating,2014.0,Core Value Capital [100%],,44.7084,25.8888,gem_gspt
+237865,Giurgiu (Simtel) solar farm,Solar PV,40.0,MWdc,construction,,Simtel Team [100%],,44.7084,25.8888,gem_gspt
+237868,Ialomița solar project I,Solar PV,1.2,MWac,operating,2025.0,,,44.7368,26.5711,gem_gspt
+237869,Iancu Jianu solar farm,Solar PV,58.0,MWdc,construction,,Econergy [100%],,44.4859,24.0649,gem_gspt
+237870,Iaz solar farm,Solar PV,48.0,"MW, basis not stated",operating,2014.0,SC Metalluk SRL [100%],,45.7558,21.5522,gem_gspt
+237874,Melinesti-Goesti solar farm,Solar PV,32.0,MWdc,construction,2026.0,Econergy [100%],,44.543,23.726,gem_gspt
+237880,Ratesti solar farm,Solar PV,153.0,MWdc,operating,2023.0,Econergy [50%]; Nofar Energy [50%],Econergy,44.7084,25.8888,gem_gspt
+237881,Rovinari Est solar farm,Solar PV,110.0,MWdc,construction,2026.0,Complexul Energetic Oltenia SA [50%]; OVM Petrom [50%],,44.4491,23.8688,gem_gspt
+237882,Răscăeți solar farm,Solar PV,80.0,MWdc,construction,,MET Group,,44.5918,25.7391,gem_gspt
+237884,Scurtu Mare solar farm,Solar PV,55.0,MWdc,operating,2025.0,RGreen Invest [49%]; Econergy [51%],,44.3433,25.2686,gem_gspt
+237887,Sărmășag solar farm,Solar PV,51.4,"MW, basis not stated",operating,2024.0,Enery Development GmbH,,46.9672,22.0125,gem_gspt
+237889,Tismana solar farm,Solar PV,260.0,MWdc,construction,2026.0,Complexul Energetic Oltenia SA [50%]; OVM Petrom [50%],Complexul Energetic Oltenia,44.4491,23.8688,gem_gspt
+237892,Uzunu solar farm,Solar PV,46.0,"MW, basis not stated",operating,2014.0,MBG Energie Rinnovabili SRL [100%],,44.7084,25.8888,gem_gspt
+237893,Văcărești solar farm,Solar PV,126.0,MWdc,operating,2025.0,DTEK,,44.8546,25.4924,gem_gspt
+260793,Adamdel wind farm,Wind,484.0,"MW, basis not stated",operating,,Nero Renewables [100%],,45.9852,24.6859,gem_wind
+260794,Agighiohl Valea Nucarilor wind farm,Wind,35.0,"MW, basis not stated",operating,2010.0,Enel Green Power Romania SRL [100%],Enel Green Power Romania,45.0397,28.9435,gem_wind
+260795,Albesti wind farm,Wind,28.0,"MW, basis not stated",operating,2013.0,SC Sibioara Wind Farm SRL [100%],EDP Renováveis,46.5006,27.856,gem_wind
+260796,Alpha Wind Nord wind farm,Wind,81.0,"MW, basis not stated",operating,2017.0,SC Verbund Wind Power Romania SRL [100%],Alpha Wind Srl,45.9852,24.6859,gem_wind
+260797,Auseu-Borod wind farm,Wind,65.0,"MW, basis not stated",operating,2012.0,Alerion Clean Power [100%],,46.9672,22.0125,gem_wind
+260798,Babadag wind farm,Wind,66.0,"MW, basis not stated",operating,2012.0,Eviva Nalbant [100%],Martifer Renewables,44.9147,28.6831,gem_wind
+260799,Baia Holrom wind farm,Wind,17.0,"MW, basis not stated",operating,2011.0,RNV Group [100%],Holrom Renewable Energy,45.9852,24.6859,gem_wind
+260800,Baleni wind farm,Wind,50.0,"MW, basis not stated",operating,2013.0,SC Alizeu Eolian SA [100%],General Electric,45.8011,27.7854,gem_wind
+260801,Banca wind farm,Wind,300.0,"MW, basis not stated",operating,2012.0,ProWind GmbH [100%],,45.9852,24.6859,gem_wind
+260802,Beidaud wind farm,Wind,128.0,"MW, basis not stated",operating,2010.0,Eólica Dobrogea SRL [100%],,45.9852,24.6859,gem_wind
+260803,Casimcea Verbund wind farm,Wind,200.0,"MW, basis not stated",operating,2012.0,Verbund AG [100%],Verbund,45.9852,24.6859,gem_wind
+260804,Casimcea wind farm,Wind,20.0,"MW, basis not stated",operating,2015.0,ElectriCom LLC [100%],ElectriCom,45.9852,24.6859,gem_wind
+260805,Cee Nicolae Balcescu wind farm,Wind,10.0,"MW, basis not stated",operating,,,Monsson,45.9852,24.6859,gem_wind
+260806,Cerna wind farm,Wind,18.0,"MW, basis not stated",operating,,Energia Verde Ventuno [100%],,45.0757,28.3294,gem_wind
+260807,Cernavoda-Pestera wind farm,Wind,138.0,"MW, basis not stated",operating,2011.0,Cernavoda Power SRL [100%],EDPR Renewable Energy Sources of Greece 1 Sole Proprietorship,44.3379,28.0336,gem_wind
+260808,Chirnogeni wind farm,Wind,80.0,"MW, basis not stated",operating,2013.0,Enercap Power Fund; Margeruite Fund; Joannou & Paraskevaides Ltd,EP Global Energy,43.8904,28.1681,gem_wind
+260809,Cobadin wind farm,Wind,26.0,"MW, basis not stated",operating,2012.0,Global Wind Power [100%],EDP Renováveis,44.1118,28.222,gem_wind
+260810,Corugea wind farm,Wind,70.0,"MW, basis not stated",operating,2011.0,Enel SpA [100%],Enel,45.9852,24.6859,gem_wind
+260811,Crucea North wind farm,Wind,108.0,"MW, basis not stated",operating,2014.0,Hidroelectrica [100%],Hidroelectrica,44.5353,28.2325,gem_wind
+260812,Cudalbi wind farm,Wind,10.0,"MW, basis not stated",operating,,,Bridge Construct,45.7696,27.6895,gem_wind
+260813,Curcubata wind farm,Wind,12.0,"MW, basis not stated",operating,2016.0,Energo Proiect SRL [100%],Holrom,46.4297,22.6796,gem_wind
+260814,Cwp Independenta I Wind Farm wind farm,Wind,226.0,"MW, basis not stated",operating,2013.0,Continental Wind Partners [100%],,46.9111,27.2408,gem_wind
+260815,Deleni (PPC) wind farm,Wind,140.0,"MW, basis not stated",construction,,PPC Renewables SA,,46.5189,27.7624,gem_wind
+260816,Dorobantu wind farm,Wind,45.0,"MW, basis not stated",operating,2014.0,Omv Petrom Wind Power [100%],Omv Petrom Wind Power,44.4072,28.2823,gem_wind
+260817,Facaeni wind farm,Wind,132.0,"MW, basis not stated",operating,2015.0,SC Lalomita Power SRL [100%],SC Ialomita Power,44.5454,27.7601,gem_wind
+260818,Falciu wind farm,Wind,198.0,"MW, basis not stated",operating,2012.0,,Compagnia Finanziaria De Benedetti SPA (Cofide); Verbund Wind Power Romania,45.9852,24.6859,gem_wind
+260820,Fântânele wind farm,Wind,347.0,"MW, basis not stated",operating,2012.0,Macquarie Infrastructure and Real Assets Inc [100%],CEZ,44.6091,28.567,gem_wind
+260821,Gebelesis Enel wind farm,Wind,27.0,"MW, basis not stated",operating,2012.0,,Enel,45.9852,24.6859,gem_wind
+260822,Gebelesis Erg wind farm,Wind,70.0,"MW, basis not stated",operating,2013.0,ERG SpA [100%],ERG,45.4339,27.9979,gem_wind
+260823,Gemenele wind farm,Wind,48.0,"MW, basis not stated",operating,2024.0,ENGIE Romania SA,ENGIE,45.2676,27.6709,gem_wind
+260824,Grebanu wind farm,Wind,10.0,"MW, basis not stated",operating,2011.0,,Eolian Centre,45.4111,26.9323,gem_wind
+260825,Green Breeze wind farm,Wind,99.2,"MW, basis not stated",construction,,Nala Renewables,,45.4688,27.997,gem_wind
+260826,Iberdrola Cogealac wind farm,Wind,322.0,"MW, basis not stated",operating,2012.0,Iberdrola SA [100%],,45.9852,24.6859,gem_wind
+260827,Iberdrola Piatra wind farms,Wind,64.0,"MW, basis not stated",operating,2013.0,Iberdrola SA [100%],,44.5245,28.3922,gem_wind
+260828,Iberdrola Sacele wind farm,Wind,162.0,"MW, basis not stated",operating,2013.0,Iberdrola SA [100%],,44.5245,28.3922,gem_wind
+260829,Insuratei wind farm,Wind,10.0,"MW, basis not stated",operating,,SC Soft Group SRL [100%],,44.9166,27.608,gem_wind
+260830,Istria wind farm,Wind,74.0,"MW, basis not stated",operating,2012.0,Eólica Dobrogea SRL [100%],,45.9852,24.6859,gem_wind
+260831,Mihai Viteazu wind farm,Wind,94.0,"MW, basis not stated",operating,2012.0,Eolica Dobrogea One SA [100%],Iberdrola Renovables Energia; Monsson,44.6408,28.618,gem_wind
+260832,Mireasa wind farm,Wind,60.0,"MW, basis not stated",operating,2015.0,Mireasa Energies [100%]; Eco Power Wind SRL [100%],Monsson,44.5,28.35,gem_wind
+260833,Moldova Noua wind farm,Wind,48.0,"MW, basis not stated",operating,2012.0,Enel Green Power Romania SRL [100%],Enel,44.6785,21.7114,gem_wind
+260834,Monsson Orsova wind farm,Wind,35.0,"MW, basis not stated",operating,2012.0,Toplet Energy [100%],,44.4491,23.8688,gem_wind
+260835,Monsson Serbotesti wind farm,Wind,150.0,"MW, basis not stated",operating,2012.0,Monsson; Continental Wind Partners,,46.9111,27.2408,gem_wind
+260836,Nalbant wind farm,Wind,14.0,"MW, basis not stated",operating,2014.0,Premier Energy [100%],Enex,45.0446,28.6194,gem_wind
+260837,Pantelimon wind farm,Wind,123.0,"MW, basis not stated",operating,2013.0,Monsson [100%],Ewind,44.5221,28.316,gem_wind
+260838,Pecineaga wind farm,Wind,48.0,"MW, basis not stated",operating,2025.0,Eurowind Energy A/S [100%],Siemens Gamesa Renewable Energy,43.8959,28.4944,gem_wind
+260839,Pestera Sorgenia wind farm,Wind,50.0,"MW, basis not stated",operating,2012.0,Compagnia Finanziaria De Benedetti SPA (Cofide); Verbund Wind Power Romania SRL,,45.9852,24.6859,gem_wind
+260840,Pestera wind farm,Wind,90.0,"MW, basis not stated",operating,2013.0,Renovatio Power SRL [100%],Pestera Wind Farm,44.3379,28.0336,gem_wind
+260841,Ruginoasa wind farm,Wind,60.0,"MW, basis not stated",operating,2024.0,DTEK Renewables; Moldova Eolian,Vestas,47.2403,26.8363,gem_wind
+260843,Sarichioi wind farm,Wind,33.0,"MW, basis not stated",operating,2012.0,EDPR Renewable Energy Sources of Greece 1 Sole Proprietorship [100%],,45.0073,28.8445,gem_wind
+260844,Silistea wind farm,Wind,25.0,"MW, basis not stated",operating,2012.0,SC Romconstruct Top SRL [100%],Monsson,44.3818,28.171,gem_wind
+260845,Stejaru wind farm,Wind,34.0,"MW, basis not stated",operating,2014.0,EcoEnergia [100%],Okoenergie,44.1833,24.8833,gem_wind
+260846,Targusor-Zephir wind farm,Wind,179.0,"MW, basis not stated",operating,2012.0,Enel Green Power SRL (fost ELCOMEX EOL SA) [100%]; Enel Green Power SRL (fost Târguşor Wind Farm SA) [100%],Enel,44.5245,28.3922,gem_wind
+260847,Topliceni wind farm,Wind,10.0,"MW, basis not stated",operating,2014.0,,SC M&M 2008 SRL Ploiesti,45.4215,26.9549,gem_wind
+260848,Topolog wind farm,Wind,27.0,"MW, basis not stated",operating,2009.0,Enel Green Power Romania SRL [100%],Enel,44.7203,28.3828,gem_wind
+260849,Topolog-Dorobanţu wind farm,Wind,84.0,"MW, basis not stated",operating,2013.0,Public Power Corporation SA,Land Power,44.914,28.3318,gem_wind
+260851,Ventus Nord-2 wind farm,Wind,69.0,"MW, basis not stated",operating,,Verbund Wind Power Romania SRL [100%],Ventus Renew Romania,45.9852,24.6859,gem_wind
+260852,VIFOR wind farm,Wind,461.0,"MW, basis not stated",construction,2026.0,Rezolv Energy; Low Carbon Investment Management Ltd,,44.4353,26.1022,gem_wind
+260853,Vutcani wind farm,Wind,24.0,"MW, basis not stated",operating,2012.0,EDPR Renewable Energy Sources of Greece 1 Sole Proprietorship [100%],Renovatio Power,46.4996,27.9136,gem_wind
+260854,Windkraft Sfanta Elena wind farm,Wind,84.0,"MW, basis not stated",operating,2013.0,Windkraft Simonsfeld AG [100%],,45.7558,21.5522,gem_wind
+268717,Arcești hydroelectric plant,Hydro,38.0,"MW, basis not stated",operating,1980.0,Hidroelectrica [100%],,44.4472,24.3128,gem_hydro
+268718,Băbeni hydroelectric plant,Hydro,37.0,"MW, basis not stated",operating,1978.0,Hidroelectrica [100%],,44.9166,24.2461,gem_hydro
+268719,Bacău hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,1966.0,Hidroelectrica [100%],,46.5421,26.9483,gem_hydro
+268720,Berești hydroelectric plant,Hydro,44.0,"MW, basis not stated",operating,1986.0,Hidroelectrica [100%],,46.1854,27.1857,gem_hydro
+268721,Bradisor hydroelectric plant,Hydro,100.0,"MW, basis not stated",operating,1982.0,SC Hidroelectrica [100%],,45.3522,24.118,gem_hydro
+268722,Călimăneşti hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,1993.0,Hidroelectrica [100%],,45.9481,27.2458,gem_hydro
+268723,Călimănești Olt hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,1981.0,Hidroelectrica [100%],,45.2402,24.3469,gem_hydro
+268724,Cornetu hydroelectric plant,Hydro,31.0,"MW, basis not stated",operating,2002.0,Hidroelectrica [100%],,45.3926,24.3067,gem_hydro
+268725,Dăești hydroelectric plant,Hydro,38.0,"MW, basis not stated",operating,1976.0,Hidroelectrica [100%],,45.1782,24.3687,gem_hydro
+268726,Drăgănești hydroelectric plant,Hydro,57.0,"MW, basis not stated",operating,1988.0,Hidroelectrica,,44.1637,24.4832,gem_hydro
+268727,Drăgăşani hydroelectric plant,Hydro,45.0,"MW, basis not stated",operating,1980.0,Hidroelectrica,,44.6817,24.2935,gem_hydro
+268728,Frunzaru hydroelectric plant,Hydro,57.0,"MW, basis not stated",operating,1990.0,Hidroelectrica,,44.0418,24.5744,gem_hydro
+268730,Gogosu hydroelectric plant,Hydro,54.0,"MW, basis not stated",operating,1993.0,Hidroelectrica,,44.405,22.5198,gem_hydro
+268731,Govora hydroelectric plant,Hydro,46.0,"MW, basis not stated",operating,1975.0,Hidroelectrica,,45.0094,24.2968,gem_hydro
+268732,Ionești hydroelectric plant,Hydro,38.0,"MW, basis not stated",operating,1978.0,Hidroelectrica [100%],,44.8542,24.2467,gem_hydro
+268733,Ipotesti hydroelectric plant,Hydro,57.0,"MW, basis not stated",operating,1988.0,Hidroelectrica,,44.2641,24.4041,gem_hydro
+268734,Iron Gate I hydroelectric plant,Hydro,2306.0,"MW, basis not stated",operating,1970.0,SC Hidroelectrica; Elektroprivreda Srbije (EPS),,44.6705,22.5282,gem_hydro
+268735,Iron Gate II hydroelectric plant,Hydro,591.0,"MW, basis not stated",operating,1985.0,SC Hidroelectrica; Elektroprivreda Srbije (EPS),,44.3042,22.5648,gem_hydro
+268736,Izbiceni hydroelectric plant,Hydro,54.0,"MW, basis not stated",operating,1998.0,Hidroelectrica,,43.8122,24.6968,gem_hydro
+268739,Motru hydroelectric plant,Hydro,50.0,"MW, basis not stated",operating,1979.0,Hidroelectrica,,45.1349,22.8067,gem_hydro
+268740,Movileni hydroelectric plant,Hydro,34.0,"MW, basis not stated",operating,2009.0,Hidroelectrica [100%],,45.7828,27.3417,gem_hydro
+268741,Munteni 1 hydroelectric plant,Hydro,50.0,"MW, basis not stated",operating,1988.0,Hidroelectrica,,46.8739,22.6827,gem_hydro
+268742,Nehoiașu I hydroelectric plant,Hydro,42.0,"MW, basis not stated",operating,1988.0,Hidroelectrica [100%],,45.4428,26.3055,gem_hydro
+268743,Racaciuni hydroelectric plant,Hydro,45.0,"MW, basis not stated",operating,1984.0,Hidroelectrica,,46.323,27.0545,gem_hydro
+268744,Râul Alb hydroelectric plant,Hydro,41.0,"MW, basis not stated",operating,2009.0,Hidroelectrica [100%],,45.1841,22.3667,gem_hydro
+268746,Râureni hydroelectric plant,Hydro,48.0,"MW, basis not stated",operating,1977.0,Hidroelectrica,,45.0714,24.3616,gem_hydro
+268747,Remeți hydroelectric plant,Hydro,100.0,"MW, basis not stated",operating,1985.0,SC Hidroelectrica [100%],,46.8307,22.6845,gem_hydro
+268748,Ruieni hydroelectric plant,Hydro,138.0,"MW, basis not stated",operating,1993.0,SC Hidroelectrica [100%],,45.4028,22.2963,gem_hydro
+268749,Rusanesti hydroelectric plant,Hydro,53.0,"MW, basis not stated",operating,1989.0,Hidroelectrica,,43.9163,24.627,gem_hydro
+268750,Săsciori hydroelectric plant,Hydro,42.0,"MW, basis not stated",operating,1987.0,Hidroelectrica [100%],,45.8731,23.5799,gem_hydro
+268751,Stânca Costeşti hydroelectric plant,Hydro,32.0,"MW, basis not stated",operating,1978.0,Government of Romania [50%]; Government of Moldova [50%],Costeşti Hydroenergetic Node,47.839,27.2276,gem_hydro
+268753,Strejeşti hydroelectric plant,Hydro,50.0,"MW, basis not stated",operating,1979.0,Hidroelectrica,,44.5358,24.3223,gem_hydro
+268755,Tarnita hydroelectric plant,Hydro,45.0,"MW, basis not stated",operating,1974.0,Hidroelectrica,,46.7271,23.3008,gem_hydro
+268756,Tismana hydroelectric plant,Hydro,105.0,"MW, basis not stated",operating,1983.0,SC Hidroelectrica [100%],,45.0444,22.9475,gem_hydro
+268757,Toteşti hydroelectric plant,Hydro,32.0,"MW, basis not stated",operating,1988.0,Hidroelectrica [100%],,45.5714,22.9072,gem_hydro
+268758,Vaduri hydroelectric plant,Hydro,44.0,"MW, basis not stated",operating,1966.0,Hidroelectrica [100%],,46.9323,26.2701,gem_hydro
+268760,Zavideni hydroelectric plant,Hydro,38.0,"MW, basis not stated",operating,1980.0,Hidroelectrica [100%],,44.773,24.2728,gem_hydro
+270886,Bioenergy Sucavea power station,"Other (biomass, waste, geothermal, ...)",30.0,"MW, basis not stated",operating,2012.0,Bioenergy Suceava SA [100%],,47.6509973,26.2970685,gem_bioenergy
+279238,Bucharest Grozavesti power station,Gas,100.0,"MW, basis not stated",operating,1964.0,Electrocentrale Bucureşti SA [100%],Electrocentrale Bucureşti,44.44028,26.06257,gem_gogpt
+279241,Bucharest-Titan power station,Gas,50.0,"MW, basis not stated",construction,2026.0,Electrocentrale Bucureşti SA [100%],,44.43642,26.18081,gem_gogpt
+279243,CET Arad hydrocarbons power station,Gas,30.0,"MW, basis not stated",construction,2026.0,SC CET Hidrocarburi SA Arad [100%],,46.1826718,21.3328046,gem_gogpt
+279244,ClusterPower Craiova power station,Gas,200.0,"MW, basis not stated",operating,2025.0,ClusterPower SRL [100%],,44.37858,23.85121,gem_gogpt
+279245,Câmpia Turzii power station,Gas,160.0,"MW, basis not stated",construction,2026.0,Nova Power & Gas SRL [100%],,46.5490861,23.8485812,gem_gogpt
+279247,Govora power station,Gas,100.0,"MW, basis not stated",operating,1975.0,SC CET Govora SA [100%],,45.039047,24.287572,gem_gogpt
+279248,Iasi-1 power station,Gas,25.0,"MW, basis not stated",operating,1966.0,SC CET Iaşi SA [100%],,47.14977,27.6073,gem_gogpt
+279250,Mintia-Deva power station,Gas,1750.0,"MW, basis not stated",construction,2026.0,Mass Group Holding Ltd [100%],,45.912791,22.826129,gem_gogpt
+279251,Oradea power station,Gas,45.5,"MW, basis not stated",operating,2016.0,SC Electrocentrale Oradea SA [100%],Termoficare Oradea SRL,47.084677,21.892868,gem_gogpt
+279252,Palas power station,Oil,100.0,"MW, basis not stated",operating,1970.0,UAT Constanta [100%],,44.1585,28.60767,gem_gogpt
+279254,Petromidia Refinery power station,Gas,80.0,"MW, basis not stated",operating,2025.0,KMG International NV [100%],,44.3431,28.651,gem_gogpt
+279255,Ploesti power station,Gas,61.0,"MW, basis not stated",operating,2007.0,LUKOIL Romania SRL [100%],,44.9474,26.0862,gem_gogpt

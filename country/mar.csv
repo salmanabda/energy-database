@@ -1,0 +1,82 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11948,Ait-Baha,Solar PV,3.0,"MW, basis not stated",,,,,30.2185,-9.1484,gppd
+11949,Aïn Beni Mathar ISCC,Solar PV,20.0,"MW, basis not stated",,,,,34.071,-2.105,gppd
+11950,Noor Ouarzazate solar farm,Solar PV,72.0,"MW, basis not stated",operating,2018.0,ACWA Power Co; MASEN,ACWA Power,31.019209,-6.832158,"gem_gspt, gppd, osm"
+11951,Centrale Solaire Noor Ouarzazate 2,Solar thermal (CSP),200.0,"MW, basis not stated",,2018.0,,,31.0092,-6.8622,gppd
+11952,Centrale Solaire Noor Ouarzazate 3,Solar thermal (CSP),150.0,"MW, basis not stated",,2017.0,,,31.0092,-6.8622,gppd
+47729,Gmassa Cercle D'Majjat solar project,Solar PV,10.4,MWac,operating,2024.0,,,31.451284,-8.43789,"gem_gspt, osm"
+47762,Ben Guerir solar farm,Solar PV,4.4,MWac,operating,2024.0,Moroccan Agency for Sustainable Energy (MASEN) [100%],OCP Group,32.221528,-7.92758,"gem_gspt, osm"
+47763,OCP-Benguerir II solar farm,Solar PV,45.0,MWdc,operating,2025.0,OCP Group,,32.243309,-7.882779,"gem_gspt, osm"
+47764,OCP-Benguerir I solar farm,Solar PV,22.0,MWdc,operating,2025.0,OCP Group,,32.246243,-7.867297,"gem_gspt, osm"
+47771,Noor Tafilalt Zagora Solar,Solar PV,40.0,MWdc,operating,2021.0,Electricity Branch of the Moroccan Water Conservancy and Electricity Bureau (ONEE-BE); Moroccan Agency for Sustainable Energy (MASEN),Office National de l'Electricité et de l'Eau Potable (Morocco),30.264755,-5.820007,"gem_gspt, osm"
+47773,Noor Tafilalt Erfoud Solar,Solar PV,40.0,MWdc,operating,2020.0,Electricity Branch of the Moroccan Water Conservancy and Electricity Bureau (ONEE-BE); Moroccan Agency for Sustainable Energy (MASEN),Office National de l'Electricité et de l'Eau Potable (Morocco),31.512851,-4.275016,"gem_gspt, osm"
+47774,Noor Tafilalt Missour Solar,Solar PV,40.0,MWdc,operating,2021.0,Electricity Branch of the Moroccan Water Conservancy and Electricity Bureau (ONEE-BE); Moroccan Agency for Sustainable Energy (MASEN),Office National de l'Electricité et de l'Eau Potable (Morocco),32.806276,-4.028197,"gem_gspt, osm"
+140423,Ahmed El Hansali hydroelectric plant,Hydro,92.0,"MW, basis not stated",operating,2003.0,Office National de L'Electricite de L'Eau Potable [100%],,32.6933,-5.8885,"gem_hydro, gppd"
+140425,Al Massira hydroelectric plant,Hydro,128.0,"MW, basis not stated",operating,1980.0,Office National de L'Electricite de L'Eau Potable [100%],Office National de L'Electricite de L'Eau Potable,32.4764,-7.6377,"gem_hydro, gppd"
+140426,Ain Beni Mathar power plant,Gas,470.0,"MW, basis not stated",operating,2010.0,Office National de l'Electricité et de l'Eau Potable [100%],Abengoa Solar / ONE,34.0705,-2.1049,"gem_gogpt, gppd"
+140427,Al Koudia wind farm,Wind,54.0,"MW, basis not stated",operating,2000.0,Theolia SA; Office National de l'Electricité et de l'Eau Potable (Morocco) (المكتب الوطني للكهرباء والماء الصالح للشرب (المغرب)),Theolia,35.8184,-5.4538,"gem_wind, gppd"
+140428,Al Wahda Thermal Power station,Gas,800.0,"MW, basis not stated",,2010.0,Office National de l\'Electricite (ONE),,34.8,-5.6,gppd
+140429,Al Wahda hydroelectric plant,Hydro,240.0,"MW, basis not stated",operating,1998.0,Office National de L'Electricite de L'Eau Potable [100%],Office National de L'Electricite de L'Eau Potable,34.5978,-5.201,"gem_hydro, gppd"
+140430,Allal Al Fassi hydroelectric plant,Hydro,240.0,"MW, basis not stated",operating,1994.0,Office National de L'Electricite de L'Eau Potable [100%],Office National de L'Electricite de L'Eau Potable,33.9318,-4.6768,"gem_hydro, gppd"
+140431,Bin El Ouidane hydroelectric plant,Hydro,135.0,"MW, basis not stated",operating,1953.0,Office National de L'Electricite de L'Eau Potable [100%],Office National de L'Electricite de L'Eau Potable,32.1069,-6.4641,"gem_hydro, gppd"
+140432,Central Termique de Kenitra,Oil,300.0,"MW, basis not stated",,1979.0,Office National de l\'Electricite (ONE),,34.286,-6.5618,gppd
+140433,Tan Tan power plant,Oil,116.0,"MW, basis not stated",operating,2009.0,Office National de l'Electricité et de l'Eau Potable [100%],,28.43905,-11.09704,"gem_gogpt, gppd"
+140434,Jorf Lasfar power station,Coal,2056.0,"MW, basis not stated",operating,1994.0,TAQA Morocco SA [100%],,33.1048,-8.6367,"gem_coal, gppd"
+140435,Centrale Turbine a' Gaz de Tit-Me (Casablanca),Oil,198.0,"MW, basis not stated",,1994.0,Office National de l’Electricité (ONE),,33.541,-7.502,gppd
+140436,Centrale Turbine a` Gaz de Tetouan,Oil,139.0,"MW, basis not stated",,1975.0,Office National de l’Electricité (ONE),,35.5699,-5.4633,gppd
+140437,Tahaddart power plant,Gas,400.0,"MW, basis not stated",operating,2005.0,Energie Electrique de Tahaddart SA [100%],,35.589177,-5.986626,"gem_gogpt, gppd"
+140439,DAOURAT,Hydro,17.0,"MW, basis not stated",,1950.0,Office National de l’Electricité (ONE),,32.9359,-8.0637,gppd
+140440,Dakhla IC Power Plant Western Sahara,Oil,23.4,"MW, basis not stated",,2002.0,,ONE,23.6816,-15.9594,gppd
+140441,EL KANSERA,Hydro,8.3,"MW, basis not stated",,1946.0,Office National de l’Electricité (ONE),,34.0417,-5.9077,gppd
+140442,Elborj,Hydro,22.0,"MW, basis not stated",,2010.0,Office National de l’Electricité (ONE),,33.1545,-8.115,gppd
+140443,Hassan I hydroelectric plant,Hydro,67.0,"MW, basis not stated",operating,1991.0,Office National de l'Electricite et de l'Eau Potable,,31.846,-7.0783,"gem_hydro, gppd"
+140444,Idriss I hydroelectric plant,Hydro,41.0,"MW, basis not stated",operating,1973.0,Office National de l’Electricité (ONE),,34.1616,-4.7492,"gem_hydro, gppd"
+140445,Imfout hydroelectric plant,Hydro,32.0,"MW, basis not stated",operating,1944.0,Office National de l\'Electricite (ONE),,32.7256,-7.9266,"gem_hydro, gppd"
+140446,Jerada power station,Coal,350.0,"MW, basis not stated",operating,2017.0,Office National de l'Electricité et de l'Eau Potable (Morocco) [50%]; SEPCOIII Electric Power Construction Co Ltd [50%],,34.3096,-2.1908,"gem_coal, gppd"
+140447,LALLA TAKERKOUST,Hydro,8.8,"MW, basis not stated",,1938.0,Office National de l\'Electricite (ONE),,31.355,-8.136,gppd
+140448,MANSOUR ED DAHBI,Hydro,10.0,"MW, basis not stated",,1973.0,Office National de l\'Electricite (ONE),,30.9125,-6.76,gppd
+140449,MOHAMED V,Hydro,23.0,"MW, basis not stated",,1967.0,Office National de l\'Electricite (ONE),,34.663,-2.9382,gppd
+140450,Midelt wind farm,Wind,210.0,"MW, basis not stated",operating,2020.0,Office National de l'Electricité et de l'Eau Potable (Morocco) [100%],Siemens; Navera Group; Enel Green Power,32.722,-4.6565,"gem_wind, gppd"
+140451,Mohammedia power station,Coal,300.0,"MW, basis not stated",operating,1986.0,Office National de l'Electricité et de l'Eau Potable (Morocco) [100%],,33.681854,-7.434761,"gem_coal, gppd"
+140452,Oued El Makhazine hydroelectric plant,Hydro,36.0,"MW, basis not stated",operating,1979.0,Office National de l\'Electricite (ONE),,34.9416,-5.8398,"gem_hydro, gppd"
+140453,Amougdoul Essaouira wind farm,Wind,60.0,"MW, basis not stated",operating,2007.0,Office National de l\'Electricite (ONE),Siemens Gamesa Renewable Energy SA,31.3973,-9.8067,"gem_wind, gppd"
+140454,Akhfenir wind farm,Wind,202.0,"MW, basis not stated",operating,2014.0,Moroccan Wind Energy Company (EEM) [100%],Nareva Holding,27.9538,-11.9975,"gem_wind, gppd"
+140456,Haouma wind farm,Wind,51.0,"MW, basis not stated",operating,2014.0,Nareva Holding,,35.8054,-5.493,"gem_wind, gppd"
+140457,Khalladi wind farm,Wind,120.0,"MW, basis not stated",operating,2021.0,ACWA Power Co [100%],,35.7609,-5.576,"gem_wind, gppd"
+140458,Lafarge wind farm,Wind,32.0,"MW, basis not stated",operating,2005.0,,Lafarge Maroc,35.6063,-5.4385,"gem_wind, gppd"
+140459,Tarfaya wind farm,Wind,300.0,"MW, basis not stated",operating,2014.0,Office National de l'Electricité et de l'Eau Potable (Morocco) [100%],EDF Energie Nouvelles,35.611,-5.432,"gem_wind, gppd"
+140460,Tangier wind farm,Wind,140.0,"MW, basis not stated",operating,2009.0,,ONEE-BE,35.6471,-5.606,"gem_wind, gppd"
+140461,Afourer hydroelectric plant,Hydro,466.0,"MW, basis not stated",operating,2004.0,Office National de L'Electricite de L'Eau Potable [100%],Office National de L'Electricite de L'Eau Potable,32.2077,-6.5317,"gem_hydro, gppd"
+140462,Sidi Said Maachou,Hydro,20.8,"MW, basis not stated",,,Office National de l\'Electricite (ONE),,33.1545,-8.115,gppd
+181210,Lab 7,Data center,,,,,,,33.537992,-5.107622,osm_dc
+181211,Lab 11,Data center,,,,,,,33.539277,-5.108301,osm_dc
+181212,Lab 8b,Data center,,,,,,,33.53838,-5.108255,osm_dc
+181213,LTS Lab,Data center,,,,,,,33.538961,-5.107329,osm_dc
+181615,Inwi Datacenter Technopolis,Data center,,,,,,,33.988212,-6.721967,osm_dc
+183972,Data Center,Data center,,,,,,OCP/UM6P,32.222587,-7.929991,osm_dc
+232365,GPM1 solar farm,Solar PV,34.0,MWdc,operating,,GreenPower Morocco; AMEA Power,GreenPower Morocco; AMEA Power,35.6107,-5.9173,gem_gspt
+232367,Green Power PV Plant solar farm,Solar PV,30.0,"MW, basis not stated",operating,2024.0,Moroccan Agency for Sustainable Energy (MASEN) [100%],GreenPower Morocco,35.4619,-6.0365,gem_gspt
+232368,Guercif solar farm,Solar PV,48.0,"MW, basis not stated",construction,,Moroccan Agency for Sustainable Energy (MASEN) [100%],Voltalia,34.2375,-3.3512,gem_gspt
+232369,Kelaa Sraghna Solar,Solar PV,48.0,"MW, basis not stated",construction,,Moroccan Agency for Sustainable Energy (MASEN) [100%],Taqa Maroc,32.0422,-7.405,gem_gspt
+232370,Noor Atlas Bouanane solar farm,Solar PV,30.0,"MW, basis not stated",construction,,Electricity Branch of the Moroccan Water Conservancy and Electricity Bureau (ONEE-BE) [100%],,32.0392,-3.0493,gem_gspt
+232371,Noor Atlas Boudnib solar farm,Solar PV,42.0,"MW, basis not stated",construction,,Electricity Branch of the Moroccan Water Conservancy and Electricity Bureau (ONEE-BE) [100%],,31.1402,-7.9101,gem_gspt
+232372,Noor Atlas Boulmane (Enjil) solar farm,Solar PV,42.0,"MW, basis not stated",construction,,Electricity Branch of the Moroccan Water Conservancy and Electricity Bureau (ONEE-BE) [100%],,33.2476,-3.9102,gem_gspt
+232373,Noor Atlas Outat El Haj solar farm,Solar PV,36.0,MWdc,construction,,Electricity Branch of the Moroccan Water Conservancy and Electricity Bureau (ONEE-BE) [100%],,31.1728,-7.3362,gem_gspt
+232374,Noor Atlas Tan Tan solar farm,Solar PV,36.0,"MW, basis not stated",construction,,Electricity Branch of the Moroccan Water Conservancy and Electricity Bureau (ONEE-BE) [100%],,28.2105,-11.0873,gem_gspt
+232375,Noor Atlas Tata solar farm,Solar PV,36.0,"MW, basis not stated",construction,,Electricity Branch of the Moroccan Water Conservancy and Electricity Bureau (ONEE-BE) [100%],,29.3862,-8.0379,gem_gspt
+232382,OCP-Khouribga I solar farm,Solar PV,30.0,MWdc,operating,2025.0,OCP Group,,32.8458,-6.71,gem_gspt
+232383,OCP-Khouribga II solar farm,Solar PV,105.0,MWdc,operating,2025.0,OCP Group,,32.8823,-6.9133,gem_gspt
+260102,Boujmil wind farm,Wind,100.0,"MW, basis not stated",construction,2027.0,,TAQA Morocco,35.7607,-5.4388,gem_wind
+260103,Cap Cantin wind farm,Wind,108.0,"MW, basis not stated",construction,,Green Breeze Co [100%],Green Breeze,31.6634,-7.8741,gem_wind
+260105,Jbel Lahdid wind farm,Wind,270.0,"MW, basis not stated",operating,2024.0,Office National de l'Electricité et de l'Eau Potable (Morocco) [100%],,31.6634,-7.8741,gem_wind
+260109,Oualidia wind farm,Wind,35.0,"MW, basis not stated",operating,2022.0,Office National de l'Electricité et de l'Eau Potable (Morocco) [100%],InnoVent Group,31.6634,-7.8741,gem_wind
+260112,Taza wind farm,Wind,87.0,"MW, basis not stated",operating,2022.0,Office National de l'Electricité et de l'Eau Potable (Morocco) [100%],EDF Energie Nouvelles,34.2553,-4.0049,gem_wind
+268136,Abdelmoumen hydroelectric plant,Hydro,350.0,"MW, basis not stated",operating,2024.0,Office National de L'Electricite de L'Eau Potable [100%],Office National de L'Electricite de L'Eau Potable,30.4751,-8.8052,gem_hydro
+268139,Ait Ouarda hydroelectric plant,Hydro,94.0,"MW, basis not stated",operating,1955.0,Office National de L'Electricite de L'Eau Potable [100%],,32.1089,-6.5095,gem_hydro
+268146,Ifahsa hydroelectric plant,Hydro,300.0,"MW, basis not stated",construction,2029.0,Office National de L'Electricite de L'Eau Potable [100%],,35.2969,-5.2288,gem_hydro
+273041,Safi power station,"Other (biomass, waste, geothermal, ...)",4.6,"MW, basis not stated",operating,2007.0,Safi Energy Company SA [100%],,32.149115,-9.282294,gem_bioenergy
+276069,Safi power station,Coal,1386.0,"MW, basis not stated",operating,2018.0,Safi Energy Company SA [100%],,32.149115,-9.282294,gem_coal
+278936,Al Wahda power plant,Gas,990.0,"MW, basis not stated",construction,2027.0,Office National de l'Electricité et de l'Eau Potable [100%],,34.574275,-5.104071,gem_gogpt
+278937,Kenitra power plant,Oil,315.0,"MW, basis not stated",operating,2012.0,Office National de l'Electricité et de l'Eau Potable [100%],,34.34408,-6.5709,gem_gogpt
+278938,Mohammedia 2 Power Plant,Oil,300.0,"MW, basis not stated",operating,2009.0,Office National de l'Electricité et de l'Eau Potable [100%],,33.68086,-7.4363,gem_gogpt
+278939,Mohammedia power station,Oil,300.0,"MW, basis not stated",operating,1986.0,Office National de l'Electricité et de l'Eau Potable [100%],,33.681854,-7.434761,gem_gogpt

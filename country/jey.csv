@@ -1,0 +1,3 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+51506,Moulin à Vent solar farm,Solar PV,4.3,MWdc,operating,2025.0,Jersey Electricity,,49.177019,-2.051674,"gem_gspt, osm"
+232002,Rue d’Olive solar farm,Solar PV,3.2,MWdc,construction,,Jersey Electricity,,49.244,-2.1623,gem_gspt

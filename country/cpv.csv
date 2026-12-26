@@ -1,0 +1,15 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+6929,Santiago (Cabo Verde) solar farm,Solar PV,4.4,"MW, basis not stated",operating,2010.0,Direcção Geral da Energia de Cabo Verde,Electra Sul,14.9103,-23.5437,"gem_gspt, gppd"
+24585,"Sal 2,5 MW Solar PV",Solar PV,2.5,"MW, basis not stated",,2011.0,,Direcção Geral da Energia de Cabo Verde,16.626601,-22.913992,osm
+132620,Palmarejo,Oil,66.23,"MW, basis not stated",,,,,14.9,-23.55,gppd
+132621,Palmeira Electra,Oil,11.575,"MW, basis not stated",,,,,16.7667,-22.9833,gppd
+132622,Praia,Oil,10.0,"MW, basis not stated",,,,,14.928,-23.545,gppd
+181241,Data Center do Estado,Data center,,,,,,,14.926322,-23.495967,osm_dc
+190516,Fogo Island solar farm,Solar PV,1.3,"MW, basis not stated",operating,,,,14.8568,-24.3473,gem_gspt
+190517,Santa Maria (Cabo Verde) solar farm,Solar PV,5.0,"MW, basis not stated",operating,2024.0,Aguas de Ponta Preta (APP),,16.5976,-22.8952,gem_gspt
+190519,Santo Antão Island solar farm,Solar PV,1.2,"MW, basis not stated",operating,2025.0,,,17.0484,-25.1114,gem_gspt
+248800,Santiago wind farm,Wind,22.4,"MW, basis not stated",operating,2011.0,Cabeólica SA [100%],Cabeólica,15.0855,-23.6245,gem_wind
+264074,Boa Vista (Cabo Verde) wind farm,Wind,2.6,"MW, basis not stated",operating,2012.0,Cabeólica SA [100%],Cabeólica,16.0909,-22.8125,gem_wind
+264075,Norte de Baia wind farm,Wind,5.0,"MW, basis not stated",construction,,Aguas de Ponta Preta (APP),,16.8695,-25.0095,gem_wind
+264076,Sal wind farm,Wind,7.7,"MW, basis not stated",operating,2012.0,Cabeólica SA [100%],Cabeólica,16.7249,-22.9278,gem_wind
+264077,São Vicente wind farm,Wind,6.0,"MW, basis not stated",operating,2011.0,Cabeólica SA [100%],Cabeólica,16.8289,-24.9766,gem_wind

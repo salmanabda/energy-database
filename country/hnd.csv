@@ -1,0 +1,62 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+10396,Aura Solar Project,Solar PV,61.0,MWdc,operating,2015.0,Gauss Energia,Isolux Corsán,13.236906,-87.251465,"gem_gspt, gppd, osm"
+10397,Choluteca Solar Plant,Solar PV,58.3,MWdc,operating,2015.0,Corporación Multi Inversiones (CMI),Corporación Multi Inversiones (CMI),13.227716,-87.207712,"gem_gspt, gppd, osm"
+10398,Del Sur solar farm,Solar PV,25.0,MWdc,operating,2015.0,Grupo Terra SA de CV,First Solar,13.259,-87.2299,"gem_gspt, gppd"
+10399,El Pacifico Solar Plant,Solar PV,20.0,"MW, basis not stated",operating,2015.0,Corporación Multi Inversiones (CMI),Sistemas Fotovoltaicos de Honduras,13.263495,-87.229475,"gem_gspt, gppd, osm"
+10400,Agua Fría Solar Power Plant,Solar PV,60.0,MWdc,operating,2015.0,Scatec ASA,Scatec,13.483193,-87.549724,"gem_gspt, gppd, osm"
+10401,Planta Fotovoltaica Llanos del Sur,Solar PV,16.22,"MW, basis not stated",,2015.0,,,13.389039,-87.3205,"gppd, osm"
+10402,Los Prados Solar Project,Solar PV,35.0,MWdc,operating,2018.0,Scatec ASA,Scatec,13.121371,-87.138534,"gem_gspt, gppd, osm"
+10403,Marcovia Solar Plant,Solar PV,42.5,MWdc,operating,2015.0,Gestamp Solar,Gestamp Solar,13.27927,-87.264001,"gem_gspt, gppd, osm"
+10404,Marcovia A solar project,Solar PV,10.0,MWdc,operating,2016.0,,,13.265797,-87.272028,"gem_gspt, gppd, osm"
+10405,Pacific Solar Energy PV Plant,Solar PV,50.0,MWdc,operating,2017.0,Pacific Solar Energy SA de CV,Pacific Solar Energy,13.517809,-87.560232,"gem_gspt, gppd, osm"
+10409,Pavana Solar Park,Solar PV,24.0,MWdc,operating,2015.0,Energia Basica SA,Energia Basica,13.403871,-87.332633,"gem_gspt, gppd, osm"
+10410,Nacaome Photovoltaic Solar Power Plant,Solar PV,140.0,MWdc,operating,2015.0,Compañía Hondureña de Energía Solar SA de CV,Compañía Hondureña de Energía Solar,13.5167,-87.5544,"gem_gspt, gppd"
+23561,Palmerola Airport solar farm,Solar PV,2.0,"MW, basis not stated",operating,2023.0,,,14.375219,-87.612185,"gem_gspt, osm"
+23564,Los Pollitos solar farm,Solar PV,20.0,MWdc,operating,2015.0,,,15.384274,-88.201295,"gem_gspt, osm"
+23599,North Solar Plant,Solar PV,5.0,"MW, basis not stated",,,,Roatán Electric Company,16.346103,-86.521125,osm
+23600,South Shore Solar Park,Solar PV,7.0,"MW, basis not stated",,,,Roatán Electric Company,16.356871,-86.453095,osm
+138375,Canaveral,Hydro,29.0,"MW, basis not stated",,,Empresa Nacional De Energia Electrica,,14.9816,-88.0232,gppd
+138376,Cerro De Hula wind farm,Wind,126.0,"MW, basis not stated",operating,2011.0,Iberdrola SA [100%],Iberdrola,13.9354,-87.2374,"gem_wind, gppd"
+138377,Cerveceria,"Other (biomass, waste, geothermal, ...)",2.45,"MW, basis not stated",,,,,15.5317,-88.023,gppd
+138378,Cahsa Biomass power station,"Other (biomass, waste, geothermal, ...)",30.0,"MW, basis not stated",operating,2005.0,Empresa Nacional De Energia Electrica,,15.4031843,-88.0025873,"gem_bioenergy, gppd"
+138379,Coronado,Hydro,6.1,"MW, basis not stated",,,,,15.1891,-85.7507,gppd
+138380,Cuyamapa,Hydro,12.8,"MW, basis not stated",,,,,15.2517,-87.5725,gppd
+138381,Cuyamel,Hydro,8.0,"MW, basis not stated",,,,,15.6056,-88.1572,gppd
+138382,ELCOSA power station,Oil,80.0,"MW, basis not stated",operating,1994.0,Wärtsilä Diesel Development Corp [15%]; Honduras Electric Company SA de CV [25%]; unknown [14%]; Vistra Corp [15%]; Scudder Latin America Trust for Independent Power [30%],Electricidad de Cortés,15.85625,-87.954805,"gem_gogpt, gppd"
+138383,EMCE Choloma power station,Oil,50.0,"MW, basis not stated",operating,1998.0,"Empresa de Mantenimiento, Construccion y Electricidad SA [100%]",,15.5997,-87.9369,"gem_gogpt, gppd"
+138384,ENERSA power station,Oil,249.2,"MW, basis not stated",operating,2005.0,Grupo Terra SA de CV [50%]; Energía Renovable SA de CV [50%],,15.597247,-87.935856,"gem_gogpt, gppd"
+138385,El Nispero,Hydro,22.5,"MW, basis not stated",,,Empresa Nacional De Energia Electrica,,14.7792,-88.3486,gppd
+138386,Francisco Morazan hydroelectric plant,Hydro,300.0,"MW, basis not stated",operating,1986.0,Empresa Nacional de Energía Eléctrica [100%],,15.0293,-87.7455,"gem_hydro, gppd"
+138387,La Esperanza,Hydro,12.8,"MW, basis not stated",,,Empresa Nacional De Energia Electrica,,14.2247,-88.1607,gppd
+138388,La Gloria,Hydro,6.0,"MW, basis not stated",,,,,15.7544,-86.3632,gppd
+138389,La Grecia power station,"Other (biomass, waste, geothermal, ...)",25.0,"MW, basis not stated",operating,2002.0,Azucarera La Grecia SA de CV,,13.2419783,-87.3523325,"gem_bioenergy, gppd"
+138390,Los Laureles,Hydro,5.2,"MW, basis not stated",,,,,15.5598,-87.2165,gppd
+138391,Lufussa,Gas,39.2,"MW, basis not stated",,,Empresa Nacional De Energia Electrica,,13.4068,-87.3218,gppd
+138392,Planta Pavana II power station,Oil,82.4,"MW, basis not stated",operating,1999.0,Luz y Fuerza de San Lorenzo SA de CV [100%],,13.406722,-87.322056,"gem_gogpt, gppd"
+138393,Planta Pavana III power station,Oil,267.2,"MW, basis not stated",operating,2004.0,Luz y Fuerza de San Lorenzo SA de CV [100%],,13.404571,-87.326598,"gem_gogpt, gppd"
+138394,Nacaome hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,2002.0,Empresa Nacional De Energia Electrica,,13.6869,-87.3605,"gem_hydro, gppd"
+138395,Platanares geothermal power plant,"Other (biomass, waste, geothermal, ...)",35.0,"MW, basis not stated",operating,2017.0,Ormat Technology Inc [100%],Ormat Technology,14.7471,-88.9518,"gem_geothermal, gppd"
+138396,Río Lindo hydroelectric plant,Hydro,109.0,"MW, basis not stated",operating,1971.0,Empresa Nacional de Energía Eléctrica [100%],,15.0401,-87.984,"gem_hydro, gppd"
+138397,San Martin,Hydro,2.77,"MW, basis not stated",,,,,15.0615,-85.8342,gppd
+138398,Tres Valles Sugar power station,"Other (biomass, waste, geothermal, ...)",17.8,"MW, basis not stated",operating,,Azucarera Tres Valles SA de CV [100%],Azucarera Tres Valles,14.2456369,-86.9948002,"gem_bioenergy, gppd"
+218621,Choloma (Celsia) solar farm,Solar PV,1.1,MWdc,operating,2023.0,,Cementos Argos,15.7416,-87.8944,gem_gspt
+218625,Fray Lázaro solar farm,Solar PV,5.0,MWdc,operating,,,Sociedad Mercantil Energía Solar del Sur,13.3697,-87.2764,gem_gspt
+218626,Las Lajas solar farm (Honduras),Solar PV,10.0,"MW, basis not stated",operating,,,Energys Honduras,13.279,-87.1898,gem_gspt
+218634,Patuca solar farm,Solar PV,50.0,"MW, basis not stated",operating,2025.0,,,14.4248,-86.0448,gem_gspt
+258497,Chinchayote wind farm,Wind,46.0,"MW, basis not stated",operating,2017.0,Terra Energía [100%],Terra Energía,13.3817,-86.9562,gem_wind
+258498,San Marcos (Terra Energía) wind farm,Wind,63.0,"MW, basis not stated",operating,2015.0,Terra Energía [100%],Terra Energía,13.3917,-86.9446,gem_wind
+267263,Arenal hydroelectric plant,Hydro,61.0,"MW, basis not stated",operating,2022.0,,,15.3045,-86.779,gem_hydro
+267264,El Tornillo hydroelectric plant,Hydro,200.0,"MW, basis not stated",construction,2026.0,Hidrovolcan [100%],,15.2247,-88.0298,gem_hydro
+267266,La Vegona hydroelectric plant,Hydro,39.0,"MW, basis not stated",operating,2014.0,Compañía Hondureña de Energía Renovable SA de CV,,15.0858,-87.7349,gem_hydro
+267268,Patuca 3 hydroelectric plant,Hydro,104.0,"MW, basis not stated",operating,2018.0,Empresa Nacional de Energía Eléctrica [100%],,14.4427,-85.966,gem_hydro
+270995,Caracol Knits power station,"Other (biomass, waste, geothermal, ...)",18.0,"MW, basis not stated",operating,2006.0,Caracol Knits SA de CV [100%],,15.16355,-87.9418764,gem_bioenergy
+271015,Celsur power station,"Other (biomass, waste, geothermal, ...)",44.0,"MW, basis not stated",operating,,,,13.2973689,-87.2071563,gem_bioenergy
+271078,Chumbagua Biomass power station,"Other (biomass, waste, geothermal, ...)",20.0,"MW, basis not stated",operating,2013.0,,,15.2368967,-88.4898787,gem_bioenergy
+271270,El Balsamo power station,"Other (biomass, waste, geothermal, ...)",14.0,"MW, basis not stated",operating,,,,15.2841401,-87.8881115,gem_bioenergy
+271929,HGPC power station,"Other (biomass, waste, geothermal, ...)",43.0,"MW, basis not stated",operating,2016.0,Honduran Green Power Corporation SA de CV [100%],Honduran Green Power Corporation,15.6165,-87.9735,gem_bioenergy
+272644,Merendon power station,"Other (biomass, waste, geothermal, ...)",18.6,"MW, basis not stated",operating,2005.0,,,15.6232994,-87.980362,gem_bioenergy
+278060,Brassavola power station,Gas,180.0,"MW, basis not stated",operating,2024.0,Comercializadora de Electricidad Centroamericana de Honduras SA de CV [100%],,15.410716,-87.999553,gem_gogpt
+278064,Laeisz La Ensenada power station,Oil,87.0,"MW, basis not stated",operating,2019.0,Grupo Laeisz [100%],,15.78468,-86.65457,gem_gogpt
+278065,PECSA power station,Oil,54.0,"MW, basis not stated",operating,2020.0,Progressive Energy Corporation SA de CV [100%],,15.60852,-87.96279,gem_gogpt
+278068,Villanueva power station,Oil,90.0,"MW, basis not stated",operating,2025.0,Empresa Nacional de Energía Eléctrica [100%],Empresa Nacional de Energía Eléctrica,15.338112,-87.986858,gem_gogpt
+281454,Bijao Power Station,Oil,105.0,"MW, basis not stated",operating,2017.0,Bijao Electric Company SA de CV [100%],,15.703346,-87.926887,gem_gogpt

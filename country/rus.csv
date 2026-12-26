@@ -1,0 +1,866 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+12164,Абаканская СЭС,Solar PV,5.2,"MW, basis not stated",,2015.0,"JSC ""EuroSibEnergo""",,53.725292,91.35628,"gppd, osm"
+12165,Akhtubinsky,Solar PV,60.0,"MW, basis not stated",,,,,48.405,46.235,gppd
+12167,Aleksandrovskaya,Solar PV,10.0,"MW, basis not stated",,,,,44.78,43.055,gppd
+12168,BVS,Solar PV,15.0,"MW, basis not stated",,,,,53.935,110.14,gppd
+12169,Balei,Solar PV,15.0,"MW, basis not stated",,,,,51.54,116.655,gppd
+12170,Bashkir SES-5,Solar PV,10.0,"MW, basis not stated",,,,,54.355,56.785,gppd
+12171,Bashkir SES-6,Solar PV,5.0,"MW, basis not stated",,,,,54.255,56.785,gppd
+12172,Baymak,Solar PV,10.0,"MW, basis not stated",,,,,52.605,58.055,gppd
+12173,Bichur SES,Solar PV,10.0,"MW, basis not stated",,,"LLC ""Avelar SolarStekhnolodzhi""",,50.6268,107.6166,gppd
+12174,Borodinovskaya,Solar PV,15.0,"MW, basis not stated",,,,,53.48,60.765,gppd
+12175,Bashkir SES-6 solar project,Solar PV,5.0,"MW, basis not stated",operating,2017.0,"PJSC ""Fortum""",,52.8189,55.9777,"gem_gspt, gppd"
+12177,Baimak solar project,Solar PV,10.0,MWac,operating,2016.0,"LLC ""Avelar SolarStekhnolodzhi""",,51.952,58.188,"gem_gspt, gppd"
+12178,Buribay 3,Solar PV,25.0,"MW, basis not stated",,,,,54.355,56.785,gppd
+12179,Caspian,Solar PV,5.0,"MW, basis not stated",,,,,44.46,46.465,gppd
+12180,Chesmenskaya,Solar PV,15.0,"MW, basis not stated",,,,,53.485,60.435,gppd
+12181,Derzhavinskaya,Solar PV,5.0,"MW, basis not stated",,,,,53.2,52.33,gppd
+12182,Elistinskaya solar farm,Solar PV,115.6,MWac,operating,2021.0,Fortum Oyj [100%],Russian Power System Operator,46.362138,44.300446,"gem_gspt, gppd, osm"
+12183,Elista North,Solar PV,15.0,"MW, basis not stated",,,,,46.51,44.2,gppd
+12184,Elista West,Solar PV,15.0,"MW, basis not stated",,,,,46.265,43.97,gppd
+12185,Elshanskaya solar farm,Solar PV,25.0,MWdc,operating,2019.0,,Hevel Solar,51.323892,55.03083,"gem_gspt, gppd, osm"
+12186,Enotaevka solar project,Solar PV,15.0,"MW, basis not stated",,,,,47.257992,47.025354,"gppd, osm"
+12187,Grachevskaya SES,Solar PV,10.0,"MW, basis not stated",,2016.0,"PJSC ""Fortum""",,52.9138,52.9134,gppd
+12188,Hunzah 1,Solar PV,5.0,"MW, basis not stated",,,,,42.55,46.775,gppd
+12189,Ininskaya,Solar PV,10.0,"MW, basis not stated",,,,,51.974,85.856,gppd
+12190,Исянгуловская СЭС,Solar PV,9.0,"MW, basis not stated",,2017.0,,,52.170923,56.518769,"gppd, osm"
+12191,Kabanskaya,Solar PV,15.0,"MW, basis not stated",,,,,52.125,106.52,gppd
+12192,Kosh-Agach SES-1,Solar PV,5.0,"MW, basis not stated",,2015.0,"LLC ""Avelar SolarStekhnolodzhi""",,50.0213,88.6955,gppd
+12193,Kosh-Agach SES-2,Solar PV,5.0,"MW, basis not stated",,2015.0,"LLC ""Avelar SolarStekhnolodzhi""",,50.0213,88.7,gppd
+12194,Machatschkala,Solar PV,4.0,"MW, basis not stated",,,,,43.019,47.458,gppd
+12195,Mayminskaya solar farm,Solar PV,20.0,MWdc,operating,2017.0,Hevel Solar [100%],Hevel Solar,51.948815,85.832299,"gem_gspt, gppd, osm"
+12196,Matrayevskaya solar project,Solar PV,5.0,"MW, basis not stated",operating,2015.0,,,54.4748,55.9785,"gem_gspt, gppd"
+12197,Mikhailovskaya,Solar PV,15.0,"MW, basis not stated",,,,,50.215,43.1,gppd
+12198,Novouzenskaya  solar project,Solar PV,15.0,"MW, basis not stated",operating,2018.0,,,50.477406,48.176247,"gem_gspt, gppd, osm"
+12199,Ongudai solar project,Solar PV,5.0,"MW, basis not stated",operating,2017.0,,ООО «Хевел» (Hevel Solar),50.768878,86.115181,"gem_gspt, gppd, osm"
+12200,Novosergievka solar farm,Solar PV,15.0,MWdc,operating,2018.0,T Plus PJSC [100%],,51.1401,55.4901,"gem_gspt, gppd"
+12201,Orenburg 3T,Solar PV,60.0,"MW, basis not stated",,,,,51.13,55.49,gppd
+12202,Orenburg SES-5,Solar PV,10.0,"MW, basis not stated",,,,,51.49,59.41,gppd
+12203,Orenburg SES-6,Solar PV,15.0,"MW, basis not stated",,,,,51.48,59.4,gppd
+12204,Orlov-Gay,Solar PV,5.0,"MW, basis not stated",,,,,50.94,47.88,gppd
+12205,Sakmara solar farm,Solar PV,25.0,MWdc,operating,2015.0,T Plus PJSC [100%],Т Плюс,51.267517,58.480917,"gem_gspt, gppd, osm"
+12206,Novoperevolockaya solar project,Solar PV,15.0,MWac,operating,2022.0,"LLC ""Avelar SolarStekhnolodzhi""",,51.889437,54.155874,"gem_gspt, gppd, osm"
+12207,Плешановская СЭС,Solar PV,10.0,"MW, basis not stated",,2017.0,"PJSC ""Fortum""",,52.830566,53.46947,"gppd, osm"
+12208,Pugachyovsky,Solar PV,15.0,"MW, basis not stated",,,,,52.125,48.74,gppd
+12209,Rubber,Solar PV,15.0,"MW, basis not stated",,,,,47.345,47.48,gppd
+12210,Rudnik,Solar PV,15.0,"MW, basis not stated",,,,,50.74,37.435,gppd
+12211,"SES ""Niva""",Solar PV,15.0,"MW, basis not stated",,2016.0,"LLC ""Hevel"" (Hevel Solar Group of companies)",,46.3236,48.1984,gppd
+12212,"SES ""Promstroymaterialy""",Solar PV,15.0,"MW, basis not stated",,2015.0,"LLC ""Solar Systems""",,46.3924,47.9786,gppd
+12213,Zavodskaya solar project,Solar PV,15.0,"MW, basis not stated",operating,2017.0,"LLC ""Solar Systems""",,46.398106,48.515882,"gem_gspt, gppd, osm"
+12214,SES Batagay,Solar PV,1.0,"MW, basis not stated",,,Sakhaenergo JSC,,67.6658,134.6573,gppd
+12215,Samara (Solar Systems) solar farm,Solar PV,75.0,MWdc,operating,2018.0,Solar Systems LLC [100%],"ООО ""Солар Системс""",53.017609,49.811955,"gem_gspt, gppd, osm"
+12216,Sol-Iletsk solar farm,Solar PV,25.0,MWdc,operating,2017.0,Hevel Solar [100%],Hevel Solar,51.069537,55.008675,"gem_gspt, gppd, osm"
+12217,Усть-Канская СЭС,Solar PV,5.0,"MW, basis not stated",,2016.0,"LLC ""Avelar SolarStekhnolodzhi""",ООО «Хевел» (Hevel Solar),50.961823,84.786606,"gppd, osm"
+12218,Volodarovka CI,Solar PV,15.0,"MW, basis not stated",,,,,46.42,48.405,gppd
+12219,Volodarovka MRTS,Solar PV,15.0,"MW, basis not stated",,,,,46.44,48.645,gppd
+12220,Yuldybaevskaya solar project,Solar PV,9.0,MWac,operating,2018.0,,,51.945,58.195,"gem_gspt, gppd"
+90176,Каспийская СЭС,Solar PV,5.0,"MW, basis not stated",,,,,42.869344,47.688988,osm
+90281,СЭС Владиславовка,Solar PV,110.0,"MW, basis not stated",,,,,45.146795,35.420429,osm
+90385,Лабинская СЭС,Solar PV,44.1,"MW, basis not stated",,2023.0,,,44.459486,40.81609,osm
+90386,Лабинская СЭС,Solar PV,44.1,"MW, basis not stated",,2023.0,,,44.453497,40.817774,osm
+90387,Лабинская СЭС,Solar PV,44.1,"MW, basis not stated",,2023.0,,,44.465273,40.819573,osm
+90390,Южно-Сухокумская СЭС,Solar PV,15.0,"MW, basis not stated",,2022.0,,,44.698447,45.683375,osm
+90394,Peschanaya solar project,Solar PV,15.0,"MW, basis not stated",operating,2019.0,,,48.063841,46.013231,"gem_gspt, osm"
+90395,Bogdinskaya solar farm,Solar PV,68.6,"MW, basis not stated",operating,2024.0,Unigreen Power LLC [100%],ООО «Юнигрин Пауэр»,48.240643,46.522574,"gem_gspt, osm"
+90396,Akhtubinsky solar farm,Solar PV,60.0,MWdc,operating,2019.0,,Hevel Solar,47.943453,46.681629,"gem_gspt, osm"
+90397,Svetlaya solar farm,Solar PV,25.0,MWdc,operating,2019.0,Solar Systems LLC [100%],,48.521757,44.380131,"gem_gspt, osm"
+90398,Limanskaya solar farm (Russia),Solar PV,30.0,MWdc,operating,2019.0,Hevel Solar [100%],Hevel Solar,45.79854,47.169666,"gem_gspt, osm"
+90399,Funtovo solar farm,Solar PV,60.0,MWac,operating,2018.0,,Hevel Solar,46.241084,48.146638,"gem_gspt, osm"
+90400,СЭС Нива,Solar PV,15.0,"MW, basis not stated",,2018.0,,,46.234372,48.150494,osm
+90401,СЭС Тинаки,Solar PV,15.0,"MW, basis not stated",,,,"ООО ""Энергоэффект ДБ""",46.452033,47.92405,osm
+90404,Вододелительная СЭС,Solar PV,15.0,"MW, basis not stated",,,,"ООО ""ЭКО Энерджи РУС""",46.697796,47.833109,osm
+90405,СЭС Медведица,Solar PV,25.0,"MW, basis not stated",,,,"ООО ""Санлайт Энерджи""",50.468601,43.853902,osm
+90407,Orlovgai II solar project,Solar PV,10.0,"MW, basis not stated",operating,2018.0,,,50.934265,48.178993,"gem_gspt, osm"
+90408,Дергачевская СЭС,Solar PV,25.0,"MW, basis not stated",,2020.0,,"ООО ""Грин Энерджи Рус""",51.216559,48.799231,osm
+90410,Orenburg 1 solar farm,Solar PV,45.0,"MW, basis not stated",operating,2018.0,,,52.071998,53.601201,"gem_gspt, osm"
+90411,Sorochinsk solar farm,Solar PV,60.0,MWdc,operating,2018.0,T Plus PJSC [100%],,52.468293,53.219056,"gem_gspt, osm"
+90413,Грачёвская СЭС,Solar PV,10.0,"MW, basis not stated",,2016.0,,,53.064976,53.312609,osm
+90497,Григорьевская СЭС,Solar PV,10.0,"MW, basis not stated",,,,,51.1104,55.349987,osm
+90501,Chkalovskaya solar farm,Solar PV,30.0,MWdc,operating,2019.0,,Hevel Solar,51.709922,55.405437,"gem_gspt, osm"
+90505,Домбаровская СЭС,Solar PV,25.0,"MW, basis not stated",,2019.0,,Т Плюс,50.844281,59.285756,osm
+90506,Buribayevskaya SES,Solar PV,20.0,"MW, basis not stated",,2015.0,,,51.94886,58.189407,osm
+90507,Бурзянская СЭС,Solar PV,10.0,"MW, basis not stated",,2020.0,,,53.088712,57.403993,osm
+90557,Зодиак СЭС,Solar PV,102.0,"MW, basis not stated",,2026.0,,,41.933755,48.314159,osm
+90584,Volgograd solar project,Solar PV,10.0,"MW, basis not stated",operating,2017.0,,"ООО ""ЛУКОЙЛ-Волгоградэнерго""",48.49625,44.622875,"gem_gspt, osm"
+90586,Krasnoarmeiskaya solar farm,Solar PV,10.0,"MW, basis not stated",operating,2018.0,LUKOIL PJSC [100%],,48.487512,44.635579,"gem_gspt, osm"
+90589,Neftezavodskaya solar farm,Solar PV,20.0,"MW, basis not stated",operating,2021.0,LUKOIL PJSC [100%],,48.489115,44.632942,"gem_gspt, osm"
+90591,Окрасочная СЭС,Solar PV,15.0,"MW, basis not stated",,,,,46.351396,47.950987,osm
+90592,Пугачёвская СЭС,Solar PV,15.0,"MW, basis not stated",,2017.0,,"ООО ""Авелар Солар Технолоджи""",52.013669,48.749657,osm
+96046,Чемальская солнечная электростанция,Solar PV,10.0,"MW, basis not stated",,2020.0,,ООО «Хевел» (Hevel Solar),51.457641,85.975834,osm
+96048,Майминская солнечная электростанция,Solar PV,25.0,"MW, basis not stated",,,,ООО «Хевел» (Hevel Solar),51.973832,85.856109,osm
+96049,Кош-Агачская СЭС,Solar PV,10.0,"MW, basis not stated",,2014.0,,ООО «Хевел» (Hevel Solar),50.02108,88.697674,osm
+96085,Усть-Коксинская СЭС,Solar PV,40.0,"MW, basis not stated",,2019.0,,ООО «Хевел» (Hevel Solar),50.420717,85.114146,osm
+96086,Ininskaya solar farm,Solar PV,25.0,MWdc,operating,2019.0,,Hevel Solar,50.488668,86.60932,"gem_gspt, osm"
+104691,Бичурская СЭС,Solar PV,10.0,"MW, basis not stated",,2017.0,,,50.593989,107.558932,osm
+104693,Chitinskaya solar farm,Solar PV,35.0,MWdc,operating,2021.0,Hevel Solar [100%],,52.087411,113.363317,"gem_gspt, osm"
+141807,Adler power station,Gas,367.0,"MW, basis not stated",operating,2012.0,OGK-2 PJSC [100%],,43.4202,39.9492,"gem_gogpt, gppd"
+141808,Ahtynskaya SHPP,Hydro,1.8,"MW, basis not stated",,,"PJSC ""RusHydro""",,41.7778,48.2932,gppd
+141809,Amurskaya-1 power station,Gas,260.0,"MW, basis not stated",construction,,Far Eastern Generating Company JSC [100%],,50.22615,136.88528,"gem_gogpt, gppd"
+141810,Anadyr CHPP,Gas,50.0,"MW, basis not stated",,,"JSC ""Chukotenergo""",,64.7305,177.4995,gppd
+141811,Apatitskaya CHP power station,Coal,153.0,"MW, basis not stated",operating,1963.0,Territorial Generating Company No 1 PJSC [100%],,67.598725,33.423457,"gem_coal, gppd"
+141812,Argayash CHP,Coal,195.0,"MW, basis not stated",retired,1954.0,"PJSC ""Fortum""",,55.6389,60.7786,gppd
+141813,Arkagalinskaya state district power station,Coal,224.0,"MW, basis not stated",,,"PJSC ""Magadanenergo""",,63.0342,147.1806,gppd
+141814,Arkhangelsk power station,Gas,450.0,"MW, basis not stated",operating,1970.0,Territorial Generating Company No 2 PJSC [100%],,64.5753,40.5731,"gem_gogpt, gppd"
+141815,Artyomovskaya TPP-2 power station,Gas,440.0,"MW, basis not stated",construction,2027.0,RusHydro PJSC [100%],,43.372826,132.302331,"gem_gogpt, gppd"
+141816,Astrakhan CHP-2 power station,Gas,380.0,"MW, basis not stated",operating,1985.0,LUKOIL-Astrakhanenergo LLC [100%],,46.331018,48.086576,"gem_gogpt, gppd"
+141817,Astrakhan GRES power station,Gas,121.0,"MW, basis not stated",operating,2009.0,LUKOIL-Astrakhanenergo LLC [100%],,46.374427,48.091334,"gem_gogpt, gppd"
+141818,Aushegerskaya hydroelectric plant,Hydro,60.0,"MW, basis not stated",operating,2002.0,PJSC RusHydro,,43.3525,43.7175,"gem_hydro, gppd"
+141819,Avtovskaya power station,Gas,223.0,"MW, basis not stated",operating,1973.0,Territorial Generating Company No 1 PJSC [100%],,59.8701,30.2869,"gem_gogpt, gppd"
+141820,Baksanskaya HPP,Hydro,27.0,"MW, basis not stated",,,"PJSC ""RusHydro""",,43.6551,43.3969,gppd
+141821,Balakovo nuclear power plant,Nuclear,4000.0,"MW, basis not stated",operating,1986.0,Rosatom [100%],Rosenergoatom,52.0928,47.9539,"gem_nuclear, gppd"
+141822,Balakovo CHP-4 power station,Gas,370.0,"MW, basis not stated",operating,1962.0,T Plus PJSC [100%],,51.9756,47.7833,"gem_gogpt, gppd"
+141823,Barabinsk power station,Coal,34.0,"MW, basis not stated",operating,2003.0,SGK-Novosibirsk JSC [100%],,55.44746,78.365926,"gem_coal, gppd"
+141824,Barnaulskaya-3 power station,Coal,455.0,"MW, basis not stated",operating,1981.0,SGK-Altai JSC [100%],,53.335634,83.610099,"gem_coal, gppd"
+141825,Belgorod TPP (thermal power plant),Gas,60.0,"MW, basis not stated",,1938.0,"PJSC ""Quadra - Power Generation""",,50.6,36.6186,gppd
+141826,Belomorskaya hydroelectric plant,Hydro,27.0,"MW, basis not stated",operating,1962.0,RusHydro PJSC [100%],PJSC TGC-1 (Territorial generating company number 1),64.5133,34.6899,"gem_hydro, gppd"
+141827,Belorechenskaya hydroelectric plant,Hydro,48.0,"MW, basis not stated",operating,1954.0,Lukoil-Ecoenergo LLC,Lukoil-Ecoenergo,44.8922,39.6479,"gem_hydro, gppd"
+141828,Beloyarsk nuclear power plant,Nuclear,1485.0,"MW, basis not stated",operating,1981.0,Rosatom [100%],Rosenergoatom,56.8417,61.3225,"gem_nuclear, gppd"
+141829,Berezniki CHPP-10,Gas,27.0,"MW, basis not stated",,1953.0,t+group,,53.5097,45.3184,gppd
+141830,Berezniki CHPP-2,Gas,127.2,"MW, basis not stated",retired,1947.0,"Perm Branch of PJSC ""T Plus""",,59.4069,56.7358,gppd
+141831,Bereznikovskaya CHP Plant-10,Gas,27.0,"MW, basis not stated",,,"Perm Branch of PJSC ""T Plus""",,59.3872,56.7753,gppd
+141832,Berezovskaya power station,Coal,2420.0,"MW, basis not stated",operating,1988.0,Unipro PJSC [100%],,55.57954,89.071312,"gem_coal, gppd"
+141833,Bezymyanskaya CHP,Gas,169.7,"MW, basis not stated",,1941.0,"Samara branch of PJSC ""T Plus""",,53.1992,50.2944,gppd
+141834,Bilibino,Nuclear,48.0,"MW, basis not stated",retired,,"JSC ""Concern Rosenergoatom""",,68.0503,166.5389,gppd
+141835,Biysk-1 power station,Coal,504.7,"MW, basis not stated",operating,1966.0,SGK-Altai JSC [100%],,52.48922,85.08656,"gem_coal, gppd"
+141836,Bogoslovskaya TPP,Coal,141.0,"MW, basis not stated",retired,,OK Rusal,,59.7814,60.1756,gppd
+141837,Boguchanskaya hydroelectric plant,Hydro,2997.0,"MW, basis not stated",operating,2012.0,VEB RF [100%],Boguchanskaya HPP,58.6944,99.1489,"gem_hydro, gppd"
+141838,Borisoglebskaya hydroelectric plant,Hydro,56.0,"MW, basis not stated",operating,1962.0,PJSC TGC-1 (Territorial generating company number 1),,69.6433,30.1375,"gem_hydro, gppd"
+141839,Bratsk hydroelectric plant,Hydro,4500.0,"MW, basis not stated",operating,1961.0,En+ Generatsiya JSC [100%],Irkutskenergo,56.2861,101.7842,"gem_hydro, gppd"
+141840,Bryansk state district power station,Gas,38.0,"MW, basis not stated",,,Administration of Bryansk region,,53.2164,34.6592,gppd
+141841,Budennovskaya power station,Gas,153.0,"MW, basis not stated",operating,2015.0,LUKOIL-Stavropolenergo LLC [100%],,44.8291,44.1064,"gem_gogpt, gppd"
+141842,Bureyskaya hydroelectric plant,Hydro,2010.0,"MW, basis not stated",operating,2003.0,PJSC RusHydro [100%],Bureyskaya HPP,50.2701,130.3136,"gem_hydro, gppd"
+141843,"CHP ""VIZ-Stal""",Gas,98.0,"MW, basis not stated",,,OOO VIZ-STAL,,56.8498,60.549,gppd
+141844,CHP Plant of MMK,Coal,330.0,"MW, basis not stated",retired,1954.0,"PJSC ""Magnitogorsk Iron and Steel Works""",,53.3954,59.0199,gppd
+141845,CHP Plant of OAO EVRAZ NTMK,Coal,149.9,"MW, basis not stated",,,"JSC ""EVRAZ NTMK""",,57.9196,60.0076,gppd
+141846,Yurginskaya CHP power station,Coal,60.0,"MW, basis not stated",operating,1944.0,Yurginsky Machinery Factory LLC [100%],,55.738608,84.911689,"gem_coal, gppd"
+141847,Volzhsky Automobile CHP power station,Gas,1172.0,"MW, basis not stated",operating,1969.0,T Plus PJSC [100%],,53.575,49.2453,"gem_gogpt, gppd"
+141848,Krasnoyarsk Rusal power station,Coal,320.0,"MW, basis not stated",operating,1970.0,Rusal Achinsk Alumina Refinery JSC [100%],,56.234034,90.403161,"gem_coal, gppd"
+141849,CHP-1 of Kotlas PPM,"Other (biomass, waste, geothermal, ...)",320.0,"MW, basis not stated",,,"Branch of OJSC ""Ilim Group"" in Koryazhma",,61.3032,47.1207,gppd
+141850,CHP-1 of the Solombala PPM,"Other (biomass, waste, geothermal, ...)",36.0,"MW, basis not stated",,,"OJSC ""Solombalsky pulp and paper mill""",,64.5931,40.5623,gppd
+141851,CHP-11 (Mosenergo) power station,Gas,330.0,"MW, basis not stated",operating,1988.0,Mosenergo PJSC [100%],,55.75306,37.727044,"gem_gogpt, gppd"
+141852,CHP-16 (Mosenergo) power station,Gas,651.0,"MW, basis not stated",operating,1986.0,Mosenergo PJSC [100%],,55.782917,37.502546,"gem_gogpt, gppd"
+141853,CHP-17,Coal,192.0,"MW, basis not stated",,1950.0,"PJSC ""Mosenergo""",,54.9028,38.055,gppd
+141854,CHP-20 (Mosenergo) power station,Gas,975.0,"MW, basis not stated",operating,1987.0,Mosenergo PJSC [100%],,55.699634,37.586529,"gem_gogpt, gppd"
+141855,CHP-21 (Mosenergo) power station,Gas,1765.0,"MW, basis not stated",operating,1968.0,Mosenergo PJSC [100%],,55.894569,37.51097,"gem_gogpt, gppd"
+141856,CHP-22,Coal,1310.0,"MW, basis not stated",,1960.0,"PJSC ""Mosenergo""",,55.6341,37.8173,gppd
+141860,CHP-8 (Mosenergo) power station,Gas,545.0,"MW, basis not stated",operating,1986.0,Mosenergo PJSC [100%],,55.72425,37.696611,"gem_gogpt, gppd"
+141861,CHP-9 (Mosenergo) power station,Gas,275.0,"MW, basis not stated",operating,1983.0,Mosenergo PJSC [100%],,55.705,37.65,"gem_gogpt, gppd"
+141862,Severstal PBS power station,Gas,285.0,"MW, basis not stated",operating,,Severstal PJSC [100%],,59.137248,37.848415,"gem_gogpt, gppd"
+141863,CHP-Severnaya,Gas,8.0,"MW, basis not stated",,,Owner / Investor,,46.4253,47.9744,gppd
+141864,CHPP in Lobnya,Gas,36.0,"MW, basis not stated",,,ZAO NATEK Invest-Energo,,56.0259,37.4408,gppd
+141865,CHPP of Arkhangelsk pulp and paper mill,"Other (biomass, waste, geothermal, ...)",224.0,"MW, basis not stated",,,"OJSC ""Arkhangelsk Pulp and Paper Mill""",,64.4304,40.832,gppd
+141866,"CHPP of JSC ""PhosAgro-Cherepovets""",Gas,102.0,"MW, basis not stated",,,"JSC ""PhosAgro-Cherepovets""",,59.1781,37.6999,gppd
+141867,Altai-Koks CHP power station,Gas,200.0,"MW, basis not stated",operating,1981.0,Altai-koks JSC [100%],,53.683368,84.989682,"gem_gogpt, gppd"
+141868,CHaryinskaya CHPP,Coal,21.0,"MW, basis not stated",,,"PJSC ""TGC-2""",,58.3978,45.4773,gppd
+141869,Central Heat and Power Plant (ES-2),Gas,155.0,"MW, basis not stated",,,"PJSC ""TGC-1""",,59.9342,30.3875,gppd
+141871,Astrakhan power station,Gas,235.0,"MW, basis not stated",operating,2013.0,LUKOIL-Astrakhanenergo LLC [100%],,46.419934,48.099502,"gem_gogpt, gppd"
+141872,Chaikovskaya TPP,Coal,200.0,"MW, basis not stated",,1978.0,"Perm Branch of PJSC ""T Plus""",,56.7282,53.9277,gppd
+141873,Chaunskaya power station,Coal,30.0,"MW, basis not stated",operating,1944.0,Chukotenergo JSC [100%],,69.704514,170.289712,"gem_coal, gppd"
+141874,Cheboksarskaya hydroelectric plant,Hydro,1370.0,"MW, basis not stated",operating,1981.0,PJSC RusHydro [100%],Cheboksarskaya HPP,56.1373,47.4661,"gem_hydro, gppd"
+141875,Cheboksary CHP-2 power station,Gas,460.0,"MW, basis not stated",operating,1979.0,T Plus PJSC [100%],,56.126,47.2996,"gem_gogpt, gppd"
+141876,Chelyabinsk CHP-3 power station,Gas,593.0,"MW, basis not stated",operating,1996.0,Forward Energo PJSC [100%],,55.230003,61.488644,"gem_gogpt, gppd"
+141877,Chelyabinsk CHP-4 power station,Gas,757.0,"MW, basis not stated",operating,2015.0,Forward Energo PJSC [100%],,55.204652,61.407514,"gem_gogpt, gppd"
+141878,Cherepetskaya power station,Coal,450.0,"MW, basis not stated",operating,2014.0,Inter RAO – Electric Power Generation JSC [100%],,54.136,36.48,"gem_coal, gppd"
+141879,Chirkey hydroelectric plant,Hydro,1000.0,"MW, basis not stated",operating,1974.0,PJSC RusHydro [100%],Dagestani,42.9772,46.8708,"gem_hydro, gppd"
+141880,Chiryurt hydroelectric plant,Hydro,72.0,"MW, basis not stated",operating,1961.0,PJSC RusHydro,,43.1831,46.8342,"gem_hydro, gppd"
+141882,Chita-1 power station,Coal,472.8,"MW, basis not stated",operating,1965.0,Territorial Generating Company No 14 PJSC [100%],,52.054393,113.357217,"gem_coal, gppd"
+141883,Chita CHPP-2,Coal,12.0,"MW, basis not stated",,1936.0,"PJSC ""TGC-14""",,52.0117,113.5111,gppd
+141884,Chulman TPP,Coal,48.0,"MW, basis not stated",,,"JSC ""FAR EASTERN GK"" (JSC ""DGK"")",,56.8504,124.9096,gppd
+141885,DAL about Valaam,Oil,2.0,"MW, basis not stated",,,"PJSC ""TGC-1""",,61.395,30.9483,gppd
+141886,Dagestan Branch,Hydro,1786.0,"MW, basis not stated",,,RusHydro,,46.8712,46.8712,gppd
+141887,Dankov TPP,Gas,10.0,"MW, basis not stated",,1961.0,"PJSC ""Quadra - Power Generation""",,53.2561,39.1642,gppd
+141888,De-Kastrinskaya CHPP,Gas,8.0,"MW, basis not stated",,,"OJSC ""De-Kastrinskaya TPP""",,51.469,140.7741,gppd
+141889,Deputy TPP,Gas,7.5,"MW, basis not stated",,,Sakhaenergo JSC,,69.3051,139.9745,gppd
+141890,"Diesel power station №1 of JSC ""Salekhardenergo""",Oil,33.4,"MW, basis not stated",,,Salekhardenergo JSC,,66.5567,66.5757,gppd
+141891,"Diesel power station №2 of JSC ""Salekhardenergo""",Oil,12.5,"MW, basis not stated",,,Salekhardenergo JSC,,66.5527,66.5811,gppd
+141892,Dorogobuzhskaya TPP,Gas,128.0,"MW, basis not stated",retired,1957.0,Administration of the Smolensk region,,54.9876,33.3761,gppd
+141893,Dubrovskaya TPP-8,Gas,92.0,"MW, basis not stated",,1933.0,"OOO ""DUBROVSKAYA HEAT STATION""",,59.8686,30.9789,gppd
+141894,Dzau HPS,Hydro,8.0,"MW, basis not stated",,,"PJSC ""RusHydro""",,43.01,44.6861,gppd
+141895,Dzerzhinsk power station,Gas,565.0,"MW, basis not stated",operating,1961.0,T Plus PJSC [100%],,56.2336,43.5208,"gem_gogpt, gppd"
+141896,Dzhubginskaya power station,Gas,198.0,"MW, basis not stated",operating,2013.0,Inter RAO – Electric Power Generation JSC [100%],,44.4388,38.7636,"gem_gogpt, gppd"
+141897,Efremovskaya power plant,Gas,110.0,"MW, basis not stated",operating,1931.0,RIR Energo JSC [100%],,53.158162,38.11865,"gem_gogpt, gppd"
+141898,Egorylykskaya hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,1962.0,RusHydro PJSC [100%],,45.0658,41.5972,"gem_hydro, gppd"
+141899,Egorylykskaya HPP-2 of the Cascade of Kuban HPPs,Hydro,14.2,"MW, basis not stated",,,"PJSC ""RusHydro""",,45.1108,41.5506,gppd
+141900,Egvenkinotskaya TPP,Gas,34.0,"MW, basis not stated",,,"JSC ""Chukotenergo""",,66.4013,-179.1338,gppd
+141901,Engels CHP-3 power station,Gas,80.0,"MW, basis not stated",operating,1980.0,T Plus PJSC [100%],,51.4603,46.1537,"gem_gogpt, gppd"
+141902,Experimental TPP,Coal,79.2,"MW, basis not stated",retired,,"JSC ""Experimental TPP""",,47.8714,40.0186,gppd
+141903,Ezminskaya hydroelectric plant,Hydro,45.0,"MW, basis not stated",operating,1954.0,PJSC RusHydro,,42.7662,44.6326,"gem_hydro, gppd"
+141904,GES-1 (PG Smidovich),Gas,86.0,"MW, basis not stated",,,Mosenergo (subsidiary of Gazprom),,55.7481,37.6302,gppd
+141905,GES-1 of the Cascade of HPPs on the Tolmachyov River,Hydro,2.0,"MW, basis not stated",,,"PJSC ""RusHydro""",,52.7769,157.5739,gppd
+141906,Kuban 1 hydroelectric plant,Hydro,37.0,"MW, basis not stated",operating,1967.0,RusHydro PJSC [100%],,44.2764,42.4722,"gem_hydro, gppd"
+141907,Kuban 3 hydroelectric plant,Hydro,87.0,"MW, basis not stated",operating,1971.0,PJSC RusHydro [100%],,44.6004,42.2327,"gem_hydro, gppd"
+141908,GSR Energo power station,Gas,104.0,"MW, basis not stated",operating,2014.0,GSR CHPP JSC [100%],,59.7583,30.5897,"gem_gogpt, gppd"
+141909,GT CHP Ekaterinburg,Gas,18.0,"MW, basis not stated",,,"JSC ""GTEnergo""",,56.8809,60.644,gppd
+141910,GT CHP Michurinskaya,Gas,36.0,"MW, basis not stated",,,"JSC ""GTEnergo""",,50.6116,36.5649,gppd
+141911,GT CHP Novocherkasskaya,Gas,18.0,"MW, basis not stated",,,"JSC ""GTEnergo""",,47.4803,40.0983,gppd
+141912,GT CHP Rezhevskaya,Gas,18.0,"MW, basis not stated",,,"JSC ""GTEnergo""",,57.3756,61.4311,gppd
+141913,GT CHP Shelkovskaya,Gas,18.0,"MW, basis not stated",,,"JSC ""GTEnergo""",,55.9171,37.9736,gppd
+141914,GT CHP of Magnitogorsk,Gas,18.0,"MW, basis not stated",,,"JSC ""GTEnergo""",,53.4109,58.9491,gppd
+141915,GT CHPP,Gas,18.0,"MW, basis not stated",,,"JSC ""GTEnergo""",,44.9209,38.0217,gppd
+141917,GT Luzhskaya HPP,Gas,36.0,"MW, basis not stated",,,"JSC ""GTEnergo""",,58.5775,31.2789,gppd
+141919,GT SES,Gas,18.0,"MW, basis not stated",,,"JSC ""GTEnergo""",,54.3702,41.942,gppd
+141920,GT TEC Tambov,Gas,18.0,"MW, basis not stated",,,"JSC ""GTEnergo""",,52.7736,41.4076,gppd
+141921,GT TETS Vsevolozhskaya,Gas,18.0,"MW, basis not stated",,,"JSC ""GTEnergo""",,60.0254,30.6143,gppd
+141922,GT Thermal Power Station Kasimovskaya,Gas,18.0,"MW, basis not stated",,,"JSC ""GTEnergo""",,54.9558,41.408,gppd
+141923,"GT-TPP (gas turbine TPP) ""Luch""",Gas,60.0,"MW, basis not stated",,2005.0,"PJSC ""Quadra - Power Generation""",,50.5609,36.5806,gppd
+141924,GTE HPP Elista,Gas,18.0,"MW, basis not stated",,,"JSC ""GTEnergo""",,46.2986,44.3157,gppd
+141925,"GTES ""Ilyichevskaya""",Gas,16.0,"MW, basis not stated",,,"OOO ""LUKOIL-PERM""",,57.9368,56.8429,gppd
+141926,"GTES ""Kolomenskoye""",Gas,135.9,"MW, basis not stated",,,"LLC ""VTK-invest""",,55.649,37.6411,gppd
+141927,Tereshkovo power station,Gas,170.0,"MW, basis not stated",operating,2012.0,ROSMIX LLC [100%],,55.6596,37.4015,"gem_gogpt, gppd"
+141928,GTES URAL-4000 [GTU Agidel],Gas,8.0,"MW, basis not stated",,,"LLC ""Bashkir distribution heat networks""",,55.8993,53.9379,gppd
+141929,GTES of Dvurechensky deposit,Gas,24.0,"MW, basis not stated",,,OAO Tomskneft VNK,,58.2713,75.7496,gppd
+141930,GTES of Vladivostokskaya CHPP-1,Gas,45.0,"MW, basis not stated",,,"JSC ""FAR EASTERN GK"" (JSC ""DGK"")",,43.1258,131.8781,gppd
+141931,GTES of the Igolsko-Talovoye field,Gas,24.0,"MW, basis not stated",,2002.0,OAO Tomskneft VNK,,57.7491,76.4345,gppd
+141932,"GTPP ""Vnukovo""",Gas,90.66,"MW, basis not stated",,,"State-owned enterprise ""Moscow Energy Directorate""",,55.61,37.2628,gppd
+141933,GTPP of the West-Poludenny deposit,Gas,7.5,"MW, basis not stated",,,OAO Tomskneft VNK,,60.5531,76.4839,gppd
+141934,GTU Ishimbay,Gas,10.0,"MW, basis not stated",,,"LLC ""Bashkir distribution heat networks""",,53.4374,56.0305,gppd
+141935,GTU Shigili,Gas,4.0,"MW, basis not stated",,,"LLC ""Bashkir distribution heat networks""",,55.9408,58.2732,gppd
+141936,"GTU TPP LLC ""RN-Tuapse Oil Refinery""",Gas,153.0,"MW, basis not stated",,2014.0,"PJSC ""NK"" ROSNEFT """,,44.1055,39.1003,gppd
+141937,GTU of Barnaulskaya Thermal Power Plant,Gas,36.0,"MW, basis not stated",,,"JSC ""GTEnergo""",,53.377,83.7713,gppd
+141938,GTU-TPP Kuryanovo OJSC MOEK,Gas,12.0,"MW, basis not stated",,,"PJSC ""MOSCOW UNITED ENERGY COMPANY"" (MOEK)",,55.6459,37.6987,gppd
+141939,GTU-TPP Lyublino OAO MOEK,Gas,12.0,"MW, basis not stated",,,"PJSC ""MOSCOW UNITED ENERGY COMPANY"" (MOEK)",,55.6753,37.7871,gppd
+141940,GTU-TPP in the city of Zvenigorod,Gas,18.0,"MW, basis not stated",,,ZAO NATEK Invest-Energo,,55.7217,36.8678,gppd
+141941,GTU-TPP md. Olgino,Gas,66.6,"MW, basis not stated",,,ZAO NATEK Invest-Energo,,55.7428,37.9807,gppd
+141942,GTU-TPP of Usinskoe deposit,Gas,100.0,"MW, basis not stated",,,OOO LUKOIL-Komi,,66.1798,57.3316,gppd
+141943,Gaiskaya TPP,Gas,24.0,"MW, basis not stated",,,"JSC ""Gaisky mining and processing enterprise""",,51.4821,58.4589,gppd
+141944,Gas Turbine Power Plant of Salekhardenergo JSC,Gas,39.4,"MW, basis not stated",,,Salekhardenergo JSC,,66.5378,66.671,gppd
+141945,Gas turbine power station of Shaksha,Gas,10.0,"MW, basis not stated",,,"LLC ""Bashkir distribution heat networks""",,54.7643,56.2457,gppd
+141946,Gelbakh hydroelectric plant,Hydro,44.0,"MW, basis not stated",operating,2006.0,RusHydro PJSC [100%],,43.1541,46.8521,"gem_hydro, gppd"
+141947,Gergebilskaya HPP,Hydro,17.8,"MW, basis not stated",,,"PJSC ""RusHydro""",,42.4542,47.0317,gppd
+141948,Gizeldon hydroelectric plant,Hydro,23.0,"MW, basis not stated",operating,1934.0,RusHydro PJSC [100%],,42.9205,44.4946,"gem_hydro, gppd"
+141949,Gotsatlinskaya hydroelectric plant,Hydro,100.0,"MW, basis not stated",operating,2015.0,PJSC RusHydro [100%],Dagestani,42.5298,46.9177,"gem_hydro, gppd"
+141950,Gubkin TPP,Gas,29.0,"MW, basis not stated",,1954.0,"PJSC ""Quadra - Power Generation""",,51.2809,37.5784,gppd
+141951,Gunibskaya HPP,Hydro,15.0,"MW, basis not stated",,,"PJSC ""RusHydro""",,42.4318,46.9879,gppd
+141952,Gusevskaya TPP,Gas,15.5,"MW, basis not stated",,,OAO Kaliningrad Generation Company,,54.5912,22.1818,gppd
+141953,Gusinoozyorskaya power station,Coal,1244.0,"MW, basis not stated",operating,1976.0,Inter RAO – Electric Power Generation JSC [100%],,51.298866,106.481745,"gem_coal, gppd"
+141954,HPP-2 Cascade HPP on the Tolmachyov River,Hydro,24.8,"MW, basis not stated",,,"PJSC ""RusHydro""",,52.6019,157.5031,gppd
+141955,Kuban 2 hydroelectric plant,Hydro,184.0,"MW, basis not stated",operating,1967.0,PJSC RusHydro [100%],Kuban HPP Cascade,44.3397,42.5067,"gem_hydro, gppd"
+141956,HPP-3 of the Cascade of HPPs on the Tolmachyov River,Hydro,18.4,"MW, basis not stated",,,"PJSC ""RusHydro""",,52.6281,157.4469,gppd
+141957,Kuban 4 hydroelectric plant,Hydro,78.0,"MW, basis not stated",operating,1970.0,PJSC RusHydro [100%],,44.6648,42.0287,"gem_hydro, gppd"
+141958,Hevasaski hydroelectric plant,Hydro,47.0,"MW, basis not stated",operating,1970.0,PJSC TGC-1 (Territorial generating company number 1),,69.1175,29.2419,"gem_hydro, gppd"
+141959,Huadyan-Teninskaya CHPP power station,Gas,464.0,"MW, basis not stated",operating,2017.0,Huadyan-Teninskaya TPP LLC [100%],,57.72,39.6901,"gem_gogpt, gppd"
+141960,Igumnovskaya TPP,Gas,75.0,"MW, basis not stated",,,"LLC ""Synthesis of OKA""",,56.2517,43.62,gppd
+141961,Irkustskaya hydroelectric plant,Hydro,662.0,"MW, basis not stated",operating,1956.0,En+ Generatsiya JSC [100%],Irkutskenergo,52.2367,104.3217,"gem_hydro, gppd"
+141962,Intinskaya TPP,Coal,18.0,"MW, basis not stated",,1949.0,"Komi Branch of PJSC ""T Plus""",,66.0416,60.1572,gppd
+141963,Iovskaya hydroelectric plant,Hydro,96.0,"MW, basis not stated",operating,1960.0,Gazprom [51%]; Fortum Oyj [29%],,66.6692,31.3894,"gem_hydro, gppd"
+141964,Irganaiskaya hydroelectric plant,Hydro,400.0,"MW, basis not stated",operating,1998.0,PJSC RusHydro [100%],Dagestani,42.7452,46.8316,"gem_hydro, gppd"
+141965,Iriklinsk GRES power station,Gas,2460.0,"MW, basis not stated",operating,1970.0,Inter RAO – Electric Power Generation JSC [100%],,51.754,58.8033,"gem_gogpt, gppd"
+141966,Irkutsk CHP Plant-16,Coal,18.0,"MW, basis not stated",,,"PJSC ""IRKUTSKENERGO""",,56.5699,104.1407,gppd
+141968,Irkutsk-11 power station,Coal,279.3,"MW, basis not stated",operating,1961.0,Baikal Energy Company LLC [100%],,52.78207,103.604129,"gem_coal, gppd"
+141969,Irkutsk TPP-12,Coal,7.5,"MW, basis not stated",,,"PJSC ""IRKUTSKENERGO""",,53.124,103.1326,gppd
+141970,Irkutsk TPP-3,"Other (biomass, waste, geothermal, ...)",11.7,"MW, basis not stated",,,"PJSC ""IRKUTSKENERGO""",,53.9352,102.075,gppd
+141971,Irkutsk TPP-5,Coal,18.0,"MW, basis not stated",,,"PJSC ""IRKUTSKENERGO""",,52.1851,104.09,gppd
+141972,Ivanovo TPP-1,Oil,12.0,"MW, basis not stated",,1928.0,"Ivanovo branch of PJSC ""T Plus""",,57.0325,40.9411,gppd
+141973,Ivanovo TPP-3,Coal,330.0,"MW, basis not stated",,1974.0,"Ivanovo branch of PJSC ""T Plus""",,56.9614,41.1095,gppd
+141974,Ivanovo CHP-3 power station,Gas,330.0,"MW, basis not stated",operating,1977.0,T Plus PJSC [100%],,56.961398,41.109255,"gem_gogpt, gppd"
+141975,Ivanovskie CHP-4 power station,Gas,656.0,"MW, basis not stated",operating,2012.0,Inter RAO – Electric Power Generation JSC [100%],,57.0231,40.3848,"gem_gogpt, gppd"
+141976,Izhevsk CHP-1 power station,Gas,234.0,"MW, basis not stated",operating,2014.0,T Plus PJSC [100%],,56.845518,53.178404,"gem_gogpt, gppd"
+141978,KANSK CHP,Coal,24.0,"MW, basis not stated",,1953.0,"JSC ""Yenisei TGC (TGC-13)""",,56.2292,95.6961,gppd
+141979,Kemerovskaya GRES power station,Coal,465.0,"MW, basis not stated",operating,1970.0,Kemerovo Generation JSC [100%],,55.367655,86.069426,"gem_coal, gppd"
+141980,Krasnoyarsk CHP-3 power station,Coal,393.0,"MW, basis not stated",operating,2012.0,Yenisei Territorial Generating Company (TGC-13) JSC [100%],,56.1088,93.09209,"gem_coal, gppd"
+141981,KUZNETSK THERMAL POWER STATION,Coal,100.0,"MW, basis not stated",,1944.0,Owner / Investor,,53.7697,87.0876,gppd
+141982,Kachkanar HPP,Gas,50.0,"MW, basis not stated",,,EVRAZ Kachkanarsky Ore Mining and Processing Enterprise,,58.7066,59.5119,gppd
+141983,Kaitakoski HPP,Hydro,11.2,"MW, basis not stated",,1959.0,"PJSC ""TGC-1""",,68.9386,28.6006,gppd
+141984,Kaliningrad CHP-2 power station,Gas,900.0,"MW, basis not stated",operating,2005.0,Inter RAO – Electric Power Generation JSC [100%],,54.661713,20.582012,"gem_gogpt, gppd"
+141985,Kalinin nuclear power plant,Nuclear,4000.0,"MW, basis not stated",operating,1985.0,Rosatom [100%],Rosenergoatom,57.905,35.0614,"gem_nuclear, gppd"
+141986,Kaluzhskaya CHP Plant-1,Gas,41.8,"MW, basis not stated",,1948.0,"PJSC ""Quadra - Power Generation""",,54.548,36.2612,gppd
+141988,Kamchatka-2 power station,Gas,160.0,"MW, basis not stated",operating,1985.0,Kamchatskenergo PJSC [100%],,53.0114,158.7394,"gem_gogpt, gppd"
+141989,Kamenskaya TPP,Gas,34.0,"MW, basis not stated",,,OOO LUKOIL-Rostovenergo,,48.3214,40.2394,gppd
+141990,Kamskaya hydroelectric plant,Hydro,552.0,"MW, basis not stated",operating,1954.0,PJSC RusHydro [100%],Kamskaya HPP,58.1146,56.3289,"gem_hydro, gppd"
+141991,Kamyshinskaya CHPP,Gas,72.0,"MW, basis not stated",,,OOO LUKOIL-Volgogradenergo,,50.1115,45.4005,gppd
+141992,Kargalinskaya power station,Gas,210.0,"MW, basis not stated",operating,1973.0,T Plus PJSC [100%],,51.8661,54.7741,"gem_gogpt, gppd"
+141993,Karmanovskaya GRES power plant,Gas,1871.0,"MW, basis not stated",operating,1968.0,Bashkir Generation Company LLC [100%],,56.2486,54.5882,"gem_gogpt, gppd"
+141994,Kashhatau hydroelectric plant,Hydro,65.0,"MW, basis not stated",operating,2010.0,PJSC RusHydro,,43.3304,43.6463,"gem_hydro, gppd"
+141995,Kashirskaya GRES,Coal,1910.0,"MW, basis not stated",retired,1919.0,JSC INTER RAO-Electric Power Generation,,54.8581,38.2597,gppd
+141996,Kazan CHP-3 power station,Gas,745.0,"MW, basis not stated",operating,1973.0,TGC-16 JSC [100%],,55.8674,48.9521,"gem_gogpt, gppd"
+141997,Kazan CHP-1 power station,Gas,413.0,"MW, basis not stated",operating,1975.0,Tatenergo JSC [100%],,55.7606,49.1255,"gem_gogpt, gppd"
+141998,Kemerovo thermal power station,Coal,80.0,"MW, basis not stated",,1940.0,Kuzbassenergo,,55.3333,86.0833,gppd
+141999,Khabarovsk-1 power station,Coal,385.0,"MW, basis not stated",operating,1955.0,Far Eastern Generating Company JSC [100%],,48.413754,135.118613,"gem_coal, gppd"
+142000,Khabarovsk-3 power station,Coal,360.0,"MW, basis not stated",operating,1985.0,Far Eastern Generating Company JSC [100%],,48.570367,135.1512,"gem_coal, gppd"
+142001,Kharanorskaya power station,Coal,665.0,"MW, basis not stated",operating,1995.0,Inter RAO – Electric Power Generation JSC [100%],,50.85526,115.70118,"gem_coal, gppd"
+142002,Kirishi GRES power station,Gas,2530.0,"MW, basis not stated",operating,1966.0,OGK-2 PJSC [100%],,59.4892,32.0503,"gem_gogpt, gppd"
+142003,Kirov CHPP-3,Coal,385.0,"MW, basis not stated",,1942.0,t+group,,58.621,49.5944,gppd
+142005,Kirov-3 power station,Gas,236.0,"MW, basis not stated",operating,2014.0,T Plus PJSC [100%],,58.5558,49.9831,"gem_gogpt, gppd"
+142006,Kirov TPP-5,Coal,450.0,"MW, basis not stated",,1980.0,"Kirov branch of PJSC ""T Plus""",,58.5495,49.5833,gppd
+142007,Kislovodskaya TPP,Gas,12.0,"MW, basis not stated",,,OOO LUKOIL-Stavropolenergo,,43.9083,42.7182,gppd
+142008,Kizelovskaya GRES-3,Coal,23.6,"MW, basis not stated",,1924.0,"Perm Branch of PJSC ""T Plus""",,58.8664,57.5556,gppd
+142009,Klintsovskaya TPP,Gas,12.0,"MW, basis not stated",,1937.0,"PJSC ""KKS-Group""",,52.7501,32.2546,gppd
+142010,Knyazheguba hydroelectric plant,Hydro,152.0,"MW, basis not stated",operating,1956.0,PJSC TGC-3 (Territorial generating company number 3) [100%],,66.8638,32.376,"gem_hydro, gppd"
+142011,Kola nuclear power plant,Nuclear,1760.0,"MW, basis not stated",operating,1973.0,Rosatom [100%],Rosenergoatom,67.4648,32.4821,"gem_nuclear, gppd"
+142012,Kolyma hydroelectric plant,Hydro,900.0,"MW, basis not stated",operating,1982.0,PJSC RusHydro [100%],OAO Kolymaenergo,62.0583,150.4167,"gem_hydro, gppd"
+142013,Komsomolskaya CHPP-2,Coal,240.5,"MW, basis not stated",,,"JSC ""FAR EASTERN GK"" (JSC ""DGK"")",,50.5407,137.0372,gppd
+142015,Konakovskaya GRES power station,Gas,2520.0,"MW, basis not stated",operating,1965.0,EL5-Energo PJSC [100%],,56.741,36.7707,"gem_gogpt, gppd"
+142016,Kondopoga Hydroelectric Power Station,Hydro,25.6,"MW, basis not stated",,1929.0,"PJSC ""TGC-1""",,62.1948,34.2617,gppd
+142017,Kostroma CHP-2 power station,Gas,170.0,"MW, basis not stated",operating,1974.0,Territorial Generating Company No 2 PJSC [100%],,57.753622,41.030176,"gem_gogpt, gppd"
+142018,Kotovskaya power station,Gas,80.0,"MW, basis not stated",operating,1985.0,Kotovskaya CHPP LLC [100%],,52.5968,41.528,"gem_gogpt, gppd"
+142019,Krasavinskaya power station,Gas,63.8,"MW, basis not stated",operating,2009.0,GEP Vologdaoblkommunenergo [100%],,60.9575,46.4848,"gem_gogpt, gppd"
+142020,Krasnodar power station,Gas,1030.0,"MW, basis not stated",operating,1962.0,LUKOIL-Kubanenergo LLC [100%],,45.0178,39.0608,"gem_gogpt, gppd"
+142021,Krasnogorsk cogeneration station,Coal,121.0,"MW, basis not stated",,1939.0,"Sverdlovsk Branch of PJSC ""T Plus""",,56.3654,61.9701,gppd
+142022,Krasnopolyanskaya HPP,Hydro,28.9,"MW, basis not stated",,,"OOO ""LUKOIL-Ecoenergo""",,43.6629,40.1744,gppd
+142023,Krasnoyarsk hydroelectric plant,Hydro,6000.0,"MW, basis not stated",operating,1967.0,En+ Generatsiya JSC [100%],Kransoyarkaya HPP,55.9367,92.2956,"gem_hydro, gppd"
+142024,Krasnoyarsk GRES-2 power station,Coal,1274.0,"MW, basis not stated",operating,1961.0,Yenisei Territorial Generating Company (TGC-13) JSC [100%],,56.149733,94.481742,"gem_coal, gppd"
+142025,Krivoporozhskaya hydroelectric plant,Hydro,180.0,"MW, basis not stated",operating,1990.0,PJSC TGC-1 (Territorial generating company number 1) [100%],,65.0294,33.6631,"gem_hydro, gppd"
+142026,Kostromskaya GRES power station,Gas,3750.0,"MW, basis not stated",operating,1969.0,Inter RAO – Electric Power Generation JSC [100%],,57.4596,41.1741,"gem_gogpt, gppd"
+142027,Kumertau CHP power station,Gas,120.0,"MW, basis not stated",operating,2024.0,Kumertautskaya TeTS LLC [100%],,52.772112,55.820478,"gem_gogpt, gppd"
+142028,Kumskaya hydroelectric plant,Hydro,80.0,"MW, basis not stated",operating,1962.0,"PJSC ""TGC-1""",,66.3612,31.0915,"gem_hydro, gppd"
+142029,Kureyskaya hydroelectric plant,Hydro,600.0,"MW, basis not stated",operating,1987.0,Norilsk-Taimyr Energy Company JSC [100%],,66.9441,88.3384,"gem_hydro, gppd"
+142030,Kurgan CHPP,Coal,480.0,"MW, basis not stated",,,OAO Kurgan Generation Company,,55.413,65.2314,gppd
+142031,Kurgan CHP-2 power station,Gas,225.0,"MW, basis not stated",operating,2014.0,Kurgan CHP LLC [100%],,55.4908,65.3611,"gem_gogpt, gppd"
+142032,Kursk nuclear power plant,Nuclear,3255.0,"MW, basis not stated",operating,1984.0,Rosatom [100%],Rosenergoatom,51.688232,35.572784,"gem_nuclear, gppd"
+142033,Kursk TPP-4*,Gas,4.8,"MW, basis not stated",,1934.0,"PJSC ""Quadra - Power Generation""",,51.7308,36.1985,gppd
+142034,Kuznetskaya CHPP-3,Coal,4.0,"MW, basis not stated",,,"ZAO ""GIDROMASH-GROUP""",,53.1166,46.6,gppd
+142035,Kyzyl TPP,Coal,17.0,"MW, basis not stated",,1958.0,"JSC ""Yenisei TGC (TGC-13)""",,51.7017,94.5444,gppd
+142036,Labytnanghi mobile power station,Gas,73.0,"MW, basis not stated",operating,2015.0,Mobile Energy JSC [100%],,66.668952,66.367227,"gem_gogpt, gppd"
+142037,Leningrad nuclear power plant,Nuclear,4376.0,"MW, basis not stated",operating,1980.0,Rosatom [100%],Rosenergoatom,59.8525,29.0486,"gem_nuclear, gppd"
+142038,Lesogorskaya hydroelectric plant,Hydro,118.0,"MW, basis not stated",operating,1937.0,PJSC TGC-2 (Territorial generating company number 2) [100%],,61.0585,28.8734,"gem_hydro, gppd"
+142039,Lipetskaya CHPP-2 power station,Gas,515.0,"MW, basis not stated",operating,1978.0,RIR Energo JSC [100%],,52.571225,39.6945,"gem_gogpt, gppd"
+142040,Livenskaya TPP,Gas,42.0,"MW, basis not stated",,1958.0,"PJSC ""Quadra - Power Generation""",,52.4099,37.543,gppd
+142041,MHPP Lyaskel,Hydro,4.8,"MW, basis not stated",,,Nord Hydro JSC,,61.7617,31.0025,gppd
+142042,Minusinskaya power station,Coal,89.9,"MW, basis not stated",operating,1997.0,Yenisei Territorial Generating Company (TGC-13) JSC [100%],,53.650972,91.778114,"gem_coal, gppd"
+142043,Magadan Thermal Power Station,Coal,96.0,"MW, basis not stated",,,"PJSC ""Magadanenergo""",,59.5835,150.7869,gppd
+142044,Maikop Hydropower Plant,Hydro,9.44,"MW, basis not stated",,,"OOO ""LUKOIL-Ecoenergo""",,44.592,40.1052,gppd
+142045,Mayna hydroelectric plant,Hydro,321.0,"MW, basis not stated",operating,1984.0,PJSC RusHydro [100%],Sayano-Shushenskaya HPP,52.9704,91.4955,"gem_hydro, gppd"
+142046,Makhachkala TPP,Gas,18.0,"MW, basis not stated",,,"LLC ""Dagestanenergo""",,42.9746,47.5308,gppd
+142047,Mamakan hydroelectric plant,Hydro,86.0,"MW, basis not stated",operating,1961.0,"JSC ""Vitimenergosbyt""",,57.8091,114.0318,"gem_hydro, gppd"
+142048,Matkozhnenskaya hydroelectric plant,Hydro,63.0,"MW, basis not stated",operating,1948.0,PJSC TGC-1 (Territorial generating company number 1),,64.4153,34.469,"gem_hydro, gppd"
+142049,May GRES,Coal,80.85,"MW, basis not stated",,,"JSC ""FAR EASTERN GK"" (JSC ""DGK"")",,49.0051,140.2247,gppd
+142050,Mednogorskaya TPP,Coal,14.0,"MW, basis not stated",,,"Orenburg Branch of PJSC ""T Plus""",,51.4346,57.5726,gppd
+142051,Miatli hydroelectric plant,Hydro,220.0,"MW, basis not stated",operating,1985.0,PJSC RusHydro [100%],Dagestani,43.0672,46.8301,"gem_hydro, gppd"
+142052,"Mini-cogeneration plant ""Oceanarium"" (Russkiy Island)",Gas,13.2,"MW, basis not stated",,2014.0,"JSC ""DVEUK""",,43.0048,131.9163,gppd
+142053,"Mini-cogeneration plant ""Severnaya"" (Russky Island)",Gas,3.6,"MW, basis not stated",,2014.0,"JSC ""DVEUK""",,43.0538,131.8868,gppd
+142054,"Mini-cogeneration plant ""Tsentralnaya"" (Russky Island)",Gas,33.0,"MW, basis not stated",,2014.0,"JSC ""DVEUK""",,43.0367,131.8834,gppd
+142055,Kazym mobile power station,Gas,72.0,"MW, basis not stated",operating,1995.0,Mobile Energy JSC [100%],,63.706417,66.663918,"gem_gogpt, gppd"
+142056,Syktyvkar LPK CHP power station,Gas,400.0,"MW, basis not stated",operating,1966.0,Syktyvkarskiy LPK JSC [100%],,61.818272,50.726259,"gem_gogpt, gppd"
+142057,Murmansk TEZ,Oil,12.0,"MW, basis not stated",,1934.0,"PJSC ""TGC-1""",,68.9581,33.0592,gppd
+142058,Mutnovskaya geothermal power plant,"Other (biomass, waste, geothermal, ...)",50.0,"MW, basis not stated",operating,2001.0,RusHydro PJSC [100%],RusHydro,52.5353,158.2011,"gem_geothermal, gppd"
+142059,Nikolaev CHP power station,Gas,105.0,"MW, basis not stated",operating,1983.0,Far Eastern Generating Company JSC [100%],,53.134722,140.724167,"gem_gogpt, gppd"
+142060,Myrninskaya GRES,Gas,72.0,"MW, basis not stated",,1986.0,"PJSC ""Yakutskenergo""",,62.5599,113.977,gppd
+142061,Nazarovskaya power station,Coal,1373.0,"MW, basis not stated",operating,1961.0,Nazarovskaya GRES JSC [100%],,56.038956,90.345601,"gem_coal, gppd"
+142062,NLMK CHP power station,Gas,270.0,"MW, basis not stated",operating,1956.0,Novolipetsk Steel PJSC [100%],,52.555768,39.600091,"gem_gogpt, gppd"
+142063,Novo-Kemerovskaya power station,Coal,580.0,"MW, basis not stated",operating,1955.0,Novo-Kemerovskaya CHPP JSC [100%],,55.351496,85.994153,"gem_coal, gppd"
+142064,Naberezhnye Chelny power station,Gas,1180.0,"MW, basis not stated",operating,1973.0,Tatenergo JSC [100%],,55.6906,52.4758,"gem_gogpt, gppd"
+142065,Narva hydroelectric plant,Hydro,125.0,"MW, basis not stated",operating,1955.0,PJSC TGC-5 (Territorial generating company number 5) [100%],,59.3678,28.2106,"gem_hydro, gppd"
+142066,Naryan-Mar power plant,Gas,38.15,"MW, basis not stated",,,"GUP NAO ""NARYAN-MARSK POWER PLANT""",,67.6413,53.0379,gppd
+142067,Neryungrinskaya power station,Coal,570.0,"MW, basis not stated",operating,1983.0,Far Eastern Generating Company JSC [100%],,56.669848,124.852283,"gem_coal, gppd"
+142068,Nevinnomysskya GRES power station,Gas,1496.0,"MW, basis not stated",operating,1960.0,EL5-Energo PJSC [100%],,44.6595,41.9294,"gem_gogpt, gppd"
+142069,Niva 1 hydroelectric plant,Hydro,26.0,"MW, basis not stated",operating,1954.0,Fortum Power and Heat Oy [29%]; Gazprom Energoholding LLC [51%],PJSC TGC-1 (Territorial generating company number 1),67.3811,32.527,"gem_hydro, gppd"
+142070,Niva 2 hydroelectric plant,Hydro,60.0,"MW, basis not stated",operating,1934.0,Fortum Power and Heat Oy [29%]; Gazprom Energoholding LLC [51%],PJSC TGC-1 (Territorial generating company number 1),67.2816,32.4598,"gem_hydro, gppd"
+142071,Niva 3 hydroelectric plant,Hydro,156.0,"MW, basis not stated",operating,1949.0,Gazprom Energoholding LLC [51%]; Fortum Power and Heat Oy [29%],PJSC TGC-1 (Territorial generating company number 1),67.2203,32.4383,"gem_hydro, gppd"
+142072,Nizhegorodskaya hydroelectric plant,Hydro,531.0,"MW, basis not stated",operating,1955.0,PJSC RusHydro [100%],Nizhegorodskaya HPP,56.6506,43.3756,"gem_hydro, gppd"
+142073,Nizhne Svirskaya hydroelectric plant,Hydro,99.0,"MW, basis not stated",operating,1933.0,"PJSC ""TGC-1""",,60.8055,33.7079,"gem_hydro, gppd"
+142074,Nizhnekamsk 1 power station,Gas,780.0,"MW, basis not stated",operating,1967.0,TGC-16 JSC [100%],,55.608046,51.939018,"gem_gogpt, gppd"
+142075,Nizhnekamsk 2 power station,Gas,684.0,"MW, basis not stated",operating,1980.0,Nizhnekamsk CHP LLC [100%],,55.606611,51.940389,"gem_gogpt, gppd"
+142076,Nizhnekamsk hydroelectric plant,Hydro,1205.0,"MW, basis not stated",operating,1979.0,Tatenergo JSC [100%],"OAO ""Generiruyushchaya Kompaniya""",55.6997,52.2786,"gem_hydro, gppd"
+142077,Nizhneteriberskaya HPP,Hydro,26.5,"MW, basis not stated",,1987.0,"PJSC ""TGC-1""",,69.1253,35.1469,gppd
+142078,Nizhnetourinskaya power station,Gas,484.0,"MW, basis not stated",operating,2015.0,T Plus PJSC [100%],,58.61381,59.859672,"gem_gogpt, gppd"
+142079,Nizhnetulomskaya hydroelectric plant,Hydro,53.0,"MW, basis not stated",operating,1937.0,PJSC TGC-1 (Territorial generating company number 1),,68.8217,32.8192,"gem_hydro, gppd"
+142080,Nizhnevartovskaya power station,Gas,2031.0,"MW, basis not stated",operating,1993.0,Nizhnevartovskaya GRES JSC [100%],,60.9758,76.9433,"gem_gogpt, gppd"
+142081,Nizhegorodskaya power station,Gas,80.0,"MW, basis not stated",operating,1925.0,Volga JSC [100%],,56.500936,43.587788,"gem_gogpt, gppd"
+142082,Nogliki GTES,Gas,48.0,"MW, basis not stated",,1999.0,"OJSC ""Nogliki GTES""",,51.7738,143.1131,gppd
+142083,Norilsk CHP-2 power station,Gas,491.7,"MW, basis not stated",operating,1973.0,Norilsk-Taimyr Energy Company JSC [100%],,69.5183,88.3442,"gem_gogpt, gppd"
+142084,Norilsk TPP-1,Coal,370.0,"MW, basis not stated",,1942.0,JSC Norilsk-Taimyr Energy Company (JSC NTEK),,69.3342,88.2314,gppd
+142085,Norilsk TPP-3,Coal,440.0,"MW, basis not stated",,1978.0,JSC Norilsk-Taimyr Energy Company (JSC NTEK),,69.323,87.951,gppd
+142086,Novgorod CHPP,Coal,190.0,"MW, basis not stated",,1968.0,"PJSC ""TGC-2""",,58.6236,31.2219,gppd
+142087,Novikovskaya Diesel Power Plant,Oil,4.8,"MW, basis not stated",,,"JSC ""SAKHALINENERGO""",,46.368,143.353,gppd
+142088,Novo Sverdlovsk power station,Gas,557.0,"MW, basis not stated",operating,1987.0,T Plus PJSC [100%],,56.8397,60.841,"gem_gogpt, gppd"
+142089,Novo-Irkutsk power station,Coal,708.0,"MW, basis not stated",operating,1975.0,Baikal Energy Company LLC [100%],,52.246817,104.203081,"gem_coal, gppd"
+142090,Novo-Ryazan power station,Gas,325.0,"MW, basis not stated",operating,1967.0,Novo-Ryazanskaya CHPP LLC [100%],,54.563371,39.765411,"gem_gogpt, gppd"
+142091,Novo-Sterlitamak power station,Gas,255.0,"MW, basis not stated",operating,1977.0,Bashkir Generation Company LLC [100%],,53.6661,55.8849,"gem_gogpt, gppd"
+142092,Novo-Ziminskaya power station,Coal,260.0,"MW, basis not stated",operating,1981.0,Baikal Energy Company LLC [100%],,54.033141,102.033072,"gem_coal, gppd"
+142093,Novocherkasskaya GRES power station,Coal,2258.0,"MW, basis not stated",operating,1965.0,OGK-2 PJSC [100%],,47.401,40.232,"gem_coal, gppd"
+142094,Novokuibyshevskaya CHP-1 power station,Gas,231.0,"MW, basis not stated",operating,2013.0,T Plus PJSC [100%],,53.110233,49.920213,"gem_gogpt, gppd"
+142095,Novokuibyshevskaya CHP-2 power station,Gas,270.0,"MW, basis not stated",operating,1962.0,Novokuibyshevsk Petrochemical Company JSC [100%],,53.0816,49.8701,"gem_gogpt, gppd"
+142096,Novomoskovskaya GRES power station,Gas,190.0,"MW, basis not stated",operating,2013.0,RIR Energo JSC [100%],,54.0864,38.2375,"gem_gogpt, gppd"
+142097,Novosibirsk-2 power station,Coal,285.0,"MW, basis not stated",operating,1965.0,SGK-Novosibirsk JSC [100%],,55.000071,82.874889,"gem_coal, gppd"
+142098,Novosibirsk-3 power station,Coal,467.0,"MW, basis not stated",operating,1969.0,SGK-Novosibirsk JSC [100%],,55.008713,82.853682,"gem_coal, gppd"
+142099,Novosibirsk-4 power station,Coal,340.0,"MW, basis not stated",operating,1957.0,SGK-Novosibirsk JSC [100%],,55.100205,82.988918,"gem_coal, gppd"
+142100,Novosibirsk-5 power station,Coal,1200.0,"MW, basis not stated",operating,1985.0,SGK-Novosibirsk JSC [100%],,55.005521,83.061468,"gem_coal, gppd"
+142101,Novosibirskaya hydroelectric plant,Hydro,490.0,"MW, basis not stated",operating,1957.0,PJSC RusHydro [100%],Novosibirskaya HPP,54.8503,82.9864,"gem_hydro, gppd"
+142102,Novotroitskaya HPP of the Cascade of the Kuban HPPs,Hydro,3.68,"MW, basis not stated",,,"PJSC ""RusHydro""",,45.3156,41.5311,gppd
+142103,Novotroitskaya TPP,Coal,172.0,"MW, basis not stated",retired,,"OJSC ""Ural Steel""",,51.2246,58.3641,gppd
+142104,Novovoronezh nuclear power plant,Nuclear,3778.0,"MW, basis not stated",operating,1973.0,Rosatom [100%],Rosenergoatom,51.26677,39.2151,"gem_nuclear, gppd"
+142105,Obninsk GTU-CHP № 1,Gas,20.8,"MW, basis not stated",,2010.0,"OJSC ""Kaluga Sales Company""",,55.1375,36.6133,gppd
+142106,Okhinskaya CHPP,Gas,99.0,"MW, basis not stated",,,"JSC ""Okhinskaya CHPP""",,53.5733,142.9098,gppd
+142107,Omsk CHP-4 power station,Coal,385.0,"MW, basis not stated",operating,1968.0,Territorial Generating Company No 11 JSC [100%],,55.084459,73.211755,"gem_coal, gppd"
+142108,Ondsk hydroelectric plant,Hydro,80.0,"MW, basis not stated",operating,1956.0,"JSC ""EuroSibEnergo""",,63.9174,34.1789,"gem_hydro, gppd"
+142109,Orlovskaya power station,Gas,330.0,"MW, basis not stated",operating,1978.0,RIR Energo JSC [100%],,52.9879,36.0983,"gem_gogpt, gppd"
+142110,Orskaya CHP-1 power station,Gas,195.0,"MW, basis not stated",operating,1998.0,T Plus PJSC [100%],,51.241256,58.497233,"gem_gogpt, gppd"
+142111,Ozernovskaya Diesel Power Plant,Oil,1.57,"MW, basis not stated",,,"PJSC ""RusHydro""",,51.4914,156.5064,gppd
+142112,Paleozerskaya HPP,Hydro,25.0,"MW, basis not stated",,1954.0,"PJSC ""TGC-1""",,62.4841,33.6737,gppd
+142113,Partizanskaya power station,Coal,200.0,"MW, basis not stated",operating,1966.0,Far Eastern Generating Company JSC [100%],,43.061237,133.135608,"gem_coal, gppd"
+142114,Pauzhetskaya geothermal power plant,"Other (biomass, waste, geothermal, ...)",12.0,"MW, basis not stated",operating,1966.0,RusHydro PJSC,,51.4688266328223,156.812349768334,"gem_geothermal, gppd"
+142115,Pavlodolskaya HPP,Hydro,2.62,"MW, basis not stated",,,"PJSC ""RusHydro""",,43.7085,44.5176,gppd
+142116,Pavlovsk hydroelectric plant,Hydro,166.0,"MW, basis not stated",operating,1959.0,Bashkir Generation Company LLC [100%],,55.406,56.5556,"gem_hydro, gppd"
+142117,Pechora GRES power station,Gas,1060.0,"MW, basis not stated",operating,1979.0,Inter RAO – Electric Power Generation JSC [100%],,65.132417,57.313913,"gem_gogpt, gppd"
+142118,Penza-1 power station,Gas,280.0,"MW, basis not stated",operating,1978.0,T Plus PJSC [100%],,53.222375,45.021808,"gem_gogpt, gppd"
+142120,Perm GRES power station,Gas,3393.0,"MW, basis not stated",operating,1987.0,Inter RAO – Electric Power Generation JSC [100%],,58.494354,56.351611,"gem_gogpt, gppd"
+142121,Perm CHP-9 power station,Gas,464.9,"MW, basis not stated",operating,1957.0,T Plus PJSC [100%],,57.924732,56.145296,"gem_gogpt, gppd"
+142122,Pervomaiskaya TPP,Gas,105.0,"MW, basis not stated",,,"PJSC ""Quadra - Power Generation""",,54.0336,37.5361,gppd
+142123,Pervomaiskaya power station,Gas,360.0,"MW, basis not stated",operating,2012.0,Territorial Generating Company No 1 PJSC [100%],,59.8731,30.2467,"gem_gogpt, gppd"
+142124,Pervouralsk TEZ,Gas,36.0,"MW, basis not stated",,1956.0,"Sverdlovsk Branch of PJSC ""T Plus""",,56.8948,59.9839,gppd
+142125,Petrozavodsk power station,Gas,280.0,"MW, basis not stated",operating,1976.0,Territorial Generating Company No 1 PJSC [100%],,61.8036,34.2756,"gem_gogpt, gppd"
+142126,Poduzhemskaya hydroelectric plant,Hydro,48.0,"MW, basis not stated",operating,1971.0,PJSC TGC-1 (Territorial generating company number 1),,64.9117,34.2617,"gem_hydro, gppd"
+142127,Yaraktinskaya GTES-96 power station,Gas,96.0,"MW, basis not stated",operating,2017.0,Irkutsk Oil Co [100%],,57.9837,106.7929,"gem_gogpt, gppd"
+142128,Pravoberezhnaya power station,Gas,643.0,"MW, basis not stated",operating,2006.0,Territorial Generating Company No 1 PJSC [100%],,59.8746,30.5035,"gem_gogpt, gppd"
+142129,Priargunskaya CHPP,Coal,24.0,"MW, basis not stated",,1956.0,"PJSC ""TGC-14""",,50.3572,119.0956,gppd
+142130,Primorsky power station,Coal,1467.0,"MW, basis not stated",operating,1974.0,Kuzbassenergo JSC [100%],,46.46517,134.29063,"gem_coal, gppd"
+142131,Priobskaya GTES,Gas,315.0,"MW, basis not stated",,2007.0,"PJSC ""NK"" ROSNEFT """,,61.107,70.2429,gppd
+142132,Priufimskaya power station,Gas,210.0,"MW, basis not stated",operating,1976.0,Bashkir Generation Company LLC [100%],,55.0288,56.033,"gem_gogpt, gppd"
+142133,Pskov GRES power station,Gas,440.0,"MW, basis not stated",operating,1993.0,OGK-2 PJSC [100%],,57.5097,29.9694,"gem_gogpt, gppd"
+142134,Putkinsk hydroelectric plant,Hydro,84.0,"MW, basis not stated",operating,1967.0,"PJSC ""TGC-1""",,64.9407,34.5408,"gem_hydro, gppd"
+142135,Raichihinskaya power station,Coal,83.0,"MW, basis not stated",operating,1965.0,Far Eastern Generating Company JSC [100%],,49.748247,129.693183,"gem_coal, gppd"
+142136,Rajakoski hydroelectric plant,Hydro,43.0,"MW, basis not stated",operating,1952.0,Gazprom Energoholding LLC [51%]; Fortum Power and Heat Oy [29%],PJSC TGC-1 (Territorial generating company number 1),69.0228,29.0056,"gem_hydro, gppd"
+142137,Reftinskaya GRES power station,Coal,3800.0,"MW, basis not stated",operating,1970.0,Kuzbassenergo JSC [100%],,57.110841,61.705909,"gem_coal, gppd"
+142138,Rostov CHP-2 power station,Gas,200.0,"MW, basis not stated",operating,2016.0,LUKOIL-Rostovenergo LLC [100%],,47.2161,39.5794,"gem_gogpt, gppd"
+142139,Rostov nuclear power plant,Nuclear,4071.0,"MW, basis not stated",operating,2001.0,Rosatom [100%],Rosenergoatom,47.6012,42.3677,"gem_nuclear, gppd"
+142140,Rubtsovsk TPP,Coal,61.0,"MW, basis not stated",,1943.0,"LLC ""Investment and Development Company""",,51.5425,81.2086,gppd
+142141,Rybinsk hydroelectric plant,Hydro,386.0,"MW, basis not stated",operating,1941.0,PJSC RusHydro [100%],Upper Volga HPP Cascade,58.0821,38.8249,"gem_hydro, gppd"
+142142,"SSU ""Strogino""",Gas,130.0,"MW, basis not stated",,,"PJSC ""MOSCOW UNITED ENERGY COMPANY"" (MOEK)",,55.7917,37.3849,gppd
+142143,Sakhalin SDPP,Coal,84.0,"MW, basis not stated",retired,,"JSC ""SAKHALINENERGO""",,48.9791,142.9641,gppd
+142144,Sakmarskaya power station,Gas,410.0,"MW, basis not stated",operating,1969.0,T Plus PJSC [100%],,51.8433,55.0988,"gem_gogpt, gppd"
+142145,Salavat power station,Gas,180.0,"MW, basis not stated",operating,1958.0,Bashkir Generation Company LLC [100%],,53.39825,55.889206,"gem_gogpt, gppd"
+142146,Samara GRES,Gas,61.0,"MW, basis not stated",,1900.0,"Samara branch of PJSC ""T Plus""",,53.145,50.0564,gppd
+142147,Samara power station,Gas,330.0,"MW, basis not stated",operating,1975.0,T Plus PJSC [100%],,53.2514,50.2756,"gem_gogpt, gppd"
+142148,Saransk CHP-2 power station,Gas,280.0,"MW, basis not stated",operating,1979.0,T Plus PJSC [100%],,54.215963,45.207586,"gem_gogpt, gppd"
+142149,Sarapulskaya TPP,Gas,10.7,"MW, basis not stated",,1944.0,"Udmurtsky branch of PJSC ""T Plus""",,56.4492,53.7714,gppd
+142150,Saratov CHP-5 power station,Gas,445.0,"MW, basis not stated",operating,1978.0,T Plus PJSC [100%],,51.623771,46.009873,"gem_gogpt, gppd"
+142151,Saratov TPP- HPP 1,Gas,54.0,"MW, basis not stated",,1930.0,"Saratov Branch of PJSC ""T Plus""",,51.5223,46.0339,gppd
+142152,Saratovskaya hydroelectric plant,Hydro,1427.0,"MW, basis not stated",operating,1967.0,PJSC RusHydro [100%],Saratovskaya HPP,52.0481,47.7622,"gem_hydro, gppd"
+142153,Sarov HPP-1,Gas,72.0,"MW, basis not stated",,1951.0,"CJSC ""Sarov Generation Company""",,54.9048,43.3379,gppd
+142154,Sengileevskaya HPP of the Cascade of the Kuban HPPs,Hydro,15.0,"MW, basis not stated",,,"PJSC ""RusHydro""",,45.0175,41.6727,gppd
+142155,Serebryan-1 hydroelectric plant,Hydro,201.0,"MW, basis not stated",operating,1971.0,PJSC TGC-1 (Territorial generating company number 1) [100%],,68.8426,35.5683,"gem_hydro, gppd"
+142156,Serebryan-2 hydroelectric plant,Hydro,156.0,"MW, basis not stated",operating,1972.0,PJSC TGC-1 (Territorial generating company number 1) [100%],,68.9869,35.6978,"gem_hydro, gppd"
+142157,Serovskaya GRES,Coal,808.0,"MW, basis not stated",retired,1954.0,"PJSC ""OGK-2""",,59.6334,60.7051,gppd
+142158,Northern CHP-21 (TGC-1) power station,Gas,500.0,"MW, basis not stated",operating,1975.0,Territorial Generating Company No 1 PJSC [100%],,60.0758,30.4744,"gem_gogpt, gppd"
+142159,Severo-Zapadnaya power station,Gas,900.0,"MW, basis not stated",operating,2000.0,Inter RAO – Electric Power Generation JSC [100%],,60.014759,30.096376,"gem_gogpt, gppd"
+142160,Severodvinsk-1 power station,Coal,150.0,"MW, basis not stated",operating,1960.0,Territorial Generating Company No 2 PJSC [100%],,64.581033,39.857928,"gem_coal, gppd"
+142161,Severskaya CHP power station,Coal,300.0,"MW, basis not stated",operating,1957.0,Rusatom Infrastructure Solutions JSC [100%],,56.619547,84.812172,"gem_coal, gppd"
+142162,Shakhtinskaya power plant,Gas,55.0,"MW, basis not stated",operating,2012.0,Shakhtinskaya GTES LLC [100%],,47.756879,40.302821,"gem_gogpt, gppd"
+142163,Shatura GRES power station,Gas,1500.0,"MW, basis not stated",operating,1971.0,Unipro PJSC [100%],,55.579361,39.56051,"gem_gogpt, gppd"
+142164,Shchekinskaya SDPS power station,Gas,400.0,"MW, basis not stated",operating,1966.0,Shchekinskaya GRES LLC [100%],,53.946656,37.648555,"gem_gogpt, gppd"
+142165,Sherlovo thermal power station,Coal,12.0,"MW, basis not stated",,1961.0,"PJSC ""TGC-14""",,50.5369,116.3158,gppd
+142166,Shinginskaya GTES,Gas,24.0,"MW, basis not stated",,,OOO Gazpromneft-Vostok,,58.3303,78.4879,gppd
+142167,Shirokovskaya HPP,Hydro,28.0,"MW, basis not stated",,1948.0,"Perm Branch of PJSC ""T Plus""",,58.8345,57.7925,gppd
+142168,Sinarsky CHPP,Gas,24.0,"MW, basis not stated",,,"JSC ""Sinarskaya TPP""",,56.4396,61.9161,gppd
+142169,Smolensk nuclear power plant,Nuclear,3000.0,"MW, basis not stated",operating,1983.0,Rosatom [100%],Rosenergoatom,54.1658,33.2358,"gem_nuclear, gppd"
+142171,Smolensk CHP-2 power station,Gas,295.0,"MW, basis not stated",operating,1973.0,RIR Energo JSC [100%],,54.769112,32.143041,"gem_gogpt, gppd"
+142172,Smolenskaya GRES power station,Gas,630.0,"MW, basis not stated",operating,1978.0,Unipro PJSC [100%],,55.607747,32.413714,"gem_gogpt, gppd"
+142173,Sochinskaya power station,Gas,82.5,"MW, basis not stated",operating,2009.0,Inter RAO – Electric Power Generation JSC [100%],,43.5947,39.7544,"gem_gogpt, gppd"
+142174,Solikamsk power station,Gas,114.0,"MW, basis not stated",operating,2006.0,Solikamskbumprom JSC [100%],,59.6957,56.675,"gem_gogpt, gppd"
+142175,Sormovo power station,Gas,350.0,"MW, basis not stated",operating,1974.0,T Plus PJSC [100%],,56.3525,43.8914,"gem_gogpt, gppd"
+142176,Sosnogorsk TPP,Coal,377.0,"MW, basis not stated",,1960.0,"Komi Branch of PJSC ""T Plus""",,63.5762,53.9865,gppd
+142177,Yuzhno-Kuzbasskaya power station,Coal,554.0,"MW, basis not stated",operating,1951.0,Yuzhno-Kuzbasskaya GRES PJSC [100%],,53.511626,87.264498,"gem_coal, gppd"
+142178,Sredneuralskaya GRES power plant,Gas,1569.0,"MW, basis not stated",operating,1969.0,EL5-Energo PJSC [100%],,57.0023,60.4635,"gem_gogpt, gppd"
+142179,State Unitary Enterprise Krasnousolsk,Gas,1.95,"MW, basis not stated",,2002.0,"LLC ""Bashkir Generation Company""",,53.9197,56.5224,gppd
+142180,Stavropolskaya GRES power plant,Gas,2423.0,"MW, basis not stated",operating,1974.0,OGK-2 PJSC [100%],OGK-2,45.31182,41.513141,"gem_gogpt, gppd"
+142181,Sterlitamak power station,Gas,338.0,"MW, basis not stated",operating,1957.0,Bashkir Generation Company LLC [100%],,53.6666,55.9619,"gem_gogpt, gppd"
+142182,Surgut GRES-2 power station,Gas,5742.0,"MW, basis not stated",operating,1985.0,Unipro PJSC [100%],,61.2794,73.4889,"gem_gogpt, gppd"
+142183,Sverdlovsk CHP,Gas,36.0,"MW, basis not stated",,1932.0,"Sverdlovsk Branch of PJSC ""T Plus""",,56.876,60.594,gppd
+142184,Svetlovskaya GRES-2,Oil,20.8,"MW, basis not stated",,,OAO Kaliningrad Generation Company,,54.6644,20.1241,gppd
+142185,Svetogorskaya hydroelectric plant,Hydro,122.0,"MW, basis not stated",operating,1945.0,PJSC TGC-1 (Territorial generating company number 1) [100%],,61.1044,28.8394,"gem_hydro, gppd"
+142186,Svistukhinskaya HPP of the Cascade of Kuban HPPs,Hydro,11.76,"MW, basis not stated",,,"PJSC ""RusHydro""",,44.7417,41.9011,gppd
+142187,Syzran HPP,Hydro,2.04,"MW, basis not stated",,1925.0,"LLC ""Syzran City Electricity Network""",,53.1484,48.4297,gppd
+142188,Syzran power station,Gas,337.0,"MW, basis not stated",operating,1991.0,T Plus PJSC [100%],,53.0642,48.3994,"gem_gogpt, gppd"
+142189,Mezhdunarodnaya power station,Gas,236.0,"MW, basis not stated",operating,2007.0,Cityenergo LLC [100%],,55.7603,37.528,"gem_gogpt, gppd"
+142190,Kursk CHP SZR power station,Gas,116.9,"MW, basis not stated",operating,2011.0,RIR Energo JSC [100%],,51.764999,36.138812,"gem_gogpt, gppd"
+142191,TPP VTI,"Other (biomass, waste, geothermal, ...)",18.0,"MW, basis not stated",,,"OAO ""All-Russian Thermal Engineering Institute"" (VTI)",,55.7053,37.6488,gppd
+142192,"TPP of OAO NPK ""Uralvagonzavod""",Gas,100.0,"MW, basis not stated",,,"OAO NPK ""Uralvagonzavod""",,57.9311,60.0832,gppd
+142194,TPP-1,Gas,313.0,"MW, basis not stated",,1955.0,Quandra,,54.8402,56.091,gppd
+142195,TPP-1  a generation facility of Ufimskaya TPP-4,Gas,77.74,"MW, basis not stated",,1938.0,"LLC ""Bashkir Generation Company""",,54.84,56.0911,gppd
+142197,TPP-3 (R.E. Klasson),Gas,589.0,"MW, basis not stated",retired,1914.0,"PJSC ""Mosenergo""",,55.8833,38.7833,gppd
+142198,Krasnokamenskaya CHP,Coal,410.0,"MW, basis not stated",operating,1972.0,Priargunsky Industrial Mining and Chemical Association PJSC [100%],,50.0815926,118.0936365,"gem_coal, gppd"
+142199,Talakanskaya GTES,Gas,48.0,"MW, basis not stated",,,"OJSC ""Surgutneftegas""",,59.7931,110.8726,gppd
+142200,Tambov power station,Gas,60.0,"MW, basis not stated",operating,1979.0,RIR Energo JSC [100%],,52.751747,41.476238,"gem_gogpt, gppd"
+142201,Ivanovskaya GRES power station,Gas,110.0,"MW, basis not stated",operating,2002.0,Stend JSC [100%],,57.0231,40.3848,"gem_gogpt, gppd"
+142202,The Caspian Thermal Power Plant,Gas,18.0,"MW, basis not stated",,,"LLC ""Dagestanenergo""",,42.885,47.6503,gppd
+142203,Palokorga hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,1967.0,Gazprom Energoholding LLC [51%]; Fortum Power and Heat Oy [29%],Territorial Generating Company No 1,64.2218,34.3363,"gem_hydro, gppd"
+142204,Central CHP-1 (TGC-1) power station,Gas,100.0,"MW, basis not stated",operating,2017.0,Territorial Generating Company No 1 PJSC [100%],,59.9069,30.3344,"gem_gogpt, gppd"
+142205,The head HPP of the Ardon cascade of Zaramagh hydroelectric power stations,Hydro,15.0,"MW, basis not stated",,,"PJSC ""RusHydro""",,42.7053,43.9744,gppd
+142206,The hydroelectric power station of the Cascade of Kuban hydroelectric power stations,Hydro,15.9,"MW, basis not stated",,,"PJSC ""RusHydro""",,44.2269,42.3436,gppd
+142207,Irkutsk-10 power station,Coal,1110.0,"MW, basis not stated",operating,1959.0,Baikal Energy Company LLC [100%],Irkutskenergo,52.461862,103.978646,"gem_coal, gppd"
+142208,Thermal Power Station 11,Coal,600.0,"MW, basis not stated",,1959.0,Exelon,,56.1227,101.5965,gppd
+142209,Irkutsk-9 power station,Coal,540.0,"MW, basis not stated",operating,1963.0,Baikal Energy Company LLC [100%],,52.532797,103.937311,"gem_coal, gppd"
+142210,Akademicheskaya power station,Gas,228.0,"MW, basis not stated",operating,2016.0,T Plus PJSC [100%],,56.7709,60.5533,"gem_gogpt, gppd"
+142211,Severstal EBS power station,Gas,160.0,"MW, basis not stated",operating,1986.0,Severstal PJSC [100%],,59.12756,37.829104,"gem_gogpt, gppd"
+142212,Thermal power station Myakinino,Gas,30.0,"MW, basis not stated",,,ZAO NATEK Invest-Energo,,55.8124,37.3858,gppd
+142213,Tobolsk power station,Gas,666.0,"MW, basis not stated",operating,1983.0,Tobolskaya CHP LLC [100%],,58.2449,68.4453,"gem_gogpt, gppd"
+142214,Togliatti,Coal,620.0,"MW, basis not stated",,1960.0,"Samara branch of PJSC ""T Plus""",,53.5472,49.4539,gppd
+142215,Tolmachevskaya HPP-1,Hydro,2.0,"MW, basis not stated",,1997.0,"PJSC ""Kamchatka Gas and Energy Complex""",,52.6137,157.5746,gppd
+142216,Tolmachevskaya HPP-2,Hydro,24.8,"MW, basis not stated",,1997.0,"PJSC ""Kamchatka Gas and Energy Complex""",,52.6054,157.4958,gppd
+142217,Tolmachevskaya HPP-3,Hydro,18.4,"MW, basis not stated",,1997.0,"PJSC ""Kamchatka Gas and Energy Complex""",,52.6286,157.4468,gppd
+142218,Tomilino Power Center,Gas,23.5,"MW, basis not stated",,,ZAO NATEK Invest-Energo,,55.6457,37.9243,gppd
+142219,Tomsk GRES-2,Coal,331.0,"MW, basis not stated",retired,1988.0,Tomsk Generation JSC,,56.4731,84.9964,gppd
+142221,Tomsk CHP-3 power station,Gas,140.0,"MW, basis not stated",operating,1988.0,Tomsk Generation JSC [100%],,56.6211,85.0422,"gem_gogpt, gppd"
+142222,Troitskaya GRES power station,Coal,666.0,"MW, basis not stated",operating,2016.0,OGK-2 PJSC [100%],,54.03663,61.64796,"gem_coal, gppd"
+142223,Tsymlyansk hydroelectric plant,Hydro,212.0,"MW, basis not stated",operating,1962.0,Lukoil-Ecoenergo LLC [100%],,47.6061,42.1122,"gem_hydro, gppd"
+142224,Turgoiak TEC,Gas,50.0,"MW, basis not stated",,,"JSC ""Miass Machine Building Plant"" (JSC ""MMZ"")",,55.1164,60.1428,gppd
+142225,Tverskaya CHPP-1,Gas,17.0,"MW, basis not stated",,,"OOO ""Tver Generation""",,56.8526,35.8575,gppd
+142226,Tverskaya CHPP-3,Coal,170.0,"MW, basis not stated",,,"OOO ""Tver Generation""",,56.9047,35.9058,gppd
+142227,Tverskaya CHPP-4,Gas,88.0,"MW, basis not stated",,,"OOO ""Tver Generation""",,56.8425,35.9626,gppd
+142228,Tyumen CHP-2 power plant,Gas,755.0,"MW, basis not stated",operating,1986.0,Forward Energo PJSC [100%],,57.088132,65.630445,"gem_gogpt, gppd"
+142229,Tyupkildy Wind Farm,Wind,2.2,"MW, basis not stated",,2001.0,"LLC ""Bashkir Generation Company""",,54.5767,54.2483,gppd
+142230,NLMK Recovery CHP power station,Gas,150.0,"MW, basis not stated",operating,2013.0,Novolipetsk Steel PJSC [100%],,52.529584,39.647813,"gem_gogpt, gppd"
+142231,Ufimskaya CHP-2 power station,Gas,519.0,"MW, basis not stated",operating,1965.0,Bashkir Generation Company LLC [100%],,54.789601,56.119898,"gem_gogpt, gppd"
+142232,Uglich hydroelectric plant,Hydro,120.0,"MW, basis not stated",operating,1940.0,PJSC RusHydro [100%],Upper Volga HPP Cascade,57.5275,38.2978,"gem_hydro, gppd"
+142233,Ulan Ude CHP-1 power station,Coal,128.4,"MW, basis not stated",operating,1963.0,Territorial Generating Company No 14 PJSC [100%],,51.832589,107.617338,"gem_coal, gppd"
+142234,Ulyanovsk wind farm,Wind,85.0,"MW, basis not stated",operating,2018.0,Forward Energo PJSC [100%]; OOO Pervy Vetropark FRV [100%],,54.2801,48.5839,"gem_wind, gppd"
+142235,Ulyanovsk CHP-1 power station,Gas,435.0,"MW, basis not stated",operating,1972.0,T Plus PJSC [100%],,54.3472,48.625,"gem_gogpt, gppd"
+142236,Urengoy mobile power station,Gas,72.0,"MW, basis not stated",operating,2001.0,Mobile Energy JSC [100%],,66.092206,76.735423,"gem_gogpt, gppd"
+142237,Urengoyskaya power station,Gas,505.7,"MW, basis not stated",operating,2012.0,Inter RAO – Electric Power Generation JSC [100%],,66.032864,78.086021,"gem_gogpt, gppd"
+142238,Ushakovskaya wind farm (VES Zelenogradskaya),Wind,5.1,"MW, basis not stated",,1998.0,OAO Kaliningrad Generation Company,,54.9339,20.3501,gppd
+142239,Ust-Ilimsk hydroelectric plant,Hydro,3840.0,"MW, basis not stated",operating,1974.0,En+ Generatsiya JSC [100%],Irkutskenergo,57.9683,102.6958,"gem_hydro, gppd"
+142240,Ust-Ilimskaya CHP power station,Coal,515.0,"MW, basis not stated",operating,1978.0,Baikal Energy Company LLC [100%],,58.050903,102.808966,"gem_coal, gppd"
+142241,Vankor GTPP,Gas,200.0,"MW, basis not stated",,2007.0,Vankorneft JSC,,67.8036,83.5328,gppd
+142242,Vasileostrovskaya power station,Gas,110.0,"MW, basis not stated",operating,1964.0,Territorial Generating Company No 1 PJSC [100%],,59.9253,30.2469,"gem_gogpt, gppd"
+142243,Verkhne-Mutnovskaya geothermal power plant,"Other (biomass, waste, geothermal, ...)",12.0,"MW, basis not stated",operating,1999.0,RusHydro PJSC,,52.55143,158.2377,"gem_geothermal, gppd"
+142244,Verkhne Svirskaya hydroelectric plant,Hydro,160.0,"MW, basis not stated",operating,1952.0,PJSC TGC-1 (Territorial generating company number 1) [100%],,60.9204,34.1905,"gem_hydro, gppd"
+142245,Verkhnetagilskaya GRES power plant,Gas,1062.0,"MW, basis not stated",operating,1964.0,Inter RAO – Electric Power Generation JSC [100%],,57.3556,59.9603,"gem_gogpt, gppd"
+142246,Verkhne Tuloma hydroelectric plant,Hydro,284.0,"MW, basis not stated",operating,1965.0,PJSC TGC-1 (Territorial generating company number 1) [100%],,68.6067,31.7478,"gem_hydro, gppd"
+142247,Verkhoturskaya HPP,Hydro,7.0,"MW, basis not stated",,1943.0,"Sverdlovsk Branch of PJSC ""T Plus""",,58.8532,60.7552,gppd
+142248,Verkhne Teriberka hydroelectric plant,Hydro,130.0,"MW, basis not stated",operating,1990.0,PJSC TGC-4 (Territorial generating company number 4) [100%],,69.0912,35.0418,"gem_hydro, gppd"
+142249,Vilyuisk-1 hydroelectric plant,Hydro,340.0,"MW, basis not stated",operating,1970.0,PJSC RusHydro [100%],OAO Yakutskenergo,63.0315,112.474,"gem_hydro, gppd"
+142251,Vladivostok-2 power station,Gas,559.0,"MW, basis not stated",operating,2013.0,RusHydro PJSC [100%],,43.100866,131.972172,"gem_gogpt, gppd"
+142252,Vladivostok-2 power station,Coal,300.0,"MW, basis not stated",retired,1971.0,Far Eastern Generating Co JSC,,43.1009,131.9722,gppd
+142253,Vladimir CHP-2 power station,Gas,596.0,"MW, basis not stated",operating,1972.0,T Plus PJSC [100%],,56.1448,40.4546,"gem_gogpt, gppd"
+142254,Volgodonskaya CHP-2 power station,Gas,360.0,"MW, basis not stated",operating,1979.0,Volgodonskaya Thermal Generation LLC [100%],,47.496083,42.210556,"gem_gogpt, gppd"
+142255,Volgograd state district power station,Gas,72.0,"MW, basis not stated",,,OOO LUKOIL-Volgogradenergo,,48.5677,44.4498,gppd
+142256,Volgograd CHP-2 power station,Gas,225.0,"MW, basis not stated",operating,1969.0,LUKOIL-Volgogradenergo LLC [100%],,48.502361,44.608325,"gem_gogpt, gppd"
+142257,Volgograd CHP-3 power station,Gas,236.0,"MW, basis not stated",operating,1985.0,Kaustik JSC [100%],,48.4575,44.668333,"gem_gogpt, gppd"
+142258,Volkhovskaya hydroelectric plant,Hydro,84.0,"MW, basis not stated",operating,1926.0,"PJSC ""TGC-1""",,59.9129,32.3404,"gem_hydro, gppd"
+142259,Vologda power station,Gas,110.0,"MW, basis not stated",operating,2014.0,Territorial Generating Company No 2 PJSC [100%],,59.194991,39.938528,"gem_gogpt, gppd"
+142260,Volzhskaya CHP-2 power station,Gas,240.0,"MW, basis not stated",operating,1988.0,LUKOIL-Volgogradenergo LLC [100%],,48.775,44.8397,"gem_gogpt, gppd"
+142261,Volzhskaya hydroelectric plant,Hydro,2734.0,"MW, basis not stated",operating,1958.0,PJSC RusHydro [100%],Volzhskaya HPP,48.8244,44.6767,"gem_hydro, gppd"
+142262,Volzhskaya CHP-1 power station,Gas,497.0,"MW, basis not stated",operating,1964.0,LUKOIL-Volgogradenergo LLC [100%],,48.8242,44.8178,"gem_gogpt, gppd"
+142263,Vorkuta HPP-2,Coal,270.0,"MW, basis not stated",,1955.0,OOO Vorkuta Thermal Power Station,,67.6106,64.0814,gppd
+142264,Voronezhskaya-1 power station,Gas,240.0,"MW, basis not stated",operating,2020.0,RIR Energo JSC [100%],,51.6867,39.1577,"gem_gogpt, gppd"
+142265,Vortkuta HPP-1,Coal,25.0,"MW, basis not stated",,1942.0,OOO Vorkuta Thermal Power Station,,67.5,64.0181,gppd
+142266,Votkinskaya hydroelectric plant,Hydro,1085.0,"MW, basis not stated",operating,1961.0,PJSC RusHydro [100%],Votkinskaya HPP,56.7919,54.0839,"gem_hydro, gppd"
+142267,Vyborg CHP power station,Gas,223.0,"MW, basis not stated",operating,1954.0,Territorial Generating Company No 1 PJSC [100%],,59.9694,30.3767,"gem_gogpt, gppd"
+142268,Vygostrovskaya hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,1959.0,Fortum Power and Heat Oy [29%]; Gazprom Energoholding LLC [51%],PJSC TGC-1 (Territorial generating company number 1),64.4892,34.662,"gem_hydro, gppd"
+142269,Vyshnevolotskaya CHPP,Gas,4.0,"MW, basis not stated",,,"PJSC ""TGC-2""",,57.6064,34.5633,gppd
+142270,West Siberian CHP,Coal,600.0,"MW, basis not stated",,,"JSC ""West-Siberian CHP""",,53.8786,87.2344,gppd
+142271,Western Thermal Power Plant,Gas,23.23,"MW, basis not stated",,,OAO Kurgan Generation Company,,55.4273,65.293,gppd
+142272,Yakutsk GRES-2 power station II,Gas,160.0,"MW, basis not stated",construction,2026.0,RusHydro PJSC [100%],,62.05909,129.774678,"gem_gogpt, gppd"
+142273,Yakutsk GRES-2 power station I,Gas,174.5,"MW, basis not stated",operating,2017.0,OAO Yakutskenergo [100%],,62.053661,129.6295235,"gem_gogpt, gppd"
+142275,Yaroslavl CHP-3 power station,Gas,260.0,"MW, basis not stated",operating,1966.0,Territorial Generating Company No 2 PJSC [100%],,57.550666,39.77138,"gem_gogpt, gppd"
+142276,Yaivinskaya GRES power station,Gas,1048.0,"MW, basis not stated",operating,1963.0,Unipro PJSC [100%],,59.340649,57.246061,"gem_gogpt, gppd"
+142277,Yelets Thermal Power Plant,Gas,67.0,"MW, basis not stated",,1955.0,"PJSC ""Quadra - Power Generation""",,52.5947,38.5148,gppd
+142278,Yoshkar-Ola CHP-2 power station,Gas,195.0,"MW, basis not stated",operating,1994.0,T Plus PJSC [100%],,56.61225,47.845667,"gem_gogpt, gppd"
+142279,Yumaguzinskaya hydroelectric plant,Hydro,45.0,"MW, basis not stated",operating,2004.0,Bashkir Generation Company LLC,,52.9564,56.4147,"gem_hydro, gppd"
+142280,Yushkozerskaya HPP,Hydro,18.0,"MW, basis not stated",,1980.0,"PJSC ""TGC-1""",,64.83,32.0083,gppd
+142281,Yuzhnaya power station,Gas,1207.0,"MW, basis not stated",operating,1980.0,Territorial Generating Company No 1 PJSC [100%],,59.8276,30.4512,"gem_gogpt, gppd"
+142282,Yuzhno-Sakhalinsk TPP-1,Coal,592.8,"MW, basis not stated",retired,,"JSC ""SAKHALINENERGO""",,46.9981,142.7422,gppd
+142283,Yuzhnouralskaya GRES-2 power station,Gas,845.0,"MW, basis not stated",operating,2014.0,Inter RAO – Electric Power Generation JSC [100%],,54.468236,61.203315,"gem_gogpt, gppd"
+142284,Zagorsk-1 hydroelectric plant,Hydro,1320.0,"MW, basis not stated",operating,1987.0,PJSC RusHydro [100%],Zagorskaya HPP,56.4822,38.1856,"gem_hydro, gppd"
+142285,Zainsk GRES power station,Gas,2205.0,"MW, basis not stated",operating,1972.0,Tatenergo JSC [100%],,55.2903,52.0228,"gem_gogpt, gppd"
+142286,Zakamskaya,Gas,69.0,"MW, basis not stated",,1936.0,"Perm Branch of PJSC ""T Plus""",,58.0772,55.7706,gppd
+142287,Zapadno-Sibirskaya power station,Coal,600.0,"MW, basis not stated",operating,1963.0,Evraz ZSMK JSC [100%],,53.769494,87.243626,"gem_coal, gppd"
+142288,Zaragizhskaya HPP of the Cascade of Nizhne-Cherekskiye HPPs,Hydro,30.6,"MW, basis not stated",,2011.0,"PJSC ""RusHydro""",,43.3226,43.6907,gppd
+142289,Zauralskaya TPP,Gas,15.0,"MW, basis not stated",,2004.0,"LLC ""Bashkir Generation Company""",,52.7264,58.7072,gppd
+142290,Zelenchukskaya hydroelectric plant,Hydro,300.0,"MW, basis not stated",operating,1999.0,PJSC RusHydro [100%],Karachaevo-Cherkes,43.8983,41.8825,"gem_hydro, gppd"
+142291,Zeya hydroelectric plant,Hydro,1330.0,"MW, basis not stated",operating,1975.0,PJSC RusHydro [100%],Zeyskaya HPP,53.7698,127.3054,"gem_hydro, gppd"
+142292,Zhigulevskaya hydroelectric plant,Hydro,2488.0,"MW, basis not stated",operating,1956.0,PJSC RusHydro [100%],Zhigulevskaya HPP,53.4264,49.4794,"gem_hydro, gppd"
+142293,ГТ HPP Velskaya,Gas,18.0,"MW, basis not stated",,,"JSC ""GTEnergo""",,61.0629,42.1147,gppd
+142294,Jäniskoski hydroelectric plant,Hydro,31.0,"MW, basis not stated",operating,1950.0,Gazprom Energoholding LLC [51%]; Fortum Power and Heat Oy [29%],PJSC TGC-1 (Territorial generating company number 1),68.9717,28.7803,"gem_hydro, gppd"
+173106,Ногайская СЭС,Solar PV,60.0,"MW, basis not stated",,,,,44.594237,45.960081,osm
+181050,"Дата-центр ""Вконтакте""",Data center,,,,,,,59.911792,30.57781,osm_dc
+175832,Selectel Tsvetochnaya 1,Data center,,,,,Selectel,Selectel,59.886598,30.329422,osm_dc
+176639,Дата-центр Миран-1,Data center,,,,,,,59.965179,30.339517,osm_dc
+176732,Дата-центр Миран-2,Data center,,,,,,,59.96381,30.339043,osm_dc
+181108,"ЦОД ""Компрессор""",Data center,,,,,КРОК,,55.749095,37.731415,osm_dc
+181111,M1 StackTelecom Datacenter,Data center,,,,,,,55.626783,37.619934,osm_dc
+181139,Dataline,Data center,,,,,,,55.770444,37.71577,osm_dc
+181143,Data Harbour,Data center,,,,,,ООО «ДатаПорт»,51.716375,39.292226,osm_dc
+181144,Web Data Center,Data center,,,,,,АО «Датацентр»,55.894375,37.406271,osm_dc
+175613,MSK-IX,Data center,,,,,,,55.800808,37.554618,osm_dc
+181528,DataCenter Three Seven,Data center,,,,,,,59.97887,30.328231,osm_dc
+181648,"ЦОД ""Гознак""",Data center,,,,,,,55.814044,37.636263,osm_dc
+181723,Yandex Sasovo Data Center,Data center,,,,,,,54.373383,41.939257,osm_dc
+181745,Berzarina,Data center,,,,,,Selectel,55.931083,37.779871,osm_dc
+175933,Linxdatacenter,Data center,,,,,,,60.032356,30.28397,osm_dc
+181849,,Data center,,,,,,,56.326243,30.518969,osm_dc
+181851,3data A35,Data center,,,,,,,55.864522,37.582515,osm_dc
+181852,3data B17,Data center,,,,,,3data,55.648341,37.540776,osm_dc
+176907,RetnNet,Data center,,,,,,,59.914949,30.35639,osm_dc
+181933,Yandex DC Mytishchi,Data center,,,,,,Yandex,55.932334,37.775587,osm_dc
+181934,Yandex DC Ivanteevka,Data center,,,,,,Yandex,55.969994,37.924901,osm_dc
+182031,,Data center,,,,,,,55.603696,37.641494,osm_dc
+182045,DataPro V,Data center,,,,,,DataPro,55.694999,37.434391,osm_dc
+182046,DataPro IV,Data center,,,,,,DataPro,55.694116,37.433424,osm_dc
+182047,DataPro III,Data center,,,,,,DataPro,55.693926,37.431637,osm_dc
+182048,DataPro VI,Data center,,,,,,DataPro,55.693649,37.428953,osm_dc
+177477,IMAQLIQ Data Center,Data center,,,,,,,59.898375,30.399183,osm_dc
+182118,Rostelecom Moscow-V,Data center,,,,,,Rostelecom,55.886181,37.628516,osm_dc
+182140,DataHarbour,Data center,,,,,,"ООО ""ДатаПорт""",51.717784,39.288336,osm_dc
+182143,Rostelecom Novosibirsk,Data center,,,,,,Rostelecom,55.073731,82.960441,osm_dc
+182156,,Data center,,,,,,Мегафон,54.958742,82.82898,osm_dc
+182211,Rostelecom Ekaterinburg,Data center,,,,,,Rostelecom,56.925235,60.610052,osm_dc
+178901,Selectel Berzarina,Data center,,,,,,Selectel,55.791073,37.467023,osm_dc
+175824,Selectel,Data center,,,,,,,59.887225,30.329131,osm_dc
+182364,,Data center,,,,,,,55.885466,37.514603,osm_dc
+182471,Rostelecom Nizhny Novgorod,Data center,,,,,,Rostelecom,56.339267,43.811576,osm_dc
+182472,Rostelecom Nizhny Novgorod,Data center,,,,,,Rostelecom,56.339609,43.81103,osm_dc
+178270,DataPro I,Data center,,,,,,DataPro,55.736249,37.721151,osm_dc
+182519,"ЦОД ""Дубровка-1""",Data center,,,,,,Selectel,59.834392,30.932701,osm_dc
+182520,"ЦОД ""Дубровка-2""",Data center,,,,,,Selectel,59.834599,30.933825,osm_dc
+175996,IXcellerate North MOS 1,Data center,,,,,IXcellerate,IXcellerate,55.862505,37.577366,osm_dc
+182755,SDN Data Centre,Data center,,,,,,,60.101503,30.272248,osm_dc
+182786,IXcellerate North MOS 2,Data center,,,,,IXcellerate,IXcellerate,55.862788,37.579758,osm_dc
+182836,NORD-2,Data center,,,,,,,55.88594,37.513952,osm_dc
+182837,NORD-1,Data center,,,,,,,55.885886,37.513525,osm_dc
+182921,NORD-4,Data center,,,,,,DataLine,55.886563,37.51336,osm_dc
+182922,NORD-3,Data center,,,,,,,55.886209,37.51228,osm_dc
+183045,IXcellerate North MOS 3,Data center,,,,,IXcellerate,IXcellerate,55.863374,37.578219,osm_dc
+183093,,Data center,,,,,,,46.910213,142.760326,osm_dc
+183301,"ЦОД ""Дубровка-3""",Data center,,,,,,Selectel,59.834646,30.935484,osm_dc
+183332,Bitriver Rus,Data center,,,,,,,56.303832,101.719297,osm_dc
+183664,Support Data Processing Centre of Rosenergoatom Concern,Data center,,,,,,,57.891825,35.049306,osm_dc
+183764,NORD-5,Data center,,,,,,,55.885361,37.513793,osm_dc
+183788,,Data center,,,,2017.0,,,56.000605,50.428365,osm_dc
+175361,linxdatacenter Moscow,Data center,,,,,,,55.805655,37.550887,osm_dc
+184241,,Data center,,,,,,,55.885947,37.510123,osm_dc
+184414,GreenBushDC,Data center,,,,,,MTS,56.003607,37.157174,osm_dc
+184550,IXcellerate North MOS 4,Data center,,,,,IXcellerate,IXcellerate,55.863225,37.577121,osm_dc
+184574,Yandex DC Kaluga,Data center,,,,,,Yandex,54.576943,36.349691,osm_dc
+180512,,Data center,,,,,,Key Point,43.327468,131.971848,osm_dc
+184964,Атомдата Иннополис,Data center,,,,2024.0,,,55.759276,48.754815,osm_dc
+185021,,Data center,,,,,,Wildberries,55.747442,38.423939,osm_dc
+185087,NORD-6,Data center,,,,,,,55.886049,37.51083,osm_dc
+178686,Адман,Data center,,,,,,,55.057609,82.788823,osm_dc
+185328,,Data center,,,,,,,55.603738,37.64216,osm_dc
+185476,,Data center,,,,,,,58.012093,51.505172,osm_dc
+186094,"Селектел ""Дубровка""",Data center,,,,,,,59.83454,30.934247,osm_dc
+186097,Datahouse,Data center,,,,,,,55.769735,37.524498,osm_dc
+180666,IXcellerate South MOS5,Data center,,,,,,IXcellerate,55.603021,37.643998,osm_dc
+186108,Avantage Data Centre,Data center,,,,,,MTS Group,55.567902,37.956837,osm_dc
+186112,CloudDC,Data center,,,,,,"ООО ИК ""Сибинтек""",56.009677,37.14911,osm_dc
+186120,Rostelecom Data Centre,Data center,,,,,,Rostelecom,59.972864,30.372565,osm_dc
+186122,DataPro Moscow II,Data center,,,,,,DataPro,55.879402,37.433819,osm_dc
+186123,Yandex DC Vladimir,Data center,,,,2017.0,Yandex,Yandex,56.101838,40.189401,osm_dc
+237894,Achkhoi-Martanovskaya solar project,Solar PV,9.2,"MW, basis not stated",operating,2024.0,,,43.2989,45.3368,gem_gspt
+237895,Adygei solar project,Solar PV,4.0,"MW, basis not stated",operating,2020.0,,,44.6939,40.152,gem_gspt
+237896,Agidelskaya SES No. 1 solar project,Solar PV,5.0,"MW, basis not stated",operating,2022.0,,,54.4748,55.9785,gem_gspt
+237897,Agidelskaya SES No. 2 solar project,Solar PV,5.0,"MW, basis not stated",operating,2022.0,,,54.4748,55.9785,gem_gspt
+237899,Akyarskaya solar project,Solar PV,5.0,"MW, basis not stated",operating,2016.0,,,52.8224,55.979,gem_gspt
+237900,Artinskaya solar project,Solar PV,15.0,"MW, basis not stated",operating,2024.0,,,56.4347,58.4837,gem_gspt
+237901,Asterion solar project,Solar PV,15.0,"MW, basis not stated",operating,2020.0,,,64.6863,97.7453,gem_gspt
+237903,Balei solar project,Solar PV,15.0,"MW, basis not stated",operating,2019.0,,,52.0871,113.3597,gem_gspt
+237906,Borzinskaya solar farm,Solar PV,60.0,"MW, basis not stated",operating,2024.0,Unigreen Power LLC [100%],,50.4026,116.3671,gem_gspt
+237907,Chekmashskaya solar project,Solar PV,18.0,"MW, basis not stated",operating,2024.0,,,56.3974,58.4301,gem_gspt
+237908,Chemal solar project,Solar PV,10.0,"MW, basis not stated",operating,2019.0,,,51.3124,86.3101,gem_gspt
+237909,Chernovskaya solar farm,Solar PV,35.0,MWdc,operating,2022.0,Hevel Solar [100%],,52.0238,113.1624,gem_gspt
+237912,Dergachevskaya solar farm,Solar PV,60.0,"MW, basis not stated",operating,2020.0,Hevel Solar [100%],Hevel Solar,51.2217,48.7866,gem_gspt
+237913,Derzhavinskaya solar project,Solar PV,5.0,"MW, basis not stated",operating,2017.0,,,64.6863,97.7453,gem_gspt
+237914,Dombarovskaya solar farm,Solar PV,25.0,MWdc,operating,2019.0,,Hevel Solar,50.8458,59.3505,gem_gspt
+237915,Dzhidinskaya solar farm,Solar PV,50.0,"MW, basis not stated",operating,2024.0,Unigreen Power LLC [100%],,50.6652,106.0879,gem_gspt
+237916,Elista Severnaya solar project,Solar PV,15.0,"MW, basis not stated",operating,2019.0,,,46.4728,47.479,gem_gspt
+237920,Grachevka solar project,Solar PV,12.5,"MW, basis not stated",operating,2019.0,,,45.0906,42.168,gem_gspt
+237922,Kalinovka solar project,Solar PV,12.5,"MW, basis not stated",operating,2019.0,,,45.0912,42.1808,gem_gspt
+237923,Khorinskaya solar project,Solar PV,15.0,"MW, basis not stated",operating,2019.0,,,52.4625,109.5544,gem_gspt
+237924,Kosh-Agach  I solar project,Solar PV,5.0,"MW, basis not stated",operating,2014.0,,,49.7161,88.2262,gem_gspt
+237925,Kosh-Agach  II solar project,Solar PV,5.0,"MW, basis not stated",operating,2015.0,,,49.7161,88.2262,gem_gspt
+237926,Krasinskaya solar farm,Solar PV,63.0,"MW, basis not stated",operating,2024.0,Unigreen Power LLC [100%],,45.4416,46.8824,gem_gspt
+237927,Krasnaya solar project,Solar PV,12.5,"MW, basis not stated",operating,2019.0,,,45.102,42.249,gem_gspt
+237929,Krasnodar Thermal Power Plant solar project,Solar PV,2.4,"MW, basis not stated",operating,2022.0,,,45.0164,39.057,gem_gspt
+237930,Kurchaloevskaya solar farm,Solar PV,25.0,"MW, basis not stated",operating,2026.0,Unigreen Power LLC [100%],,43.2803,46.0955,gem_gspt
+237931,Labinskaya solar farm,Solar PV,44.0,MWdc,operating,2023.0,Hevel Solar [100%],,44.7994,40.7428,gem_gspt
+237932,Laganskaya solar farm,Solar PV,60.0,"MW, basis not stated",operating,2025.0,Unigreen Power LLC [100%],,45.4406,46.8829,gem_gspt
+237934,Luchistaya solar farm,Solar PV,25.0,MWdc,operating,2020.0,Solar Systems LLC [100%],,48.7529,44.1877,gem_gspt
+237935,Maloderbetovskaya solar farm,Solar PV,60.0,"MW, basis not stated",operating,2020.0,,Hevel Solar,47.958,44.8996,gem_gspt
+237938,Medveditsa solar farm,Solar PV,25.0,MWdc,operating,2021.0,Solar Systems LLC [100%],,50.509,43.7848,gem_gspt
+237939,Mikhailovskaya solar project,Solar PV,15.0,MWac,operating,2018.0,,,50.957,41.942,gem_gspt
+237940,Naur solar project,Solar PV,5.0,"MW, basis not stated",operating,2021.0,,,43.7577,45.442,gem_gspt
+237942,Niva solar project,Solar PV,15.0,"MW, basis not stated",operating,2018.0,,,54.9851,49.0803,gem_gspt
+237943,Nizhnyaya Burzyanskaya solar project,Solar PV,5.0,"MW, basis not stated",operating,2020.0,,,54.4748,55.9785,gem_gspt
+237945,Novobichurskaya solar farm,Solar PV,50.0,"MW, basis not stated",operating,2024.0,Unigreen Power LLC [100%],,50.6526,107.8014,gem_gspt
+237949,Novovarshavskaya solar farm,Solar PV,30.0,MWdc,operating,2020.0,Hevel Solar [100%],,54.1878,74.6557,gem_gspt
+237950,Oktyabrskaya solar project,Solar PV,15.0,"MW, basis not stated",operating,2019.0,,,64.6863,97.7453,gem_gspt
+237951,Omsky NPZ solar farm,Solar PV,20.0,"MW, basis not stated",operating,2019.0,Gazpromneft-ONPZ OJSC,,55.0741,73.2382,gem_gspt
+237954,Orenburg 5 solar project,Solar PV,10.0,"MW, basis not stated",operating,2017.0,,,64.6863,97.7453,gem_gspt
+237955,Orlovgai I solar project,Solar PV,5.0,"MW, basis not stated",operating,2017.0,,,64.6863,97.7453,gem_gspt
+237957,Orlovski GOK solar project,Solar PV,15.0,"MW, basis not stated",operating,2019.0,,,52.0868,113.3648,gem_gspt
+237959,Pugachevskaya solar project,Solar PV,15.0,"MW, basis not stated",operating,2017.0,,,64.6863,97.7453,gem_gspt
+237960,Russko-Polyanskaya solar farm,Solar PV,30.0,MWdc,operating,2021.0,Hevel Solar [100%],,53.8062,73.8789,gem_gspt
+237963,Shovgenovskaya solar project,Solar PV,4.9,"MW, basis not stated",operating,2020.0,,,44.6939,40.152,gem_gspt
+237964,Sigma Dragon solar project,Solar PV,15.0,"MW, basis not stated",operating,2021.0,,,54.4748,55.9785,gem_gspt
+237967,Staromaryevskaya solar farm,Solar PV,45.0,"MW, basis not stated",operating,2020.0,Solar Systems LLC [100%],,45.0881,42.1749,gem_gspt
+237968,Sterlibashevskaya solar farm,Solar PV,25.0,MWdc,operating,2020.0,Solar Systems LLC [100%],,53.4228,55.2669,gem_gspt
+237970,Svetlinskaya solar farm,Solar PV,55.0,"MW, basis not stated",operating,2020.0,T Plus PJSC [100%]; Hevel Solar [100%],,50.8465,60.8851,gem_gspt
+237971,Tarbagatai solar project,Solar PV,15.0,"MW, basis not stated",operating,2019.0,,,52.7182,109.4921,gem_gspt
+237972,Tashla solar project,Solar PV,12.5,"MW, basis not stated",operating,2019.0,,,45.0885,42.182,gem_gspt
+237973,Torey solar farm,Solar PV,45.0,"MW, basis not stated",operating,2021.0,,Hevel Solar,50.5576,104.8546,gem_gspt
+237975,Ust-Koksinskaya solar farm,Solar PV,40.0,MWdc,operating,2019.0,,Hevel Solar,50.2936,85.6233,gem_gspt
+237976,Verkhnyaya Burzyanskaya solar project,Solar PV,5.0,"MW, basis not stated",operating,2020.0,,,54.4748,55.9785,gem_gspt
+237978,Volkovskaya solar project,Solar PV,4.9,"MW, basis not stated",operating,2024.0,,,56.3873,58.3699,gem_gspt
+237979,Volodarovka solar project,Solar PV,15.0,"MW, basis not stated",operating,2018.0,,,46.4728,47.479,gem_gspt
+237980,Yashkul solar farm,Solar PV,58.5,"MW, basis not stated",operating,2020.0,Avelar Solar Technology LLC [100%],,46.1522,45.3102,gem_gspt
+237982,Yuzhno-Sukhokumskaya solar project,Solar PV,15.0,"MW, basis not stated",operating,2022.0,,,43.0,47.0,gem_gspt
+237984,Zodiac solar farm,Solar PV,100.0,"MW, basis not stated",construction,2026.0,Solar Systems LLC [100%],Novaya Energiya,42.8844,47.1717,gem_gspt
+260855,Adygea wind farm,Wind,150.0,"MW, basis not stated",operating,2020.0,Rosatom State Nuclear Energy CORP (ROSATOM) [100%],NovaWind,44.974,40.058,gem_wind
+260856,Azov wind farm,Wind,90.0,"MW, basis not stated",operating,2021.0,Enel Russia [100%],Enel Rus Wind Azov,46.9446,38.8756,gem_wind
+260857,Berestovskaya wind farm,Wind,60.0,"MW, basis not stated",operating,2023.0,JSC VetroOGK-2 [100%],,45.5165,42.0344,gem_wind
+260858,Bondarevskaya wind farm,Wind,120.0,"MW, basis not stated",operating,2021.0,JSC VetroOGK [100%],,45.6604,43.0595,gem_wind
+260859,Chernoyarskaya wind farm,Wind,38.0,"MW, basis not stated",operating,2021.0,Fortum Oyj; Gazprombank JSC,,48.2013,45.7773,gem_wind
+260860,Grazhdanskaya wind farm,Wind,100.0,"MW, basis not stated",construction,,OOO CHETYRNADTSATY VETROPARK FRV [100%],,52.7594,49.5961,gem_wind
+260861,Gukovo wind farm,Wind,99.0,"MW, basis not stated",operating,2020.0,OOO Treti Vetropark FRV [100%],,48.0941,39.9568,gem_wind
+260862,Izluchnaya wind farm,Wind,87.8,"MW, basis not stated",operating,2021.0,Fortum Oyj; Gazprombank JSC,,48.1409,45.9459,gem_wind
+260863,Kamenskaya wind farm,Wind,100.0,"MW, basis not stated",operating,2020.0,OOO Vtoroi Vetropark FRV [100%],,48.1537,40.2754,gem_wind
+260864,Karmalinovskaya wind farm,Wind,60.0,"MW, basis not stated",operating,2021.0,JSC VetroOGK [100%],,45.3801,41.3316,gem_wind
+260865,Kazachya wind farm,Wind,100.0,"MW, basis not stated",operating,2020.0,OOO Sedmoi Vetropark FRV [100%],,48.3121,40.1145,gem_wind
+260866,Kholmskaya wind farm,Wind,87.8,"MW, basis not stated",operating,2021.0,Fortum Oyj; Gazprombank JSC,,48.1794,45.8944,gem_wind
+260867,Kochubeyevskaya wind farm,Wind,210.0,"MW, basis not stated",operating,2021.0,JSC VetroOGK [100%],,44.7001,42.1252,gem_wind
+260868,Kolskaya wind farm,Wind,201.0,"MW, basis not stated",operating,2022.0,Enel Russia [100%],Enel Green Power,69.0185,34.9722,gem_wind
+260869,Kotovskaya wind farm,Wind,88.0,"MW, basis not stated",operating,2021.0,Fortum Oyj; Gazprombank JSC,,50.4055,44.794,gem_wind
+260870,Kuzminskaya wind farm,Wind,160.0,"MW, basis not stated",operating,2023.0,JSC VetroOGK-2 [100%],,44.708,42.0848,gem_wind
+260871,Manlanskaya wind farm,Wind,75.6,"MW, basis not stated",operating,2021.0,Fortum Oyj; Gazprombank JSC,,48.1287,45.9325,gem_wind
+260872,Marchenkovskaya wind farm,Wind,120.0,"MW, basis not stated",operating,2021.0,JSC VetroOGK [100%],NovaWind,47.0653,42.5799,gem_wind
+260873,Medvezhenskaya wind farm,Wind,60.0,"MW, basis not stated",operating,2021.0,JSC VetroOGK-2 [100%],,45.5256,42.136,gem_wind
+260874,Novolakskaya wind farm,Wind,152.0,"MW, basis not stated",operating,2025.0,JSC VetroOGK-2 [100%],,43.1735,46.4995,gem_wind
+260875,Salynskaya wind farm,Wind,101.0,"MW, basis not stated",operating,2020.0,Chetverty vetropark FRV [100%],,46.4253,44.1376,gem_wind
+260876,Staritskaya wind farm,Wind,50.0,"MW, basis not stated",operating,2021.0,Fortum Oyj; Gazprombank JSC,,48.1722,45.8847,gem_wind
+260877,Sulinskaya wind farm,Wind,100.0,"MW, basis not stated",operating,2020.0,OOO Vtoroi Vetropark FRV [100%],,48.1917,40.2892,gem_wind
+260878,Trunovskaya wind farm,Wind,95.0,"MW, basis not stated",operating,2023.0,JSC VetroOGK-2 [100%],,45.4537,42.0761,gem_wind
+260879,Tselinskaya wind farm,Wind,100.0,"MW, basis not stated",operating,2020.0,Chetverty vetropark FRV [100%],,47.0219,44.2255,gem_wind
+260881,Yustinskaya wind farm,Wind,15.0,"MW, basis not stated",operating,2020.0,,,47.5706,46.6902,gem_wind
+268801,Nizhne-Bureyskaya hydroelectric plant,Hydro,320.0,"MW, basis not stated",operating,2003.0,PJSC RusHydro [100%],Lower-Bureya HPP,49.7891,129.9792,gem_hydro
+268813,Sayano-Shushenskaya hydroelectric plant,Hydro,6400.0,"MW, basis not stated",operating,1978.0,PJSC RusHydro [100%],Sayano-Shushenskaya HPP,52.8267,91.3725,gem_hydro
+268816,Sheksna hydroelectric plant,Hydro,84.0,"MW, basis not stated",operating,1965.0,,,59.2366,38.4947,gem_hydro
+268817,Skhodnenskaya hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,1939.0,FGBU Kanal imeni Moskvy,,55.8353,37.4307,gem_hydro
+268818,Svetlinsk hydroelectric plant,Hydro,360.0,"MW, basis not stated",operating,2004.0,,,63.0711,113.4915,gem_hydro
+268823,Ust-Khantaiskaya hydroelectric plant,Hydro,511.0,"MW, basis not stated",operating,1969.0,Norilsk-Taimyr Energy Company JSC [100%],,68.089,87.7784,gem_hydro
+268824,Ust-Srednekanskaya hydroelectric plant,Hydro,570.0,"MW, basis not stated",operating,2013.0,PJSC RusHydro [100%],Ust-Srednekanskaya HPP,62.4173,152.1388,gem_hydro
+268829,Vilyuisk-2 hydroelectric plant,Hydro,340.0,"MW, basis not stated",operating,1975.0,PJSC RusHydro [100%],OAO Yakutskenergo,63.0315,112.474,gem_hydro
+268836,Zagorsk-2 hydroelectric plant,Hydro,840.0,"MW, basis not stated",construction,2028.0,PJSC RusHydro [100%],JSC Zagorsk-2 HPP,56.4738,38.1862,gem_hydro
+268837,Zaragizhskaya hydroelectric plant,Hydro,31.0,"MW, basis not stated",operating,2016.0,RusHydro PJSC,,43.3914,43.757,gem_hydro
+268838,Zaramagskaya-1 hydroelectric plant,Hydro,346.0,"MW, basis not stated",operating,2020.0,PJSC RusHydro [100%],North-Osetian,42.845,44.0427,gem_hydro
+270240,Iriklinskaya hydroelectric plant,Hydro,23.0,"MW, basis not stated",operating,1958.0,Inter RAO PJSC,,51.6721,58.6274,gem_hydro
+270241,Ivankovskaya hydroelectric plant,Hydro,29.0,"MW, basis not stated",operating,1937.0,FGBU Kanal imeni Moskvy,,56.7375,37.1205,gem_hydro
+270614,Aksenovo power station,"Other (biomass, waste, geothermal, ...)",70.0,"MW, basis not stated",construction,2027.0,Alternative Generating Company 1 LLC [100%],,55.6763584,38.2417049,gem_bioenergy
+272387,Kazan power station,"Other (biomass, waste, geothermal, ...)",55.0,"MW, basis not stated",construction,2027.0,Alternative Generating Company 2 LLC [100%],,55.3960402,50.9022134,gem_bioenergy
+272407,Khmet'evo power station,"Other (biomass, waste, geothermal, ...)",70.0,"MW, basis not stated",construction,2027.0,Alternative Generating Company 1 LLC [100%],,56.1575385,37.0846519,gem_bioenergy
+273512,Svistyagino power station,"Other (biomass, waste, geothermal, ...)",70.0,"MW, basis not stated",operating,2024.0,Alternative Generating Company 1 LLC [100%],,55.2460394,38.4662603,gem_bioenergy
+273514,Syktyvkar LPK CHP power station,"Other (biomass, waste, geothermal, ...)",12.8,"MW, basis not stated",operating,2023.0,Syktyvkarskiy LPK JSC [100%],,61.818272,50.726259,gem_bioenergy
+273835,Zavodskaya power station,"Other (biomass, waste, geothermal, ...)",70.0,"MW, basis not stated",construction,2027.0,Alternative Generating Company 1 LLC [100%],,55.3444581,36.6801592,gem_bioenergy
+273995,Akademik Lomonosov nuclear power plant,Nuclear,70.0,"MW, basis not stated",operating,2020.0,Rosatom [100%],Rosenergoatom,69.7086,170.3011,gem_nuclear
+273998,Cape Nagloynyn floating nuclear power plant,Nuclear,212.0,"MW, basis not stated",construction,2028.0,Atomflot; Rosatom [100%],Atomflot; Rosenergoatom,69.09954,169.4137,gem_nuclear
+274005,Seversk nuclear power plant,Nuclear,320.0,"MW, basis not stated",construction,2028.0,Rosatom [100%],Rosenergoatom,56.6583,84.9482,gem_nuclear
+276185,Abakan power station,Coal,416.0,"MW, basis not stated",operating,1982.0,Abakanskaya CHPP JSC [100%],,53.7196436,91.3215685,gem_coal
+276186,Amurskaya-1 power station,Coal,260.0,"MW, basis not stated",operating,1967.0,Far Eastern Generating Company JSC [100%],,50.22615,136.88528,gem_coal
+276188,Arkhangelsk PPM power station,Coal,116.0,"MW, basis not stated",operating,1959.0,Arkhangelsk Pulp & Paper Mill JSC [100%],,64.430415,40.831976,gem_coal
+276189,Artyomovskaya power station,Coal,400.0,"MW, basis not stated",operating,1961.0,Far Eastern Generating Company JSC [100%],,43.371531,132.304051,gem_coal
+276191,Barnaulskaya-2 power station,Coal,300.0,"MW, basis not stated",operating,1964.0,SGK-Altai JSC [100%],,53.389993,83.761134,gem_coal
+276193,Belovskaya power station,Coal,1260.0,"MW, basis not stated",operating,1964.0,Kuzbassenergo JSC [100%],,54.444885,86.425327,gem_coal
+276196,Blagoveshchensk power station,Coal,404.0,"MW, basis not stated",operating,1982.0,Far Eastern Generating Company JSC [100%],,50.285781,127.488796,gem_coal
+276205,Kemerovskaya CHP power station,Coal,60.0,"MW, basis not stated",operating,2004.0,Kemerovo Generation JSC [100%],,55.40048,85.987592,gem_coal
+276211,Krasnoyarsk CHP-1 power station,Coal,301.0,"MW, basis not stated",operating,1997.0,Yenisei Territorial Generating Company (TGC-13) JSC [100%],,56.024994,93.031421,gem_coal
+276212,Krasnoyarsk CHP-2 power station,Coal,469.9,"MW, basis not stated",operating,1979.0,Yenisei Territorial Generating Company (TGC-13) JSC [100%],,55.970802,92.899731,gem_coal
+276216,Kuznetsk CHP power station,Coal,30.0,"MW, basis not stated",operating,1969.0,Kuznetsk CHP JSC [100%],,53.767372,87.247609,gem_coal
+276229,Omsk CHP-5 power station,Coal,735.0,"MW, basis not stated",operating,1981.0,Territorial Generating Company No 11 JSC [100%],,55.001843,73.487412,gem_coal
+276231,Primorskaya TPP power station,Coal,195.0,"MW, basis not stated",operating,2020.0,Inter RAO – Electric Power Generation JSC [100%],,54.690771,20.283052,gem_coal
+276235,Ryazanskaya GRES power station,Coal,1114.0,"MW, basis not stated",operating,1973.0,OGK-2 PJSC [100%],,54.03463,39.779875,gem_coal
+276236,Sakhalin GRES-2 power station,Coal,120.0,"MW, basis not stated",operating,2019.0,Sakhalinenergo PJSC [100%],,48.053759,142.187548,gem_coal
+276239,Sovetskaya Gavan power station,Coal,126.0,"MW, basis not stated",operating,2020.0,Far Eastern Generating Company JSC [100%],,48.94169,140.227297,gem_coal
+276240,Tom-Usinskaya power station,Coal,1345.0,"MW, basis not stated",operating,1958.0,Kuzbassenergo JSC [100%],,53.781415,87.587401,gem_coal
+276246,Yuzhnouralskaya GRES power station,Coal,347.0,"MW, basis not stated",operating,1959.0,Kashirskaya GRES LLC [100%],,54.455171,61.235905,gem_coal
+279258,Alexin power station,Gas,124.0,"MW, basis not stated",operating,2019.0,RIR Energo JSC [100%],,54.49288,37.036452,gem_gogpt
+279261,Arctic LNG 2 Terminal power station,Gas,1000.0,"MW, basis not stated",operating,2025.0,Arctic LNG 2 LLC [100%],Arctic LNG 2,70.99517,73.8295,gem_gogpt
+279262,Argayash power station,Gas,61.0,"MW, basis not stated",operating,2024.0,Rusatom Infrastructure Solutions JSC [100%],,55.638704,60.776117,gem_gogpt
+279263,Arkhangelsk PPM power station,Gas,116.0,"MW, basis not stated",construction,2028.0,Arkhangelsk Pulp & Paper Mill JSC [100%],,64.430415,40.831976,gem_gogpt
+279270,Avtozavod power station,Gas,480.0,"MW, basis not stated",operating,1965.0,Avtozavodskaya CHP LLC [100%],,56.242864,43.892311,gem_gogpt
+279272,Blagoveshchensk power station,Gas,404.0,"MW, basis not stated",construction,2030.0,Far Eastern Generating Company JSC [100%],,50.285781,127.488796,gem_gogpt
+279275,CHP-12 (Mosenergo) power station,Gas,612.0,"MW, basis not stated",operating,1983.0,Mosenergo PJSC [100%],,55.736212,37.559573,gem_gogpt
+279279,CHP-23 (Mosenergo) power station,Gas,1330.0,"MW, basis not stated",operating,1982.0,Mosenergo PJSC [100%],,55.821303,37.770679,gem_gogpt
+279280,CHP-25 (Mosenergo) power station,Gas,1120.0,"MW, basis not stated",operating,1976.0,Mosenergo PJSC [100%],Mosenergo,55.695274,37.445664,gem_gogpt
+279281,CHP-26 (Mosenergo) power station,Gas,1841.0,"MW, basis not stated",operating,1981.0,Mosenergo PJSC [100%],Mosenergo,55.577643,37.630073,gem_gogpt
+279282,CHP-27 (Mosenergo) power station,Gas,1060.0,"MW, basis not stated",operating,1996.0,Mosenergo PJSC [100%],,55.915844,37.68685,gem_gogpt
+279286,Chaikovskaya CHP-18 power station,Gas,170.0,"MW, basis not stated",operating,1978.0,T Plus PJSC [100%],,56.728192,53.927658,gem_gogpt
+279287,Chayandinskoye Oil and Gas Field power station,Gas,72.0,"MW, basis not stated",operating,2025.0,Gazprom-Energo LLC [100%],,60.353082,111.706939,gem_gogpt
+279289,Chelyabinsk CHP-2 power station,Gas,320.0,"MW, basis not stated",operating,2023.0,Forward Energo PJSC [100%],,55.155082,61.497137,gem_gogpt
+279292,Chelyabinsk Metals power station,Gas,110.0,"MW, basis not stated",operating,1961.0,Chelyabinsk Branch Mechel-Energo LLC [100%],,55.257448,61.438062,gem_gogpt
+279293,Cherepovetskaya power station,Gas,450.0,"MW, basis not stated",operating,2014.0,OGK-2 PJSC [100%],,59.228371,37.125883,gem_gogpt
+279294,Chernogorskaya power station,Gas,91.2,"MW, basis not stated",construction,2026.0,Chernogorskaya GRK LLC [100%],,45.1591665,38.0966389,gem_gogpt
+279295,Diaghilevskaya power station,Gas,235.0,"MW, basis not stated",operating,1975.0,RIR Energo JSC [100%],,54.676528,39.624083,gem_gogpt
+279301,Grozny power station,Gas,360.0,"MW, basis not stated",operating,2018.0,OGK-2 PJSC [100%],,43.29325,45.62746,gem_gogpt
+279305,Ivanovskaya CHP-2 power station,Gas,65.0,"MW, basis not stated",operating,2015.0,T Plus PJSC [100%],,56.990338,41.01184,gem_gogpt
+279309,Izhevsk CHP-2 power station,Gas,405.0,"MW, basis not stated",operating,1977.0,T Plus PJSC [100%],,56.893545,53.341873,gem_gogpt
+279311,Kamchatka-1 power plant,Oil,160.0,"MW, basis not stated",operating,1975.0,Kamchatskenergo PJSC [100%],,52.9699,158.6806,gem_gogpt
+279313,Kamennaya GTES power station,Gas,72.0,"MW, basis not stated",operating,2013.0,RN-Nyaganneftegaz JSC [100%],,62.350449,65.379709,gem_gogpt
+279316,Kashirskaya power station,Gas,896.4,"MW, basis not stated",construction,2028.0,Kashirskaya GRES LLC [100%],Kashirskaya GRES,54.858056,38.259722,gem_gogpt
+279318,Kazan CHP-2 power station,Gas,385.0,"MW, basis not stated",operating,1961.0,Tatenergo JSC [100%],,55.845298,49.060125,gem_gogpt
+279321,Khabarovsk-3 power station,Gas,360.0,"MW, basis not stated",operating,2012.0,Far Eastern Generating Company JSC [100%],,48.570367,135.1512,gem_gogpt
+279322,Khabarovsk-4 power station,Gas,410.0,"MW, basis not stated",construction,2027.0,Far Eastern Generating Company JSC [100%],Far Eastern Generating Company,48.411112,135.1139403,gem_gogpt
+279325,Kirov-4 power station,Gas,243.0,"MW, basis not stated",operating,1992.0,T Plus PJSC [100%],,58.62253,49.60257,gem_gogpt
+279326,Kirov-5 power station,Gas,450.0,"MW, basis not stated",operating,1992.0,T Plus PJSC [100%],,58.54959,49.58347,gem_gogpt
+279327,Komsomolsk CHP-2 power plant,Gas,170.0,"MW, basis not stated",operating,1964.0,Far Eastern Generating Company JSC [100%],,50.542022,137.037368,gem_gogpt
+279328,Komsomolsk CHP-3 power plant,Gas,360.0,"MW, basis not stated",operating,1988.0,Far Eastern Generating Company JSC [100%],,50.606741,136.96012,gem_gogpt
+279332,Kotlas Mill power station,Gas,230.0,"MW, basis not stated",operating,1965.0,Ilim Group JSC [100%],,61.303234,47.121204,gem_gogpt
+279334,Kozhukhovo power station,Gas,130.0,"MW, basis not stated",construction,,ROSMIX LLC [100%],,55.7221087,37.8728905,gem_gogpt
+279338,Kurgan CHP-1 power station,Gas,450.0,"MW, basis not stated",operating,1964.0,Kurgan Generating Company PJSC [100%],,55.40886,65.233093,gem_gogpt
+279341,Kursk CHPP-1 power station,Gas,125.0,"MW, basis not stated",operating,1958.0,RIR Energo JSC [100%],,51.663732,36.114461,gem_gogpt
+279344,Lushnikovskaya CHP power station,Gas,281.0,"MW, basis not stated",operating,2025.0,Kazanorgsintez PJSC [100%],,55.87191,48.953993,gem_gogpt
+279345,Magnitogorskaya CHP power station,Gas,300.0,"MW, basis not stated",operating,2023.0,Magnitogorskiy Metallurgicheskiy Kombinat PJSC [100%],,53.395273,59.021266,gem_gogpt
+279346,Mayakovskaya power station,Gas,160.0,"MW, basis not stated",operating,2018.0,Inter RAO – Electric Power Generation JSC [100%],,54.568516,22.180497,gem_gogpt
+279348,Mikheevskiy GOK power station,Gas,92.0,"MW, basis not stated",operating,2016.0,Mikheevsky Mining and Processing Plant JSC [100%],,53.226276,60.944767,gem_gogpt
+279349,Mordovcement power station,Gas,73.0,"MW, basis not stated",operating,2010.0,Mordovcement JSC [100%],,54.446731,45.848833,gem_gogpt
+279350,Moscow CHP-22 power station,Gas,1375.0,"MW, basis not stated",operating,1972.0,Mosenergo PJSC [100%],,55.634054,37.818257,gem_gogpt
+279353,NLMK Recovery CHP-2 power station,Gas,300.0,"MW, basis not stated",construction,2026.0,Novolipetsk Steel PJSC [100%],,52.557372,39.629574,gem_gogpt
+279360,Nizhnekamsk Petrochemical power station,Gas,495.0,"MW, basis not stated",operating,2022.0,Nizhnekamskneftekhim PJSC [100%],,55.576002,51.924953,gem_gogpt
+279363,Norilsk CHP-1 power station,Gas,145.0,"MW, basis not stated",operating,1963.0,Norilsk-Taimyr Energy Company JSC [100%],,69.333698,88.233369,gem_gogpt
+279365,Norilsk CHP-3 power station,Gas,380.0,"MW, basis not stated",operating,1980.0,Norilsk-Taimyr Energy Company JSC [100%],,69.323697,87.955065,gem_gogpt
+279367,Novgorodskaya power station,Gas,361.0,"MW, basis not stated",operating,1968.0,Territorial Generating Company No 2 PJSC [100%],,58.623519,31.220239,gem_gogpt
+279370,Novo-Salavat power station,Gas,807.0,"MW, basis not stated",operating,1975.0,Novo-Salavatskaya CHP LLC [100%],,53.424253,55.881143,gem_gogpt
+279372,Novocheboksarsk CHP-3 power station,Gas,351.0,"MW, basis not stated",operating,1965.0,T Plus PJSC [100%],,56.081972,47.512539,gem_gogpt
+279373,Novocherkasskaya GRES power station,Gas,489.0,"MW, basis not stated",construction,2028.0,OGK-2 PJSC [100%],,47.401,40.232,gem_gogpt
+279374,Novogorkovskaya power station,Gas,557.0,"MW, basis not stated",operating,1990.0,T Plus PJSC [100%],,56.106869,44.135408,gem_gogpt
+279377,Novokuznetsk power station,Gas,298.0,"MW, basis not stated",operating,2014.0,Siberian Generating Company LLC [100%],,53.766775,87.250564,gem_gogpt
+279378,Novolenskaya power station,Gas,555.0,"MW, basis not stated",construction,2028.0,Inter RAO – Electric Power Generation JSC [100%],,60.774394,115.141789,gem_gogpt
+279380,Novoportovskaya GTES power station,Gas,144.0,"MW, basis not stated",operating,2017.0,,Gazpromneft-Yamal,67.7812,72.5592,gem_gogpt
+279381,Novotroitskaya Ural Steel power station,Gas,110.0,"MW, basis not stated",operating,2020.0,Uralskaya Stal JSC [100%],,51.219421,58.36236,gem_gogpt
+279382,Novourengoyskaya power station,Gas,120.0,"MW, basis not stated",operating,2017.0,Gazprom Novourengoy Gas Chemical Complex LLC [100%],,66.08554,76.66878,gem_gogpt
+279383,Noyabrsk power station,Gas,120.0,"MW, basis not stated",operating,2010.0,Noyabrskaya PGE LLC [100%],,63.186325,75.403407,gem_gogpt
+279384,Nyagan GRES power station,Gas,1360.0,"MW, basis not stated",operating,2013.0,Forward Energo PJSC [100%],,62.206663,65.519036,gem_gogpt
+279385,Omsk CHP-3 power station,Gas,445.0,"MW, basis not stated",operating,1958.0,Territorial Generating Company No 11 JSC [100%],,55.06777,73.259317,gem_gogpt
+279390,Perm CHP-14 power station,Gas,330.0,"MW, basis not stated",operating,1966.0,T Plus PJSC [100%],,58.018928,55.881863,gem_gogpt
+279391,Perm CHP-6 power station,Gas,123.0,"MW, basis not stated",operating,2012.0,T Plus PJSC [100%],,57.977233,56.25493,gem_gogpt
+279396,Polar power station,Gas,144.0,"MW, basis not stated",operating,2023.0,RN-Vankor LLC [100%],,67.729017,83.438819,gem_gogpt
+279398,Pregolskaya power station,Gas,460.0,"MW, basis not stated",operating,2019.0,Inter RAO – Electric Power Generation JSC [100%],,54.658851,20.588662,gem_gogpt
+279402,Ryazanskaya GRES power station,Gas,1910.0,"MW, basis not stated",operating,1980.0,OGK-2 PJSC [100%],,54.035556,39.779444,gem_gogpt
+279407,Saratov CHP-2 power station,Oil,109.0,"MW, basis not stated",operating,1962.0,T Plus PJSC [100%],,51.45278,45.917642,gem_gogpt
+279409,Serovskaya power station,Gas,451.0,"MW, basis not stated",operating,2015.0,OGK-2 PJSC [100%],,59.635095,60.703084,gem_gogpt
+279411,Severodvinsk CHP-2 power station,Gas,410.0,"MW, basis not stated",operating,1976.0,Territorial Generating Company No 2 PJSC [100%],,64.563446,39.905783,gem_gogpt
+279412,Severodvinsk-1 power station,Gas,60.0,"MW, basis not stated",construction,,Territorial Generating Company No 2 PJSC [100%],,64.581033,39.857928,gem_gogpt
+279423,Sosnogorsk power station,Gas,335.0,"MW, basis not stated",operating,1969.0,T Plus PJSC [100%],,63.577396,53.984986,gem_gogpt
+279427,Surgut GRES-1 power station,Gas,3308.0,"MW, basis not stated",operating,1972.0,OGK-2 PJSC [100%],,61.278578,73.487226,gem_gogpt
+279429,Svobodny power station,Gas,160.0,"MW, basis not stated",operating,2021.0,Svobodnenskaya TPP LLC [100%],OGK-2,51.51302,128.180306,gem_gogpt
+279432,Talakhovskaya power station,Gas,160.0,"MW, basis not stated",operating,2018.0,Inter RAO – Electric Power Generation JSC [100%],,55.094567,21.80123,gem_gogpt
+279434,Tarasovskoye field power station,Gas,54.0,"MW, basis not stated",operating,2009.0,RN-Purneftegaz LLC [100%],,64.369129,77.582595,gem_gogpt
+279435,Tegusskaya GTES power station,Gas,80.1,"MW, basis not stated",operating,2011.0,RN-Uvatneftegaz LLC [100%],,58.7006,73.8822,gem_gogpt
+279437,Tikhvin CHP power station,Gas,54.9,"MW, basis not stated",operating,2016.0,United Wagon Company PJSC [100%],,59.604803,33.485647,gem_gogpt
+279439,Togliatti power station,Gas,410.0,"MW, basis not stated",operating,1960.0,T Plus PJSC [100%],,53.547222,49.453889,gem_gogpt
+279440,Tominskiy GOK power station,Gas,206.8,"MW, basis not stated",operating,2023.0,Tominskiy GOK JSC [100%],ENGEN,54.96173,61.18422,gem_gogpt
+279442,Tomskaya GRES-2 power station,Gas,220.0,"MW, basis not stated",operating,2020.0,Tomsk Generation JSC [100%],,56.472057,84.997255,gem_gogpt
+279443,Tsentralnaya GTES power station,Gas,72.0,"MW, basis not stated",operating,2025.0,Irkutsk Oil Co [100%],,57.194938,105.891953,gem_gogpt
+279444,Tulachermet PBS power station,Gas,60.0,"MW, basis not stated",operating,1967.0,Tulachermet JSC [100%],,54.156108,37.721525,gem_gogpt
+279445,Tverskaya CHP-3 power station,Gas,170.0,"MW, basis not stated",operating,1973.0,Tverskaya Generation LLC [100%],,56.905488,35.906,gem_gogpt
+279446,Tyumen CHP-1 power plant,Gas,682.0,"MW, basis not stated",operating,1960.0,Forward Energo PJSC [100%],,57.147139,65.606861,gem_gogpt
+279448,Udarnaya power station,Gas,561.7,"MW, basis not stated",operating,2024.0,Technopromexport [100%],,45.062189,37.862829,gem_gogpt
+279450,Ufimskaya CHP-4 power station,Gas,225.0,"MW, basis not stated",operating,1961.0,Bashkir Generation Company LLC [100%],,54.913756,56.070888,gem_gogpt
+279452,Ulyanovsk CHP-2 power station,Gas,417.0,"MW, basis not stated",operating,1985.0,T Plus PJSC [100%],,54.347256,48.621718,gem_gogpt
+279455,Usinskaya power station,Gas,100.0,"MW, basis not stated",operating,2016.0,LUKOIL-Komi LLC [100%],,66.1462,57.349,gem_gogpt
+279456,Varnenskaya power station,Gas,77.4,"MW, basis not stated",operating,2018.0,Kapital-Siti LLC [100%],,53.226276,60.944767,gem_gogpt
+279458,Vatyeganskaya GTES-72 power station,Gas,72.0,"MW, basis not stated",operating,2008.0,LLC LUKOIL-Western Siberia [100%],,62.2008,75.0822,gem_gogpt
+279459,Verkhnebakansky Cement Plant power station,Gas,52.0,"MW, basis not stated",operating,2010.0,Verkhnebakansky Cement Plant OJSC [100%],,44.8405976,37.6731147,gem_gogpt
+279470,Vorkutinskaya-2 power station,Gas,110.0,"MW, basis not stated",operating,2021.0,T Plus PJSC [100%],,67.610818,64.083633,gem_gogpt
+279471,Voronezhskaya CHP-2 power station,Gas,115.0,"MW, basis not stated",operating,2010.0,RIR Energo JSC [100%],,51.686715,39.157746,gem_gogpt
+279473,Vostochnaya power station,Gas,139.5,"MW, basis not stated",operating,2018.0,Far Eastern Generating Company JSC [100%],,43.1362868,131.9433031,gem_gogpt
+279474,Vostochno-Urengoyskaya GTES power station,Gas,105.0,"MW, basis not stated",operating,2019.0,Rospan International JSC [100%],,66.3414,77.8423,gem_gogpt
+279480,Yaregskaya power station,Gas,75.0,"MW, basis not stated",operating,2017.0,LUKOIL-Komi LLC [100%],,63.418546,53.552221,gem_gogpt
+279481,Yaroslavl CHP-2 power station,Gas,225.0,"MW, basis not stated",operating,1965.0,Territorial Generating Company No 2 PJSC [100%],,57.651346,39.838099,gem_gogpt
+279484,Yugo-Zapadnaya power station,Gas,460.0,"MW, basis not stated",operating,2011.0,Yugo-Zapadnaya CHPP JSC [100%],,59.870794,30.18329,gem_gogpt
+279486,Yuzhno-Priobskaya GTES power station,Gas,96.0,"MW, basis not stated",operating,2011.0,Gazpromneft-Khantos LLC [100%],,60.731122,69.903007,gem_gogpt
+279487,Yuzhno-Sakhalinskaya-1 power station,Gas,460.6,"MW, basis not stated",operating,2013.0,Sakhalinenergo PJSC [100%],,46.998577,142.742253,gem_gogpt
+279488,Yuzhno-Yakutskaya power station,Gas,330.0,"MW, basis not stated",construction,2026.0,Gazprom Energoholding LLC [100%],,56.851615,124.904806,gem_gogpt
+279489,Yuzhnouralskaya GRES power station,Gas,400.0,"MW, basis not stated",operating,1952.0,Kashirskaya GRES LLC [100%],,54.455171,61.235905,gem_gogpt
+279492,Zapadnaya GTES power station,Gas,72.0,"MW, basis not stated",operating,2025.0,Irkutsk Oil Co [100%],,58.003937,106.602394,gem_gogpt
+279493,Zapadno-Salymskaya GTES power station,Gas,60.0,"MW, basis not stated",operating,2008.0,Salym Petroleum Development LLC [100%],,60.4506,70.8822,gem_gogpt
+279494,Zaton CHP power station,Gas,440.0,"MW, basis not stated",operating,2018.0,Bashkir Generation Company LLC [100%],,54.802008,55.836893,gem_gogpt

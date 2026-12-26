@@ -1,0 +1,21 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+95509,СЭС Таш-Көмүр 30MW,Solar PV,30.0,"MW, basis not stated",,,,Solar Energy (KG) & Sunny (CN),41.39919,72.224864,osm
+95618,СЭС «Жантай» (Этернал Энергия),Solar PV,100.0,"MW, basis not stated",,2025.0,,ОсОО «Этернал Энергия»,42.727876,75.852306,osm
+95619,СЭС ROX Фаза I,Solar PV,175.0,"MW, basis not stated",,2026.0,,ОсОО «РЭЦА» (ROX Group),42.519536,76.379271,osm
+95620,СЭС «Бишкек Солар»,Solar PV,300.0,"MW, basis not stated",,,,ОсОО «Бишкек Солар» (Unigreen Energy),42.529583,76.452988,osm
+140004,At Bashy hydroelectric plant,Hydro,44.0,"MW, basis not stated",operating,1970.0,National Electrical Grid of Kyrgyzstan OJSC,,41.163,75.803,"gem_hydro, gppd"
+140005,Bishkek power station,Coal,813.0,"MW, basis not stated",operating,1965.0,City of Bishkek [100%],,42.871747,74.654957,"gem_coal, gppd"
+140006,Kurpsai hydroelectric plant,Hydro,800.0,"MW, basis not stated",operating,1981.0,Power Stations JSC (Elektricheskiye Stantsii) [100%],,41.4988,72.3642,"gem_hydro, gppd"
+140007,Osh CHP Power Plant Kyrgyzstan,Oil,50.0,"MW, basis not stated",,,,,40.5718,72.804,gppd
+140008,Shamaldy-Sai hydroelectric plant,Hydro,240.0,"MW, basis not stated",operating,1992.0,Power Stations JSC (Elektricheskiye Stantsii) [100%],,41.3121,72.1923,"gem_hydro, gppd"
+140009,Tash-Kumyr hydroelectric plant,Hydro,450.0,"MW, basis not stated",operating,1985.0,Power Stations JSC (Elektricheskiye Stantsii) [100%],,41.4027,72.2319,"gem_hydro, gppd"
+140010,Toktogul hydroelectric plant,Hydro,1320.0,"MW, basis not stated",operating,1975.0,Power Stations JSC (Elektricheskiye Stantsii) [100%],,41.6571,72.6358,"gem_hydro, gppd"
+140011,Uch-Kurgan hydroelectric plant,Hydro,180.0,"MW, basis not stated",operating,1961.0,Power Stations JSC (Elektricheskiye Stantsii) [100%],,41.188,72.1607,"gem_hydro, gppd"
+171351,Ming-Bulaq Solar Farm,Solar PV,20.0,"MW, basis not stated",,,,"ОсОО ""Т-Энерджи""",41.451572,75.846326,osm
+267987,Kambarata-1 hydroelectric plant,Hydro,1860.0,"MW, basis not stated",construction,2034.0,Power Stations JSC (Elektricheskiye Stantsii) [100%],,41.7742,73.4367,gem_hydro
+267988,Kambarata-2 hydroelectric plant,Hydro,120.0,"MW, basis not stated",operating,2010.0,Power Stations JSC (Elektricheskiye Stantsii) [100%],,41.7761,73.3255,gem_hydro
+270163,Bala-Saruu hydroelectric plant,Hydro,25.0,"MW, basis not stated",operating,2024.0,,,42.6646,71.5997,gem_hydro
+270905,Bishkek WtE power station,"Other (biomass, waste, geothermal, ...)",50.0,"MW, basis not stated",operating,2025.0,,,42.9668746,74.5882487,gem_bioenergy
+272824,Osh WtE power station,"Other (biomass, waste, geothermal, ...)",30.0,"MW, basis not stated",construction,,Junxin Huanbao KG Invest LLC [100%],,40.5246682,72.8062794,gem_bioenergy
+278730,Bishkek 2 power station,Gas,271.0,"MW, basis not stated",construction,2027.0,Orta Asya Investment Holding [100%],Orta Asya Investment Holding,42.828768,74.501024,gem_gogpt
+278731,Bishkekselmash power station,Gas,100.0,"MW, basis not stated",construction,2028.0,Altay Enerji [100%],Altay Enerji,42.8759945,74.5837929,gem_gogpt

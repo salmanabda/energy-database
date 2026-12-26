@@ -1,0 +1,19 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+22596,Golomoti solar farm,Solar PV,20.0,MWac,operating,2022.0,JCM Power; InfraCo Africa,,-14.442147,34.601026,"gem_gspt, osm"
+22602,Salima solar farm,Solar PV,60.0,MWac,operating,2021.0,Matswani; JCM Power; InfraCo Africa,JCM Power; InfraCo Africa,-13.711251,34.329508,"gem_gspt, osm"
+22603,Nkhotakota solar farm,Solar PV,21.0,MWdc,operating,2022.0,Phanes Group; responsAbility Renewable Energy Holding (rAREH),,-12.967885,34.255371,"gem_gspt, osm"
+22904,Dwangwa Solar Farm,Solar PV,55.0,"MW, basis not stated",,,,,-12.539192,34.126667,osm
+140090,Chichiri (Blantyre),Gas,15.5,"MW, basis not stated",,,,,-15.7833,35.0,gppd
+140091,Kapichira hydroelectric plant,Hydro,130.0,"MW, basis not stated",operating,2000.0,Electricity Generation Co (Malawi) Ltd [100%],Electricity Generation Co (Malawi),-15.8954,34.7531,"gem_hydro, gppd"
+140092,Nchalo Mill,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",,,,,-15.7833,35.0,gppd
+140093,Nkula B hydroelectric plant,Hydro,100.0,"MW, basis not stated",operating,1992.0,Electricity Generation Co (Malawi) Ltd [100%],Electricity Generation Co (Malawi),-15.5269,34.8192,"gem_hydro, gppd"
+140094,Tedzani Falls hydroelectric plant,Hydro,121.0,"MW, basis not stated",operating,1972.0,Electricity Generation Co (Malawi) Ltd [100%],Electricity Generation Co (Malawi),-15.5598,34.7765,"gem_hydro, gppd"
+181872,Liwonde Telecentre,Data center,,,,,,,-15.072082,35.23215,osm_dc
+183127,Computer Labs,Data center,,,,,,,-15.776057,35.026918,osm_dc
+232149,Bwengu solar farm,Solar PV,50.0,MWdc,construction,,Frontier Energy; Vidullanka PLC; Quantel Renewable Energy,,-11.8988,33.5843,gem_gspt
+232151,Kanengo solar farm,Solar PV,10.0,"MW, basis not stated",construction,2026.0,,,-13.9485,33.7975,gem_gspt
+232152,Nanjoka (Malawi) solar farm,Solar PV,10.0,"MW, basis not stated",construction,,Electricity Generation Company (Malawi) Ltd,,-13.821,34.372,gem_gspt
+281541,Chichiri power station,Oil,35.0,"MW, basis not stated",operating,,Electricity Supply Corporation of Malawi Ltd [100%],,-15.797456,35.023877,gem_gogpt
+281542,Chinyama power station,Oil,23.0,"MW, basis not stated",operating,,Electricity Supply Corporation of Malawi Ltd [100%],,-13.037918,33.4765,gem_gogpt
+281543,Kanego power station,Oil,25.0,"MW, basis not stated",operating,,Electricity Supply Corporation of Malawi Ltd [100%],Electricity Generation Company (Malawi),-13.961198,33.808358,gem_gogpt
+281544,Mapanga Substation power station,Oil,20.0,"MW, basis not stated",operating,,Electricity Generation Company (Malawi) Ltd [100%],,-15.75484,35.09927,gem_gogpt

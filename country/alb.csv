@@ -1,0 +1,27 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+58214,Nova Prospect,Solar PV,2.4,"MW, basis not stated",,2024.0,,Vega Energy,40.115497,19.778883,osm
+58215,Karavasta solar farm,Solar PV,140.0,MWdc,operating,2023.0,Voltalia SA [100%],Voltalia,40.845684,19.451079,"gem_gspt, osm"
+65471,International Airport Zayed,Solar PV,12.5,"MW, basis not stated",,,,Vega Energy,42.027011,20.411567,osm
+86586,Sunny Side,Solar PV,120.0,"MW, basis not stated",,2024.0,,Vega Energy,40.742412,19.390249,osm
+86587,Banja floating solar plant,Solar PV,2.0,MWdc,,,,,40.959985,20.068035,osm
+128191,Bistrica 1,Hydro,27.0,"MW, basis not stated",,1965.0,,,39.9116,20.1047,gppd
+128192,Fierza hydroelectric plant,Hydro,500.0,"MW, basis not stated",operating,1980.0,KESH [100%],,42.2514,20.0431,"gem_hydro, gppd"
+128193,Komani hydroelectric plant,Hydro,600.0,"MW, basis not stated",operating,1985.0,KESH [100%],,42.1033,19.8224,"gem_hydro, gppd"
+128194,Lanabregas,Hydro,5.0,"MW, basis not stated",,1951.0,,,41.3428,19.8964,gppd
+128195,Shkopet,Hydro,24.0,"MW, basis not stated",,1963.0,,,41.6796,19.8305,gppd
+128196,Ulez,Hydro,25.0,"MW, basis not stated",,1958.0,,,41.6796,19.8936,gppd
+128197,Vau i Dejës hydroelectric plant,Hydro,250.0,"MW, basis not stated",operating,1973.0,KESH [100%],,42.0136,19.6358,"gem_hydro, gppd"
+128198,Vlora,"Other (biomass, waste, geothermal, ...)",98.0,"MW, basis not stated",,,,,40.4874,19.434,gppd
+184124,ISPPro.al,Data center,,,,,,,42.121369,19.561237,osm_dc
+186873,Erseka solar farm,Solar PV,40.0,"MW, basis not stated",operating,2025.0,Favina Group; M&K Energy Trading,,40.3606,20.7196,gem_gspt
+186874,GreNNat Solar Park,Solar PV,25.0,"MW, basis not stated",operating,2025.0,Info-Telecom,,40.604185,19.756618,"gem_gspt, osm"
+186875,Gryka solar project,Solar PV,18.0,MWdc,operating,2018.0,,,40.780809,19.387479,"gem_gspt, osm"
+186877,Project Blue 1 solar farm,Solar PV,58.0,MWdc,operating,2024.0,Matrix Konstruksion; Blessed Investment Group,SVP Blue 1,40.758355,19.393085,"gem_gspt, osm"
+186878,Spitallë solar farm,Solar PV,100.0,MWdc,construction,2027.0,Voltalia SA [100%],Voltalia,41.4327,19.5348,gem_gspt
+186879,Vau i Dejës floating solar farm,Solar PV,12.9,"MW, basis not stated",operating,2021.0,KESH,,42.0149,19.6377,gem_gspt
+248182,Lezhë wind farm,Wind,150.0,"MW, basis not stated",construction,,Biopower Green Energy; Marseglia Group SpA,,41.7906,19.6444,gem_wind
+265014,Ashta 2 hydroelectric plant,Hydro,45.0,"MW, basis not stated",operating,2012.0,Verbund AG [50%]; EVN AG [50%],,42.0112,19.5515,gem_hydro
+265015,Banjë hydroelectric plant,Hydro,72.0,"MW, basis not stated",operating,2016.0,Statkraft AS,,40.9649,20.067,gem_hydro
+265016,Fang hydroelectric plant,Hydro,72.0,"MW, basis not stated",operating,2017.0,Ayen Enerji AŞ,,41.7385,19.7852,gem_hydro
+265019,Moglicë hydroelectric plant,Hydro,197.0,"MW, basis not stated",operating,2020.0,Statkraft [100%],Statkraft,40.6928,20.4406,gem_hydro
+276595,Vlora Floating Thermal Power Plant,Oil,110.2,"MW, basis not stated",operating,2025.0,Excelerate Energy LP [100%],Renco,40.484429,19.4377332,gem_gogpt

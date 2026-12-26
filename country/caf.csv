@@ -1,0 +1,8 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+24829,Sakaï  (Bimbo town) Solar Power Plant,Solar PV,15.0,"MW, basis not stated",operating,2023.0,Énergie Centrafricaine [100%],Énergie Centrafricaine,4.379139,18.489754,"gem_gspt, osm"
+24830,Enerca Danzi solar farm,Solar PV,25.0,MWdc,operating,2023.0,Énergie Centrafricaine [100%],,4.496453,18.477018,"gem_gspt, osm"
+132623,Bangui Enerca,Oil,14.364,"MW, basis not stated",,,,,4.3833,18.6167,gppd
+132624,Boali,Hydro,19.3,"MW, basis not stated",,,,,4.8811,18.0341,gppd
+190730,Mbaiki solar farm,Solar PV,8.0,"MW, basis not stated",operating,2021.0,,,3.8666,17.9863,gem_gspt
+190732,Sakaï (GSU) solar project,Solar PV,50.0,"MW, basis not stated",construction,,Global South Utilites (GSU),,7.2748,21.0795,gem_gspt
+277158,Bangui Thermal power station,Oil,50.0,"MW, basis not stated",operating,2021.0,Énergie Centrafricaine [100%],,4.389514,18.55385,gem_gogpt

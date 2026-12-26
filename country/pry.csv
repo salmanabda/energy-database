@@ -1,0 +1,8 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+18901,,Solar PV,1.105,MWdc,,,,,-25.411843,-54.612241,osm
+141082,Acaray hydroelectric plant,Hydro,210.0,"MW, basis not stated",operating,1968.0,Administración Nacional de Electricidad (ANDE) [100%],,-25.4591,-54.6289,"gem_hydro, gppd"
+181441,TvMax Dpto.Tecnico,Data center,,,,,,,-25.442851,-56.441936,osm_dc
+232760,Filadelfia solar farm,Solar PV,1.0,MWdc,operating,2022.0,Cooperativa Fernheim Ltda [100%],Cooperativa Fernheim,-22.3335,-60.0322,gem_gspt
+232761,Frigorífico Guaraní Self-Consumption solar farm,Solar PV,1.0,"MW, basis not stated",operating,2022.0,Frigorífico Guaraní [100%],Frigorífico Guaraní,-25.1935,-57.4672,gem_gspt
+272680,Monteverde power station,"Other (biomass, waste, geothermal, ...)",20.0,"MW, basis not stated",operating,2010.0,Moema Bioenergia SA [100%],,-22.2916067,-55.9379555,gem_bioenergy
+272855,Paracel power station,"Other (biomass, waste, geothermal, ...)",220.0,"MW, basis not stated",construction,2027.0,Paracel SA [100%],Paracel,-23.26,-57.4975,gem_bioenergy

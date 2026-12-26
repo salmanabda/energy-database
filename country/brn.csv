@@ -1,0 +1,8 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+32567,Brunei solar project II,Solar PV,1.6,MWac,operating,2017.0,,,4.612821,114.341112,"gem_gspt, osm"
+131551,Berakas power station,Gas,102.0,"MW, basis not stated",operating,2015.0,Berakas Power Management Company Sdn Bhd [100%],,4.9707,114.9303,"gem_gogpt, gppd"
+131552,Bukit Panggal power station,Gas,110.0,"MW, basis not stated",operating,2008.0,Department of Electrical Services (Brunei) [100%],,4.8282,114.7461,"gem_gogpt, gppd"
+131553,Gadong 2 Power Plant,Gas,128.0,"MW, basis not stated",operating,1995.0,,Brunei Ministry of Development,4.9111,114.9103,"gem_gogpt, gppd"
+131554,Lumut Cogen power station,Gas,246.0,"MW, basis not stated",operating,1987.0,Brunei LNG Sdn Bhd [33%]; Brunei Shell Petroleum Company Sdn Bhd [33%]; Government of Brunei [33%],,4.6654,114.4646,"gem_gogpt, gppd"
+190476,Brunei PV solar farm,Solar PV,30.0,MWac,construction,2026.0,Seri Suria Power,,4.9153,114.98,gem_gspt
+274139,Pulau Muara Besar power station,Coal,220.0,"MW, basis not stated",operating,2019.0,Hengyi Industrial (Brunei) Co Ltd [100%],,5.000576,115.12298,gem_coal

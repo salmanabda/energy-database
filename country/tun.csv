@@ -1,0 +1,45 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+53838,Adam solar project,Solar PV,4.8,MWac,operating,2019.0,,,31.389293,10.042301,"gem_gspt, osm"
+143764,Aroussia,Hydro,4.8,"MW, basis not stated",,1956.0,,,36.7996,9.7726,gppd
+143765,Bir Mcherga power station,Gas,496.0,"MW, basis not stated",operating,1997.0,Tunisian Company of Electricity and Gas [100%],,36.46247,10.054547,"gem_gogpt, gppd"
+143766,Bouchemma power station,Gas,370.0,"MW, basis not stated",operating,1999.0,Tunisian Company of Electricity and Gas [100%],,33.9181,10.0376,"gem_gogpt, gppd"
+143767,Bouherthma,Hydro,1.2,"MW, basis not stated",,2003.0,,,36.672,8.7884,gppd
+143768,Feriana power station,Gas,240.0,"MW, basis not stated",operating,2005.0,Tunisian Company of Electricity and Gas [100%],,34.9054,8.5408,"gem_gogpt, gppd"
+143769,Fernana,Hydro,1.2,"MW, basis not stated",,1962.0,,,36.592,8.706,gppd
+143770,Ghannouch power station,Gas,400.0,"MW, basis not stated",operating,2011.0,Tunisian Company of Electricity and Gas [100%],,33.9263,10.0932,"gem_gogpt, gppd"
+143772,Goulette power station,Gas,120.0,"MW, basis not stated",operating,2005.0,Tunisian Company of Electricity and Gas [100%],,36.8148,10.2897,"gem_gogpt, gppd"
+143773,Rades II power station,Gas,480.0,"MW, basis not stated",operating,2002.0,Tunisian Company of Electricity and Gas [100%],Tunisian Company of Electricity and Gas,36.799,10.2865,"gem_gogpt, gppd"
+143774,Kasseb,Hydro,1.0,"MW, basis not stated",,1969.0,,,36.7611,9.0024,gppd
+143775,Kasserine,Gas,68.0,"MW, basis not stated",,1984.0,,,35.2031,8.7709,gppd
+143776,Korba 1,Gas,56.0,"MW, basis not stated",,1978.0,,,36.5809,10.8288,gppd
+143777,Menzel Bourguiba,Gas,44.0,"MW, basis not stated",,1978.0,,,37.1482,9.8006,gppd
+143778,Sidi Daoud wind farm,Wind,65.0,"MW, basis not stated",operating,2000.0,Tunisian Company of Electricity and Gas [100%],Tunisian Company of Electricity and Gas,37.1946,10.061,"gem_wind, gppd"
+143779,Nebeur,Hydro,13.0,"MW, basis not stated",,1956.0,,,36.3144,8.7026,gppd
+143780,Rades A power station,Gas,340.0,"MW, basis not stated",operating,1985.0,Tunisian Company of Electricity and Gas [100%],,36.7967,10.283,"gem_gogpt, gppd"
+143781,Sfax,Gas,44.0,"MW, basis not stated",retired,1977.0,,,34.8073,10.7031,gppd
+143782,Sidi Daoued,Wind,70.0,"MW, basis not stated",,,,,37.0419,10.9363,gppd
+143783,Sidi Salem hydroelectric plant,Hydro,25.0,"MW, basis not stated",operating,1983.0,,,36.59001,9.397,"gem_hydro, gppd"
+143785,Sousse B power station,Gas,357.0,"MW, basis not stated",operating,1994.0,Tunisian Company of Electricity and Gas [100%],,35.785575,10.678426,"gem_gogpt, gppd"
+143786,Sousse C power station,Gas,424.0,"MW, basis not stated",operating,2014.0,Tunisian Company of Electricity and Gas [100%],,35.785913,10.677649,"gem_gogpt, gppd"
+143787,Sousse D power station,Gas,424.0,"MW, basis not stated",operating,2015.0,Tunisian Company of Electricity and Gas [100%],,35.787695,10.675387,"gem_gogpt, gppd"
+143788,Thyna power station,Gas,366.0,"MW, basis not stated",operating,2004.0,Tunisian Company of Electricity and Gas [100%],,34.6868,10.6424,"gem_gogpt, gppd"
+143789,Tunis - Sud 1,Gas,66.0,"MW, basis not stated",,1975.0,,,36.7659,10.2015,gppd
+143790,Zarzis,Gas,34.0,"MW, basis not stated",,1984.0,,,33.4701,11.0112,gppd
+181505,الهيكل الخاص الهدى لتقديم الدروس الخصوصية,Data center,,,,,,,36.69821,10.160728,osm_dc
+239332,As-Subayhah solar farm,Solar PV,230.0,"MW, basis not stated",construction,,"Tunisian Ministry of Industry, Energy and Mines",,35.9333,10.0224,gem_gspt
+239333,Borj Bourguiba Solar PV Plant,Solar PV,200.0,"MW, basis not stated",construction,,Tunisian Company of Electricity and Gas [100%],,32.9211,10.4509,gem_gspt
+239334,Kairouan Solar Plant,Solar PV,120.0,MWdc,operating,2025.0,TBEA Xinjiang New Energy Co; AMEA Power,TBEA Xinjiang New Energy; AMEA Power,35.815198,10.128719,"gem_gspt, osm"
+239335,Mazarine Feriana solar farm,Solar PV,10.0,MWdc,construction,,Mazarine Energy [61%]; Qair Group [39%],,35.1703,8.4204,gem_gspt
+239336,Qair Feriana solar farm,Solar PV,20.0,MWdc,operating,2025.0,Qair Group [100%]; Mazarine Energy; Qair Group [100%],Qair,34.889469,8.557211,"gem_gspt, osm"
+239337,Sidi Bouzid Solar Plant 1,Solar PV,10.0,MWdc,operating,,Scatec ASA [100%],Scatec,35.0388,9.4908,gem_gspt
+239338,Sidi Bouzid-Scatec solar farm,Solar PV,50.0,"MW, basis not stated",construction,,AEOLUS SAS [49%]; Scatec ASA [51%],,35.0394,9.4851,gem_gspt
+239339,Tozeur (Tunisian Electicity And Gas Co) solar farm,Solar PV,20.0,"MW, basis not stated",operating,2019.0,Tunisian Company of Electricity and Gas [100%]; Kreditanstalt für Wiederaufbau; Tunisian Company of Electricity and Gas,Scatec,33.9081,8.0467,gem_gspt
+239340,Tozeur-Scatec solar farm,Solar PV,50.0,"MW, basis not stated",construction,,AEOLUS SAS [49%]; Scatec ASA [51%],Scatec,33.9211,8.1253,gem_gspt
+239341,TuNur solar farm,Solar PV,2250.0,MWdc,construction,2027.0,,TuNur,33.4574,9.0253,gem_gspt
+262228,Bizerte Kchabta wind farm,Wind,94.0,"MW, basis not stated",operating,,Tunisian Company of Electricity and Gas [100%],Tunisian Company of Electricity and Gas,37.0856,9.8669,gem_wind
+262229,Bizerte Métline wind farm,Wind,94.0,"MW, basis not stated",operating,,Tunisian Company of Electricity and Gas [100%],Tunisian Company of Electricity and Gas,37.1557,10.1448,gem_wind
+279949,Mornaguia power station,Gas,624.0,"MW, basis not stated",operating,2021.0,Tunisian Company of Electricity and Gas [100%],,36.677342,9.921053,gem_gogpt
+279951,Rades B power station,Gas,360.0,"MW, basis not stated",operating,1998.0,Tunisian Company of Electricity and Gas [100%],,36.799624,10.286984,gem_gogpt
+279952,Rades C power station,Gas,450.0,"MW, basis not stated",operating,2022.0,Tunisian Company of Electricity and Gas [100%],,36.80038,10.284873,gem_gogpt
+281613,New El Biban Power Plant,Gas,27.0,"MW, basis not stated",operating,2003.0,Caterpillar Inc [100%],Caterpillar Power Ventures International Ltd,33.478883,11.109897,gem_gogpt
+281614,Om El Ezam-Sabalah Power Plant,Gas,40.0,"MW, basis not stated",operating,2024.0,Tunisian Company of Electricity and Gas [100%],Tunisian Company of Electricity and Gas,35.035652,9.484214,gem_gogpt

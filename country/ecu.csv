@@ -1,0 +1,86 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+8772,Condor,Solar PV,30.0,"MW, basis not stated",,,,,0.032,-78.237,gppd
+8773,Solar Connection,Solar PV,20.0,"MW, basis not stated",,,,,0.015,-78.234,gppd
+18638,,Solar PV,1.5,"MW, basis not stated",,2014.0,,Elecgalapagos S.A.,-0.744501,-90.320679,osm
+18825,San Antonio (Ecuador) solar farm,Solar PV,3.0,"MW, basis not stated",operating,,,Solsantonio S.A; Solchacras S.A; Solhuaqui S.A,-3.532303,-80.020064,"gem_gspt, osm"
+18826,,Solar PV,2.0,"MW, basis not stated",,,,Genrenotec; Altgenotec,-2.343384,-80.249258,osm
+18830,Sansau-Wildtecsa solar farm,Solar PV,1.0,"MW, basis not stated",operating,,,Sansau,-1.908206,-79.712124,"gem_gspt, osm"
+23603,Paragachi solar farm,Solar PV,1.0,"MW, basis not stated",operating,2013.0,,Emelnorte,0.416487,-77.94161,"gem_gspt, osm"
+23604,Salinas y Tren de Salinas solar farm,Solar PV,3.0,"MW, basis not stated",operating,2014.0,,Gransolar Group (GRS),0.483772,-78.173601,"gem_gspt, osm"
+135982,Alao,Hydro,10.0,"MW, basis not stated",,,E.E. Riobamba,,-1.9,-78.4833,gppd
+135983,Alvaro Tinajero,Gas,95.0,"MW, basis not stated",,,Electrica de Guayaquil,,-2.1667,-79.9,gppd
+135984,Calope,Hydro,18.0,"MW, basis not stated",,,Enermax,,-1.7167,-78.7667,gppd
+135985,Catamayo,Oil,19.74,"MW, basis not stated",,,Regional Sur,,-3.9833,-79.35,gppd
+135986,Trinitaria power station,Oil,133.0,"MW, basis not stated",operating,1997.0,Corporación Nacional de Electricidad EP [100%],CELEC-Electroguayas,-2.251483,-79.909954,"gem_gogpt, gppd"
+135987,Coca Coda Sinclair,Hydro,1500.0,"MW, basis not stated",,2016.0,Cocasinclair EP,,-0.1443,-77.617,gppd
+135988,Electroquil,Gas,181.0,"MW, basis not stated",,,Electroquil,,-2.2333,-80.0667,gppd
+135989,Esmeraldas I Thermoelectric Power Plant,Oil,132.5,"MW, basis not stated",operating,1982.0,Corporación Nacional de Electricidad EP [100%],CELEC-Termoesmeraldas,0.926702,-79.687717,"gem_gogpt, gppd"
+135990,Esmeraldas II Thermoelectric Power Plant,Oil,100.2,"MW, basis not stated",operating,2014.0,Corporación Nacional de Electricidad EP [100%],CELEC-Termoesmeraldas,0.926702,-79.687717,"gem_gogpt, gppd"
+135991,Gonzalo Zevallos,Gas,146.0,"MW, basis not stated",,1978.0,Electroguayas,,-2.1957,-79.9539,gppd
+135992,Gualberto Hernandez,Oil,34.32,"MW, basis not stated",,,EEQ SA,,-0.2299,-78.525,gppd
+135993,Guangopolo hydroelectric plant,Hydro,21.0,"MW, basis not stated",operating,1937.0,E.E. Quito,Empresa Eléctrica Quito SA (EEQ),-0.2615,-78.4543,"gem_hydro, gppd"
+135994,Manduriacu hydroelectric plant,Hydro,63.0,"MW, basis not stated",operating,2015.0,Corporación Eléctrica del Ecuador SA,Corporación Eléctrica del Ecuador,0.2148,-78.9124,"gem_hydro, gppd"
+135995,Miraflores,Oil,52.3,"MW, basis not stated",,,Termoesmeraldas,,0.0333,-78.15,gppd
+135996,Paute,Hydro,1100.0,"MW, basis not stated",,,CELEC EP,,-2.595,-78.2274,gppd
+135997,Santa Rosa,Gas,51.3,"MW, basis not stated",,,Termopichincha,,-0.3667,-78.55,gppd
+135998,Saucay hydroelectric plant,Hydro,24.0,"MW, basis not stated",operating,1978.0,Elecaustro,Elecaustro,-2.7549,-79.0131,"gem_hydro, gppd"
+135999,Saymirín hydroelectric plant,Hydro,16.0,"MW, basis not stated",operating,1956.0,Elecaustro,Elecaustro,-2.8003,-79.0076,"gem_hydro, gppd"
+136000,Sibimbe hydroelectric plant,Hydro,15.0,"MW, basis not stated",operating,2006.0,Hidrosibimbe,Hidrosibimbe,-1.4377,-79.3774,"gem_hydro, gppd"
+136001,Sopladora hydroelectric plant,Hydro,487.0,"MW, basis not stated",operating,2016.0,Corporación Eléctrica del Ecuador SA [100%],Corporación Eléctrica del Ecuador,-2.5942,-78.4484,"gem_hydro, gppd"
+181119,DEL PRADO .com.ec,Data center,,,,,,DEL PRADO .com.ec,-0.244032,-78.502256,osm_dc
+181191,DEVESOFFT S.A.,Data center,,,,,,,-0.197352,-78.427668,osm_dc
+181266,Wayratechs,Data center,,,,,,,-1.656163,-78.667525,osm_dc
+181641,Servidor,Data center,,,,,,UNL,-4.030041,-79.199552,osm_dc
+181918,CENTRO DE INFO,Data center,,,,,,,-0.900701,-89.618822,osm_dc
+185329,CNT - Nodo Bastión CTG,Data center,,,,,,,-2.106194,-79.929997,osm_dc
+185359,Centro de Datos - CNT,Data center,,,,,,,-2.199305,-80.085405,osm_dc
+205403,Gonzanamá solar farm,Solar PV,2.0,"MW, basis not stated",operating,,,,-4.25,-79.4695,gem_gspt
+205404,Loja Energy solar farm,Solar PV,1.2,MWdc,operating,,,,-3.9204,-79.4179,gem_gspt
+254968,Minas De Huascachaca wind farm,Wind,50.0,"MW, basis not stated",operating,2023.0,Elecaustro SA [100%],Elecaustro,-3.367,-79.3723,gem_wind
+254969,Villonaco wind farm,Wind,16.0,"MW, basis not stated",operating,2013.0,Corporación Eléctrica del Ecuador SA [100%],Corporación Eléctrica del Ecuador,-4.001,-79.2592,gem_wind
+266920,Abanico hydroelectric plant (Ecuador),Hydro,38.0,"MW, basis not stated",operating,2006.0,,Hidroabanico,-2.256,-78.1982,gem_hydro
+266921,Agoyàn hydroelectric plant,Hydro,160.0,"MW, basis not stated",operating,1987.0,Corporación Eléctrica del Ecuador SA [100%],Corporación Eléctrica del Ecuador,-1.3981,-78.3822,gem_hydro
+266922,Baba hydroelectric plant,Hydro,42.0,"MW, basis not stated",operating,2013.0,,Corporación Eléctrica del Ecuador,-0.6728,-79.4685,gem_hydro
+266923,Coca Codo Sinclair hydroelectric plant,Hydro,1500.0,"MW, basis not stated",operating,2016.0,Corporación Eléctrica del Ecuador SA [100%],Termopichincha,-0.1993,-77.6839,gem_hydro
+266924,Cumbayá hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,1962.0,,Empresa Eléctrica Quito SA (EEQ),-0.1855,-78.4169,gem_hydro
+266925,Delsitanisagua hydroelectric plant,Hydro,180.0,"MW, basis not stated",operating,2018.0,Corporación Eléctrica del Ecuador SA [100%],,-4.0456,-78.9847,gem_hydro
+266926,Due hydroelectric plant,Hydro,64.0,"MW, basis not stated",operating,2017.0,Hidroalto Generacion de Energia SA,Hidroalto Generacion de Energia,0.0382,-77.3939,gem_hydro
+266927,Hidronormandía hydroelectric plant,Hydro,50.0,"MW, basis not stated",operating,2018.0,Hidronormandía SA,Hidronormandía,-2.2257,-78.2701,gem_hydro
+266928,Hidrosanbartolo hydroelectric plant,Hydro,50.0,"MW, basis not stated",operating,2015.0,Hidrosanbartolo SA,Hidrosanbartolo,-2.7489,-78.4135,gem_hydro
+266930,Marcel Laniado hydroelectric plant,Hydro,213.0,"MW, basis not stated",operating,1987.0,Corporación Eléctrica del Ecuador SA [100%],Corporación Eléctrica del Ecuador,-0.9273,-79.7551,gem_hydro
+266931,Mazàr hydroelectric plant,Hydro,170.0,"MW, basis not stated",operating,2014.0,Corporación Eléctrica del Ecuador SA [100%],Corporación Eléctrica del Ecuador,-2.5964,-78.6207,gem_hydro
+266932,Minas San Francisco hydroelectric plant,Hydro,276.0,"MW, basis not stated",operating,2019.0,Corporación Eléctrica del Ecuador SA [100%],Corporación Eléctrica del Ecuador,-3.3166,-79.5834,gem_hydro
+266933,Nayón hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,1974.0,,Empresa Eléctrica Quito SA (EEQ),-0.1637,-78.4128,gem_hydro
+266934,Paute Molino hydroelectric plant,Hydro,1075.0,"MW, basis not stated",operating,1983.0,Corporación Eléctrica del Ecuador SA [100%],Corporación Eléctrica del Ecuador,-2.5756,-78.5102,gem_hydro
+266935,Pilaton-Sarapullo hydroelectric plant,Hydro,48.0,"MW, basis not stated",operating,2022.0,Corporación Eléctrica del Ecuador SA [100%],Corporación Eléctrica del Ecuador,-0.3677,-78.915,gem_hydro
+266936,Pucará hydroelectric plant (Ecuador),Hydro,73.0,"MW, basis not stated",operating,1977.0,Corporación Eléctrica del Ecuador SA,Corporación Eléctrica del Ecuador,-1.0793,-78.4552,gem_hydro
+266937,Pusuno hydroelectric plant,Hydro,38.0,"MW, basis not stated",operating,2019.0,,ElitEnergy,-1.0071,-77.6017,gem_hydro
+266938,Sabanilla hydroelectric plant,Hydro,32.0,"MW, basis not stated",operating,2021.0,Hidrelgen SA,,-4.0401,-79.004,gem_hydro
+266939,San Francisco hydroelectric plant (Ecuador),Hydro,230.0,"MW, basis not stated",operating,2007.0,Corporación Eléctrica del Ecuador SA [100%],Corporación Eléctrica del Ecuador,-1.4129,-78.2705,gem_hydro
+266941,Toachi-Alluriquin hydroelectric plant,Hydro,204.0,"MW, basis not stated",operating,2021.0,Corporación Eléctrica del Ecuador SA [100%],Corporación Eléctrica del Ecuador,-0.3135,-78.9698,gem_hydro
+270131,Alao hydroelectric plant,Hydro,11.0,"MW, basis not stated",operating,1967.0,,Empresa Eléctrica Riobamba SA (EERSA),-1.8115,-78.5968,gem_hydro
+270132,Calope hydroelectric plant,Hydro,17.0,"MW, basis not stated",operating,2006.0,,Enermax,-0.9941,-79.2388,gem_hydro
+270134,Ipnegal hydroelectric plant,Hydro,10.0,"MW, basis not stated",operating,2018.0,,Hidroelectrica Palmira-Nanegal CEM Ipnegal,0.1831,-78.6926,gem_hydro
+270135,Ocaña I hydroelectric plant,Hydro,26.0,"MW, basis not stated",operating,2012.0,,Elecaustro,-2.5002,-79.2464,gem_hydro
+270136,Recuperadora hydroelectric plant,Hydro,15.0,"MW, basis not stated",operating,1990.0,,Empresa Pública Metropolitana de Agua Potable y Saneamiento de Quito (EPMAPS),-0.2641,-78.2844,gem_hydro
+270137,Rio Verde Chico hydroelectric plant,Hydro,10.0,"MW, basis not stated",operating,2019.0,,Hidrosierra,-1.3704,-78.4042,gem_hydro
+270141,Sigchos hydroelectric plant,Hydro,19.0,"MW, basis not stated",operating,2017.0,,Hidrosigchos,-0.6482,-78.9095,gem_hydro
+270142,Topo hydroelectric plant,Hydro,29.0,"MW, basis not stated",operating,2017.0,,Proyectos Energéticos Ecuagesa,-1.3706,-78.2125,gem_hydro
+270143,Victoria hydroelectric plant,Hydro,10.0,"MW, basis not stated",operating,2016.0,,Hidrovictoria,-0.4167,-78.0242,gem_hydro
+272079,Ingenio La Troncal power station,"Other (biomass, waste, geothermal, ...)",30.0,"MW, basis not stated",operating,2006.0,Ecudos SA [100%],Ecudos,-2.4204,-79.3437,gem_bioenergy
+272085,Ingenio San Carlos power station,"Other (biomass, waste, geothermal, ...)",78.0,"MW, basis not stated",operating,2014.0,Sociedad Agrícola e Industrial San Carlos SA [100%],Sociedad Agrícola e Industrial San Carlos,-2.2085,-79.4359,gem_bioenergy
+273689,Valdez Sugar power station,"Other (biomass, waste, geothermal, ...)",33.5,"MW, basis not stated",operating,,Compañía Azucarera Valdez SA [100%],Compañía Azucarera Valdez,-2.1262284,-79.5996068,gem_bioenergy
+277670,Central Jaramijó power station,Oil,149.3,"MW, basis not stated",operating,2012.0,Corporación Nacional de Electricidad EP [100%],CELEC-Termomanabí,-0.981065,-80.641787,gem_gogpt
+277671,Eden Yuturi power station,Oil,119.6,"MW, basis not stated",operating,2002.0,Petroamazonas EP [100%],,-0.528791,-76.126258,gem_gogpt
+277672,El Salitral power station,Oil,60.0,"MW, basis not stated",construction,,Progen Industries LLC [100%],,-2.19616,-79.953525,gem_gogpt
+277673,Enrique Garcia thermal power station,Oil,102.0,"MW, basis not stated",operating,1998.0,Corporación Nacional de Electricidad EP [100%],CELEC-Electroguayas,-2.052191,-79.94804,gem_gogpt
+277674,Esclusas II power station,Oil,221.34,"MW, basis not stated",operating,2025.0,Corporación Eléctrica del Ecuador SA [100%],,-2.263989,-79.860955,gem_gogpt
+277676,Esmeraldas IC power station,Oil,91.2,"MW, basis not stated",construction,2026.0,Austral Technical Management SAS [100%],,0.926179,-79.684519,gem_gogpt
+277678,Gonzalo Zevallos power station,Oil,146.0,"MW, basis not stated",operating,1978.0,Corporación Nacional de Electricidad EP [100%],CELEC-Electroguayas,-2.195811,-79.954066,gem_gogpt
+277679,Guangopolo II power station,Oil,52.4,"MW, basis not stated",operating,2014.0,Corporación Nacional de Electricidad EP [100%],CELEC-Termopichincha,-0.270816,-78.451134,gem_gogpt
+277680,Karpowership (Ecuador) Emre Bey,Oil,101.4,"MW, basis not stated",operating,2024.0,Karpowership [100%],,-2.23998,-79.882865,gem_gogpt
+277681,Quevedo IC power station,Oil,50.0,"MW, basis not stated",construction,,Progen Industries LLC [100%],,-1.043226,-79.484263,gem_gogpt
+277682,Santa Elena II power station,Oil,90.1,"MW, basis not stated",operating,2011.0,Corporación Nacional de Electricidad EP [100%],CELEC-Electroguayas,-2.242021,-80.846375,gem_gogpt
+277683,TPP Andes Petro power station,Oil,75.8,"MW, basis not stated",operating,2015.0,Andes Petroleum Ecuador Ltd [100%],,-0.118293,-76.341853,gem_gogpt
+277684,Termogas Machala 1 power station,Gas,130.0,"MW, basis not stated",operating,2002.0,Corporación Nacional de Electricidad EP [100%],,-3.116985,-79.879169,gem_gogpt
+281429,Quevedo II Thermoelectric Power Plant,Oil,47.6,"MW, basis not stated",operating,2011.0,Corporación Nacional de Electricidad EP [100%],CELEC-Termopichincha,-1.04872,-79.490365,gem_gogpt

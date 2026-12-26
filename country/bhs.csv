@@ -1,0 +1,5 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+187615,Baillou Hill solar farm,Solar PV,20.0,"MW, basis not stated",construction,2027.0,Bahamas Power and Light Company Ltd,,25.0374,-77.3528,gem_gspt
+187616,Coral Harbour solar farm,Solar PV,20.0,"MW, basis not stated",construction,2027.0,,,25.0156,-77.4532,gem_gspt
+276807,Clifton Pier power station,Gas,194.3,"MW, basis not stated",operating,2019.0,Bahamas Power and Light Co Ltd [100%]; Bahamas Utilities Holdings Ltd [0%]; Bahamas Power and Light Co Ltd [100%],,25.004358,-77.540348,gem_gogpt
+276808,West Sunrise power station,Oil,52.0,"MW, basis not stated",operating,2012.0,ICD Utilities Ltd [50%]; Grand Bahama Power Co [50%],,26.518249,-78.750691,gem_gogpt

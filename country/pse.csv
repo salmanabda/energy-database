@@ -1,0 +1,6 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11989,Jericho,Solar PV,7.6,"MW, basis not stated",,,,,31.915975,35.460505,"gppd, osm"
+89173,Noor Tubas solar farm,Solar PV,24.0,"MW, basis not stated",operating,2026.0,Palestine Investment Fund,,32.300358,35.387277,"gem_gspt, osm"
+232703,Gaza solar project III,Solar PV,7.0,MWac,operating,2019.0,,,31.4768,34.4723,gem_gspt
+279126,Jenin power plant,Gas,450.0,"MW, basis not stated",construction,,Palestine Power Generation Co [100%],Palestine Power Generation,32.457285,35.284704,gem_gogpt
+279127,Nusseirat power station,Gas,140.0,"MW, basis not stated",operating,2023.0,Gaza Power Generating Co [100%],,31.455398,34.399538,gem_gogpt

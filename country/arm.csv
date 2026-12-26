@@ -1,0 +1,120 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+90111,,Solar PV,1.0,"MW, basis not stated",,,,,40.066357,44.415775,osm
+90150,Masrik solar farm,Solar PV,55.0,MWac,construction,,Fotowatio Renewable Ventures (FRV) BV [100%],,40.226628,45.72689,"gem_gspt, osm"
+128476,Armenian nuclear power plant,Nuclear,448.0,"MW, basis not stated",operating,1980.0,Ministry Of Territorial Administration And Infrastructure [100%],Closed Joint Stock Company Armenian NPP,40.1817,44.1423,"gem_nuclear, gppd"
+128477,Hrazdan thermal power plant,Gas,631.0,"MW, basis not stated",operating,1974.0,Tashir Group [100%],,40.569508,44.752775,"gem_gogpt, gppd"
+128478,Yerevan 1 power station,Gas,242.0,"MW, basis not stated",operating,2010.0,Yerevan Thermal Power Plant CJSC [100%],,40.115176,44.497687,"gem_gogpt, gppd"
+128480,Shamb hydroelectric plant,Hydro,171.0,"MW, basis not stated",operating,1979.0,ContourGlobal Ltd [100%],,39.4733,46.1303,"gem_hydro, gppd"
+128481,Spandaryan hydroelectric plant,Hydro,76.0,"MW, basis not stated",operating,1989.0,ContourGlobal Ltd [100%],,39.6494,45.8501,"gem_hydro, gppd"
+128482,Tatev hydroelectric plant,Hydro,157.0,"MW, basis not stated",operating,1970.0,ContourGlobal Ltd [100%],,39.4273,46.371,"gem_hydro, gppd"
+128483,Yerevan 2 power station,Gas,254.0,"MW, basis not stated",operating,2021.0,ArmPower CJSC [100%],,40.112969,44.497236,"gem_gogpt, gppd"
+181255,REG.AM,Data center,,,,,,GlobalAr LLC,40.175649,44.517156,osm_dc
+185438,Ovio,Data center,,,,,,GNC-Alfa,40.269632,44.614797,osm_dc
+186987,5M solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,40.3456,44.5745,gem_gspt
+186988,AS Energy solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,40.3456,44.5745,gem_gspt
+186990,Arevadzor solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,39.7416,45.2766,gem_gspt
+186991,Arm solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,39.7416,45.2766,gem_gspt
+186992,Armavir 1 solar project,Solar PV,6.6,"MW, basis not stated",operating,,,,40.1297,44.0443,gem_gspt
+186993,Armavir 2 solar project,Solar PV,6.6,"MW, basis not stated",operating,,,,40.1297,44.0443,gem_gspt
+186994,Arpi solar project,Solar PV,6.6,"MW, basis not stated",operating,,,,40.8212,43.8763,gem_gspt
+186995,Arpine-1 solar project,Solar PV,1.3,"MW, basis not stated",operating,,,,40.4185,44.7248,gem_gspt
+186996,Arsan-1 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,40.4185,44.7248,gem_gspt
+186997,Arsan-2 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,40.4185,44.7248,gem_gspt
+186998,Artma solar project,Solar PV,4.0,"MW, basis not stated",construction,,,,40.3456,44.5745,gem_gspt
+186999,Aske solar project,Solar PV,15.0,"MW, basis not stated",construction,,,,40.4185,44.7248,gem_gspt
+187000,Azkar solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,40.3456,44.5745,gem_gspt
+187001,Bright Energy solar project,Solar PV,6.0,"MW, basis not stated",construction,,,,40.3456,44.5745,gem_gspt
+187003,Daughter solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,39.7416,45.2766,gem_gspt
+187004,Ddmasar 1 solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,40.4159,44.2337,gem_gspt
+187005,Dizwood solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,40.4159,44.2337,gem_gspt
+187006,EDM solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,39.7416,45.2766,gem_gspt
+187007,ET solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,39.7416,45.2766,gem_gspt
+187008,Elite Solar 1 solar project,Solar PV,5.0,"MW, basis not stated",construction,,,,39.7416,45.2766,gem_gspt
+187009,Energy SG solar project,Solar PV,4.8,"MW, basis not stated",operating,,,,40.4159,44.2337,gem_gspt
+187010,Energy SGS solar project,Solar PV,4.0,"MW, basis not stated",construction,,,,40.4159,44.2337,gem_gspt
+187011,Enteria-Shorzha solar project,Solar PV,2.0,"MW, basis not stated",operating,,,,40.3456,44.5745,gem_gspt
+187012,Feature-1 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,40.3456,44.5745,gem_gspt
+187013,Feature-2 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,40.3456,44.5745,gem_gspt
+187014,Feature-4 solar project,Solar PV,1.6,"MW, basis not stated",operating,,,,40.3456,44.5745,gem_gspt
+187015,Flex Energy solar project,Solar PV,6.0,"MW, basis not stated",construction,,,,40.3456,44.5745,gem_gspt
+187016,Gagarin 1 solar project,Solar PV,5.0,"MW, basis not stated",construction,,,,40.3456,44.5745,gem_gspt
+187018,Good Sun solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,40.3456,44.5745,gem_gspt
+187019,Good Sun-1 solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,40.4159,44.2337,gem_gspt
+187020,Good Sun-2 solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,40.4159,44.2337,gem_gspt
+187021,Grand Solar 1 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,39.9546,44.8038,gem_gspt
+187022,Great Masrik solar project,Solar PV,3.0,"MW, basis not stated",operating,,,,40.3456,44.5745,gem_gspt
+187023,Green Energy solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,40.1297,44.0443,gem_gspt
+187024,Guerrilla-2 solar project,Solar PV,1.2,"MW, basis not stated",operating,,,,40.4159,44.2337,gem_gspt
+187025,Helios-1 solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,40.4159,44.2337,gem_gspt
+187026,Helios-2 solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,40.4159,44.2337,gem_gspt
+187027,Helios-3 solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,40.4159,44.2337,gem_gspt
+187028,Helios-4 solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,40.4159,44.2337,gem_gspt
+187029,Heritage solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,40.3456,44.5745,gem_gspt
+187030,Jibreen solar project,Solar PV,5.0,"MW, basis not stated",construction,,,,40.1297,44.0443,gem_gspt
+187031,Jiemdi and Jiidi solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,40.4159,44.2337,gem_gspt
+187032,Lake Solar solar project,Solar PV,3.0,"MW, basis not stated",construction,,,,40.3456,44.5745,gem_gspt
+187033,Large Energy solar project,Solar PV,4.5,"MW, basis not stated",construction,,,,39.9546,44.8038,gem_gspt
+187034,Lernagog 1 solar project,Solar PV,6.6,"MW, basis not stated",operating,,,,40.1297,44.0443,gem_gspt
+187035,Lernagog 2 solar project,Solar PV,6.6,"MW, basis not stated",operating,,,,40.1297,44.0443,gem_gspt
+187036,Maria solar project,Solar PV,2.5,"MW, basis not stated",construction,,,,40.3456,44.5745,gem_gspt
+187038,Navig Energy solar project,Solar PV,5.0,"MW, basis not stated",construction,,,,40.3456,44.5745,gem_gspt
+187039,Palace 1 solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,40.3456,44.5745,gem_gspt
+187040,Palace 2 solar project,Solar PV,3.2,"MW, basis not stated",operating,,,,40.3456,44.5745,gem_gspt
+187041,Palace 3 solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,40.3456,44.5745,gem_gspt
+187042,Palace 4 solar project,Solar PV,4.9,"MW, basis not stated",construction,,,,40.3456,44.5745,gem_gspt
+187043,Palace 5 solar project,Solar PV,8.2,"MW, basis not stated",construction,,,,40.3456,44.5745,gem_gspt
+187044,Palace 6 solar project,Solar PV,5.1,"MW, basis not stated",construction,,,,40.3456,44.5745,gem_gspt
+187045,Palace 7 solar project,Solar PV,5.1,"MW, basis not stated",construction,,,,40.3456,44.5745,gem_gspt
+187046,Partizak-1 solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,40.4159,44.2337,gem_gspt
+187047,Perry solar project,Solar PV,2.0,"MW, basis not stated",construction,,,,41.0013,44.501,gem_gspt
+187048,Pi Solar solar project,Solar PV,2.0,"MW, basis not stated",construction,,,,40.1297,44.0443,gem_gspt
+187049,Pool 1 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,40.3456,44.5745,gem_gspt
+187050,Power 1 solar project,Solar PV,12.6,"MW, basis not stated",operating,,,,40.1297,44.0443,gem_gspt
+187051,Power 2 solar project,Solar PV,4.8,"MW, basis not stated",operating,,,,40.1297,44.0443,gem_gspt
+187052,Power Energy solar project,Solar PV,7.3,"MW, basis not stated",construction,,,,40.1297,44.0443,gem_gspt
+187053,Prom Synthesis solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,40.3456,44.5745,gem_gspt
+187054,San 1 solar project,Solar PV,6.6,"MW, basis not stated",operating,,,,40.1297,44.0443,gem_gspt
+187055,San 2 solar project,Solar PV,6.6,"MW, basis not stated",operating,,,,40.1297,44.0443,gem_gspt
+187056,San Energy solar project,Solar PV,3.0,"MW, basis not stated",operating,,,,40.1297,44.0443,gem_gspt
+187057,San-1 solar project,Solar PV,5.0,"MW, basis not stated",construction,,,,40.4159,44.2337,gem_gspt
+187058,Sanerji solar project,Solar PV,4.9,"MW, basis not stated",construction,,,,40.3456,44.5745,gem_gspt
+187059,Sharosolar 1 solar project,Solar PV,4.8,"MW, basis not stated",operating,,,,40.4159,44.2337,gem_gspt
+187060,Sharosolar solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,40.4159,44.2337,gem_gspt
+187061,Sheram solar project,Solar PV,4.0,"MW, basis not stated",operating,,,,40.4159,44.2337,gem_gspt
+187062,Shorzha 1 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,40.3456,44.5745,gem_gspt
+187063,Slope-Energo solar project,Solar PV,4.5,"MW, basis not stated",construction,,,,39.9546,44.8038,gem_gspt
+187064,Solak-2 solar project,Solar PV,1.5,"MW, basis not stated",operating,,,,40.4185,44.7248,gem_gspt
+187065,Solar Energy Group solar project,Solar PV,10.2,"MW, basis not stated",construction,,,,40.3456,44.5745,gem_gspt
+187066,Solar Farm solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,40.3456,44.5745,gem_gspt
+187067,Solar Invest solar project,Solar PV,13.2,"MW, basis not stated",construction,,,,40.1297,44.0443,gem_gspt
+187068,Solar Star-1 solar project,Solar PV,5.0,"MW, basis not stated",construction,,,,40.3456,44.5745,gem_gspt
+187069,Solar energy of Karakert solar project,Solar PV,2.5,"MW, basis not stated",construction,,,,40.1297,44.0443,gem_gspt
+187070,Solarland solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,40.4159,44.2337,gem_gspt
+187071,Soleil solar project,Solar PV,8.0,"MW, basis not stated",construction,,,,40.4159,44.2337,gem_gspt
+187072,Sopot 1 solar project,Solar PV,1.2,"MW, basis not stated",operating,,,,40.4159,44.2337,gem_gspt
+187073,Spring 1 solar project,Solar PV,5.0,"MW, basis not stated",construction,,,,40.4185,44.7248,gem_gspt
+187074,Sun 2 solar project,Solar PV,6.0,"MW, basis not stated",construction,,,,39.7416,45.2766,gem_gspt
+187075,Sun Power solar project,Solar PV,9.9,"MW, basis not stated",construction,,,,40.1297,44.0443,gem_gspt
+187076,Sun-1 solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,40.3456,44.5745,gem_gspt
+187077,Sun-2 solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,40.3456,44.5745,gem_gspt
+187078,Sunny solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,40.4159,44.2337,gem_gspt
+187079,Talin-1 solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,40.4159,44.2337,gem_gspt
+187080,Talin-2 solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,40.4159,44.2337,gem_gspt
+187081,This way solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,39.7416,45.2766,gem_gspt
+187082,Unico solar project,Solar PV,3.0,"MW, basis not stated",construction,,,,40.1297,44.0443,gem_gspt
+187083,Vayots Arev-1 solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,39.7416,45.2766,gem_gspt
+187084,Vayots Dzor 1 solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,39.7416,45.2766,gem_gspt
+187085,Vayots Dzor 2 solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,39.7416,45.2766,gem_gspt
+187086,Ventus-1 solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,40.4159,44.2337,gem_gspt
+187087,Ventus-2 solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,40.4159,44.2337,gem_gspt
+187088,Violet solar project,Solar PV,5.0,"MW, basis not stated",operating,,,,40.4159,44.2337,gem_gspt
+187089,White Energy solar project,Solar PV,4.9,"MW, basis not stated",construction,,,,41.0013,44.501,gem_gspt
+187090,Wonderful Sun solar project,Solar PV,1.0,"MW, basis not stated",operating,,,,39.7416,45.2766,gem_gspt
+187091,Zenith Solar solar project,Solar PV,6.0,"MW, basis not stated",construction,,,,40.3456,44.5745,gem_gspt
+265064,Argel hydroelectric plant,Hydro,224.0,"MW, basis not stated",operating,1953.0,International Power CORP CJSC [100%],,40.3786,44.6069,gem_hydro
+265065,Arzni hydroelectric plant,Hydro,71.0,"MW, basis not stated",operating,1956.0,International Energy Corporation,,40.2968,44.5874,gem_hydro
+265066,Hrazdan hydroelectric plant,Hydro,81.0,"MW, basis not stated",operating,1959.0,International Power CORP CJSC [100%],,40.5082,44.7598,gem_hydro
+265067,Qanaqer hydroelectric plant,Hydro,102.0,"MW, basis not stated",operating,1936.0,International Power CORP CJSC [100%],,40.2211,44.5164,gem_hydro
+265068,Sevan hydroelectric plant,Hydro,34.0,"MW, basis not stated",operating,1949.0,International Energy Corporation,,40.5547,44.9654,gem_hydro
+265072,Yerevan 1 hydroelectric plant,Hydro,44.0,"MW, basis not stated",operating,1962.0,International Energy Corporation,,40.1896,44.4992,gem_hydro
+276707,Hrazdan power station,Gas,50.0,"MW, basis not stated",construction,,Tashir Group [100%],,40.569508,44.752775,gem_gogpt

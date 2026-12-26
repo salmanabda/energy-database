@@ -1,0 +1,66 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11979,Ibadan,Solar PV,10.0,"MW, basis not stated",,,,,7.455,3.885,gppd
+24672,FUPRE Solar Farm,Solar PV,1.35,"MW, basis not stated",,,,,5.569062,5.838015,osm
+24704,Eko Atlantica Solar Farm,Solar PV,2.0,"MW, basis not stated",,,,,6.419802,3.409747,osm
+24719,Rite Foods,Solar PV,1.0,"MW, basis not stated",,,,,6.820212,3.848132,osm
+24720,Tulip Cocoa Processing Co,Solar PV,2.35,"MW, basis not stated",,,,,6.787682,4.005083,osm
+24741,Unizik solar farm,Solar PV,2.0,"MW, basis not stated",,,,,6.25387,7.122145,osm
+24742,Alex Ekwueme Federal University,Solar PV,1.115,"MW, basis not stated",,,,,6.127158,8.13834,osm
+24745,Joseph Sarwuan Tarka University Makurdi (Jostum),Solar PV,3.5,"MW, basis not stated",,2020.0,,JOSTUM,7.7844,8.618507,osm
+24770,Modibbo Adama University,Solar PV,1.8,"MW, basis not stated",,,,,9.193447,12.488873,osm
+24782,Usmanu Danfodiyo University,Solar PV,2.0,"MW, basis not stated",,,,,13.134633,5.225053,osm
+24789,Nigerian Defence Academy,Solar PV,2.5,"MW, basis not stated",,,,,10.606093,7.379253,osm
+24793,Kumbotso,Solar PV,10.0,"MW, basis not stated",,2023.0,,Haske Solar Company,11.918073,8.421002,osm
+24807,Bayero University (ECOWAS) solar farm,Solar PV,7.9,MWdc,operating,2024.0,,Economic Community of West African States (ECOWAS),11.983101,8.431577,"gem_gspt, osm"
+24824,Federal University Gashua,Solar PV,1.8,"MW, basis not stated",,,,,12.880866,11.013315,osm
+24825,University of Maiduguri,Solar PV,12.0,"MW, basis not stated",,,,,11.794345,13.205051,osm
+140639,Alaoji power station,Gas,496.0,"MW, basis not stated",operating,2015.0,Alaoji Generation Company Ltd [100%],Alaoji Generation Company,5.066768,7.32181,"gem_gogpt, gppd"
+140640,Calabar power station,Gas,565.0,"MW, basis not stated",operating,2015.0,Calabar Generation Company Ltd [100%],Calabar Generation Company Limited,5.1897,8.272566,"gem_gogpt, gppd"
+140641,Gbarain Gas power station,Gas,252.0,"MW, basis not stated",operating,2016.0,Gbarain Generation Company Ltd [100%],Gbarain Generation Company Limited,5.031067,6.301568,"gem_gogpt, gppd"
+140642,Ibom power station,Gas,189.0,"MW, basis not stated",operating,2009.0,Ibom Power Co Ltd [100%],,4.564635,7.567409,"gem_gogpt, gppd"
+140643,Ihovbor power station,Gas,452.0,"MW, basis not stated",operating,2013.0,Benin Generation Company Ltd [100%],Ihovbor Generation Company Limited,6.406782,5.682859,"gem_gogpt, gppd"
+140644,Jebba hydroelectric plant,Hydro,578.0,"MW, basis not stated",operating,1985.0,Mainstream Energy Solutions Ltd,Mainstream Energy Solutions,9.1409,4.7896,"gem_hydro, gppd"
+140645,Kainji hydroelectric plant,Hydro,760.0,"MW, basis not stated",operating,1968.0,Mainstream Energy Solutions Ltd,Mainstream Energy Solutions,9.8637,4.6121,"gem_hydro, gppd"
+140646,Olorunsogo II power station,Gas,754.0,"MW, basis not stated",operating,2015.0,Olorunsogo Generation Company Ltd [100%],Olorunsogo Generation Company Limited,6.885316,3.316268,"gem_gogpt, gppd"
+140647,Omoku-II power station,Gas,226.0,"MW, basis not stated",operating,2018.0,Omoku Generation Co Ltd [100%],,5.385019,6.664967,"gem_gogpt, gppd"
+140648,Omotosho II power station,Gas,512.0,"MW, basis not stated",operating,2012.0,Omotosho Generation Co Ltd [100%],,6.732447,4.710922,"gem_gogpt, gppd"
+140649,Sapele II power station,Gas,452.0,"MW, basis not stated",operating,2012.0,Ogorode Generation Co Ltd [100%],Ogorode Generation,5.926139,5.644983,"gem_gogpt, gppd"
+140650,Shiroro hydroelectric plant,Hydro,600.0,"MW, basis not stated",operating,1990.0,North South Power [100%],,9.9751,6.8344,"gem_hydro, gppd"
+181761,College Of Natural & Applied Sciences Laboratory Complex,Data center,,,,,,Lecturers,6.74167,5.403555,osm_dc
+186390,PANTAMI CBT CENTRE,Data center,,,,,,,10.270055,11.167978,wikidata_dc
+232673,Bayero University Kano solar project,Solar PV,3.5,MWdc,operating,2019.0,,,11.9721,8.4258,gem_gspt
+232674,Kaduna (DLO) solar farm,Solar PV,30.0,"MW, basis not stated",operating,2020.0,DLO Energy Resources Group [100%],,10.3825,7.8533,gem_gspt
+232675,Snake Island Integrated Free Zone solar farm,Solar PV,20.0,MWdc,operating,2023.0,Nigerdock [100%],,6.4246,3.3344,gem_gspt
+232676,West Africa Container Terminal solar farm,Solar PV,11.0,MWdc,operating,2025.0,Starsight Energy; West Africa Container Terminal,,4.6998,7.1565,gem_gspt
+260289,Katsina wind farm,Wind,10.0,"MW, basis not stated",operating,2021.0,Nigerian Federal Ministry of Power [100%],,12.8361,7.6639,gem_wind
+268294,Dadin Kowa hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,2020.0,Upper Benue River Basin Development Authority,Upper Benue River Basin Development Authority,10.3213,11.4814,gem_hydro
+268295,Gurara I hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,2011.0,Government of Nigeria,,9.6463,7.7331,gem_hydro
+268298,Kashimbila hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,2025.0,,,6.8738,9.7618,gem_hydro
+268299,Lokoja hydroelectric plant,Hydro,750.0,"MW, basis not stated",construction,2033.0,,,7.6185,6.7065,gem_hydro
+268300,Makurdi hydroelectric plant,Hydro,1650.0,"MW, basis not stated",construction,2032.0,Interaf Power Development Co Ltd; Sinohydro Corp Ltd,Makurdi Hydropower Project,7.7403,8.5732,gem_hydro
+268301,Mangu hydroelectric plant,Hydro,182.0,"MW, basis not stated",construction,,,,9.0319,9.885,gem_hydro
+268303,Zamfara hydroelectric plant,Hydro,100.0,"MW, basis not stated",operating,2012.0,Power Holding Company of Nigeria,,11.1317,4.517,gem_hydro
+268304,Zungeru hydroelectric plant,Hydro,700.0,"MW, basis not stated",operating,2022.0,Mainstream Energy Solutions Ltd,,9.9006,6.295,gem_hydro
+272467,Lafiagi power station,"Other (biomass, waste, geothermal, ...)",35.0,"MW, basis not stated",construction,2026.0,BUA International Ltd [100%],,8.8835287,5.3716782,gem_bioenergy
+276081,Gboko Cement power station,Coal,38.5,"MW, basis not stated",operating,2015.0,Dangote Industries Ltd [100%],,7.4107872,8.9738713,gem_coal
+276082,Ibese Cement power station,Coal,111.0,"MW, basis not stated",operating,2012.0,Dangote Industries Ltd [100%],,7.0093497,3.0508568,gem_coal
+276083,Obajana Cement power station,Coal,135.0,"MW, basis not stated",operating,2016.0,Dangote Industries Ltd [100%],,7.9230214,6.4290715,gem_coal
+276084,Okpella Cement power station,Coal,60.0,"MW, basis not stated",operating,2022.0,Dangote Industries Ltd [100%],,7.344217,6.462388,gem_coal
+279030,ALSCON Smelter power plant,Gas,180.0,"MW, basis not stated",operating,1997.0,Aluminium Smelter Company of Nigeria Ltd [100%],,4.568734,7.573493,gem_gogpt
+279031,Abuja power station,Gas,900.0,"MW, basis not stated",construction,2037.0,NNPC Ltd [33%]; General Electric Co [33%]; China Machinery Engineering Corp [33%],,8.939696,7.076826,gem_gogpt
+279032,Afam (FIPL) power station,Gas,360.0,"MW, basis not stated",operating,2011.0,First Independent Power Ltd [100%],,4.834987,7.226529,gem_gogpt
+279033,Afam IV power station,Gas,450.0,"MW, basis not stated",operating,1982.0,Transcorp Power PLC [100%],,4.851761,7.2535,gem_gogpt
+279034,Afam V power station,Gas,276.0,"MW, basis not stated",operating,2002.0,Transcorp Power PLC [100%],,4.851761,7.2535,gem_gogpt
+279035,Afam VI power station,Gas,650.0,"MW, basis not stated",operating,2008.0,The Shell Petroleum Development Company of Nigeria Ltd [100%],,4.849527,7.256933,gem_gogpt
+279037,Asco power station,Gas,110.0,"MW, basis not stated",operating,2021.0,,,7.522562,6.56099,gem_gogpt
+279038,Azura-Edo IPP power station,Gas,462.0,"MW, basis not stated",operating,2018.0,Azura Power West Africa Ltd [100%],,6.409881,5.68062,gem_gogpt
+279039,Bonny Island LNG power plant,Gas,180.0,"MW, basis not stated",operating,,Nigeria LNG Ltd [100%],,4.41836,7.16157,gem_gogpt
+279041,Egbema power station,Gas,380.7,"MW, basis not stated",construction,2026.0,Egbema Generation Co Ltd [100%],Egbema Generation,5.565581,6.738307,gem_gogpt
+279042,Egbin power station,Gas,1320.0,"MW, basis not stated",operating,1985.0,Egbin Power PLC [100%],,6.563713,3.615082,gem_gogpt
+279044,Geregu I power station,Gas,435.0,"MW, basis not stated",operating,2007.0,Amperion Power Distribution Co Ltd [100%],,7.469675,6.659126,gem_gogpt
+279045,Geregu II power station,Gas,507.0,"MW, basis not stated",operating,2013.0,Geregu Power PLC [100%],,7.471578,6.66025,gem_gogpt
+279048,Lekki Refinery power station,Gas,570.0,"MW, basis not stated",operating,2024.0,Dangote Petroleum Refinery and Petrochemicals FZE [100%],,6.4698,3.5852,gem_gogpt
+279049,Maiduguri power plant,Gas,50.0,"MW, basis not stated",operating,2023.0,NNPC Ltd [100%],,11.833,13.15,gem_gogpt
+279050,Oando Kwale power station,Gas,480.0,"MW, basis not stated",operating,2005.0,Nigerian Agip Oil Company Ltd [100%],,5.709692,6.575917,gem_gogpt
+279055,Sapele power station,Gas,480.0,"MW, basis not stated",operating,1980.0,Sapele Power PLC [100%],,5.926139,5.644983,gem_gogpt
+279056,Ughelli power station,Gas,600.0,"MW, basis not stated",operating,1991.0,Transcorp Power PLC [100%],,5.541314,5.915909,gem_gogpt

@@ -1,0 +1,88 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+10393,Horus Energy PV Solar Plant,Solar PV,58.0,MWdc,operating,2015.0,Enertis Solar Group,Enertis Solar Group,14.042609,-90.358977,"gem_gspt, gppd, osm"
+10395,Sibo,Solar PV,5.0,"MW, basis not stated",,2014.0,Scati,,14.975081,-89.650671,"gppd, osm"
+23277,Pedro de Alvarado solar farm,Solar PV,1.5,"MW, basis not stated",operating,2017.0,,,13.861295,-90.109029,"gem_gspt, osm"
+138286,Aguacapa hydroelectric plant,Hydro,80.0,"MW, basis not stated",operating,1982.0,,,14.2914,-90.5057,"gem_hydro, gppd"
+138287,Arizona power station,Oil,160.0,"MW, basis not stated",operating,2003.0,Nautilus Inkia Holdings LLC [100%],,13.960274,-90.798959,"gem_gogpt, gppd"
+138288,Biomass,"Other (biomass, waste, geothermal, ...)",119.0,"MW, basis not stated",,2014.0,,,14.12,-90.93,gppd
+138289,Candelaria,Hydro,4.6,"MW, basis not stated",,2006.0,,,15.4,-89.763,gppd
+138290,Pueblo Viejo hydroelectric plant,Hydro,300.0,"MW, basis not stated",operating,1983.0,Empresa de Generación de Energía Eléctrica del INDE (EGEE) [100%],,15.2811,-90.4911,"gem_hydro, gppd"
+138291,Choloma,Hydro,9.7,"MW, basis not stated",,2011.0,,,15.44,-89.74,gppd
+138292,Concepción power station,"Other (biomass, waste, geothermal, ...)",27.5,"MW, basis not stated",operating,1994.0,Grupo Pantaleón [100%],,14.3303523,-90.7879316,"gem_bioenergy, gppd"
+138293,Costa Sur,Coal,30.2,"MW, basis not stated",,2013.0,,,14.17,-90.672,gppd
+138294,DARSA,Oil,5.0,"MW, basis not stated",,2013.0,,,14.33,-91.01,gppd
+138295,El Canada hydroelectric plant,Hydro,48.0,"MW, basis not stated",operating,2003.0,,,14.6901,-91.532,"gem_hydro, gppd"
+138296,El Capulin,Hydro,3.5,"MW, basis not stated",,1990.0,,,14.36,-90.91,gppd
+138297,El Cobano,Hydro,11.0,"MW, basis not stated",,2015.0,,,14.18,-90.603,gppd
+138298,El Manantial,Hydro,3.8,"MW, basis not stated",,2015.0,,,14.66,-91.628,gppd
+138299,El Pilar,"Other (biomass, waste, geothermal, ...)",33.4,"MW, basis not stated",,2012.0,,,14.54,-91.588,gppd
+138300,El Porvenir,Hydro,2.3,"MW, basis not stated",,1968.0,,,14.96,-91.945,gppd
+138301,El Recreo,Hydro,26.0,"MW, basis not stated",,2007.0,,,14.65,-91.573,gppd
+138302,El Salto,Hydro,2.0,"MW, basis not stated",,1938.0,,,14.33,-90.749,gppd
+138303,Electro Generacion Cristal Bunker,Oil,10.0,"MW, basis not stated",,1905.0,,,15.53,-89.336,gppd
+138304,Electrogeneracion,Oil,15.8,"MW, basis not stated",,2003.0,,,14.46,-90.636,gppd
+138305,Escuintla Gas 3,Oil,35.0,"MW, basis not stated",,,,,14.26,-90.797,gppd
+138307,GECSA,Oil,53.5,"MW, basis not stated",,2007.0,,,14.66,-90.832,gppd
+138308,GENOR,Oil,46.2,"MW, basis not stated",,1998.0,,,15.69,-88.576,gppd
+138309,GENOSA,Oil,18.6,"MW, basis not stated",,2013.0,,,13.96,-90.81,gppd
+138310,Generadora Progreso,Oil,22.0,"MW, basis not stated",,,,,14.82,-90.289,gppd
+138311,Generadora del Este power station,Oil,70.0,"MW, basis not stated",operating,1996.0,Generadora del Este SA [100%],,14.461178,-90.641027,"gem_gogpt, gppd"
+138312,Jaguar Energy power station,Coal,300.0,"MW, basis not stated",,2016.0,Jaguar Energy Guatemala,,14.1107,-90.7227,gppd
+138313,Jurun Marinala hydroelectric plant,Hydro,60.0,"MW, basis not stated",operating,1970.0,,,14.3901,-90.711,"gem_hydro, gppd"
+138314,La Libertad,Coal,20.0,"MW, basis not stated",,2008.0,,,14.5,-90.581,gppd
+138315,Ingenio La Unión power station,"Other (biomass, waste, geothermal, ...)",85.0,"MW, basis not stated",operating,1998.0,Ingenio La Unión SA [100%],Ingenio La Unión,14.2672,-91.0973,"gem_bioenergy, gppd"
+138316,Laguna Gas 1,Oil,17.0,"MW, basis not stated",,,,,14.46,-90.583,gppd
+138317,Laguna Gas 2,Oil,26.0,"MW, basis not stated",,,,,14.46,-90.582,gppd
+138318,Las Palmas power station,Oil,67.0,"MW, basis not stated",operating,1998.0,Nautilus Inkia Holdings LLC [100%],,14.262131,-90.799063,"gem_gogpt, gppd"
+138319,Las Palmas II,Coal,83.0,"MW, basis not stated",retired,2012.0,,,14.26,-90.8,gppd
+138320,Las Vacas hydroelectric plant,Hydro,39.0,"MW, basis not stated",operating,2002.0,Fabrigas SA; Cementos Progreso SA,,14.76001,-90.50001,"gem_hydro, gppd"
+138321,Los Esclavos,Hydro,15.0,"MW, basis not stated",,1966.0,,,14.25,-90.277,gppd
+138322,Madre Tierra power station,"Other (biomass, waste, geothermal, ...)",37.0,"MW, basis not stated",operating,1997.0,Ingenio Madre Tierra [100%],Ingenio Madre Tierra,14.346,-91.0646,"gem_bioenergy, gppd"
+138323,Magdalena Sugar Mill power station,"Other (biomass, waste, geothermal, ...)",241.0,"MW, basis not stated",operating,2004.0,Ingenio Magdalena SA [100%],Ingenio Magdalena,14.1216,-90.9272,"gem_bioenergy, gppd"
+138324,Matanzas,Hydro,12.0,"MW, basis not stated",,2002.0,,,15.11,-90.191,gppd
+138325,Monte Cristo,Hydro,13.5,"MW, basis not stated",,2006.0,,,14.67,-91.547,gppd
+138326,Olmeca I,"Other (biomass, waste, geothermal, ...)",3.8,"MW, basis not stated",,2015.0,,,14.22,-91.399,gppd
+138327,Olmeca III,"Other (biomass, waste, geothermal, ...)",2.1,"MW, basis not stated",,2015.0,,,14.64,-92.149,gppd
+138328,Ortitlan geothermal power plant,"Other (biomass, waste, geothermal, ...)",22.0,"MW, basis not stated",operating,2006.0,Ormat Technology Inc,,14.40872,-90.607,"gem_geothermal, gppd"
+138329,Oxec-II hydroelectric plant,Hydro,56.0,"MW, basis not stated",operating,2018.0,Oxec SA,Oxec,15.56001,-89.7101,"gem_hydro, gppd"
+138330,Palin II,Hydro,5.8,"MW, basis not stated",,2005.0,,,14.4,-90.703,gppd
+138331,Palo Gordo power station,"Other (biomass, waste, geothermal, ...)",46.0,"MW, basis not stated",operating,2012.0,Ingenio Palo Gordo SA [100%],Ingenio Palo Gordo,14.488,-91.3986,"gem_bioenergy, gppd"
+138332,Palo Viejo hydroelectric plant,Hydro,87.0,"MW, basis not stated",operating,2012.0,Enel Green Power [100%],,15.5047,-90.886,"gem_hydro, gppd"
+138333,Panan,Hydro,7.3,"MW, basis not stated",,2011.0,,,14.56,-91.363,gppd
+138334,Pantaleón power station,"Other (biomass, waste, geothermal, ...)",121.0,"MW, basis not stated",operating,1997.0,Grupo Pantaleón [100%],Ingenio Pantaleón,14.3328,-90.9943,"gem_bioenergy, gppd"
+138335,Pasabien,Hydro,12.8,"MW, basis not stated",,2000.0,,,15.06,-89.711,gppd
+138337,Poza Verde,Hydro,12.5,"MW, basis not stated",,2005.0,,,14.32,-90.463,gppd
+138338,Puerto Quetzal Power (PQP) power station,Oil,59.0,"MW, basis not stated",operating,1993.0,Nautilus Inkia Holdings LLC [100%],Puerto Quetzal Power,13.921042,-90.785599,"gem_gogpt, gppd"
+138339,Renace hydroelectric plant,Hydro,68.0,"MW, basis not stated",operating,2004.0,CMI Capital,,15.5001,-90.174,"gem_hydro, gppd"
+138340,Rio Bobos,Hydro,10.0,"MW, basis not stated",,1995.0,,,15.36,-88.726,gppd
+138341,SIDEGUA,Oil,44.0,"MW, basis not stated",,,,,14.24,-90.817,gppd
+138342,San Antonio wind farm,Wind,53.0,"MW, basis not stated",operating,2015.0,Centrans Group [100%],Centrans Group,14.3629,-90.5647,"gem_wind, gppd"
+138343,San Diego,"Other (biomass, waste, geothermal, ...)",5.0,"MW, basis not stated",,2004.0,,,14.37,-90.806,gppd
+138344,San Isidro,Hydro,3.9,"MW, basis not stated",,2002.0,,,15.1,-90.118,gppd
+138345,San José power station,Coal,139.0,"MW, basis not stated",operating,2000.0,Corporación Energías de Guatemala SA [100%],,14.1632,-90.7879,"gem_coal, gppd"
+138346,Santa Ana power station,"Other (biomass, waste, geothermal, ...)",104.0,"MW, basis not stated",operating,1984.0,Compañía Agrícola Industrial Santa Ana SA [100%],Compañía Agrícola Industrial Santa Ana,14.2434,-90.8457,"gem_bioenergy, gppd"
+138347,Santa Lucía power station,"Other (biomass, waste, geothermal, ...)",45.0,"MW, basis not stated",operating,2015.0,Grupo Campollo Codina [100%],Central Generadora Santa Lucía,14.3458,-91.0647,"gem_bioenergy, gppd"
+138348,Santa Maria,Hydro,6.0,"MW, basis not stated",,1927.0,,,14.72,-91.523,gppd
+138349,Santa Teresa,Hydro,17.0,"MW, basis not stated",,2011.0,,,15.3,-90.143,gppd
+138350,Secacao,Hydro,16.5,"MW, basis not stated",,1998.0,,,15.41,-89.779,gppd
+138353,Trinidad power station,"Other (biomass, waste, geothermal, ...)",92.0,"MW, basis not stated",operating,2005.0,Grupo San Diego [100%],Ingenio Trinidad,14.151,-90.841,"gem_bioenergy, gppd"
+138354,Tulula Mill power station,"Other (biomass, waste, geothermal, ...)",27.5,"MW, basis not stated",operating,2000.0,,Ingenio Tululá,14.5063242,-91.5850573,"gem_bioenergy, gppd"
+138355,Viento Blanco wind farm,Wind,23.0,"MW, basis not stated",operating,2015.0,Grupo Luz y Fuerza Colombia SAS (GLF) [100%],Grupo Luz y Fuerza Colombia SAS (GLF),14.3912,-90.6638,"gem_wind, gppd"
+138356,Vision de Aguila,Hydro,2.1,"MW, basis not stated",,2013.0,,,15.6,-90.398,gppd
+138357,Xacbal hydroelectric plant,Hydro,97.0,"MW, basis not stated",operating,2010.0,Grupo Terra SA de CV [100%],,15.5858,-91.0965,"gem_hydro, gppd"
+138358,Zunil geothermal power plant,"Other (biomass, waste, geothermal, ...)",24.0,"MW, basis not stated",operating,1999.0,Ormat Technology Inc,,14.7739921290709,-91.5061,"gem_geothermal, gppd"
+218601,Buena Vista solar farm,Solar PV,1.5,"MW, basis not stated",operating,2017.0,,,14.2604,-89.9498,gem_gspt
+218602,El Carrizo solar farm,Solar PV,74.7,MWdc,operating,2025.0,Ecoener [100%],Ecoener,13.9449,-90.8471,gem_gspt
+218603,El Jobo solar farm,Solar PV,1.0,"MW, basis not stated",operating,2017.0,,,14.0632,-90.4777,gem_gspt
+218604,Green Solar Project solar farm,Solar PV,13.5,"MW, basis not stated",operating,2014.0,BMR Energy [100%],BMR Energy,14.98,-89.5501,gem_gspt
+218606,La Avellana solar farm,Solar PV,1.0,"MW, basis not stated",operating,2017.0,,,13.9444,-90.4619,gem_gspt
+218608,San Patricio solar farm,Solar PV,65.0,MWdc,operating,2025.0,MPC Energy Solutions [100%],Parque Solar San Patricio Renovables,14.1144,-90.9338,gem_gspt
+218609,Santo Tomás solar farm,Solar PV,100.1,MWac,construction,2026.0,,,14.1457,-90.045,gem_gspt
+218610,Solarium solar farm,Solar PV,66.0,"MW, basis not stated",construction,,,,14.497,-89.6492,gem_gspt
+218611,Taxisco solar farm,Solar PV,1.5,"MW, basis not stated",operating,2017.0,,,14.0632,-90.4777,gem_gspt
+218612,Yolanda solar farm,Solar PV,73.7,MWdc,operating,2025.0,Ecoener [100%],Ecoener,13.9379,-90.8471,gem_gspt
+258492,Comapa Wind Project,Wind,65.0,"MW, basis not stated",construction,,,Eólica San Cristóbal,14.119,-89.8986,gem_wind
+258493,Las Cumbres De Agua Blanca wind farm,Wind,30.0,"MW, basis not stated",operating,2018.0,Terra Energía [100%],Terra Energía,14.437,-89.5643,gem_wind
+267255,Renace 2 Phase 1 hydroelectric plant,Hydro,117.0,"MW, basis not stated",operating,2016.0,Recursos Naturales y Celulosas SA [100%],,15.497,-90.1742,gem_hydro
+273076,San Isidro power station,"Other (biomass, waste, geothermal, ...)",62.0,"MW, basis not stated",operating,2016.0,Ingenio Magdalena SA [100%],Ingenio Magdalena,14.3796,-91.7727,gem_bioenergy
+278053,Jaguar Energy power station,Oil,300.0,"MW, basis not stated",operating,2016.0,Jaguar Energy Guatemala LLC [100%],,14.110715,-90.72265,gem_gogpt

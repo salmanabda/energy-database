@@ -1,0 +1,19 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+26712,Al Kharsaah Solar,Solar PV,800.0,MWdc,operating,2022.0,TotalEnergies SE [20%]; Marubeni Corp [20%]; Siraj Energy [60%],Siraj 1 SPV,25.238884,51.014822,"gem_gspt, osm"
+26713,Mesaieed Solar Plant,Solar PV,417.0,MWdc,operating,2025.0,QatarEnergy [100%],JA Solar Holdings; Samsung C&T,25.012405,51.529186,"gem_gspt, osm"
+26720,Ras Laffan Solar Plant,Solar PV,458.0,MWdc,operating,2025.0,QatarEnergy [100%],JA Solar Holdings; Samsung C&T,25.897331,51.443004,"gem_gspt, osm"
+141763,Al Saliyah GT power plant,Gas,134.0,"MW, basis not stated",operating,1980.0,Nebras Energy QPSC [100%],,25.204064,51.359321,"gem_gogpt, gppd"
+141764,Al Wajbha GT Power Plant Qatar,Gas,301.0,"MW, basis not stated",operating,1992.0,Nebras Energy QPSC [100%],,25.291669,51.385142,"gem_gogpt, gppd"
+141765,Doha South Super GT Power Plant Qatar,Gas,67.0,"MW, basis not stated",,,,,25.194,51.5246,gppd
+141766,Mesaieed CCGT power station,Gas,2007.0,"MW, basis not stated",operating,2010.0,Mesaieed Power Co [100%],,24.9753,51.5783,"gem_gogpt, gppd"
+141767,Qatalum CCGT power station,Gas,1350.0,"MW, basis not stated",operating,2011.0,Qatar Aluminium Ltd [100%],,24.9713,51.5811,"gem_gogpt, gppd"
+141768,Ras Abu Fontas Peak Generation power plant,Gas,500.0,"MW, basis not stated",construction,2027.0,Qatar General Electricity & Water Corp [100%],Qatar General Electricity & Water,25.205661,51.616299,"gem_gogpt, gppd"
+141769,Ras Abu Fontas power plant,Gas,1552.5,"MW, basis not stated",operating,1995.0,Nebras Energy QPSC,Nebras Energy QPSC,25.198212,51.617611,"gem_gogpt, gppd"
+141772,Ras Laffan A power plant,Gas,756.0,"MW, basis not stated",operating,2004.0,Ras Laffan Power Company QSC [100%],,25.9228,51.5452,"gem_gogpt, gppd"
+141773,Ras Laffan B power plant,Gas,1025.0,"MW, basis not stated",operating,2008.0,QPOWER QSC [100%],,25.92433,51.54815,"gem_gogpt, gppd"
+141774,Ras Laffan C power plant,Gas,2732.0,"MW, basis not stated",operating,2011.0,Ras Girtas Power Company QSC [100%],,25.936944,51.522222,"gem_gogpt, gppd"
+237850,Umm Salal solar project,Solar PV,2.1,MWac,operating,2022.0,,,25.4666,51.3728,gem_gspt
+271230,Domestic Solid Waste Management Center power station,"Other (biomass, waste, geothermal, ...)",50.0,"MW, basis not stated",operating,2011.0,Ministry of Municipality and Urban Planning (Qatar) [100%],Keppel Infrastructure Trust Management,25.0235,51.452,gem_bioenergy
+279226,Qafco-V power plant,Gas,200.0,"MW, basis not stated",operating,2011.0,Qatar Fertiliser Company QPSC [100%],,24.930809,51.544246,gem_gogpt
+279228,Ras Abu Fontas (E) power plant,Gas,2416.0,"MW, basis not stated",construction,2028.0,Nebras Energy QPSC [100%],,24.8470638,51.303745,gem_gogpt
+279234,Umm Al Houl power plant,Gas,2520.0,"MW, basis not stated",operating,2017.0,Umm Al Houl Power QSC [100%],,25.115086,51.613097,gem_gogpt

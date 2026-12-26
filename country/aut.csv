@@ -1,0 +1,334 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+71397,,Solar PV,3.0,"MW, basis not stated",,,,,46.650889,13.070159,osm
+71440,Bezirk Salzburg-Umgebung solar project I,Solar PV,2.1,MWac,operating,2025.0,,Salzburg AG,47.829571,13.140998,"gem_gspt, osm"
+71441,Agri-PV-Anlage Salzburgring,Solar PV,1.9,"MW, basis not stated",,,,Salzburg AG,47.82387,13.168092,osm
+71451,Photovoltaik Park,Solar PV,1.235,"MW, basis not stated",,2013.0,,WHB PV-Park GmbH,47.987539,13.063819,osm
+71455,Agri-Photovoltaik-Kraftwerk Burgkirchen,Solar PV,2.0,"MW, basis not stated",,2026.0,,oekostrom AG,48.223043,13.080402,osm
+77984,Freiflächenanlage Weißenstein,Solar PV,1.66,"MW, basis not stated",,2024.0,,ÖBB-Infrastruktur AG,46.674327,13.737706,osm
+78000,Sonnenkraftwerk Untermühlbach,Solar PV,1.0,"MW, basis not stated",,2010.0,,SKW Sonnenpark GmbH,46.74959,14.389725,osm
+78001,ÖBB Agri-Photovoltaikanlage Thalsdorf,Solar PV,13.2,"MW, basis not stated",,2025.0,,ÖBB-Infrastruktur AG,46.760918,14.429919,osm
+78031,SolarCampus Eberstalzell,Solar PV,4.32,"MW, basis not stated",,2010.0,,Energie AG,48.049076,14.009448,osm
+78033,Bezirk Kirchdorf solar project I,Solar PV,1.8,MWac,operating,2019.0,,,48.07941,14.161759,"gem_gspt, osm"
+78073,Photovoltaikanlage Wallsee-Mitterkirchen,Solar PV,1.7,"MW, basis not stated",,2023.0,,VERBUND Green Power GmbH,48.163278,14.694783,osm
+78076,Bezirk Amstetten solar project II,Solar PV,1.5,MWac,operating,2025.0,,,48.108017,14.895183,"gem_gspt, osm"
+78126,,Solar PV,1.7,MWdc,,,,Wien Energie,47.007367,15.432022,osm
+78129,Graz solar project I,Solar PV,2.6,MWac,operating,2025.0,,Holding Graz - Kommunale Dienstleistungen GmbH,47.039153,15.475131,"gem_gspt, osm"
+78190,Öko-Solar-Biotop Pöchlarn,Solar PV,4.1,"MW, basis not stated",,2021.0,,RWA Solar Solutions,48.211436,15.228999,osm
+78226,,Solar PV,17.0,"MW, basis not stated",,,,Wien Energie,47.850483,16.255105,osm
+78229,Bezirk Baden solar project V,Solar PV,1.422,MWdc,operating,2024.0,,Prisma Development GmbH,47.929131,16.20237,"gem_gspt, osm"
+78240,Bezirk Baden solar project VI,Solar PV,4.4,MWac,operating,2018.0,,,48.010437,16.289933,"gem_gspt, osm"
+78250,Solarkraftwerk Guntramsdorf,Solar PV,2.034,"MW, basis not stated",,2015.0,,Wien Energie,48.028354,16.355659,osm
+78262,Photovoltaik Trumau,Solar PV,10.0,"MW, basis not stated",,,,EVN,47.98053,16.370846,osm
+78263,Photovoltaikanlage Trumau,Solar PV,9.7,"MW, basis not stated",,,,Wien Energie,47.990459,16.378002,osm
+78323,Auf-Dach-Anlage Inzersdorf,Solar PV,2.0,MWdc,,2022.0,,ÖBB-Infrastruktur AG,48.134349,16.370385,osm
+78326,BürgerInnen-Solarkraftwerk Unterlaa,Solar PV,1.92,"MW, basis not stated",,,,Wien Energie,48.130949,16.410323,osm
+78328,Photovoltaikanlage Flughafen Wien-Schwechat,Solar PV,24.0,"MW, basis not stated",,2022.0,,Flughafen Wien AG,48.113845,16.551701,osm
+78330,,Solar PV,1.96,"MW, basis not stated",,,,Borealis Polyolefine GmbH,48.135062,16.526851,osm
+78331,,Solar PV,2.31,"MW, basis not stated",,,,Borealis Polyolefine GmbH,48.135556,16.522458,osm
+78341,nachgeführte Flächen-Photovoltaikanlage Lobau,Solar PV,5.59,"MW, basis not stated",,2022.0,,OMV,48.178956,16.503916,osm
+78602,Photovoltaikanlage Kraftwerk Theiß,Solar PV,3.1,"MW, basis not stated",,2023.0,,EVN,48.396343,15.708834,osm
+78669,Sonnenkraftwerk Schönkirchen,Solar PV,1.0,MWdc,,2013.0,,EVN,48.344561,16.669412,osm
+78670,Photovoltaikanlage Schönkirchen,Solar PV,15.32,"MW, basis not stated",,2020.0,,OMV;Verbund,48.346913,16.668421,osm
+78680,,Solar PV,56.0,MWdc,,2024.0,,Jungbunzlauer Austria AG,48.72887,16.279336,osm
+78831,EWS Sonnenfeld Bruck/Leitha,Solar PV,3.0,"MW, basis not stated",,2022.0,,EWS Consulting GmbH,48.036193,16.818002,osm
+78834,Nickelsdorf Solar Power Plant,Solar PV,14.0,MWdc,operating,2024.0,Energie Burgenland [100%],Püspök,47.92043,17.055465,"gem_gspt, osm"
+88105,Bürger*innen-Solarkraftwerk Zentralfriedhof,Solar PV,1.4,"MW, basis not stated",,2022.0,,Wien Energie,48.146401,16.439677,osm
+88106,Photovoltaikanlage Schafflerhofstraße,Solar PV,17.0,"MW, basis not stated",,2020.0,,Wien Energie,48.239903,16.534536,osm
+88113,Grafenwörth solar farm,Solar PV,24.0,MWdc,operating,2023.0,EVN Group; BayWa R.E. AG,,48.421946,15.768989,"gem_gspt, osm"
+128901,Abwinden-Asten hydroelectric plant,Hydro,168.0,"MW, basis not stated",operating,1979.0,Verbund Hydro Power GmbH [100%],Verbund Hydro Power,48.248,14.4302,"gem_hydro, gppd"
+128902,Altenmarkt,Hydro,26.0,"MW, basis not stated",,1960.0,Verbund,,46.7667,15.55,gppd
+128903,Arnstein hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,1925.0,EVN AG [0%]; Wien Energie GmbH [2%]; Energie Steiermark AG [5%]; Verbund AG [80%]; KELAG [10%]; TIWAG-Tiroler Wasserkraft AG [0%]; Energie AG Oberösterreich GmbH [0%],Verbund Hydro Power,47.0183,15.1598,"gem_hydro, gppd"
+128904,Aschach hydroelectric plant,Hydro,287.0,"MW, basis not stated",operating,1964.0,Verbund Hydro Power GmbH [100%],Verbund Hydro Power,48.3852,14.0229,"gem_hydro, gppd"
+128905,Bischofshofen,Hydro,16.0,"MW, basis not stated",,1986.0,Verbund,,47.407,13.2205,gppd
+128906,Braunau-Simbach hydroelectric plant,Hydro,100.0,"MW, basis not stated",operating,1954.0,Verbund AG [100%],Grenzkraftwerke GMBH (GKW),48.2451,13.0065,"gem_hydro, gppd"
+128907,Dionysen,Hydro,16.0,"MW, basis not stated",,1949.0,Verbund,,47.4167,15.2833,gppd
+128908,Donaustadt power station,Gas,395.0,"MW, basis not stated",operating,2001.0,Wien Energie GmbH [100%],,48.2,16.4633,"gem_gogpt, gppd"
+128909,Ering-Frauenstein hydroelectric plant,Hydro,72.0,"MW, basis not stated",operating,1943.0,Verbund Hydro Power GmbH; Innwerk AG,Grenzkraftwerke GMBH (GKW),48.2912,13.1593,"gem_hydro, gppd"
+128911,Feistritz-Ludmannsdorf hydroelectric plant,Hydro,88.0,"MW, basis not stated",operating,1968.0,Verbund Hydro Power GmbH [100%],,46.5343,14.1711,"gem_hydro, gppd"
+128912,Feldkirchen,Hydro,38.0,"MW, basis not stated",,1970.0,Wien Energie,,46.8638,13.3355,gppd
+128913,Ferlach Maria Rain hydroelectric plant,Hydro,75.0,"MW, basis not stated",operating,1975.0,Verbund Hydro Power GmbH [100%],,46.5465,14.2988,"gem_hydro, gppd"
+128914,Fisching,Hydro,22.0,"MW, basis not stated",,1994.0,Verbund,,47.1667,14.7333,gppd
+128915,Freudenau hydroelectric plant,Hydro,172.0,"MW, basis not stated",operating,1999.0,Verbund Hydro Power GmbH [100%],Verbund Hydro Power,48.1753,16.4808,"gem_hydro, gppd"
+128916,Friesach,Hydro,12.0,"MW, basis not stated",,1998.0,Verbund,,47.1667,15.3333,gppd
+128917,Funsingau,Hydro,25.0,"MW, basis not stated",,1968.0,Verbund,,47.2354,12.0583,gppd
+128918,Gabersdorf,Hydro,14.0,"MW, basis not stated",,1974.0,Verbund,,46.7772,15.5842,gppd
+128920,Gerlos hydroelectric plant,Hydro,200.0,"MW, basis not stated",operating,1949.0,Verbund Hydro Power GmbH [100%],Verbund Hydro Power,47.233,11.8992,"gem_hydro, gppd"
+128921,Gratkorn,Hydro,11.0,"MW, basis not stated",,,Verbund,,47.1333,15.35,gppd
+128922,Greifenstein hydroelectric plant,Hydro,293.0,"MW, basis not stated",operating,1985.0,Verbund Hydro Power GmbH [100%],Verbund Hydro Power,48.3562,16.2424,"gem_hydro, gppd"
+128923,Hieflau hydroelectric plant,Hydro,63.0,"MW, basis not stated",operating,1956.0,Verbund Hydro Power GmbH [100%],Verbund Hydro Power,47.6001,14.7333,"gem_hydro, gppd"
+128925,Jochenstein hydroelectric plant,Hydro,132.0,"MW, basis not stated",operating,1956.0,Verbund Hydro Power GmbH [100%],Grenzkraftwerke GMBH (GKW),48.5173,13.7069,"gem_hydro, gppd"
+128926,Amlach hydroelectric plant,Hydro,60.0,"MW, basis not stated",operating,1989.0,Tiroler Wasserkraft AG (TIWAG),Tiroler Wasserkraft AG (TIWAG),46.8142,12.7618,"gem_hydro, gppd"
+128927,Imst hydroelectric plant,Hydro,89.0,"MW, basis not stated",operating,1956.0,Tiroler Wasserkraft AG (TIWAG) [100%],,47.2122,10.7215,"gem_hydro, gppd"
+128928,Achensee Jenbach hydroelectric plant,Hydro,79.0,"MW, basis not stated",operating,1927.0,Tiroler Wasserkraft AG (TIWAG) [100%],,47.389,11.7573,"gem_hydro, gppd"
+128929,Prutz hydroelectric plant,Hydro,392.0,"MW, basis not stated",operating,1964.0,Tiroler Wasserkraft AG (TIWAG) [100%],Tiroler Wasserkraft AG (TIWAG),47.0673,10.6652,"gem_hydro, gppd"
+128930,Kühtai hydroelectric plant,Hydro,289.0,"MW, basis not stated",operating,1981.0,Tiroler Wasserkraft AG (TIWAG) [100%],Tiroler Wasserkraft AG (TIWAG),47.2061,11.0046,"gem_hydro, gppd"
+128931,Silz hydroelectric plant,Hydro,500.0,"MW, basis not stated",operating,1981.0,Tiroler Wasserkraft AG (TIWAG) [100%],Tiroler Wasserkraft AG (TIWAG),47.2689,10.9682,"gem_hydro, gppd"
+128932,Kaprun Limberg III hydroelectric plant,Hydro,480.0,"MW, basis not stated",operating,2025.0,Verbund Hydro Power GmbH [100%],Verbund Hydro Power,47.1992,12.7245,"gem_hydro, gppd"
+128933,Kaprun Limberg II hydroelectric plant,Hydro,480.0,"MW, basis not stated",operating,2011.0,Verbund Hydro Power GmbH [100%],Verbund Hydro Power,47.1971,12.7193,"gem_hydro, gppd"
+128934,Kaprun Haupstufe hydroelectric plant,Hydro,260.0,"MW, basis not stated",operating,1953.0,Verbund Hydro Power GmbH [100%],Verbund Hydro Power,47.2594,12.7385,"gem_hydro, gppd"
+128935,Kellerberg,Hydro,25.0,"MW, basis not stated",,1985.0,Verbund,,46.67,13.6886,gppd
+128937,Klaus,Hydro,20.0,"MW, basis not stated",,1975.0,Verbund,,47.8314,14.1572,gppd
+128938,Kops II hydroelectric plant,Hydro,525.0,"MW, basis not stated",operating,2008.0,Illwerke vkw [100%],Illwerke vkw,46.9756,10.043,"gem_hydro, gppd"
+128939,Kreuzbergmaut,Hydro,18.0,"MW, basis not stated",,1996.0,Verbund,,47.4412,13.2108,gppd
+128940,Kreuzeck hydroelectric plant,Hydro,45.0,"MW, basis not stated",operating,1960.0,Verbund Hydro Power GmbH,Verbund Hydro Power,46.8727,13.3117,"gem_hydro, gppd"
+128941,Krippau hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,1965.0,Verbund Hydro Power GmbH [100%],Verbund Hydro Power,47.7035,14.6891,"gem_hydro, gppd"
+128942,Landl,Hydro,25.0,"MW, basis not stated",,1967.0,Verbund,,47.65,14.7167,gppd
+128943,Laufnitzdorf,Hydro,18.0,"MW, basis not stated",,1931.0,Verbund,,47.3,15.3167,gppd
+128944,Lebring,Hydro,20.0,"MW, basis not stated",,1988.0,Verbund,,46.8522,15.5383,gppd
+128945,Leoben,Hydro,10.0,"MW, basis not stated",,2005.0,Verbund,,47.3833,15.1,gppd
+128946,Losenstein hydroelectric plant,Hydro,39.0,"MW, basis not stated",operating,1962.0,Verbund AG [50%]; Energie AG Oberösterreich GmbH [50%],Ennskraftwerke,47.923,14.434,"gem_hydro, gppd"
+128947,Low Tuxbach - Small power plant Stillupp,Hydro,2.0,"MW, basis not stated",,,Verbund,,47.1485,11.8225,gppd
+128948,Lunersee hydroelectric plant,Hydro,280.0,"MW, basis not stated",operating,1958.0,Illwerke vkw [100%],Illwerke vkw,47.0738,9.874,"gem_hydro, gppd"
+128949,Malta Oberstufe hydroelectric plant,Hydro,120.0,"MW, basis not stated",operating,1979.0,Verbund Hydro Power GmbH [100%],Verbund Hydro Power,47.0659,13.3528,"gem_hydro, gppd"
+128951,Mandling,Hydro,6.0,"MW, basis not stated",,1985.0,Verbund,,47.4,13.5667,gppd
+128952,Mayrhofen hydroelectric plant,Hydro,355.0,"MW, basis not stated",operating,1970.0,Verbund Hydro Power GmbH [100%],Verbund Hydro Power,47.1583,11.851,"gem_hydro, gppd"
+128953,Melk hydroelectric plant,Hydro,187.0,"MW, basis not stated",operating,1982.0,Verbund Hydro Power GmbH [100%],Verbund Hydro Power,48.223,15.3041,"gem_hydro, gppd"
+128954,Mellach run power plant,Hydro,16.0,"MW, basis not stated",,1985.0,Verbund,,46.8833,15.5167,gppd
+128955,Neuötting,Hydro,26.1,"MW, basis not stated",,1951.0,Wien Energie,,40.1247,-8.7751,gppd
+128956,Niklai,Hydro,2.0,"MW, basis not stated",,1960.0,Verbund,,46.8167,13.3167,gppd
+128957,Nussdorf near Vienna,Hydro,5.0,"MW, basis not stated",,2005.0,Verbund,,47.2167,14.4833,gppd
+128958,Oberaudorf Ebbs hydroelectric plant,Hydro,60.0,"MW, basis not stated",operating,1992.0,Verbund AG [100%],Verbund Hydro Power,47.6413,12.1989,"gem_hydro, gppd"
+128959,Obervermuntwerk 1 hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,1943.0,Illwerke vkw [100%],Illwerke vkw,46.9271,10.0539,"gem_hydro, gppd"
+128960,Obervogau,Hydro,13.0,"MW, basis not stated",,1978.0,Verbund,,46.745,15.5847,gppd
+128961,Ottensheim-Wilhering hydroelectric plant,Hydro,179.0,"MW, basis not stated",operating,1974.0,Verbund Hydro Power GmbH [100%],Verbund Hydro Power,48.3178,14.1503,"gem_hydro, gppd"
+128962,Passau-Ingling hydroelectric plant,Hydro,96.0,"MW, basis not stated",operating,1966.0,Verbund AG [100%],Grenzkraftwerke GMBH (GKW),48.5536,13.4369,"gem_hydro, gppd"
+128963,Paternion,Hydro,24.0,"MW, basis not stated",,1988.0,Verbund,,46.7209,13.6453,gppd
+128964,Peggau,Hydro,13.0,"MW, basis not stated",,1965.0,Verbund,,47.2,15.35,gppd
+128965,Pernegg,Hydro,22.0,"MW, basis not stated",,2013.0,Verbund,,47.3598,15.3424,gppd
+128966,Pichlern,Hydro,2.0,"MW, basis not stated",,2005.0,Verbund,,47.65,13.6667,gppd
+128967,Rabenstein,Hydro,14.0,"MW, basis not stated",,1987.0,Verbund,,47.35,13.6833,gppd
+128968,Retznei,Hydro,1.0,"MW, basis not stated",,1992.0,Verbund,,46.7333,15.5667,gppd
+128969,Rodund I hydroelectric plant,Hydro,198.0,"MW, basis not stated",operating,1943.0,Illwerke vkw [100%],Illwerke vkw,47.0854,9.8826,"gem_hydro, gppd"
+128970,Rodund II hydroelectric plant,Hydro,295.0,"MW, basis not stated",operating,1976.0,Illwerke vkw [100%],Illwerke vkw,47.0844,9.8749,"gem_hydro, gppd"
+128971,Rosegg St Jakob hydroelectric plant,Hydro,86.0,"MW, basis not stated",operating,1974.0,Verbund Hydro Power GmbH [100%],,46.5696,14.0268,"gem_hydro, gppd"
+128972,Rosenau hydroelectric plant,Hydro,34.0,"MW, basis not stated",operating,1953.0,Verbund AG [50%]; Energie AG Oberösterreich GmbH [50%],Ennskraftwerke,48.4888,14.6287,"gem_hydro, gppd"
+128973,Schonau,Hydro,30.0,"MW, basis not stated",,1972.0,Verbund,,48.3946,14.7302,gppd
+128974,Schwabeck hydroelectric plant,Hydro,79.0,"MW, basis not stated",operating,1943.0,Verbund Hydro Power GmbH [100%],,46.6583,14.8749,"gem_hydro, gppd"
+128975,Kaprun Schwarzach hydroelectric plant,Hydro,120.0,"MW, basis not stated",operating,1960.0,Verbund Hydro Power GmbH [100%],Verbund Hydro Power,47.3149,13.1394,"gem_hydro, gppd"
+128976,Simmering power station,Gas,1240.0,"MW, basis not stated",operating,2009.0,Wien Energie GmbH [100%],,48.1815,16.4334,"gem_gogpt, gppd"
+128977,St. Georgen,Hydro,6.0,"MW, basis not stated",,1985.0,Verbund,,47.5333,14.3667,gppd
+128978,St. Johann,Hydro,16.0,"MW, basis not stated",,1991.0,Verbund,,47.3386,13.1974,gppd
+128979,St. Martin,Hydro,10.0,"MW, basis not stated",,1965.0,Verbund,,47.4467,15.2849,gppd
+128980,St. Pantaleon hydroelectric plant,Hydro,52.0,"MW, basis not stated",operating,1966.0,Energie AG Oberösterreich Trading GmbH [50%]; Verbund Hydro Power GmbH [50%],Ennskraftwerke,48.0076,12.8942,"gem_hydro, gppd"
+128981,St. Veit,Hydro,16.0,"MW, basis not stated",,1989.0,Verbund,,47.3214,13.1744,gppd
+128982,Staning hydroelectric plant,Hydro,43.0,"MW, basis not stated",operating,1946.0,Verbund AG [50%]; Energie AG Oberösterreich GmbH [50%],Ennskraftwerke,48.0986,14.4684,"gem_hydro, gppd"
+128983,Steinfeld,Hydro,1.0,"MW, basis not stated",,1963.0,Verbund,,46.7656,13.2717,gppd
+128984,Ternberg hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,1949.0,Verbund AG [50%]; Energie AG Oberösterreich GmbH [50%],Ennskraftwerke,47.9409,14.3524,"gem_hydro, gppd"
+128985,Timelkam power station,Gas,405.0,"MW, basis not stated",operating,2008.0,Energie AG Oberösterreich GmbH [100%],,48.0122,13.5895,"gem_gogpt, gppd"
+128986,Triebenbach,Hydro,10.0,"MW, basis not stated",,1995.0,Verbund,,47.5,14.4667,gppd
+128987,Tuxbach,Hydro,1.0,"MW, basis not stated",,1930.0,Verbund,,47.1485,11.8225,gppd
+128988,Urreiting,Hydro,16.0,"MW, basis not stated",,1986.0,Verbund,,47.3749,13.2101,gppd
+128989,Vermunt hydroelectric plant,Hydro,157.0,"MW, basis not stated",operating,1930.0,Illwerke vkw [100%],Illwerke vkw,46.9692,10.056,"gem_hydro, gppd"
+128991,Villach,Hydro,25.0,"MW, basis not stated",,1984.0,Verbund,,46.6329,13.8294,gppd
+128992,Walgauwerk hydroelectric plant,Hydro,86.0,"MW, basis not stated",operating,1984.0,Illwerke vkw [100%],,47.1989,9.6697,"gem_hydro, gppd"
+128994,Wallnerau underwater stage,Hydro,5.0,"MW, basis not stated",,1989.0,Verbund,,47.3833,12.6,gppd
+128995,Wallsee-Mitterkirchen hydroelectric plant,Hydro,210.0,"MW, basis not stated",operating,1968.0,Verbund Hydro Power GmbH [100%],Verbund Hydro Power,48.1665,14.6952,"gem_hydro, gppd"
+128996,Weissenegg,Hydro,1.0,"MW, basis not stated",,1985.0,Verbund,,46.8167,15.8667,gppd
+128997,Werfen-Pfarrwerfen,Hydro,16.0,"MW, basis not stated",,2009.0,Verbund,,47.4698,13.1945,gppd
+128998,Weyer hydroelectric plant,Hydro,37.0,"MW, basis not stated",operating,1969.0,Verbund AG [50%]; Energie AG Oberösterreich GmbH [50%],Ennskraftwerke,47.8485,14.6382,"gem_hydro, gppd"
+129000,Hollern Wind Park,Wind,33.0,"MW, basis not stated",operating,2004.0,Verbund AG [100%],Wind Power Austria,48.0892,16.893,"gem_wind, gppd"
+129001,Petronell-Carnuntum wind farm,Wind,43.0,"MW, basis not stated",operating,2004.0,Verbund AG [100%],Wind Power Austria; Verbund,48.095,16.845,"gem_wind, gppd"
+129002,Bruck-Göttlesbrunn wind farm,Wind,21.0,"MW, basis not stated",operating,2015.0,Verbund AG [100%],Verbund,48.0323,16.7238,"gem_wind, gppd"
+129003,Ybbs-Persenbeug hydroelectric plant,Hydro,237.0,"MW, basis not stated",operating,1959.0,Verbund Hydro Power GmbH [100%],Verbund Hydro Power,48.1894,15.068,"gem_hydro, gppd"
+137779,Egglfing-Obernberg hydroelectric plant,Hydro,84.0,"MW, basis not stated",operating,1950.0,Innwerk AG; Verbund Hydro Power GmbH,Grenzkraftwerke GMBH (GKW),48.3186,13.3199,"gem_hydro, gppd"
+137994,Kops I hydroelectric plant,Hydro,288.0,"MW, basis not stated",operating,1969.0,Illwerke vkw [100%],Illwerke vkw,46.9707,10.0571,"gem_hydro, gppd"
+138140,Schärding Neuhaus hydroelectric plant,Hydro,100.0,"MW, basis not stated",operating,1966.0,Verbund AG [100%],Grenzkraftwerke GMBH (GKW),48.4355,13.4399,"gem_hydro, gppd"
+153619,Batterie-Speicherkraftwerk Arnoldstein,Storage (BESS),11.0,"MW, basis not stated",,2025.0,,,46.559946,13.698263,osm
+153621,Tesla Megapack,Storage (BESS),1.5,"MW, basis not stated",,2022.0,,Tesla,46.62943,14.314903,osm
+153622,Batteriespeicher Timelkam,Storage (BESS),5.0,"MW, basis not stated",,2026.0,,Energie AG Oberösterreich,48.011446,13.589798,osm
+153623,Batteriespeicher Wallsee,Storage (BESS),10.0,"MW, basis not stated",,2020.0,,Verbund,48.164358,14.693673,osm
+153624,Batteriespeicher Prottes,Storage (BESS),2.5,"MW, basis not stated",,2017.0,,Netz NÖ,48.385851,16.761233,osm
+153922,Nickelsdorf 2,Storage (BESS),25.0,"MW, basis not stated",,2025.0,,Püspök,47.926277,17.044382,osm
+171218,Bezirk Mödling solar project I,Solar PV,1.1,MWac,operating,2018.0,,,48.121521,16.288933,"gem_gspt, osm"
+177717,earthDATAsafe,Data center,,,,,,Kapsch BusinessCom AG,47.449138,15.338173,"osm_dc, wikidata_dc"
+181706,IT- und Data Center Linz,Data center,,,,,,LINZ NETZ GmbH,48.282151,14.308318,osm_dc
+181746,IT- und Data Center Linz,Data center,,,,,,,48.324198,14.299996,osm_dc
+175177,Digital Realty VIE1 & VIE2,Data center,,,,,,Digital Realty,48.268936,16.410393,osm_dc
+182229,Telekom-Tower,Data center,,,,,,A1 / Telekom Austria,47.066252,15.430343,osm_dc
+182912,,Data center,,,,,,Telia Carrier Austria GmbH,48.187921,15.614513,osm_dc
+182957,IT- und Data Center Urfahr,Data center,,,,,,LINZ STROM GAS WÄRME GmbH,48.324212,14.300011,osm_dc
+176502,A1 Next Generation Datacenter,Data center,,,,,,,48.270297,16.430357,osm_dc
+178293,Rechenzentrum Ostermiething,Data center,,,,,,Stack IT,48.032257,12.83725,osm_dc
+183655,B,Data center,,,,,,,48.159243,16.342088,osm_dc
+183656,A,Data center,,,,,,,48.159992,16.341463,osm_dc
+179147,Conova Communications,Data center,,,,,,,47.706222,13.082804,osm_dc
+175742,T-Mobile Rechenzentrum Graz,Data center,,,,2022.0,,T-Mobile / Magenta,47.040528,15.424979,osm_dc
+184776,Raiffeisen Informatik Technical Services GmbH,Data center,,,,,,,48.341049,16.456957,osm_dc
+176607,C,Data center,,,,,,,48.158613,16.341653,osm_dc
+184940,Microsoft,Data center,,,,,,Microsoft,48.140319,16.461695,osm_dc
+187598,Baernbach solar project,Solar PV,17.2,MWdc,operating,2022.0,,,47.072,15.148,gem_gspt
+187604,Bezirk Neunkirchen solar project I,Solar PV,3.9,MWac,operating,2024.0,,,47.7261,16.1074,gem_gspt
+187606,Dobl-Zwaring Bezirk Graz-Umgebung solar project,Solar PV,9.6,MWac,operating,2025.0,,,46.9562,15.3709,gem_gspt
+187610,Vienna International Airport solar farm,Solar PV,24.0,MWdc,operating,2022.0,Wien Energie Vertrieb GmbH & Co KG [100%],,48.7212,16.2786,gem_gspt
+187611,Wallern-Tadten solar farm,Solar PV,164.0,MWdc,operating,2024.0,Energie Burgenland,,47.7436,16.97,gem_gspt
+248331,Albrechtsfeld wind farm,Wind,30.0,"MW, basis not stated",operating,2013.0,,ImWind,47.8302,17.0197,gem_wind
+248332,Andau wind farm,Wind,114.0,"MW, basis not stated",operating,2013.0,Energie Burgenland [100%],Energie Burgenland Windkraft; Energie Burgenland,47.7964,17.0391,gem_wind
+248333,Andlersdorf/Orth wind farm,Wind,39.0,"MW, basis not stated",operating,2017.0,ImWind; Wien Energie Vertrieb GmbH & Co KG,,48.1838,16.6864,gem_wind
+248334,Au Am Leithaberge wind farm,Wind,18.0,"MW, basis not stated",operating,2018.0,EVN Naturkraft Erzeugungsgesellschaft mbH [100%],EVN Naturkraft Erzeugungsgesellschaft,47.937,16.5345,gem_wind
+248335,Auersthal wind farm,Wind,20.0,"MW, basis not stated",operating,2005.0,Web Windenergie AG [100%],Web Windenergie,48.3477,16.6451,gem_wind
+248336,Bad Deutsch-Altenburg Carnuntum wind farm,Wind,21.0,"MW, basis not stated",operating,2014.0,Energiepark Bruck/Leitha GmbH [100%],Energiepark Bruck/Leitha,48.0975,16.8951,gem_wind
+248337,Bärofen wind farm,Wind,25.0,"MW, basis not stated",construction,2027.0,Püspök Group,,46.8665,14.8789,gem_wind
+248338,Baumgarten wind farm,Wind,15.0,"MW, basis not stated",operating,2014.0,Energie Burgenland [100%],Energie Burgenland Windkraft; Energie Burgenland,47.7381,16.5013,gem_wind
+248340,Bruckneudorf wind farm,Wind,17.0,"MW, basis not stated",operating,2019.0,Energiepark Bruck/Leitha GmbH [100%],Energiepark Bruck/Leitha,48.0135,16.83,gem_wind
+248341,Deutchkreuz wind farm,Wind,14.0,"MW, basis not stated",operating,2005.0,Energie Burgenland Windkraft GmbH [100%],Energie Burgenland Windkraft,47.5801,16.6214,gem_wind
+248342,Deutsch Haslau wind farm,Wind,18.0,"MW, basis not stated",operating,2014.0,RENERGIE Raiffeisen Managementgesellschaft für Erneuerbare Energie GmbH [62%]; Energie Burgenland Windkraft GmbH [20%]; DH Energie GmbH [18%],,48.0478,16.9837,gem_wind
+248343,Dürnkrut Götzendorf wind farm,Wind,31.0,"MW, basis not stated",operating,2018.0,Web Windenergie AG [100%],Web Windenergie,48.4937,16.798,gem_wind
+248344,Dürnkrut wind farm,Wind,40.0,"MW, basis not stated",operating,2012.0,Windkraft Simonsfeld AG [100%],Windkraft Simonsfeld,48.4949,16.7973,gem_wind
+248345,Engelhartstetten wind farm,Wind,46.0,"MW, basis not stated",operating,2024.0,WindLandKraft GmbH,,48.2008,16.8784,gem_wind
+248346,Freilaenderalm wind farm,Wind,102.0,"MW, basis not stated",construction,2026.0,Energie Steiermark AG,,46.9143,15.0637,gem_wind
+248347,Furstkogel wind farm,Wind,17.0,"MW, basis not stated",operating,2019.0,Encavis AG [100%],Encavis,47.426,15.5857,gem_wind
+248348,Gänserndorf Nord wind farm,Wind,10.0,"MW, basis not stated",operating,2006.0,,EVN Naturkraft Erzeugungsgesellschaft,48.3566,16.7232,gem_wind
+248349,Gattendorf Nord wind farm,Wind,33.0,"MW, basis not stated",operating,2013.0,PÜSPÖK Group [100%],PÜSPÖK Group,48.0143,16.9833,gem_wind
+248350,Gaweinstal wind farm,Wind,17.0,"MW, basis not stated",operating,2023.0,,,48.5166,16.6399,gem_wind
+248351,Ghw Rannersdorf II wind farm,Wind,19.0,"MW, basis not stated",operating,2015.0,Windkraft Simonsfeld AG [100%],Windkraft Simonsfeld,48.626,16.6864,gem_wind
+248352,Glinzendorf wind farm,Wind,20.0,"MW, basis not stated",operating,2012.0,Wien Energie Vertrieb GmbH & Co KG [100%],EVN Naturkraft Erzeugungsgesellschaft,48.2541,16.6722,gem_wind
+248353,Gols wind farm,Wind,157.0,"MW, basis not stated",operating,2003.0,Energie Burgenland [100%]; PÜSPÖK Group [100%],PAMA-GOLS Windkraftanlagenbetriebs; Energie Burgenland Windkraft; PÜSPÖK Group,47.9394,16.9564,gem_wind
+248354,Grafenschlag wind farm,Wind,12.0,"MW, basis not stated",operating,2021.0,,,48.5161,15.1789,gem_wind
+248355,Grosskrut-Altlichtenwarth wind farm,Wind,25.0,"MW, basis not stated",operating,2024.0,EVN Group; ImWind,,48.6523,16.7565,gem_wind
+248356,Groß Schweinbarth wind farm,Wind,13.0,"MW, basis not stated",operating,2021.0,Energiewerkstatt GmbH,,48.4262,16.6508,gem_wind
+248357,Großengersdorf wind farm,Wind,13.0,"MW, basis not stated",operating,2017.0,Ökoenergie Beteiligungs GmbH [100%],Ökoenergie WP Großengersdorf,48.334,16.5649,gem_wind
+248358,Großhofen wind farm,Wind,14.0,"MW, basis not stated",operating,2012.0,ImWind Erneuerbare Energie GmbH [100%],ImWind,48.2494,16.6021,gem_wind
+248359,Großinzersdorf wind farm,Wind,10.0,"MW, basis not stated",operating,2018.0,WindLandKraft GmbH,,48.5171,16.7919,gem_wind
+248360,Haadfeld wind farm,Wind,36.0,"MW, basis not stated",operating,2015.0,Energiepark Bruck/Leitha GmbH [100%],Windpark Haadfeld,48.0533,16.8101,gem_wind
+248361,Hagn wind farm,Wind,47.0,"MW, basis not stated",operating,2013.0,ContourGlobal Erneuerbare Energie Europa GmbH [95%]; Regional Partner [5%],Vieghofer Windmanagement,48.6392,16.7689,gem_wind
+248362,Haindorf-Inning wind farm,Wind,13.0,"MW, basis not stated",operating,2004.0,EVN Naturkraft Erzeugungsgesellschaft mbH [100%],EVN Naturkraft Erzeugungsgesellschaft,48.1781,15.4437,gem_wind
+248363,Halbturn Heide wind farm,Wind,24.0,"MW, basis not stated",operating,2013.0,PÜSPÖK Group [100%],Windpark Heide Halbturn; Püspök Group,47.8393,17.0164,gem_wind
+248364,Halbturn Neuriss wind farm,Wind,36.0,"MW, basis not stated",operating,2013.0,PÜSPÖK Group [100%],Windpark Neuriss Halbturn; Püspök Group,47.8323,17.0456,gem_wind
+248365,Halbturn Nord wind farm,Wind,45.0,"MW, basis not stated",operating,2012.0,Energie Burgenland [100%],Energie Burgenland Windkraft; Energie Burgenland,47.8976,17.0293,gem_wind
+248366,Halbturn Puszta wind farm,Wind,33.0,"MW, basis not stated",operating,2013.0,PÜSPÖK Group [100%],Windpark Puszta Halbturn; Püspök Group,47.8484,17.0157,gem_wind
+248367,Handalm wind farm,Wind,39.0,"MW, basis not stated",operating,2014.0,Energie Steiermark AG [100%],Energie Steiermark,46.8512,15.014,gem_wind
+248368,Heidäcker Mönchhof wind farm,Wind,39.0,"MW, basis not stated",operating,2012.0,PÜSPÖK Group [100%],Windpark Heidäcker Mönchhof,47.9195,17.0032,gem_wind
+248369,Herrenstein wind farm,Wind,20.0,"MW, basis not stated",operating,2017.0,Encavis AG [100%],Encavis,47.5031,15.8568,gem_wind
+248370,Hochpürschtling wind farm,Wind,18.0,"MW, basis not stated",operating,2013.0,Windheimat GmbH [100%],Windheimat,47.4889,15.5777,gem_wind
+248371,Hof wind farm,Wind,15.0,"MW, basis not stated",operating,2016.0,Energiepark Bruck/Leitha GmbH [100%],Windpark Hof-Seibersdorf,47.9613,16.5588,gem_wind
+248372,Höflein Ost wind farm,Wind,36.0,"MW, basis not stated",operating,2015.0,Energiepark Bruck/Leitha GmbH [100%],Windpark Höflein Ost,48.0743,16.8225,gem_wind
+248373,Höflein wind farm,Wind,12.0,"MW, basis not stated",operating,2011.0,Web Windenergie AG [100%],Web Windenergie,48.0554,16.7808,gem_wind
+248374,Hohenruppersdorf wind farm,Wind,45.0,"MW, basis not stated",operating,2006.0,MBBF Windparkplanung GmbH & Co KG [100%]; Smart Energy Betriebs GmbH [100%],MBBF Windparkplanung; Smart Energy Betriebs,48.4492,16.677,gem_wind
+248375,Hoher Kölbling wind farm,Wind,11.0,"MW, basis not stated",operating,2006.0,EVN Naturkraft Erzeugungsgesellschaft mbH [100%],EVN Naturkraft Erzeugungsgesellschaft,48.2743,15.6631,gem_wind
+248377,Japons wind farm,Wind,14.0,"MW, basis not stated",operating,2005.0,EVN Naturkraft Erzeugungsgesellschaft mbH [100%],EVN Naturkraft Erzeugungsgesellschaft,48.8022,15.5807,gem_wind
+248378,Kettlasbrunn wind farm,Wind,57.0,"MW, basis not stated",operating,2006.0,EVN Naturkraft Erzeugungsgesellschaft mbH [100%]; Liechtenstein Gruppe AG; EVN Naturkraft Erzeugungsgesellschaft mbH,EVN Naturkraft Erzeugungsgesellschaft,48.5419,16.6327,gem_wind
+248379,Kittsee wind farm,Wind,36.0,"MW, basis not stated",operating,2004.0,Energie Burgenland [100%],Energie Burgenland Windkraft,48.071,17.0464,gem_wind
+248380,Kreuzstetten wind farm,Wind,42.0,"MW, basis not stated",operating,2005.0,Windkraft Simonsfeld AG [100%],Windkraft Simonsfeld,48.5043,16.4442,gem_wind
+248381,Ladendorf wind farm,Wind,18.0,"MW, basis not stated",operating,2016.0,Allianz Capital Partners GmbH,,48.5165,16.4836,gem_wind
+248382,Loidesthal wind farm,Wind,26.0,"MW, basis not stated",operating,2017.0,ImWind Erneuerbare Energie GmbH [100%],,48.4972,16.7865,gem_wind
+248383,Marchfeld Mitte wind farm,Wind,43.0,"MW, basis not stated",operating,2015.0,WindLandKraft GmbH [100%],WindLandKraft,48.2308,16.7205,gem_wind
+248384,Markgrafneusiedl wind farm,Wind,20.0,"MW, basis not stated",operating,2011.0,EVN Naturkraft Erzeugungsgesellschaft mbH [100%],EVN Naturkraft Erzeugungsgesellschaft,48.2674,16.6636,gem_wind
+248385,Matzen/Klein-Harras wind farm,Wind,27.0,"MW, basis not stated",operating,2013.0,Web Windenergie AG [100%],Web Windenergie,48.4427,16.6402,gem_wind
+248386,Maustrenk wind farm,Wind,12.0,"MW, basis not stated",operating,2005.0,Web Windenergie AG [100%],Web Windenergie,48.5505,16.7088,gem_wind
+248387,Mönchhof Dreijoch wind farm,Wind,30.0,"MW, basis not stated",operating,2012.0,PÜSPÖK Group [100%],Windpark Dreijoch Mönchhof,47.9,16.967,gem_wind
+248388,Mönchhof Nord wind farm,Wind,69.0,"MW, basis not stated",operating,2011.0,PÜSPÖK Group [100%],PÜSPÖK Group,47.9102,16.9727,gem_wind
+248389,Mönchhof Ost wind farm,Wind,51.0,"MW, basis not stated",operating,2012.0,PÜSPÖK Group [100%],Energie Burgenland Windkraft,47.9172,17.0234,gem_wind
+248390,Mönchhof wind farm,Wind,22.0,"MW, basis not stated",operating,2020.0,PÜSPÖK Group [100%],PÜSPÖK Group,47.9008,16.9617,gem_wind
+248391,Moschkogel wind farm,Wind,12.0,"MW, basis not stated",operating,2006.0,Viktor Kaplan Muerz GmbH [100%],Viktor Kaplan Muerz,47.5657,15.7407,gem_wind
+248392,Munderfing wind farm,Wind,15.0,"MW, basis not stated",operating,2014.0,Gemeinde Munderfing [75%]; Energiewerkstatt GmbH [25%],Windpark Munderfing,48.055,13.229,gem_wind
+248393,Neudorf wind farm,Wind,44.0,"MW, basis not stated",operating,2003.0,Energie Burgenland Windkraft GmbH [100%],Energie Burgenland Windkraft,48.0272,16.9116,gem_wind
+248394,Neuhof wind farm,Wind,30.0,"MW, basis not stated",operating,2004.0,Web Windenergie AG [100%],Web Windenergie,48.0395,16.8935,gem_wind
+248395,Neusiedl Am See wind farm,Wind,32.0,"MW, basis not stated",operating,2003.0,Energie Burgenland Windkraft GmbH [100%],Energie Burgenland Windkraft,47.9637,16.8922,gem_wind
+248396,Nickelsdorf wind farm,Wind,42.0,"MW, basis not stated",operating,2012.0,Energie Burgenland [100%],Energie Burgenland Windkraft,47.9174,17.0417,gem_wind
+248397,Nikitsch wind farm,Wind,20.0,"MW, basis not stated",operating,2014.0,Energie Burgenland; KELAG,Energie Burgenland; KELAG,47.5525,16.6867,gem_wind
+248398,Obersiebenbrunn wind farm,Wind,47.0,"MW, basis not stated",operating,2006.0,Ökoenergie Beteiligungs GmbH [100%]; EVN Naturkraft Erzeugungsgesellschaft mbH [100%],Ökoenergie Beteiligungs; EVN Naturkraft Erzeugungsgesellschaft,48.2919,16.6986,gem_wind
+248399,Oberwaltersdorf wind farm,Wind,21.0,"MW, basis not stated",operating,2017.0,Wien Energie Vertrieb GmbH & Co KG [100%],EVN Naturkraft Erzeugungsgesellschaft,47.958,16.3622,gem_wind
+248400,Paasdorf-Lanzendorf II wind farm,Wind,16.0,"MW, basis not stated",operating,2017.0,Allianz SE [100%],Allianz,48.5263,16.5949,gem_wind
+248401,Paasdorf-Lanzendorf wind farm,Wind,19.0,"MW, basis not stated",operating,2016.0,EVN Naturkraft Erzeugungsgesellschaft mbH [100%],EVN Naturkraft Erzeugungsgesellschaft,48.5306,16.5838,gem_wind
+248402,Palterndorf-Dobermannsdorf wind farm,Wind,42.0,"MW, basis not stated",operating,2023.0,EVN Group [100%],,48.5907,16.8167,gem_wind
+248403,Pama wind farm,Wind,10.0,"MW, basis not stated",operating,2003.0,Energie Burgenland [100%],PAMA-GOLS Windkraftanlagenbetriebs; Energie Burgenland,48.0589,17.0104,gem_wind
+248404,Parbasdorf wind farm,Wind,12.0,"MW, basis not stated",operating,2016.0,Web Windenergie AG [100%],Web Windenergie,48.2906,16.5793,gem_wind
+248405,Parndorf wind farm,Wind,68.0,"MW, basis not stated",operating,2004.0,Energie Burgenland [100%]; oekostrom Produktions GmbH,Energie Burgenland Windkraft; Energie Burgenland; Oekostrom Ag Fuer Energieerzeugung/,47.9878,16.8967,gem_wind
+248407,Pillichsdorf wind farm,Wind,27.0,"MW, basis not stated",operating,2006.0,Ökoenergie Beteiligungs GmbH [100%],Ökoenergie Beteiligungs,48.3475,16.5143,gem_wind
+248408,Pottenbrunn wind farm,Wind,13.0,"MW, basis not stated",operating,2015.0,ImWind Operations GmbH [100%],ImWind Operations,48.2549,15.7274,gem_wind
+248409,Pottendorf wind farm,Wind,37.0,"MW, basis not stated",operating,2015.0,Wien Energie Vertrieb GmbH & Co KG [100%],Wien Energie Vertrieb,47.9314,16.3673,gem_wind
+248410,Potzneusiedl wind farm,Wind,10.0,"MW, basis not stated",operating,2005.0,Energie Burgenland [100%],Energie Burgenland Windkraft,48.0409,16.9146,gem_wind
+248411,Poysdorf-Wilfersdorf wind farm,Wind,70.0,"MW, basis not stated",operating,2005.0,Windkraft Simonsfeld AG [100%],Windkraft Simonsfeld,48.6185,16.6246,gem_wind
+248412,Prellenkirchen wind farm,Wind,27.0,"MW, basis not stated",operating,2003.0,EVN Naturkraft Erzeugungsgesellschaft mbH [100%],EVN Naturkraft Erzeugungsgesellschaft,48.0678,16.9832,gem_wind
+248413,Pretul wind farm,Wind,42.0,"MW, basis not stated",operating,2017.0,Österreichische Bundesforste AG [100%],Österreichische Bundesforste,47.5549,15.7534,gem_wind
+248414,Prinzendorf wind farm,Wind,52.0,"MW, basis not stated",operating,2008.0,Windkraft Simonsfeld AG [100%],Windkraft Simonsfeld,48.5793,16.7402,gem_wind
+248415,Prottes-Ollersdorf wind farm,Wind,37.0,"MW, basis not stated",operating,2015.0,EVN Naturkraft Erzeugungsgesellschaft mbH [100%],EVN Naturkraft Erzeugungsgesellschaft,48.4034,16.7593,gem_wind
+248416,Rohrau wind farm,Wind,24.0,"MW, basis not stated",operating,2014.0,Energiepark Bruck/Leitha GmbH [100%],Energiepark Bruck/Leitha,48.081,16.8455,gem_wind
+248417,Sallingberg wind farm,Wind,20.0,"MW, basis not stated",operating,2020.0,,Ecowind Energy,48.467,15.2318,gem_wind
+248418,Scharndorf wind farm,Wind,24.0,"MW, basis not stated",operating,2003.0,ContourGlobal Wind Holding GmbH [100%],Professional Energy Services,48.085,16.8389,gem_wind
+248419,Schildberg wind farm,Wind,13.0,"MW, basis not stated",operating,2023.0,EVN Naturkraft Erzeugungsgesellschaft mbH [100%],EVN Naturkraft Erzeugungsgesellschaft,48.1979,15.7624,gem_wind
+248420,Seibersdorf wind farm,Wind,21.0,"MW, basis not stated",operating,2016.0,Energiepark Bruck/Leitha GmbH [100%],Windpark Hof-Seibersdorf; Energiepark Bruck/Leitha,47.9546,16.4948,gem_wind
+248421,Söllneräcker wind farm,Wind,28.0,"MW, basis not stated",operating,2019.0,PÜSPÖK Group [100%],PÜSPÖK Group,47.9221,16.97,gem_wind
+248422,Sommerein wind farm,Wind,34.0,"MW, basis not stated",operating,2018.0,EVN Naturkraft Erzeugungsgesellschaft mbH [100%],EVN Naturkraft Erzeugungsgesellschaft,48.0013,16.691,gem_wind
+248423,Spannberg wind farm,Wind,29.0,"MW, basis not stated",operating,2015.0,Web Windenergie AG [100%],Web Windenergie,48.4488,16.7074,gem_wind
+248424,Stanglalm wind farm,Wind,30.0,"MW, basis not stated",operating,2023.0,Stadtgemeinde Kindberg [10%]; Leobener Realgemeinschaft [35%]; Private Individual - Georg Kury [10%]; Patrick Bubna-Litic [10%]; Hainzl GmbH [35%],Windheimat,47.5084,15.4637,gem_wind
+248425,Steinberger Alpe & Soboth wind farm,Wind,26.0,"MW, basis not stated",operating,2023.0,KELAG,,46.6799,15.0699,gem_wind
+248426,Steinriegel wind farm,Wind,38.0,"MW, basis not stated",operating,2005.0,Wien Energie Vertrieb GmbH & Co KG [100%],Wien Energie Vertrieb,47.5313,15.703,gem_wind
+248427,Sternwald wind farm,Wind,20.0,"MW, basis not stated",operating,2003.0,Web Windenergie AG [49%]; STERNWIND Errichtungs und Betriebs GmbH & Co KG [51%],Web Windenergie; STERNWIND Errichtungs und Betriebs,48.5817,14.2245,gem_wind
+248428,Tattendorf wind farm,Wind,16.0,"MW, basis not stated",operating,2011.0,EVN Naturkraft Erzeugungsgesellschaft mbH [100%],EVN Naturkraft Erzeugungsgesellschaft,47.9448,16.3559,gem_wind
+248429,Tauern wind farm,Wind,31.0,"MW, basis not stated",operating,2018.0,Web Windenergie AG; ImWind Operations GmbH,Tauernwind Windkraftanlagen,47.2754,14.3872,gem_wind
+248430,Trautmannsdorf Nord wind farm,Wind,12.0,"MW, basis not stated",operating,2016.0,PÜSPÖK Group [100%],PÜSPÖK Group; Energie AG Oberösterreich,48.0388,16.6445,gem_wind
+248431,Trautmannsdorf wind farm,Wind,16.0,"MW, basis not stated",operating,2004.0,ContourGlobal Ltd [100%],ContourGlobal Windpark Trautmannsdorf,48.0527,16.6851,gem_wind
+248432,Trumau wind farm,Wind,28.0,"MW, basis not stated",operating,2023.0,Wien Energie Vertrieb GmbH & Co KG [100%],,47.9984,16.3892,gem_wind
+248433,Velm-Götzendorf wind farm,Wind,12.0,"MW, basis not stated",operating,2004.0,ContourGlobal Ltd [100%],ContourGlobal Windpark Velm,48.5101,16.7903,gem_wind
+248434,Weiden wind farm,Wind,47.0,"MW, basis not stated",operating,2003.0,Energie Burgenland Windkraft GmbH [100%],Energie Burgenland Windkraft,47.9456,16.9147,gem_wind
+248435,Weinviertel Süd wind farm,Wind,16.0,"MW, basis not stated",operating,2006.0,Ökoenergie Beteiligungs GmbH [100%],Ökoenergie Beteiligungs,48.4996,16.7411,gem_wind
+248436,Zagging wind farm,Wind,26.0,"MW, basis not stated",operating,2006.0,EVN Naturkraft Erzeugungsgesellschaft mbH [100%],EVN Naturkraft Erzeugungsgesellschaft,48.2643,15.6616,gem_wind
+248437,Zistersdorf Ost wind farm,Wind,18.0,"MW, basis not stated",operating,2014.0,,,48.4892,16.7795,gem_wind
+265119,Altenwörth hydroelectric plant,Hydro,328.0,"MW, basis not stated",operating,1976.0,Verbund Hydro Power GmbH [100%],Verbund Hydro Power,48.376,15.857,gem_hydro
+265121,Annabrücke hydroelectric plant,Hydro,90.0,"MW, basis not stated",operating,1981.0,Verbund Hydro Power GmbH [100%],,46.5613,14.4794,gem_hydro
+265124,Ausserfragant hydroelectric plant,Hydro,100.0,"MW, basis not stated",operating,1965.0,KELAG [100%],KELAG,46.9349,13.1098,gem_hydro
+265125,Böckstein hydroelectric plant,Hydro,45.0,"MW, basis not stated",operating,1981.0,Salzburg AG,Salzburg,47.0865,13.1146,gem_hydro
+265127,Edling hydroelectric plant,Hydro,87.0,"MW, basis not stated",operating,1962.0,Verbund Hydro Power GmbH [100%],,46.6292,14.7015,gem_hydro
+265129,Enzingerboden hydroelectric plant,Hydro,81.0,"MW, basis not stated",operating,,,,47.1697,12.6266,gem_hydro
+265132,Feldsee hydroelectric plant,Hydro,140.0,"MW, basis not stated",operating,2009.0,KELAG [100%],KELAG,47.0036,13.0562,gem_hydro
+265135,Garsten hydroelectric plant,Hydro,38.0,"MW, basis not stated",operating,1967.0,Verbund AG [50%]; Energie AG Oberösterreich GmbH [50%],Ennskraftwerke,48.018,14.4118,gem_hydro
+265138,Großraming hydroelectric plant,Hydro,72.0,"MW, basis not stated",operating,1950.0,Verbund AG,Ennskraftwerke,47.893,14.5122,gem_hydro
+265139,Häusling hydroelectric plant,Hydro,360.0,"MW, basis not stated",operating,1988.0,Verbund Hydro Power GmbH [100%],Verbund Hydro Power,47.1462,11.9673,gem_hydro
+265141,Hintermuhr hydroelectric plant,Hydro,107.0,"MW, basis not stated",operating,1991.0,Salzburg AG [100%],,47.1029,13.4779,gem_hydro
+265143,Innerfragant Oschenik hydroelectric plant,Hydro,114.0,"MW, basis not stated",operating,1965.0,KELAG [100%],KELAG,46.9773,13.0517,gem_hydro
+265148,Kaprun Oberstufe hydroelectric plant,Hydro,260.0,"MW, basis not stated",operating,1956.0,Verbund Hydro Power GmbH [100%],Verbund Hydro Power,47.1971,12.7193,gem_hydro
+265150,Kirchbichl hydroelectric plant,Hydro,38.0,"MW, basis not stated",operating,1941.0,TIWAG-Tiroler Wasserkraft AG [100%],Tiroler Wasserkraft AG (TIWAG),47.5157,12.0882,gem_hydro
+265151,Klammstein hydroelectric plant,Hydro,31.0,"MW, basis not stated",operating,1996.0,Salzburg AG,,47.2766,13.0742,gem_hydro
+265154,Koralpe hydroelectric plant,Hydro,50.0,"MW, basis not stated",operating,1990.0,KELAG,KELAG,46.6339,14.9555,gem_hydro
+265157,Kühtai 2 hydroelectric plant,Hydro,190.0,"MW, basis not stated",construction,2026.0,Tiroler Wasserkraft AG (TIWAG) [100%],Tiroler Wasserkraft AG (TIWAG),47.1981,11.0055,gem_hydro
+265159,Langenegg hydroelectric plant,Hydro,73.0,"MW, basis not stated",operating,1979.0,Illwerke vkw,Illwerke vkw,47.4702,9.8641,gem_hydro
+265160,Langkampfen hydroelectric plant,Hydro,32.0,"MW, basis not stated",operating,1998.0,Tiroler Wasserkraft AG (TIWAG) [100%],Tiroler Wasserkraft AG (TIWAG),47.5603,12.1386,gem_hydro
+265163,Malta Hauptstufe hydroelectric plant,Hydro,730.0,"MW, basis not stated",operating,1979.0,Verbund Hydro Power GmbH [100%],Verbund Hydro Power,46.8701,13.329,gem_hydro
+265165,Malta Unterstufe hydroelectric plant,Hydro,41.0,"MW, basis not stated",operating,1979.0,EVN AG [0%]; Wien Energie GmbH [2%]; Energie Steiermark AG [5%]; Verbund AG [80%]; KELAG [10%]; TIWAG-Tiroler Wasserkraft AG [0%]; Energie AG Oberösterreich GmbH [0%],Verbund Hydro Power,46.8332,13.3602,gem_hydro
+265166,Marchtrenk hydroelectric plant,Hydro,43.0,"MW, basis not stated",operating,1980.0,Energie AG Oberösterreich GmbH [100%],Energie AG Oberösterreich,48.1723,14.0998,gem_hydro
+265169,Nassfeld hydroelectric plant,Hydro,32.0,"MW, basis not stated",operating,1982.0,Salzburg AG [100%],Salzburg,47.0665,13.0625,gem_hydro
+265171,Obervellach hydroelectric plant,Hydro,37.0,"MW, basis not stated",operating,2023.0,ÖBB-Infrastruktur AG,ÖBB-Infrastruktur,46.934,13.1897,gem_hydro
+265172,Obervermunt II hydroelectric plant,Hydro,380.0,"MW, basis not stated",operating,2019.0,Illwerke vkw [100%],Illwerke vkw,46.9349,10.0595,gem_hydro
+265175,Partenstein hydroelectric plant,Hydro,34.0,"MW, basis not stated",operating,1924.0,Energie AG Oberösterreich GmbH [100%],Energie AG Oberösterreich,48.4335,13.9864,gem_hydro
+265178,Prutz Ried hydroelectric plant,Hydro,89.0,"MW, basis not stated",operating,2018.0,,,47.0619,10.6626,gem_hydro
+265179,Reißeck hydroelectric plant,Hydro,68.0,"MW, basis not stated",operating,1962.0,Verbund Hydro Power GmbH,Verbund Hydro Power,46.8728,13.3116,gem_hydro
+265180,Reissek II hydroelectric plant,Hydro,430.0,"MW, basis not stated",operating,2016.0,Verbund Hydro Power GmbH [100%],Verbund Hydro Power,46.8934,13.3432,gem_hydro
+265181,Remsach hydroelectric plant,Hydro,31.0,"MW, basis not stated",operating,1995.0,Salzburg AG [100%],Salzburg,47.136,13.1271,gem_hydro
+265186,Rosshag hydroelectric plant,Hydro,231.0,"MW, basis not stated",operating,1972.0,Verbund Hydro Power GmbH [100%],Verbund Hydro Power,47.0867,11.7738,gem_hydro
+265188,Schneiderau hydroelectric plant,Hydro,35.0,"MW, basis not stated",operating,1940.0,ÖBB-Infrastruktur AG,ÖBB-Infrastruktur,47.1974,12.6084,gem_hydro
+265189,Schonau hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,1972.0,Verbund AG [50%]; Energie AG Oberösterreich GmbH [50%],Ennskraftwerke,47.7754,14.65001,gem_hydro
+265192,Sölk hydroelectric plant,Hydro,61.0,"MW, basis not stated",operating,1978.0,Verbund Hydro Power GmbH,Verbund Hydro Power,47.4337,13.9491,gem_hydro
+265193,Spullersee hydroelectric plant,Hydro,36.0,"MW, basis not stated",operating,1925.0,ÖBB-Infrastruktur AG [100%],ÖBB-Infrastruktur,47.1325,10.0544,gem_hydro
+265196,Tauernmoos hydroelectric plant,Hydro,170.0,"MW, basis not stated",construction,2026.0,ÖBB-Infrastruktur AG [100%],OEBB Infrastructure,47.1592,12.6328,gem_hydro
+265198,Traun-Pucking hydroelectric plant,Hydro,46.0,"MW, basis not stated",operating,1983.0,Energie AG Oberösterreich GmbH,Energie AG Oberösterreich,48.2062,14.2234,gem_hydro
+265199,Traunfall hydroelectric plant,Hydro,30.0,"MW, basis not stated",construction,2028.0,Energie AG Oberösterreich GmbH [100%],,48.0206,13.8046,gem_hydro
+265200,Uttendorf II hydroelectric plant,Hydro,66.0,"MW, basis not stated",operating,1991.0,ÖBB-Infrastruktur AG,ÖBB-Infrastruktur,47.2622,12.5675,gem_hydro
+270073,Alberschwende hydroelectric plant,Hydro,28.0,"MW, basis not stated",operating,1992.0,Illwerke vkw [100%],Illwerke vkw,47.4704,9.8599,gem_hydro
+270074,Braz hydroelectric plant,Hydro,20.0,"MW, basis not stated",operating,1954.0,ÖBB-Infrastruktur AG,ÖBB-Infrastruktur,47.1333,9.9455,gem_hydro
+270947,Bruk Mill power station,"Other (biomass, waste, geothermal, ...)",50.0,"MW, basis not stated",operating,2022.0,Norske Skog ASA [100%],,47.418117,15.278903,gem_bioenergy
+271267,Egger Unterradlberg Dampfanlage power station,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",operating,,,,48.2550761,15.6898523,gem_bioenergy
+271363,Frantschach power station,"Other (biomass, waste, geothermal, ...)",33.0,"MW, basis not stated",operating,2019.0,Mondi Frantschach GmbH [100%],,46.8623345,14.8668745,gem_bioenergy
+271413,Fundermax power station,"Other (biomass, waste, geothermal, ...)",10.0,"MW, basis not stated",operating,2006.0,FunderMax GmbH [100%],,46.7296939,14.3833998,gem_bioenergy
+272549,Linz AG power station,"Other (biomass, waste, geothermal, ...)",17.0,"MW, basis not stated",operating,,Linz AG [100%],,48.2959034,14.3249391,gem_bioenergy
+272756,Nettingsdorf Paper Mill power station,"Other (biomass, waste, geothermal, ...)",28.0,"MW, basis not stated",operating,2020.0,Smurfit Kappa Group PLC [100%],,48.182963,14.255093,gem_bioenergy
+272880,Pfaffenau power station,"Other (biomass, waste, geothermal, ...)",14.0,"MW, basis not stated",operating,2008.0,,,48.176621,16.461092,gem_bioenergy
+273429,Simmering power station,"Other (biomass, waste, geothermal, ...)",24.5,"MW, basis not stated",operating,2006.0,Wien Energie GmbH [100%],,48.1815,16.4334,gem_bioenergy
+273480,Spittelau power station,"Other (biomass, waste, geothermal, ...)",13.0,"MW, basis not stated",operating,,,,48.2346524,16.3593462,gem_bioenergy
+273601,Timelkam (Energie AG) power station,"Other (biomass, waste, geothermal, ...)",9.5,"MW, basis not stated",operating,,Energie AG Oberösterreich GmbH [100%],,48.0130481,13.5885652,gem_bioenergy
+273754,Wels Waste power station,"Other (biomass, waste, geothermal, ...)",31.0,"MW, basis not stated",operating,2006.0,eww AG [100%],,48.1696294,14.0761123,gem_bioenergy
+273900,Zistersdorf power station,"Other (biomass, waste, geothermal, ...)",15.0,"MW, basis not stated",operating,2009.0,Fcc Environment (Uk) Ltd [100%],,48.5485902,16.7837012,gem_bioenergy
+276778,Gratkorn Mill power station,Gas,70.0,"MW, basis not stated",operating,2004.0,Sappi Austria Produktions GmbH & Co KG [100%],,47.13505,15.33541,gem_gogpt
+276779,Krems Industriepark power station,Gas,41.0,"MW, basis not stated",operating,1992.0,Metadynea Austria GmbH [100%],,48.40738,15.63577,gem_gogpt
+276780,Laakirchen Paper Mill power station,Gas,60.0,"MW, basis not stated",operating,,Laakirchen Papier AG [100%],,47.98188,13.82166,gem_gogpt
+276781,Lenzing Energy power station,Gas,70.0,"MW, basis not stated",operating,1999.0,Lenzing Papier GmbH [100%],,47.97671,13.6195,gem_gogpt
+276782,Leopoldau power station,Gas,140.0,"MW, basis not stated",operating,1975.0,Wien Energie GmbH [100%],,48.2767,16.4339,gem_gogpt
+276783,Linz Mitte power station,Gas,217.0,"MW, basis not stated",operating,2004.0,Linz Strom Gas Wärme GmbH [100%],,48.29922,14.32294,gem_gogpt
+276784,Linz Süd power station,Gas,172.0,"MW, basis not stated",operating,2000.0,Linz Strom Gas Wärme GmbH [100%],,48.26789,14.3469,gem_gogpt
+276785,Mellach power station,Gas,1084.0,"MW, basis not stated",operating,2012.0,Verbund Thermal Power GmbH & Co KG [100%],,46.90819,15.49231,gem_gogpt
+276786,Salzburg Mitte power station,Gas,84.0,"MW, basis not stated",operating,2001.0,"Salzburg AG für Energie, Verkehr und Telekommunikation AG [100%]",,47.80929,13.03819,gem_gogpt
+276787,Schwechat Refinery power station,Oil,170.0,"MW, basis not stated",operating,1975.0,OMV AG [100%],,48.1434,16.4981,gem_gogpt
+276789,Steyrermuhl Paper Mill power station,Gas,40.0,"MW, basis not stated",operating,,Heinzel Holding GmbH [100%],,47.97963,13.81614,gem_gogpt
+276790,Theiss power station,Gas,485.0,"MW, basis not stated",operating,2003.0,EVN AG [100%],,48.39486,15.71015,gem_gogpt
+276792,Werk Linz power station,Gas,153.0,"MW, basis not stated",operating,1995.0,Voestalpine AG [100%],,48.2837324,14.3406833,gem_gogpt
+281676,Batteriespeicher St. Peter am Hart,Storage (BESS),250.0,"MW, basis not stated",,2031.0,,Blackvolt Energy GmbH,48.258949,13.085934,osm

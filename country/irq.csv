@@ -1,0 +1,126 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+89984,وێستگەی وزەی خۆری کارگەی دەلتا سمنت,Solar PV,100.0,"MW, basis not stated",,,,,35.59261,45.119847,osm
+90545,Coca Cola Solar Plant,Solar PV,4.4,"MW, basis not stated",,,,,36.309921,43.720201,osm
+139447,Adhaim Dam,Hydro,27.0,"MW, basis not stated",,2000.0,Iraq Ministry of Water Resources,,34.5649,44.5156,gppd
+139448,Al-Anbar power station,Gas,1642.0,"MW, basis not stated",construction,2026.0,Ministry of Electricity (Iraq) [100%],,33.534044,43.023417,"gem_gogpt, gppd"
+139449,Al-Hartha,Oil,800.0,"MW, basis not stated",,1979.0,Iraq's Ministry of Electricity,,30.6787,47.7515,gppd
+139450,Al-Mansurya,Gas,728.0,"MW, basis not stated",,2013.0,Iraq's Ministry of Electricity,,32.7833,44.2825,gppd
+139451,Al-Mussaib Thermal power plant,Oil,1280.0,"MW, basis not stated",operating,1983.0,Ministry of Electricity (Iraq) [100%],,32.842483,44.276027,"gem_gogpt, gppd"
+139452,Najaf power station,Oil,494.0,"MW, basis not stated",operating,1977.0,Ministry of Electricity (Iraq) [100%],,31.976629,44.381865,"gem_gogpt, gppd"
+139453,Najibiya Gas power station,Gas,500.0,"MW, basis not stated",operating,2016.0,Ministry of Electricity (Iraq) [100%],,30.574758,47.766559,"gem_gogpt, gppd"
+139454,Al-Quds,Oil,500.0,"MW, basis not stated",,,Iraq's Ministry of Electricity,,33.4898,44.3616,gppd
+139455,Al-Shemal Thermal power station,Oil,700.0,"MW, basis not stated",construction,1988.0,Ministry of Electricity (Iraq) [100%],,36.055452,43.298237,"gem_gogpt, gppd"
+139456,Baiji,Oil,720.0,"MW, basis not stated",mothballed,,Iraq's Ministry of Electricity,,35.0375,43.5582,gppd
+139457,Baiji Gas power station,Gas,1014.0,"MW, basis not stated",construction,2028.0,Ministry of Electricity (Iraq) [100%],,35.029766,43.559171,"gem_gogpt, gppd"
+139458,Dibis power station,Gas,112.5,"MW, basis not stated",operating,2012.0,Ministry of Electricity (Iraq) [100%],,35.681507,44.066305,"gem_gogpt, gppd"
+139459,Darbandikhan Dam hydroelectric plant,Hydro,240.0,"MW, basis not stated",operating,1961.0,Iraq Ministry of Water Resources,,35.1129,45.7064,"gem_hydro, gppd"
+139460,Dokan Dam hydroelectric plant,Hydro,400.0,"MW, basis not stated",operating,1959.0,Government of Iraq,,35.9544,44.9528,"gem_hydro, gppd"
+139461,Al Dora power plant,Oil,640.0,"MW, basis not stated",operating,1964.0,Ministry of Electricity (Iraq) [100%],,33.257213,44.378034,"gem_gogpt, gppd"
+139462,Duhok power station,Gas,1000.0,"MW, basis not stated",operating,2013.0,Mass Group Holding Ltd [100%],,36.946566,42.781603,"gem_gogpt, gppd"
+139463,Erbil power station,Gas,1500.0,"MW, basis not stated",operating,2012.0,Mass Group Holding Ltd [100%],,36.00787,43.917326,"gem_gogpt, gppd"
+139464,Haditha Dam hydroelectric plant,Hydro,660.0,"MW, basis not stated",operating,1986.0,Ministry of Electricity (Iraq) [100%],,34.2072,42.355,"gem_hydro, gppd"
+139465,Hemrin hydroelectric plant,Hydro,50.0,"MW, basis not stated",operating,1981.0,Government of Iraq,,34.1115,44.9737,"gem_hydro, gppd"
+139466,Khor Al Zubayr power station,Gas,502.0,"MW, basis not stated",operating,1977.0,Ministry of Electricity (Iraq) [100%],,30.212929,47.817411,"gem_gogpt, gppd"
+139467,Mosul Dam hydroelectric plant,Hydro,1052.0,"MW, basis not stated",operating,1986.0,Ministry of Electricity (Iraq) [100%],,36.6303,42.8231,"gem_hydro, gppd"
+139468,Mosul Dam Regulator hydroelectric plant,Hydro,62.0,"MW, basis not stated",operating,1986.0,Government of Iraq,,36.6254,42.8179,"gem_hydro, gppd"
+139469,New Dibis power station,Gas,320.0,"MW, basis not stated",operating,2024.0,Ministry of Electricity (Iraq) [100%],,35.681507,44.066305,"gem_gogpt, gppd"
+139470,Sadr Gas power plant,Gas,662.0,"MW, basis not stated",operating,2011.0,Ministry of Electricity (Iraq) [100%],,33.4178,44.4653,"gem_gogpt, gppd"
+139471,Samarra hydroelectric plant,Hydro,84.0,"MW, basis not stated",operating,1972.0,Ministry of Electricity (Iraq) [100%],,34.1943,43.8542,"gem_hydro, gppd"
+139472,Shatt Al-Basra power station,Gas,1900.0,"MW, basis not stated",operating,2022.0,Ministry of Electricity (Iraq) [100%],,30.477545,47.734033,"gem_gogpt, gppd"
+139473,Baghdad South 1,Gas,250.0,"MW, basis not stated",operating,2004.0,Ministry of Electricity (Iraq) [100%],,33.289243,44.45267,"gem_gogpt, gppd"
+139474,Taji -1 power plant,Gas,175.0,"MW, basis not stated",operating,2012.0,Ministry of Electricity (Iraq) [100%],,33.3452378,44.4054352,"gem_gogpt, gppd"
+153979,Solar panels Energy,Solar PV,45.0,"MW, basis not stated",,,,,37.143819,43.033326,osm
+181344,تۆمارگای گشتی,Data center,,,,,,تۆمارگای گشتی,35.577174,45.366465,osm_dc
+181437,تربية المقدادية,Data center,,,,,,,33.974653,44.939037,osm_dc
+181546,شعبة اللجان الطبية,Data center,,,,,,,33.423463,43.298,osm_dc
+185837,داتاسەنتەری کامێراکانی ڕاپەڕین,Data center,,,,,,,36.263054,44.852542,osm_dc
+220135,Al Diwaniyah solar farm,Solar PV,50.0,MWdc,construction,2027.0,Scatec ASA; Al Bilal Group; Orascom Construction Industries SAE,Orascom Construction Industries; Scatec; Al Bilal Group,31.9481,44.8918,gem_gspt
+220136,Erbil Governorate solar project,Solar PV,6.4,MWac,operating,2024.0,,,35.9829,44.0344,gem_gspt
+220137,Karbala Solar Plant,Solar PV,75.0,MWdc,operating,2025.0,Al Bilal Group; Orascom Construction Industries SAE,Orascom Construction Industries; Al Bilal Group,32.6008,43.9062,gem_gspt
+220138,Kurdistan-Erbil solar farm,Solar PV,25.0,"MW, basis not stated",construction,,Ministry of Electricity (Kurdistan) [100%],,36.1843,44.0021,gem_gspt
+220139,Maysaloun solar farm,Solar PV,500.0,"MW, basis not stated",construction,,Ministry of Electricity (Iraq),,31.8259,45.9069,gem_gspt
+220140,Muthanna Hybrid Energy solar farm,Solar PV,35.0,"MW, basis not stated",construction,,Ministry of Electricity (Iraq),,30.0701,45.3336,gem_gspt
+220141,Najaf solar farm,Solar PV,30.0,"MW, basis not stated",construction,,Ministry of Electricity (Iraq),,32.0315,44.3258,gem_gspt
+220142,Ramadi solar farm,Solar PV,700.0,"MW, basis not stated",operating,2024.0,Masdar Clean Energy [100%],Masdar Clean Energy,33.4206,43.3078,gem_gspt
+220143,Samawa solar farm,Solar PV,750.0,"MW, basis not stated",construction,,Ministry of Electricity (Iraq) [100%],Power Construction Corporation of China,31.2938,45.3007,gem_gspt
+220144,Sawa 1 Solar,Solar PV,30.0,MWdc,construction,,Scatec ASA; Al Bilal Group; Orascom Construction Industries SAE,Orascom Construction Industries; Scatec; Al Bilal Group,31.1973,45.5374,gem_gspt
+220145,Sawa 2 Solar,Solar PV,50.0,MWdc,construction,,Scatec ASA; Al Bilal Group; Orascom Construction Industries SAE,Orascom Construction Industries; Scatec; Al Bilal Group,31.1973,45.5374,gem_gspt
+220146,Total-Artawi Solar PV Park,Solar PV,250.0,"MW, basis not stated",construction,2026.0,TotalEnergies SE [45%]; QatarEnergy [25%]; Ministry of Electricity (Iraq) [30%],TotalEnergies,30.5001,47.8001,gem_gspt
+220147,Ur solar farm,Solar PV,300.0,"MW, basis not stated",construction,,Ministry of Electricity (Iraq),,33.4263,44.4336,gem_gspt
+259292,Muthanna Hybrid Energy wind farm,Wind,15.0,"MW, basis not stated",construction,,Ministry of Electricity (Iraq),,30.0701,45.3336,gem_wind
+267605,Deralok 2 hydroelectric plant,Hydro,38.0,"MW, basis not stated",operating,2023.0,Ministry of Electricity (Kurdistan),,37.0679,43.6551,gem_hydro
+270802,Baghdad Waste to Energy power station,"Other (biomass, waste, geothermal, ...)",100.0,"MW, basis not stated",construction,,,Shanghai SUS Environment,33.3781986,44.67771,gem_bioenergy
+278331,AL-Shahid Abd Al-Abbas Hashim,Oil,82.0,"MW, basis not stated",operating,2012.0,Ministry of Electricity (Iraq) [100%],,33.354427,44.298607,gem_gogpt
+278332,Akaz power station,Gas,250.0,"MW, basis not stated",operating,2021.0,Ministry of Electricity (Iraq) [100%],,34.316858,41.16026,gem_gogpt
+278333,Al Amarh power plant,Gas,750.0,"MW, basis not stated",operating,2022.0,Ministry of Electricity (Iraq) [100%],,31.696394,47.254028,gem_gogpt
+278335,Al Faw IPP power station,Gas,3000.0,"MW, basis not stated",construction,2028.0,Governorate of Basrah [100%],,29.980193,48.470317,gem_gogpt
+278336,Al Faw Oil Depot power station,Gas,150.0,"MW, basis not stated",operating,2026.0,Ministry of Oil (Iraq) [100%],State Company for Oil Projects,29.968944,48.455037,gem_gogpt
+278337,Al Qayyarah power station,Gas,750.0,"MW, basis not stated",operating,2013.0,Ministry of Electricity (Iraq) [100%],,35.78818,43.2521,gem_gogpt
+278338,Al Quds power station,Gas,1422.0,"MW, basis not stated",operating,2002.0,Ministry of Electricity (Iraq) [100%],,33.49091,44.36159,gem_gogpt
+278339,Al- Yusufiyah power plant,Oil,1400.0,"MW, basis not stated",construction,,Ministry of Electricity (Iraq) [100%],General Company for Electricity Production (Iraq),33.091434,44.116158,gem_gogpt
+278341,Al-Gharraf power plant,Gas,70.0,"MW, basis not stated",operating,2023.0,Ministry of Oil (Iraq) [100%],,31.774761,46.061954,gem_gogpt
+278342,Al-Khairat power station,Gas,1250.0,"MW, basis not stated",operating,2013.0,Ministry of Electricity (Iraq) [100%],,32.428716,44.278623,gem_gogpt
+278343,Al-Mussaib Gas power plant,Gas,500.0,"MW, basis not stated",operating,,Ministry of Electricity (Iraq) [100%],,32.840997,44.290058,gem_gogpt
+278346,Ali Saba Diesal power station,Oil,59.0,"MW, basis not stated",operating,2008.0,Ministry of Electricity (Iraq) [100%],,33.418296,44.312325,gem_gogpt
+278347,Baadre power station,Gas,286.0,"MW, basis not stated",operating,,Ministry of Electricity (Kurdistan) [100%],,36.686332,43.348918,gem_gogpt
+278350,Bazian power plant 2,Gas,514.0,"MW, basis not stated",operating,2022.0,Taurus Power Generation [100%],,35.591363,45.139346,gem_gogpt
+278351,Bazian power station,Gas,750.0,"MW, basis not stated",operating,2022.0,Qaiwan Group [100%],,35.6687298,45.0025632,gem_gogpt
+278352,Besmaya power station,Gas,5000.0,"MW, basis not stated",operating,2017.0,Mass Energy Group Holding [100%],,33.166744,44.662947,gem_gogpt
+278353,Buzurgan 2 power station,Gas,120.0,"MW, basis not stated",operating,2015.0,Ministry of Electricity (Iraq) [100%],,32.12513,47.40004,gem_gogpt
+278354,Diwaniyah power station,Gas,500.0,"MW, basis not stated",operating,2015.0,Ministry of Electricity (Iraq) [100%],,31.97951,44.69328,gem_gogpt
+278356,East Al Diwaniyah Diesel power station,Oil,218.4,"MW, basis not stated",operating,,Ministry of Electricity (Iraq) [100%],,32.018589,44.928891,gem_gogpt
+278357,East Karbla Diesel power station,Oil,300.0,"MW, basis not stated",operating,,Ministry of Electricity (Iraq) [100%],,32.644815,43.993679,gem_gogpt
+278359,Haditha power station,Oil,230.0,"MW, basis not stated",operating,2012.0,Ministry of Electricity (Iraq) [100%],,32.461723,41.408647,gem_gogpt
+278360,Halfaya power station,Gas,150.0,"MW, basis not stated",operating,,Missan Oil Co [100%],,31.827908,47.422192,gem_gogpt
+278361,Haritha power station,Gas,400.0,"MW, basis not stated",operating,1979.0,Ministry of Electricity (Iraq) [100%],,30.67749,47.754375,gem_gogpt
+278362,Haydariya power station,Oil,662.0,"MW, basis not stated",operating,2013.0,Ministry of Electricity (Iraq) [100%],,32.23273,44.26806,gem_gogpt
+278363,Hillah 2 power station,Oil,250.0,"MW, basis not stated",operating,2012.0,Ministry of Electricity (Iraq) [100%],,32.543116,44.322177,gem_gogpt
+278364,Hillah power station,Gas,144.9,"MW, basis not stated",operating,,Ministry of Electricity (Iraq) [100%],,32.469047,44.41891,gem_gogpt
+278365,Hyundai Diesel power plant,Oil,300.0,"MW, basis not stated",operating,2011.0,Ministry of Electricity (Iraq) [100%],,33.267004,44.379506,gem_gogpt
+278366,Karbala Cement Thermal power plant,Oil,50.0,"MW, basis not stated",operating,,Ministry of Industry and Minerals (Iraq) [100%],,32.4206606,43.7657475,gem_gogpt
+278367,Karbala Gas power plant,Oil,250.0,"MW, basis not stated",operating,2012.0,Ministry of Electricity (Iraq) [100%],,32.437631,44.126918,gem_gogpt
+278368,Karbala Oil Refinery power plant,Oil,200.0,"MW, basis not stated",operating,2023.0,Ministry of Oil (Iraq) [100%],,32.343665,44.095158,gem_gogpt
+278369,Karpowership,Gas,350.0,"MW, basis not stated",operating,2026.0,Karpowership [100%],Karpowership,30.108601,47.93266,gem_gogpt
+278370,Khabat Thermal Power Plant,Oil,300.0,"MW, basis not stated",operating,2020.0,Ministry of Electricity (Kurdistan) [100%],,36.190085,43.988706,gem_gogpt
+278372,Khormala power station,Gas,1460.0,"MW, basis not stated",operating,,Ministry of Electricity (Kurdistan) [100%],,35.970182,43.774447,gem_gogpt
+278373,Kirkuk Taza power station,Gas,619.0,"MW, basis not stated",operating,2005.0,Ministry of Electricity (Iraq) [100%],,35.328009,44.321853,gem_gogpt
+278374,Maisan Oil Energy power station,Gas,987.0,"MW, basis not stated",operating,2022.0,Maisan Power Co [100%],,31.837901,47.142068,gem_gogpt
+278375,Mansurya power station,Gas,728.0,"MW, basis not stated",operating,2014.0,Ministry of Electricity (Iraq) [100%],,34.144823,44.941243,gem_gogpt
+278378,Najibiya Thermal power station,Oil,200.0,"MW, basis not stated",operating,1979.0,Ministry of Electricity (Iraq) [100%],,30.574758,47.766559,gem_gogpt
+278379,Nasiriyah Combined power station,Gas,921.0,"MW, basis not stated",construction,2029.0,Ministry of Electricity (Iraq) [100%],,31.03712,46.194622,gem_gogpt
+278380,Nasiriyah New power station,Gas,500.0,"MW, basis not stated",operating,2020.0,Ministry of Electricity (Iraq) [100%],,31.034427,46.202403,gem_gogpt
+278381,Nasiriyah Thermal power station,Oil,840.0,"MW, basis not stated",operating,1978.0,Ministry of Electricity (Iraq) [100%],,31.037046,46.195038,gem_gogpt
+278383,New Rumaila power station,Gas,2670.0,"MW, basis not stated",operating,2020.0,Shamara Holding Group [100%],,30.54569,47.406037,gem_gogpt
+278384,New Samawah power station,Gas,250.0,"MW, basis not stated",construction,2027.0,Ministry of Electricity (Iraq) [100%],,31.29066,45.283219,gem_gogpt
+278385,North Al Amarah Diesel power station,Oil,201.6,"MW, basis not stated",operating,2012.0,Ministry of Electricity (Iraq) [100%],,31.89989,47.141753,gem_gogpt
+278386,North Al Diwaniyah Diesel power station,Oil,201.6,"MW, basis not stated",operating,,Ministry of Electricity (Iraq) [100%],,32.028886,44.900994,gem_gogpt
+278387,North Refineries power station,Oil,50.0,"MW, basis not stated",operating,2025.0,Government of Iraq [100%],North Refineries Company,35.005529,43.493326,gem_gogpt
+278388,North Refinery power station,Oil,50.0,"MW, basis not stated",operating,2025.0,North Refineries Company [100%],North Refineries Company,35.005474,43.493311,gem_gogpt
+278389,Qurna Diesel power station,Oil,75.0,"MW, basis not stated",operating,,Ministry of Electricity (Iraq) [100%],,30.983989,47.425154,gem_gogpt
+278390,RCMC Baghdad power plant,Oil,52.8,"MW, basis not stated",operating,2019.0,Royal Can Making Company Ltd [100%],,33.314699,44.359338,gem_gogpt
+278391,RPPG Power Plant,Gas,260.0,"MW, basis not stated",operating,2018.0,Ministry of Oil (Iraq) [100%],Basra Oil,30.576566,47.252075,gem_gogpt
+278392,Rumaila Combined power station,Gas,730.0,"MW, basis not stated",operating,2021.0,Ministry of Electricity (Iraq) [100%],,30.554475,47.387955,gem_gogpt
+278393,Rumaila power station,Gas,1606.0,"MW, basis not stated",operating,2013.0,Ministry of Electricity (Iraq) [100%],,30.554475,47.387955,gem_gogpt
+278395,Salahuddin power station,Oil,1260.0,"MW, basis not stated",operating,2023.0,Ministry of Electricity (Iraq) [100%],,34.088318,43.972092,gem_gogpt
+278396,Saman Cement power plant,Oil,50.0,"MW, basis not stated",operating,2009.0,Ministry of Industry and Minerals (Iraq) [100%],,31.22555,45.002827,gem_gogpt
+278397,Samarra Diesel power plant,Oil,340.0,"MW, basis not stated",operating,,Ministry of Electricity (Iraq) [100%],,34.090186,43.985088,gem_gogpt
+278398,Samawah power station,Gas,500.0,"MW, basis not stated",operating,2021.0,Ministry of Electricity (Iraq) [100%],,31.222926,45.271197,gem_gogpt
+278399,Sarqala power plant,Gas,162.0,"MW, basis not stated",operating,2022.0,Ministry of Electricity (Kurdistan) [100%],,36.4103,44.3872,gem_gogpt
+278401,South Baghdad Thermal power plant,Oil,165.0,"MW, basis not stated",operating,1958.0,Ministry of Electricity (Iraq) [100%],,33.256308,44.50465,gem_gogpt
+278402,Sulaymaniyah power station,Gas,1500.0,"MW, basis not stated",operating,2016.0,Mass Group Holding Ltd [100%],,35.586688,44.884351,gem_gogpt
+278403,Tasluja power station,Oil,51.0,"MW, basis not stated",operating,2014.0,Ministry of Electricity (Kurdistan) [100%],Sarmashq Co.,35.59571,45.23052,gem_gogpt
+278404,Wasset power station,Gas,2540.0,"MW, basis not stated",operating,2013.0,Ministry of Electricity (Iraq) [100%],,32.77497,45.08464,gem_gogpt
+278405,West Qurna II power station,Gas,126.0,"MW, basis not stated",operating,2013.0,Ministry of Oil (Iraq) [100%],Lukoil Mid-East Limited,31.026129,47.291426,gem_gogpt
+278406,ZPPG Power Plant,Gas,700.0,"MW, basis not stated",operating,,Ministry of Oil (Iraq) [100%],Ministry of Oil (Iraq),30.391232,47.640058,gem_gogpt
+278407,Zubair Field power station,Gas,740.0,"MW, basis not stated",operating,2020.0,Eni Iraq [100%],,30.405654,47.589106,gem_gogpt
+281514,AL-Kahlaa power plant,Gas,180.0,"MW, basis not stated",operating,2013.0,Ministry of Electricity (Iraq) [100%],,31.838002,47.142048,gem_gogpt
+281515,Al Dora Gas power plant,Gas,148.0,"MW, basis not stated",operating,,Ministry of Electricity (Iraq) [100%],,33.263153,44.370952,gem_gogpt
+281516,Al-Rasheed Gas Power Plant,Gas,94.0,"MW, basis not stated",operating,,Ministry of Electricity (Iraq) [100%],,33.20955,44.361514,gem_gogpt
+281517,Baghdad South 2 power plant,Gas,400.0,"MW, basis not stated",operating,,Ministry of Electricity (Iraq) [100%],,33.286584,44.459037,gem_gogpt
+281519,Majnoon Oil Field Power Plant,Gas,55.8,"MW, basis not stated",operating,2024.0,Ministry of Oil (Iraq) [100%],Ministry of Oil (Iraq),30.896511,47.537469,gem_gogpt
+281520,Mulla Abdullah Power Plant,Gas,240.0,"MW, basis not stated",operating,,Ministry of Electricity (Iraq) [100%],,35.419362,44.193499,gem_gogpt
+281521,Nasiriyah Gas power station,Gas,43.0,"MW, basis not stated",operating,,Ministry of Electricity (Iraq) [100%],,31.035952,46.192676,gem_gogpt
+281522,New Mulla Abdullah Power Plant,Gas,222.0,"MW, basis not stated",operating,,Ministry of Electricity (Iraq) [100%],,35.419221,44.193479,gem_gogpt
+281523,Petro Power Plant,Gas,40.0,"MW, basis not stated",operating,,Ministry of Electricity (Iraq) [100%],,30.524714,47.75403,gem_gogpt
+281524,Samawah Gas power station,Gas,43.0,"MW, basis not stated",operating,,Ministry of Electricity (Iraq) [100%],,31.334018,45.325865,gem_gogpt
+281526,Taji -2 power plant,Gas,180.0,"MW, basis not stated",operating,2016.0,Ministry of Electricity (Iraq) [100%],,33.450688,44.289325,gem_gogpt

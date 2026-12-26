@@ -1,0 +1,9 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+24840,Abeche Solar Plant,Solar PV,1.0,"MW, basis not stated",,,,,13.798463,20.759168,osm
+24842,Tanfon Tine,Solar PV,2.5,"MW, basis not stated",,,,,15.048671,22.802283,osm
+190733,Klessoum solar farm,Solar PV,35.0,"MW, basis not stated",operating,2025.0,Scatec ASA,,12.0142,15.185,gem_gspt
+190734,N'Djamena (Qair) solar farm,Solar PV,30.0,MWdc,construction,,Qair Group [100%],,12.0863,15.1429,gem_gspt
+190735,N'Djamena Airport solar farm,Solar PV,30.0,MWac,construction,2026.0,CE Convalt Energy,,12.1292,15.0325,gem_gspt
+190736,Noor Chad solar farm,Solar PV,50.0,"MW, basis not stated",operating,2025.0,Global South Utilites (GSU),,12.1165,15.0734,gem_gspt
+277159,Farcha power station,Oil,67.0,"MW, basis not stated",operating,,Societe Nationale d'Electricite du Tchad [100%],,12.13501,14.99649,gem_gogpt
+281426,N'Djamena power station,Oil,22.0,"MW, basis not stated",operating,,Societe Nationale d'Electricite du Tchad [100%],,12.112785,15.066372,gem_gogpt

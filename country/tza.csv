@@ -1,0 +1,31 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+22350,Solawazi Kigoma,Solar PV,5.0,"MW, basis not stated",,,,,-4.898858,29.688095,osm
+22905,Kishapu Solar PV Park,Solar PV,50.0,"MW, basis not stated",,,,TANESCO,-3.642312,33.59106,osm
+143689,Hale,Hydro,21.0,"MW, basis not stated",,,Tanzania Electric Supply Company,,-5.2981,38.6041,gppd
+143690,Tegeta (Diesel) power station,Oil,100.0,"MW, basis not stated",operating,2002.0,VIP Engineering And Marketing Ltd [30%]; Mechmar Corporation (Malaysia) Bhd [70%],,-6.67442,39.18772,"gem_gogpt, gppd"
+143691,Kidatu hydroelectric plant,Hydro,200.0,"MW, basis not stated",operating,1975.0,Tanzania Electric Supply Company Ltd [100%],,-7.6367,36.8866,"gem_hydro, gppd"
+143692,Kihansi hydroelectric plant,Hydro,180.0,"MW, basis not stated",operating,2000.0,Tanzania Electric Supply Company Ltd [100%],,-8.5751,35.8512,"gem_hydro, gppd"
+143693,Mtera hydroelectric plant,Hydro,80.0,"MW, basis not stated",operating,1988.0,Tanzania Electric Supply Company Ltd [100%],,-7.1386,35.9888,"gem_hydro, gppd"
+143694,Mtwara,Gas,18.0,"MW, basis not stated",,,Tanzania Electric Supply Company,,-10.26,40.041,gppd
+143695,Nyakato,Gas,63.0,"MW, basis not stated",,2012.0,Tanzania Electric Supply Company,,-2.524,32.9662,gppd
+143696,Nyumba ya Mungu,Hydro,8.0,"MW, basis not stated",,1966.0,Tanzania Electric Supply Company,,-3.8213,37.4679,gppd
+143697,Pangani Falls hydroelectric plant,Hydro,68.0,"MW, basis not stated",operating,1994.0,Tanzania Electric Supply Company Ltd,,-5.3491,38.6503,"gem_hydro, gppd"
+143698,Tegeta power station,Gas,45.0,"MW, basis not stated",operating,2011.0,Tanzania Electric Supply Company,Tanzania Electric Supply Company,-6.67405,39.18424,"gem_gogpt, gppd"
+143699,Songas Ubungo power station,Gas,207.0,"MW, basis not stated",operating,2004.0,Globeleq Africa Investments Ltd [100%],Songas,-6.792184,39.205716,"gem_gogpt, gppd"
+185379,,Data center,,,,,,Wingu Africa,-6.716489,39.201495,osm_dc
+239272,Kishapu solar farm,Solar PV,150.0,MWdc,operating,2024.0,Tanzania Electric Supply Company Ltd [100%],,-6.5247,35.7878,gem_gspt
+239273,Shinyanga (PowerChina) solar farm,Solar PV,50.0,"MW, basis not stated",construction,2026.0,NextGen Solawazi [100%],,-6.5247,35.7878,gem_gspt
+269297,Julius Nyerere hydroelectric plant,Hydro,2115.0,"MW, basis not stated",operating,2024.0,Tanzania Electric Supply Company Ltd [100%],,-7.8032,37.8511,gem_hydro
+269298,Kakono hydroelectric plant,Hydro,88.0,"MW, basis not stated",construction,2028.0,Tanzania Electric Supply Company Ltd [100%],,-1.0518,30.9332,gem_hydro
+269303,Rusumo hydroelectric plant,Hydro,80.0,"MW, basis not stated",operating,2023.0,Government of Rwanda [33%]; Government of Burundi [33%]; Government of Tanzania [30%],Rusumo Power Company (RPCL),-2.3823,30.7832,gem_hydro
+270431,Ngozi geothermal power plant,"Other (biomass, waste, geothermal, ...)",30.0,"MW, basis not stated",construction,,Tanzania Geothermal Development Company (TGDC) [100%],,-9.2556,33.6434,gem_geothermal
+272352,Kagera Mill power station,"Other (biomass, waste, geothermal, ...)",4.0,"MW, basis not stated",operating,,,,-1.148139,31.1845619,gem_bioenergy
+272412,Kibena power station,"Other (biomass, waste, geothermal, ...)",3.0,"MW, basis not stated",operating,,,,-9.2825043,34.7800821,gem_bioenergy
+272583,Mafia power station,"Other (biomass, waste, geothermal, ...)",2.5,"MW, basis not stated",operating,,,,-7.8814943,39.7532561,gem_bioenergy
+272691,Mtibwa Sugar power station,"Other (biomass, waste, geothermal, ...)",13.0,"MW, basis not stated",operating,,,,-6.171502,37.6375521,gem_bioenergy
+273124,Sao Hill power station,"Other (biomass, waste, geothermal, ...)",6.0,"MW, basis not stated",operating,,,,-8.4034706,35.2147285,gem_bioenergy
+273611,TPC Sugar power station,"Other (biomass, waste, geothermal, ...)",17.5,"MW, basis not stated",operating,,Miwa Sugar Ltd [100%],,-3.5326072,37.3270493,gem_bioenergy
+279865,Arusha power station,Oil,50.0,"MW, basis not stated",operating,,Symbion Power Lake Kivu Ltd [100%],,-3.383403,36.683389,gem_gogpt
+279866,Dodoma power station,Oil,55.0,"MW, basis not stated",operating,,Symbion Power Lake Kivu Ltd [100%],,-6.158946,35.748771,gem_gogpt
+279867,Kinyerezi II power station,Gas,240.0,"MW, basis not stated",operating,2018.0,Tanzania Electric Supply Company Ltd [100%],,-6.857982,39.150713,gem_gogpt
+281606,Kinyerezi I power station,Gas,152.0,"MW, basis not stated",operating,2015.0,Tanzania Electric Supply Company Ltd [100%],Tanzania Electric Supply Company,-6.858545,39.154039,gem_gogpt

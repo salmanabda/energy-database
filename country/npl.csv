@@ -1,0 +1,181 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+11962,Devighat solar farm,Solar PV,25.0,MWdc,operating,2020.0,,,27.8601,85.1151,"gem_gspt, gppd"
+11963,Panauti,Solar PV,5.0,"MW, basis not stated",,,,,27.564,85.534,gppd
+31594,Butwal solar project,Solar PV,8.5,MWac,operating,,,,27.632631,83.45225,"gem_gspt, osm"
+31595,Nawalpara solar project,Solar PV,5.0,MWac,operating,,,,27.414238,83.813277,"gem_gspt, osm"
+31596,Ramgram Nawalparasi solar project,Solar PV,2.0,MWac,operating,,,,27.554057,83.687936,"gem_gspt, osm"
+31597,Bishnu solar project,Solar PV,1.0,MWac,operating,,,,27.554975,83.692568,"gem_gspt, osm"
+31598,Banke solar project,Solar PV,10.0,MWac,operating,,,,28.16135,81.583051,"gem_gspt, osm"
+31604,Simara solar project,Solar PV,1.0,MWac,operating,,,,27.151375,85.011968,"gem_gspt, osm"
+31605,Chandranigahpur solar project,Solar PV,4.0,MWac,operating,,,,27.107054,85.369198,"gem_gspt, osm"
+31606,Bel Chautara solar project,Solar PV,5.0,MWac,operating,,,,28.033194,84.079557,"gem_gspt, osm"
+31607,Kathmandu solar project II,Solar PV,5.1,MWac,operating,,,,27.88008,85.123117,"gem_gspt, osm"
+31608,Kathmandu solar project I,Solar PV,8.3,MWac,operating,,,,27.887372,85.131862,"gem_gspt, osm"
+31609,Durbarmarga Kathmandu solar project,Solar PV,6.5,MWac,operating,,,,27.890837,85.134388,"gem_gspt, osm"
+31610,Dhalkebar solar project,Solar PV,5.0,MWac,construction,,,,26.936762,85.942952,"gem_gspt, osm"
+31611,Dhalkebar solar project II,Solar PV,3.0,MWac,operating,,,,26.937884,85.981088,"gem_gspt, osm"
+31613,Som Radha Krishna solar project,Solar PV,4.4,MWac,operating,,,,28.150096,84.130672,"gem_gspt, osm"
+31634,Morang solar project,Solar PV,6.8,MWac,operating,,,,26.553042,87.292796,"gem_gspt, osm"
+31852,Durbarmarg Kathmandu solar project,Solar PV,3.1,MWac,operating,,,,27.881985,85.124723,"gem_gspt, osm"
+140505,Upper Bhote Koshi hydroelectric plant,Hydro,45.0,"MW, basis not stated",operating,2001.0,Montgomery Watson Harza; Himal International Energy Pvt Ltd; Himal International Power Corp Ltd; Tara Fund Pvt Ltd,BhoteKoshi Hydroelectric Power CO,27.9281,85.9344,"gem_hydro, gppd"
+140506,Devighat hydroelectric plant,Hydro,14.0,"MW, basis not stated",operating,1984.0,Nepal Electricity Authority (NEA) [100%],,27.8884,85.1345,"gem_hydro, gppd"
+140507,Gandak hydroelectric plant,Hydro,15.0,"MW, basis not stated",operating,1979.0,Nepal Electricity Authority (NEA) [100%],,27.4257,83.7941,"gem_hydro, gppd"
+140508,Kali Gandaki Hydroelectric Power Plant Nepal,Hydro,144.0,"MW, basis not stated",,,,,27.976,83.568,gppd
+140509,Khimti I hydroelectric plant,Hydro,60.0,"MW, basis not stated",operating,2000.0,Butwal Power Co Ltd [16%]; SN Power [57%]; Bergenshalvoens Kommunale Kraftselskap [26%],Himal Power,27.5501,86.169,"gem_hydro, gppd"
+140510,Kulekhani I hydroelectric plant,Hydro,60.0,"MW, basis not stated",operating,1982.0,Nepal Electricity Authority (NEA) [100%],,27.5899,85.156,"gem_hydro, gppd"
+140511,Kulekhani II hydroelectric plant,Hydro,32.0,"MW, basis not stated",operating,1986.0,Nepal Electricity Authority (NEA) [100%],,27.5132,85.0477,"gem_hydro, gppd"
+140512,Marsyangd hydroelectric plant,Hydro,69.0,"MW, basis not stated",operating,1989.0,Nepal Electricity Authority (NEA) [100%],,27.9278,84.4977,"gem_hydro, gppd"
+140513,Madhya Marsyangdi hydroelectric plant,Hydro,70.0,"MW, basis not stated",operating,2009.0,Nepal Electricity Authority (NEA) [100%],,28.189,84.4195,"gem_hydro, gppd"
+140514,Modi Khola hydroelectric plant,Hydro,15.0,"MW, basis not stated",operating,2000.0,Nepal Electricity Authority (NEA) [100%],,28.2729,83.7419,"gem_hydro, gppd"
+140515,Sunkosi Hydroelectric Power Plant Nepal,Hydro,10.05,"MW, basis not stated",,,,,27.7806,85.917,gppd
+140516,Trishuli hydroelectric plant,Hydro,24.0,"MW, basis not stated",operating,1967.0,Nepal Electricity Authority (NEA) [100%],,27.9464,85.1661,"gem_hydro, gppd"
+181755,"Statistics Coordination Office, Jumla",Data center,,,,,,,29.271748,82.182035,osm_dc
+181767,computer lab,Data center,,,,,,training,28.954004,80.182525,osm_dc
+232430,Arghakhachi solar project,Solar PV,10.0,MWac,construction,,,,27.9631,83.14,gem_gspt
+232431,Baigundhara solar project,Solar PV,5.0,MWac,construction,,,,26.4833,87.7719,gem_gspt
+232434,Bhrikuti solar project,Solar PV,9.0,MWac,construction,,,,27.6431,82.9458,gem_gspt
+232438,DDB Saurya Vidyut Aayojana solar project,Solar PV,2.3,MWac,operating,,,,27.2044,84.7256,gem_gspt
+232440,Dhalkebar 2 solar project,Solar PV,1.0,MWac,operating,,,,26.92,85.9439,gem_gspt
+232443,Dhalkebar solar project III,Solar PV,1.0,MWac,operating,,,,26.92,85.9439,gem_gspt
+232444,Dharamnagar solar project I,Solar PV,15.0,MWac,operating,,,,27.6217,82.8481,gem_gspt
+232445,Dharamnagar solar project II,Solar PV,10.0,MWac,operating,,,,27.6192,82.8478,gem_gspt
+232446,Duhabi 2 solar project,Solar PV,8.0,MWac,construction,,,,26.6014,87.3333,gem_gspt
+232447,Duhabi solar project II,Solar PV,8.0,MWac,construction,,,,26.5789,87.3211,gem_gspt
+232450,Ganeshpur K solar project,Solar PV,10.0,MWac,construction,,,,27.5825,82.8222,gem_gspt
+232451,Jira Bhawani Sedawa solar project,Solar PV,7.7,MWac,operating,,,,27.2006,84.7256,gem_gspt
+232452,Kapilbastu solar project,Solar PV,10.0,MWac,construction,,,,27.5861,82.8225,gem_gspt
+232455,Lamjung solar project,Solar PV,1.6,MWac,construction,,,,28.1878,84.4186,gem_gspt
+232456,Mithila solar project I,Solar PV,10.0,MWac,construction,,,,26.9275,85.9361,gem_gspt
+232459,Nuwakot solar project,Solar PV,1.4,MWac,operating,,,,27.9083,85.1353,gem_gspt
+232461,Raniyapur solar project,Solar PV,10.0,MWac,operating,,,,28.1772,81.5892,gem_gspt
+232462,Shivasatakshi Jhapa solar project,Solar PV,10.0,MWac,operating,,,,26.5442,87.7958,gem_gspt
+232465,Surkhet solar project,Solar PV,2.0,MWac,construction,,,,28.5978,81.6731,gem_gspt
+268182,Arun 3 hydroelectric plant,Hydro,900.0,"MW, basis not stated",construction,2027.0,Satluj Jal Vidyut Nigam LTD (SJVN) [100%],SJVN Arun-III Power Development CO (SAPDC),27.5106,87.1941,gem_hydro
+268183,Bheri Babai hydroelectric plant,Hydro,46.0,"MW, basis not stated",construction,2028.0,,,28.4469,81.7025,gem_hydro
+268184,Bhotekoshi 1 hydroelectric plant,Hydro,40.0,"MW, basis not stated",construction,2026.0,Shailung Power Co Ltd [100%],,27.8979,85.919,gem_hydro
+268185,Chainpur Seti hydroelectric plant,Hydro,210.0,"MW, basis not stated",construction,2027.0,Nepal Electricity Authority (NEA) [100%],,29.6056,81.2667,gem_hydro
+268186,Chameliya hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,2018.0,Nepal Electricity Authority (NEA) [100%],,29.7103,80.6875,gem_hydro
+268187,Chujung Khola hydroelectric plant,Hydro,48.0,"MW, basis not stated",construction,,Sangrila Urja Pvt Ltd,,27.7433,87.4531,gem_hydro
+268188,Dudh Khola hydroelectric plant,Hydro,65.0,"MW, basis not stated",construction,,Sita Hydropower CO Pvt Ltd [100%],,28.5394,84.3771,gem_hydro
+268189,Dudhkoshi 2 - Jaleswar hydroelectric plant,Hydro,70.0,"MW, basis not stated",construction,2026.0,,Dudhkoshi Hydropower Nepal,27.3603,86.6667,gem_hydro
+268190,Ghunsa Khola (Remit Hydro) hydroelectric plant,Hydro,78.0,"MW, basis not stated",construction,2026.0,Hydroelectricity Investment and Development CO LTD (HIDCL) [100%],Remit Hydro,27.6503,87.9201,gem_hydro
+268191,Himchuli Dordi hydroelectric plant,Hydro,57.0,"MW, basis not stated",construction,2027.0,Peoples Hydropower Company Private LTD (PHCL) [100%],,28.3274,84.5792,gem_hydro
+268192,Isuwa Khola hydroelectric plant,Hydro,97.0,"MW, basis not stated",construction,2027.0,Dolakha Nirman Company Pvt Ltd [100%],Isuwa Energy,27.5921,87.2157,gem_hydro
+268193,Isuwa Khola PRoR Cascade hydroelectric plant,Hydro,38.0,"MW, basis not stated",construction,,,Isuwa Energy,27.5426,87.2322,gem_hydro
+268194,Jagdulla hydroelectric plant,Hydro,106.0,"MW, basis not stated",construction,2027.0,Vidhyut Utpadan CO LTD (VUCL) [100%],Jagdulla Hydropower CO LTD (JHCL),29.0544,82.4833,gem_hydro
+268195,Jum Khola hydroelectric plant,Hydro,56.0,"MW, basis not stated",construction,2026.0,Sanima Hydropower [100%],Sanima Jum Hydropower,27.9588,86.2315,gem_hydro
+268196,Kaligandaki A hydroelectric plant,Hydro,144.0,"MW, basis not stated",operating,2002.0,Nepal Electricity Authority (NEA) [100%],,27.931,83.6152,gem_hydro
+268197,Karuwa Seti hydroelectric plant,Hydro,32.0,"MW, basis not stated",operating,2025.0,Jhayamolongma Hydro Power Development Pvt Ltd [100%],,28.4086,83.9811,gem_hydro
+268198,Kasuwa Khola hydroelectric plant,Hydro,45.0,"MW, basis not stated",construction,,CEDB Hydropower Development Company (CHDC) [100%],Kasuwa Khola Hydropower,27.6056,87.2828,gem_hydro
+268199,Khani Khola - Dolakha hydroelectric plant,Hydro,30.0,"MW, basis not stated",construction,,Sasha Engineering Hydropower Ltd [100%],,27.7902,86.2885,gem_hydro
+268200,Khani Khola 1 hydroelectric plant,Hydro,40.0,"MW, basis not stated",construction,,Green Life Hydropower Ltd [100%],,27.8189,86.3501,gem_hydro
+268202,Khimti II hydroelectric plant,Hydro,49.0,"MW, basis not stated",construction,2027.0,Peoples Energy Ltd [100%],,27.5849,86.2237,gem_hydro
+268205,Lapche Khola hydroelectric plant,Hydro,160.0,"MW, basis not stated",construction,2026.0,TM Dugar Group [100%],Nasa Hydropower PEI,27.6528,85.3933,gem_hydro
+268206,Likhu 1 hydroelectric plant,Hydro,77.0,"MW, basis not stated",operating,2023.0,MV Dugar Group [100%],,27.6528,85.3933,gem_hydro
+268207,Likhu 2 hydroelectric plant,Hydro,55.0,"MW, basis not stated",operating,2023.0,,,27.5874,86.406,gem_hydro
+268208,Likhu 4 hydroelectric plant,Hydro,52.0,"MW, basis not stated",operating,2021.0,Bhilwara Energy Ltd; Triveni Group,Green Ventures,27.4444,86.2584,gem_hydro
+268209,Likhu Khola A hydroelectric plant,Hydro,51.0,"MW, basis not stated",operating,2022.0,Numbur Himalaya Hydropower Ltd [100%],,27.5528,86.3706,gem_hydro
+268210,Lower Solu hydroelectric plant,Hydro,82.0,"MW, basis not stated",operating,2025.0,Triveni Group; Vishal Group,Solu Hydro Power Private,27.4224,86.6087,gem_hydro
+268211,Madhya Bhotekoshi hydroelectric plant,Hydro,102.0,"MW, basis not stated",operating,2025.0,Nepal Araniko Hydropower Co Ltd [1%]; Community Owned [49%]; Nepal Electricity Authority (NEA) [10%]; Chilime Hydropower CO LTD (CHPCL) [37%]; Sindhu Investment Pvt Ltd [1%]; Sindu Bhotekoshi Hydropower Ltd [1%]; Sindhupalchowk Hydropower Co Ltd [1%],Madhya Bhotekoshi Jalavidyut,27.8813,85.9095,gem_hydro
+268213,Manang Marsyangdi hydroelectric plant,Hydro,135.0,"MW, basis not stated",construction,2028.0,Chengdu Xingcheng Investment Group; Sichuan Provincial Investment Group; Butwal Power Co Ltd; Qing Yuan Engineering Consulting CO (QYEC),,28.5176,84.2392,gem_hydro
+268215,Marsyangdi Besi hydroelectric plant,Hydro,50.0,"MW, basis not stated",construction,2026.0,API Power CO Pvt Ltd,Shree Divya Jyoti Hydropower,28.2333,84.3826,gem_hydro
+268216,Mathillo Balephi hydroelectric plant,Hydro,46.0,"MW, basis not stated",construction,2027.0,Upper Balephi Hydropower Ltd,Upper Balephi Hydropower,27.6528,85.3933,gem_hydro
+268217,Middle Chameliya hydroelectric plant,Hydro,35.0,"MW, basis not stated",construction,2028.0,Darchula Power Pvt Ltd [100%],,29.7418,80.7603,gem_hydro
+268218,Middle Kaligandaki hydroelectric plant,Hydro,54.0,"MW, basis not stated",construction,2028.0,Hydro Support Pvt Ltd [100%],,28.5014,83.6501,gem_hydro
+268219,Middle Mewa hydroelectric plant,Hydro,74.0,"MW, basis not stated",construction,,,Mewa Developers,27.4779,87.6229,gem_hydro
+268220,Middle Tamor hydroelectric plant,Hydro,73.0,"MW, basis not stated",operating,2024.0,Sanima Hydropower [100%],Sanima Middle Tamor Hydropower,27.416,87.4063,gem_hydro
+268221,Mistri Khola hydroelectric plant,Hydro,42.0,"MW, basis not stated",operating,2022.0,Mountain Energy Nepal Ltd [100%],,28.5057,83.6592,gem_hydro
+268222,Mristi Khola hydroelectric plant,Hydro,42.0,"MW, basis not stated",operating,2021.0,Mountain Energy Nepal Ltd [100%],,28.5057,83.6596,gem_hydro
+268223,Myagdi Khola hydroelectric plant,Hydro,57.0,"MW, basis not stated",construction,,Hydroelectricity Investment and Development CO LTD (HIDCL) [20%]; Hydro Village PLC Ltd [40%]; Serba Dinamik International Ltd [40%],Hydro Village PLC,28.601,83.3903,gem_hydro
+268224,Nilgiri Khola 2 hydroelectric plant,Hydro,71.0,"MW, basis not stated",operating,2023.0,Nilgiri Khola Hydropower Co,Nilgiri Khola Hydropower,28.5378,83.6745,gem_hydro
+268225,Nilgiri Khola hydroelectric plant,Hydro,38.0,"MW, basis not stated",operating,2024.0,Nilgiri Khola Hydropower Co,Nilgiri Khola Hydropower,28.5776,83.6921,gem_hydro
+268226,Nupche Likhu hydroelectric plant,Hydro,58.0,"MW, basis not stated",construction,,Vision Energy & Power Pvt Ltd [100%],,27.6848,86.4701,gem_hydro
+268227,Nyadi Khola hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,2022.0,Butwal Power Co Ltd [98%]; Lamjung Electricity Development Co Ltd [1%],Nyadi Hydropower,28.3296,84.4212,gem_hydro
+268228,Nyasim hydroelectric plant,Hydro,35.0,"MW, basis not stated",construction,,Sita Hydropower CO Pvt Ltd [100%],,27.975,85.8083,gem_hydro
+268229,Rahughat hydroelectric plant,Hydro,40.0,"MW, basis not stated",construction,2026.0,Nepal Electricity Authority (NEA) [100%],Raghuganga Hydropower LTD (RGHPL),28.4248,83.5261,gem_hydro
+268230,Rahughat Mangale hydroelectric plant,Hydro,36.0,"MW, basis not stated",operating,2025.0,Tundi Power CO Pvt Ltd [100%],,28.4764,83.5182,gem_hydro
+268231,Rasuwa Bhotekoshi hydroelectric plant,Hydro,120.0,"MW, basis not stated",construction,2026.0,Chilime Hydropower CO LTD (CHPCL) [100%],Rasuwagadhi Hydropower CO LTD (RGHPCL),27.6528,85.3933,gem_hydro
+268232,Rasuwagadhi hydroelectric plant,Hydro,111.0,"MW, basis not stated",operating,2024.0,Nepal Electricity Authority (NEA) [18%]; unknown [49%]; Chilime Hydropower CO LTD (CHPCL) [32%],Rasuwagadhi Hydropower CO LTD (RGHPCL),28.2392,85.3575,gem_hydro
+268233,Sanjen hydroelectric plant,Hydro,43.0,"MW, basis not stated",operating,2024.0,Chilime Hydropower CO LTD (CHPCL) [100%],Sanjen Jalavidhyut CO LTD (SJCL),28.1858,85.2994,gem_hydro
+268234,Sanjen Khola hydroelectric plant,Hydro,78.0,"MW, basis not stated",operating,2024.0,China Harbour Engineering Co Ltd [100%],Salasungi Power,28.2442,85.2861,gem_hydro
+268235,Solu Khola hydroelectric plant,Hydro,86.0,"MW, basis not stated",operating,2023.0,Sahas Urja LTD (SUL) [100%],Hydro Venture PVT LTD (HVPL),27.3647,86.6264,gem_hydro
+268236,Super Dordi hydroelectric plant,Hydro,54.0,"MW, basis not stated",operating,2023.0,Peoples Hydropower Co Ltd [100%],,28.2921,84.5431,gem_hydro
+268237,Super Lower Bagmati hydroelectric plant,Hydro,42.0,"MW, basis not stated",construction,2028.0,,Super Bagmati Hydropower,27.5361,85.233,gem_hydro
+268238,Super Madi hydroelectric plant,Hydro,44.0,"MW, basis not stated",operating,2023.0,CG Energy Infrastructure [100%],Super Madi Hydropower,28.3224,84.0886,gem_hydro
+268239,Super Nyadi hydroelectric plant,Hydro,43.0,"MW, basis not stated",construction,,Siuri Nyadi Power Pvt Ltd [100%],,28.3794,84.4771,gem_hydro
+268240,Super Trishuli hydroelectric plant,Hydro,100.0,"MW, basis not stated",construction,2027.0,Blue Energy [100%],,27.8683,84.6424,gem_hydro
+268241,Tamakoshi 5 hydroelectric plant,Hydro,100.0,"MW, basis not stated",construction,,Nepal Electricity Authority (NEA) [100%],Tamakoshi Hydropower,27.7501,86.175,gem_hydro
+268242,Tanahu hydroelectric plant,Hydro,140.0,"MW, basis not stated",construction,2026.0,Nepal Electricity Authority (NEA) [100%],Tanahu Hydropower LTD (THL),28.4086,83.9767,gem_hydro
+268243,Tiplyang Kaligandaki hydroelectric plant,Hydro,58.0,"MW, basis not stated",construction,2029.0,Tiplyang Kaligandaki Hydropower; Himalayan Infrastructure Fund,,28.4581,83.6242,gem_hydro
+268244,United Mewakhola hydroelectric plant,Hydro,50.0,"MW, basis not stated",construction,2026.0,United Mewa Khola Hydropower Pvt Ltd,,27.4022,87.6056,gem_hydro
+268245,Upper Balephi A hydroelectric plant,Hydro,36.0,"MW, basis not stated",operating,2022.0,Balephi Hydropower Co [100%],,27.9384,85.7828,gem_hydro
+268247,Upper Chameliya hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,2023.0,API Power CO Pvt Ltd [100%],,29.7424,80.7818,gem_hydro
+268248,Upper Kalangad hydroelectric plant,Hydro,38.0,"MW, basis not stated",operating,2023.0,Sanigad Hydro Private Ltd [100%],,29.5976,80.8837,gem_hydro
+268249,Upper Marsyangdi A hydroelectric plant,Hydro,50.0,"MW, basis not stated",operating,2016.0,Sino Hydro Sagarmatha Power [100%],,28.2901,84.3654,gem_hydro
+268250,Upper Modi A hydroelectric plant,Hydro,42.0,"MW, basis not stated",construction,2029.0,Hydroelectricity Investment and Development CO LTD (HIDCL) [100%],,28.3675,83.8074,gem_hydro
+268251,Upper Myagdi hydroelectric plant,Hydro,37.0,"MW, basis not stated",construction,2026.0,Hydro Empire Ltd [100%],,28.5378,83.3764,gem_hydro
+268252,Upper Myagdi I hydroelectric plant,Hydro,54.0,"MW, basis not stated",construction,2026.0,,Upper Myagdi Hydropower,28.4889,83.3653,gem_hydro
+268253,Upper Rahughat hydroelectric plant,Hydro,48.0,"MW, basis not stated",operating,2025.0,Tundi Power CO Pvt Ltd [100%],,28.4294,83.50001,gem_hydro
+268254,Upper Tamakoshi hydroelectric plant,Hydro,456.0,"MW, basis not stated",operating,2021.0,Nepal Electricity Authority (NEA) [100%],Upper Tamakoshi Hydropower,27.9248,86.2135,gem_hydro
+268255,Upper Tamor hydroelectric plant,Hydro,255.0,"MW, basis not stated",construction,2028.0,Tamor Sanima Energy [100%],,27.3541,87.668,gem_hydro
+268256,Upper Trishuli 1 hydroelectric plant,Hydro,216.0,"MW, basis not stated",construction,2026.0,Kyeryong Construction Industrial [10%]; Koen [50%]; unknown [10%]; Daelim Co Ltd [15%]; International Finance Corp [15%],Nepal Water and Energy Development CO (NWEDC),28.0737,85.208,gem_hydro
+268257,Upper Trishuli 2 hydroelectric plant,Hydro,102.0,"MW, basis not stated",construction,,Chilime Hydropower CO LTD (CHPCL) [100%],,28.1286,85.3011,gem_hydro
+268258,Upper Trishuli 3A hydroelectric plant,Hydro,60.0,"MW, basis not stated",operating,2019.0,Nepal Electricity Authority (NEA) [100%],,28.0258,85.1872,gem_hydro
+268259,Upper Trishuli 3B hydroelectric plant,Hydro,37.0,"MW, basis not stated",construction,,Nepal Electricity Authority (NEA) [100%],Trishuli Hydropower,27.996,85.1836,gem_hydro
+270165,Bagmati Nadi hydroelectric plant,Hydro,22.0,"MW, basis not stated",operating,2019.0,Sichuan Hechuan Investment Co Ltd [100%],Mandu Hydropower,27.5363,85.2341,gem_hydro
+270166,Chilime hydroelectric plant,Hydro,22.0,"MW, basis not stated",operating,2003.0,Nepal Electricity Authority (NEA) [100%],Chilime Hydropower CO LTD (CHPCL),28.1577,85.3332,gem_hydro
+270168,Dordi 1 hydroelectric plant,Hydro,12.0,"MW, basis not stated",operating,2022.0,,Dordi Khola Jal Bidyut,28.231,84.4511,gem_hydro
+270169,Dordi Khola hydroelectric plant,Hydro,27.0,"MW, basis not stated",operating,2022.0,Himalaya Power Partner Pvt Ltd [100%],,28.1961,84.4542,gem_hydro
+270170,Dudhkunda Khola hydroelectric plant,Hydro,12.0,"MW, basis not stated",operating,2024.0,Mount Everest Power Development Ltd [100%],,27.6021,86.6056,gem_hydro
+270171,Durbang Myagdi Khola hydroelectric plant,Hydro,25.0,"MW, basis not stated",construction,,Dhaulagiri Kalika Hydropower Ltd [100%],,28.4146,83.4069,gem_hydro
+270173,Ghar Khola hydroelectric plant,Hydro,14.0,"MW, basis not stated",operating,2023.0,Myagdi Hydropower Ltd [100%],,28.4674,83.6528,gem_hydro
+270174,Hewa Khola A hydroelectric plant,Hydro,15.0,"MW, basis not stated",operating,2017.0,Panchthar Power Co Ltd [100%],,27.1856,87.8285,gem_hydro
+270175,Irkhuwa Khola B hydroelectric plant,Hydro,16.0,"MW, basis not stated",construction,,Baraha Multipower Pvt Ltd [100%],,27.4088,87.0817,gem_hydro
+270176,Jhimruk Khola hydroelectric plant,Hydro,12.0,"MW, basis not stated",operating,1994.0,Butwal Power Co Ltd [100%],,28.2262,82.7026,gem_hydro
+270177,Kabeli 3 hydroelectric plant,Hydro,22.0,"MW, basis not stated",operating,2025.0,Kabeli Energy Ltd [100%],Kabeli Hydropower CO,27.4211,87.89001,gem_hydro
+270178,Kabeli B1 hydroelectric plant,Hydro,25.0,"MW, basis not stated",operating,2022.0,Nabil Bank; IME Bank; Nepal Investment Bank; Hydroelectricity Investment and Development CO LTD (HIDCL); Prabhu Bank; Laxmi Bank; Machhapuchchre Bank,Arun Kabeli Power,27.2801,87.8097,gem_hydro
+270179,Kalanga hydroelectric plant,Hydro,15.0,"MW, basis not stated",operating,2023.0,,Kalanga Hydropower,29.5117,80.8764,gem_hydro
+270180,Kule Khani III hydroelectric plant,Hydro,14.0,"MW, basis not stated",operating,2019.0,Nepal Electricity Authority (NEA) [100%],,27.4733,85.0402,gem_hydro
+270181,Liping Khola hydroelectric plant,Hydro,16.0,"MW, basis not stated",construction,,Him River Power Pvt Ltd [100%],,27.9718,85.9578,gem_hydro
+270182,Lower Hewa hydroelectric plant,Hydro,22.0,"MW, basis not stated",operating,2013.0,Mountain Hydro Nepal Ltd [100%],,27.1601,87.7564,gem_hydro
+270183,Lower Irkhuwa Khola hydroelectric plant,Hydro,14.0,"MW, basis not stated",construction,,National Hydropower Co Ltd [100%],Lower Irkhuwa Hydropower,27.4156,87.114,gem_hydro
+270184,Lower Khare hydroelectric plant,Hydro,11.0,"MW, basis not stated",operating,2022.0,Universal Power Co Ltd [100%],,27.756,86.2121,gem_hydro
+270185,Lower Likhu hydroelectric plant,Hydro,28.0,"MW, basis not stated",operating,2023.0,Sanima Hydropower [100%],Swet Ganga Hydropower & Construction LTD (SGHCL),27.3916,86.2266,gem_hydro
+270186,Lower Modi 1 hydroelectric plant,Hydro,10.0,"MW, basis not stated",operating,2013.0,,United Modi Hydropower LTD (UMHL),28.2372,83.7115,gem_hydro
+270187,Lower Modi Khola hydroelectric plant,Hydro,20.0,"MW, basis not stated",operating,2018.0,Hydro Solutions Group; Debenara Group; KL Dugar Group; Murarka Group,Modi Energy,28.2106,84.0017,gem_hydro
+270188,Lower Nyadi hydroelectric plant,Hydro,13.0,"MW, basis not stated",construction,,Hub Power Company Ltd [100%],,28.3188,84.4125,gem_hydro
+270189,Madkyu Khola hydroelectric plant,Hydro,13.0,"MW, basis not stated",operating,2018.0,Silkes Hydropower Pvt Ltd [100%],,28.3681,84.1356,gem_hydro
+270190,Madme Khola hydroelectric plant,Hydro,24.0,"MW, basis not stated",construction,,Eastern Hydropower Ltd [100%],Madme Khola Hydropower PLC,28.4319,84.1356,gem_hydro
+270191,Mai hydroelectric plant,Hydro,22.0,"MW, basis not stated",operating,2015.0,,Sanima Mai Hydropower,26.7924,87.8784,gem_hydro
+270192,Maya Khola hydroelectric plant,Hydro,15.0,"MW, basis not stated",operating,2023.0,Khanikhola Hydropower Co Ltd; Pashupati Energy Development Co,Maya Khola Hydropower,27.2575,87.3065,gem_hydro
+270193,Mid Hongu Khola A hydroelectric plant,Hydro,22.0,"MW, basis not stated",construction,,Synergy Power Development Ltd [100%],Apex Makalu Hydropower,27.5249,86.8774,gem_hydro
+270194,Middle Hongu Khola B hydroelectric plant,Hydro,23.0,"MW, basis not stated",construction,,Gaurishankar Power Development Pvt Ltd [100%],,27.5001,86.8333,gem_hydro
+270195,Middle Modi hydroelectric plant,Hydro,18.0,"MW, basis not stated",operating,2022.0,Nepal Jalabidhyut Parbardan tatha Bikas Ltd; Chaudhary Group Nepal,Middle Modi Hydropower,27.4841,83.276,gem_hydro
+270196,Midim 1 hydroelectric plant,Hydro,13.0,"MW, basis not stated",construction,,,Mount Rasuwa Upper Mailung Hydropower,28.2674,84.275,gem_hydro
+270198,Namarjun Madi hydroelectric plant,Hydro,12.0,"MW, basis not stated",operating,2021.0,Himalayan Hydropower Pvt Ltd [100%],,28.3004,84.0912,gem_hydro
+270199,Nyadi Phidi hydroelectric plant,Hydro,21.0,"MW, basis not stated",construction,,North Summit Hydro Pvt Ltd [100%],,28.2106,84.0017,gem_hydro
+270200,Phalakhu Khola hydroelectric plant,Hydro,15.0,"MW, basis not stated",construction,,Betrawati Hydroelectric Co Ltd [100%],,28.0201,85.2931,gem_hydro
+270201,Sabha Khola B hydroelectric plant,Hydro,15.0,"MW, basis not stated",construction,,Orbit Energy Pvt Ltd [100%],,27.4297,87.3533,gem_hydro
+270202,Sagu Khola hydroelectric plant,Hydro,20.0,"MW, basis not stated",operating,2025.0,Himalayan Hydropower Pvt Ltd [100%],,27.7883,86.0931,gem_hydro
+270203,Seti hydroelectric plant,Hydro,25.0,"MW, basis not stated",operating,2024.0,Vision Lumbini Ltd [100%],,28.3635,83.9676,gem_hydro
+270204,Setikhola hydroelectric plant,Hydro,22.0,"MW, basis not stated",construction,,Dolma Impact Fund 2 [49%],Setikhola Hydropower,28.0937,84.076,gem_hydro
+270205,Singati Khola hydroelectric plant,Hydro,25.0,"MW, basis not stated",operating,2021.0,,Singati Hydro Energy,27.7874,86.119,gem_hydro
+270206,Sipring Khola hydroelectric plant,Hydro,10.0,"MW, basis not stated",operating,2013.0,Synergy Power Development Ltd [100%],,27.8252,86.229,gem_hydro
+270207,Solu hydroelectric plant,Hydro,24.0,"MW, basis not stated",operating,2020.0,,Upper Solu Hydroelectric CO,27.4625,86.5758,gem_hydro
+270208,Sun Koshi hydroelectric plant,Hydro,11.0,"MW, basis not stated",operating,1973.0,Nepal Electricity Authority (NEA) [100%],,27.7538,85.8384,gem_hydro
+270209,Sunigad hydroelectric plant,Hydro,11.0,"MW, basis not stated",construction,,Omega Energy Developers Pvt Ltd [100%],,29.6347,81.2169,gem_hydro
+270210,Super Aankhu Khola hydroelectric plant,Hydro,24.0,"MW, basis not stated",construction,,Gorakshya Hydropower Pvt Ltd [100%],,28.1667,85.0489,gem_hydro
+270211,Super Kabeli Khola A hydroelectric plant,Hydro,14.0,"MW, basis not stated",operating,2024.0,Snow River Pvt Ltd [100%],,27.4371,87.8998,gem_hydro
+270212,Super Kabeli Khola hydroelectric plant,Hydro,12.0,"MW, basis not stated",operating,2024.0,Hilton Hydro Energy Pvt Ltd [100%],,27.4191,87.88001,gem_hydro
+270213,Thapa Khola hydroelectric plant,Hydro,11.0,"MW, basis not stated",operating,2017.0,Mount Kailash Energy Co Ltd [100%],,28.7253,83.6301,gem_hydro
+270214,Thulo Khola hydroelectric plant,Hydro,21.0,"MW, basis not stated",operating,2025.0,Samyukta Urja Pvt Ltd [100%],,28.5751,83.5367,gem_hydro
+270216,Upper Chaku A hydroelectric plant,Hydro,22.0,"MW, basis not stated",operating,2021.0,Shiva Sri Hydropower Pvt Ltd [100%],,27.8669,85.9508,gem_hydro
+270217,Upper Dordi A hydroelectric plant,Hydro,25.0,"MW, basis not stated",operating,2022.0,Liberty Energy Hydropower Pvt Ltd [100%],,28.2495,84.4835,gem_hydro
+270218,Upper Kabeli hydroelectric plant,Hydro,28.0,"MW, basis not stated",construction,2027.0,Peace Energy CO Pvt Ltd [100%],,27.3139,87.8473,gem_hydro
+270219,Upper Khimti hydroelectric plant,Hydro,12.0,"MW, basis not stated",operating,2022.0,Himalaya Urja Bikas CO Pvt Ltd [100%],,27.6916,86.3496,gem_hydro
+270220,Upper Khudi hydroelectric plant,Hydro,21.0,"MW, basis not stated",construction,,,Super Khudi Hydropower CO,28.335,84.3272,gem_hydro
+270221,Upper Madi hydroelectric plant,Hydro,25.0,"MW, basis not stated",operating,2016.0,China International Water & Electric Corp [100%],Madi Power PTV,28.2663,84.0821,gem_hydro
+270222,Upper Mai hydroelectric plant,Hydro,12.0,"MW, basis not stated",operating,2017.0,Mai Valley Hydropower Ltd [100%],Mai Valley Hydropower,26.9727,87.9636,gem_hydro
+270223,Upper Mailun Khola hydroelectric plant,Hydro,14.0,"MW, basis not stated",operating,2024.0,,,28.0989,85.1833,gem_hydro
+270224,Upper Sanjen hydroelectric plant,Hydro,15.0,"MW, basis not stated",operating,2023.0,Nepal Electricity Authority (NEA) [10%]; DDC and 18 VDCs of Rasuwa District [1%]; unknown [49%]; Chilime Hydropower CO LTD (CHPCL) [39%],Sanjen Jalavidhyut CO LTD (SJCL),28.2341,85.2871,gem_hydro
+270225,Upper Solu Khola hydroelectric plant,Hydro,20.0,"MW, basis not stated",operating,2023.0,Beni Hydropower Project [100%],,27.535,86.5814,gem_hydro

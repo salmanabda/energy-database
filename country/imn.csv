@@ -1,0 +1,5 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+178653,Netcetera,Data center,,,,,,,54.089916,-4.629736,osm_dc
+182167,Domicilium,Data center,,,,,,Domicilium,54.087223,-4.641019,osm_dc
+278434,Pulrose power station,Gas,135.5,"MW, basis not stated",operating,1987.0,Manx Electricity Authority (MEA) [100%],,54.150552,-4.501699,gem_gogpt
+281527,Peel power station,Oil,38.4,"MW, basis not stated",operating,1994.0,Manx Electricity Authority (MEA) [100%],,54.2188726,-4.6997782,gem_gogpt
