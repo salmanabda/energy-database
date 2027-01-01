@@ -1,0 +1,63 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+12757,Kabulasoke solar farm,Solar PV,24.0,MWdc,operating,2019.0,Great Lakes Africa Energy (GLAE); Xsabo Group,Great Lakes Africa Energy (GLAE); Xsabo Group,0.152096,31.820731,"gem_gspt, gppd, osm"
+12758,Soroti Solar Power Station,Solar PV,10.0,"MW, basis not stated",,,,,1.685605,33.658289,"gppd, osm"
+12759,Tororo Solar North Power Station,Solar PV,10.0,"MW, basis not stated",,2017.0,,Tororo Solar North Limited,0.630781,34.110978,"gppd, osm"
+24888,Nkonge Solar Farm,Solar PV,20.0,"MW, basis not stated",,,,Xsabo Nkonge Solarline,0.214716,31.214202,osm
+24890,Mayuge Solar Power Station,Solar PV,10.0,"MW, basis not stated",,,,,0.489371,33.429731,osm
+24894,Busitema University Solar Farm,Solar PV,4.0,"MW, basis not stated",,,,,0.550581,34.018437,osm
+24895,Tororo South,Solar PV,10.0,"MW, basis not stated",,,,,0.590408,34.139317,osm
+24906,Ediofe Missiom,Solar PV,1.3,"MW, basis not stated",,,,,3.014849,30.895142,osm
+143893,Bugoye,Hydro,11.0,"MW, basis not stated",,,,,0.3055,30.098,gppd
+143894,Bujagali hydroelectric plant,Hydro,250.0,"MW, basis not stated",operating,2012.0,,,0.5015,33.1359,"gem_hydro, gppd"
+143895,Ishasha River,Hydro,10.0,"MW, basis not stated",,,,,-0.8815,29.6707,gppd
+143896,Kakira Sugar Works,"Biomass, waste and other",12.0,"MW, basis not stated",,,,,0.44,33.2,gppd
+143897,Kiira hydroelectric plant,Hydro,200.0,"MW, basis not stated",operating,2003.0,Uganda Electricity Generation Company LTD (UEGCL) [100%],,0.4503,33.1856,"gem_hydro, gppd"
+143898,Lugogo Substation,Oil,50.0,"MW, basis not stated",,,,,0.358,32.694,gppd
+143899,Mubuku-3,Hydro,10.5,"MW, basis not stated",,,,,0.3241,30.046,gppd
+143900,Nalubaale hydroelectric plant,Hydro,180.0,"MW, basis not stated",operating,1954.0,Uganda Electricity Generation Company LTD (UEGCL) [100%],Eskom Uganda,0.4435,33.1847,"gem_hydro, gppd"
+172346,Ituka solar farm,Solar PV,24.0,MWdc,construction,2025.0,AMEA Power,Ituka West Nile Uganda Limited,2.76227,31.04602,"gem_gspt, osm"
+181357,ESolutionsUG,Data center,,,,,,ESolutionsUG,0.279905,32.540459,osm_dc
+179276,Raxio UG1,Data center,,,,,,,0.347007,32.689732,osm_dc
+239658,Nkonge solar farm,Solar PV,23.0,MWdc,operating,2023.0,Xsabo Group [100%],,0.6209,31.8287,gem_gspt
+269473,Achwa I hydroelectric plant,Hydro,42.0,"MW, basis not stated",operating,2021.0,Berkeley Energy,,3.1293,32.5145,gem_hydro
+269474,Achwa II hydroelectric plant,Hydro,42.0,"MW, basis not stated",operating,2021.0,African Development Bank,,3.148,32.5176,gem_hydro
+269476,Isimba hydroelectric plant,Hydro,183.0,"MW, basis not stated",operating,2019.0,Uganda Electricity Generation Company LTD (UEGCL) [100%],,0.7714,33.0416,gem_hydro
+269477,Karuma hydroelectric plant,Hydro,600.0,"MW, basis not stated",operating,2023.0,Uganda Electricity Generation Company LTD (UEGCL) [100%],,2.2484,32.2682,gem_hydro
+272356,Kakira Sugar power station,"Biomass, waste and other",30.0,"MW, basis not stated",operating,2014.0,Kakira Sugar Ltd [100%],Kakira Sugar,0.5089,33.29,gem_bioenergy
+272359,Kaliro Sugar power station,"Biomass, waste and other",12.0,"MW, basis not stated",operating,2013.0,Sugar & Allied Industries Ltd [100%],,0.9459515,33.4868055,gem_bioenergy
+272565,Lugazi Sugar power station,"Biomass, waste and other",35.5,"MW, basis not stated",operating,,Sugar Corporation of Uganda Ltd [100%],,0.3798132,32.9449998,gem_bioenergy
+272631,Mayuge Sugar power station,"Biomass, waste and other",9.2,"MW, basis not stated",operating,,MP Group of Industries [100%],,0.5055899,33.4157147,gem_bioenergy
+280026,Mutundwe power station,Oil,50.0,"MW, basis not stated",operating,2008.0,Uganda Electricity Transmission Co Ltd [100%],,0.293636,32.533888,gem_gogpt
+280027,Namanve Thermal power station,Oil,50.0,"MW, basis not stated",operating,2007.0,,Jacobsen,0.38207,32.67862,gem_gogpt
+280028,Tororo power station,Oil,89.0,"MW, basis not stated",operating,2010.0,Electro-Maxx (U) Ltd [100%],,0.637328,34.116657,gem_gogpt
+951930429,Bukinda,Hydro,6.5,"MW, basis not stated","started 2020, present status not stated",2020,,,1.08148,30.76482,glohydrores
+938823424,Kabalega,Hydro,9.0,"MW, basis not stated","started 2013, present status not stated",2013,,,1.54346,31.11042,glohydrores
+905581427,Kyambura,Hydro,7.6,"MW, basis not stated","started 2017, present status not stated",2017,,,-0.20915,30.11748,glohydrores
+925014757,Lower Nkusi,Hydro,9.6,"MW, basis not stated","started 2018, present status not stated",2018,,,1.11807,30.66875,glohydrores
+937927775,Lubilia Kawembe,Hydro,5.4,"MW, basis not stated",status not stated,,,,0.08588,29.77338,glohydrores
+955054793,Mahoma,Hydro,3.0,"MW, basis not stated","started 2018, present status not stated",2018,,,0.47861,30.27306,glohydrores
+925928682,Mpanga,Hydro,18.0,"MW, basis not stated","started 2011, present status not stated",2011,,,0.07708,30.33149,glohydrores
+942994512,Muvumbe ,Hydro,6.5,"MW, basis not stated","started 2017, present status not stated",2017,,,-1.30806,30.13306,glohydrores
+963252951,Ndugutu,Hydro,5.9,"MW, basis not stated","started 2017, present status not stated",2017,,,0.61556,29.97917,glohydrores
+966759860,Nyagak I,Hydro,3.5,"MW, basis not stated","started 2012, present status not stated",2012,,,2.43125,30.96429,glohydrores
+943951650,Nyamwamba,Hydro,9.2,"MW, basis not stated","started 2015, present status not stated",2015,,,0.21458,30.00625,glohydrores
+901860504,Rwimi,Hydro,5.5,"MW, basis not stated","started 2015, present status not stated",2015,,,0.38611,30.185,glohydrores
+984366478,Sindila,Hydro,5.25,"MW, basis not stated","started 2017, present status not stated",2017,,,0.58787,30.00796,glohydrores
+940678189,Siti I,Hydro,5.0,"MW, basis not stated","started 2015, present status not stated",2015,,,1.27722,34.65917,glohydrores
+973144251,Siti II,Hydro,16.5,"MW, basis not stated","started 2017, present status not stated",2017,,,1.35002,34.66665,glohydrores
+988645505,Waki,Hydro,5.8,"MW, basis not stated","started 2018, present status not stated",2018,,,1.77192,31.36558,glohydrores
+920194256,Nyamagasani II Hydroelectric Power Station,Hydro,6.0,"MW, basis not stated",,2021,,,0.10492,29.94136,osm
+900113734,Nyamagasani I Hydroelectric Power Station,Hydro,15.0,"MW, basis not stated",,2021,,,0.13263,29.93971,osm
+905489474,Muvumbe Hydroelectric Power Station,Hydro,6.5,"MW, basis not stated",,,,,-1.31889,30.08,wikidata
+911934866,Nshungyezi Hydroelectric Power Station,Hydro,39.0,"MW, basis not stated",,,,,-1.0,30.745,wikidata
+966275659,Nengo Bridge Hydropower Station,Hydro,6.7,"MW, basis not stated",,,,,-0.815,29.8333,wikidata
+905950241,Bukuzindu Hybrid Solar and Thermal Power Station,Solar PV,1.6,"MW, basis not stated",,,,,-0.30694,32.1525,wikidata
+930843024,Achwa 3 Hydroelectric Power Station,Hydro,10.0,"MW, basis not stated",,,,,3.01861,32.54833,wikidata
+948745960,Tororo Wind Power Station,Wind,20.0,"MW, basis not stated",,,,,0.64167,34.17361,wikidata
+981934976,Osukuru Thermal Power Station,"Biomass, waste and other",12.0,"MW, basis not stated",,,,,0.63222,34.15833,wikidata
+988420957,Agbinika Power Station,Hydro,20.0,"MW, basis not stated",,,,,3.5,31.2,wikidata
+967569361,Kyambura Hydroelectric Power Station,Hydro,7.6,"MW, basis not stated",,,,,-0.14889,30.08861,wikidata
+906181261,Kikagati Power Station,Hydro,16.0,"MW, basis not stated",,,,,-1.03,30.68,wikidata
+924705225,Kinyara Power Station,"Biomass, waste and other",14.5,"MW, basis not stated",,,,,1.63556,31.60556,wikidata
+909598366,Nyagak II Power Station,Hydro,5.0,"MW, basis not stated",,,,,2.5,30.99,wikidata
+977924096,Waki Power Station,Hydro,4.8,"MW, basis not stated","started 2018, present status not stated",2018,,,1.63444,31.1711,wikidata

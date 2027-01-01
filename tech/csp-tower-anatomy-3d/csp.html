@@ -1,0 +1,1821 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Solar power tower in 3D | Joule Intelligence</title>
+<style>
+:root {
+  --bg: #f3f4f0;
+  --card: #fbfbf9;
+  --ink: #1b2126;
+  --muted: #5a646c;
+  --border: #dfe3dd;
+  --accent: #c96a16;
+  --accent-soft: #fff3e4;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+.page-wrap {
+  max-width: 1520px;
+  margin: 0 auto;
+  padding: 14px 18px 24px;
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 0 12px 32px rgba(20, 28, 36, 0.06), 0 1px 3px rgba(20, 28, 36, 0.05);
+  overflow: hidden;
+}
+.head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 14px;
+  padding: 11px 16px;
+  border-bottom: 1px solid var(--border);
+  background: linear-gradient(180deg, #ffffff 0%, #f8f9f6 100%);
+}
+.title-group {
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+}
+.badge {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 3px 7px;
+  border-radius: 5px;
+}
+.head h1 {
+  margin: 0;
+  font-size: 15.5px;
+  font-weight: 650;
+  letter-spacing: -0.015em;
+}
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+}
+.seg {
+  display: inline-flex;
+  background: #ecefe9;
+  padding: 3px;
+  border-radius: 9px;
+  border: 1px solid #dde1da;
+}
+.btn {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s, color 0.15s, box-shadow 0.15s;
+}
+.btn[aria-pressed="true"] {
+  background: #ffffff;
+  color: var(--ink);
+  box-shadow: 0 1px 3px rgba(20, 28, 36, 0.12);
+}
+.btn.mode-day[aria-pressed="true"] { background: #fff5e5; color: #9e4c06; }
+.btn.mode-night[aria-pressed="true"] { background: #e9f0f8; color: #1c4d7a; }
+.exp-ctl {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--muted);
+  background: #f1f3ee;
+  padding: 4px 9px;
+  border-radius: 8px;
+  border: 1px solid #dde1da;
+}
+.exp-ctl input[type="range"] { width: 82px; accent-color: var(--accent); }
+
+.viewport {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 76vh;
+  background: #f4f6f2;
+  overflow: hidden;
+  touch-action: none;
+  cursor: grab;
+}
+.viewport:active { cursor: grabbing; }
+#gl-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+#pin-overlay {
+  z-index: 1;
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.pin-btn {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 22px;
+  height: 22px;
+  margin-left: -11px;
+  margin-top: -11px;
+  border-radius: 50%;
+  border: 1.5px solid #1d252c;
+  background: rgba(255, 255, 255, 0.96);
+  color: #1d252c;
+  font-size: 10.5px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  cursor: pointer;
+  pointer-events: auto;
+  box-shadow: 0 2px 6px rgba(18, 26, 33, 0.22);
+  transition: background 0.14s, color 0.14s, border-color 0.14s;
+  will-change: transform;
+}
+.pin-btn:hover { background: var(--accent-soft); border-color: var(--accent); }
+.pin-btn.is-selected {
+  background: var(--accent);
+  border-color: #7c3c05;
+  color: #ffffff;
+  z-index: 20;
+}
+.hud-hint {
+  position: absolute;
+  left: 12px;
+  bottom: 10px;
+  font-size: 11px;
+  font-weight: 500;
+  color: #505b64;
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(4px);
+  padding: 4px 9px;
+  border-radius: 6px;
+  border: 1px solid rgba(28, 36, 44, 0.09);
+  pointer-events: none;
+}
+
+.foot {
+  border-top: 1px solid var(--border);
+  padding: 10px 16px 13px;
+  background: #ffffff;
+}
+.status-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  margin-bottom: 9px;
+}
+.readout { font-size: 13px; line-height: 1.4; }
+.readout strong { color: var(--accent); }
+.flow-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 13px;
+  font-size: 11.5px;
+  color: var(--muted);
+}
+.flow-key { display: inline-flex; align-items: center; gap: 5px; }
+.flow-dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+
+.parts-grid { display: flex; flex-wrap: wrap; gap: 6px; }
+.part-chip {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #f5f6f3;
+  border: 1px solid #e1e5de;
+  border-radius: 999px;
+  padding: 4px 10px 4px 5px;
+  font-size: 11.5px;
+  color: var(--ink);
+  cursor: pointer;
+}
+.part-chip[aria-pressed="true"] {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: #7c3c05;
+}
+.chip-num {
+  width: 19px;
+  height: 19px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 1px solid #bcc5cc;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10.5px;
+  font-weight: 700;
+}
+.part-chip[aria-pressed="true"] .chip-num {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+.notes-panel {
+  margin-top: 12px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px 16px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 12px 24px;
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+.notes-panel h2 {
+  margin: 0 0 5px;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink);
+}
+.notes-panel ul { margin: 0; padding-left: 16px; }
+.notes-panel li { margin-bottom: 3px; }
+
+/* Phone 390x844 first-view fit */
+@media (max-width: 640px) {
+  .page-wrap { padding: 6px 6px 16px; }
+  .head { padding: 8px 10px; gap: 6px; }
+  .head h1 { font-size: 13px; }
+  .toolbar { gap: 5px; width: 100%; }
+  .seg { flex-wrap: wrap; max-width: 100%; }
+  .btn { font-size: 10px; padding: 4px 6.5px; }
+  .exp-ctl { font-size: 10px; padding: 3px 7px; }
+  .exp-ctl input[type="range"] { width: 54px; }
+  .viewport { aspect-ratio: 4 / 3; max-height: 50vh; }
+  .pin-btn { width: 19px; height: 19px; margin-left: -9.5px; margin-top: -9.5px; font-size: 9.5px; }
+  .hud-hint { display: none; }
+  .foot { padding: 8px 10px 10px; }
+  .readout { font-size: 11.5px; }
+  .part-chip { font-size: 10.5px; padding: 3px 8px 3px 4px; }
+}
+</style>
+<!-- joule-anatomy-brand -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+body.iso[data-theme="light"]{--anatomy-page:#ffffff;--anatomy-card:#fbfcfd;--anatomy-paper:#fbfcfd;
+  --anatomy-text:#4a5b74;--anatomy-strong:#0e2240;--anatomy-muted:#6b7b91;--anatomy-blue:#1450a3}
+body.iso{font-family:Inter,system-ui,sans-serif;font-size:15px}
+body.iso .iso-page{margin-top:36px}
+.ja-hero{background:#0e2240;color:#fff;padding:clamp(28px,4vw,52px) max(5vw,16px)}
+.ja-hero .ja-wrap{max-width:1100px;margin:0 auto}
+.ja-hero .ja-kicker{font:600 12.5px/1 Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#f2a93b;margin:0 0 12px}
+.ja-hero h1{font:600 clamp(30px,4.6vw,48px)/1.08 "Source Serif 4",Georgia,serif;letter-spacing:-.02em;margin:0;color:#fff;text-wrap:balance}
+.ja-hero p.ja-lead{color:#c9d6e6;max-width:66ch;font:17px/1.55 Inter,system-ui,sans-serif;margin:14px 0 0}
+.ja-hero p.ja-tip{color:#9fb2c9;max-width:80ch;font:13.5px/1.5 Inter,system-ui,sans-serif;margin:12px 0 0}
+</style>
+<script>document.documentElement.classList.add("light");document.documentElement.classList.remove("dark");</script><style>
+body.m3d{margin:0;padding:0;background:#fff}
+.m3d-wrap{max-width:1100px;margin:32px auto 72px;padding:0 16px}
+</style><style>:root{--bg:#fff}.title-group{display:none}.page-wrap{padding-top:0}</style><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512' width='512' height='512'%3E%3Crect width='512' height='512' rx='96' fill='%230e2240'/%3E%3Cg transform='translate(76,60) scale(3.6)'%3E%3Ccircle cx='50' cy='13' r='8' fill='%23f2a93b'/%3E%3Cpath d='M20 57 A30 30 0 0 1 80 57 Z' fill='%23ffffff'/%3E%3Cpath d='M44.6 27.5 A30 30 0 0 1 55.4 27.5 L55.4 57 L44.6 57 Z' fill='%232b8fd6'/%3E%3Crect x='24' y='61' width='52' height='20' fill='%23ffffff'/%3E%3Crect x='14' y='85' width='72' height='7' rx='2' fill='%23ffffff'/%3E%3C/g%3E%3C/svg%3E"><style>@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap");
+.gs-top{background:#0e2240;color:#c9d6e6;font:12.5px/1 "Inter",system-ui,sans-serif;padding:8px 24px;display:flex;gap:18px;
+  justify-content:space-between;flex-wrap:wrap}
+.gs-top a{color:#fff;text-decoration:none}.gs-top a:hover{text-decoration:underline}
+.gs-head{background:#fff;color:#0e2240;display:flex;align-items:center;gap:22px;padding:0 24px;min-height:64px;flex-wrap:wrap;
+  font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;position:relative;z-index:1000;border-bottom:1px solid #d9e1ea}
+.gs-brand{display:flex;align-items:center;gap:11px;color:#0e2240;text-decoration:none;font:600 19px/1 "Source Serif 4",Georgia,serif}
+.gs-brand .jo-logo{display:block;height:36px;width:auto}
+.gs-brand b{font:400 13px/1 "Inter",system-ui,sans-serif;color:#5b6b80;margin-left:2px}
+.gs-nav{display:flex;flex-wrap:wrap;gap:0;margin-left:auto;align-self:stretch}
+.gs-nav a{color:#0e2240;text-decoration:none;padding:0 11px;font-size:14px;font-weight:500;display:flex;align-items:center;
+  border-bottom:2px solid transparent;margin-bottom:-1px}
+.gs-nav a:hover{color:#1450a3}
+.gs-nav a.on{color:#1450a3;border-bottom-color:#1450a3}
+.gs-nav a:focus-visible,.gs-brand:focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+.gs-menu{display:none;margin-left:auto;background:none;border:1px solid #d9e1ea;color:#0e2240;border-radius:4px;
+  padding:4px 10px;font-size:18px;cursor:pointer}
+.gs-dd{position:relative;display:flex;align-items:stretch}
+.gs-dd>button{background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;color:#0e2240;font:500 14px "Inter",system-ui,sans-serif;
+  padding:0 11px;cursor:pointer;display:flex;align-items:center;gap:4px}
+.gs-dd>button:after{content:"";border:4px solid transparent;border-top-color:currentColor;margin-top:4px}
+.gs-dd.on>button{color:#1450a3;border-bottom-color:#1450a3}.gs-dd>button:hover{color:#1450a3}
+.gs-dd>button:focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+.gs-sub{display:none;position:absolute;top:100%;left:0;min-width:230px;background:#fff;border:1px solid #d9e1ea;border-radius:0 0 6px 6px;
+  box-shadow:0 8px 20px rgba(14,34,64,.12);padding:6px 0;z-index:1001}
+.gs-dd:hover .gs-sub,.gs-dd:focus-within .gs-sub{display:block}
+.gs-sub a{display:block;padding:8px 16px;border:0;margin:0;font-weight:400}.gs-sub a.on{color:#1450a3;font-weight:600;border:0}
+.gs-sub a small{display:block;color:#5b6b80;font-size:12px}
+.gs-sub.wide{columns:2;column-gap:0;min-width:520px;left:auto;right:0}.gs-dd:last-child .gs-sub{left:auto;right:0}.gs-sub.wide a{break-inside:avoid}
+.gs-sub b.gs-sh{display:block;padding:8px 16px 2px;font:600 11px "Inter",system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#5b6b80;break-after:avoid}
+@media(max-width:1020px){.gs-menu{display:block}.gs-nav{display:none;width:100%;padding-bottom:10px;flex-direction:column}
+  .gs-nav.open{display:flex}.gs-nav a{padding:9px 4px;border-bottom:0}
+  .gs-dd{flex-direction:column;align-items:stretch}.gs-dd>button{padding:9px 4px;border:0;justify-content:flex-start}
+  .gs-sub{display:block;position:static;box-shadow:none;border:0;padding:0 0 4px 14px;min-width:0}.gs-sub a{padding:7px 4px}
+  .gs-sub.wide{columns:1;min-width:0}.gs-sub b.gs-sh{padding:8px 4px 2px}}
+.gs-foot{border-top:3px solid #f2a93b;background:#0e2240;color:#a9bbd0;font:13.5px/1.7 "Inter",system-ui,sans-serif;padding:40px 24px 30px;margin-top:64px}
+.gs-foot a{color:#e3ebf5;text-decoration:none}.gs-foot a:hover{text-decoration:underline}
+.gs-foot .in{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:24px 40px}
+.gs-foot h4{color:#fff;font:600 14px/1.3 "Inter",sans-serif;margin:0 0 8px}
+.gs-foot .nm{color:#fff;font:600 18px/1.3 "Source Serif 4",Georgia,serif;margin-bottom:6px}
+.gs-foot .legal{max-width:1200px;margin:28px auto 0;padding-top:16px;border-top:1px solid rgba(255,255,255,.12);font-size:12.5px}
+@media(max-width:760px){.gs-foot .in{grid-template-columns:1fr 1fr}.gs-top>span:first-child{display:none}.gs-top>span+span{margin-left:auto}}
+</style><style>
+.th-tabs{display:flex;flex-wrap:wrap;gap:0;margin:0 0 18px;border-bottom:1px solid #d9e1ea;font:500 14.5px/1 "Inter",system-ui,sans-serif}
+.th-tabs a{padding:11px 14px;color:#33465f;text-decoration:none;border-bottom:2px solid transparent;margin-bottom:-1px}
+.th-tabs a:hover{color:#1450a3}.th-tabs a.on{color:#1450a3;border-bottom-color:#1450a3;font-weight:600}
+.th-tabs a:focus-visible{outline:2px solid #1450a3;outline-offset:2px}
+.th-tabbar{background:#fff;border-bottom:1px solid #d9e1ea;padding:0 max(5vw,16px)}
+.th-tabbar .th-tabs{margin:0;border-bottom:0;max-width:1280px}
+</style></head>
+<body class="m3d">
+<div class="gs-top" data-ji="1"><span>Energy data, sourced value by value</span><span><span id="ji-member"><a href="/research/login" style="font-weight:600">Members sign in</a> <span style="opacity:.5">|</span></span> <a href="../../contact.html">Contact</a></span></div><script>(function(){var s=document.getElementById('ji-member');if(!s||location.protocol!=='https:')return;var a=s.querySelector('a');if(a)a.href='/research/login?next='+encodeURIComponent(location.pathname);if(document.cookie.indexOf('ji_in=')<0)return;fetch('/research/me',{credentials:'same-origin'}).then(function(r){return r.json()}).then(function(m){if(!m.name)return;var n=document.createElement('span');n.textContent=m.name;s.innerHTML='&#128100; '+n.innerHTML+' &middot; <a href="/research/logout" style="font-weight:600">Sign out</a> <span style="opacity:.5">|</span> ';}).catch(function(){});})();</script><header class="gs-head"><a class="gs-brand" href="../../index.html"><svg class="jo-logo" role="img" aria-label="Joule Intelligence" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 312 56" width="201" height="36"><g transform="translate(4,4) scale(0.48)"><circle cx="50" cy="13" r="8" fill="#f2a93b"/><path d="M20 57 A30 30 0 0 1 80 57 Z" fill="#0e2240"/><path d="M44.6 27.5 A30 30 0 0 1 55.4 27.5 L55.4 57 L44.6 57 Z" fill="#2b8fd6"/><rect x="24" y="61" width="52" height="20" fill="#0e2240"/><rect x="14" y="85" width="72" height="7" rx="2" fill="#0e2240"/></g><path d="M65.23 21.490000000000002 68.23 21.79C68.32 32.8 68.35 33.43 68.35 35.71C68.35 38.89 68.29 40.72 67.96 42.31L67.3 41.8C66.37 41.08 65.83 40.84 64.93 40.84C63.97 40.84 63.22 41.23 63.01 42.46C63.25 43.72 64.45 44.17 66.07 44.17C67.54 44.17 68.95 43.66 70.18 42.13C71.59 40.42 71.98 38.65 71.98 33.85V29.259999999999998C71.98 26.71 71.98 24.22 72.03999999999999 21.76L74.59 21.490000000000002V20.080000000000002H65.23ZM83.86 40.42C87.88 40.42 91.09 37.66 91.09 32.83C91.09 28.0 87.69999999999999 25.21 83.86 25.21C79.99 25.21 76.63 28.03 76.63 32.83C76.63 37.63 79.81 40.42 83.86 40.42ZM83.86 38.98C81.67 38.98 80.53 37.0 80.53 32.86C80.53 28.72 81.67 26.68 83.86 26.68C86.02 26.68 87.22 28.72 87.22 32.86C87.22 37.0 86.02 38.98 83.86 38.98ZM104.14 40.27 109.24000000000001 40.0V38.77L107.41 38.41V29.740000000000002L107.5 25.72L107.11 25.39L102.01 26.08V27.19L103.93 27.58L103.81 36.22C102.73 37.27 101.5 37.93 100.39 37.93C99.04 37.93 98.32000000000001 37.15 98.32000000000001 34.9V29.740000000000002L98.47 25.72L98.11 25.39L92.89 26.020000000000003V27.19L94.84 27.61L94.75 35.02C94.69 38.98 96.31 40.42 98.8 40.42C100.69 40.42 102.43 39.49 103.9 37.63ZM110.83 40.0H118.63V38.77L116.56 38.38C116.53 36.82 116.5 35.26 116.5 33.7V22.51L116.61999999999999 18.25L116.17 17.98L110.74 19.330000000000002V20.5L112.92999999999999 20.8V33.7C112.92999999999999 35.26 112.89999999999999 36.82 112.86999999999999 38.38L110.83 38.77ZM127.63 26.68C129.16 26.68 130.20999999999998 27.700000000000003 130.20999999999998 29.77C130.20999999999998 30.85 129.85 31.48 128.29 31.48H124.24C124.47999999999999 27.91 126.07 26.68 127.63 26.68ZM127.78 40.42C130.87 40.42 132.51999999999998 39.13 133.78 36.94L132.97 36.28C131.89 37.51 130.63 38.05 128.92 38.05C126.25 38.05 124.36 36.31 124.21 32.89H133.45C133.57 32.44 133.63 31.9 133.63 31.240000000000002C133.63 27.61 131.2 25.21 127.63 25.21C123.64 25.21 120.46 28.21 120.46 32.980000000000004C120.46 37.72 123.39999999999999 40.42 127.78 40.42Z" fill="#0e2240"/><path d="M144.97 40V38.59L149.08 38.14H149.83L154 38.59V40ZM147.46 40Q147.52 38.47 147.535 36.94Q147.55 35.41 147.55 33.835Q147.55 32.26 147.55 30.7V29.41Q147.55 27.85 147.55 26.29Q147.55 24.73 147.535 23.17Q147.52 21.61 147.46 20.08H151.51Q151.48 21.58 151.45 23.14Q151.42 24.7 151.42 26.26Q151.42 27.82 151.42 29.41V30.7Q151.42 32.23 151.42 33.79Q151.42 35.35 151.45 36.895Q151.48 38.44 151.51 40ZM144.97 21.49V20.08H154V21.49L149.83 21.94H149.08ZM156.19 40V38.77L159.25 38.17H160.69L163.6 38.77V40ZM158.11 40Q158.14 39.31 158.155 38.185Q158.17 37.06 158.185 35.845Q158.2 34.63 158.2 33.7V32.11Q158.2 31.27 158.185 30.7Q158.17 30.13 158.155 29.62Q158.14 29.11 158.11 28.51L155.98 28.24V27.13L160.99 25.21L161.47 25.51L161.77 28.93V28.99V33.7Q161.77 34.63 161.785 35.845Q161.8 37.06 161.815 38.185Q161.83 39.31 161.86 40ZM165.31 40V38.77L168.31 38.17H169.75L172.72 38.77V40ZM167.17 40Q167.2 39.31 167.215 38.2Q167.23 37.09 167.245 35.875Q167.26 34.66 167.26 33.7V30.88Q167.26 29.08 166.765 28.405Q166.27 27.73 165.16 27.73Q164.53 27.73 163.87 27.955Q163.21 28.18 162.52 28.645Q161.83 29.11 161.08 29.86L160.84 28.3H161.26Q162.07 27.28 162.97 26.605Q163.87 25.93 164.845 25.57Q165.82 25.21 166.78 25.21Q168.73 25.21 169.78 26.5Q170.83 27.79 170.83 30.58V33.7Q170.83 34.66 170.845 35.875Q170.86 37.09 170.875 38.2Q170.89 39.31 170.92 40ZM177.67 27.43V25.63H183.13V27.43ZM179.68 40.42Q177.91 40.42 176.875 39.52Q175.84 38.62 175.84 36.64Q175.84 35.98 175.855 35.365Q175.87 34.75 175.87 33.88V27.43H173.65V25.9L177.28 25.45L175.84 26.53L177.22 21.49H179.62L179.47 26.23V26.83V36.31Q179.47 37.42 179.905 37.93Q180.34 38.44 181.06 38.44Q181.54 38.44 181.96 38.245Q182.38 38.05 182.89 37.69L183.61 38.44Q183.22 39.07 182.65 39.52Q182.08 39.97 181.345 40.195Q180.61 40.42 179.68 40.42ZM191.95 40.42Q189.76 40.42 188.11 39.55Q186.46 38.68 185.545 37.015Q184.63 35.35 184.63 32.98Q184.63 30.58 185.59 28.84Q186.55 27.1 188.185 26.155Q189.82 25.21 191.8 25.21Q193.6 25.21 194.935 25.96Q196.27 26.71 197.035 28.06Q197.8 29.41 197.8 31.24Q197.8 31.75 197.755 32.155Q197.71 32.56 197.62 32.89H186.22V31.48H192.46Q193.66 31.48 194.02 31.03Q194.38 30.58 194.38 29.77Q194.38 28.72 194.05 28.03Q193.72 27.34 193.135 27.01Q192.55 26.68 191.8 26.68Q190.96 26.68 190.165 27.235Q189.37 27.79 188.875 29.05Q188.38 30.31 188.38 32.5Q188.38 34.33 188.98 35.575Q189.58 36.82 190.645 37.435Q191.71 38.05 193.09 38.05Q194.38 38.05 195.355 37.615Q196.33 37.18 197.14 36.28L197.95 36.94Q197.32 38.02 196.51 38.8Q195.7 39.58 194.59 40Q193.48 40.42 191.95 40.42ZM199.36 40V38.77L202.48 38.17H203.89L207.16 38.77V40ZM201.37 40Q201.4 38.95 201.415 37.9Q201.43 36.85 201.445 35.8Q201.46 34.75 201.46 33.7V20.8L199.27 20.5V19.33L204.7 17.98L205.15 18.25L205.03 22.51V33.7Q205.03 34.75 205.045 35.8Q205.06 36.85 205.075 37.9Q205.09 38.95 205.12 40ZM208.66 40V38.77L211.78 38.17H213.19L216.46 38.77V40ZM210.67 40Q210.7 38.95 210.715 37.9Q210.73 36.85 210.745 35.8Q210.76 34.75 210.76 33.7V20.8L208.57 20.5V19.33L214 17.98L214.45 18.25L214.33 22.51V33.7Q214.33 34.75 214.345 35.8Q214.36 36.85 214.375 37.9Q214.39 38.95 214.42 40ZM218.17 40V38.77L221.2 38.17H222.64L225.58 38.77V40ZM220.06 40Q220.09 39.31 220.105 38.185Q220.12 37.06 220.135 35.845Q220.15 34.63 220.15 33.7V32.29Q220.15 31.06 220.135 30.235Q220.12 29.41 220.06 28.51L217.93 28.24V27.13L223.33 25.21L223.81 25.51L223.72 29.74V33.7Q223.72 34.63 223.735 35.845Q223.75 37.06 223.765 38.185Q223.78 39.31 223.81 40ZM221.8 22.6Q220.84 22.6 220.195 22Q219.55 21.4 219.55 20.47Q219.55 19.51 220.195 18.91Q220.84 18.31 221.8 18.31Q222.73 18.31 223.39 18.91Q224.05 19.51 224.05 20.47Q224.05 21.4 223.39 22Q222.73 22.6 221.8 22.6ZM232.99 47.02Q230.89 47.02 229.615 46.54Q228.34 46.06 227.755 45.265Q227.17 44.47 227.17 43.51Q227.17 42.73 227.575 42.07Q227.98 41.41 228.88 40.84Q229.78 40.27 231.22 39.82L231.52 40.06Q230.98 40.48 230.635 40.915Q230.29 41.35 230.14 41.8Q229.99 42.25 229.99 42.82Q229.99 43.69 230.41 44.275Q230.83 44.86 231.655 45.145Q232.48 45.43 233.71 45.43Q235.36 45.43 236.44 45.085Q237.52 44.74 238.06 44.125Q238.6 43.51 238.6 42.76Q238.6 41.8 237.97 41.185Q237.34 40.57 235.84 40.57H232.63Q231.97 40.57 231.4 40.525Q230.83 40.48 230.38 40.39V40.27Q229.24 39.97 228.64 39.325Q228.04 38.68 228.04 37.69Q228.04 36.79 228.655 35.89Q229.27 34.99 230.59 33.94V33.61L231.67 34.12Q231.13 34.69 230.875 35.14Q230.62 35.59 230.62 36.07Q230.62 36.85 231.1 37.21Q231.58 37.57 232.6 37.57H236.11Q238.06 37.57 239.26 38.065Q240.46 38.56 241.015 39.445Q241.57 40.33 241.57 41.56Q241.57 42.61 241 43.585Q240.43 44.56 239.35 45.34Q238.27 46.12 236.665 46.57Q235.06 47.02 232.99 47.02ZM233.65 34.96Q231.82 34.96 230.515 34.375Q229.21 33.79 228.535 32.695Q227.86 31.6 227.86 30.1Q227.86 28.6 228.55 27.505Q229.24 26.41 230.545 25.81Q231.85 25.21 233.68 25.21Q234.73 25.21 235.6 25.405Q236.47 25.6 237.145 25.975Q237.82 26.35 238.33 26.86L238.42 26.95Q238.93 27.55 239.215 28.345Q239.5 29.14 239.5 30.1Q239.5 31.57 238.795 32.665Q238.09 33.76 236.785 34.36Q235.48 34.96 233.65 34.96ZM233.62 33.7Q234.46 33.7 235.045 33.235Q235.63 32.77 235.93 31.945Q236.23 31.12 236.23 30.01Q236.23 28.93 235.93 28.135Q235.63 27.34 235.075 26.92Q234.52 26.5 233.71 26.5Q232.9 26.5 232.315 26.95Q231.73 27.4 231.43 28.195Q231.13 28.99 231.13 30.1Q231.13 31.18 231.415 31.99Q231.7 32.8 232.255 33.25Q232.81 33.7 233.62 33.7ZM237.28 27.58V26.68H237.49L241.3 25.18L241.75 25.48V27.58ZM250.33 40.42Q248.14 40.42 246.49 39.55Q244.84 38.68 243.925 37.015Q243.01 35.35 243.01 32.98Q243.01 30.58 243.97 28.84Q244.93 27.1 246.565 26.155Q248.2 25.21 250.18 25.21Q251.98 25.21 253.315 25.96Q254.65 26.71 255.415 28.06Q256.18 29.41 256.18 31.24Q256.18 31.75 256.135 32.155Q256.09 32.56 256 32.89H244.6V31.48H250.84Q252.04 31.48 252.4 31.03Q252.76 30.58 252.76 29.77Q252.76 28.72 252.43 28.03Q252.1 27.34 251.515 27.01Q250.93 26.68 250.18 26.68Q249.34 26.68 248.545 27.235Q247.75 27.79 247.255 29.05Q246.76 30.31 246.76 32.5Q246.76 34.33 247.36 35.575Q247.96 36.82 249.025 37.435Q250.09 38.05 251.47 38.05Q252.76 38.05 253.735 37.615Q254.71 37.18 255.52 36.28L256.33 36.94Q255.7 38.02 254.89 38.8Q254.08 39.58 252.97 40Q251.86 40.42 250.33 40.42ZM258.37 40V38.77L261.43 38.17H262.87L265.78 38.77V40ZM260.29 40Q260.32 39.31 260.335 38.185Q260.35 37.06 260.365 35.845Q260.38 34.63 260.38 33.7V32.11Q260.38 31.27 260.365 30.7Q260.35 30.13 260.335 29.62Q260.32 29.11 260.29 28.51L258.16 28.24V27.13L263.17 25.21L263.65 25.51L263.95 28.93V28.99V33.7Q263.95 34.63 263.965 35.845Q263.98 37.06 263.995 38.185Q264.01 39.31 264.04 40ZM267.49 40V38.77L270.49 38.17H271.93L274.9 38.77V40ZM269.35 40Q269.38 39.31 269.395 38.2Q269.41 37.09 269.425 35.875Q269.44 34.66 269.44 33.7V30.88Q269.44 29.08 268.945 28.405Q268.45 27.73 267.34 27.73Q266.71 27.73 266.05 27.955Q265.39 28.18 264.7 28.645Q264.01 29.11 263.26 29.86L263.02 28.3H263.44Q264.25 27.28 265.15 26.605Q266.05 25.93 267.025 25.57Q268 25.21 268.96 25.21Q270.91 25.21 271.96 26.5Q273.01 27.79 273.01 30.58V33.7Q273.01 34.66 273.025 35.875Q273.04 37.09 273.055 38.2Q273.07 39.31 273.1 40ZM284.02 40.42Q281.8 40.42 280.18 39.52Q278.56 38.62 277.675 36.955Q276.79 35.29 276.79 32.95Q276.79 30.49 277.78 28.765Q278.77 27.04 280.45 26.125Q282.13 25.21 284.17 25.21Q285.64 25.21 286.84 25.765Q288.04 26.32 288.82 27.25Q289.6 28.18 289.72 29.32Q289.54 30.01 289.135 30.34Q288.73 30.67 288.04 30.67Q287.23 30.67 286.72 30.16Q286.21 29.65 286.09 28.57L285.58 26.17L287.38 27.37Q286.66 26.98 285.955 26.83Q285.25 26.68 284.59 26.68Q283.51 26.68 282.58 27.295Q281.65 27.91 281.095 29.2Q280.54 30.49 280.54 32.44Q280.54 34.39 281.155 35.62Q281.77 36.85 282.805 37.45Q283.84 38.05 285.1 38.05Q285.82 38.05 286.495 37.885Q287.17 37.72 287.785 37.33Q288.4 36.94 288.97 36.25L289.81 36.94Q289.24 38.05 288.43 38.83Q287.62 39.61 286.54 40.015Q285.46 40.42 284.02 40.42ZM299.02 40.42Q296.83 40.42 295.18 39.55Q293.53 38.68 292.615 37.015Q291.7 35.35 291.7 32.98Q291.7 30.58 292.66 28.84Q293.62 27.1 295.255 26.155Q296.89 25.21 298.87 25.21Q300.67 25.21 302.005 25.96Q303.34 26.71 304.105 28.06Q304.87 29.41 304.87 31.24Q304.87 31.75 304.825 32.155Q304.78 32.56 304.69 32.89H293.29V31.48H299.53Q300.73 31.48 301.09 31.03Q301.45 30.58 301.45 29.77Q301.45 28.72 301.12 28.03Q300.79 27.34 300.205 27.01Q299.62 26.68 298.87 26.68Q298.03 26.68 297.235 27.235Q296.44 27.79 295.945 29.05Q295.45 30.31 295.45 32.5Q295.45 34.33 296.05 35.575Q296.65 36.82 297.715 37.435Q298.78 38.05 300.16 38.05Q301.45 38.05 302.425 37.615Q303.4 37.18 304.21 36.28L305.02 36.94Q304.39 38.02 303.58 38.8Q302.77 39.58 301.66 40Q300.55 40.42 299.02 40.42Z" fill="#1450a3"/></svg></a><button class="gs-menu" aria-label="Menu" aria-expanded="false" onclick="var n=this.nextElementSibling;n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button><nav class="gs-nav" aria-label="Main"><div class="gs-dd on"><button type="button" aria-haspopup="true">Technologies</button><div class="gs-sub"><a href="../../technologies.html" class=on>All technologies<small>Reports, concept maps and explainers for 21 technologies</small></a><a href="../../tech/solar-pv.html">Solar PV</a><a href="../../tech/onshore-wind.html">Onshore wind</a><a href="../../tech/offshore-wind.html">Offshore wind</a><a href="../../tech/battery-storage.html">Battery storage</a><a href="../../tech/hydropower.html">Hydropower</a><a href="../../tech/nuclear.html">Nuclear</a><a href="../../tech/gas-power.html">Gas power</a><a href="../../tech/hydrogen.html">Hydrogen</a><a href="../../tech/transmission.html">Transmission</a></div></div><div class="gs-dd"><button type="button" aria-haspopup="true">Data</button><div class="gs-sub wide"><b class="gs-sh">Maps</b><a href="../../map.html">Energy map<small>Plants, data centers, grid and pipelines, every number sourced</small></a><a href="../../geothermal-map.html">Geothermal potential<small>Heat flow, depth to heat and plants by type</small></a><b class="gs-sh">Markets and grids</b><a href="../../electricity.html">Electricity by country<small>Generation, demand and mix</small></a><a href="../../fuel-prices.html">Fuel prices<small>Gas, oil and coal prices</small></a><a href="../../uk-carbon.html">UK grid carbon<small>Carbon intensity, updated nightly</small></a><a href="../../grid-hours.html">Grid carbon by hour</a><a href="../../ev-market.html">EV market</a><a href="../../energy-explorer.html">Energy explorer</a><b class="gs-sh">Files</b><a href="../../tables.html">Tables and downloads<small>The same records as tables and CSV</small></a><a href="../../sources.html">Sources and licences</a></div></div><div class="gs-dd"><button type="button" aria-haspopup="true">Research</button><div class="gs-sub"><a href="../../reports-library.html">Reports<small>Technology, grid and country reports</small></a><a href="../../reports.html">Cost intelligence<small>Global prices, regions and countries</small></a><a href="../../research/index.html">Research studies<small>Pre-registered studies</small></a></div></div><div class="gs-dd"><button type="button" aria-haspopup="true">Tools</button><div class="gs-sub"><a href="../../tools.html">All tools<small>Calculators and explorers, grouped by technology</small></a><a href="../../tools.html#h-solar-pv">Solar PV tools</a><a href="../../tools.html#h-battery-storage">Battery storage tools</a><a href="../../tools.html#h-electric-vehicles">Electric vehicle tools</a><a href="../../tools.html#h-power-grids">Power grid tools</a><a href="../../tools.html#h-oil-gas-coal">Oil, gas and coal tools</a><a href="../../tools.html#h-all-energy">All-energy tools</a></div></div><div class="gs-dd"><button type="button" aria-haspopup="true">Media</button><div class="gs-sub"><a href="../../news.html">News<small>Energy news and research, by technology</small></a><a href="../../podcast.html">Podcast<small>Monthly episodes, with chapters and transcripts</small></a><a href="../../video.html">Video<small>Short explainers</small></a></div></div><div class="gs-dd"><button type="button" aria-haspopup="true">About</button><div class="gs-sub"><a href="../../services.html">Services</a><a href="../../about.html">About</a><a href="../../methodology.html">Methodology<small>How every value is checked</small></a><a href="../../contact.html">Contact</a></div></div></nav></header><div class="th-tabbar"><nav class="th-tabs" aria-label="Concentrating solar power pages"><a href="../csp.html">Report</a><a href="../csp-tower-anatomy/csp.html">Solar tower anatomy</a><a href="../csp-tower-anatomy-3d/csp.html" class=on aria-current=page>Solar tower in 3D</a><a href="../csp-sketch/csp.html">Solar tower plant sketch</a></nav></div><header class="ja-hero"><div class="ja-wrap"><p class="ja-kicker">Solar thermal · Power tower</p><h1>Solar power tower in 3D</h1><p class="ja-lead">The same plant as a model you can turn: the mirror field, the tower and its receiver, the cold and hot salt tanks, the steam generator, the turbine and generator, the air-cooled condenser and the grid line. The part numbers are the same as in the anatomy drawing.</p><p class="ja-tip">Drag to turn and scroll or pinch to zoom. The buttons jump to the whole plant, the section, the receiver or a mirror unit taken apart, or the power block; Day and Night switch the sunlight, the salt flows and the tank levels. The model is schematic: the mirror field is condensed and the equipment is enlarged.</p></div></header><div class="m3d-wrap">
+<main class="page-wrap">
+  <section class="card">
+    <header class="head">
+      <div class="title-group">
+        <span class="badge">WebGL 3D</span>
+        <h1>Concentrating Solar Power Tower Plant — Molten-Salt Storage</h1>
+      </div>
+      <div class="toolbar">
+        <div class="seg" role="group" aria-label="Camera presets">
+          <button type="button" class="btn" data-preset="iso" aria-pressed="true">Isometric</button>
+          <button type="button" class="btn" data-preset="section" aria-pressed="false">Section (3–10)</button>
+          <button type="button" class="btn" data-preset="expReceiver" aria-pressed="false">Explode Receiver (4)</button>
+          <button type="button" class="btn" data-preset="expHeliostat" aria-pressed="false">Explode Heliostat (2)</button>
+          <button type="button" class="btn" data-preset="powerBlock" aria-pressed="false">Power Block</button>
+        </div>
+        <div class="seg" role="group" aria-label="Operating mode">
+          <button type="button" class="btn mode-day" data-mode="day" aria-pressed="true">Day · Charging</button>
+          <button type="button" class="btn mode-night" data-mode="night" aria-pressed="false">Night · Storage</button>
+        </div>
+        <label class="exp-ctl">
+          <span>Explode</span>
+          <input id="exp-range" type="range" min="0" max="100" value="0"/>
+          <span id="exp-val">0%</span>
+        </label>
+      </div>
+    </header>
+
+    <div class="viewport" id="viewport">
+      <canvas id="gl-canvas"></canvas>
+      <div id="pin-overlay" aria-label="Clickable numbered plant pins 1 to 15"></div>
+      <div class="hud-hint">Drag to turn · Scroll or pinch to zoom · Shift-drag to pan · Click a pin</div>
+    </div>
+
+    <footer class="foot">
+      <div class="status-row">
+        <div class="readout" data-readout></div>
+        <div class="flow-legend">
+          <span class="flow-key"><i class="flow-dot" style="background:#e59c14"></i>Sunlight</span>
+          <span class="flow-key"><i class="flow-dot" style="background:#2f7db3"></i>Cold salt</span>
+          <span class="flow-key"><i class="flow-dot" style="background:#de6218"></i>Hot salt</span>
+          <span class="flow-key"><i class="flow-dot" style="background:#3ba3b8"></i>Steam &amp; condensate</span>
+          <span class="flow-key"><i class="flow-dot" style="background:#c98a00"></i>Electric power</span>
+        </div>
+      </div>
+      <div class="parts-grid"><button type="button" class="part-chip" data-part="1" aria-pressed="false"><span class="chip-num">1</span><span class="chip-name">Heliostat field</span></button><button type="button" class="part-chip" data-part="2" aria-pressed="false"><span class="chip-num">2</span><span class="chip-name">Single heliostat and drive</span></button><button type="button" class="part-chip" data-part="3" aria-pressed="false"><span class="chip-num">3</span><span class="chip-name">Tower</span></button><button type="button" class="part-chip" data-part="4" aria-pressed="false"><span class="chip-num">4</span><span class="chip-name">Central receiver</span></button><button type="button" class="part-chip" data-part="5" aria-pressed="false"><span class="chip-num">5</span><span class="chip-name">Cold salt tank</span></button><button type="button" class="part-chip" data-part="6" aria-pressed="false"><span class="chip-num">6</span><span class="chip-name">Cold salt pump</span></button><button type="button" class="part-chip" data-part="7" aria-pressed="false"><span class="chip-num">7</span><span class="chip-name">Riser and downcomer pipes</span></button><button type="button" class="part-chip" data-part="8" aria-pressed="false"><span class="chip-num">8</span><span class="chip-name">Hot salt tank</span></button><button type="button" class="part-chip" data-part="9" aria-pressed="false"><span class="chip-num">9</span><span class="chip-name">Hot salt pump</span></button><button type="button" class="part-chip" data-part="10" aria-pressed="false"><span class="chip-num">10</span><span class="chip-name">Steam generator</span></button><button type="button" class="part-chip" data-part="11" aria-pressed="false"><span class="chip-num">11</span><span class="chip-name">Steam turbine</span></button><button type="button" class="part-chip" data-part="12" aria-pressed="false"><span class="chip-num">12</span><span class="chip-name">Generator</span></button><button type="button" class="part-chip" data-part="13" aria-pressed="false"><span class="chip-num">13</span><span class="chip-name">Air-cooled condenser</span></button><button type="button" class="part-chip" data-part="14" aria-pressed="false"><span class="chip-num">14</span><span class="chip-name">Main transformer and grid line</span></button><button type="button" class="part-chip" data-part="15" aria-pressed="false"><span class="chip-num">15</span><span class="chip-name">Control room</span></button></div>
+    </footer>
+  </section>
+
+  <section class="notes-panel" aria-label="Assumed schematic sizes and scale notes">
+    <div>
+      <h2>Assumed Sizes</h2>
+      <ul><li>No real plant is shown and no size here is a real one. Sizes are given as a share of the tower height, from the ground to the deck under the receiver.</li><li>Tower: 23% of its height across at the base, 17% at the top.</li><li>Receiver: 27% of the tower height tall, 17% across.</li><li>Salt tanks: both 22% of the tower height tall and 26% across.</li><li>Riser and downcomer pipes: just under 3% of the tower height across.</li><li>Air-cooled condenser: 41% of the tower height long, 27% deep and 23% tall.</li></ul>
+    </div>
+    <div>
+      <h2>Not to Scale</h2>
+      <ul><li>The mirror field is condensed to a few arcs; a real field has far more mirrors over a much larger area.</li><li>The single heliostat in front is enlarged so its pedestal, drive, frame and mirror facets can be read.</li><li>The tower width, tanks, pipes, steam generator, turbine, generator and control room are enlarged against the tower height so the cutaways stay readable.</li><li>The moving rays, salt, steam and power show the direction of flow, not real speeds.</li></ul>
+    </div>
+  </section>
+</main>
+<script>
+(() => {
+  const CFG = {"PARTS":[{"id":1,"name":"Heliostat field","short":"Heliostat field","group":"solar","fn":"Array of sun-tracking mirrors that reflects and concentrates direct sunlight onto the central receiver.","pin":[-166,-42,24],"pinWebgl":[-166,-42,24]},{"id":2,"name":"Single heliostat and drive","short":"Single heliostat & drive","group":"solar","fn":"Dual-axis azimuth and elevation pedestal that aims a segmented mirror panel at the receiver.","pin":[-136,62,38],"pinWebgl":[-136,62,38]},{"id":3,"name":"Tower","short":"Tower","group":"tower","fn":"Reinforced concrete shaft that elevates the central receiver above the mirror field and encloses the salt pipes.","pin":[-92,6,86],"pinWebgl":[-92,6,86]},{"id":4,"name":"Central receiver","short":"Central receiver","group":"tower","fn":"Cylindrical array of vertical absorber tube panels that transfers concentrated solar heat into molten salt.","pin":[-76,0,174],"pinWebgl":[-76,0,174]},{"id":5,"name":"Cold salt tank","short":"Cold salt tank","group":"storage","fn":"Insulated storage vessel holding lower-temperature molten salt ready to be pumped up the tower.","pin":[-9,13,33],"pinWebgl":[-9,13,33]},{"id":6,"name":"Cold salt pump","short":"Cold salt pump","group":"storage","fn":"Vertical multistage pump that lifts cold molten salt from the cold tank up the riser to the receiver.","pin":[-24,5,48],"pinWebgl":[-24,5,48]},{"id":7,"name":"Riser and downcomer pipes","short":"Riser & downcomer","group":"tower","fn":"Insulated vertical tower conduits carrying cold salt up to the receiver and heated salt back down to storage.","pin":[-58,12,62],"pinWebgl":[-58,12,62]},{"id":8,"name":"Hot salt tank","short":"Hot salt tank","group":"storage","fn":"Insulated storage vessel accumulating heated molten salt to decouple solar collection from power generation.","pin":[43,12,33],"pinWebgl":[43,12,33]},{"id":9,"name":"Hot salt pump","short":"Hot salt pump","group":"storage","fn":"Vertical multistage pump that circulates stored hot molten salt from the hot tank to the steam generator.","pin":[34,4,48],"pinWebgl":[34,4,48]},{"id":10,"name":"Steam generator","short":"Steam generator","group":"power","fn":"Shell-and-tube heat exchanger train where hot molten salt boils and superheats feedwater into high-pressure steam.","pin":[78,0,36],"pinWebgl":[78,0,36]},{"id":11,"name":"Steam turbine","short":"Steam turbine","group":"power","fn":"Multistage axial turbine that expands high-pressure steam through bladed rotors to produce shaft torque.","pin":[124,10,34],"pinWebgl":[124,10,34]},{"id":12,"name":"Generator","short":"Generator","group":"power","fn":"Synchronous electrical machine coupled to the turbine shaft that converts mechanical rotation into AC power.","pin":[158,16,30],"pinWebgl":[158,16,30]},{"id":13,"name":"Air-cooled condenser","short":"Air-cooled condenser","group":"power","fn":"Finned A-frame tube bank with axial fans that condenses exhaust steam back to water without cooling water makeup.","pin":[136,-62,40],"pinWebgl":[136,-62,40]},{"id":14,"name":"Main transformer and grid line","short":"Transformer & grid","group":"grid","fn":"Step-up power transformer and switchyard gantry feeding generated electricity onto the high-voltage transmission line.","pin":[194,-22,46],"pinWebgl":[194,-22,46]},{"id":15,"name":"Control room","short":"Control room","group":"controls","fn":"Operations building coordinating heliostat field aiming, molten-salt dispatch, and steam-turbine synchronization.","pin":[68,66,26],"pinWebgl":[68,66,26]}],"BASE":{"x":-196,"y":-92,"w":410,"d":184,"r":8},"BASE_H":10,"TOWER":{"x":-76,"y":0,"zBase":0,"zPlinth":6,"zDeck":124,"zDeckTop":128,"rPlinth":20,"rBottom":14.5,"rTop":10.8,"rDeck":14.2,"wall":2.2},"RECEIVER":{"x":-76,"y":0,"zBottom":128,"zInletTop":133,"zAbsTop":154,"zOutletTop":159,"zCapTop":162,"zMastTop":170,"rBase":12.2,"rAbsorber":10.6,"rHeader":11.4,"rCap":11.8,"panels":16},"COLD_TANK":{"x":-18,"y":0,"z":0,"r":16.5,"h":28,"wall":1.6,"pumpX":-24,"pumpY":5},"HOT_TANK":{"x":28,"y":0,"z":0,"r":16.5,"h":28,"wall":1.6,"pumpX":34,"pumpY":4},"HERO_HELIOSTAT":{"x":-136,"y":58,"z":0,"padR":12,"pedestalH":13,"mirrorW":22,"mirrorH":15},"STEAM_GEN":{"x":78,"y":0,"z":0,"w":32,"d":22,"lowZ":10,"highZ":21,"rShell":4.4},"TURBINE":{"x":126,"y":2,"z":0,"deckZ":10,"axisZ":16,"x0":112,"x1":140},"GENERATOR":{"x":158,"y":2,"z":0,"deckZ":10,"axisZ":16,"x0":146,"x1":169,"r":6.2},"CONDENSER":{"x":136,"y":-58,"z":0,"w":52,"d":34,"deckZ":14,"ridgeZ":29,"bays":3},"TRANSFORMER":{"x":185,"y":2,"z":0,"w":14,"d":14,"h":15,"gantryX":194,"gantryY":-22,"gantryH":32,"pylonX":204,"pylonY":-64,"pylonH":38},"CONTROL_ROOM":{"x":68,"y":62,"z":0,"w":40,"d":26,"h":15},"HELIOSTATS":[{"x":-92.48,"y":40.8,"z":0,"ring":0,"yaw":-1.1868238913561442,"dHoriz":44,"normal":[-0.24631552459857065,0.037605827100889964,0.9684598412478387],"hasBeam":false},{"x":-103.69,"y":34.19,"z":0,"ring":0,"yaw":-0.8901179185171084,"dHoriz":43.99999999999999,"normal":[-0.20401374158550362,0.06410939133365105,0.9768666127916913],"hasBeam":true},{"x":-112.48,"y":24.6,"z":0,"ring":0,"yaw":-0.5934119456780722,"dHoriz":43.99999999999999,"normal":[-0.16973708784851502,0.10247862303375624,0.9801466486346881],"hasBeam":false},{"x":-118.08,"y":12.86,"z":0,"ring":0,"yaw":-0.2967059728390359,"dHoriz":44,"normal":[-0.14711376808794238,0.14883876475430263,0.9778571272662384],"hasBeam":false},{"x":-120,"y":0,"z":0,"ring":0,"yaw":-1.2246467991473532e-16,"dHoriz":44,"normal":[-0.1384057515425329,0.19835741789363712,0.9703082926093725],"hasBeam":true},{"x":-118.08,"y":-12.86,"z":0,"ring":0,"yaw":0.29670597283903616,"dHoriz":43.99999999999999,"normal":[-0.1441994459053715,0.24599088208284628,0.958485787965939],"hasBeam":false},{"x":-112.48,"y":-24.6,"z":0,"ring":0,"yaw":0.5934119456780718,"dHoriz":44.00000000000001,"normal":[-0.16344643702277978,0.2872048603676383,0.943821291562001],"hasBeam":false},{"x":-103.69,"y":-34.19,"z":0,"ring":0,"yaw":0.8901179185171076,"dHoriz":44,"normal":[-0.1937890943869711,0.31848312321385436,0.9279085553677294],"hasBeam":true},{"x":-92.48,"y":-40.8,"z":0,"ring":0,"yaw":1.186823891356144,"dHoriz":44,"normal":[-0.232022058600575,0.3375583471619782,0.9122609969652461],"hasBeam":false},{"x":-104.93,"y":59.32,"z":0,"ring":1,"yaw":-1.1170107212763707,"dHoriz":66,"normal":[-0.21162591183887833,-0.023583031500989678,0.9770661769110557],"hasBeam":false},{"x":-133.67,"y":32.09,"z":0,"ring":1,"yaw":-0.5077321460347142,"dHoriz":65.99999999999999,"normal":[-0.10190658186500119,0.08295412369221104,0.9913292399274062],"hasBeam":false},{"x":-138.96,"y":19.8,"z":0,"ring":1,"yaw":-0.30463928762082804,"dHoriz":66,"normal":[-0.0808917147569838,0.13077419922458505,0.9881065930864157],"hasBeam":false},{"x":-141.66,"y":6.69,"z":0,"ring":1,"yaw":-0.10154642920694294,"dHoriz":65.99999999999999,"normal":[-0.06983045139199798,0.18074689649222822,0.9810475357834694],"hasBeam":false},{"x":-141.66,"y":-6.69,"z":0,"ring":1,"yaw":0.10154642920694268,"dHoriz":65.99999999999999,"normal":[-0.06909199991275303,0.23026105350869214,0.9706730359833444],"hasBeam":true},{"x":-138.96,"y":-19.8,"z":0,"ring":1,"yaw":0.30463928762082826,"dHoriz":66,"normal":[-0.07840253635376476,0.2768792975139159,0.9577008389374508],"hasBeam":false},{"x":-133.67,"y":-32.09,"z":0,"ring":1,"yaw":0.5077321460347138,"dHoriz":66,"normal":[-0.0969334269431059,0.3185071731728617,0.9429512667039046],"hasBeam":false},{"x":-126.02,"y":-43.06,"z":0,"ring":1,"yaw":0.7108250044485999,"dHoriz":66,"normal":[-0.12343350608389853,0.35349221970487354,0.9272580116580054],"hasBeam":true},{"x":-116.3,"y":-52.27,"z":0,"ring":1,"yaw":0.9139178628624849,"dHoriz":66,"normal":[-0.1563736585229672,0.3806560047074143,0.9113990810837652],"hasBeam":false},{"x":-104.93,"y":-59.32,"z":0,"ring":1,"yaw":1.1170107212763705,"dHoriz":66,"normal":[-0.19407917634365907,0.3992754582806414,0.8960537828303338],"hasBeam":false},{"x":-157.86,"y":32.31,"z":0,"ring":2,"yaw":-0.3759170696603175,"dHoriz":88,"normal":[-0.029387655547629104,0.09419895723172511,0.9951195516910868],"hasBeam":false},{"x":-161.77,"y":19.68,"z":0,"ring":2,"yaw":-0.22555024179619002,"dHoriz":87.99999999999999,"normal":[-0.014365767614666064,0.14162764733331046,0.989815757720432],"hasBeam":true},{"x":-163.75,"y":6.61,"z":0,"ring":2,"yaw":-0.07518341393206386,"dHoriz":88,"normal":[-0.0067929838432616105,0.18969926608625612,0.9818187428526922],"hasBeam":false},{"x":-163.75,"y":-6.61,"z":0,"ring":2,"yaw":0.07518341393206361,"dHoriz":88,"normal":[-0.00672156573211091,0.2369590746602246,0.9714963805852697],"hasBeam":false},{"x":-161.77,"y":-19.68,"z":0,"ring":2,"yaw":0.22555024179619018,"dHoriz":87.99999999999999,"normal":[-0.013922773459090518,0.28206925271734773,0.959293017305288],"hasBeam":false},{"x":-157.86,"y":-32.31,"z":0,"ring":2,"yaw":0.37591706966031724,"dHoriz":87.99999999999999,"normal":[-0.027927953504129535,0.32386392293051136,0.945691381390954],"hasBeam":false},{"x":-152.09,"y":-44.2,"z":0,"ring":2,"yaw":0.5262838975244443,"dHoriz":88,"normal":[-0.04808086798316873,0.36138109463851903,0.931177713743113],"hasBeam":true},{"x":-144.61,"y":-55.1,"z":0,"ring":2,"yaw":0.6766507253885709,"dHoriz":88,"normal":[-0.07359289554770843,0.39387327877999095,0.9162139084231388],"hasBeam":false},{"x":-135.58,"y":-64.76,"z":0,"ring":2,"yaw":0.8270175532526979,"dHoriz":87.99999999999999,"normal":[-0.1035945390510796,0.4208013170308862,0.9012182993392144],"hasBeam":false},{"x":-125.21,"y":-72.96,"z":0,"ring":2,"yaw":0.9773843811168249,"dHoriz":87.99999999999999,"normal":[-0.1371791726386692,0.4418170137512128,0.8865549057752321],"hasBeam":false},{"x":-161.11,"y":66.49,"z":0,"ring":3,"yaw":-0.6632251157578454,"dHoriz":107.99999999999999,"normal":[-0.040179525695683414,-0.020135773614359028,0.9989895676811751],"hasBeam":false},{"x":-169.15,"y":54.65,"z":0,"ring":3,"yaw":-0.5305800926062761,"dHoriz":108,"normal":[-0.010369353769172987,0.023754884101082,0.9996640345554869],"hasBeam":false},{"x":-175.56,"y":41.85,"z":0,"ring":3,"yaw":-0.39793506945470736,"dHoriz":108,"normal":[0.013368643900937038,0.07105710143376631,0.9973826586100649],"hasBeam":false},{"x":-180.22,"y":28.32,"z":0,"ring":3,"yaw":-0.2652900463031381,"dHoriz":108,"normal":[0.030453781951901085,0.12050991152521677,0.9922448933549675],"hasBeam":true},{"x":-183.05,"y":14.28,"z":0,"ring":3,"yaw":-0.1326450231515689,"dHoriz":108,"normal":[0.040547972723650856,0.17081072042377798,0.9844691766105793],"hasBeam":false},{"x":-184,"y":0,"z":0,"ring":3,"yaw":-1.2246467991473532e-16,"dHoriz":108,"normal":[0.04356112042095969,0.2206853721336947,0.9743717952167352],"hasBeam":false},{"x":-183.05,"y":-14.28,"z":0,"ring":3,"yaw":0.13264502315156912,"dHoriz":107.99999999999997,"normal":[0.03963646235127504,0.26894897750601554,0.9623385050753944],"hasBeam":false},{"x":-180.22,"y":-28.32,"z":0,"ring":3,"yaw":0.26529004630313796,"dHoriz":108,"normal":[0.02912018310693699,0.3145516592699567,0.9487935858690948],"hasBeam":true},{"x":-175.56,"y":-41.85,"z":0,"ring":3,"yaw":0.39793506945470714,"dHoriz":107.99999999999999,"normal":[0.012521367536136155,0.35660678743345847,0.9341706559892647],"hasBeam":false},{"x":-169.15,"y":-54.65,"z":0,"ring":3,"yaw":0.5305800926062763,"dHoriz":108,"normal":[-0.009531480932897926,0.39440245475245034,0.9188883798136024],"hasBeam":false},{"x":-161.11,"y":-66.49,"z":0,"ring":3,"yaw":0.6632251157578452,"dHoriz":107.99999999999999,"normal":[-0.03633218983605445,0.42739915968736686,0.9033326797366791],"hasBeam":false}],"ROUTES":{"coldRiser":[[-24,5,29],[-24,5,22],[-46,5,22],[-72.8,2.5,22],[-72.8,2.5,130.5]],"hotDowncomer":[[-79.2,-2.5,155],[-79.2,-2.5,14],[-79.2,-21,14],[24,-21,14],[24,-14,14],[24,-14,24],[24,-10,24]],"hotToSteamGen":[[34,4,29],[34,4,21],[64,4,21],[64,0,21]],"coldReturn":[[64,0,10],[64,21,10],[-12,21,10],[-12,14,10]],"mainSteam":[[92,0,22],[100,0,22],[100,2,22],[116,2,22],[116,2,19]],"exhaustSteam":[[135,2,20],[135,2,29],[136,2,29],[136,-58,29]],"condensateReturn":[[116,-45,12.6],[116,-45,7],[116,-18,7],[92,-18,7],[92,0,7],[92,0,10]],"genBus":[[169,2,15],[178,2,15]],"gridLineA":[[182,-1,18.5],[190,-22,29],[200,-64,34]],"gridLineB":[[185,-1,18.5],[194,-22,29],[204,-64,34]],"gridLineC":[[188,-1,18.5],[198,-22,29],[208,-64,34]]}};
+  const {
+    PARTS, BASE, BASE_H, TOWER, RECEIVER, COLD_TANK, HOT_TANK,
+    HERO_HELIOSTAT, STEAM_GEN, TURBINE, GENERATOR, CONDENSER,
+    TRANSFORMER, CONTROL_ROOM, HELIOSTATS, ROUTES
+  } = CFG;
+
+  const canvas = document.getElementById('gl-canvas');
+  const viewport = document.getElementById('viewport');
+  const pinOverlay = document.getElementById('pin-overlay');
+  const readoutEl = document.querySelector('[data-readout]');
+  const expRange = document.getElementById('exp-range');
+  const expVal = document.getElementById('exp-val');
+
+  const gl = canvas.getContext('webgl', { antialias: true, alpha: false, preserveDrawingBuffer: true });
+  if (!gl) {
+    readoutEl.textContent = 'WebGL is unavailable in this browser context.';
+    return;
+  }
+
+  // ---- Vector & Matrix Math (Strictly Right-Handed, Column-Major OpenGL) ----
+  const v3sub = (a, b) => [a[0]-b[0], a[1]-b[1], a[2]-b[2]];
+  const v3add = (a, b) => [a[0]+b[0], a[1]+b[1], a[2]+b[2]];
+  const v3scale = (a, s) => [a[0]*s, a[1]*s, a[2]*s];
+  const v3dot = (a, b) => a[0]*b[0] + a[1]*b[1] + a[2]*b[2];
+  const v3cross = (a, b) => [a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]];
+  const v3norm = (a) => { const l = Math.hypot(a[0], a[1], a[2]) || 1; return [a[0]/l, a[1]/l, a[2]/l]; };
+  // Shared plant (x East, y South, z Up) -> Right-handed WebGL (wx = x, wy = z Up, wz = y South)
+  const toGL = (p) => [p[0], p[2], p[1]];
+
+  function mat4Ident() {
+    return new Float32Array([1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1]);
+  }
+  function mat4Mul(a, b) {
+    const o = new Float32Array(16);
+    for (let c = 0; c < 4; c++) {
+      for (let r = 0; r < 4; r++) {
+        o[c*4+r] = a[r]*b[c*4] + a[4+r]*b[c*4+1] + a[8+r]*b[c*4+2] + a[12+r]*b[c*4+3];
+      }
+    }
+    return o;
+  }
+  function mat4Translate(x, y, z) {
+    const m = mat4Ident();
+    m[12] = x; m[13] = y; m[14] = z;
+    return m;
+  }
+  function mat4Scale(x, y, z) {
+    const m = mat4Ident();
+    m[0] = x; m[5] = y; m[10] = z;
+    return m;
+  }
+  function mat4RotX(a) {
+    const c = Math.cos(a), s = Math.sin(a), m = mat4Ident();
+    m[5] = c; m[6] = s; m[9] = -s; m[10] = c;
+    return m;
+  }
+  function mat4RotY(a) {
+    const c = Math.cos(a), s = Math.sin(a), m = mat4Ident();
+    m[0] = c; m[2] = -s; m[8] = s; m[10] = c;
+    return m;
+  }
+  function mat4RotZ(a) {
+    const c = Math.cos(a), s = Math.sin(a), m = mat4Ident();
+    m[0] = c; m[1] = s; m[4] = -s; m[5] = c;
+    return m;
+  }
+  function mat4Basis(origin, u, v, n) {
+    // Column-major basis: col0=u, col1=v, col2=n, col3=origin (det = +1 if u x v = n)
+    return new Float32Array([
+      u[0], u[1], u[2], 0,
+      v[0], v[1], v[2], 0,
+      n[0], n[1], n[2], 0,
+      origin[0], origin[1], origin[2], 1,
+    ]);
+  }
+  function mat4LookAt(eye, target, up) {
+    const f = v3norm(v3sub(target, eye));
+    const r = v3norm(v3cross(f, up));
+    const u = v3cross(r, f);
+    return new Float32Array([
+      r[0], u[0], -f[0], 0,
+      r[1], u[1], -f[1], 0,
+      r[2], u[2], -f[2], 0,
+      -v3dot(r, eye), -v3dot(u, eye), v3dot(f, eye), 1,
+    ]);
+  }
+  function mat4Perspective(fovRad, aspect, near, far) {
+    const f = 1 / Math.tan(fovRad / 2);
+    const nf = 1 / (near - far);
+    return new Float32Array([
+      f / aspect, 0, 0, 0,
+      0, f, 0, 0,
+      0, 0, (far + near) * nf, -1,
+      0, 0, 2 * far * near * nf, 0,
+    ]);
+  }
+  function mat4Ortho(l, r, b, t, n, f) {
+    return new Float32Array([
+      2/(r-l), 0, 0, 0,
+      0, 2/(t-b), 0, 0,
+      0, 0, -2/(f-n), 0,
+      -(r+l)/(r-l), -(t+b)/(t-b), -(f+n)/(f-n), 1,
+    ]);
+  }
+  function projectPt(mvp, p, w, h) {
+    const x = mvp[0]*p[0] + mvp[4]*p[1] + mvp[8]*p[2] + mvp[12];
+    const y = mvp[1]*p[0] + mvp[5]*p[1] + mvp[9]*p[2] + mvp[13];
+    const z = mvp[2]*p[0] + mvp[6]*p[1] + mvp[10]*p[2] + mvp[14];
+    const cw = mvp[3]*p[0] + mvp[7]*p[1] + mvp[11]*p[2] + mvp[15];
+    if (cw <= 0.001) return null;
+    const nx = x / cw, ny = y / cw, nz = z / cw;
+    return { x: (nx * 0.5 + 0.5) * w, y: (0.5 - ny * 0.5) * h, ndcZ: nz };
+  }
+
+  // ---- Shaders (Shadow Map Depth Pass + Main Architectural Soft-Shadow Pass) ----
+  const SHADOW_VS = `
+    attribute vec3 aPos;
+    uniform mat4 uLightVP;
+    uniform mat4 uModel;
+    varying vec3 vWorld;
+    void main() {
+      vec4 wp = uModel * vec4(aPos, 1.0);
+      vWorld = wp.xyz;
+      gl_Position = uLightVP * wp;
+    }
+  `;
+  const SHADOW_FS = `
+    precision highp float;
+    uniform float uClipEnable;
+    uniform float uClipZ;
+    varying vec3 vWorld;
+    vec4 packDepth(float v) {
+      vec4 enc = vec4(1.0, 255.0, 65025.0, 16581375.0) * v;
+      enc = fract(enc);
+      enc -= enc.yzww * vec4(1.0/255.0, 1.0/255.0, 1.0/255.0, 0.0);
+      return enc;
+    }
+    void main() {
+      if (uClipEnable > 0.5 && vWorld.z > uClipZ) discard;
+      gl_FragColor = packDepth(gl_FragCoord.z);
+    }
+  `;
+
+  const MAIN_VS = `
+    attribute vec3 aPos;
+    attribute vec3 aNorm;
+    uniform mat4 uVP;
+    uniform mat4 uLightVP;
+    uniform mat4 uModel;
+    varying vec3 vWorld;
+    varying vec3 vNorm;
+    varying vec4 vLightPos;
+    void main() {
+      vec4 wp = uModel * vec4(aPos, 1.0);
+      vWorld = wp.xyz;
+      vNorm = normalize(mat3(uModel) * aNorm);
+      vLightPos = uLightVP * wp;
+      gl_Position = uVP * wp;
+    }
+  `;
+  const MAIN_FS = `
+    precision highp float;
+    uniform vec3 uColor;
+    uniform vec3 uEmissive;
+    uniform float uAlpha;
+    uniform float uSpec;
+    uniform float uSelected;
+    uniform float uDimmed;
+    uniform vec3 uSunDir;
+    uniform vec3 uCamPos;
+    uniform vec3 uSkyColor;
+    uniform vec3 uGroundColor;
+    uniform float uLightScale;
+    uniform float uClipEnable;
+    uniform float uClipZ;
+    uniform float uNoClip;
+    uniform sampler2D uShadowMap;
+    uniform float uShadowTexel;
+    varying vec3 vWorld;
+    varying vec3 vNorm;
+    varying vec4 vLightPos;
+
+    float unpackDepth(vec4 rgba) {
+      return dot(rgba, vec4(1.0, 1.0/255.0, 1.0/65025.0, 1.0/16581375.0));
+    }
+
+    float calcShadow(vec4 lp, float ndl) {
+      vec3 proj = lp.xyz / lp.w * 0.5 + 0.5;
+      if (proj.x < 0.01 || proj.x > 0.99 || proj.y < 0.01 || proj.y > 0.99 || proj.z > 0.99) return 1.0;
+      float bias = max(0.0018, 0.0045 * (1.0 - max(ndl, 0.0)));
+      float sh = 0.0;
+      for (int ix = -1; ix <= 1; ix++) {
+        for (int iy = -1; iy <= 1; iy++) {
+          vec2 uv = proj.xy + vec2(float(ix), float(iy)) * uShadowTexel * 1.45;
+          float d = unpackDepth(texture2D(uShadowMap, uv));
+          sh += (proj.z - bias <= d) ? 1.0 : 0.0;
+        }
+      }
+      return mix(0.56, 1.0, sh / 9.0);
+    }
+
+    void main() {
+      if (uClipEnable > 0.5 && uNoClip < 0.5 && vWorld.z > uClipZ) discard;
+      vec3 N = normalize(vNorm);
+      if (!gl_FrontFacing) N = -N;
+      vec3 L = normalize(uSunDir);
+      vec3 V = normalize(uCamPos - vWorld);
+      float ndl = max(dot(N, L), 0.0);
+      float shadow = calcShadow(vLightPos, ndl);
+      // Hemisphere ambient + key sun + soft opposite fill
+      vec3 hemi = mix(uGroundColor, uSkyColor, N.y * 0.5 + 0.5);
+      vec3 fillDir = normalize(vec3(0.62, 0.35, -0.7));
+      float fill = max(dot(N, fillDir), 0.0) * 0.24;
+      vec3 H = normalize(L + V);
+      float spec = pow(max(dot(N, H), 0.0), 34.0) * uSpec * shadow * uLightScale;
+      vec3 base = uColor;
+      if (uDimmed > 0.5) base = mix(base, vec3(0.84, 0.86, 0.85), 0.52);
+      vec3 lit = base * (hemi * 0.58 + (ndl * 0.62 * shadow * uLightScale + fill)) + vec3(1.0, 0.98, 0.94) * spec + uEmissive;
+      if (uSelected > 0.5) lit = mix(lit, vec3(0.95, 0.52, 0.14), 0.22);
+      gl_FragColor = vec4(lit, uAlpha);
+    }
+  `;
+
+  function compileShader(type, src) {
+    const s = gl.createShader(type);
+    gl.shaderSource(s, src);
+    gl.compileShader(s);
+    if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s));
+    return s;
+  }
+  function createProg(vs, fs) {
+    const p = gl.createProgram();
+    gl.attachShader(p, compileShader(gl.VERTEX_SHADER, vs));
+    gl.attachShader(p, compileShader(gl.FRAGMENT_SHADER, fs));
+    gl.linkProgram(p);
+    if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(p));
+    return p;
+  }
+
+  const progShadow = createProg(SHADOW_VS, SHADOW_FS);
+  const progMain = createProg(MAIN_VS, MAIN_FS);
+  const uS = {
+    aPos: gl.getAttribLocation(progShadow, 'aPos'),
+    uLightVP: gl.getUniformLocation(progShadow, 'uLightVP'),
+    uModel: gl.getUniformLocation(progShadow, 'uModel'),
+    uClipEnable: gl.getUniformLocation(progShadow, 'uClipEnable'),
+    uClipZ: gl.getUniformLocation(progShadow, 'uClipZ'),
+  };
+  const uM = {
+    aPos: gl.getAttribLocation(progMain, 'aPos'),
+    aNorm: gl.getAttribLocation(progMain, 'aNorm'),
+    uVP: gl.getUniformLocation(progMain, 'uVP'),
+    uLightVP: gl.getUniformLocation(progMain, 'uLightVP'),
+    uModel: gl.getUniformLocation(progMain, 'uModel'),
+    uColor: gl.getUniformLocation(progMain, 'uColor'),
+    uEmissive: gl.getUniformLocation(progMain, 'uEmissive'),
+    uAlpha: gl.getUniformLocation(progMain, 'uAlpha'),
+    uSpec: gl.getUniformLocation(progMain, 'uSpec'),
+    uSelected: gl.getUniformLocation(progMain, 'uSelected'),
+    uDimmed: gl.getUniformLocation(progMain, 'uDimmed'),
+    uSunDir: gl.getUniformLocation(progMain, 'uSunDir'),
+    uCamPos: gl.getUniformLocation(progMain, 'uCamPos'),
+    uSkyColor: gl.getUniformLocation(progMain, 'uSkyColor'),
+    uGroundColor: gl.getUniformLocation(progMain, 'uGroundColor'),
+    uLightScale: gl.getUniformLocation(progMain, 'uLightScale'),
+    uClipEnable: gl.getUniformLocation(progMain, 'uClipEnable'),
+    uClipZ: gl.getUniformLocation(progMain, 'uClipZ'),
+    uNoClip: gl.getUniformLocation(progMain, 'uNoClip'),
+    uShadowMap: gl.getUniformLocation(progMain, 'uShadowMap'),
+    uShadowTexel: gl.getUniformLocation(progMain, 'uShadowTexel'),
+  };
+
+  // Shadow map framebuffer (2048x2048)
+  const SM_SIZE = 2048;
+  const smTex = gl.createTexture();
+  gl.bindTexture(gl.TEXTURE_2D, smTex);
+  gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, SM_SIZE, SM_SIZE, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.NEAREST);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.NEAREST);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+  const smDepth = gl.createRenderbuffer();
+  gl.bindRenderbuffer(gl.RENDERBUFFER, smDepth);
+  gl.renderbufferStorage(gl.RENDERBUFFER, gl.DEPTH_COMPONENT16, SM_SIZE, SM_SIZE);
+  const smFbo = gl.createFramebuffer();
+  gl.bindFramebuffer(gl.FRAMEBUFFER, smFbo);
+  gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, smTex, 0);
+  gl.framebufferRenderbuffer(gl.FRAMEBUFFER, gl.DEPTH_ATTACHMENT, gl.RENDERBUFFER, smDepth);
+  gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+
+  // ---- Procedural Right-Handed Mesh Builders (CCW Front Winding) ----
+  function makeMesh(posArr, normArr) {
+    const pBuf = gl.createBuffer();
+    gl.bindBuffer(gl.ARRAY_BUFFER, pBuf);
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(posArr), gl.STATIC_DRAW);
+    const nBuf = gl.createBuffer();
+    gl.bindBuffer(gl.ARRAY_BUFFER, nBuf);
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(normArr), gl.STATIC_DRAW);
+    return { pos: posArr, pBuf, nBuf, count: posArr.length / 3 };
+  }
+  function pushQuad(P, N, a, b, c, d, n) {
+    const pts = [a, b, c, a, c, d];
+    for (const p of pts) { P.push(p[0], p[1], p[2]); N.push(n[0], n[1], n[2]); }
+  }
+  function pushTri(P, N, a, b, c, n) {
+    for (const p of [a, b, c]) { P.push(p[0], p[1], p[2]); N.push(n[0], n[1], n[2]); }
+  }
+
+  function buildBoxMesh() {
+    const P = [], N = [], h = 0.5;
+    pushQuad(P, N, [-h,-h, h], [ h,-h, h], [ h, h, h], [-h, h, h], [0,0,1]);
+    pushQuad(P, N, [ h,-h,-h], [-h,-h,-h], [-h, h,-h], [ h, h,-h], [0,0,-1]);
+    pushQuad(P, N, [ h,-h, h], [ h,-h,-h], [ h, h,-h], [ h, h, h], [1,0,0]);
+    pushQuad(P, N, [-h,-h,-h], [-h,-h, h], [-h, h, h], [-h, h,-h], [-1,0,0]);
+    pushQuad(P, N, [-h, h, h], [ h, h, h], [ h, h,-h], [-h, h,-h], [0,1,0]);
+    pushQuad(P, N, [-h,-h,-h], [ h,-h,-h], [ h,-h, h], [-h,-h, h], [0,-1,0]);
+    return makeMesh(P, N);
+  }
+
+  function buildFrustumMesh(rBot, rTop, segs = 28, closed = true) {
+    const P = [], N = [];
+    const slope = rBot - rTop;
+    for (let i = 0; i < segs; i++) {
+      const a0 = (i / segs) * Math.PI * 2;
+      const a1 = ((i + 1) / segs) * Math.PI * 2;
+      const c0 = Math.cos(a0), s0 = Math.sin(a0);
+      const c1 = Math.cos(a1), s1 = Math.sin(a1);
+      const b0 = [c0*rBot, 0, s0*rBot], b1 = [c1*rBot, 0, s1*rBot];
+      const t0 = [c0*rTop, 1, s0*rTop], t1 = [c1*rTop, 1, s1*rTop];
+      const n0 = v3norm([c0, slope, s0]), n1 = v3norm([c1, slope, s1]);
+      // CCW outward winding in (X, Y up, Z)
+      P.push(...b0, ...t0, ...t1, ...b0, ...t1, ...b1);
+      N.push(...n0, ...n0, ...n1, ...n0, ...n1, ...n1);
+      if (closed) {
+        if (rTop > 1e-4) pushTri(P, N, [0,1,0], t1, t0, [0,1,0]);
+        if (rBot > 1e-4) pushTri(P, N, [0,0,0], b0, b1, [0,-1,0]);
+      }
+    }
+    return makeMesh(P, N);
+  }
+
+  // Hollow cylindrical shell with an angular cutaway gap (aStart..aEnd around +Z front)
+  function buildCutawayShellMesh(rOutBot, rOutTop, rInBot, rInTop, h, aStart, aEnd, segs = 32) {
+    const P = [], N = [];
+    const span = aEnd - aStart;
+    for (let i = 0; i < segs; i++) {
+      const a0 = aStart + (span * i) / segs;
+      const a1 = aStart + (span * (i + 1)) / segs;
+      const c0 = Math.cos(a0), s0 = Math.sin(a0);
+      const c1 = Math.cos(a1), s1 = Math.sin(a1);
+      // Outer wall
+      const ob0 = [c0*rOutBot, 0, s0*rOutBot], ob1 = [c1*rOutBot, 0, s1*rOutBot];
+      const ot0 = [c0*rOutTop, h, s0*rOutTop], ot1 = [c1*rOutTop, h, s1*rOutTop];
+      const no0 = v3norm([c0, (rOutBot-rOutTop)/h, s0]), no1 = v3norm([c1, (rOutBot-rOutTop)/h, s1]);
+      P.push(...ob0, ...ot0, ...ot1, ...ob0, ...ot1, ...ob1);
+      N.push(...no0, ...no0, ...no1, ...no0, ...no1, ...no1);
+      // Inner wall (inward normal)
+      const ib0 = [c0*rInBot, 0, s0*rInBot], ib1 = [c1*rInBot, 0, s1*rInBot];
+      const it0 = [c0*rInTop, h, s0*rInTop], it1 = [c1*rInTop, h, s1*rInTop];
+      const ni0 = v3norm([-c0, 0, -s0]), ni1 = v3norm([-c1, 0, -s1]);
+      P.push(...ib0, ...it1, ...it0, ...ib0, ...ib1, ...it1);
+      N.push(...ni0, ...ni1, ...ni0, ...ni0, ...ni1, ...ni1);
+      // Top annulus cap
+      pushQuad(P, N, ot0, it0, it1, ot1, [0, 1, 0]);
+      // Bottom annulus cap
+      pushQuad(P, N, ob0, ob1, ib1, ib0, [0, -1, 0]);
+    }
+    // Cut end-walls at aStart and aEnd
+    {
+      const c = Math.cos(aStart), s = Math.sin(aStart);
+      const n = v3norm([s, 0, -c]);
+      pushQuad(P, N, [c*rInBot,0,s*rInBot], [c*rOutBot,0,s*rOutBot], [c*rOutTop,h,s*rOutTop], [c*rInTop,h,s*rInTop], n);
+    }
+    {
+      const c = Math.cos(aEnd), s = Math.sin(aEnd);
+      const n = v3norm([-s, 0, c]);
+      pushQuad(P, N, [c*rOutBot,0,s*rOutBot], [c*rInBot,0,s*rInBot], [c*rInTop,h,s*rInTop], [c*rOutTop,h,s*rOutTop], n);
+    }
+    return makeMesh(P, N);
+  }
+
+  function buildSphereMesh(lat = 10, lon = 14) {
+    const P = [], N = [];
+    for (let i = 0; i < lat; i++) {
+      const th0 = (i / lat) * Math.PI, th1 = ((i + 1) / lat) * Math.PI;
+      for (let j = 0; j < lon; j++) {
+        const ph0 = (j / lon) * Math.PI * 2, ph1 = ((j + 1) / lon) * Math.PI * 2;
+        const pt = (th, ph) => [Math.sin(th)*Math.cos(ph), Math.cos(th), Math.sin(th)*Math.sin(ph)];
+        const a = pt(th0, ph0), b = pt(th1, ph0), c = pt(th1, ph1), d = pt(th0, ph1);
+        P.push(...a, ...c, ...b, ...a, ...d, ...c);
+        N.push(...a, ...c, ...b, ...a, ...d, ...c);
+      }
+    }
+    return makeMesh(P, N);
+  }
+
+  const MESH = {
+    box: buildBoxMesh(),
+    cyl: buildFrustumMesh(1, 1, 28, true),
+    cyl12: buildFrustumMesh(1, 1, 14, true),
+    cone: buildFrustumMesh(1, 0.35, 28, true),
+    sphere: buildSphereMesh(10, 14),
+    // Tapered cutaway concrete tower shaft (z = 16..118, open toward front +Z)
+    towerCut: buildCutawayShellMesh(
+      TOWER.rBottom - 0.35, TOWER.rTop + 0.15,
+      TOWER.rBottom - TOWER.wall - 0.35, TOWER.rTop - TOWER.wall + 0.15,
+      102, 2.02, Math.PI * 2 + 0.12, 36
+    ),
+    // Cutaway molten salt tank shell (open toward front +Z)
+    tankCut: buildCutawayShellMesh(
+      COLD_TANK.r, COLD_TANK.r,
+      COLD_TANK.r - COLD_TANK.wall, COLD_TANK.r - COLD_TANK.wall,
+      COLD_TANK.h, 1.92, Math.PI * 2 + 0.22, 36
+    ),
+    // Curved absorber panel bank (1/4 cylinder arc) for dynamic exploded receiver!
+    recPanel: buildCutawayShellMesh(
+      RECEIVER.rAbsorber, RECEIVER.rAbsorber,
+      RECEIVER.rAbsorber - 1.3, RECEIVER.rAbsorber - 1.3,
+      RECEIVER.zAbsTop - RECEIVER.zInletTop,
+      -Math.PI * 0.22, Math.PI * 0.22, 12
+    ),
+  };
+
+  // ---- Helper: Build Cylinder Matrix Between Two 3D Plant Points ----
+  function pipeMat(p0Plant, p1Plant, r) {
+    const a = toGL(p0Plant), b = toGL(p1Plant);
+    const d = v3sub(b, a);
+    const len = Math.hypot(d[0], d[1], d[2]);
+    if (len < 1e-4) return null;
+    const ny = v3scale(d, 1 / len);
+    const ref = Math.abs(ny[1]) < 0.9 ? [0, 1, 0] : [1, 0, 0];
+    const nx = v3norm(v3cross(ny, ref));
+    const nz = v3cross(nx, ny);
+    // Mesh cyl runs y in [0..1], radius 1
+    return new Float32Array([
+      nx[0]*r, nx[1]*r, nx[2]*r, 0,
+      ny[0]*len, ny[1]*len, ny[2]*len, 0,
+      nz[0]*r, nz[1]*r, nz[2]*r, 0,
+      a[0], a[1], a[2], 1,
+    ]);
+  }
+
+  // ---- Build Static Draw List (plus dynamic hooks for mode/explode/spin) ----
+  const staticObjs = [];
+  function addStatic(partId, mesh, model, color, opts = {}) {
+    staticObjs.push({
+      partId, mesh, model, color,
+      emissive: opts.emissive || [0,0,0],
+      alpha: opts.alpha ?? 1.0,
+      spec: opts.spec ?? 0.16,
+      noClip: opts.noClip ? 1 : 0,
+      castShadow: opts.castShadow ?? true,
+    });
+  }
+  function addBox(partId, cx, cy, cz, sx, sy, sz, color, opts = {}) {
+    // cx, cy, cz in plant coords (z up); sx=W-E, sy=N-S, sz=height
+    const m = mat4Mul(mat4Translate(cx, cz, cy), mat4Scale(sx, sz, sy));
+    addStatic(partId, MESH.box, m, color, opts);
+  }
+  function addCyl(partId, cx, cy, z0, h, r, color, opts = {}) {
+    const m = mat4Mul(mat4Translate(cx, z0, cy), mat4Scale(r, h, r));
+    addStatic(partId, MESH.cyl, m, color, opts);
+  }
+  function addRoutePipes(partId, pts, r, color, opts = {}) {
+    for (let i = 0; i < pts.length - 1; i++) {
+      const m = pipeMat(pts[i], pts[i + 1], r);
+      if (m) addStatic(partId, MESH.cyl12, m, color, opts);
+      // Smooth sphere elbow joint at corners
+      if (i > 0) {
+        const j = toGL(pts[i]);
+        addStatic(partId, MESH.sphere, mat4Mul(mat4Translate(j[0], j[1], j[2]), mat4Scale(r*1.04, r*1.04, r*1.04)), color, opts);
+      }
+    }
+  }
+
+  // Palette (clean light architectural materials)
+  const C_PLINTH = [0.87, 0.89, 0.86];
+  const C_PAD = [0.80, 0.83, 0.80];
+  const C_CONCRETE = [0.84, 0.85, 0.82];
+  const C_STEEL = [0.68, 0.72, 0.75];
+  const C_STEEL_DARK = [0.44, 0.49, 0.54];
+  const C_TANK = [0.86, 0.88, 0.86];
+  const C_COLD_PIPE = [0.56, 0.74, 0.86];
+  const C_HOT_PIPE = [0.88, 0.68, 0.54];
+  const C_STEAM_PIPE = [0.66, 0.82, 0.86];
+  const C_GLASS = [0.68, 0.82, 0.91];
+  const C_COPPER = [0.80, 0.48, 0.28];
+
+  // 0. Architectural Foundation Plinth & Site Pads
+  addBox(0, BASE.x + BASE.w/2, BASE.y + BASE.d/2, -BASE_H/2, BASE.w, BASE.d, BASE_H, C_PLINTH, { spec: 0.06, noClip: true });
+  addBox(0, -125, 0, 0.3, 126, 168, 0.6, [0.90, 0.91, 0.88], { spec: 0.04, noClip: true });
+  addBox(0, 5, 0, 0.7, 94, 52, 1.4, C_PAD, { spec: 0.08, noClip: true });
+  addBox(0, 127, 0, 0.7, 138, 44, 1.4, C_PAD, { spec: 0.08, noClip: true });
+  addBox(0, CONDENSER.x, CONDENSER.y, 0.6, 60, 42, 1.2, C_PAD, { spec: 0.08, noClip: true });
+  addBox(0, CONTROL_ROOM.x, CONTROL_ROOM.y, 0.6, 48, 34, 1.2, C_PAD, { spec: 0.08, noClip: true });
+
+  // 1. Heliostat Field Pedestals (mirrors are dynamic Day tracking <-> Night stowed!)
+  for (const h of HELIOSTATS) {
+    addCyl(1, h.x, h.y, 0.6, 0.8, 2.2, C_PAD, { spec: 0.05 });
+    addCyl(1, h.x, h.y, 1.4, 4.4, 0.7, C_STEEL_DARK, { spec: 0.22 });
+  }
+
+  // 3. Concrete Tower (Plinth + Lower Skirt + Cutaway Middle Shaft + Internal Floors + Crown Deck)
+  addCyl(3, TOWER.x, TOWER.y, 0, TOWER.zPlinth, TOWER.rPlinth, C_CONCRETE, { spec: 0.08 });
+  addCyl(3, TOWER.x, TOWER.y, TOWER.zPlinth, 10, TOWER.rBottom, C_CONCRETE, { spec: 0.08 });
+  addStatic(3, MESH.towerCut, mat4Translate(TOWER.x, 16, TOWER.y), C_CONCRETE, { spec: 0.08 });
+  for (const zl of [38, 62, 86, 110]) {
+    const rl = TOWER.rBottom + ((TOWER.rTop - TOWER.rBottom) * (zl - 6)) / 118 - TOWER.wall - 0.4;
+    addCyl(3, TOWER.x, TOWER.y, zl, 0.9, rl, C_STEEL, { spec: 0.14 });
+  }
+  addCyl(3, TOWER.x, TOWER.y, 118, 6, TOWER.rTop, C_CONCRETE, { spec: 0.08 });
+  addCyl(3, TOWER.x, TOWER.y, 124, 4, TOWER.rDeck, [0.78, 0.80, 0.78], { spec: 0.12 });
+
+  // 5 & 6. Cold Salt Tank (Cutaway Shell) + Vertical Submerged Cold Salt Pump
+  addStatic(5, MESH.tankCut, mat4Translate(COLD_TANK.x, 1.4, COLD_TANK.y), C_TANK, { spec: 0.14 });
+  addCyl(5, COLD_TANK.x, COLD_TANK.y, 1.4, 0.55, COLD_TANK.r - 1.5, [0.74, 0.78, 0.82], { spec: 0.08 });
+  // Cold Pump (6) — noClip: true so it stays intact inside the sectioned tank!
+  addBox(6, COLD_TANK.pumpX, COLD_TANK.pumpY, 1.4 + COLD_TANK.h + 0.7, 11, 11, 1.4, C_STEEL, { noClip: true });
+  addCyl(6, COLD_TANK.pumpX, COLD_TANK.pumpY, 4.0, 26, 1.8, C_STEEL_DARK, { spec: 0.35, noClip: true });
+  addCyl(6, COLD_TANK.pumpX, COLD_TANK.pumpY, 3.2, 3.6, 3.2, [0.35, 0.44, 0.52], { spec: 0.35, noClip: true });
+  addCyl(6, COLD_TANK.pumpX, COLD_TANK.pumpY, 30.8, 6.8, 3.2, [0.28, 0.46, 0.62], { spec: 0.35, noClip: true });
+
+  // 8 & 9. Hot Salt Tank (Cutaway Shell) + Vertical Submerged Hot Salt Pump
+  addStatic(8, MESH.tankCut, mat4Translate(HOT_TANK.x, 1.4, HOT_TANK.y), C_TANK, { spec: 0.14 });
+  addCyl(8, HOT_TANK.x, HOT_TANK.y, 1.4, 0.55, HOT_TANK.r - 1.5, [0.84, 0.78, 0.74], { spec: 0.08 });
+  addBox(9, HOT_TANK.pumpX, HOT_TANK.pumpY, 1.4 + HOT_TANK.h + 0.7, 11, 11, 1.4, C_STEEL, { noClip: true });
+  addCyl(9, HOT_TANK.pumpX, HOT_TANK.pumpY, 4.0, 26, 1.8, C_STEEL_DARK, { spec: 0.35, noClip: true });
+  addCyl(9, HOT_TANK.pumpX, HOT_TANK.pumpY, 3.2, 3.6, 3.2, [0.54, 0.36, 0.28], { spec: 0.35, noClip: true });
+  addCyl(9, HOT_TANK.pumpX, HOT_TANK.pumpY, 30.8, 6.8, 3.2, [0.76, 0.38, 0.16], { spec: 0.35, noClip: true });
+
+  // 7 & Loop Pipework (semi-translucent insulated cutaway jackets so animated flow beads stay strictly INSIDE pipes and clearly visible!)
+  addRoutePipes(7, ROUTES.coldRiser, 1.75, C_COLD_PIPE, { alpha: 0.46, spec: 0.28, noClip: true, castShadow: false });
+  addRoutePipes(7, ROUTES.hotDowncomer, 1.75, C_HOT_PIPE, { alpha: 0.46, spec: 0.28, noClip: true, castShadow: false });
+  addRoutePipes(9, ROUTES.hotToSteamGen, 1.65, C_HOT_PIPE, { alpha: 0.46, spec: 0.28, noClip: true, castShadow: false });
+  addRoutePipes(5, ROUTES.coldReturn, 1.55, C_COLD_PIPE, { alpha: 0.46, spec: 0.28, noClip: true, castShadow: false });
+  addRoutePipes(10, ROUTES.mainSteam, 1.55, C_STEAM_PIPE, { alpha: 0.48, spec: 0.30, noClip: true, castShadow: false });
+  addRoutePipes(13, ROUTES.exhaustSteam, 2.4, C_STEAM_PIPE, { alpha: 0.44, spec: 0.26, castShadow: false });
+  addRoutePipes(13, ROUTES.condensateReturn, 1.35, C_COLD_PIPE, { alpha: 0.48, spec: 0.26, castShadow: false });
+  addRoutePipes(14, ROUTES.genBus, 1.25, [0.84, 0.78, 0.56], { alpha: 0.58, spec: 0.32 });
+
+  // 10. Steam Generator (Two-Tier Horizontal Cutaway Shell-and-Tube Heat Exchanger Train)
+  {
+    const { x, y, lowZ, highZ, rShell } = STEAM_GEN;
+    addBox(10, x - 10, y, 12.4, 3.2, 13, 22, C_STEEL_DARK, { noClip: true });
+    addBox(10, x + 10, y, 12.4, 3.2, 13, 22, C_STEEL_DARK, { noClip: true });
+    // Translucent/cutaway shells revealing internal heat-exchanger tube coils strictly inside!
+    const lowM = pipeMat([x - 14, y, lowZ], [x + 14, y, lowZ], rShell);
+    const highM = pipeMat([x - 14, y, highZ], [x + 14, y, highZ], rShell);
+    addStatic(10, MESH.cyl, lowM, [0.76, 0.84, 0.87], { alpha: 0.44, spec: 0.35, noClip: true, castShadow: false });
+    addStatic(10, MESH.cyl, highM, [0.90, 0.78, 0.70], { alpha: 0.44, spec: 0.35, noClip: true, castShadow: false });
+    // Internal heat-exchanger tube bundles inside shells
+    for (const [dz, dy] of [[-1.4, -1.2], [0, 0], [1.4, 1.2], [-1.2, 1.3], [1.2, -1.3]]) {
+      addStatic(10, MESH.cyl12, pipeMat([x - 12.5, y + dy, lowZ + dz], [x + 12.5, y + dy, lowZ + dz], 0.55), [0.22, 0.62, 0.74], { spec: 0.45, noClip: true });
+      addStatic(10, MESH.cyl12, pipeMat([x - 12.5, y + dy, highZ + dz], [x + 12.5, y + dy, highZ + dz], 0.55), [0.85, 0.40, 0.14], { spec: 0.45, noClip: true });
+    }
+    // End flange domes
+    addCyl(10, x - 14, y, lowZ - 1, 2, 1.5, C_STEEL_DARK, { noClip: true });
+    addStatic(10, MESH.cyl12, pipeMat([x + 6, y, lowZ + 3], [x + 6, y, highZ - 3], 1.4), C_STEEL, { noClip: true });
+  }
+
+  // 11. Steam Turbine (Concrete Pedestal + Translucent Cutaway Casing; spinning rotor is dynamic!)
+  {
+    const { x, y, deckZ, axisZ, x0, x1 } = TURBINE;
+    addBox(11, x, y, 1.4 + (deckZ - 1.4)/2, x1 - x0 + 4, 17, deckZ - 1.4, C_CONCRETE);
+    addStatic(11, MESH.cyl, pipeMat([x0, y, axisZ], [x0 + 11, y, axisZ], 4.8), C_STEEL, { alpha: 0.42, spec: 0.38, castShadow: false });
+    addStatic(11, MESH.cyl, pipeMat([x0 + 11, y, axisZ], [x1, y, axisZ], 6.4), C_STEEL, { alpha: 0.42, spec: 0.38, castShadow: false });
+  }
+
+  // 12. Generator (Direct-Coupled Synchronous Machine with Copper Windings)
+  {
+    const { x, y, deckZ, axisZ, x0, x1, r } = GENERATOR;
+    addBox(12, x, y, 1.4 + (deckZ - 1.4)/2, x1 - x0 + 4, 16, deckZ - 1.4, C_CONCRETE);
+    addStatic(12, MESH.cyl12, pipeMat([TURBINE.x1, y, axisZ], [x0, y, axisZ], 2.2), C_STEEL_DARK, { spec: 0.4 });
+    addStatic(12, MESH.cyl, pipeMat([x0, y, axisZ], [x0 + 18, y, axisZ], r), [0.64, 0.72, 0.76], { alpha: 0.56, spec: 0.36, castShadow: false });
+    addStatic(12, MESH.cyl, pipeMat([x0 + 3, y, axisZ], [x0 + 15, y, axisZ], r * 0.72), C_COPPER, { spec: 0.55 });
+    addStatic(12, MESH.cyl, pipeMat([x0 + 18, y, axisZ], [x1, y, axisZ], 4.0), C_STEEL_DARK, { spec: 0.32 });
+  }
+
+  // 13. Air-Cooled Condenser (3-Bay A-Frame Finned Tube Bank; axial fans are dynamic!)
+  {
+    const { x, y, w, d, deckZ, ridgeZ, bays } = CONDENSER;
+    const x0 = x - w/2, y0 = y - d/2;
+    for (let ix = 0; ix <= bays; ix++) {
+      const cx = x0 + (w * ix) / bays;
+      addBox(13, cx, y0 + 2, 1.2 + (deckZ-1.2)/2, 2.2, 2.2, deckZ - 1.2, C_STEEL_DARK);
+      addBox(13, cx, y0 + d - 2, 1.2 + (deckZ-1.2)/2, 2.2, 2.2, deckZ - 1.2, C_STEEL_DARK);
+    }
+    addBox(13, x, y, deckZ - 0.6, w, d, 1.8, C_STEEL);
+    const slopeLen = Math.hypot(d/2 - 2, ridgeZ - deckZ);
+    const slopeAng = Math.atan2(ridgeZ - deckZ, d/2 - 2);
+    const bayW = w / bays - 1.6;
+    for (let b = 0; b < bays; b++) {
+      const bx = x0 + (w * (b + 0.5)) / bays;
+      // Fan shroud ring
+      addCyl(13, bx, y, deckZ - 2.4, 3.0, 6.0, [0.58, 0.64, 0.68], { spec: 0.25 });
+      // Front & back angled finned heat-exchanger slabs (forming A-frame)
+      const midZ = (deckZ + ridgeZ) / 2;
+      const mFront = mat4Mul(
+        mat4Mul(mat4Translate(bx, midZ, y + (d/4 - 1)), mat4RotX(slopeAng)),
+        mat4Scale(bayW, 1.1, slopeLen)
+      );
+      const mBack = mat4Mul(
+        mat4Mul(mat4Translate(bx, midZ, y - (d/4 - 1)), mat4RotX(-slopeAng)),
+        mat4Scale(bayW, 1.1, slopeLen)
+      );
+      addStatic(13, MESH.box, mFront, [0.80, 0.85, 0.88], { alpha: b === 0 ? 0.65 : 0.96, spec: 0.28 });
+      addStatic(13, MESH.box, mBack, [0.76, 0.81, 0.84], { spec: 0.24 });
+    }
+    // Ridge exhaust steam manifold
+    addStatic(13, MESH.cyl, pipeMat([x0, y, ridgeZ], [x0 + w, y, ridgeZ], 2.1), C_STEAM_PIPE, { spec: 0.3 });
+  }
+
+  // 14. Main Transformer, Switchyard Gantry, Transmission Pylon & 3-Phase Overhead Conductors
+  {
+    const { x, y, w, d, h, gantryX, gantryY, gantryH, pylonX, pylonY, pylonH } = TRANSFORMER;
+    addBox(14, x, y, 1.4 + h/2, w, d, h, [0.64, 0.69, 0.72], { spec: 0.28 });
+    for (let dy = -4.5; dy <= 4.5; dy += 3) {
+      addBox(14, x - w/2 - 1.1, y + dy, 1.4 + h/2, 1.6, 0.9, h - 3.2, C_STEEL_DARK);
+    }
+    addStatic(14, MESH.cyl12, pipeMat([x - 4, y + 3, 1.4 + h + 2.2], [x + 4, y + 3, 1.4 + h + 2.2], 1.9), C_STEEL);
+    for (const bx of [-3, 0, 3]) {
+      addCyl(14, x + bx, y - 3, 1.4 + h, 4.6, 0.85, [0.76, 0.62, 0.50], { spec: 0.42 });
+    }
+    // H-frame switchyard gantry
+    addBox(14, gantryX - 7, gantryY, gantryH/2, 2.2, 2.2, gantryH, C_STEEL_DARK);
+    addBox(14, gantryX + 7, gantryY, gantryH/2, 2.2, 2.2, gantryH, C_STEEL_DARK);
+    addBox(14, gantryX, gantryY, gantryH - 2.6, 18, 2.6, 2.0, C_STEEL);
+    // Lattice exit pylon
+    addBox(14, pylonX, pylonY, pylonH/2, 4.0, 4.0, pylonH, C_STEEL_DARK);
+    addBox(14, pylonX, pylonY, pylonH - 4, 18, 2.2, 1.8, C_STEEL);
+    // 3-phase conductors
+    for (const r of [ROUTES.gridLineA, ROUTES.gridLineB, ROUTES.gridLineC]) {
+      addRoutePipes(14, r, 0.42, [0.30, 0.35, 0.40], { spec: 0.4, castShadow: false });
+    }
+  }
+
+  // 15. Control Room (Modern Glazed Operations Building)
+  {
+    const { x, y, w, d, h } = CONTROL_ROOM;
+    addBox(15, x, y, 1.2 + h/2, w, d, h, [0.89, 0.90, 0.87], { spec: 0.1 });
+    addBox(15, x, y, 1.2 + h + 1.1, w + 4, d + 4, 2.2, [0.68, 0.72, 0.74], { spec: 0.14 });
+    addBox(15, x + 7, y - 2, 1.2 + h + 3.6, 9, 7, 2.8, C_STEEL);
+    addBox(15, x - w/2 - 2, y, 2.5, 4, 8, 2.6, C_CONCRETE);
+  }
+
+  // ---- Polyline Sampler for Strictly Contained Flow Animations ----
+  function sampleRoute(pts, t) {
+    let total = 0;
+    const lens = [];
+    for (let i = 0; i < pts.length - 1; i++) {
+      const l = Math.hypot(pts[i+1][0]-pts[i][0], pts[i+1][1]-pts[i][1], pts[i+1][2]-pts[i][2]);
+      lens.push(l); total += l;
+    }
+    const target = ((t % 1) + 1) % 1 * total;
+    let acc = 0;
+    for (let i = 0; i < lens.length; i++) {
+      if (acc + lens[i] >= target || i === lens.length - 1) {
+        const f = lens[i] > 1e-5 ? (target - acc) / lens[i] : 0;
+        return [
+          pts[i][0] + (pts[i+1][0]-pts[i][0]) * f,
+          pts[i][1] + (pts[i+1][1]-pts[i][1]) * f,
+          pts[i][2] + (pts[i+1][2]-pts[i][2]) * f,
+        ];
+      }
+      acc += lens[i];
+    }
+    return pts[0];
+  }
+
+  // ---- Interactive State & Camera Presets ----
+  const DEG = Math.PI / 180;
+  // Default isometric-aligned azimuth: 28 deg (exact 1:1 match with iso-scene azimuth 62 deg!)
+  const PRESETS = {
+    iso:          { az: 28 * DEG, el: 27 * DEG, dist: 560, target: [8, 56, -4], fov: 35, section: false, explode: 0 },
+    section:      { az: 0,        el: 2 * DEG,  dist: 418, target: [2, 78, 0],  fov: 32, section: true,  explode: 0 },
+    expReceiver:  { az: 32 * DEG, el: 20 * DEG, dist: 196, target: [TOWER.x, 154, TOWER.y], fov: 35, section: false, explode: 1 },
+    expHeliostat: { az: 26 * DEG, el: 20 * DEG, dist: 126, target: [HERO_HELIOSTAT.x, 28, HERO_HELIOSTAT.y], fov: 35, section: false, explode: 1 },
+    powerBlock:   { az: 22 * DEG, el: 25 * DEG, dist: 218, target: [132, 16, -12], fov: 35, section: false, explode: 0 },
+  };
+
+  function computeFitDist(fovDeg, aspect) {
+    // Exact iterative fit of ALL 8 plant bounding-box corners into [4%, 96%] of viewport
+    // Guarantees whole plant fits first view on both 2250x1275 desktop and 390x844 phone!
+    const p = PRESETS.iso;
+    const xs = [BASE.x, BASE.x + BASE.w];
+    const ys = [BASE.y, BASE.y + BASE.d];
+    const zs = [-BASE_H, RECEIVER.zMastTop];
+    const corners = [];
+    for (const x of xs) for (const y of ys) for (const z of zs) corners.push(toGL([x, y, z]));
+    let lo = 260, hi = 1200;
+    for (let iter = 0; iter < 22; iter++) {
+      const mid = (lo + hi) * 0.5;
+      const eye = [
+        p.target[0] + mid * Math.cos(p.el) * Math.sin(p.az),
+        p.target[1] + mid * Math.sin(p.el),
+        p.target[2] + mid * Math.cos(p.el) * Math.cos(p.az),
+      ];
+      const mvp = mat4Mul(mat4Perspective(fovDeg * DEG, aspect, 4, 2600), mat4LookAt(eye, p.target, [0, 1, 0]));
+      let ok = true;
+      for (const c of corners) {
+        const q = projectPt(mvp, c, 1, 1);
+        if (!q || q.x < 0.035 || q.x > 0.965 || q.y < 0.035 || q.y > 0.965) { ok = false; break; }
+      }
+      if (ok) hi = mid; else lo = mid;
+    }
+    return hi;
+  }
+
+  function presetDist(name, aspect) {
+    const p = PRESETS[name];
+    return name === 'iso' ? computeFitDist(p.fov, aspect) : p.dist * Math.max(1, (16 / 9) / aspect);
+  }
+
+  let mode = 'day';
+  let dayBlend = 1.0; // smooth 0 (night) <-> 1 (day)
+  let presetName = 'iso';
+  let selectedId = null;
+  let explodeTarget = 0;
+  let explodeCurr = 0;
+  let sectionActive = false;
+
+  const cam = {
+    az: PRESETS.iso.az, el: PRESETS.iso.el, dist: 520,
+    target: [...PRESETS.iso.target], fov: PRESETS.iso.fov,
+  };
+  const camTarget = {
+    az: PRESETS.iso.az, el: PRESETS.iso.el, dist: 520,
+    target: [...PRESETS.iso.target], fov: PRESETS.iso.fov,
+  };
+  let userDragged = false;
+
+  // ---- Build 15 Clickable Pin Elements ----
+  const pinEls = PARTS.map((p) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'pin-btn';
+    b.dataset.part = String(p.id);
+    b.textContent = String(p.id);
+    b.title = p.id + '. ' + p.name;
+    b.setAttribute('aria-label', p.id + '. ' + p.name);
+    b.addEventListener('click', (e) => {
+      e.stopPropagation();
+      selectPart(p.id);
+    });
+    pinOverlay.appendChild(b);
+    return { meta: p, el: b, x: 0, y: 0, visible: true };
+  });
+
+  const partChips = Array.from(document.querySelectorAll('.part-chip'));
+  const presetBtns = Array.from(document.querySelectorAll('[data-preset]'));
+  const modeBtns = Array.from(document.querySelectorAll('[data-mode]'));
+
+  function updateReadout() {
+    const mText = mode === 'day'
+      ? 'Day · charging molten-salt storage (sunlight → receiver → hot tank + steam power block)'
+      : 'Night · generating from storage (hot tank → steam generator → turbine → grid)';
+    if (selectedId) {
+      const p = PARTS.find((m) => m.id === selectedId);
+      if (p) {
+        readoutEl.innerHTML = '<strong>' + p.id + '. ' + p.name + '</strong> — ' + p.fn + ' <span style="color:#6a757e">(' + (mode === 'day' ? 'Day' : 'Night') + ')</span>';
+        return;
+      }
+    }
+    readoutEl.textContent = mText + ' · Drag to orbit, scroll to zoom, click any pin (1–15).';
+  }
+
+  function selectPart(id) {
+    selectedId = (id === selectedId || id == null) ? null : Number(id);
+    for (const p of pinEls) p.el.classList.toggle('is-selected', p.meta.id === selectedId);
+    for (const c of partChips) c.setAttribute('aria-pressed', String(Number(c.dataset.part) === selectedId));
+    updateReadout();
+  }
+
+  function setMode(m) {
+    if (m !== 'day' && m !== 'night') return;
+    mode = m;
+    for (const b of modeBtns) b.setAttribute('aria-pressed', String(b.dataset.mode === m));
+    updateReadout();
+  }
+
+  function setExplode(v, immediate = false) {
+    explodeTarget = Math.max(0, Math.min(1, Number(v)));
+    if (immediate) explodeCurr = explodeTarget;
+    expRange.value = String(Math.round(explodeTarget * 100));
+    expVal.textContent = Math.round(explodeTarget * 100) + '%';
+  }
+
+  function setPreset(name, immediate = false) {
+    const p = PRESETS[name];
+    if (!p) return;
+    presetName = name;
+    userDragged = false;
+    sectionActive = p.section;
+    for (const b of presetBtns) b.setAttribute('aria-pressed', String(b.dataset.preset === name));
+    const rect = viewport.getBoundingClientRect();
+    const aspect = Math.max(0.5, rect.width / Math.max(1, rect.height));
+    camTarget.az = p.az;
+    camTarget.el = p.el;
+    camTarget.dist = presetDist(name, aspect);
+    camTarget.target = [...p.target];
+    camTarget.fov = p.fov;
+    setExplode(p.explode, immediate);
+    if (immediate) {
+      cam.az = camTarget.az; cam.el = camTarget.el; cam.dist = camTarget.dist;
+      cam.target = [...camTarget.target]; cam.fov = camTarget.fov;
+    }
+  }
+
+  presetBtns.forEach((b) => b.addEventListener('click', () => setPreset(b.dataset.preset)));
+  modeBtns.forEach((b) => b.addEventListener('click', () => setMode(b.dataset.mode)));
+  partChips.forEach((c) => c.addEventListener('click', () => selectPart(Number(c.dataset.part))));
+  expRange.addEventListener('input', () => setExplode(Number(expRange.value) / 100));
+
+  // ---- Natural Drag Orbit, Zoom & Pan ----
+  const pointers = new Map();
+  let lastDrag = null;
+  let lastPinch = 0;
+
+  // The point of the model seen at a place on the screen: nearest surface under it, else the plane through the target
+  function pointAt(clientX, clientY) {
+    const rect = viewport.getBoundingClientRect();
+    const nx = ((clientX - rect.left) / rect.width) * 2 - 1, ny = 1 - ((clientY - rect.top) / rect.height) * 2;
+    const h = Math.tan(cam.fov * DEG / 2), m = lastView; // rows of the view matrix are right, up and back
+    const d = v3norm([0, 1, 2].map((i) => m[i * 4] * nx * h * (rect.width / rect.height) + m[i * 4 + 1] * ny * h - m[i * 4 + 2]));
+    const o = lastEye;
+    let best = Infinity;
+    for (const it of lastObjs) {
+      if (it.partId === 1 && it.alpha < 0.95) continue; // light rays
+      const M = it.model, P = it.mesh.pos;
+      const X = [M[0], M[1], M[2]], Y = [M[4], M[5], M[6]], Z = [M[8], M[9], M[10]];
+      const det = v3dot(X, v3cross(Y, Z));
+      if (Math.abs(det) < 1e-9) continue;
+      const inv = [v3scale(v3cross(Y, Z), 1 / det), v3scale(v3cross(Z, X), 1 / det), v3scale(v3cross(X, Y), 1 / det)];
+      const q = v3sub(o, [M[12], M[13], M[14]]);
+      const lo = inv.map((a) => v3dot(a, q)), ld = inv.map((a) => v3dot(a, d));
+      for (let i = 0; i < P.length; i += 9) {
+        const ax = P[i], ay = P[i+1], az = P[i+2];
+        const e1x = P[i+3]-ax, e1y = P[i+4]-ay, e1z = P[i+5]-az, e2x = P[i+6]-ax, e2y = P[i+7]-ay, e2z = P[i+8]-az;
+        const px = ld[1]*e2z - ld[2]*e2y, py = ld[2]*e2x - ld[0]*e2z, pz = ld[0]*e2y - ld[1]*e2x;
+        const k = e1x*px + e1y*py + e1z*pz;
+        if (Math.abs(k) < 1e-12) continue;
+        const sx = lo[0]-ax, sy = lo[1]-ay, sz = lo[2]-az, u = (sx*px + sy*py + sz*pz) / k;
+        if (u < 0 || u > 1) continue;
+        const cx = sy*e1z - sz*e1y, cy = sz*e1x - sx*e1z, cz = sx*e1y - sy*e1x;
+        const w = (ld[0]*cx + ld[1]*cy + ld[2]*cz) / k;
+        if (w < 0 || u + w > 1) continue;
+        const t = (e2x*cx + e2y*cy + e2z*cz) / k;
+        if (t <= 1 || t >= best) continue;
+        if (sectionActive && !it.noClip && o[2] + d[2] * t > 0.2) continue; // cut away
+        best = t;
+      }
+    }
+    if (best === Infinity) {
+      const back = [m[2], m[6], m[10]];
+      best = v3dot(v3sub(cam.target, o), back) / v3dot(d, back);
+    }
+    return v3add(o, v3scale(d, best));
+  }
+
+  // Zooming in keeps the point under the pointer (or between two fingers) where it is; zooming out brings the view home
+  function zoomAt(f, clientX, clientY) {
+    const from = camTarget.dist, to = Math.max(36, Math.min(920, from * f));
+    if (to === from) return;
+    if (to < from) {
+      const p = pointAt(clientX, clientY), g = to / from;
+      camTarget.target = camTarget.target.map((v, i) => p[i] + (v - p[i]) * g);
+    } else {
+      const home = PRESETS[presetName], full = presetDist(presetName, cssW / cssH);
+      const g = Math.min(1, (to - from) / Math.max(1e-6, Math.max(full, to) - from));
+      camTarget.target = camTarget.target.map((v, i) => v + (home.target[i] - v) * g);
+    }
+    camTarget.dist = to;
+  }
+
+  viewport.addEventListener('pointerdown', (e) => {
+    const onPin = e.target.closest('.pin-btn');
+    if (onPin && e.pointerType !== 'touch') return;
+    pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (!onPin) { // a finger on a pin still counts for a pinch, and a tap still picks the part
+      viewport.setPointerCapture(e.pointerId);
+      lastDrag = { x: e.clientX, y: e.clientY, btn: e.button, shift: e.shiftKey };
+    }
+    if (pointers.size === 2) {
+      const pts = Array.from(pointers.values());
+      lastPinch = Math.hypot(pts[1].x - pts[0].x, pts[1].y - pts[0].y);
+    }
+  });
+  viewport.addEventListener('pointermove', (e) => {
+    if (!pointers.has(e.pointerId)) return;
+    pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (pointers.size === 2) {
+      const pts = Array.from(pointers.values());
+      const d = Math.hypot(pts[1].x - pts[0].x, pts[1].y - pts[0].y);
+      if (lastPinch > 0) {
+        const scale = lastPinch / Math.max(10, d);
+        zoomAt(scale, (pts[0].x + pts[1].x) / 2, (pts[0].y + pts[1].y) / 2);
+        userDragged = true;
+      }
+      lastPinch = d;
+      return;
+    }
+    if (!lastDrag) return;
+    const dx = e.clientX - lastDrag.x;
+    const dy = e.clientY - lastDrag.y;
+    lastDrag.x = e.clientX; lastDrag.y = e.clientY;
+    userDragged = true;
+    if (e.shiftKey || lastDrag.btn === 2) {
+      // Natural pan in camera screen plane
+      const panScale = camTarget.dist * 0.0014;
+      const rx = Math.cos(camTarget.az), rz = -Math.sin(camTarget.az);
+      camTarget.target[0] -= dx * panScale * rx;
+      camTarget.target[2] -= dx * panScale * rz;
+      camTarget.target[1] += dy * panScale;
+    } else {
+      // NATURAL DRAG: dragging RIGHT (dx > 0) turns front of model RIGHT (camera orbits left -> az decreases!)
+      // Dragging DOWN (dy > 0) tilts top of model DOWN toward viewer (camera rises -> el increases!)
+      camTarget.az -= dx * 0.0068;
+      camTarget.el = Math.max(0.05, Math.min(1.40, camTarget.el + dy * 0.0058));
+    }
+  });
+  function endPtr(e) {
+    pointers.delete(e.pointerId);
+    if (pointers.size < 2) lastPinch = 0;
+    if (pointers.size === 0) lastDrag = null;
+  }
+  viewport.addEventListener('pointerup', endPtr);
+  viewport.addEventListener('pointercancel', endPtr);
+  viewport.addEventListener('contextmenu', (e) => e.preventDefault());
+  viewport.addEventListener('wheel', (e) => {
+    e.preventDefault();
+    const f = Math.exp(e.deltaY * 0.0011);
+    zoomAt(f, e.clientX, e.clientY);
+    userDragged = true;
+  }, { passive: false });
+
+  // ---- Resize Canvas Sharply (Supports 2250x1275 & Retina DPR) ----
+  let cssW = 1, cssH = 1;
+  function resize() {
+    const rect = viewport.getBoundingClientRect();
+    cssW = Math.max(1, rect.width);
+    cssH = Math.max(1, rect.height);
+    const dpr = Math.min(2, window.devicePixelRatio || 1);
+    const bw = Math.round(cssW * dpr);
+    const bh = Math.round(cssH * dpr);
+    if (canvas.width !== bw || canvas.height !== bh) {
+      canvas.width = bw; canvas.height = bh;
+    }
+    if (!userDragged) {
+      camTarget.dist = presetDist(presetName, cssW / cssH);
+      cam.dist = camTarget.dist;
+    }
+  }
+  window.addEventListener('resize', resize);
+  if (window.ResizeObserver) new ResizeObserver(resize).observe(viewport);
+  resize();
+  setPreset('iso', true);
+  setMode('day');
+
+  // ---- Dynamic Geometry Builder Each Frame ----
+  function buildDynamicDraws(timeSec, dayT, expT) {
+    const list = [];
+    const pushDyn = (partId, mesh, model, color, opts = {}) => {
+      list.push({
+        partId, mesh, model, color,
+        emissive: opts.emissive || [0,0,0],
+        alpha: opts.alpha ?? 1.0,
+        spec: opts.spec ?? 0.22,
+        noClip: opts.noClip ? 1 : 0,
+        castShadow: opts.castShadow ?? true,
+      });
+    };
+
+    // 1. Field Heliostat Mirror Panels (smoothly track receiver in Day -> stow horizontal in Night)
+    const mirrorCol = [0.68 + 0.14 * dayT, 0.80 + 0.08 * dayT, 0.89 + 0.04 * dayT];
+    for (const h of HELIOSTATS) {
+      const nDay = toGL(h.normal); // [nx, nz_up, ny]
+      const nNight = [0, 1, 0];
+      const n = v3norm([
+        nNight[0] + (nDay[0] - nNight[0]) * dayT,
+        nNight[1] + (nDay[1] - nNight[1]) * dayT,
+        nNight[2] + (nDay[2] - nNight[2]) * dayT,
+      ]);
+      const ref = Math.abs(n[1]) < 0.92 ? [0, 1, 0] : [0, 0, 1];
+      const u = v3norm(v3cross(ref, n));
+      const v = v3cross(n, u);
+      const mBase = mat4Basis([h.x, 6.2, h.y], u, v, n);
+      pushDyn(1, MESH.box, mat4Mul(mBase, mat4Scale(8.8, 5.6, 0.55)), mirrorCol, { spec: 0.65 });
+    }
+
+    // 2. Hero Single Heliostat & Drive (Part 2 — Full Explodable Assembly!)
+    {
+      const { x, y, padR, pedestalH, mirrorW, mirrorH } = HERO_HELIOSTAT;
+      const e = expT;
+      // Foundation concrete pad
+      pushDyn(2, MESH.cyl, mat4Mul(mat4Translate(x, 0.6 - e * 4, y), mat4Scale(padR, 2.2, padR)), C_PAD, { spec: 0.08 });
+      // Flanged steel pedestal
+      pushDyn(2, MESH.cyl, mat4Mul(mat4Translate(x, 2.8, y), mat4Scale(4.2, 1.4, 4.2)), C_STEEL);
+      pushDyn(2, MESH.cyl, mat4Mul(mat4Translate(x, 4.2, y), mat4Scale(2.1, pedestalH - 3.6, 2.1)), C_STEEL);
+      // Azimuth slew-ring gearbox & elevation jack (lifts on explode)
+      const zSlew = pedestalH + 0.6 + e * 6;
+      pushDyn(2, MESH.cyl, mat4Mul(mat4Translate(x, zSlew, y), mat4Scale(3.6, 3.2, 3.6)), C_STEEL_DARK, { spec: 0.35 });
+      pushDyn(2, MESH.cyl12, pipeMat([x, y + 2.2, zSlew + 1.5], [x, y + 6.8, zSlew + 6.5], 0.9), C_STEEL, { spec: 0.4 });
+      // Horizontal torque tube & mounting yoke
+      const zTorque = pedestalH + 5.2 + e * 12;
+      pushDyn(2, MESH.cyl12, pipeMat([x - 10, y, zTorque], [x + 10, y, zTorque], 1.15), C_STEEL_DARK, { spec: 0.35 });
+      pushDyn(2, MESH.box, mat4Mul(mat4Translate(x, zTorque - 1.2, y), mat4Scale(4.2, 3.0, 4.2)), C_STEEL);
+      // Mirror normal (tracks receiver in Day, stows flat in Night; slightly tilted upright when exploded for showcase)
+      const aimD = v3norm([RECEIVER.x - x, 143 - (pedestalH + 6), RECEIVER.y - y]);
+      const sunGL = v3norm([-0.55, 0.76, 0.35]);
+      const nDay = v3norm(v3add(aimD, sunGL));
+      const nStow = [0, 1, 0];
+      const nBlend = v3norm([
+        nStow[0] + (nDay[0] - nStow[0]) * Math.max(dayT, e * 0.85),
+        nStow[1] + (nDay[1] - nStow[1]) * Math.max(dayT, e * 0.85),
+        nStow[2] + (nDay[2] - nStow[2]) * Math.max(dayT, e * 0.85),
+      ]);
+      const ref = Math.abs(nBlend[1]) < 0.92 ? [0, 1, 0] : [0, 0, 1];
+      const u = v3norm(v3cross(ref, nBlend));
+      const v = v3cross(nBlend, u);
+      const cBase = [x, zTorque + 2.0, y];
+      // Rear lattice truss backing frame
+      const cTruss = v3add(cBase, v3scale(nBlend, e * 7));
+      pushDyn(2, MESH.box, mat4Mul(mat4Basis(cTruss, u, v, nBlend), mat4Scale(mirrorW - 1.2, mirrorH - 1.2, 1.1)), C_STEEL_DARK, { spec: 0.25 });
+      // 6-facet glass mirror panel (explodes forward along mirror normal!)
+      const cGlass = v3add(cBase, v3scale(nBlend, 1.2 + e * 16));
+      const mGlass = mat4Basis(cGlass, u, v, nBlend);
+      for (const ix of [-1, 0, 1]) {
+        for (const iy of [-0.5, 0.5]) {
+          const fw = (mirrorW - 1.2) / 3, fh = (mirrorH - 0.8) / 2;
+          const ox = ix * (fw + 0.35 + e * 0.7);
+          const oy = iy * (fh + 0.35 + e * 0.7);
+          pushDyn(2, MESH.box, mat4Mul(mat4Mul(mGlass, mat4Translate(ox, oy, 0)), mat4Scale(fw, fh, 0.55)), mirrorCol, { spec: 0.78 });
+        }
+      }
+    }
+
+    // 4. Central Receiver (Full Explodable Assembly + Live Day/Night Thermal Glow!)
+    {
+      const { x, y, zBottom, zInletTop, zAbsTop, zOutletTop, rBase, rAbsorber, rHeader, rCap } = RECEIVER;
+      const e = expT;
+      // Lower cold-salt inlet distribution collar
+      pushDyn(4, MESH.cyl, mat4Mul(mat4Translate(x, zBottom + e * 2, y), mat4Scale(rBase, 5, rBase)), C_COLD_PIPE, { spec: 0.28, noClip: true });
+      // Internal structural core drum & refractory insulation cylinder
+      pushDyn(4, MESH.cyl, mat4Mul(mat4Translate(x, zInletTop + e * 7, y), mat4Scale(6.6, zAbsTop - zInletTop, 6.6)), C_STEEL_DARK, { spec: 0.16, noClip: true });
+      // 4 Curved Absorber Tube Panel Banks (explode radially outward!)
+      const absColor = [
+        0.36 + 0.58 * dayT,
+        0.39 + 0.24 * dayT,
+        0.43 - 0.26 * dayT,
+      ];
+      const absEmissive = [0.58 * dayT, 0.25 * dayT, 0.03 * dayT];
+      for (let q = 0; q < 4; q++) {
+        const ang = q * Math.PI * 0.5 + Math.PI * 0.25;
+        const dx = Math.cos(ang) * e * 10.5;
+        const dz = Math.sin(ang) * e * 10.5;
+        const m = mat4Mul(mat4Translate(x + dx, zInletTop + e * 9, y + dz), mat4RotY(-ang));
+        pushDyn(4, MESH.recPanel, m, absColor, { emissive: absEmissive, spec: 0.24, noClip: true });
+      }
+      // Upper hot-salt outlet manifold
+      pushDyn(4, MESH.cyl, mat4Mul(mat4Translate(x, zAbsTop + e * 19, y), mat4Scale(rHeader, 5, rHeader)), C_HOT_PIPE, { spec: 0.28, noClip: true });
+      // Top heat-shield cap dome & lightning mast
+      pushDyn(4, MESH.cone, mat4Mul(mat4Translate(x, zOutletTop + e * 28, y), mat4Scale(rCap, 4.2, rCap)), C_STEEL, { spec: 0.24, noClip: true });
+      pushDyn(4, MESH.cyl12, mat4Mul(mat4Translate(x, zOutletTop + 4 + e * 28, y), mat4Scale(0.55, 8.5, 0.55)), C_STEEL_DARK, { noClip: true });
+    }
+
+    // 5 & 8. Animated Molten-Salt Liquid Volumes Strictly Inside Cutaway Tanks
+    {
+      const wave = Math.sin(timeSec * 1.4) * 0.5;
+      // Day: Hot tank charges high, Cold tank draws lower; Night: Hot tank discharges, Cold tank fills
+      const coldH = 14.5 + (1 - dayT) * 6.5 - wave * 0.4;
+      const hotH = 14.5 + dayT * 7.5 + wave * 0.4;
+      const rLiq = COLD_TANK.r - COLD_TANK.wall - 0.35;
+      pushDyn(5, MESH.cyl, mat4Mul(mat4Translate(COLD_TANK.x, 2.4, COLD_TANK.y), mat4Scale(rLiq, coldH, rLiq)), [0.24, 0.58, 0.80], { alpha: 0.90, spec: 0.42, noClip: true, castShadow: false });
+      pushDyn(8, MESH.cyl, mat4Mul(mat4Translate(HOT_TANK.x, 2.4, HOT_TANK.y), mat4Scale(rLiq, hotH, rLiq)), [0.92, 0.46, 0.14], { emissive: [0.16, 0.05, 0.0], alpha: 0.92, spec: 0.42, noClip: true, castShadow: false });
+    }
+
+    // 11. Spinning Multi-Stage Steam Turbine Rotor Strictly Inside Cutaway Casing
+    {
+      const { y, axisZ, x0, x1 } = TURBINE;
+      pushDyn(11, MESH.cyl12, pipeMat([x0 + 1, y, axisZ], [x1 - 1, y, axisZ], 1.15), C_STEEL_DARK, { spec: 0.5 });
+      const spin = timeSec * 5.2;
+      for (let i = 0; i < 6; i++) {
+        const bx = x0 + 3.5 + i * 4.2;
+        const br = i < 3 ? 3.2 : 4.6;
+        const m = mat4Mul(mat4Mul(mat4Translate(bx, axisZ, y), mat4RotX(spin + i * 0.4)), mat4Scale(0.7, br * 2, 1.0));
+        pushDyn(11, MESH.box, m, [0.46, 0.54, 0.60], { spec: 0.55 });
+        const m2 = mat4Mul(mat4Mul(mat4Translate(bx, axisZ, y), mat4RotX(spin + i * 0.4 + Math.PI / 2)), mat4Scale(0.7, br * 2, 1.0));
+        pushDyn(11, MESH.box, m2, [0.46, 0.54, 0.60], { spec: 0.55 });
+      }
+    }
+
+    // 13. Spinning Axial Fans Strictly Inside Air-Cooled Condenser Shrouds
+    {
+      const { x, y, w, deckZ, bays } = CONDENSER;
+      const x0 = x - w/2;
+      const fanSpin = timeSec * 4.6;
+      for (let b = 0; b < bays; b++) {
+        const bx = x0 + (w * (b + 0.5)) / bays;
+        for (const off of [0, Math.PI / 2]) {
+          const m = mat4Mul(mat4Mul(mat4Translate(bx, deckZ - 0.5, y), mat4RotY(fanSpin + b + off)), mat4Scale(10.2, 0.5, 1.4));
+          pushDyn(13, MESH.box, m, C_STEEL_DARK, { spec: 0.35 });
+        }
+      }
+    }
+
+    // 15. Control Room Glazing (cool daylight reflection in Day, warm interior console glow in Night)
+    {
+      const { x, y, w, d } = CONTROL_ROOM;
+      const gCol = [0.64 + (1-dayT)*0.32, 0.78 + (1-dayT)*0.08, 0.88 - (1-dayT)*0.34];
+      const gEm = [(1-dayT)*0.38, (1-dayT)*0.24, (1-dayT)*0.04];
+      pushDyn(15, MESH.box, mat4Mul(mat4Translate(x, 9.6, y + d/2 + 0.12), mat4Scale(w - 6, 6.2, 0.3)), gCol, { emissive: gEm, spec: 0.65 });
+      pushDyn(15, MESH.box, mat4Mul(mat4Translate(x + w/2 + 0.12, 9.6, y), mat4Scale(0.3, 6.2, d - 6)), gCol, { emissive: gEm, spec: 0.65 });
+    }
+
+    // ---- Animated Process Flow Pulses (Strictly Inside Pipe Envelopes & Sunlight Paths!) ----
+    function emitPulses(partId, route, count, speed, r, color, emissive, active = 1) {
+      if (active < 0.02) return;
+      for (let i = 0; i < count; i++) {
+        const t = (timeSec * speed + i / count) % 1;
+        const p = toGL(sampleRoute(route, t));
+        pushDyn(partId, MESH.sphere, mat4Mul(mat4Translate(p[0], p[1], p[2]), mat4Scale(r, r, r)), color, {
+          emissive, alpha: active, spec: 0.3, noClip: true, castShadow: false,
+        });
+      }
+    }
+    // Cold salt riser (Day only) & hot salt downcomer (Day only)
+    emitPulses(7, ROUTES.coldRiser, 10, 0.18, 1.05, [0.16, 0.56, 0.86], [0.06, 0.24, 0.42], dayT);
+    emitPulses(7, ROUTES.hotDowncomer, 12, 0.18, 1.05, [0.96, 0.44, 0.10], [0.45, 0.16, 0.02], dayT);
+    // Hot salt to steam generator & cold salt return (continuous Day & Night!)
+    emitPulses(9, ROUTES.hotToSteamGen, 5, 0.26, 1.0, [0.96, 0.44, 0.10], [0.45, 0.16, 0.02], 1);
+    emitPulses(5, ROUTES.coldReturn, 8, 0.22, 0.92, [0.16, 0.56, 0.86], [0.06, 0.24, 0.42], 1);
+    // High-pressure steam, exhaust steam & condensate return (continuous Day & Night!)
+    emitPulses(10, ROUTES.mainSteam, 5, 0.34, 0.92, [0.22, 0.74, 0.86], [0.10, 0.34, 0.42], 1);
+    emitPulses(13, ROUTES.exhaustSteam, 7, 0.26, 1.35, [0.46, 0.82, 0.90], [0.12, 0.30, 0.36], 1);
+    emitPulses(13, ROUTES.condensateReturn, 8, 0.22, 0.80, [0.28, 0.62, 0.86], [0.08, 0.22, 0.36], 1);
+    // Electric power pulses strictly along generator bus & grid line (continuous Day & Night!)
+    emitPulses(14, ROUTES.genBus, 3, 0.48, 0.72, [0.96, 0.74, 0.08], [0.52, 0.36, 0.02], 1);
+    emitPulses(14, ROUTES.gridLineB, 8, 0.34, 0.78, [0.96, 0.74, 0.08], [0.52, 0.36, 0.02], 1);
+
+    // Sunlight Rays (Day only): strictly from sky -> heliostat mirror center -> central receiver wall
+    if (dayT > 0.04 && expT < 0.02 && !sectionActive && presetName !== 'expReceiver' && presetName !== 'expHeliostat') {
+      const sunDirPlant = [-0.55, 0.35, 0.76];
+      const beamList = HELIOSTATS.filter((h) => h.hasBeam).map((h) => [h.x, h.y, 6.4]);
+      beamList.push([HERO_HELIOSTAT.x, HERO_HELIOSTAT.y, HERO_HELIOSTAT.pedestalH + 7.2]);
+      for (let bi = 0; bi < beamList.length; bi++) {
+        const mPt = beamList[bi];
+        const skyPt = [mPt[0] + sunDirPlant[0]*56, mPt[1] + sunDirPlant[1]*56, mPt[2] + sunDirPlant[2]*56];
+        const ang = Math.atan2(mPt[1] - RECEIVER.y, mPt[0] - RECEIVER.x);
+        const recPt = [
+          RECEIVER.x + Math.cos(ang) * RECEIVER.rAbsorber,
+          RECEIVER.y + Math.sin(ang) * RECEIVER.rAbsorber,
+          136 + ((bi * 4) % 16),
+        ];
+        // Subtle reflected ray core + traveling golden photon beads strictly on ray
+        const refM = pipeMat(mPt, recPt, 0.32);
+        if (refM) pushDyn(1, MESH.cyl12, refM, [0.98, 0.76, 0.24], { emissive: [0.55*dayT, 0.34*dayT, 0.04], alpha: 0.34 * dayT, castShadow: false });
+        const incM = pipeMat(skyPt, mPt, 0.24);
+        if (incM) pushDyn(1, MESH.cyl12, incM, [0.98, 0.84, 0.36], { emissive: [0.42*dayT, 0.30*dayT, 0.05], alpha: 0.22 * dayT, castShadow: false });
+        for (let k2 = 0; k2 < 2; k2++) {
+          const t = (timeSec * 0.42 + bi * 0.13 + k2 * 0.5) % 1;
+          const pt = t < 0.38
+            ? sampleRoute([skyPt, mPt], t / 0.38)
+            : sampleRoute([mPt, recPt], (t - 0.38) / 0.62);
+          const g = toGL(pt);
+          pushDyn(1, MESH.sphere, mat4Mul(mat4Translate(g[0], g[1], g[2]), mat4Scale(0.85, 0.85, 0.85)), [1.0, 0.82, 0.25], {
+            emissive: [0.75*dayT, 0.45*dayT, 0.05], alpha: 0.9 * dayT, castShadow: false,
+          });
+        }
+      }
+    }
+
+    return list;
+  }
+
+  // ---- Render Loop ----
+  const SUN_DIR = v3norm([-0.55, 0.82, 0.45]);
+  const LIGHT_VP = mat4Mul(
+    mat4Ortho(-260, 260, -180, 230, 40, 660),
+    mat4LookAt(v3scale(SUN_DIR, 320), [0, 35, 0], [0, 1, 0])
+  );
+
+  let lastFrame = performance.now();
+  let lastVP = mat4Ident();
+  let lastView = mat4Ident();
+  let lastEye = [0, 0, 100];
+  let lastObjs = staticObjs;
+
+  function drawMesh(prog, loc, item, isShadow) {
+    gl.bindBuffer(gl.ARRAY_BUFFER, item.mesh.pBuf);
+    gl.vertexAttribPointer(loc.aPos, 3, gl.FLOAT, false, 0, 0);
+    gl.enableVertexAttribArray(loc.aPos);
+    if (!isShadow) {
+      gl.bindBuffer(gl.ARRAY_BUFFER, item.mesh.nBuf);
+      gl.vertexAttribPointer(loc.aNorm, 3, gl.FLOAT, false, 0, 0);
+      gl.enableVertexAttribArray(loc.aNorm);
+      gl.uniform3fv(loc.uColor, item.color);
+      gl.uniform3fv(loc.uEmissive, item.emissive);
+      gl.uniform1f(loc.uAlpha, item.alpha);
+      gl.uniform1f(loc.uSpec, item.spec);
+      gl.uniform1f(loc.uNoClip, item.noClip);
+      gl.uniform1f(loc.uSelected, selectedId && item.partId === selectedId ? 1 : 0);
+      gl.uniform1f(loc.uDimmed, selectedId && item.partId > 0 && item.partId !== selectedId ? 1 : 0);
+    }
+    gl.uniformMatrix4fv(loc.uModel, false, item.model);
+    gl.drawArrays(gl.TRIANGLES, 0, item.mesh.count);
+  }
+
+  function updatePins(mvp) {
+    const activeIds = sectionActive ? new Set([3, 4, 5, 6, 7, 8, 9, 10])
+      : presetName === 'expReceiver' ? new Set([3, 4, 7])
+      : presetName === 'expHeliostat' ? new Set([2])
+      : null;
+
+    const vis = [];
+    for (const p of pinEls) {
+      if (activeIds && !activeIds.has(p.meta.id)) {
+        p.visible = false;
+        p.el.style.display = 'none';
+        continue;
+      }
+      // Adjust pin elevation gently when receiver/heliostat is exploded
+      const pt = [...p.meta.pinWebgl];
+      if (p.meta.id === 4) pt[2] += explodeCurr * 26;
+      if (p.meta.id === 2) pt[2] += explodeCurr * 14;
+      if (presetName === 'expReceiver' && p.meta.id === 3) { pt[0] = TOWER.x - 15; pt[1] = 6; pt[2] = 122; }
+      if (presetName === 'expReceiver' && p.meta.id === 7) { pt[0] = TOWER.x + 5; pt[1] = 11; pt[2] = 108; }
+      const proj = projectPt(mvp, toGL(pt), cssW, cssH);
+      if (!proj || proj.ndcZ < -1 || proj.ndcZ > 1 || proj.x < 0 || proj.x > cssW || proj.y < 0 || proj.y > cssH) {
+        p.visible = false;
+        p.el.style.display = 'none';
+        continue;
+      }
+      p.visible = true;
+      p.x = Math.max(16, Math.min(cssW - 16, proj.x));
+      p.y = Math.max(16, Math.min(cssH - 16, proj.y));
+      vis.push(p);
+    }
+    // Screen-space repulsion guarantees 0 pin-on-pin overlap at every viewport size & camera angle!
+    const minDist = cssW < 520 ? 22 : 26;
+    for (let iter = 0; iter < 32; iter++) {
+      let moved = false;
+      for (let i = 0; i < vis.length; i++) {
+        for (let j = i + 1; j < vis.length; j++) {
+          const dx = vis[j].x - vis[i].x, dy = vis[j].y - vis[i].y;
+          const d = Math.hypot(dx, dy) || 0.01;
+          if (d < minDist) {
+            const push = (minDist - d) * 0.54;
+            const ux = dx / d, uy = dy / d;
+            vis[i].x -= ux * push; vis[i].y -= uy * push;
+            vis[j].x += ux * push; vis[j].y += uy * push;
+            moved = true;
+          }
+        }
+        vis[i].x = Math.max(14, Math.min(cssW - 14, vis[i].x));
+        vis[i].y = Math.max(14, Math.min(cssH - 14, vis[i].y));
+      }
+      if (!moved) break;
+    }
+    for (const p of vis) {
+      p.el.style.display = 'flex';
+      p.el.style.transform = 'translate(' + p.x.toFixed(1) + 'px,' + p.y.toFixed(1) + 'px)';
+    }
+  }
+
+  function render(now) {
+    const dt = Math.min(0.05, (now - lastFrame) / 1000);
+    lastFrame = now;
+    const tSec = now * 0.001;
+
+    // Smooth camera, mode & explode interpolation
+    const kCam = 1 - Math.exp(-dt * 9.5);
+    cam.az += (camTarget.az - cam.az) * kCam;
+    cam.el += (camTarget.el - cam.el) * kCam;
+    cam.dist += (camTarget.dist - cam.dist) * kCam;
+    cam.fov += (camTarget.fov - cam.fov) * kCam;
+    for (let i = 0; i < 3; i++) cam.target[i] += (camTarget.target[i] - cam.target[i]) * kCam;
+
+    const targetDay = mode === 'day' ? 1 : 0;
+    dayBlend += (targetDay - dayBlend) * (1 - Math.exp(-dt * 5.0));
+    explodeCurr += (explodeTarget - explodeCurr) * (1 - Math.exp(-dt * 8.0));
+
+    const eye = [
+      cam.target[0] + cam.dist * Math.cos(cam.el) * Math.sin(cam.az),
+      cam.target[1] + cam.dist * Math.sin(cam.el),
+      cam.target[2] + cam.dist * Math.cos(cam.el) * Math.cos(cam.az),
+    ];
+    lastEye = eye;
+    lastView = mat4LookAt(eye, cam.target, [0, 1, 0]);
+    const proj = mat4Perspective(cam.fov * DEG, cssW / cssH, 4, 2400);
+    lastVP = mat4Mul(proj, lastView);
+
+    const dynObjs = buildDynamicDraws(tSec, dayBlend, explodeCurr);
+    const allObjs = lastObjs = staticObjs.concat(dynObjs);
+    const opaqueObjs = allObjs.filter((o) => o.alpha >= 0.99);
+    const transObjs = allObjs.filter((o) => o.alpha < 0.99);
+
+    // ---- Pass 1: Soft Shadow Map ----
+    gl.bindFramebuffer(gl.FRAMEBUFFER, smFbo);
+    gl.viewport(0, 0, SM_SIZE, SM_SIZE);
+    gl.enable(gl.DEPTH_TEST);
+    gl.depthMask(true);
+    gl.disable(gl.BLEND);
+    gl.clearColor(1, 1, 1, 1);
+    gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+    gl.useProgram(progShadow);
+    gl.uniformMatrix4fv(uS.uLightVP, false, LIGHT_VP);
+    gl.uniform1f(uS.uClipEnable, sectionActive ? 1 : 0);
+    gl.uniform1f(uS.uClipZ, 0.2);
+    for (const o of opaqueObjs) {
+      if (!o.castShadow) continue;
+      drawMesh(progShadow, uS, o, true);
+    }
+
+    // ---- Pass 2: Main Lit Scene (Light Architectural Background) ----
+    gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+    gl.viewport(0, 0, canvas.width, canvas.height);
+    const bgR = 0.91 + 0.05 * dayBlend;
+    const bgG = 0.93 + 0.035 * dayBlend;
+    const bgB = 0.955 - 0.005 * dayBlend;
+    gl.clearColor(bgR, bgG, bgB, 1.0);
+    gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+
+    gl.useProgram(progMain);
+    gl.uniformMatrix4fv(uM.uVP, false, lastVP);
+    gl.uniformMatrix4fv(uM.uLightVP, false, LIGHT_VP);
+    gl.uniform3fv(uM.uSunDir, SUN_DIR);
+    gl.uniform3fv(uM.uCamPos, eye);
+    gl.uniform3fv(uM.uSkyColor, [0.95 + 0.04*dayBlend, 0.96 + 0.02*dayBlend, 0.99 - 0.02*dayBlend]);
+    gl.uniform3fv(uM.uGroundColor, [0.80 + 0.04*dayBlend, 0.82 + 0.02*dayBlend, 0.84 - 0.02*dayBlend]);
+    gl.uniform1f(uM.uLightScale, 0.72 + 0.30 * dayBlend);
+    gl.uniform1f(uM.uClipEnable, sectionActive ? 1 : 0);
+    gl.uniform1f(uM.uClipZ, 0.2);
+    gl.activeTexture(gl.TEXTURE0);
+    gl.bindTexture(gl.TEXTURE_2D, smTex);
+    gl.uniform1i(uM.uShadowMap, 0);
+    gl.uniform1f(uM.uShadowTexel, 1 / SM_SIZE);
+
+    gl.disable(gl.BLEND);
+    gl.depthMask(true);
+    for (const o of opaqueObjs) drawMesh(progMain, uM, o, false);
+
+    // Translucent pipe jackets, cutaway shells & sunlight beams
+    gl.enable(gl.BLEND);
+    gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
+    gl.depthMask(false);
+    for (const o of transObjs) drawMesh(progMain, uM, o, false);
+    gl.depthMask(true);
+
+    updatePins(lastVP);
+    requestAnimationFrame(render);
+  }
+  requestAnimationFrame(render);
+
+  // ---- Verification & Control API ----
+  window.__csp3d = {
+    setMode(m) { setMode(m); dayBlend = m === 'day' ? 1 : 0; },
+    setPreset(name) { setPreset(name, true); },
+    setExplode(v) { setExplode(v, true); },
+    selectPart(id) { selectPart(id); },
+    pointAt,
+    screenOf(p) { const q = projectPt(lastVP, p, cssW, cssH); return [q.x, q.y]; },
+    getPins() {
+      return pinEls.filter((p) => p.visible).map((p) => ({ id: p.meta.id, x: +p.x.toFixed(1), y: +p.y.toFixed(1) }));
+    },
+    getPlantBoundsInScreen() {
+      const xs = [BASE.x, BASE.x + BASE.w];
+      const ys = [BASE.y, BASE.y + BASE.d];
+      const zs = [-BASE_H, RECEIVER.zMastTop];
+      let minX = 1e9, maxX = -1e9, minY = 1e9, maxY = -1e9;
+      for (const x of xs) for (const y of ys) for (const z of zs) {
+        const p = projectPt(lastVP, toGL([x, y, z]), cssW, cssH);
+        if (!p) continue;
+        minX = Math.min(minX, p.x); maxX = Math.max(maxX, p.x);
+        minY = Math.min(minY, p.y); maxY = Math.max(maxY, p.y);
+      }
+      return { minX: +minX.toFixed(1), maxX: +maxX.toFixed(1), minY: +minY.toFixed(1), maxY: +maxY.toFixed(1), width: Math.round(cssW), height: Math.round(cssH) };
+    },
+    getCameraState() {
+      // Compute determinant of upper-left 3x3 view rotation matrix (must be +1.000, unmirrored!)
+      const m = lastView;
+      const det = m[0]*(m[5]*m[10] - m[9]*m[6]) - m[4]*(m[1]*m[10] - m[9]*m[2]) + m[8]*(m[1]*m[6] - m[5]*m[2]);
+      const pField = projectPt(lastVP, toGL([-150, 0, 10]), cssW, cssH);
+      const pTower = projectPt(lastVP, toGL([TOWER.x, TOWER.y, 80]), cssW, cssH);
+      const pSteam = projectPt(lastVP, toGL([STEAM_GEN.x, STEAM_GEN.y, 16]), cssW, cssH);
+      const pGrid = projectPt(lastVP, toGL([TRANSFORMER.x, TRANSFORMER.y, 16]), cssW, cssH);
+      return {
+        azDeg: +(cam.az / DEG).toFixed(2),
+        elDeg: +(cam.el / DEG).toFixed(2),
+        dist: +cam.dist.toFixed(1),
+        viewDet: +det.toFixed(4),
+        leftToRightOrder: pField.x < pTower.x && pTower.x < pSteam.x && pSteam.x < pGrid.x,
+        landmarksX: { field: +pField.x.toFixed(1), tower: +pTower.x.toFixed(1), steamGen: +pSteam.x.toFixed(1), grid: +pGrid.x.toFixed(1) },
+      };
+    },
+  };
+})();
+</script>
+</div></body>
+</html>

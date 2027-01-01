@@ -1,0 +1,5 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+267247,Buksefjord hydroelectric plant,Hydro,45.0,"MW, basis not stated",operating,1993.0,NunaGreen AS,Nukissiorfiit,63.9211,-50.8909,gem_hydro
+962903213,Sisimiut Hydro Power Plant,Hydro,15.0,"MW, basis not stated",,2010,,,67.11076,-53.3663,osm
+988140269,Tasiilaq hydropower plant,Hydro,1.2,"MW, basis not stated",,2004,,,65.62812,-37.66841,osm
+910721258,,Hydro,22.5,"MW, basis not stated",,,,,69.4803,-50.2971,wikidata

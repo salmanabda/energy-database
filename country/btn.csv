@@ -1,0 +1,14 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+129165,Basochhu hydroelectric plant,Hydro,64.0,"MW, basis not stated",operating,2002.0,Druk Green Power CORP LTD (DGPC),,27.4254,89.9043,"gem_hydro, gppd"
+129166,Chhukha hydroelectric plant,Hydro,336.0,"MW, basis not stated",operating,1986.0,Druk Green Power CORP LTD (DGPC) [100%],,27.0585,89.563,"gem_hydro, gppd"
+129167,Kurichhu hydroelectric plant,Hydro,60.0,"MW, basis not stated",operating,2001.0,Druk Green Power CORP LTD (DGPC),,27.2162,91.2035,"gem_hydro, gppd"
+129168,Rangjung Small Hydroelectric Power Plant Bhutan,Hydro,2.2,"MW, basis not stated",,,,,27.3567,91.6497,gppd
+129169,Tala hydroelectric plant,Hydro,1020.0,"MW, basis not stated",operating,2006.0,Druk Green Power CORP LTD (DGPC) [100%],,26.8709,89.5822,"gem_hydro, gppd"
+181459,Community Information Center,Data center,,,,,,Nima Om,27.245217,90.944897,osm_dc
+187681,Jamjee solar farm,Solar PV,120.0,"MW, basis not stated",construction,,Druk Green Power CORP LTD (DGPC),,27.3277,89.554,gem_gspt
+187682,Sephu solar farm,Solar PV,17.4,MWdc,operating,2025.0,Government of Bhutan [100%],,27.526,90.2426,gem_gspt
+265220,Dagachhu hydroelectric plant,Hydro,126.0,"MW, basis not stated",operating,2015.0,National Pension & Provident Fund of Bhutan (NPPF) [15%]; Druk Green Power CORP LTD (DGPC) [59%]; Tata Power Company Ltd [26%],Dagachhu Hydropower,26.9656,89.9526,gem_hydro
+265222,Mangdechhu hydroelectric plant,Hydro,720.0,"MW, basis not stated",operating,2019.0,National Hydroelectric Power CORP (NHPC) [100%],Mangdechu Hydro Project Authority (MHPA),27.4801,90.4947,gem_hydro
+265223,Nikachhu hydroelectric plant,Hydro,118.0,"MW, basis not stated",operating,2024.0,Druk Green Power CORP LTD (DGPC) [100%],Tangsibji Hydro Energy LTD (THyE),27.7059,90.5346,gem_hydro
+265224,Punatsangchhu I hydroelectric plant,Hydro,1200.0,"MW, basis not stated",construction,,Government of Bhutan; Government of India,Punatsangchhu-I Hydroelectric Project Authority,27.3394,89.9303,gem_hydro
+265225,Punatsangchhu II hydroelectric plant,Hydro,1020.0,"MW, basis not stated",operating,2025.0,Government of Bhutan; Government of India,Punatsangchhu-II Hydroelectric Project Authority,27.3138,89.9531,gem_hydro

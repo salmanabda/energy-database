@@ -1,0 +1,37 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+10354,Gomoa Onyadze solar farm,Solar PV,20.0,MWac,operating,2018.0,Meinergy Ghana [100%],Beijing Xiaocheng Tech,5.343943,-0.703653,"gem_gspt, gppd, osm"
+24540,Bxc Solar Power Station,Solar PV,20.0,MWac,operating,2016.0,BXC Ghana Ltd [100%],BXC Ghana,5.3711,-0.693246,"gem_gspt, osm"
+24541,University of Ghana,Solar PV,2.0,"MW, basis not stated",,,,,5.633435,-0.181407,osm
+24546,Premium Foods - Kwaso,Solar PV,2.0,"MW, basis not stated",,,,,6.61469,-1.459885,osm
+24548,Bui Floating solar farm,Solar PV,50.0,MWdc,operating,2022.0,Sinohydro Corp Ltd [100%],Bui Power Authority (BPA),8.258385,-2.24709,"gem_gspt, osm"
+24551,Yendi Solar,Solar PV,50.0,"MW, basis not stated",,2025.0,,Bui Power Authority,9.474228,-0.050166,osm
+24569,,Solar PV,6.5,"MW, basis not stated",,,,,10.66524,-2.900278,osm
+24570,Navrongo,Solar PV,2.5,"MW, basis not stated",,2013.0,,,10.923343,-1.055516,osm
+24571,Gbane Shanxi Mine,Solar PV,4.0,"MW, basis not stated",,,,,10.68247,-0.681447,osm
+138229,Akosombo hydroelectric plant,Hydro,1020.0,"MW, basis not stated",operating,1965.0,Volta River Authority [100%],,6.2999,0.0557,"gem_hydro, gppd"
+138230,Bui,Hydro,400.0,"MW, basis not stated",,2013.0,,,8.1822,-2.1661,gppd
+138231,Kpong hydroelectric plant,Hydro,160.0,"MW, basis not stated",operating,1982.0,Volta River Authority [100%],,6.1187,0.1238,"gem_hydro, gppd"
+138232,Takoradi 1,Gas,330.0,"MW, basis not stated",,,,,4.8833,-1.75,gppd
+138233,Tema Thermal Power Complex,Gas,190.0,"MW, basis not stated",operating,2008.0,Volta River Authority [100%],,5.673994,0.010585,"gem_gogpt, gppd"
+181478,National Data Centre,Data center,,,,,,Government of Ghana,5.551976,-0.195969,osm_dc
+184239,MTN Ghana Tetteh Quarshie Switch Center,Data center,,,,,,,5.625825,-0.181396,osm_dc
+215207,Blue Power Energy solar farm,Solar PV,100.0,"MW, basis not stated",operating,2020.0,UBI Energy Corp [100%],UBI Energy,10.7854,-0.8487,gem_gspt
+215209,Bui Hydro Dam solar farm,Solar PV,5.0,"MW, basis not stated",operating,,Bui Power Authority (BPA) [100%],,5.6221,-0.176,gem_gspt
+215211,Dagbon solar farm,Solar PV,50.0,MWdc,operating,,Bui Power Authority (BPA) [100%],,9.3982,-0.9743,gem_gspt
+215212,Ghana Meinergy solar project,Solar PV,200.0,"MW, basis not stated",construction,,Meinergy Ghana [100%],,8.1198,-1.0223,gem_gspt
+215214,Kaleo solar project,Solar PV,28.0,"MW, basis not stated",operating,2021.0,Volta River Authority,,10.1729,-2.5335,gem_gspt
+215215,Norbert Anku solar park,Solar PV,100.0,"MW, basis not stated",construction,2026.0,Volta Solar Park Limited,,5.5878,-0.1895,gem_gspt
+215216,Tema Freezone rooftop solar,Solar PV,16.8,"MW, basis not stated",operating,2023.0,Helios Solar Co,Dutch and Co.,5.6999,0.0133,gem_gspt
+267228,Bui hydroelectric plant,Hydro,404.0,"MW, basis not stated",operating,2013.0,Bui Power Authority (BPA) [100%],Bui Power Authority (BPA),8.2792,-2.2356,gem_hydro
+278018,Aksa Ghana HFO power plant,Oil,370.0,"MW, basis not stated",operating,2018.0,Aksa Enerji Uretim AŞ [100%],,5.692748,0.021523,gem_gogpt
+278019,Amandi power station,Gas,203.0,"MW, basis not stated",operating,2019.0,Amandi Energy Ltd [100%],,4.968201,-1.667387,gem_gogpt
+278020,Bridge power station,Gas,394.0,"MW, basis not stated",operating,2021.0,Early Power Ltd [100%],,5.677739,0.019369,gem_gogpt
+278021,Karpowership (Ghana) Osman Khan power station,Gas,450.0,"MW, basis not stated",operating,2017.0,Karpowership [100%],,4.93844,-1.696663,gem_gogpt
+278022,Kpone IPP (KIPP) power station,Gas,350.0,"MW, basis not stated",operating,2019.0,Cenpower Generation Company Ltd [100%],,5.681203,0.041086,gem_gogpt
+278023,Kpone Thermal power plant,Gas,220.0,"MW, basis not stated",operating,2016.0,Volta River Authority [100%],,5.734624,0.009259,gem_gogpt
+278024,Kumasi power station,Gas,350.0,"MW, basis not stated",operating,2026.0,Aksa Energy Qyzylorda LLP [100%],Aksa Energy Qyzylorda,6.731,-1.533,gem_gogpt
+278025,Sunon Asogli power station,Gas,560.0,"MW, basis not stated",operating,2011.0,Sunon Asogli Power Ltd [100%],,5.6803,0.047054,gem_gogpt
+278026,Takoradi (TAPCO) 1 Thermal power plant,Gas,330.0,"MW, basis not stated",operating,1999.0,Takoradi Power Co [100%],,4.971862,-1.658276,gem_gogpt
+278027,Takoradi (TAPCO) 3 Thermal power plant,Gas,132.0,"MW, basis not stated",operating,2013.0,Volta River Authority [100%],,4.974647,-1.657951,gem_gogpt
+278028,Takoradi (TICO) Thermal power plant,Gas,320.0,"MW, basis not stated",operating,2014.0,Takoradi International Company Ltd [100%],,4.971632,-1.659773,gem_gogpt
+278029,Tema CENIT Thermal power plant (TCTPP),Gas,110.0,"MW, basis not stated",operating,2012.0,CENIT Energy Ltd [100%],,5.674457,0.012238,gem_gogpt

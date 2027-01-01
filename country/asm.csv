@@ -1,0 +1,4 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+18612,Ta'u solar farm,Solar PV,1.4,"MW, basis not stated",operating,2016.0,,American Samoa Power Authority,-14.219697,-169.495014,"gem_gspt, osm"
+186906,Tāfuna Veterans Memorial Stadium solar farm,Solar PV,20.0,"MW, basis not stated",construction,2026.0,American Samoa Power Authority,,-14.3314,-170.7161,gem_gspt
+281397,Satala (repower) power plant,Oil,23.0,"MW, basis not stated",operating,2017.0,American Samoa Power Authority [100%],,-14.27092,-170.69288,gem_gogpt

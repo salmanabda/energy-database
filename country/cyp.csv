@@ -1,0 +1,28 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+88511,Cyprus solar project XXIII,Solar PV,1.2,MWac,operating,2024.0,,,34.673682,32.678603,"gem_gspt, osm"
+88562,Cyprus solar project V,Solar PV,1.3,MWac,operating,2018.0,,,34.7769,33.160158,"gem_gspt, osm"
+88600,Alaminos solar project III,Solar PV,2.1,MWac,operating,2017.0,,,34.794206,33.456006,"gem_gspt, osm"
+88661,Cyprus solar project XII,Solar PV,1.6,MWac,operating,2024.0,,,34.978081,32.472602,"gem_gspt, osm"
+88757,Politiko solar project,Solar PV,1.0,MWac,operating,2018.0,,,34.996357,33.203017,"gem_gspt, osm"
+88763,Margi solar project III,Solar PV,1.6,MWac,operating,2022.0,,,35.038746,33.326997,"gem_gspt, osm"
+88764,Margi solar project I,Solar PV,1.2,MWac,operating,2023.0,,,35.033997,33.319412,"gem_gspt, osm"
+88778,,Solar PV,1.9,"MW, basis not stated",,,,Bioland Energy,34.848273,33.503158,osm
+88794,Dali South Nicosia - Dali Municipality solar project II,Solar PV,1.0,MWac,operating,2019.0,,,35.034911,33.414095,"gem_gspt, osm"
+88820,Kamila solar project,Solar PV,11.0,MWac,operating,2016.0,,,35.088603,33.178782,"gem_gspt, osm"
+88844,Cyprus solar project XXXII,Solar PV,2.7,MWac,operating,2024.0,,,35.130067,33.170358,"gem_gspt, osm"
+88877,Cyprus solar project XVII,Solar PV,1.1,MWac,operating,2021.0,,,35.129081,33.259717,"gem_gspt, osm"
+88925,Apollon,Solar PV,5.0,"MW, basis not stated",,,,Πανεπιστήμιο Κύπρου,35.142724,33.420688,osm
+88926,Apollon,Solar PV,5.0,"MW, basis not stated",,,,Πανεπιστήμιο Κύπρου,35.140493,33.420358,osm
+135881,Dhekelia power station,Oil,462.0,"MW, basis not stated",operating,1982.0,Electricity Authority of Cyprus [100%],,34.9804,33.7457,"gem_gogpt, gppd"
+135882,Moni power station,Oil,150.0,"MW, basis not stated",operating,1992.0,Electricity Authority of Cyprus [100%],,34.7105,33.1825,"gem_gogpt, gppd"
+135883,Vasilikos Power Plant Cyprus,Gas,868.0,"MW, basis not stated",,,,,34.7286,33.29,gppd
+254830,Aeolian-Dynamics Wind Park,Wind,11.0,"MW, basis not stated",operating,2015.0,Aeolian Dynamics Ltd [100%],Aeolian Dynamics,34.9278,33.483,gem_wind
+254831,Agia Anna wind farm,Wind,20.0,"MW, basis not stated",operating,2011.0,Iberdrola SA [100%],Rokas Aeoliki Cyprus,34.9724,33.4997,gem_wind
+254832,Alexigros wind farm,Wind,32.0,"MW, basis not stated",operating,2011.0,Ketonis Developments Ltd [100%],Wincono Cyprus,34.8694,33.5168,gem_wind
+254833,Kellia wind farm,Wind,16.0,"MW, basis not stated",construction,,Kel Sorokos Wind Farm Ltd [100%],Wincono Cyprus,34.9756,33.6222,gem_wind
+254834,Kosi wind farm,Wind,11.0,"MW, basis not stated",operating,2012.0,Moglia Trading Ltd [100%],Aeolian Dynamics,34.9582,33.5148,gem_wind
+254835,Orites wind farm,Wind,82.0,"MW, basis not stated",operating,2011.0,Ancala Partners LLP [100%],Vestas Wind Systems,34.7395,32.6574,gem_wind
+277613,Kalecik power station,Oil,113.0,"MW, basis not stated",operating,2003.0,Aksa Enerji Uretim AŞ [100%],,35.3281,33.9945,gem_gogpt
+277614,Mari power station,Gas,260.0,"MW, basis not stated",construction,2026.0,Powerenergy Cyprus Ltd [100%],,34.729446,33.28253,gem_gogpt
+277616,Teknecik power station,Oil,260.0,"MW, basis not stated",operating,1995.0,Teknecik Elektrik Santrali [100%],,35.335,33.4577,gem_gogpt
+277617,Vasilikos power station,Oil,868.0,"MW, basis not stated",operating,2002.0,Electricity Authority of Cyprus [100%],,34.727127,33.289861,gem_gogpt

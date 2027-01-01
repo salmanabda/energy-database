@@ -1,0 +1,1295 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+85104,Engene solkraftverk,Solar PV,5.8,"MW, basis not stated",,2025.0,,,59.289901,9.916627,osm
+88433,Rema 1000 lager Stavanger,Solar PV,1.018,"MW, basis not stated",,2017.0,,,58.810711,5.716915,osm
+88449,ASKO Vestfold-Telemark,Solar PV,1.09,"MW, basis not stated",,,,ASKO,59.056633,10.074551,osm
+88451,ASKO Oslofjord,Solar PV,2.2,"MW, basis not stated",,,,ASKO,59.568974,10.192903,osm
+88452,Optimera sentrallager,Solar PV,2.842,"MW, basis not stated",,2024.0,,Optimera,59.572528,10.752224,osm
+88454,Asko Øst,Solar PV,4.872,"MW, basis not stated",,2014.0,,Asko Øst,59.589445,10.742376,osm
+88455,Oslo Fashion Outlet,Solar PV,1.0,"MW, basis not stated",,,,,59.624433,10.740999,osm
+88456,Rema 1000 hovedlager Vinterbro,Solar PV,2.5,"MW, basis not stated",,2019.0,,Rema 1000,59.732228,10.77366,osm
+88460,Buer solkraftverk,Solar PV,1.1,"MW, basis not stated",,2024.0,,,59.273952,11.270893,osm
+127939,Måna solkraftverk,Solar PV,4.98,"MW, basis not stated",,2025.0,,Innlandet Fornybar,62.136962,10.592961,osm
+128034,Asko Vest,Solar PV,2.509,"MW, basis not stated",,2017.0,,Asko Vest,60.398629,5.470331,osm
+128038,Coop Norge Hovedlager,Solar PV,3.73,"MW, basis not stated",,,,Coop,60.176095,11.147344,osm
+128039,XXL hovedlager,Solar PV,2.848,"MW, basis not stated",,,,XXL,60.180374,11.177837,osm
+128040,Furuseth solar farm,Solar PV,7.0,MWdc,operating,2023.0,Solgrid Ltd,Solgrid,61.37365,11.170998,"gem_gspt, osm"
+140682,Abjora,Hydro,103.0,"MW, basis not stated",,,,,60.8648,9.279,gppd
+140683,Adamselv hydroelectric plant,Hydro,50.0,"MW, basis not stated",operating,1973.0,Statkraft AS [100%],Statkraft,70.372,26.7876,"gem_hydro, gppd"
+140684,Alta hydroelectric plant,Hydro,150.0,"MW, basis not stated",operating,1987.0,Statkraft AS [100%],Statkraft,69.7049,23.8185,"gem_hydro, gppd"
+140685,Åna-Sira hydroelectric plant,Hydro,150.0,"MW, basis not stated",operating,1971.0,Lyse Produksjon AS [41%]; Skagerak Kraft AS [14%]; Statkraft AS [32%]; Agder [test] Energi [12%],Sira-Kvina kraftselskap,58.2951,6.4532,"gem_hydro, gppd"
+140686,Arna,Hydro,9.0,"MW, basis not stated",,,,,60.4602,5.4377,gppd
+140687,Årøy hydroelectric plant,Hydro,90.0,"MW, basis not stated",operating,1983.0,Sognekraft [100%],,61.2766,7.1542,"gem_hydro, gppd"
+140688,Arvik,Hydro,5.0,"MW, basis not stated",,,,,60.1261,12.4564,gppd
+140690,Asen,Hydro,10.0,"MW, basis not stated",,,,,63.9333,9.7667,gppd
+140692,Askerudfoss,Hydro,15.0,"MW, basis not stated",,,,,60.8971,6.2015,gppd
+140693,Aunfoss hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,1959.0,Nord-Trøndelag Elektrisitetsverk [100%],Tensio,64.6101,12.578,"gem_hydro, gppd"
+140694,Aura hydroelectric plant,Hydro,283.0,"MW, basis not stated",operating,1953.0,Statkraft AS [100%],Statkraft,62.6648,8.5211,"gem_hydro, gppd"
+140695,Aurland 1 hydroelectric plant,Hydro,840.0,"MW, basis not stated",operating,1989.0,Hafslund AS [93%]; Statkraft AS [7%],Hafslund Kraft,60.8627,7.3019,"gem_hydro, gppd"
+140696,Bagn hydroelectric plant,Hydro,75.0,"MW, basis not stated",operating,1963.0,Skagerak Energi AS [80%]; Storbrofoss Kraftanlegg [20%],Skagerak Kraft,60.8262,9.5509,"gem_hydro, gppd"
+140697,Bardufoss,Hydro,2.0,"MW, basis not stated",,,,,69.0437,18.5897,gppd
+140698,Batsvann,Hydro,38.0,"MW, basis not stated",,,,,68.0662,17.7754,gppd
+140699,Begna,Hydro,1.0,"MW, basis not stated",,,,,60.2026,10.2499,gppd
+140700,Bergerfoss,Hydro,3.0,"MW, basis not stated",,,,,60.2278,10.3753,gppd
+140701,Bergsbotn,Hydro,10.0,"MW, basis not stated",,,,,69.4332,17.4829,gppd
+140702,Berild,Hydro,17.0,"MW, basis not stated",,,,,62.4475,7.4875,gppd
+140703,Berlifoss,Hydro,13.0,"MW, basis not stated",,,,,58.9458,8.4821,gppd
+140704,Bessakerfjellet wind farm,Wind,58.0,"MW, basis not stated",operating,2008.0,TrønderEnergi Kraft AS [30%]; Stadtwerke München GmbH [70%],TrønderEnergi Kraft,64.2224,10.3723,"gem_wind, gppd"
+140705,Bingsfoss hydroelectric plant,Hydro,33.0,"MW, basis not stated",operating,1977.0,Akershus Energi [100%],Glomma Kraftproduksjon,59.99001,11.2648,"gem_hydro, gppd"
+140706,Bjelland hydroelectric plant,Hydro,55.0,"MW, basis not stated",operating,1975.0,Å Energi Vannkraft,Å Energi Vannkraft,58.4068,7.5282,"gem_hydro, gppd"
+140707,Bjerka,Hydro,29.0,"MW, basis not stated",,,,,66.0627,13.9978,gppd
+140708,Bjølvo hydroelectric plant,Hydro,103.0,"MW, basis not stated",operating,1918.0,Statkraft [100%],Statkraft,60.4324,6.4201,"gem_hydro, gppd"
+140709,Bjordal,Hydro,6.0,"MW, basis not stated",,,,,59.5393,5.5952,gppd
+140710,Bogna hydroelectric plant,Hydro,57.0,"MW, basis not stated",operating,1971.0,NTE Energi,NTE Energi,64.2215,12.0369,"gem_hydro, gppd"
+140711,Borgund,Hydro,240.0,"MW, basis not stated",,,,,61.0586,7.8191,gppd
+140712,Borregaard hydroelectric plant,Hydro,54.0,"MW, basis not stated",operating,1910.0,Sarpfoss Ltd,Sarpfoss,59.2765,11.1305,"gem_hydro, gppd"
+140713,Bøylefoss hydroelectric plant,Hydro,65.0,"MW, basis not stated",operating,1913.0,Arendals Fossekompani ASA,AFK Vannkraft,58.5962,8.7163,"gem_hydro, gppd"
+140714,Bratsberg hydroelectric plant,Hydro,132.0,"MW, basis not stated",operating,1977.0,Statkraft [100%],,63.3525,10.4378,"gem_hydro, gppd"
+140715,Brattingfoss,Hydro,14.0,"MW, basis not stated",,,,,64.0433,11.0835,gppd
+140716,Brattset hydroelectric plant,Hydro,80.0,"MW, basis not stated",operating,1982.0,Eidsiva Energi [12%]; Statkraft [48%]; TrønderEnergi Kraft AS [35%]; Nord-Østerdal Kraftlag AS (NØK) [4%],TrønderEnergi Kraft,62.8025,10.0129,"gem_hydro, gppd"
+140717,Breiava,Hydro,16.0,"MW, basis not stated",,,,,59.1593,6.6173,gppd
+140718,Brekkefoss,Hydro,2.0,"MW, basis not stated",,,,,60.8876,8.4604,gppd
+140719,Brokke hydroelectric plant,Hydro,379.0,"MW, basis not stated",operating,1964.0,Statkraft [100%],,59.1316,7.5157,"gem_hydro, gppd"
+140720,Brulandsfoss,Hydro,15.0,"MW, basis not stated",,,,,61.4358,5.9152,gppd
+140721,Brunstad,Hydro,4.0,"MW, basis not stated",,,,,62.2845,6.6772,gppd
+140722,Bruvollelva,Hydro,4.0,"MW, basis not stated",,,,,64.2663,12.2944,gppd
+140723,Byafossen,Hydro,4.0,"MW, basis not stated",,,,,64.0381,11.5525,gppd
+140724,Byrkjelo,Hydro,25.0,"MW, basis not stated",,,,,61.7336,6.5086,gppd
+140725,Byrte,Hydro,25.0,"MW, basis not stated",,,,,59.5576,7.8115,gppd
+140726,Daja hydroelectric plant,Hydro,31.0,"MW, basis not stated",operating,1958.0,Fauske Kommune [10%]; Nordlandskraft AS [11%]; Jämtkraft AB [20%]; Bodø Kommune [30%]; NTE Energi [22%]; Bodø Pensjonskasse [2%]; Bodø Energi AS [4%],SKS Produksjon,67.0882,16.0569,"gem_hydro, gppd"
+140727,Dale,Hydro,171.0,"MW, basis not stated",,,,,61.3375,5.412,gppd
+140728,Dalsfoss,Hydro,8.0,"MW, basis not stated",,,,,58.9671,9.3137,gppd
+140729,Dalvatn hydroelectric plant,Hydro,37.0,"MW, basis not stated",operating,1922.0,Å Energi [85%]; Sunnhordland Kraftlag AS [15%],AS Saudefaldene,59.6906,6.5701,"gem_hydro, gppd"
+140730,Dittielva,Hydro,6.0,"MW, basis not stated",,,,,68.6564,18.7843,gppd
+140731,Dividalen hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,1972.0,Troms Holding AS [60%]; Tromsø Municipality [40%],Troms Kraft Produksjon,68.8741,19.5607,"gem_hydro, gppd"
+140732,Djupdal,Hydro,17.0,"MW, basis not stated",,,,,59.9396,9.3392,gppd
+140733,Djupfjord 1,Hydro,5.0,"MW, basis not stated",,,,,68.6026,15.4734,gppd
+140734,Dokkelva,Hydro,5.0,"MW, basis not stated",,,,,62.6797,8.1373,gppd
+140735,Dragefossen,Hydro,4.0,"MW, basis not stated",,,,,67.0239,15.3217,gppd
+140736,Driva hydroelectric plant,Hydro,144.0,"MW, basis not stated",operating,1973.0,TrønderEnergi Kraft AS [75%]; Istad Kraft AS [25%],,62.6272,8.8939,"gem_hydro, gppd"
+140737,Duge,Hydro,200.0,"MW, basis not stated",,,,,58.6659,6.5031,gppd
+140738,Dversetelva,Hydro,4.0,"MW, basis not stated",,,,,67.1611,15.4057,gppd
+140739,Dynjanfoss hydroelectric plant,Hydro,39.0,"MW, basis not stated",operating,1951.0,Å Energi [100%],Å Energi Vannkraft,58.9516,8.3953,"gem_hydro, gppd"
+140740,Mongstad power station,Gas,294.0,"MW, basis not stated",operating,2010.0,Equinor ASA [100%],,60.808615,5.037212,"gem_gogpt, gppd"
+140741,Eidefossen,Hydro,14.0,"MW, basis not stated",,,,,61.8037,9.3037,gppd
+140742,Eidsfoss,Hydro,18.0,"MW, basis not stated",,,,,59.297,9.2199,gppd
+140743,Eikelandsosen hydroelectric plant,Hydro,35.0,"MW, basis not stated",operating,1986.0,Sunnhordland Kraftlag AS [100%],Sunnhordland Kraftlag,60.2553,5.7408,"gem_hydro, gppd"
+140744,Einunna,Hydro,12.0,"MW, basis not stated",,,,,62.2313,10.3421,gppd
+140745,Eiriksdal hydroelectric plant,Hydro,81.0,"MW, basis not stated",operating,2013.0,Statkraft [100%],,61.2424,6.1504,"gem_hydro, gppd"
+140746,Eitro,Hydro,5.0,"MW, basis not stated",,,,,60.2941,5.9238,gppd
+140747,Eldrevatn,Hydro,6.0,"MW, basis not stated",,,,,61.0192,8.1309,gppd
+140748,Ellenelva,Hydro,6.0,"MW, basis not stated",,,,,69.3807,19.6447,gppd
+140749,Embla,Hydro,6.0,"MW, basis not stated",,,,,62.2171,6.9098,gppd
+140750,Embretsfoss 4 hydroelectric plant,Hydro,51.0,"MW, basis not stated",operating,2013.0,Å Energi Vannkraft [50%]; Hafslund Kraft AS [50%],Å Energi Vannkraft,59.9008,9.9278,"gem_hydro, gppd"
+140751,Evanger hydroelectric plant,Hydro,330.0,"MW, basis not stated",operating,1969.0,Eviny [100%],,60.6622,6.1188,"gem_hydro, gppd"
+140752,Fagerli hydroelectric plant,Hydro,48.0,"MW, basis not stated",operating,1975.0,SKS Production A/S,SKS Production,67.1193,16.0771,"gem_hydro, gppd"
+140753,Fagervollan,Hydro,22.0,"MW, basis not stated",,,,,66.3703,13.6567,gppd
+140754,Fakken wind farm,Wind,54.0,"MW, basis not stated",operating,2012.0,Troms Kraft Produksjon AS [100%],Ramboll Group,70.1006,20.1058,"gem_wind, gppd"
+140755,Fall,Hydro,6.0,"MW, basis not stated",,,,,60.6778,10.3526,gppd
+140756,Faslefoss,Hydro,20.0,"MW, basis not stated",,,,,60.957,9.3008,gppd
+140757,Fausa,Hydro,8.0,"MW, basis not stated",,,,,62.3575,6.8948,gppd
+140758,Finndøla hydroelectric plant,Hydro,108.0,"MW, basis not stated",operating,1972.0,Statkraft [50%]; Agder [test] Energi [50%],,59.1869,8.0398,"gem_hydro, gppd"
+140759,Finnfjordbotn,Gas,49.0,"MW, basis not stated",,,,,69.2306,18.0889,gppd
+140760,Fjone hydroelectric plant,Hydro,50.0,"MW, basis not stated",operating,1970.0,Skagerak Kraft AS [100%],Skagerak Kraft,59.217,8.4518,"gem_hydro, gppd"
+140761,Flatenfoss,Hydro,14.0,"MW, basis not stated",,,,,58.6299,8.6888,gppd
+140762,Flittig,Hydro,5.0,"MW, basis not stated",,,,,59.3229,9.5375,gppd
+140763,Follafoss hydroelectric plant,Hydro,48.0,"MW, basis not stated",operating,1923.0,NTE Energi [100%],NTE Energi,63.987,11.102,"gem_hydro, gppd"
+140764,Forsa,Hydro,14.0,"MW, basis not stated",,,,,68.2762,16.6251,gppd
+140765,Forsanvatn,Hydro,11.0,"MW, basis not stated",,,,,67.9507,15.654,gppd
+140766,Fortun hydroelectric plant,Hydro,270.0,"MW, basis not stated",operating,1959.0,Norsk Hydro ASA [100%],Hydro Energi,61.5048,7.7004,"gem_hydro, gppd"
+140767,Fossan,Hydro,3.0,"MW, basis not stated",,,,,63.0273,11.6968,gppd
+140768,Fossheim,Hydro,9.0,"MW, basis not stated",,,,,61.5801,6.4998,gppd
+140769,Fossmark,Hydro,11.0,"MW, basis not stated",,,,,60.5121,5.7255,gppd
+140770,Fossum,Hydro,1.0,"MW, basis not stated",,,,,59.2414,9.5607,gppd
+140771,Framruste hydroelectric plant,Hydro,75.0,"MW, basis not stated",operating,2005.0,Tafjord Kraftproduksjon AS [21%]; Akershus Energi [19%]; Hafslund AS [59%],Hafslund Kraft,61.941,7.8813,"gem_hydro, gppd"
+140772,Frøystul hydroelectric plant,Hydro,50.0,"MW, basis not stated",operating,1995.0,Norsk Hydro ASA [100%],Hydro Energi,59.8467,8.4274,"gem_hydro, gppd"
+140773,Funna,Hydro,22.0,"MW, basis not stated",,,,,63.4369,11.7341,gppd
+140774,Funnefoss hydroelectric plant,Hydro,44.0,"MW, basis not stated",operating,1975.0,Akershus Energi [100%],Glomma Kraftproduksjon,60.1671,11.5293,"gem_hydro, gppd"
+140775,Furset,Hydro,5.0,"MW, basis not stated",,,,,62.2828,6.8848,gppd
+140776,Gamlebrofoss,Hydro,17.0,"MW, basis not stated",,,,,59.6578,9.6515,gppd
+140777,Gandvik,Hydro,5.0,"MW, basis not stated",,,,,70.0147,29.1153,gppd
+140778,Gausbu,Hydro,9.0,"MW, basis not stated",,,,,59.3674,7.8963,gppd
+140779,Geithusfoss,Hydro,15.0,"MW, basis not stated",,,,,59.929,9.9635,gppd
+140780,Giskemo,Hydro,5.0,"MW, basis not stated",,,,,62.4772,6.8586,gppd
+140781,Gjerdsvik,Hydro,6.0,"MW, basis not stated",,,,,62.256,5.5839,gppd
+140782,Gjuva,Hydro,11.0,"MW, basis not stated",,,,,60.9297,8.4229,gppd
+140783,Glomfjord hydroelectric plant,Hydro,32.0,"MW, basis not stated",operating,1920.0,Statkraft AS [100%],Statkraft,66.7969,14.0011,"gem_hydro, gppd"
+140785,Gravfoss 2 hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,1996.0,Å Energi [100%],Å Energi Vannkraft,59.9294,9.9465,"gem_hydro, gppd"
+140786,Gresslifoss,Hydro,26.0,"MW, basis not stated",,,,,63.0577,11.4394,gppd
+140788,Grønvollfoss hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,1933.0,Skagerak Kraft AS [100%],Skagerak Kraft,59.6577,9.2079,"gem_hydro, gppd"
+140789,Grov,Wind,45.0,"MW, basis not stated",,,,,61.8243,8.9741,gppd
+140790,Grytdalen,Hydro,1.0,"MW, basis not stated",,,,,63.109,8.559,gppd
+140792,Grytten hydroelectric plant,Hydro,144.0,"MW, basis not stated",operating,1975.0,Tafjord Kraft [12%]; Statkraft [88%],,62.5007,7.7761,"gem_hydro, gppd"
+140793,Hanefoss hydroelectric plant,Hydro,22.0,"MW, basis not stated",operating,1918.0,Å Energi [100%],Å Energi Vannkraft,58.5294,8.3377,"gem_hydro, gppd"
+140794,Hardeland hydroelectric plant,Hydro,36.0,"MW, basis not stated",operating,1950.0,Sunnhordland Kraftlag AS [100%],Sunnhordland Kraftlag,59.6576,6.0967,"gem_hydro, gppd"
+140795,Harpefossen hydroelectric plant,Hydro,108.0,"MW, basis not stated",operating,1965.0,Hafslund Eco [75%]; Akershus Energi [25%],,61.5816,9.8423,"gem_hydro, gppd"
+140796,Haugfoss,Hydro,4.0,"MW, basis not stated",,,,,59.9138,9.8857,gppd
+140797,Haukeli,Hydro,6.0,"MW, basis not stated",,,,,59.7331,7.5464,gppd
+140798,Haukland,Hydro,6.0,"MW, basis not stated",,,,,58.4651,6.5443,gppd
+140799,Haukrei,Hydro,19.0,"MW, basis not stated",,,,,59.2048,7.8318,gppd
+140800,Håverstad hydroelectric plant,Hydro,48.0,"MW, basis not stated",operating,1957.0,Å Energi Vannkraft,Å Energi Vannkraft,58.5066,7.4195,"gem_hydro, gppd"
+140801,Havøygavlen wind farm,Wind,38.0,"MW, basis not stated",operating,,Finnmark Kraft AS [100%],Finnmark Kraft,71.0123,24.5942,"gem_wind, gppd"
+140802,Heggmoen,Hydro,12.0,"MW, basis not stated",,,,,67.3558,14.8521,gppd
+140803,Hegsetfoss hydroelectric plant,Hydro,37.0,"MW, basis not stated",operating,1963.0,Statkraft AS [100%],Statkraft,63.1653,11.2307,"gem_hydro, gppd"
+140804,Hekni hydroelectric plant,Hydro,56.0,"MW, basis not stated",operating,1995.0,Skagerak Kraft AS [33%]; Å Energi Vannkraft [66%],Å Energi Vannkraft,58.995,7.5473,"gem_hydro, gppd"
+140805,Hellandsfoss hydroelectric plant,Hydro,35.0,"MW, basis not stated",operating,1992.0,Eviny Fornybar AS [100%],Eviny Fornybar,60.8308,5.8817,"gem_hydro, gppd"
+140806,Hemsil II hydroelectric plant,Hydro,110.0,"MW, basis not stated",operating,1960.0,Hafslund Eco [100%],,60.7049,8.9694,"gem_hydro, gppd"
+140807,Hofsfoss hydroelectric plant,Hydro,32.0,"MW, basis not stated",operating,1978.0,Å Energi [100%],Å Energi Vannkraft,60.1851,10.2411,"gem_hydro, gppd"
+140808,Herva hydroelectric plant,Hydro,33.0,"MW, basis not stated",operating,1962.0,Norsk Hydro ASA [100%],Hydro Energi,61.5662,7.8624,"gem_hydro, gppd"
+140809,Hitra wind farm,Wind,149.0,"MW, basis not stated",operating,2004.0,Statkraft AS [100%]; Statkraft AS [52%]; Nordic Wind Power DA [40%]; TrønderEnergi Kraft AS [8%],Hitra Wind; Statkraft,63.5252,8.8039,"gem_wind, gppd"
+140810,Hjartdøla hydroelectric plant,Hydro,120.0,"MW, basis not stated",operating,1958.0,Statkraft [100%],,59.6081,8.7132,"gem_hydro, gppd"
+140811,Hjelmeland,Hydro,6.0,"MW, basis not stated",,,,,59.2239,6.2193,gppd
+140812,Hjorteland,Hydro,9.0,"MW, basis not stated",,,,,59.3748,6.4495,gppd
+140813,Hodnaberg hydroelectric plant,Hydro,43.0,"MW, basis not stated",operating,1953.0,Voss Energi AS [100%],Voss Energi Produksjon,60.5579,6.2112,"gem_hydro, gppd"
+140815,Hog Jaeren wind farm,Wind,74.0,"MW, basis not stated",operating,2011.0,Norsk Vindpro AS; Norsk Vind AS; Eurus Energy; Elektrizitätswerk Der Stadt Zürich (EWZ),Norsk Vind; Eurus Energy,58.6415,5.7441,"gem_wind, gppd"
+140816,Hogga,Hydro,20.0,"MW, basis not stated",,,,,59.3105,9.0452,gppd
+140817,Hogstad,Hydro,11.0,"MW, basis not stated",,,,,59.3213,9.657,gppd
+140819,Holen I-II hydroelectric plant,Hydro,200.0,"MW, basis not stated",operating,1981.0,Agder [test] Energi [68%]; Statkraft [31%],,59.3465,7.2483,"gem_hydro, gppd"
+140820,Holsbru hydroelectric plant,Hydro,56.0,"MW, basis not stated",operating,2012.0,Norsk Hydro ASA [100%],Hydro Energi,61.3119,7.8316,"gem_hydro, gppd"
+140821,Hommelfoss,Hydro,3.0,"MW, basis not stated",,,,,60.9002,5.6179,gppd
+140822,Honnefoss,Hydro,4.0,"MW, basis not stated",,,,,58.419,6.1095,gppd
+140823,Hopselva,Hydro,5.0,"MW, basis not stated",,,,,60.3122,5.6698,gppd
+140824,Horga,Hydro,7.0,"MW, basis not stated",,,,,60.0561,9.5393,gppd
+140825,Hovatn hydroelectric plant,Hydro,45.0,"MW, basis not stated",operating,1971.0,Å Energi Vannkraft,Å Energi Vannkraft,58.9829,7.6694,"gem_hydro, gppd"
+140826,Hove hydroelectric plant,Hydro,68.0,"MW, basis not stated",operating,1969.0,Sognekraft [12%]; Statkraft AS [88%],Statkraft,61.0698,6.5948,"gem_hydro, gppd"
+140827,Hunderfossen hydroelectric plant,Hydro,112.0,"MW, basis not stated",operating,1963.0,Hafslund Eco [75%]; Akershus Energi [25%],,61.2198,10.4391,"gem_hydro, gppd"
+140828,Hundhammerfjellet (Tronderenergi; Stw Munchen) wind farm,Wind,55.0,"MW, basis not stated",operating,2020.0,TrønderEnergi Kraft AS [30%]; Stadtwerke München GmbH [70%],TrønderEnergi Kraft,64.7584,11.3767,"gem_wind, gppd"
+140829,Hylen,Hydro,190.0,"MW, basis not stated",,,,,58.4653,6.544,gppd
+140830,Hynna,Hydro,5.0,"MW, basis not stated",,,,,63.0578,11.4394,gppd
+140831,Innset hydroelectric plant,Hydro,91.0,"MW, basis not stated",operating,1960.0,Statkraft [100%],,68.6576,18.8199,"gem_hydro, gppd"
+140832,Innvik,Hydro,17.0,"MW, basis not stated",,,,,61.8428,6.6285,gppd
+140833,Istad,Hydro,6.0,"MW, basis not stated",,,,,62.8053,7.7004,gppd
+140834,Iveland 1 hydroelectric plant,Hydro,43.0,"MW, basis not stated",operating,1949.0,Å Energi [100%],Å Energi Vannkraft,58.3904,7.8947,"gem_hydro, gppd"
+140835,Jørundland hydroelectric plant,Hydro,55.0,"MW, basis not stated",operating,1970.0,Å Energi Vannkraft,Å Energi Vannkraft,58.8976,8.2598,"gem_hydro, gppd"
+140836,Jøssang hydroelectric plant,Hydro,38.0,"MW, basis not stated",operating,2010.0,Aquila Capital [33%]; Lyse AS [66%],Jørpeland Kraft,59.0003,6.075,"gem_hydro, gppd"
+140837,Jossingfjord,Hydro,7.0,"MW, basis not stated",,,,,58.3258,6.3517,gppd
+140838,Jostedal hydroelectric plant,Hydro,290.0,"MW, basis not stated",operating,1989.0,Statkraft [100%],,61.5207,7.3089,"gem_hydro, gppd"
+140839,Jukla hydroelectric plant,Hydro,44.0,"MW, basis not stated",operating,1974.0,Skagerak Kraft AS [14%]; Statkraft AS [85%],Statkraft,60.1891,6.3831,"gem_hydro, gppd"
+140840,Julskaret,Hydro,8.0,"MW, basis not stated",,,,,63.1403,10.9664,gppd
+140841,Juvfossen,Hydro,7.0,"MW, basis not stated",,,,,62.2462,6.8901,gppd
+140842,Kaggefoss hydroelectric plant,Hydro,88.0,"MW, basis not stated",operating,1951.0,Glitre Energi [100%],,59.947,9.934,"gem_hydro, gppd"
+140843,Kaldestad hydroelectric plant,Hydro,24.0,"MW, basis not stated",operating,1964.0,Eviny Fornybar AS [100%],Eviny Fornybar,60.5545,6.0227,"gem_hydro, gppd"
+140844,Kalvedalen,Hydro,22.0,"MW, basis not stated",,,,,61.2567,8.7586,gppd
+140845,Kangsliaga,Hydro,3.0,"MW, basis not stated",,,,,61.2567,8.7586,gppd
+140846,Kanstadbotn,Hydro,6.0,"MW, basis not stated",,,,,62.676,8.157,gppd
+140847,Kaupanger,Hydro,6.0,"MW, basis not stated",,,,,61.1832,7.2349,gppd
+140848,Kildalen,Hydro,9.0,"MW, basis not stated",,,,,69.666,21.1067,gppd
+140849,Kiste,Hydro,7.0,"MW, basis not stated",,,,,59.2428,9.8119,gppd
+140850,Kistefoss,Hydro,7.0,"MW, basis not stated",,,,,60.2221,10.3687,gppd
+140851,Kjela hydroelectric plant,Hydro,62.0,"MW, basis not stated",operating,1979.0,Statkraft AS,Statkraft,59.7308,7.4255,"gem_hydro, gppd"
+140852,Kjollefjord wind farm,Wind,39.0,"MW, basis not stated",operating,2006.0,Statkraft AS [100%],Statkraft,70.9185,27.2899,"gem_wind, gppd"
+140853,Kjøsnesfjorden hydroelectric plant,Hydro,84.0,"MW, basis not stated",operating,2010.0,Eviny Fornybar AS [100%],Eviny Fornybar,61.5176,6.6153,"gem_hydro, gppd"
+140854,Kleiva,Hydro,5.0,"MW, basis not stated",,,,,59.7393,6.5187,gppd
+140855,Klosterfoss,Hydro,12.0,"MW, basis not stated",,,,,59.1984,9.6096,gppd
+140856,Knutfoss,Hydro,5.0,"MW, basis not stated",,,,,64.5228,12.4264,gppd
+140857,Kobbelv hydroelectric plant,Hydro,300.0,"MW, basis not stated",operating,1987.0,Statkraft [82%]; Nordkraft [17%],,67.6215,16.0071,"gem_hydro, gppd"
+140858,Kolsvik hydroelectric plant,Hydro,128.0,"MW, basis not stated",operating,1979.0,NTE Energi [50%]; Helgeland Kraft [50%],,65.2091,12.7969,"gem_hydro, gppd"
+140859,Krokevatn,Hydro,4.0,"MW, basis not stated",,,,,60.9838,5.6986,gppd
+140860,Kvænangsbotn hydroelectric plant,Hydro,55.0,"MW, basis not stated",operating,1965.0,Ymber Produksjon A/S [100%],Ymber Produksjon,69.7142,22.1694,"gem_hydro, gppd"
+140861,Kvanndal hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,1967.0,Norsk Hydro ASA [25%]; Lyse Kraft [74%],Hydro Energi,59.6581,6.9834,"gem_hydro, gppd"
+140862,Kvannvatn,Hydro,4.0,"MW, basis not stated",,,,,66.4177,14.523,gppd
+140863,Kvilldal hydroelectric plant,Hydro,1240.0,"MW, basis not stated",operating,1981.0,Otra Kraft [7%]; Å Energi Vannkraft [0%]; Lyse Kraft [18%]; Sunnhordland Kraftlag AS [2%]; Statkraft [72%],Statkraft,59.5283,6.6544,"gem_hydro, gppd"
+140864,Kvinen hydroelectric plant,Hydro,80.0,"MW, basis not stated",operating,1981.0,Agder [test] Energi [12%]; Skagerak Kraft AS [14%]; Statkraft AS [32%]; Lyse Produksjon AS [41%],Sira-Kvina kraftselskap,58.9281,7.0838,"gem_hydro, gppd"
+140865,Kvitfossen,Hydro,8.0,"MW, basis not stated",,,,,68.3268,14.6523,gppd
+140866,Kvittingen hydroelectric plant,Hydro,48.0,"MW, basis not stated",operating,1984.0,Eviny Fornybar AS [100%],Eviny Fornybar,60.4647,5.9085,"gem_hydro, gppd"
+140867,Lakshola hydroelectric plant,Hydro,34.0,"MW, basis not stated",operating,1999.0,Siso Energi AS [100%],Siso Energi,67.4482,15.7505,"gem_hydro, gppd"
+140868,Sy Sima hydroelectric plant,Hydro,720.0,"MW, basis not stated",operating,1981.0,Sunnhordland Kraftlag AS [8%]; Eviny [26%]; Statkraft [65%],Statkraft,60.5068,7.1411,"gem_hydro, gppd"
+140869,Langfjord,Hydro,10.0,"MW, basis not stated",,,,,65.3752,12.7007,gppd
+140870,Langvatn hydroelectric plant,Hydro,90.0,"MW, basis not stated",operating,1964.0,Statkraft [100%],,66.3369,14.1667,"gem_hydro, gppd"
+140871,Lassajavrre,Hydro,9.0,"MW, basis not stated",,,,,69.6606,22.22,gppd
+140872,Laudal hydroelectric plant,Hydro,26.0,"MW, basis not stated",operating,1981.0,Å Energi [100%],Å Energi Vannkraft,58.245,7.5141,"gem_hydro, gppd"
+140873,Lavkajohka,Hydro,10.0,"MW, basis not stated",,,,,69.2343,20.5261,gppd
+140874,Leinafoss,Hydro,5.0,"MW, basis not stated",,,,,60.8318,7.1186,gppd
+140875,Leirfossene hydroelectric plant,Hydro,45.0,"MW, basis not stated",operating,2008.0,Statkraft AS,Statkraft,68.2394,14.5326,"gem_hydro, gppd"
+140876,Liarelva,Hydro,2.0,"MW, basis not stated",,,,,59.807,5.9818,gppd
+140877,Lindland,Hydro,24.0,"MW, basis not stated",,,,,58.3588,6.3034,gppd
+140878,Lio hydroelectric plant,Hydro,43.0,"MW, basis not stated",operating,1969.0,Statkraft AS [100%],Statkraft,59.4627,7.9391,"gem_hydro, gppd"
+140879,Litjfossen,Hydro,83.0,"MW, basis not stated",,,,,62.6648,10.1463,gppd
+140880,Litledalen,Hydro,20.0,"MW, basis not stated",,,,,59.6635,6.0654,gppd
+140881,Logna,Hydro,22.0,"MW, basis not stated",,,,,58.7638,7.5096,gppd
+140882,Lomen hydroelectric plant,Hydro,55.0,"MW, basis not stated",operating,1983.0,Hafslund Kraft AS,Hafslund Kraft,61.1355,8.8793,"gem_hydro, gppd"
+140883,Lomi hydroelectric plant,Hydro,120.0,"MW, basis not stated",operating,1979.0,Salten Kraftsamband [100%],,67.1208,16.1208,"gem_hydro, gppd"
+140884,Luostejok,Hydro,2.0,"MW, basis not stated",,,,,69.8295,25.1672,gppd
+140885,Lutufallet,Hydro,15.0,"MW, basis not stated",,,,,61.0656,12.5818,gppd
+140886,Lya,Hydro,6.0,"MW, basis not stated",,,,,60.6643,8.681,gppd
+140887,Lysbotn,Hydro,6.0,"MW, basis not stated",,,,,69.3871,17.7976,gppd
+140888,Lysebotn I hydroelectric plant,Hydro,228.0,"MW, basis not stated",operating,1953.0,Norsk Hydro ASA [25%]; Lyse Produksjon AS [74%],Hydro Energi,59.052,6.6181,"gem_hydro, gppd"
+140889,Matre Haugsdal hydroelectric plant,Hydro,180.0,"MW, basis not stated",operating,2016.0,Eviny [100%],Eviny Fornybar,60.8701,5.5969,"gem_hydro, gppd"
+140890,Maudal,Hydro,29.0,"MW, basis not stated",,,,,58.7647,6.3684,gppd
+140891,Mauranger hydroelectric plant,Hydro,256.0,"MW, basis not stated",operating,1974.0,Statkraft [100%],,60.1275,6.3376,"gem_hydro, gppd"
+140892,Mel hydroelectric plant,Hydro,52.0,"MW, basis not stated",operating,1989.0,SFE Produksjon AS,SFE Produksjon,61.3467,6.5565,"gem_hydro, gppd"
+140893,Melkefoss,Hydro,26.0,"MW, basis not stated",,,,,69.3993,29.7872,gppd
+140894,Hammerfest Snohvit Terminal power station,Gas,229.0,"MW, basis not stated",operating,,Equinor ASA [100%],,70.6854,23.59,"gem_gogpt, gppd"
+140895,Mesna hydroelectric plant,Hydro,42.0,"MW, basis not stated",operating,1984.0,Hafslund Kraft AS [100%],Hafslund Kraft,61.117,10.4709,"gem_hydro, gppd"
+140896,Midtre Tessa,Hydro,9.0,"MW, basis not stated",,,,,61.846,8.9611,gppd
+140897,Modalen,Hydro,2.0,"MW, basis not stated",,,,,60.8366,5.8599,gppd
+140898,Mofjellet,Hydro,1.0,"MW, basis not stated",,,,,66.3008,14.2484,gppd
+140899,Mosvik hydroelectric plant,Hydro,37.0,"MW, basis not stated",operating,1984.0,NTE Energi [100%],NTE Energi,63.7265,10.8685,"gem_hydro, gppd"
+140900,Mykstufoss hydroelectric plant,Hydro,48.0,"MW, basis not stated",operating,1964.0,Å Energi Vannkraft,Å Energi Vannkraft,60.0493,9.2006,"gem_hydro, gppd"
+140901,Naddvik hydroelectric plant,Hydro,112.0,"MW, basis not stated",operating,1987.0,Ostfold Energi [100%],,61.1767,7.6272,"gem_hydro, gppd"
+140902,Naturkraft CCPP,Gas,520.0,"MW, basis not stated",,,,,59.2751,5.5129,gppd
+140903,Nea hydroelectric plant,Hydro,222.0,"MW, basis not stated",operating,1960.0,Statkraft [100%],,63.032,11.7032,"gem_hydro, gppd"
+140904,Nedre Røssåga hydroelectric plant,Hydro,350.0,"MW, basis not stated",operating,1955.0,Statkraft [100%],,66.0522,13.7738,"gem_hydro, gppd"
+140905,Nedre Vinstra hydroelectric plant,Hydro,344.0,"MW, basis not stated",operating,1953.0,Stange Energi AS [5%]; Hafslund Eco [95%],,61.5645,9.7928,"gem_hydro, gppd"
+140906,NedreFiskumfoss,Hydro,51.0,"MW, basis not stated",retired,,NTE Energi,NTE Energi,64.5433,12.455,gppd
+140907,Nedrenea hydroelectric plant,Hydro,67.0,"MW, basis not stated",operating,1989.0,Statkraft AS,Statkraft,63.1517,11.2396,"gem_hydro, gppd"
+140908,Nes hydroelectric plant,Hydro,260.0,"MW, basis not stated",operating,1967.0,Hafslund Eco [57%]; Akershus Energi [15%]; Vardar AS [28%],,60.606,9.0698,"gem_hydro, gppd"
+140909,Nomeland hydroelectric plant,Hydro,29.0,"MW, basis not stated",operating,1920.0,Å Energi [100%],Å Energi Vannkraft,58.3567,7.9045,"gem_hydro, gppd"
+140910,Norddalen,Hydro,9.0,"MW, basis not stated",,,,,68.1743,17.9191,gppd
+140911,Nore 1 hydroelectric plant,Hydro,206.0,"MW, basis not stated",operating,1928.0,Statkraft AS [100%],Statkraft,60.2671,8.9593,"gem_hydro, gppd"
+140912,Novle hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,1967.0,Norsk Hydro ASA [25%]; Lyse Kraft [74%],Hydro Energi,59.8385,6.8805,"gem_hydro, gppd"
+140913,Nygard hydroelectric plant,Hydro,56.0,"MW, basis not stated",operating,2005.0,Eviny Fornybar AS,Eviny Fornybar,60.8928,6.065,"gem_hydro, gppd"
+140914,Nygardsfjellet wind farm,Wind,25.0,"MW, basis not stated",operating,2011.0,Fortum Oyj; Energy Infrastructure Partners AG,Nordkraft,68.5145,17.8691,"gem_wind, gppd"
+140915,Oksla hydroelectric plant,Hydro,220.0,"MW, basis not stated",operating,1980.0,Statkraft [100%],,60.1259,6.569,"gem_hydro, gppd"
+140916,Øljusjøen hydroelectric plant,Hydro,50.0,"MW, basis not stated",operating,1975.0,Ostfold Energi,Ostfold Energi,60.9727,8.0747,"gem_hydro, gppd"
+140917,Ormsetfoss hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,1988.0,Nord-Trondelag Elektrisitetsverk (NTE) [100%],Nord-Trondelag Elektrisitetsverk (NTE),63.8478,10.6822,"gem_hydro, gppd"
+140918,Osa hydroelectric plant,Hydro,90.0,"MW, basis not stated",operating,1981.0,Hafslund Eco [100%],,61.2374,11.5175,"gem_hydro, gppd"
+140919,Øvre Røssåga hydroelectric plant,Hydro,159.0,"MW, basis not stated",operating,1961.0,Statkraft [100%],,65.887,13.8006,"gem_hydro, gppd"
+140920,Øvre Vinstra hydroelectric plant,Hydro,140.0,"MW, basis not stated",operating,1959.0,Hafslund Eco [75%]; Akershus Energi [25%],,61.4796,9.3082,"gem_hydro, gppd"
+140921,Øyberget hydroelectric plant,Hydro,104.0,"MW, basis not stated",operating,2005.0,Tafjord Kraft [20%]; Akershus Energi [20%]; Hafslund Eco [60%],,61.9216,8.0905,"gem_hydro, gppd"
+140922,RKA Nyhamna,Gas,253.0,"MW, basis not stated",retired,,,,62.8489,6.9433,gppd
+140923,Ramfoss hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,1961.0,Ramfoss Kraftlag [100%],Kraftia Tjenester,60.0825,9.8155,"gem_hydro, gppd"
+140924,Rana hydroelectric plant,Hydro,500.0,"MW, basis not stated",operating,1968.0,Statkraft [100%],,66.2949,14.2705,"gem_hydro, gppd"
+140925,Refsdal hydroelectric plant,Hydro,90.0,"MW, basis not stated",operating,1968.0,Sognekraft [12%]; Statkraft [88%],,61.0208,6.5683,"gem_hydro, gppd"
+140926,Rendalen 1 hydroelectric plant,Hydro,92.0,"MW, basis not stated",operating,1971.0,Hafslund AS [75%]; Akershus Energi [25%],Hafslund Kraft,61.8124,11.1219,"gem_hydro, gppd"
+140927,Rendal 2 hydroelectric plant,Hydro,114.0,"MW, basis not stated",operating,1971.0,Hafslund Eco [75%]; Akershus Energi [25%],Hafslund Kraft,61.8112,11.1149,"gem_hydro, gppd"
+140928,Røldal hydroelectric plant,Hydro,160.0,"MW, basis not stated",operating,1966.0,Norsk Hydro ASA [25%]; Lyse Produksjon AS [74%],Hydro Energi,59.8185,6.8187,"gem_hydro, gppd"
+140929,Roskrepp hydroelectric plant,Hydro,50.0,"MW, basis not stated",operating,1979.0,Lyse Kraft [41%]; Skagerak Kraft AS [14%]; Å Energi [12%]; Statkraft AS [32%],Sira-Kvina kraftselskap,59.0257,7.0853,"gem_hydro, gppd"
+140930,Rygene hydroelectric plant,Hydro,55.0,"MW, basis not stated",operating,1978.0,Å Energi Vannkraft,Å Energi Vannkraft,58.4062,8.6377,"gem_hydro, gppd"
+140931,Såheim hydroelectric plant,Hydro,187.0,"MW, basis not stated",operating,1915.0,Norsk Hydro ASA [100%],Hydro Energi,59.8766,8.5937,"gem_hydro, gppd"
+140932,Sarp hydroelectric plant,Hydro,80.0,"MW, basis not stated",operating,1978.0,Hafslund Eco [100%],,59.2764,11.1299,"gem_hydro, gppd"
+140933,Saurdal hydroelectric plant,Hydro,640.0,"MW, basis not stated",operating,1985.0,Statkraft [73%]; Lyse Produksjon AS [17%]; Agder [test] Energi [6%]; Sunnhordland Kraftlag AS [2%],,59.4791,6.6924,"gem_hydro, gppd"
+140934,Savalen hydroelectric plant,Hydro,58.0,"MW, basis not stated",operating,1971.0,Hafslund AS [75%]; Akershus Energi [25%],Hafslund Kraft,62.1862,10.6122,"gem_hydro, gppd"
+140935,Sildvik hydroelectric plant,Hydro,65.0,"MW, basis not stated",operating,1982.0,Nordkraft,Nordkraft,68.3976,17.7997,"gem_hydro, gppd"
+140936,Siso hydroelectric plant,Hydro,180.0,"MW, basis not stated",operating,1968.0,Siso Energi AS [100%],,67.323,15.7224,"gem_hydro, gppd"
+140937,Sjona hydroelectric plant,Hydro,52.0,"MW, basis not stated",operating,1973.0,Helgeland Kraft,Helgeland Kraft,66.3106,13.5635,"gem_hydro, gppd"
+140938,Sjønstå hydroelectric plant,Hydro,66.0,"MW, basis not stated",operating,1983.0,SKS Production A/S,SKS Production,67.1945,15.7086,"gem_hydro, gppd"
+140939,Skibotn,Hydro,83.0,"MW, basis not stated",,,,,69.3153,20.3582,gppd
+140940,Skjerka hydroelectric plant,Hydro,104.0,"MW, basis not stated",operating,1997.0,Agder [test] Energi [100%],,58.5579,7.3671,"gem_hydro, gppd"
+140941,Skjomen hydroelectric plant,Hydro,300.0,"MW, basis not stated",operating,1973.0,Statkraft [100%],,68.201,17.3658,"gem_hydro, gppd"
+140942,Skogfoss hydroelectric plant,Hydro,54.0,"MW, basis not stated",operating,1964.0,Pasvik Kraft AS,Pasvik Kraft,69.3729,29.694,"gem_hydro, gppd"
+140943,Skollenborg hydroelectric plant,Hydro,97.0,"MW, basis not stated",operating,1983.0,Statkraft [30%]; Glitre Energi [69%],Skagerak Kraft,59.6185,9.6682,"gem_hydro, gppd"
+140944,Smola wind farm,Wind,150.0,"MW, basis not stated",operating,2002.0,Statkraft AS [100%],Statkraft,63.4054,7.9137,"gem_wind, gppd"
+140946,Solhom hydroelectric plant,Hydro,200.0,"MW, basis not stated",operating,1974.0,Lyse Produksjon AS [41%]; Statkraft [46%]; Agder [test] Energi [12%],,58.7746,7.0106,"gem_hydro, gppd"
+140947,Songa hydroelectric plant,Hydro,136.0,"MW, basis not stated",operating,1964.0,Statkraft [100%],,59.7776,7.726,"gem_hydro, gppd"
+140948,Sønnå Hoy hydroelectric plant,Hydro,212.0,"MW, basis not stated",operating,2008.0,Statkraft [100%],,59.6398,6.3797,"gem_hydro, gppd"
+140949,Sørfjord I hydroelectric plant,Hydro,68.0,"MW, basis not stated",operating,1983.0,Nordkraft,Nordkraft,68.0644,16.6631,"gem_hydro, gppd"
+140950,Stakaldefossen,Hydro,107.0,"MW, basis not stated",,,,,61.4459,6.0097,gppd
+140951,Steinsfoss hydroelectric plant,Hydro,115.0,"MW, basis not stated",operating,1957.0,Agder [test] Energi [100%],,58.3001,7.9676,"gem_hydro, gppd"
+140952,Steinsland hydroelectric plant,Hydro,170.0,"MW, basis not stated",operating,1981.0,Eviny [100%],,60.9232,5.9852,"gem_hydro, gppd"
+140953,Storlivatn hydroelectric plant,Hydro,48.0,"MW, basis not stated",operating,1968.0,AS Saudefaldene,AS Saudefaldene,59.6852,6.5196,"gem_hydro, gppd"
+140954,Straumsmo hydroelectric plant,Hydro,130.0,"MW, basis not stated",operating,1966.0,Statkraft [100%],,68.7408,18.6433,"gem_hydro, gppd"
+140955,Stuvane hydroelectric plant,Hydro,42.0,"MW, basis not stated",operating,1988.0,Okken Kraft AS [100%],Okken Kraft,61.0514,7.6418,"gem_hydro, gppd"
+140956,Suldal 1 hydroelectric plant,Hydro,170.0,"MW, basis not stated",operating,1965.0,Norsk Hydro ASA [25%]; Lyse Produksjon AS [74%],Hydro Energi,59.6492,6.8188,"gem_hydro, gppd"
+140957,Sundsbarm hydroelectric plant,Hydro,110.0,"MW, basis not stated",operating,1970.0,Seljord Municipality [1%]; Statkraft [91%]; Nissedal Municipality [0%]; Tokke municipality [1%]; Fyresdal Municipality [1%]; Vinje municipality [1%]; Kviteseid Municipality [1%],,59.4976,8.6345,"gem_hydro, gppd"
+140958,Sundsfjord hydroelectric plant,Hydro,102.0,"MW, basis not stated",operating,1961.0,Sunnhordland Kraftlag AS [100%],,66.9714,14.151,"gem_hydro, gppd"
+140959,Svartisen hydroelectric plant,Hydro,600.0,"MW, basis not stated",operating,1993.0,Statkraft [70%]; Norland County Council [30%],Statkraft,66.7295,13.9144,"gem_hydro, gppd"
+140960,Svean hydroelectric plant,Hydro,27.0,"MW, basis not stated",operating,1940.0,Statkraft AS [100%],Statkraft,63.2793,10.4728,"gem_hydro, gppd"
+140961,Svelgen 2 hydroelectric plant,Hydro,29.0,"MW, basis not stated",operating,1958.0,Sogn og Fjordane Energi [56%]; Sognekraft [10%]; Tafjord Kraft [34%],Svelgen Kraft,61.769,5.3049,"gem_hydro, gppd"
+140962,Svelgfoss hydroelectric plant,Hydro,92.0,"MW, basis not stated",operating,1958.0,Norsk Hydro [70.22 %] [70%]; Vestmar Nett AS [2%]; Skagerak Kraft AS [23%]; Notodden Energi AS [2%],Hydro Energi,59.5817,9.2578,"gem_hydro, gppd"
+140963,Svorkmo hydroelectric plant,Hydro,55.0,"MW, basis not stated",operating,1983.0,Statkraft AS [48%]; Hafslund Kraft AS [12%]; TrønderEnergi Kraft AS [35%]; Nord-Østerdal Kraftlag AS (NØK) [4%],Kraftverkene i Orkla,63.1783,9.7708,"gem_hydro, gppd"
+140964,Lang Sima hydroelectric plant,Hydro,580.0,"MW, basis not stated",operating,1980.0,Sunnhordland Kraftlag AS [8%]; Eviny [26%]; Statkraft [65%],Statkraft,60.4997,7.142,"gem_hydro, gppd"
+140965,Tevla hydroelectric plant,Hydro,50.0,"MW, basis not stated",operating,1994.0,NTE Energi,NTE Energi,63.3904,11.9106,"gem_hydro, gppd"
+140966,Tinfos 1 hydroelectric plant,Hydro,41.0,"MW, basis not stated",operating,1955.0,Tinfos AS [100%],Tinfos,59.5686,9.2645,"gem_hydro, gppd"
+140967,Tjodan hydroelectric plant,Hydro,113.0,"MW, basis not stated",operating,1984.0,Norsk Hydro ASA [25%]; Lyse Produksjon AS [74%],Hydro Energi,59.0478,6.6477,"gem_hydro, gppd"
+140968,Tjørhom hydroelectric plant,Hydro,120.0,"MW, basis not stated",operating,1973.0,Lyse Produksjon AS [41%]; Statkraft [46%]; Agder [test] Energi [12%],,58.8813,6.8178,"gem_hydro, gppd"
+140969,Tokke hydroelectric plant,Hydro,440.0,"MW, basis not stated",operating,1961.0,Statkraft [100%],,59.448,8.0387,"gem_hydro, gppd"
+140970,Tonstad hydroelectric plant,Hydro,960.0,"MW, basis not stated",operating,1968.0,Lyse Produksjon AS [41%]; Statkraft [46%]; Agder [test] Energi [12%],,58.6593,6.717,"gem_hydro, gppd"
+140971,Torpa hydroelectric plant,Hydro,164.0,"MW, basis not stated",operating,1989.0,Hafslund Eco [100%],,61.0065,10.0318,"gem_hydro, gppd"
+140972,Trollheim hydroelectric plant,Hydro,130.0,"MW, basis not stated",operating,1968.0,Statkraft [100%],,63.0024,9.019,"gem_hydro, gppd"
+140973,Tunnsjødal hydroelectric plant,Hydro,171.0,"MW, basis not stated",operating,1963.0,NTE Energi [100%],,64.7044,12.8356,"gem_hydro, gppd"
+140974,Tussa hydroelectric plant,Hydro,64.0,"MW, basis not stated",operating,1961.0,Tussa Energi AS,Tussa Energi,62.1088,6.5594,"gem_hydro, gppd"
+140975,Tyin hydroelectric plant,Hydro,390.0,"MW, basis not stated",operating,2004.0,Norsk Hydro ASA [100%],Hydro Energi,61.297,7.8501,"gem_hydro, gppd"
+140976,Tysso 2 hydroelectric plant,Hydro,220.0,"MW, basis not stated",operating,1967.0,Statkraft [100%],,60.1298,6.6421,"gem_hydro, gppd"
+140977,Ulset hydroelectric plant,Hydro,35.0,"MW, basis not stated",operating,1985.0,Statkraft AS [48%]; Hafslund Kraft AS [12%]; TrønderEnergi Kraft AS [35%]; Nord-Østerdal Kraftlag AS (NØK) [4%],TrønderEnergi Kraft,62.6187,10.2545,"gem_hydro, gppd"
+140978,Usta hydroelectric plant,Hydro,186.0,"MW, basis not stated",operating,1965.0,Hafslund Eco [57%]; Akershus Energi [15%]; Vardar AS [28%],,60.5747,8.4096,"gem_hydro, gppd"
+140979,Ustekveikja hydroelectric plant,Hydro,37.0,"MW, basis not stated",operating,1983.0,Hol Kommune [69%]; Å Energi [31%],Ustekveikja Kraftverk,60.5277,7.7524,"gem_hydro, gppd"
+140980,Uvdal 2 hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,1967.0,Skagerak Kraft AS [90%]; E-CO Energi AS [10%],Skagerak Kraft,60.2575,8.9261,"gem_hydro, gppd"
+140981,Vamma hydroelectric plant,Hydro,344.0,"MW, basis not stated",operating,1915.0,Hafslund Eco [100%],Hafslund Kraft,59.5418,11.1706,"gem_hydro, gppd"
+140982,New Vemork hydroelectric plant,Hydro,204.0,"MW, basis not stated",operating,1971.0,Norsk Hydro ASA [100%],Hydro Energi,59.8694,8.4939,"gem_hydro, gppd"
+140983,Vemundsbotn hydroelectric plant,Hydro,45.0,"MW, basis not stated",operating,1976.0,Eviny Fornybar AS,Eviny Fornybar,60.855,5.6951,"gem_hydro, gppd"
+140984,Vessingfoss hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,1971.0,Statkraft AS [100%],Statkraft,62.9957,11.8285,"gem_hydro, gppd"
+140985,Vinje hydroelectric plant,Hydro,309.0,"MW, basis not stated",operating,1964.0,Statkraft [100%],,59.6253,7.8533,"gem_hydro, gppd"
+140986,Vrangfoss hydroelectric plant,Hydro,42.0,"MW, basis not stated",operating,1962.0,Norsjøkraft AS [100%],Statkraft,59.3021,9.2047,"gem_hydro, gppd"
+140987,Ylja hydroelectric plant,Hydro,66.0,"MW, basis not stated",operating,1973.0,Hafslund Kraft AS,Hafslund Kraft,61.1975,8.3808,"gem_hydro, gppd"
+181254,Maan Group,Data center,,,,,,Privat,58.860111,5.59835,osm_dc
+181391,R74n Vault,Data center,,,,,,,77.475486,23.475382,osm_dc
+181601,VisBook AS,Data center,,,,,,,62.594399,9.689364,osm_dc
+175357,Stack Infrastructure OSLO1A,Data center,,,,,,Stack Infrastructure,59.924824,10.80956,osm_dc
+177710,Bulk Data Centers Oslo Internet Exchange,Data center,,,,,,,59.938695,10.83547,osm_dc
+184096,Green Mountain Ytre Enebakk,Data center,,,,,,,59.758886,10.992439,osm_dc
+178479,Green Mountain Ytre Enebakk,Data center,,,,,,,59.757377,10.993731,osm_dc
+184800,,Data center,,,,,,Green Mountain,60.842668,11.264926,osm_dc
+184801,,Data center,,,,,,Green Mountain,60.842583,11.268317,osm_dc
+184802,,Data center,,,,,,Green Mountain,60.842625,11.266649,osm_dc
+185827,Troll Housing,Data center,,,,,,Troll Housing AS,62.862472,7.108773,osm_dc
+177712,Bulk N01 Campus,Data center,42.0,MW IT load (data center),,,CoreWeave,,58.256723,7.893287,"epoch_dc, osm_dc"
+186113,STACK Infrastructure OSL04,Data center,,,,,,Stack Infrastructure,59.632735,11.004645,osm_dc
+186138,Tydal Data Center,Data center,,,,,,,63.033576,11.686838,osm_dc
+232681,Fyresdal solar farm,Solar PV,14.8,MWdc,operating,2025.0,,,59.2145,8.0671,gem_gspt
+232682,Vestfold solar project,Solar PV,1.2,MWac,operating,2021.0,,,59.3458,10.3203,gem_gspt
+260295,Ånstadblåheia wind farm,Wind,50.0,"MW, basis not stated",operating,2018.0,Fortum Oyj; Energy Infrastructure Partners AG,Nordkraft,68.7151,15.2524,gem_wind
+260296,Bergeheia wind farm,Wind,300.0,"MW, basis not stated",construction,2029.0,Norsk Vind AS [100%],,58.6113,6.6292,gem_wind
+260298,Bjerkreim Eikeland-Steinsland wind farm,Wind,155.0,"MW, basis not stated",operating,2020.0,Luxcara GmbH [100%],Norsk Vind,58.5924,5.8895,gem_wind
+260299,Bjerkreim Gravdal wind farm,Wind,63.0,"MW, basis not stated",operating,2020.0,Luxcara GmbH [100%],Norsk Vind,58.5924,5.8895,gem_wind
+260300,Bjerkreim Skinansfjellet wind farm,Wind,76.0,"MW, basis not stated",operating,2020.0,Luxcara GmbH [100%],Norsk Vind,58.5924,5.8895,gem_wind
+260301,Buheii wind farm,Wind,79.8,"MW, basis not stated",operating,2021.0,Vauban Infrastructure Partners [100%],,58.6493,6.8659,gem_wind
+260302,Egersund wind farm,Wind,112.0,"MW, basis not stated",operating,2017.0,Norsk Vind AS; Luxcara GmbH,Norsk Vind,58.4351,6.0856,gem_wind
+260304,Froya wind farm,Wind,60.0,"MW, basis not stated",operating,2021.0,TrønderEnergi Kraft AS [30%]; Stadtwerke München GmbH [70%],TrønderEnergi Kraft,63.6907,8.6524,gem_wind
+260305,Geitfjellet wind farm,Wind,181.0,"MW, basis not stated",operating,2020.0,Statkraft AS [52%]; Nordic Wind Power DA [40%]; TrønderEnergi Kraft AS [8%],Statkraft,63.3611,9.502,gem_wind
+260306,Gismarvik wind farm,Wind,12.6,"MW, basis not stated",operating,,Solvind Prosjekt AS [100%],,59.336,5.4356,gem_wind
+260307,Guleslettene wind farm,Wind,197.0,"MW, basis not stated",operating,2021.0,Eviny,Zephyr Vind,61.6948,5.0993,gem_wind
+260308,Hamnefjell wind farm,Wind,52.0,"MW, basis not stated",operating,2017.0,Ardian France SA [49%]; Finnmark Kraft AS [51%],,70.6679,29.719,gem_wind
+260309,Haram wind farm,Wind,34.0,"MW, basis not stated",operating,,Taaleri Energia Funds Management Oy [100%],Zephyr,62.6629,6.1968,gem_wind
+260310,Harbaksfjellet wind farm,Wind,126.0,"MW, basis not stated",operating,2020.0,Statkraft AS [52%]; Nordic Wind Power DA [40%]; TrønderEnergi Kraft AS [8%],Statkraft,64.0706,10.0899,gem_wind
+260312,Hennoy wind farm,Wind,50.0,"MW, basis not stated",operating,2019.0,Renantis UK Ltd [100%],,61.8594,5.0245,gem_wind
+260315,Hordavind wind farm,Wind,682.0,"MW, basis not stated",operating,,Norsk Vind AS [100%],,60.8574,5.7661,gem_wind
+260317,Hywind Tampen Floating Offshore wind farm,Wind,88.0,"MW, basis not stated",operating,2022.0,Equinor ASA [100%],,61.3284,2.2592,gem_wind
+260318,Karmoy Wind Turbine Demonstration Area,Wind,10.0,"MW, basis not stated",operating,2020.0,Marine Energy Test Centre [100%],Marine Energy Test Centre,59.1962,5.0959,gem_wind
+260319,Kjolberget wind farm,Wind,56.0,"MW, basis not stated",operating,2021.0,Stadtwerke München GmbH; Gudbrandsdal Energi; Eidsiva Energi,,61.0178,12.2126,gem_wind
+260321,Kvenndalsfjellet wind farm,Wind,113.0,"MW, basis not stated",operating,2020.0,Statkraft AS [52%]; Nordic Wind Power DA [40%]; TrønderEnergi Kraft AS [8%],Statkraft,64.0112,10.134,gem_wind
+260322,Kvitfjell wind farm,Wind,197.0,"MW, basis not stated",operating,2019.0,Ärzteversorgung Westfalen-Lippe [100%],Zephyr Vind,69.5733,18.2224,gem_wind
+260323,Kvitsoy Wind Turbine Demonstration Area,Wind,10.0,"MW, basis not stated",operating,2021.0,Marine Energy Test Centre [100%],Marine Energy Test Centre,59.0899,5.406,gem_wind
+260324,Lista wind farm,Wind,71.0,"MW, basis not stated",operating,2012.0,Fred Olsen Renewables AB [100%],Fred Olsen Renewables,58.1562,6.6558,gem_wind
+260325,Lutelandet wind farm,Wind,51.0,"MW, basis not stated",operating,,SFE Produksjon AS [100%],Lutelandet Energipark,61.2504,4.9607,gem_wind
+260326,Makaknuten wind farm,Wind,95.0,"MW, basis not stated",operating,2020.0,EWZ [100%],Norsk Vind,58.6738,5.9296,gem_wind
+260327,Marine Energy Test Centre wind farm,Wind,20.0,"MW, basis not stated",operating,2009.0,Marine Energy Test Centre [100%],Marine Energy Test Centre,59.0913,5.3849,gem_wind
+260328,Marker wind farm,Wind,54.0,"MW, basis not stated",operating,2018.0,BKW AG [100%],Proxima Scandinavia,59.4592,11.7497,gem_wind
+260329,Mehuken wind farm,Wind,18.0,"MW, basis not stated",operating,2010.0,Vardar AS; Ostfold Energi,,62.0133,5.0195,gem_wind
+260330,Midtfjellet wind farm,Wind,151.0,"MW, basis not stated",operating,2013.0,Vardar AS; Sunnhordland Kraftlag AS; Ostfold Energi; Vardar AS; Ostfold Energi,,59.9242,5.3698,gem_wind
+260332,Odal wind farm,Wind,154.0,"MW, basis not stated",operating,2022.0,unknown [1%]; Akershus Energi [33%]; Cloudberry Clean Energy ASA [33%]; KLP [33%],,60.3566,11.5185,gem_wind
+260333,Okla wind farm,Wind,21.0,"MW, basis not stated",operating,2021.0,Renantis UK Ltd [100%],Vestas Wind Systems,62.1528,5.2332,gem_wind
+260334,Oyfjellet wind farm,Wind,400.0,"MW, basis not stated",operating,2023.0,Aquila Capital [100%],Nordex,65.8503,13.0094,gem_wind
+260335,Pohjoinen wind farm,Wind,99.0,"MW, basis not stated",operating,2020.0,Fortum Oyj [100%],,68.0388,16.6577,gem_wind
+260336,Raggovidda wind farm,Wind,97.0,"MW, basis not stated",operating,2014.0,Cube Infrastructure Managers [49%]; Varanger Kraft AS [51%],,70.7657,29.0833,gem_wind
+260337,Raskiftet wind farm,Wind,112.0,"MW, basis not stated",operating,2018.0,Eidsiva Energi; Gudbrandsdal Energi; Stadtwerke München GmbH,OX2,61.1927,11.8201,gem_wind
+260338,Raudfjell wind farm,Wind,84.0,"MW, basis not stated",operating,2019.0,Ärzteversorgung Westfalen-Lippe [100%],Zephyr Vind,69.5733,18.2224,gem_wind
+260339,Rennesoy Wind Turbine Demonstration Area,Wind,10.0,"MW, basis not stated",operating,2010.0,Marine Energy Test Centre [100%],Marine Energy Test Centre,59.0611,5.5932,gem_wind
+260340,Roan wind farm,Wind,256.0,"MW, basis not stated",operating,2019.0,TrønderEnergi Kraft AS; Stadtwerke München GmbH,TrønderEnergi Kraft,64.1839,10.3294,gem_wind
+260341,Skomakerfjellet wind farm,Wind,13.0,"MW, basis not stated",operating,2016.0,TrønderEnergi Kraft AS [30%]; Stadtwerke München GmbH [70%],TrønderEnergi Kraft,64.2172,10.4134,gem_wind
+260342,Skurvenuten wind farm,Wind,10.0,"MW, basis not stated",operating,2018.0,ASKO Fornybar AS [100%],ASKO Fornybar,58.7489,5.9119,gem_wind
+260344,Sorfjord wind farm,Wind,99.0,"MW, basis not stated",operating,2020.0,Fortum Oyj; Energy Infrastructure Partners AG,Nordkraft,68.0394,16.6576,gem_wind
+260345,Stigafjellet wind farm,Wind,30.0,"MW, basis not stated",operating,2020.0,EWZ [100%],,58.6718,5.946,gem_wind
+260346,Stokkfjellet wind farm,Wind,88.0,"MW, basis not stated",operating,,TrønderEnergi Kraft AS [30%]; Stadtwerke München GmbH [70%],TrønderEnergi Kraft,63.1298,11.1959,gem_wind
+260347,Storheia wind farm,Wind,288.0,"MW, basis not stated",operating,2019.0,Statkraft AS [52%]; Nordic Wind Power DA [40%]; TrønderEnergi Kraft AS [8%],Statkraft,63.8902,10.2019,gem_wind
+260348,Svaheia wind farm,Wind,25.0,"MW, basis not stated",operating,,Dalane Vind AS [100%],,58.3828,6.0974,gem_wind
+260349,Tellenes wind farm,Wind,168.0,"MW, basis not stated",operating,2017.0,Eviny [100%],Arise,58.3461,6.3988,gem_wind
+260350,Tindafjellet wind farm,Wind,10.0,"MW, basis not stated",operating,2018.0,ASKO Fornybar AS [100%],ASKO Fornybar,58.7241,5.957,gem_wind
+260351,Tonstad wind farm,Wind,208.0,"MW, basis not stated",operating,2020.0,Hafslund Kraft AS; SUSI Partners AG [20%],ENGIE,58.6633,6.7173,gem_wind
+260352,Tysvaer wind farm,Wind,47.0,"MW, basis not stated",operating,,Vauban Infrastructure Partners [100%],,59.3034,5.5644,gem_wind
+260353,Valsneset wind farm,Wind,12.0,"MW, basis not stated",operating,2007.0,TrønderEnergi Kraft AS [30%]; Stadtwerke München GmbH [70%],TrønderEnergi Kraft,63.8197,9.6314,gem_wind
+260354,Vardafjellet wind farm,Wind,27.0,"MW, basis not stated",operating,2020.0,Mirova Eurofideme [100%],,58.8157,5.8539,gem_wind
+260355,Ytre Vikna wind farm,Wind,39.0,"MW, basis not stated",operating,2012.0,TrønderEnergi Kraft AS [30%]; Stadtwerke München GmbH [70%],Sarepta Energi,64.8983,10.9117,gem_wind
+268330,Åbjøra hydroelectric plant,Hydro,95.0,"MW, basis not stated",operating,1951.0,Statkraft [100%],,60.9171,9.3795,gem_hydro
+268333,Åmela hydroelectric plant,Hydro,34.0,"MW, basis not stated",operating,1977.0,Tussa Energi AS [100%],Tussa Energi,62.0205,5.8394,gem_hydro
+268336,Åskåra 1 hydroelectric plant,Hydro,85.0,"MW, basis not stated",operating,1970.0,Stad Municipality [1%]; Eviny [36%]; Bremanger Eigedom AS [2%]; Sogn og Fjordane Energi [49%]; Gloppen Municipality [3%]; Kinn Municipality [4%]; Sunnfjord Municipality [0%]; Askvoll Municipality [1%],Sogn og Fjordane Energi,61.8118,5.6617,gem_hydro
+268337,Åskåra 2 hydroelectric plant,Hydro,42.0,"MW, basis not stated",operating,1973.0,Stad Municipality [1%]; Eviny [36%]; Bremanger Eigedom AS [2%]; Sunnfjord Municipality [0%]; Sogn og Fjordane Energi [49%]; Gloppen Municipality [3%]; Kinn Municipality [4%]; Askvoll Municipality [1%],Sogn og Fjordane Energi,61.8017,5.6698,gem_hydro
+268341,Aurland 2 hydroelectric plant,Hydro,130.0,"MW, basis not stated",operating,1982.0,Hafslund AS [93%]; Statkraft AS [7%],Hafslund Kraft,60.8052,7.3773,gem_hydro
+268342,Aurland 3 hydroelectric plant,Hydro,290.0,"MW, basis not stated",operating,1979.0,Hafslund AS [93%]; Statkraft AS [7%],Hafslund Kraft,60.8009,7.5666,gem_hydro
+268343,Aurland 4 hydroelectric plant,Hydro,38.0,"MW, basis not stated",operating,1980.0,Hafslund AS [93%]; Statkraft AS [7%],Hafslund Kraft,60.9018,7.179,gem_hydro
+268345,Båtsvatn hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,1977.0,Statkraft AS [100%],Statkraft,68.0901,17.7167,gem_hydro
+268349,Blåfalli III hydroelectric plant,Hydro,113.0,"MW, basis not stated",operating,1968.0,Sunnhordland Kraftlag AS [100%],Sunnhordland Kraftlag,59.8753,6.0727,gem_hydro
+268350,Blåfalli Vik hydroelectric plant,Hydro,240.0,"MW, basis not stated",operating,2007.0,Sunnhordland Kraftlag AS [100%],Sunnhordland Kraftlag,59.844,5.9957,gem_hydro
+268352,Borgund hydroelectric plant,Hydro,212.0,"MW, basis not stated",operating,1974.0,Ostfold Energi [100%],,59.2984,11.0604,gem_hydro
+268355,Braskereidfoss hydroelectric plant,Hydro,36.0,"MW, basis not stated",operating,1978.0,Hafslund Kraft AS [100%],Hafslund Kraft,60.7065,11.7925,gem_hydro
+268360,Dale II hydroelectric plant,Hydro,150.0,"MW, basis not stated",operating,1990.0,Eviny [100%],,60.5817,5.8139,gem_hydro
+268363,Dokka hydroelectric plant,Hydro,45.0,"MW, basis not stated",operating,1989.0,Hafslund Kraft AS [100%],Hafslund Kraft,60.8182,10.1245,gem_hydro
+268365,Duge hydroelectric plant,Hydro,200.0,"MW, basis not stated",operating,1979.0,Agder [test] Energi [12%]; Statkraft [46%]; Lyse Produksjon AS [41%],,59.1289,6.8922,gem_hydro
+268374,Flørli hydroelectric plant,Hydro,80.0,"MW, basis not stated",operating,1918.0,Norsk Hydro ASA [25%]; Lyse Produksjon AS [74%],Hydro Energi,59.0146,6.4294,gem_hydro
+268381,Grana hydroelectric plant,Hydro,75.0,"MW, basis not stated",operating,1982.0,Eidsiva Energi [12%]; Statkraft [48%]; TrønderEnergi Kraft AS [35%]; Nord-Østerdal Kraftlag AS (NØK) [4%],TrønderEnergi Kraft,62.9228,9.7099,gem_hydro
+268383,Grøa hydroelectric plant,Hydro,35.0,"MW, basis not stated",operating,1999.0,Nordmøre Energiverk [100%],Nordmøre Energiverk,62.6392,8.7306,gem_hydro
+268384,Grønsdal hydroelectric plant,Hydro,36.0,"MW, basis not stated",operating,1948.0,Eviny Fornybar AS [100%],Eviny Fornybar,60.4397,5.8595,gem_hydro
+268386,Grytåga hydroelectric plant,Hydro,62.0,"MW, basis not stated",operating,1963.0,Helgeland Kraft,Helgeland Kraft,65.8036,12.7291,gem_hydro
+268388,Guoláš hydroelectric plant,Hydro,82.0,"MW, basis not stated",operating,1971.0,Troms Holding AS [60%]; Tromsø Municipality [40%],,69.4605,20.9184,gem_hydro
+268389,Håen hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,1966.0,TrønderEnergi Kraft AS [100%],TrønderEnergi Kraft,63.1135,10.4783,gem_hydro
+268390,Hafslund hydroelectric plant,Hydro,34.0,"MW, basis not stated",operating,1899.0,Svartisen [10%]; Hafslund AS [90%],Hafslund Kraft,59.2749,11.1292,gem_hydro
+268397,Hemsil I hydroelectric plant,Hydro,70.0,"MW, basis not stated",operating,1960.0,Hafslund Kraft AS,Hafslund Kraft,60.8024,8.6382,gem_hydro
+268403,Hol 1 hydroelectric plant,Hydro,230.0,"MW, basis not stated",operating,1949.0,Hafslund Eco [100%],,60.6267,8.1821,gem_hydro
+268404,Hol III hydroelectric plant,Hydro,60.0,"MW, basis not stated",operating,1958.0,Hafslund Eco,Hafslund Eco,60.5783,8.4068,gem_hydro
+268406,Holen III hydroelectric plant,Hydro,150.0,"MW, basis not stated",operating,1987.0,Agder [test] Energi [68%]; Statkraft [31%],,59.3465,7.2483,gem_hydro
+268410,Høyanger K5A hydroelectric plant,Hydro,93.0,"MW, basis not stated",operating,1965.0,Statkraft [100%],,61.2186,6.0636,gem_hydro
+268412,Hylen hydroelectric plant,Hydro,160.0,"MW, basis not stated",operating,1980.0,Statkraft AS [73.483] [72%]; Agder [test] Energi [6%]; Lyse AS [17%]; Sunnhordland Kraftlag AS [2%]; Skagerak Kraft AS [1%],Statkraft,59.5601,6.602,gem_hydro
+268415,Iveland 2 hydroelectric plant,Hydro,44.0,"MW, basis not stated",operating,2016.0,Å Energi [100%],Å Energi Vannkraft,58.3918,7.8945,gem_hydro
+268425,Kongsvinger hydroelectric plant,Hydro,43.0,"MW, basis not stated",operating,1975.0,Hafslund Kraft AS [100%],Hafslund Kraft,60.2028,11.8927,gem_hydro
+268431,Kykkelsrud-Fossumfoss hydroelectric plant,Hydro,230.0,"MW, basis not stated",operating,1963.0,Svartisen [10%]; Hafslund AS [90%],Hafslund Kraft,59.5797,11.1013,gem_hydro
+268435,Leikanger hydroelectric plant,Hydro,77.0,"MW, basis not stated",operating,2021.0,Sognekraft,,61.2001,6.6969,gem_hydro
+268436,Leirdøla hydroelectric plant,Hydro,115.0,"MW, basis not stated",operating,1978.0,Statkraft [100%],,61.437,7.2348,gem_hydro
+268439,Løkjelsvatn hydroelectric plant,Hydro,60.0,"MW, basis not stated",operating,2024.0,Sunnhordland Kraftlag AS [100%],Sunnhordland Kraftlag,59.649,6.0978,gem_hydro
+268443,Lysebotn II hydroelectric plant,Hydro,370.0,"MW, basis not stated",operating,2018.0,Norsk Hydro ASA [25%]; Lyse Produksjon AS [74%],Hydro Energi,59.0652,6.6323,gem_hydro
+268444,Mæl hydroelectric plant,Hydro,38.0,"MW, basis not stated",operating,1957.0,Norsk Hydro ASA [100%],Hydro Energi,59.91996,8.7777,gem_hydro
+268445,Mågeli hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,1956.0,Statkraft AS [100%],Statkraft,60.1329,6.6281,gem_hydro
+268446,Mår hydroelectric plant,Hydro,185.0,"MW, basis not stated",operating,1948.0,Statkraft [100%],,59.8843,8.6765,gem_hydro
+268448,Matre hydroelectric plant,Hydro,150.0,"MW, basis not stated",operating,1962.0,Eviny [100%],,60.8736,5.5917,gem_hydro
+268451,Meråker hydroelectric plant,Hydro,87.0,"MW, basis not stated",operating,1994.0,NTE Energi [100%],,63.4041,11.7651,gem_hydro
+268453,Moflåt hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,1954.0,Norsk Hydro ASA [100%],Hydro Energi,59.8832,8.6847,gem_hydro
+268456,Myster hydroelectric plant,Hydro,110.0,"MW, basis not stated",operating,1987.0,Eviny [100%],,60.7385,5.8069,gem_hydro
+268459,Nedre Otta hydroelectric plant,Hydro,86.0,"MW, basis not stated",operating,2020.0,AS Eidefoss [50%]; Hafslund Eco [50%],,61.7987,9.3906,gem_hydro
+268464,New Nedre Fiskumfoss hydroelectric plant,Hydro,94.0,"MW, basis not stated",operating,2024.0,NTE Energi,NTE Energi,64.6778,12.6777,gem_hydro
+268467,Nore 2 hydroelectric plant,Hydro,57.0,"MW, basis not stated",operating,1946.0,Statkraft AS [100%],Statkraft,60.2382,9.0007,gem_hydro
+268474,Østerbø hydroelectric plant,Hydro,48.0,"MW, basis not stated",operating,2020.0,Eviny Fornybar AS [42%]; Sogn og Fjordane Energi [58%],SFE Produksjon,61.0798,5.9242,gem_hydro
+268480,Rånåsfoss 2 hydroelectric plant,Hydro,44.0,"MW, basis not stated",operating,1983.0,Akershus Energi [100%],Glomma Kraftproduksjon,60.0292,11.3197,gem_hydro
+268481,Rånåsfoss 3 hydroelectric plant,Hydro,81.0,"MW, basis not stated",operating,2016.0,Akershus Energi [100%],Glomma Kraftproduksjon,60.0275,11.3233,gem_hydro
+268487,Rosten hydroelectric plant,Hydro,80.0,"MW, basis not stated",operating,2018.0,Hafslund Eco [72%]; AS Eidefoss [28%],,61.858,9.4094,gem_hydro
+268497,Skjåk hydroelectric plant,Hydro,32.0,"MW, basis not stated",operating,1965.0,Skjåk Vasskraft AS [16%]; Lågen og Øvre Glomma Kraftproduksjon AS [25%]; Hafslund Kraft AS [58%],Hafslund Kraft,61.8993,8.2273,gem_hydro
+268502,Smibelg hydroelectric plant,Hydro,33.0,"MW, basis not stated",operating,2022.0,Salten Kraftsamband [50%]; Helgeland Kraft [50%],Helgeland Kraft,66.46001,13.3477,gem_hydro
+268503,Søa hydroelectric plant,Hydro,37.0,"MW, basis not stated",operating,1967.0,TrønderEnergi Kraft AS [100%],TrønderEnergi Kraft,63.3003,9.1369,gem_hydro
+268504,Sokna hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,1964.0,TrønderEnergi Kraft AS [100%],TrønderEnergi Kraft,63.1504,10.318,gem_hydro
+268505,Solbergfoss 1 hydroelectric plant,Hydro,111.0,"MW, basis not stated",operating,1924.0,Hafslund Eco [64%]; Statkraft [35%],,59.6369,11.1546,gem_hydro
+268506,Solbergfoss 2 hydroelectric plant,Hydro,100.0,"MW, basis not stated",operating,1985.0,Hafslund Eco [64%]; Statkraft [35%],,59.6369,11.1546,gem_hydro
+268510,Sønnå L hydroelectric plant,Hydro,63.0,"MW, basis not stated",operating,2008.0,Kraftverkene i Orkla [85%]; Sunnhordland Kraftlag AS [15%],AS Saudefaldene,59.6401,6.3788,gem_hydro
+268518,Suldal 2 hydroelectric plant,Hydro,150.0,"MW, basis not stated",operating,1967.0,Norsk Hydro ASA [25%]; Lyse Produksjon AS [74%],Hydro Energi,59.6492,6.8188,gem_hydro
+268523,Svelgen 4 hydroelectric plant,Hydro,50.0,"MW, basis not stated",operating,1973.0,Sogn og Fjordane Energi [56%]; Sognekraft [10%]; Tafjord Kraft [34%],Svelgen Kraft,61.7688,5.3047,gem_hydro
+268527,Tafjord 2 hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,1952.0,Tafjord Kraft [100%],Tafjord Kraftproduksjon,62.205,7.4458,gem_hydro
+268528,Tafjord 4 hydroelectric plant,Hydro,113.0,"MW, basis not stated",operating,1968.0,Tafjord Kraft [100%],Tafjord Kraft,62.2319,7.4231,gem_hydro
+268529,Tafjord 5 hydroelectric plant,Hydro,83.0,"MW, basis not stated",operating,1982.0,Tafjord Kraft [100%],Tafjord Kraftproduksjon,62.1986,7.5023,gem_hydro
+268535,Tolga hydroelectric plant,Hydro,45.0,"MW, basis not stated",operating,2021.0,Hafslund Kraft AS; Akershus Energi,Hafslund Kraft,62.4277,11.0863,gem_hydro
+268539,Tunnsjø hydroelectric plant,Hydro,30.0,"MW, basis not stated",operating,1963.0,NTE Energi [100%],NTE Energi,64.6938,13.6382,gem_hydro
+268542,Tya hydroelectric plant,Hydro,32.0,"MW, basis not stated",operating,1964.0,Statkraft AS [100%],Statkraft,63.0317,11.6803,gem_hydro
+268548,Uvdal 1 hydroelectric plant,Hydro,90.0,"MW, basis not stated",operating,1966.0,Statkraft [90%]; E-CO Energi AS [10%],Skagerak Kraft,60.2546,8.7032,gem_hydro
+268554,Vittingfoss hydroelectric plant,Hydro,34.0,"MW, basis not stated",operating,1919.0,Ringeriks-Kraft AS [100%],Ringerikskraft Produksjon,59.4745,10.0046,gem_hydro
+270230,Øksenelvane hydroelectric plant,Hydro,28.0,"MW, basis not stated",operating,1953.0,Sogn og Fjordane Energi [100%],Sogn og Fjordane Energi,61.8415,5.8026,gem_hydro
+270231,Storåvatn 2 hydroelectric plant,Hydro,27.0,"MW, basis not stated",operating,2023.0,Salten Kraftsamband [50%]; Helgeland Kraft [50%],Helgeland Kraft,66.4743,13.3965,gem_hydro
+270233,Svelgen 3 hydroelectric plant,Hydro,22.0,"MW, basis not stated",operating,1963.0,Sognekraft [10%]; Tafjord Kraft [34%]; Sogn og Fjordane Energi [56%],Svelgen Kraft,61.7167,5.2368,gem_hydro
+270234,Tafjord 1 hydroelectric plant,Hydro,25.0,"MW, basis not stated",operating,1989.0,Tafjord Kraft [100%],Tafjord Kraftproduksjon,62.2264,7.4214,gem_hydro
+270235,Tafjord 3 hydroelectric plant,Hydro,22.0,"MW, basis not stated",operating,1958.0,Tafjord Kraft [100%],Tafjord Kraftproduksjon,62.1505,7.4367,gem_hydro
+283575,"Green Mountain, Undheim data center",Data center,,,,,,,58.658939,5.794498,osm_dc
+957967437,Aall-Ulefoss,Hydro,5.7,"MW, basis not stated","started 1948, present status not stated",1948,,,59.2815,9.25304,glohydrores
+908501495,Andåsfossen,Hydro,2.0,"MW, basis not stated","started 2001, present status not stated",2001,,,65.82242,13.25988,glohydrores
+958948820,Askerudfoss,Hydro,13.2,"MW, basis not stated","started 1946, present status not stated",1946,,,60.20311,10.34211,glohydrores
+927333889,Befring,Hydro,4.5,"MW, basis not stated","started 2003, present status not stated",2003,,,61.6091,6.63533,glohydrores
+930858285,Bele,Hydro,2.9,"MW, basis not stated",status not stated,,,,63.01762,8.52764,glohydrores
+988262223,Bergselva,Hydro,5.4,"MW, basis not stated","started 2013, present status not stated",2013,,,69.29937,19.98589,glohydrores
+913143257,Bergstø,Hydro,2.9,"MW, basis not stated","started 2009, present status not stated",2009,,,59.90607,6.49747,glohydrores
+903487084,Bjordalen,Hydro,2.9,"MW, basis not stated","started 1960, present status not stated",1960,,,59.67424,8.55892,glohydrores
+922780395,Bjørdal,Hydro,4.3,"MW, basis not stated","started 1931, present status not stated",1931,,,62.13408,6.29879,glohydrores
+958795272,Bjørgelva,Hydro,2.42,"MW, basis not stated","started 2020, present status not stated",2020,,,69.14462,17.94535,glohydrores
+952498718,Bjørkåsen,Hydro,3.68,"MW, basis not stated","started 1921, present status not stated",1921,,,68.32786,16.786,glohydrores
+901501220,Bjørndalen,Hydro,4.95,"MW, basis not stated","started 2021, present status not stated",2021,,,61.82171,5.79907,glohydrores
+944341810,Bjørndalselva,Hydro,5.3,"MW, basis not stated","started 2006, present status not stated",2006,,,61.5096,6.28708,glohydrores
+935971345,Blådalselva,Hydro,2.66,"MW, basis not stated","started 2010, present status not stated",2010,,,60.76463,5.38573,glohydrores
+977013163,Blåfalli IV,Hydro,13.0,"MW, basis not stated","started 1981, present status not stated",1981,,,59.93093,6.19761,glohydrores
+958282682,Blåfalli V,Hydro,8.1,"MW, basis not stated","started 2002, present status not stated",2002,,,59.9191,6.18756,glohydrores
+932718537,Boen Foss,Hydro,3.6,"MW, basis not stated","started 1920, present status not stated",1920,,,58.24505,8.1401,glohydrores
+955171309,Breivikelva,Hydro,8.59,"MW, basis not stated","started 2021, present status not stated",2021,,,67.05476,14.47886,glohydrores
+910363155,Brødbølfoss,Hydro,2.4,"MW, basis not stated","started 1921, present status not stated",1921,,,60.03345,12.37114,glohydrores
+948308905,Byrte,Hydro,20.0,"MW, basis not stated","started 1969, present status not stated",1969,,,59.49688,7.82906,glohydrores
+955359534,Bøhnsdalen,Hydro,3.0,"MW, basis not stated","started 1986, present status not stated",1986,,,60.28699,11.19413,glohydrores
+924932583,Dale (Volda),Hydro,5.2,"MW, basis not stated","started 1990, present status not stated",1990,,,62.06338,5.92689,glohydrores
+934866770,Dalelva,Hydro,3.1,"MW, basis not stated","started 2010, present status not stated",2010,,,60.12831,6.23355,glohydrores
+921986792,Dauremål,Hydro,4.95,"MW, basis not stated","started 2007, present status not stated",2007,,,61.82909,5.78213,glohydrores
+987611257,Deveggåe,Hydro,3.0,"MW, basis not stated","started 2011, present status not stated",2011,,,60.25196,8.83648,glohydrores
+985486887,Duvedalen,Hydro,3.3,"MW, basis not stated","started 2020, present status not stated",2020,,,60.96088,5.48906,glohydrores
+915320517,Dyrdalselva,Hydro,3.3,"MW, basis not stated","started 2021, present status not stated",2021,,,61.1161,6.01307,glohydrores
+911110995,Dyrnesli,Hydro,6.5,"MW, basis not stated","started 1907, present status not stated",1907,,,61.20409,5.81122,glohydrores
+960674793,Døla,Hydro,2.1,"MW, basis not stated","started 2011, present status not stated",2011,,,63.95133,11.65664,glohydrores
+928077695,Døvikfoss,Hydro,15.0,"MW, basis not stated","started 1975, present status not stated",1975,,,59.88562,9.90904,glohydrores
+906799196,Egge,Hydro,5.0,"MW, basis not stated","started 2007, present status not stated",2007,,,61.68397,6.52113,glohydrores
+914424266,Eid,Hydro,9.6,"MW, basis not stated","started 2000, present status not stated",2000,,,60.72072,9.71338,glohydrores
+954323174,Eidsdal,Hydro,6.08,"MW, basis not stated","started 2006, present status not stated",2006,,,62.2256,7.14369,glohydrores
+949353313,Eidsfossen,Hydro,9.94,"MW, basis not stated","started 1917, present status not stated",1917,,,61.75671,6.2457,glohydrores
+934810547,Ekkjestølen,Hydro,4.0,"MW, basis not stated","started 2009, present status not stated",2009,,,59.79146,6.7671,glohydrores
+930559888,Eldao,Hydro,9.8,"MW, basis not stated","started 2018, present status not stated",2018,,,61.46122,7.03845,glohydrores
+923481928,Evenstad,Hydro,23.5,"MW, basis not stated","started 1939, present status not stated",1939,,,58.5432,8.67375,glohydrores
+921322618,Finså,Hydro,23.0,"MW, basis not stated","started 1922, present status not stated",1922,,,58.65991,6.69875,glohydrores
+960641132,Fiskløysa,Hydro,5.1,"MW, basis not stated","started 2018, present status not stated",2018,,,64.46547,14.03276,glohydrores
+927690763,Fivelandselva,Hydro,3.06,"MW, basis not stated","started 2020, present status not stated",2020,,,59.67472,6.41873,glohydrores
+985765405,Fjellet,Hydro,4.3,"MW, basis not stated","started 2015, present status not stated",2015,,,59.40087,9.55038,glohydrores
+971312679,Fjelna,Hydro,4.83,"MW, basis not stated","started 2015, present status not stated",2015,,,63.1993,9.00651,glohydrores
+984793362,Fjæremsfoss,Hydro,18.8,"MW, basis not stated","started 1957, present status not stated",1957,,,63.32196,10.43613,glohydrores
+957854172,Forneselva,Hydro,5.2,"MW, basis not stated","started 2014, present status not stated",2014,,,69.59664,19.90302,glohydrores
+939052016,Forsland,Hydro,7.0,"MW, basis not stated","started 2003, present status not stated",2003,,,66.07416,13.04769,glohydrores
+952466899,Forså,Hydro,12.0,"MW, basis not stated","started 1963, present status not stated",1963,,,66.95135,14.2253,glohydrores
+928668159,Fossan,Hydro,4.95,"MW, basis not stated","started 2013, present status not stated",2013,,,68.66285,17.697,glohydrores
+906121833,Fossbråten,Hydro,2.9,"MW, basis not stated","started 2014, present status not stated",2014,,,60.97672,9.29514,glohydrores
+912140782,Fossmark,Hydro,2.04,"MW, basis not stated","started 2007, present status not stated",2007,,,58.97691,6.24297,glohydrores
+980991649,Fritzøe,Hydro,3.3,"MW, basis not stated","started 1901, present status not stated",1901,,,59.05267,10.01828,glohydrores
+945413175,Frøland,Hydro,24.9,"MW, basis not stated","started 1912, present status not stated",1912,,,60.38464,5.80685,glohydrores
+900166932,Frøystul,Hydro,45.6,"MW, basis not stated","started 1995, present status not stated",1995,,,59.8246,8.34501,glohydrores
+975689134,Furegardane,Hydro,5.49,"MW, basis not stated","started 2014, present status not stated",2014,,,60.63637,6.17251,glohydrores
+923081184,Gaudøla,Hydro,2.0,"MW, basis not stated","started 2004, present status not stated",2004,,,62.68599,8.41682,glohydrores
+918034550,Gaula,Hydro,3.0,"MW, basis not stated","started 1923, present status not stated",1923,,,62.80285,11.37012,glohydrores
+944419267,Gausvik I,Hydro,3.0,"MW, basis not stated","started 1910, present status not stated",1910,,,68.609,16.49311,glohydrores
+913838575,Geitåni,Hydro,4.62,"MW, basis not stated","started 2018, present status not stated",2018,,,60.64956,6.00739,glohydrores
+985612926,Gire,Hydro,2.38,"MW, basis not stated","started 2008, present status not stated",2008,,,60.50199,9.13695,glohydrores
+910012520,Gisnafallet,Hydro,2.9,"MW, basis not stated","started 2009, present status not stated",2009,,,62.69477,9.94115,glohydrores
+959956889,Gjesdal,Hydro,3.7,"MW, basis not stated","started 2011, present status not stated",2011,,,61.48722,6.12053,glohydrores
+944422307,Gjetingsdalen,Hydro,2.2,"MW, basis not stated","started 2007, present status not stated",2007,,,60.13849,6.24012,glohydrores
+964295830,Gjønaelva,Hydro,3.2,"MW, basis not stated","started 2018, present status not stated",2018,,,60.2601,5.86583,glohydrores
+901284282,Gosland,Hydro,4.04,"MW, basis not stated","started 2016, present status not stated",2016,,,60.60828,6.34405,glohydrores
+946721452,Govddesåga,Hydro,26.8,"MW, basis not stated","started 2016, present status not stated",2016,,,66.92365,14.3936,glohydrores
+971531362,Grunnåi,Hydro,25.32,"MW, basis not stated","started 2006, present status not stated",2006,,,59.51796,8.67104,glohydrores
+953259124,Grytendal,Hydro,6.35,"MW, basis not stated","started 2018, present status not stated",2018,,,65.18483,12.79805,glohydrores
+933017431,Grytneselva,Hydro,5.9,"MW, basis not stated","started 2016, present status not stated",2016,,,62.72349,8.11479,glohydrores
+977825729,Gryto,Hydro,3.5,"MW, basis not stated","started 2006, present status not stated",2006,,,60.41431,6.25049,glohydrores
+952991868,Gråsjø,Hydro,15.0,"MW, basis not stated","started 1970, present status not stated",1970,,,62.9337,9.12526,glohydrores
+934368173,Grøslandselva,Hydro,5.02,"MW, basis not stated","started 2018, present status not stated",2018,,,60.4179,9.37548,glohydrores
+949658811,Grøvla,Hydro,2.43,"MW, basis not stated","started 2011, present status not stated",2011,,,61.49978,5.97576,glohydrores
+977330456,Gudåa,Hydro,4.6,"MW, basis not stated","started 2020, present status not stated",2020,,,63.43887,11.61603,glohydrores
+958205876,Hakavik,Hydro,6.5,"MW, basis not stated","started 1922, present status not stated",1922,,,59.62481,9.95329,glohydrores
+939548834,Hammeren,Hydro,4.7,"MW, basis not stated","started 1900, present status not stated",1900,,,59.99667,10.74997,glohydrores
+962664428,Hatlestad,Hydro,4.49,"MW, basis not stated","started 2018, present status not stated",2018,,,61.38413,6.73762,glohydrores
+918749050,Haugafossen,Hydro,5.43,"MW, basis not stated","started 2018, present status not stated",2018,,,60.28032,6.26424,glohydrores
+928539816,Helganes,Hydro,3.47,"MW, basis not stated","started 2003, present status not stated",2003,,,59.49914,6.57497,glohydrores
+967403282,Helgheim,Hydro,2.7,"MW, basis not stated","started 2018, present status not stated",2018,,,61.56184,6.40349,glohydrores
+939141508,Helgåa,Hydro,2.08,"MW, basis not stated","started 2019, present status not stated",2019,,,62.06138,5.75202,glohydrores
+933779595,Hellefoss,Hydro,11.0,"MW, basis not stated","started 1952, present status not stated",1952,,,59.78708,9.90081,glohydrores
+984199197,Hellifossen,Hydro,8.6,"MW, basis not stated","started 2021, present status not stated",2021,,,65.06695,12.3519,glohydrores
+956042217,Herand,Hydro,23.7,"MW, basis not stated","started 2021, present status not stated",2021,,,60.34672,6.40404,glohydrores
+942243923,Herje,Hydro,4.4,"MW, basis not stated","started 2015, present status not stated",2015,,,62.66879,7.53235,glohydrores
+972624870,Hesjeberg,Hydro,6.14,"MW, basis not stated","started 2016, present status not stated",2016,,,68.73031,17.47062,glohydrores
+922451312,Hinøgla,Hydro,3.2,"MW, basis not stated","started 2021, present status not stated",2021,,,61.49515,9.27809,glohydrores
+965983306,Hisvatn,Hydro,3.6,"MW, basis not stated","started 2007, present status not stated",2007,,,58.60925,6.89557,glohydrores
+945058591,Holen,Hydro,8.2,"MW, basis not stated","started 2019, present status not stated",2019,,,61.35559,7.08645,glohydrores
+928386027,Holmen,Hydro,25.0,"MW, basis not stated","started 2016, present status not stated",2016,,,60.8492,6.72297,glohydrores
+911426129,Holsen,Hydro,8.6,"MW, basis not stated","started 2017, present status not stated",2017,,,61.41977,6.15817,glohydrores
+931600356,Hopland,Hydro,5.89,"MW, basis not stated","started 2016, present status not stated",2016,,,61.86333,6.32151,glohydrores
+915320399,Hovland,Hydro,3.0,"MW, basis not stated","started 2012, present status not stated",2012,,,61.59345,5.4432,glohydrores
+973495354,Hunsfoss,Hydro,25.1,"MW, basis not stated","started 1964, present status not stated",1964,,,58.26517,7.96634,glohydrores
+904465187,Håkvik,Hydro,12.0,"MW, basis not stated","started 1951, present status not stated",1951,,,68.4033,17.42153,glohydrores
+960078607,Håvardsvatn,Hydro,5.0,"MW, basis not stated","started 2006, present status not stated",2006,,,60.10165,6.91331,glohydrores
+943064200,Høgefoss,Hydro,25.0,"MW, basis not stated","started 1919, present status not stated",1919,,,58.9516,8.5171,glohydrores
+935768023,Høylandsfoss,Hydro,7.5,"MW, basis not stated","started 1948, present status not stated",1948,,,58.28128,6.81543,glohydrores
+986921153,Ildgrubfossen,Hydro,6.5,"MW, basis not stated","started 1950, present status not stated",1950,,,66.3009,14.35096,glohydrores
+934858594,Imsland,Hydro,5.0,"MW, basis not stated","started 2010, present status not stated",2010,,,59.47823,5.99079,glohydrores
+916741577,Jordal,Hydro,4.95,"MW, basis not stated","started 2006, present status not stated",2006,,,62.75486,8.31546,glohydrores
+987308255,Jordal,Hydro,6.06,"MW, basis not stated","started 2018, present status not stated",2018,,,61.33411,6.6878,glohydrores
+920818360,Jordalen 2,Hydro,7.5,"MW, basis not stated","started 2017, present status not stated",2017,,,60.87,6.72441,glohydrores
+902326402,Julfoss,Hydro,2.4,"MW, basis not stated","started 2009, present status not stated",2009,,,63.41285,10.94437,glohydrores
+978868217,Kaldestad,Hydro,6.3,"MW, basis not stated","started 1936, present status not stated",1936,,,60.36425,6.15025,glohydrores
+984006229,Kaldsåni,Hydro,2.8,"MW, basis not stated","started 2015, present status not stated",2015,,,59.54083,7.33328,glohydrores
+903795040,Kandal,Hydro,4.8,"MW, basis not stated","started 2009, present status not stated",2009,,,61.67155,6.37929,glohydrores
+981912054,Kangsliåga,Hydro,3.1,"MW, basis not stated","started 2010, present status not stated",2010,,,66.14802,13.85037,glohydrores
+928110685,Kinnforsen,Hydro,2.95,"MW, basis not stated","started 2014, present status not stated",2014,,,66.12793,13.61361,glohydrores
+928122038,Kinso,Hydro,4.1,"MW, basis not stated","started 1917, present status not stated",1917,,,60.35184,6.75793,glohydrores
+979160716,Kjeldalselva,Hydro,5.0,"MW, basis not stated","started 2020, present status not stated",2020,,,69.29081,19.91035,glohydrores
+908443823,Kjensvatn,Hydro,14.0,"MW, basis not stated","started 2014, present status not stated",2014,,,66.05733,14.24386,glohydrores
+930123705,Kjosfoss,Hydro,4.2,"MW, basis not stated","started 1898, present status not stated",1898,,,60.74702,7.13484,glohydrores
+981000338,Kløvtveit,Hydro,8.9,"MW, basis not stated","started 2006, present status not stated",2006,,,60.97625,5.28092,glohydrores
+902166363,Kobbholm,Hydro,3.2,"MW, basis not stated","started 1930, present status not stated",1930,,,69.76237,30.70642,glohydrores
+938436206,Kongsfjord I,Hydro,4.4,"MW, basis not stated","started 1946, present status not stated",1946,,,70.59873,29.05791,glohydrores
+900647928,Kongsfoss,Hydro,2.9,"MW, basis not stated","started 2004, present status not stated",2004,,,59.89513,9.91138,glohydrores
+984739796,Kopa,Hydro,2.6,"MW, basis not stated","started 1937, present status not stated",1937,,,62.03347,6.39558,glohydrores
+900369733,Krogstadelva,Hydro,4.7,"MW, basis not stated","started 2012, present status not stated",2012,,,68.88447,18.42026,glohydrores
+900791655,Kuli,Hydro,6.0,"MW, basis not stated","started 1966, present status not stated",1966,,,58.71628,6.63224,glohydrores
+989529457,Kulu,Hydro,2.88,"MW, basis not stated","started 2014, present status not stated",2014,,,60.6161,8.53416,glohydrores
+938401099,Kupe,Hydro,3.2,"MW, basis not stated","started 2017, present status not stated",2017,,,61.63953,5.09801,glohydrores
+976469981,Kuråsfoss,Hydro,10.6,"MW, basis not stated","started 1952, present status not stated",1952,,,62.67397,11.45405,glohydrores
+963040978,Kvassteinåga,Hydro,4.33,"MW, basis not stated","started 2011, present status not stated",2011,,,66.12789,13.5729,glohydrores
+946622020,Kvemma,Hydro,5.0,"MW, basis not stated","started 2015, present status not stated",2015,,,61.04213,7.7671,glohydrores
+965108518,Kvitno,Hydro,9.0,"MW, basis not stated","started 2015, present status not stated",2015,,,60.17472,6.54634,glohydrores
+914495900,Kåven,Hydro,4.5,"MW, basis not stated","started 1952, present status not stated",1952,,,70.11798,22.79674,glohydrores
+904990611,Langdalselva,Hydro,4.3,"MW, basis not stated","started 2013, present status not stated",2013,,,70.02656,22.0995,glohydrores
+919382021,Langedal,Hydro,3.0,"MW, basis not stated","started 2018, present status not stated",2018,,,61.56399,5.57229,glohydrores
+912683028,Langedalen,Hydro,5.0,"MW, basis not stated","started 2011, present status not stated",2011,,,62.07287,6.79983,glohydrores
+959219429,Langfoss,Hydro,2.4,"MW, basis not stated","started 1955, present status not stated",1955,,,58.90172,9.33798,glohydrores
+973517911,Leirelva,Hydro,4.59,"MW, basis not stated","started 2013, present status not stated",2013,,,66.04445,14.06371,glohydrores
+928963265,Leirfossene,Hydro,45.0,"MW, basis not stated","started 2008, present status not stated",2008,,,63.37237,10.40404,glohydrores
+928064292,Leiro,Hydro,5.0,"MW, basis not stated","started 2011, present status not stated",2011,,,60.40663,7.37667,glohydrores
+965967282,Leiråa,Hydro,5.5,"MW, basis not stated","started 2017, present status not stated",2017,,,65.32705,12.91832,glohydrores
+948999176,Leknesvatn,Hydro,3.8,"MW, basis not stated","started 2016, present status not stated",2016,,,61.43468,5.35534,glohydrores
+960256017,Lislevatn,Hydro,4.2,"MW, basis not stated","started 2015, present status not stated",2015,,,58.57946,7.96791,glohydrores
+947856903,Litj-Hena,Hydro,4.86,"MW, basis not stated","started 2014, present status not stated",2014,,,63.04971,11.48713,glohydrores
+908185302,Lysvatn,Hydro,4.1,"MW, basis not stated","started 1963, present status not stated",1963,,,66.87511,13.84261,glohydrores
+916685248,Løpet,Hydro,29.0,"MW, basis not stated","started 1971, present status not stated",1971,,,61.16387,11.45675,glohydrores
+976303010,Mattisfoss,Hydro,2.3,"MW, basis not stated","started 1993, present status not stated",1993,,,69.91653,23.01354,glohydrores
+905323835,Mela,Hydro,3.74,"MW, basis not stated","started 2017, present status not stated",2017,,,64.25448,12.5459,glohydrores
+977466896,Middøla,Hydro,4.36,"MW, basis not stated","started 2014, present status not stated",2014,,,59.92977,8.74893,glohydrores
+934904838,Midtlæger,Hydro,3.47,"MW, basis not stated","started 2016, present status not stated",2016,,,59.83381,6.9935,glohydrores
+953127373,Mosbakka,Hydro,4.05,"MW, basis not stated","started 2010, present status not stated",2010,,,59.63935,6.2987,glohydrores
+916487800,Muoidejohka,Hydro,5.49,"MW, basis not stated","started 2014, present status not stated",2014,,,66.81134,14.64483,glohydrores
+980157038,Mydalen,Hydro,7.0,"MW, basis not stated","started 1959, present status not stated",1959,,,59.71544,8.69935,glohydrores
+965810260,Myklebost,Hydro,5.32,"MW, basis not stated","started 2018, present status not stated",2018,,,61.52487,6.35634,glohydrores
+940765600,Målset,Hydro,20.0,"MW, basis not stated","started 1967, present status not stated",1967,,,60.9782,6.51609,glohydrores
+923782540,Mølleelva,Hydro,4.5,"MW, basis not stated","started 2018, present status not stated",2018,,,69.95004,23.06281,glohydrores
+984330906,Mørre,Hydro,13.6,"MW, basis not stated","started 1977, present status not stated",1977,,,63.92774,10.23343,glohydrores
+901731349,Nedalsfoss,Hydro,25.0,"MW, basis not stated","started 1974, present status not stated",1974,,,62.95774,12.09855,glohydrores
+927816067,Nedre Bersåvatn,Hydro,4.1,"MW, basis not stated","started 2005, present status not stated",2005,,,60.16857,6.67192,glohydrores
+921397650,Nedre Fiskumfoss,Hydro,41.5,"MW, basis not stated","started 1946, present status not stated",1946,,,64.54321,12.45464,glohydrores
+988843140,Nedre Leiråga,Hydro,3.15,"MW, basis not stated","started 2020, present status not stated",2020,,,66.44167,13.86279,glohydrores
+957130479,Nedre Markevatn,Hydro,2.8,"MW, basis not stated","started 1954, present status not stated",1954,,,61.46296,5.32212,glohydrores
+918160981,Nedre Porsa,Hydro,12.8,"MW, basis not stated","started 1959, present status not stated",1959,,,70.40141,23.62729,glohydrores
+967694816,Nedre Svultingen,Hydro,8.8,"MW, basis not stated","started 1965, present status not stated",1965,,,61.15451,5.35007,glohydrores
+929735086,Neselva,Hydro,4.9,"MW, basis not stated","started 2004, present status not stated",2004,,,61.69473,6.37353,glohydrores
+904068152,Nessane,Hydro,8.6,"MW, basis not stated","started 2020, present status not stated",2020,,,61.13531,6.27216,glohydrores
+954581890,Neverdalsåga,Hydro,2.1,"MW, basis not stated","started 1955, present status not stated",1955,,,66.82224,13.98063,glohydrores
+943704852,Niingen,Hydro,17.0,"MW, basis not stated","started 1954, present status not stated",1954,,,68.53702,17.02863,glohydrores
+953990427,Nordvik,Hydro,4.63,"MW, basis not stated","started 2006, present status not stated",2006,,,62.86993,8.62209,glohydrores
+921899856,Nybrufoss,Hydro,3.0,"MW, basis not stated","started 1911, present status not stated",1911,,,59.66754,9.65213,glohydrores
+976837446,Nybuelvi,Hydro,3.6,"MW, basis not stated","started 2016, present status not stated",2016,,,60.55338,9.18328,glohydrores
+959230844,Nye Suvdøla,Hydro,9.0,"MW, basis not stated","started 2019, present status not stated",2019,,,59.1495,8.81506,glohydrores
+963991018,Nye Verma,Hydro,22.5,"MW, basis not stated","started 2019, present status not stated",2019,,,62.34556,8.04651,glohydrores
+920783455,Nygård,Hydro,25.0,"MW, basis not stated","started 1932, present status not stated",1932,,,68.47564,17.62609,glohydrores
+958737637,Nyset,Hydro,5.0,"MW, basis not stated","started 1988, present status not stated",1988,,,61.16328,7.75069,glohydrores
+976118899,Nørlandselva,Hydro,4.9,"MW, basis not stated","started 2020, present status not stated",2020,,,60.82229,5.38136,glohydrores
+952802146,Offervann,Hydro,2.2,"MW, basis not stated","started 2015, present status not stated",2015,,,70.36046,26.89197,glohydrores
+939197428,Oftedal I,Hydro,3.0,"MW, basis not stated","started 2006, present status not stated",2006,,,58.54232,6.73496,glohydrores
+952416529,Oftedal II,Hydro,5.0,"MW, basis not stated","started 2007, present status not stated",2007,,,58.543,6.70978,glohydrores
+947902343,Oksebotn,Hydro,11.0,"MW, basis not stated","started 1988, present status not stated",1988,,,60.73855,6.26197,glohydrores
+935325611,Oldereid,Hydro,15.0,"MW, basis not stated","started 1953, present status not stated",1953,,,67.12968,14.95514,glohydrores
+964511624,Oltedal,Hydro,9.3,"MW, basis not stated","started 1994, present status not stated",1994,,,58.82806,6.05501,glohydrores
+947376414,Oltesvik,Hydro,5.0,"MW, basis not stated","started 1935, present status not stated",1935,,,58.85199,6.12314,glohydrores
+981868707,Osbu,Hydro,20.0,"MW, basis not stated","started 1958, present status not stated",1958,,,62.50816,8.47332,glohydrores
+908550069,Osdalen,Hydro,4.3,"MW, basis not stated","started 2021, present status not stated",2021,,,61.99255,6.3587,glohydrores
+980050130,Osen,Hydro,4.0,"MW, basis not stated","started 1964, present status not stated",1964,,,58.66237,6.61787,glohydrores
+924946884,Osen,Hydro,16.5,"MW, basis not stated","started 1954, present status not stated",1954,,,59.35617,8.17704,glohydrores
+910502398,Osfallet,Hydro,5.6,"MW, basis not stated","started 1914, present status not stated",1914,,,61.20166,11.50642,glohydrores
+929044712,Osteren,Hydro,2.5,"MW, basis not stated","started 1936, present status not stated",1936,,,69.31169,17.16603,glohydrores
+932193483,Pikerfoss,Hydro,15.8,"MW, basis not stated","started 1983, present status not stated",1983,,,59.72115,9.59444,glohydrores
+978146781,Pålsbu,Hydro,6.2,"MW, basis not stated","started 2007, present status not stated",2007,,,60.43307,8.73434,glohydrores
+986226272,Rasdalen,Hydro,5.2,"MW, basis not stated","started 2009, present status not stated",2009,,,60.63629,5.96368,glohydrores
+907838710,Raukforsen,Hydro,5.6,"MW, basis not stated","started 2021, present status not stated",2021,,,67.67173,16.06087,glohydrores
+986797957,Reinfossen,Hydro,3.4,"MW, basis not stated","started 1925, present status not stated",1925,,,66.34961,14.34278,glohydrores
+936308287,Reingardsåga,Hydro,2.4,"MW, basis not stated","started 2009, present status not stated",2009,,,66.44176,14.25901,glohydrores
+901657001,Reinset,Hydro,4.9,"MW, basis not stated","started 1948, present status not stated",1948,,,62.80459,8.50289,glohydrores
+900104458,Reinskar,Hydro,9.6,"MW, basis not stated","started 2008, present status not stated",2008,,,66.94421,14.12205,glohydrores
+989475366,Rekvatn,Hydro,23.3,"MW, basis not stated","started 1953, present status not stated",1953,,,67.82422,15.9938,glohydrores
+923982369,Reppa,Hydro,10.0,"MW, basis not stated","started 1956, present status not stated",1956,,,66.64594,13.56048,glohydrores
+972696119,Repvåg,Hydro,4.4,"MW, basis not stated","started 1953, present status not stated",1953,,,70.77355,25.61649,glohydrores
+942499284,Riksheimdal,Hydro,4.5,"MW, basis not stated","started 2003, present status not stated",2003,,,62.34028,6.53183,glohydrores
+969904834,Ringdal,Hydro,5.85,"MW, basis not stated","started 2011, present status not stated",2011,,,62.08921,6.85363,glohydrores
+983574126,Rognsfossen,Hydro,6.0,"MW, basis not stated","started 1989, present status not stated",1989,,,60.63249,6.4317,glohydrores
+952246733,Romøyri,Hydro,8.63,"MW, basis not stated","started 2017, present status not stated",2017,,,61.28595,6.68463,glohydrores
+946491099,Rongkleiv,Hydro,3.0,"MW, basis not stated","started 2006, present status not stated",2006,,,61.66414,5.91295,glohydrores
+985460577,Roppa,Hydro,5.0,"MW, basis not stated","started 1976, present status not stated",1976,,,61.24041,10.05853,glohydrores
+968544368,Rottenvik,Hydro,5.49,"MW, basis not stated","started 1952, present status not stated",1952,,,69.60054,20.27112,glohydrores
+971966869,Rusdalsåni,Hydro,5.49,"MW, basis not stated","started 2019, present status not stated",2019,,,58.5886,6.50688,glohydrores
+955957807,Råssåfoss,Hydro,4.95,"MW, basis not stated","started 2010, present status not stated",2010,,,62.82703,8.70181,glohydrores
+926186252,Rødberg,Hydro,2.9,"MW, basis not stated","started 2009, present status not stated",2009,,,60.26311,8.97615,glohydrores
+974132122,Rødne,Hydro,9.0,"MW, basis not stated","started 2006, present status not stated",2006,,,59.56294,5.87152,glohydrores
+965672502,Røneid,Hydro,4.3,"MW, basis not stated","started 2016, present status not stated",2016,,,61.417,7.25729,glohydrores
+948231207,Røstefoss,Hydro,3.0,"MW, basis not stated","started 1913, present status not stated",1913,,,62.50753,11.26339,glohydrores
+938945073,Røyrvikfoss,Hydro,16.6,"MW, basis not stated","started 1965, present status not stated",1965,,,64.88627,13.56208,glohydrores
+912221910,Sage,Hydro,8.9,"MW, basis not stated","started 2001, present status not stated",2001,,,61.48211,7.44039,glohydrores
+908118848,Sagefossen,Hydro,10.1,"MW, basis not stated","started 1986, present status not stated",1986,,,61.61478,5.67822,glohydrores
+982592506,Sagelva,Hydro,2.8,"MW, basis not stated","started 2019, present status not stated",2019,,,63.46278,11.5128,glohydrores
+950134636,Sagevikelv,Hydro,4.45,"MW, basis not stated","started 2004, present status not stated",2004,,,61.36147,5.56172,glohydrores
+903764047,Sagfossen,Hydro,11.3,"MW, basis not stated","started 1979, present status not stated",1979,,,67.9046,15.86003,glohydrores
+911233497,Sagnfossen,Hydro,6.2,"MW, basis not stated","started 1946, present status not stated",1946,,,61.16144,12.44547,glohydrores
+953365091,Saksenvik,Hydro,2.5,"MW, basis not stated","started 2012, present status not stated",2012,,,67.11058,15.46268,glohydrores
+976181493,Salhuselva,Hydro,3.3,"MW, basis not stated","started 2020, present status not stated",2020,,,67.8051,15.77379,glohydrores
+953113060,Saltdalelva,Hydro,5.0,"MW, basis not stated","started 2012, present status not stated",2012,,,69.51523,19.25669,glohydrores
+927290226,Salvasskardelva,Hydro,9.3,"MW, basis not stated","started 2021, present status not stated",2021,,,68.65237,18.8977,glohydrores
+936709015,Sama,Hydro,7.9,"MW, basis not stated","started 1979, present status not stated",1979,,,63.11158,10.60173,glohydrores
+962723086,Selselva,Hydro,5.36,"MW, basis not stated","started 2016, present status not stated",2016,,,61.38734,5.61457,glohydrores
+939660696,Sesselva,Hydro,5.0,"MW, basis not stated","started 2016, present status not stated",2016,,,62.55642,7.16175,glohydrores
+922594850,Seterkraft,Hydro,4.74,"MW, basis not stated","started 2014, present status not stated",2014,,,62.67485,8.43075,glohydrores
+915370932,Sevre,Hydro,4.8,"MW, basis not stated","started 2008, present status not stated",2008,,,60.47049,9.22888,glohydrores
+981917221,Sigdestad,Hydro,8.99,"MW, basis not stated","started 2018, present status not stated",2018,,,61.8342,5.66487,glohydrores
+971752407,Skarelva,Hydro,5.0,"MW, basis not stated","started 2012, present status not stated",2012,,,68.18391,17.30639,glohydrores
+987155949,Skarg,Hydro,24.0,"MW, basis not stated","started 2014, present status not stated",2014,,,59.35038,7.29535,glohydrores
+917364202,Skjefstadfoss I,Hydro,4.0,"MW, basis not stated","started 1910, present status not stated",1910,,,60.8265,11.61055,glohydrores
+916406908,Skjefstadfoss II,Hydro,19.8,"MW, basis not stated","started 1972, present status not stated",1972,,,60.83049,11.61176,glohydrores
+908659609,Skjenaldfossen,Hydro,5.8,"MW, basis not stated","started 1906, present status not stated",1906,,,63.29367,9.72859,glohydrores
+916792847,Skjerdal,Hydro,5.3,"MW, basis not stated","started 2008, present status not stated",2008,,,61.83404,5.9749,glohydrores
+908730262,Skoddeberg,Hydro,6.78,"MW, basis not stated","started 1953, present status not stated",1953,,,68.62525,17.26085,glohydrores
+926270394,Skogheim,Hydro,7.7,"MW, basis not stated","started 1987, present status not stated",1987,,,61.67501,5.78322,glohydrores
+977209661,Skotfoss,Hydro,24.0,"MW, basis not stated","started 1969, present status not stated",1969,,,59.20779,9.52811,glohydrores
+921800685,Skravlåga,Hydro,5.0,"MW, basis not stated","started 2014, present status not stated",2014,,,66.11205,13.53764,glohydrores
+986877307,Slind,Hydro,25.0,"MW, basis not stated","started 1985, present status not stated",1985,,,63.19241,10.95668,glohydrores
+936264385,Slunkajavrre,Hydro,21.0,"MW, basis not stated","started 1983, present status not stated",1983,,,67.80791,16.11571,glohydrores
+907994455,Smeland,Hydro,24.0,"MW, basis not stated","started 1985, present status not stated",1985,,,58.66905,7.45099,glohydrores
+902253556,Smådøla,Hydro,13.7,"MW, basis not stated","started 2015, present status not stated",2015,,,61.73621,8.93628,glohydrores
+911277794,Småvatna,Hydro,18.8,"MW, basis not stated","started 1970, present status not stated",1970,,,69.68426,22.15403,glohydrores
+919842015,Solbjørn,Hydro,4.2,"MW, basis not stated","started 1956, present status not stated",1956,,,68.0042,13.16111,glohydrores
+908484096,Standal,Hydro,5.49,"MW, basis not stated","started 2012, present status not stated",2012,,,62.26134,6.41654,glohydrores
+933162006,Stardalen,Hydro,17.37,"MW, basis not stated","started 2020, present status not stated",2020,,,61.61247,6.5482,glohydrores
+922851865,Steinsvik,Hydro,8.2,"MW, basis not stated","started 2009, present status not stated",2009,,,61.99956,5.85464,glohydrores
+913582095,Stordal,Hydro,26.0,"MW, basis not stated","started 1974, present status not stated",1974,,,60.96097,5.70319,glohydrores
+984043678,Storelva,Hydro,3.64,"MW, basis not stated","started 2021, present status not stated",2021,,,60.97797,5.48821,glohydrores
+989537416,Storelvi,Hydro,4.04,"MW, basis not stated","started 2017, present status not stated",2017,,,60.26207,6.62444,glohydrores
+954470127,Storlia,Hydro,8.5,"MW, basis not stated","started 2020, present status not stated",2020,,,60.39051,7.39177,glohydrores
+908820419,Storåselva,Hydro,25.5,"MW, basis not stated","started 2017, present status not stated",2017,,,64.27977,12.61735,glohydrores
+954111350,Strandfossen,Hydro,25.0,"MW, basis not stated","started 1979, present status not stated",1979,,,60.90919,11.5258,glohydrores
+930345306,Stølsdalselva,Hydro,7.5,"MW, basis not stated","started 2009, present status not stated",2009,,,60.28032,6.28992,glohydrores
+987246008,Svandalsflona,Hydro,20.0,"MW, basis not stated","started 1976, present status not stated",1976,,,59.85028,6.96274,glohydrores
+969762434,Svardøla,Hydro,9.2,"MW, basis not stated","started 2018, present status not stated",2018,,,61.49042,6.98372,glohydrores
+968141332,Svartdalen,Hydro,7.5,"MW, basis not stated","started 2006, present status not stated",2006,,,60.79057,5.41886,glohydrores
+983177655,Svartelva,Hydro,15.5,"MW, basis not stated","started 1960, present status not stated",1960,,,63.63755,10.13267,glohydrores
+956553243,Svartkulp,Hydro,3.9,"MW, basis not stated","started 2001, present status not stated",2001,,,59.72912,6.62752,glohydrores
+919678931,Svorka,Hydro,25.0,"MW, basis not stated","started 1963, present status not stated",1963,,,63.03885,8.65588,glohydrores
+945867110,Sværen,Hydro,3.2,"MW, basis not stated","started 2010, present status not stated",2010,,,61.28188,6.49777,glohydrores
+915319114,Sylsjø,Hydro,3.3,"MW, basis not stated","started 2009, present status not stated",2009,,,62.93027,12.15199,glohydrores
+984099547,Syversætre Foss,Hydro,2.5,"MW, basis not stated","started 2012, present status not stated",2012,,,60.62985,12.03038,glohydrores
+906007336,Sædalen,Hydro,4.4,"MW, basis not stated","started 2020, present status not stated",2020,,,60.4913,5.77137,glohydrores
+982636036,Søberg,Hydro,5.2,"MW, basis not stated","started 2011, present status not stated",2011,,,65.23573,12.65718,glohydrores
+943797394,Søkkunda,Hydro,9.0,"MW, basis not stated","started 2017, present status not stated",2017,,,61.371,11.09806,glohydrores
+901614769,Sølna,Hydro,5.35,"MW, basis not stated","started 2016, present status not stated",2016,,,62.1163,10.55926,glohydrores
+974171659,Sørbrandal,Hydro,9.5,"MW, basis not stated","started 1951, present status not stated",1951,,,62.16619,5.56851,glohydrores
+957253146,Sørdalselva,Hydro,2.7,"MW, basis not stated","started 2017, present status not stated",2017,,,62.04192,5.70114,glohydrores
+929511933,Søråni,Hydro,7.7,"MW, basis not stated","started 2019, present status not stated",2019,,,58.84984,7.81937,glohydrores
+973975752,Tenneelva,Hydro,3.4,"MW, basis not stated","started 2018, present status not stated",2018,,,62.07016,5.83004,glohydrores
+938890959,Timbra,Hydro,2.9,"MW, basis not stated","started 2018, present status not stated",2018,,,61.75201,6.58576,glohydrores
+942970374,Tinnkraft,Hydro,2.9,"MW, basis not stated","started 2008, present status not stated",2008,,,59.98981,8.70079,glohydrores
+981397648,Tistedalsfoss,Hydro,20.0,"MW, basis not stated","started 1976, present status not stated",1976,,,59.12802,11.43825,glohydrores
+950772517,Tjønnefoss,Hydro,6.0,"MW, basis not stated","started 1966, present status not stated",1966,,,58.98286,8.53343,glohydrores
+948300297,Tjøstheim,Hydro,4.16,"MW, basis not stated","started 2005, present status not stated",2005,,,59.47379,6.47352,glohydrores
+922223640,Tjøtaelva,Hydro,2.3,"MW, basis not stated","started 2011, present status not stated",2011,,,61.75171,5.95129,glohydrores
+966532238,Todøla,Hydro,3.2,"MW, basis not stated","started 2019, present status not stated",2019,,,60.52758,9.17726,glohydrores
+947247091,Toklev,Hydro,4.8,"MW, basis not stated","started 1921, present status not stated",1921,,,59.36226,9.66305,glohydrores
+971150314,Torsnes,Hydro,9.1,"MW, basis not stated","started 2013, present status not stated",2013,,,60.23947,6.20173,glohydrores
+927461840,Tosdalen,Hydro,19.3,"MW, basis not stated","started 2017, present status not stated",2017,,,65.28981,13.04116,glohydrores
+965487942,Tossevikelva,Hydro,2.6,"MW, basis not stated","started 2014, present status not stated",2014,,,60.41886,10.04983,glohydrores
+984372823,Toverud,Hydro,6.0,"MW, basis not stated","started 1915, present status not stated",1915,,,60.42073,10.38441,glohydrores
+949336769,Trandal,Hydro,8.0,"MW, basis not stated","started 2005, present status not stated",2005,,,62.26253,6.5004,glohydrores
+933724708,Trengereid,Hydro,3.5,"MW, basis not stated","started 1996, present status not stated",1996,,,60.4288,5.62347,glohydrores
+974888114,Trollfjord I,Hydro,3.2,"MW, basis not stated","started 1952, present status not stated",1952,,,68.36266,14.93079,glohydrores
+948210974,Trollvikelva,Hydro,7.7,"MW, basis not stated","started 2020, present status not stated",2020,,,69.52522,20.76521,glohydrores
+978946237,Tryland,Hydro,5.4,"MW, basis not stated","started 1922, present status not stated",1922,,,58.22259,7.33534,glohydrores
+941166123,Trysilfossen,Hydro,4.5,"MW, basis not stated","started 1980, present status not stated",1980,,,61.75006,6.27641,glohydrores
+959788817,Trælandsfos,Hydro,10.0,"MW, basis not stated","started 1917, present status not stated",1917,,,58.34828,6.96435,glohydrores
+975003392,Tunnsjøfoss,Hydro,8.5,"MW, basis not stated","started 1986, present status not stated",1986,,,64.69014,13.21588,glohydrores
+957657932,Tveitelva,Hydro,3.3,"MW, basis not stated","started 2011, present status not stated",2011,,,60.16482,6.28467,glohydrores
+940566774,Tveitereidfoss,Hydro,2.6,"MW, basis not stated","started 1955, present status not stated",1955,,,58.9248,9.33302,glohydrores
+968496608,Tverrdalselvi,Hydro,6.03,"MW, basis not stated","started 2020, present status not stated",2020,,,61.4481,6.73452,glohydrores
+971144259,Tverrelva,Hydro,4.98,"MW, basis not stated","started 2017, present status not stated",2017,,,59.92177,5.90434,glohydrores
+923968725,Tverrgjuvlo,Hydro,5.7,"MW, basis not stated","started 2016, present status not stated",2016,,,60.71713,6.12065,glohydrores
+964535535,Tverråa,Hydro,4.7,"MW, basis not stated","started 2018, present status not stated",2018,,,65.32994,12.97165,glohydrores
+958255609,Tverråga,Hydro,2.9,"MW, basis not stated","started 2014, present status not stated",2014,,,66.04448,14.06369,glohydrores
+949355240,Tverråna,Hydro,3.26,"MW, basis not stated","started 2016, present status not stated",2016,,,59.12624,6.27015,glohydrores
+957838846,Tverråni,Hydro,3.0,"MW, basis not stated","started 2016, present status not stated",2016,,,60.58883,9.1729,glohydrores
+968986295,Tyria I,Hydro,3.3,"MW, basis not stated","started 1949, present status not stated",1949,,,61.11401,10.67112,glohydrores
+937464353,Tyria II,Hydro,2.2,"MW, basis not stated","started 1958, present status not stated",1958,,,61.12457,10.69516,glohydrores
+944796930,Tysseelva,Hydro,5.55,"MW, basis not stated","started 2017, present status not stated",2017,,,59.39473,6.21653,glohydrores
+950831380,Tyssefossen,Hydro,2.8,"MW, basis not stated","started 1941, present status not stated",1941,,,60.37524,5.75808,glohydrores
+935329838,Tysseland,Hydro,4.8,"MW, basis not stated","started 2002, present status not stated",2002,,,59.50762,6.21801,glohydrores
+979723945,Tøsse,Hydro,3.5,"MW, basis not stated","started 1981, present status not stated",1981,,,60.61773,5.58694,glohydrores
+929050687,Uleberg,Hydro,9.4,"MW, basis not stated","started 2006, present status not stated",2006,,,58.60017,7.67314,glohydrores
+958773464,Ulefoss,Hydro,2.1,"MW, basis not stated","started 1931, present status not stated",1931,,,64.8301,11.93366,glohydrores
+926839886,Ulefoss,Hydro,6.4,"MW, basis not stated","started 1963, present status not stated",1963,,,59.2813,9.25287,glohydrores
+912910836,Ullestad,Hydro,5.42,"MW, basis not stated","started 2016, present status not stated",2016,,,59.1262,6.27022,glohydrores
+933281601,Ulvik II,Hydro,20.0,"MW, basis not stated","started 1974, present status not stated",1974,,,60.57585,6.92127,glohydrores
+955573719,Ulvund,Hydro,19.5,"MW, basis not stated","started 1939, present status not stated",1939,,,62.83416,8.52046,glohydrores
+909237101,Urdsdalselva,Hydro,2.8,"MW, basis not stated","started 2012, present status not stated",2012,,,65.94191,13.06428,glohydrores
+917230843,Urke,Hydro,8.0,"MW, basis not stated","started 2008, present status not stated",2008,,,62.21238,6.56757,glohydrores
+916964842,Usma,Hydro,5.49,"MW, basis not stated","started 2010, present status not stated",2010,,,62.63377,8.29912,glohydrores
+906488956,Usma,Hydro,9.98,"MW, basis not stated","started 2013, present status not stated",2013,,,63.11201,11.25758,glohydrores
+905656576,Vafos,Hydro,4.89,"MW, basis not stated","started 1954, present status not stated",1954,,,58.89575,9.33729,glohydrores
+987908374,Vaksvik,Hydro,7.74,"MW, basis not stated","started 2019, present status not stated",2019,,,62.4503,6.89595,glohydrores
+969245228,Valdra,Hydro,3.5,"MW, basis not stated","started 2020, present status not stated",2020,,,59.72796,5.9428,glohydrores
+946707130,Valen,Hydro,3.8,"MW, basis not stated","started 2008, present status not stated",2008,,,59.82739,5.79545,glohydrores
+942385835,Valken,Hydro,9.2,"MW, basis not stated","started 2015, present status not stated",2015,,,67.11933,15.49584,glohydrores
+968454205,Valsøyfjord,Hydro,4.28,"MW, basis not stated","started 1994, present status not stated",1994,,,63.12103,8.56807,glohydrores
+950198472,Vangjolo,Hydro,9.5,"MW, basis not stated","started 2018, present status not stated",2018,,,60.60357,6.36256,glohydrores
+934189170,Vangpollen,Hydro,3.5,"MW, basis not stated","started 1942, present status not stated",1942,,,68.61158,15.58176,glohydrores
+988602468,Vanndøla,Hydro,3.8,"MW, basis not stated","started 2008, present status not stated",2008,,,61.59995,7.29248,glohydrores
+933345223,Vassenden,Hydro,8.56,"MW, basis not stated","started 2019, present status not stated",2019,,,66.12304,13.25764,glohydrores
+950202193,Vassfossen,Hydro,5.5,"MW, basis not stated","started 2008, present status not stated",2008,,,58.66199,8.06237,glohydrores
+989688171,Vasstøl,Hydro,4.85,"MW, basis not stated","started 2012, present status not stated",2012,,,59.70801,6.85752,glohydrores
+919375741,Vassvikelva,Hydro,2.77,"MW, basis not stated","started 2015, present status not stated",2015,,,59.91394,6.52862,glohydrores
+915191404,Vatne,Hydro,3.0,"MW, basis not stated","started 1987, present status not stated",1987,,,62.14022,6.24995,glohydrores
+988756090,Vedeld,Hydro,3.9,"MW, basis not stated","started 2003, present status not stated",2003,,,62.18205,5.79338,glohydrores
+975143839,Veiski,Hydro,6.6,"MW, basis not stated","started 2021, present status not stated",2021,,,67.33166,15.97692,glohydrores
+920485001,Veiteberg,Hydro,2.07,"MW, basis not stated","started 2001, present status not stated",2001,,,61.61887,6.64229,glohydrores
+961559603,Veka,Hydro,3.0,"MW, basis not stated","started 2009, present status not stated",2009,,,59.50356,6.53552,glohydrores
+976016784,Vengåa,Hydro,4.55,"MW, basis not stated","started 2018, present status not stated",2018,,,62.55857,7.84298,glohydrores
+961530538,Venna,Hydro,2.8,"MW, basis not stated","started 2013, present status not stated",2013,,,63.34793,9.28118,glohydrores
+944919612,Vesle Kjela,Hydro,8.5,"MW, basis not stated","started 2021, present status not stated",2021,,,59.78769,7.25153,glohydrores
+944512045,Veslefallet,Hydro,4.9,"MW, basis not stated","started 2009, present status not stated",2009,,,61.38311,11.14216,glohydrores
+980418396,Vestfossen,Hydro,2.8,"MW, basis not stated","started 1984, present status not stated",1984,,,59.73304,9.87201,glohydrores
+985523696,Viddal,Hydro,5.49,"MW, basis not stated","started 2012, present status not stated",2012,,,62.13826,6.61199,glohydrores
+930944742,Vigelandsfoss,Hydro,26.0,"MW, basis not stated","started 1973, present status not stated",1973,,,58.25352,7.95841,glohydrores
+905377989,Vikaelva,Hydro,4.14,"MW, basis not stated","started 2008, present status not stated",2008,,,59.79349,6.09422,glohydrores
+980234835,Vikaelva,Hydro,5.4,"MW, basis not stated","started 2013, present status not stated",2013,,,61.91,6.69857,glohydrores
+932882921,Vikeså,Hydro,4.4,"MW, basis not stated","started 2003, present status not stated",2003,,,58.64093,6.08579,glohydrores
+978311935,Vindedal,Hydro,5.4,"MW, basis not stated","started 2005, present status not stated",2005,,,61.121,7.33094,glohydrores
+926462200,Vinkelfallet,Hydro,7.1,"MW, basis not stated","started 1983, present status not stated",1983,,,61.53288,10.14118,glohydrores
+919370525,Virakelva,Hydro,5.0,"MW, basis not stated","started 2009, present status not stated",2009,,,68.37717,17.1233,glohydrores
+922107953,Viulfoss,Hydro,12.5,"MW, basis not stated","started 1958, present status not stated",1958,,,60.19452,10.3224,glohydrores
+903843879,Voldsetelva,Hydro,4.94,"MW, basis not stated","started 2013, present status not stated",2013,,,63.87153,10.79653,glohydrores
+966704900,Vossedalselvi,Hydro,7.1,"MW, basis not stated","started 2017, present status not stated",2017,,,60.64636,6.10383,glohydrores
+903939112,Vrenga,Hydro,10.5,"MW, basis not stated","started 1958, present status not stated",1958,,,59.86285,9.38499,glohydrores
+918836286,Vågaåna,Hydro,3.3,"MW, basis not stated","started 2012, present status not stated",2012,,,59.49324,6.12658,glohydrores
+909794863,Vågen,Hydro,4.9,"MW, basis not stated","started 2007, present status not stated",2007,,,62.1144,6.54005,glohydrores
+989037266,Ytre Alsåker,Hydro,4.9,"MW, basis not stated","started 2007, present status not stated",2007,,,60.3848,6.4998,glohydrores
+943190468,Ytre Matre,Hydro,3.3,"MW, basis not stated","started 2006, present status not stated",2006,,,59.82311,5.98758,glohydrores
+915964136,Åkraelva,Hydro,5.31,"MW, basis not stated","started 2013, present status not stated",2013,,,59.79413,6.0936,glohydrores
+936754891,Åkvisla,Hydro,3.6,"MW, basis not stated","started 2016, present status not stated",2016,,,61.34063,10.34153,glohydrores
+902226781,Åmdal,Hydro,21.0,"MW, basis not stated","started 1953, present status not stated",1953,,,59.3635,8.05237,glohydrores
+986351473,Åmli-Gjøv,Hydro,18.4,"MW, basis not stated","started 1983, present status not stated",1983,,,58.76775,8.48145,glohydrores
+988725344,Åmli-Nidelv,Hydro,5.8,"MW, basis not stated","started 1983, present status not stated",1983,,,58.7677,8.48176,glohydrores
+929668115,Årdal Øvre,Hydro,3.5,"MW, basis not stated","started 2008, present status not stated",2008,,,61.67147,6.42468,glohydrores
+914140165,Årlifoss,Hydro,22.2,"MW, basis not stated","started 1915, present status not stated",1915,,,59.68602,9.14233,glohydrores
+931583295,Årvik,Hydro,5.25,"MW, basis not stated","started 2008, present status not stated",2008,,,60.17154,6.109,glohydrores
+928442396,Åsebotn,Hydro,15.0,"MW, basis not stated","started 1994, present status not stated",1994,,,60.97561,6.06375,glohydrores
+980652326,Åselva,Hydro,3.5,"MW, basis not stated","started 2011, present status not stated",2011,,,61.52042,6.34013,glohydrores
+982057264,Øgreyfoss,Hydro,15.2,"MW, basis not stated","started 1969, present status not stated",1969,,,58.47897,6.03099,glohydrores
+941014666,Ølmedal,Hydro,4.3,"MW, basis not stated","started 2010, present status not stated",2010,,,59.49926,6.00759,glohydrores
+936868521,Ørteren,Hydro,10.0,"MW, basis not stated","started 1966, present status not stated",1966,,,60.50292,7.86266,glohydrores
+951321235,Øvre Bersåvatn,Hydro,5.5,"MW, basis not stated","started 2005, present status not stated",2005,,,60.18165,6.69323,glohydrores
+975164290,Øvre Fiskumfoss,Hydro,7.6,"MW, basis not stated","started 1976, present status not stated",1976,,,64.5563,12.4777,glohydrores
+953885844,Øvre Forsland,Hydro,8.58,"MW, basis not stated","started 2015, present status not stated",2015,,,66.0502,13.11736,glohydrores
+952589169,Øvre Leirfoss,Hydro,3.1,"MW, basis not stated","started 1901, present status not stated",1901,,,63.37287,10.40742,glohydrores
+968002407,Øvre Leiråga,Hydro,8.51,"MW, basis not stated","started 2020, present status not stated",2020,,,66.44226,13.8422,glohydrores
+924347485,Øvre Markevatn,Hydro,5.0,"MW, basis not stated","started 1938, present status not stated",1938,,,61.44609,5.33516,glohydrores
+968631499,Øvre Russvik,Hydro,5.0,"MW, basis not stated","started 2021, present status not stated",2021,,,68.13598,16.54692,glohydrores
+944131966,Øvre Svultingen,Hydro,6.45,"MW, basis not stated","started 1941, present status not stated",1941,,,61.1602,5.47809,glohydrores
+962486957,Hylla kraftverk,Hydro,2.9,"MW, basis not stated",,1986,,,61.66526,12.01894,osm
+959401167,Herlandsfoss kraftverk,Hydro,13.8,"MW, basis not stated",,1919,,,60.56224,5.63796,osm
+910787008,Mossefossen kraftverk,Hydro,3.1,"MW, basis not stated",,1986,,,59.4389,10.66953,osm
+940407435,Ørje kraftverk,Hydro,1.75,"MW, basis not stated",,1942,,,59.48072,11.65241,osm
+921701584,Brekke kraftverk,Hydro,8.0,"MW, basis not stated",,1924,,,59.14844,11.5565,osm
+917238959,Eidsfoss kraftverk,Hydro,4.1,"MW, basis not stated",,1956,,,61.17671,8.3909,osm
+940309850,Valåe kraftverk,Hydro,1.93,"MW, basis not stated",,2014,,,62.18573,8.49488,osm
+972863122,Grønnedal kraftverk,Hydro,1.76,"MW, basis not stated",,1947,,,62.84084,7.702,osm
+934802436,Langli kraftverk,Hydro,1.2,"MW, basis not stated",,1943,,,62.82547,7.70548,osm
+981855045,Ågjølet kraftverk,Hydro,1.34,"MW, basis not stated",,2002,,,61.55798,6.33657,osm
+930919379,Meierifossen kraftverk,Hydro,1.36,"MW, basis not stated",,2008,,,61.55114,6.35036,osm
+937008471,Åmotsfoss kraftverk,Hydro,3.8,"MW, basis not stated",,2021,,,58.93089,8.50654,osm
+928747184,Svartvatn kraftverk,Hydro,1.79,"MW, basis not stated",,2012,,,65.3755,12.753,osm
+946940168,Dvergfossen kraftverk,Hydro,9.4,"MW, basis not stated",,2021,,,58.32657,6.98953,osm
+978445726,Stokkelandsåna kraftverk,Hydro,3.12,"MW, basis not stated",,2010,,,58.35982,7.04462,osm
+918631492,Kleivan kraftverk,Hydro,1.81,"MW, basis not stated",,2021,,,58.3383,7.04186,osm
+953034483,Ala kraftverk,Hydro,5.8,"MW, basis not stated",,2022,,,61.14536,8.70832,osm
+909777897,Alsaker kraftverk,Hydro,1.2,"MW, basis not stated",,2009,,,59.76298,6.06728,osm
+953151049,Åmot kraftverk,Hydro,2.2,"MW, basis not stated",,2011,,,59.4073,9.50361,osm
+935538039,Anga kraftverk,Hydro,7.8,"MW, basis not stated",,2019,,,61.46401,5.91106,osm
+983164651,Angvik kraftverk,Hydro,1.1,"MW, basis not stated",,1989,,,62.89135,8.08306,osm
+948231584,Austad kraftverk,Hydro,1.5,"MW, basis not stated",,2021,,,58.95444,7.68908,osm
+931973261,Austdøla kraftverk,Hydro,1.3,"MW, basis not stated",,2004,,,59.94944,6.61641,osm
+910310530,Bakkeelva kraftverk,Hydro,2.5,"MW, basis not stated",,2019,,,61.37051,5.18824,osm
+972418912,Skotselv kraftverk,Hydro,1.0,"MW, basis not stated",,1992,,,59.84095,9.89123,osm
+921286279,Gjuvåa kraftverk,Hydro,4.8,"MW, basis not stated",,2021,,,59.75512,8.79397,osm
+985742225,Tuddal kraftverk,Hydro,1.6,"MW, basis not stated",,2011,,,59.7623,8.77675,osm
+909553747,Sveingård kraftverk,Hydro,8.76,"MW, basis not stated",,2021,,,69.44574,19.59016,osm
+910331714,Ritaelva kraftverk,Hydro,8.77,"MW, basis not stated",,2021,,,69.50695,19.63675,osm
+946181690,Ravnåga kraftverk,Hydro,1.25,"MW, basis not stated",,2011,,,66.42543,13.9752,osm
+900433511,Reinåga kraftverk,Hydro,3.91,"MW, basis not stated",,2014,,,66.03757,13.85499,osm
+947270980,Urlandåga kraftverk,Hydro,1.6,"MW, basis not stated",,2005,,,66.22179,13.85214,osm
+909448446,Ågskar kraftverk,Hydro,2.4,"MW, basis not stated",,2011,,,66.22816,13.96582,osm
+981919720,Vika kraftverk,Hydro,1.1,"MW, basis not stated",,2007,,,66.3171,14.14018,osm
+917466233,Svabo kraftverk,Hydro,3.2,"MW, basis not stated",,1996,,,66.30398,14.18788,osm
+972765286,Mølnbekken kraftverk,Hydro,1.55,"MW, basis not stated",,2015,,,65.96537,13.76666,osm
+989359410,Fjerdingelva kraftverk,Hydro,5.1,"MW, basis not stated",,2022,,,64.65122,12.72775,osm
+925174052,Grøndalselva kraftverk,Hydro,9.62,"MW, basis not stated",,2022,,,64.69162,12.76988,osm
+984930558,Litlelva kraftverk,Hydro,1.36,"MW, basis not stated",,2009,,,64.86707,12.88509,osm
+983888111,Seterfossen kraftverk,Hydro,3.8,"MW, basis not stated",,2021,,,64.89937,12.85168,osm
+979218242,Kvernhusfossen kraftverk,Hydro,2.1,"MW, basis not stated",,2022,,,65.08061,12.36431,osm
+909280941,Gravbrøtfoss kraftverk,Hydro,2.1,"MW, basis not stated",,2009,,,64.27334,12.548,osm
+983673065,Morkenfoss kraftverk,Hydro,2.1,"MW, basis not stated",,1986,,,64.4293,10.95923,osm
+956035817,Scheldefoss kraftverk,Hydro,1.45,"MW, basis not stated",,1994,,,64.46591,10.94669,osm
+910198435,Teksdal kraftverk,Hydro,2.5,"MW, basis not stated",,1941,,,63.84868,9.89063,osm
+907611984,Skjærlivatn kraftverk,Hydro,2.6,"MW, basis not stated",,1993,,,64.22727,10.40599,osm
+967500045,Vik kraftverk,Hydro,1.2,"MW, basis not stated",,1852,,,64.24198,10.39038,osm
+924254607,Vollabekken kraftverk,Hydro,1.0,"MW, basis not stated",,2012,,,63.71813,10.31922,osm
+943888173,Hasselelva kraftstasjon,Hydro,1.1,"MW, basis not stated",,1919,,,63.65095,9.90442,osm
+947765682,Hestdal kraftverk,Hydro,1.1,"MW, basis not stated",,1940,,,63.60024,10.45755,osm
+934777353,Røstad kraftverk,Hydro,2.8,"MW, basis not stated",,2010,,,63.67341,10.63091,osm
+910955918,Tua kraftverk,Hydro,1.8,"MW, basis not stated",,2010,,,63.94885,10.99582,osm
+961092121,Langåsfoss kraftverk,Hydro,1.1,"MW, basis not stated",,1917,,,63.71583,11.35251,osm
+933376204,Hansfoss kraftverk,Hydro,1.3,"MW, basis not stated",,1913,,,63.72114,11.45039,osm
+987877020,Ulvilla kraftverk,Hydro,1.1,"MW, basis not stated",,1914,,,63.79683,11.81634,osm
+918260691,Sundfossen kraftverk,Hydro,2.2,"MW, basis not stated",,1998,,,64.07821,11.63215,osm
+975358795,Seteråa kraftverk,Hydro,1.05,"MW, basis not stated",,2006,,,63.08326,11.4333,osm
+907604587,Rensjø kraftverk,Hydro,1.25,"MW, basis not stated",,2007,,,63.14396,10.89984,osm
+981476432,Graffer kraftverk,Hydro,4.5,"MW, basis not stated",,2021,,,61.84835,8.69114,osm
+962161281,Sundli kraftverk,Hydro,1.35,"MW, basis not stated",,2015,,,63.25614,9.83633,osm
+966317133,Kvernstad kraftverk,Hydro,2.75,"MW, basis not stated",,2008,,,63.44603,9.36276,osm
+943127818,Sagbergfossen kraftverk,Hydro,1.2,"MW, basis not stated",,1916,,,63.24408,10.16955,osm
+951981154,Gautvella kraftverk,Hydro,1.7,"MW, basis not stated",,2007,,,62.83248,9.89488,osm
+959713012,Jora kraftverk,Hydro,1.35,"MW, basis not stated",,2008,,,62.96103,9.79472,osm
+917077719,Føssa kraftverk,Hydro,1.77,"MW, basis not stated",,2011,,,62.98497,9.77082,osm
+954364028,Sya kraftverk,Hydro,1.2,"MW, basis not stated",,2009,,,63.03117,9.6975,osm
+989967413,Skjerva kraftverk,Hydro,3.1,"MW, basis not stated",,2021,,,63.06375,9.62345,osm
+942629782,Kysinga kraftverk,Hydro,1.25,"MW, basis not stated",,2010,,,63.01846,9.36479,osm
+947240704,Brandåa kraftverk,Hydro,4.05,"MW, basis not stated",,2009,,,63.0923,9.22299,osm
+986751290,Gryta kraftverk,Hydro,1.49,"MW, basis not stated",,2009,,,63.0556,9.1774,osm
+928701228,Nordsvorka kraftverk,Hydro,2.34,"MW, basis not stated",,2007,,,63.03246,8.83685,osm
+926870077,Myrholten kraftverk,Hydro,1.93,"MW, basis not stated",,2021,,,63.06196,8.74988,osm
+964430590,Rodal kraftverk,Hydro,1.7,"MW, basis not stated",,2011,,,63.16161,8.67754,osm
+908308690,Haukvik kraftverk,Hydro,2.6,"MW, basis not stated",,1987,,,63.19527,8.93058,osm
+912883088,Ljøsåa kraftverk,Hydro,2.6,"MW, basis not stated",,2008,,,62.66981,8.3747,osm
+961639887,Ryssdal kraftverk,Hydro,2.0,"MW, basis not stated",,2005,,,62.73852,8.31379,osm
+949584193,Meisal 2 kraftverk,Hydro,4.1,"MW, basis not stated",,1999,,,62.78858,8.23246,osm
+954432116,Gyl kraftverk,Hydro,1.38,"MW, basis not stated",,2007,,,62.95303,8.13301,osm
+930475262,Slemmå kraftverk,Hydro,1.8,"MW, basis not stated",,2019,,,62.68274,7.60843,osm
+912514287,Skorga kraftverk,Hydro,2.9,"MW, basis not stated",,2019,,,62.72009,7.77004,osm
+926327050,Heina kraftverk,Hydro,2.63,"MW, basis not stated",,2008,,,62.77126,8.00112,osm
+964109232,Malmelva kraftverk,Hydro,2.1,"MW, basis not stated",,2020,,,62.79685,7.22525,osm
+962330918,Bordalselva kraftverk,Hydro,2.2,"MW, basis not stated",,2020,,,62.77794,7.67294,osm
+944915979,Brattabøelvi kraftverk,Hydro,4.4,"MW, basis not stated",,2022,,,60.28025,6.38626,osm
+963030953,Krossdalselvi kraftverk,Hydro,5.8,"MW, basis not stated",,2023,,,60.28572,6.33472,osm
+951556810,Tokagjelet kraftverk,Hydro,26.5,"MW, basis not stated",,2022,,,60.35998,6.05664,osm
+909285433,Grøndalselva kraftverk,Hydro,3.3,"MW, basis not stated",,2021,,,59.80004,6.83798,osm
+908462270,Einungstølsåna kraftverk,Hydro,2.8,"MW, basis not stated",,2023,,,59.87268,6.87287,osm
+925282600,Tufteelva kraftverk,Hydro,6.6,"MW, basis not stated",,2023,,,59.83436,6.81344,osm
+924101452,Fennefoss kraftverk,Hydro,9.5,"MW, basis not stated",,2023,,,58.58388,7.79053,osm
+932555890,Mork kraftverk,Hydro,9.9,"MW, basis not stated",,2022,,,61.09321,7.41104,osm
+988526573,Nydal kraftverk,Hydro,1.44,"MW, basis not stated",,2005,,,61.42054,6.10923,osm
+914197103,Stølslia kraftverk,Hydro,1.5,"MW, basis not stated",,2007,,,61.41037,6.09214,osm
+964888693,Senneset kraftverk,Hydro,1.82,"MW, basis not stated",,2021,,,61.29013,5.83276,osm
+958379961,Setredalen kraftverk,Hydro,4.7,"MW, basis not stated",,2019,,,61.83485,5.60774,osm
+905092691,Eide kraftverk,Hydro,1.4,"MW, basis not stated",,2022,,,61.90702,5.39078,osm
+917236975,Breilobekken kraftverk,Hydro,1.8,"MW, basis not stated",,2021,,,58.77922,6.74521,osm
+903827732,Heimså kraftverk,Hydro,1.7,"MW, basis not stated",,2020,,,58.72113,6.72915,osm
+979482729,Øyrabekken kraftverk,Hydro,2.0,"MW, basis not stated",,2007,,,60.12643,6.16805,osm
+944813932,Ramsliåna kraftverk,Hydro,1.6,"MW, basis not stated",,2021,,,58.53405,6.6888,osm
+958689274,Virak kraftverk,Hydro,1.4,"MW, basis not stated",,2005,,,58.58115,6.69496,osm
+952073269,Liemyr kraftverk,Hydro,1.4,"MW, basis not stated",,2020,,,58.53388,6.74432,osm
+960874474,Øvrebø kraftverk,Hydro,3.2,"MW, basis not stated",,2021,,,61.5634,6.25887,osm
+935321980,Kupekraft kraftverk,Hydro,7.6,"MW, basis not stated",,2022,,,61.59323,6.30636,osm
+936024473,Dvergsdalsdalen kraftverk,Hydro,2.0,"MW, basis not stated",,2010,,,61.52311,6.42417,osm
+930099636,Sanddal kraftverk,Hydro,2.5,"MW, basis not stated",,2007,,,61.51139,6.267,osm
+933225849,Stølselva kraftverk,Hydro,2.2,"MW, basis not stated",,2020,,,61.42675,6.01214,osm
+936558782,Mo kraftverk,Hydro,10.0,"MW, basis not stated",,2000,,,61.41653,5.94924,osm
+903808530,Kvinesdal kraftverk,Hydro,1.3,"MW, basis not stated",,2006,,,58.32988,6.95528,osm
+983333956,Kjerringnes kraftverk,Hydro,9.0,"MW, basis not stated",,2021,,,61.39056,7.07233,osm
+954814865,Øvre Storelvi kraftverk,Hydro,5.3,"MW, basis not stated",,2023,,,61.516,6.98362,osm
+957053885,Palmafossen kraftverk,Hydro,3.6,"MW, basis not stated",,2021,,,60.63633,6.46812,osm
+924469493,Holt kraftverk,Hydro,1.49,"MW, basis not stated",,2023,,,59.30596,9.53358,osm
+965142199,Kvernåi kraftverk,Hydro,2.8,"MW, basis not stated",,2017,,,62.07933,9.02844,osm
+988941578,Ryddøla kraftverk,Hydro,3.5,"MW, basis not stated",,2013,,,61.92417,9.3406,osm
+970227270,Gjemlestad kraftverk,Hydro,6.5,"MW, basis not stated",,2024,,,58.35801,7.03254,osm
+928765384,Valedalen kraftverk,Hydro,1.2,"MW, basis not stated",,2021,,,59.84193,5.8341,osm
+989661582,Lovik kraftverk,Hydro,1.2,"MW, basis not stated",,1952,,,68.92722,15.77651,osm
+949031057,Hønefoss kraftstasjon I,Hydro,6.0,"MW, basis not stated",,1920,,,60.16842,10.25615,osm
+943359805,Breivold kraftverk,Hydro,1.0,"MW, basis not stated",,2001,,,63.91495,10.40637,osm
+987120174,Rendalselva kraftverk,Hydro,2.8,"MW, basis not stated",,2010,,,66.80356,13.7637,osm
+943811816,Åsa kraftstasjon,Hydro,1.4,"MW, basis not stated",,1912,,,60.12429,10.3644,osm
+937423124,Skromma kraftverk,Hydro,2.5,"MW, basis not stated",,2008,,,66.93451,13.77584,osm
+939989633,Moelv kraftstasjon,Hydro,1.2,"MW, basis not stated",,2001,,,60.94369,10.74596,osm
+916695653,Arstadfossen kraftverk,Hydro,1.0,"MW, basis not stated",,2003,,,67.01638,14.54532,osm
+983480775,Ormhaugfossen kraftverk,Hydro,1.2,"MW, basis not stated",,2008,,,62.63899,11.39659,osm
+956458162,Ulstein Kraftverk,Hydro,1.2,"MW, basis not stated",,1917,,,62.36497,5.84646,osm
+957534673,Helleren kraftverk,Hydro,2.4,"MW, basis not stated",,1988,,,68.65645,17.21007,osm
+974090568,Skarsfjord kraftverk,Hydro,4.0,"MW, basis not stated",,1922,,,69.9634,18.90782,osm
+934582597,Tennesvatn kraftverk,Hydro,1.5,"MW, basis not stated",,1936,,,67.93951,12.98168,osm
+927251045,Mårøyfjord kraftverk,Hydro,4.4,"MW, basis not stated",,1956,,,70.75172,27.35389,osm
+952205953,Hammerfest kraftverk,Hydro,1.1,"MW, basis not stated",,1947,,,70.65791,23.71444,osm
+928353693,Kongsmarka kraftverk,Hydro,2.5,"MW, basis not stated",,1920,,,68.24189,14.47957,osm
+989214746,Gilja kraftverk,Hydro,1.55,"MW, basis not stated",,2001,,,58.80211,6.27455,osm
+983305496,Mortendalselva kraftverk,Hydro,2.1,"MW, basis not stated",,2012,,,69.23594,19.836,osm
+955108227,Sikkajokk kraftverk,Hydro,1.9,"MW, basis not stated",,1950,,,69.80932,20.75312,osm
+944138685,Sagefoss kraftverk,Hydro,2.9,"MW, basis not stated",,1901,,,58.25417,6.79245,osm
+946784918,Kistafossen kraftverk,Hydro,1.6,"MW, basis not stated",,2008,,,66.62466,13.41005,osm
+986667505,Moksa kraftstasjon,Hydro,15.0,"MW, basis not stated",,1990,,,61.31902,10.30026,osm
+978908209,Bedafors kraftverk,Hydro,1.2,"MW, basis not stated",,1985,,,60.15544,12.40078,osm
+901550920,Bulko kraftverk,Hydro,2.35,"MW, basis not stated",,2008,,,60.58461,6.61235,osm
+975053693,Oslandsbotn kraftverk,Hydro,2.9,"MW, basis not stated",,1984,,,61.42162,5.23352,osm
+961625244,Lauvsnes kraftverk,Hydro,1.4,"MW, basis not stated",,2008,,,64.49917,10.91286,osm
+958175870,Løkaunet kraftverk,Hydro,9.0,"MW, basis not stated",,1926,,,63.26818,10.45829,osm
+910346307,Laksen kraftverk,Hydro,4.95,"MW, basis not stated",,2012,,,65.78697,12.87557,osm
+946014342,Stongfjord kraftverk,Hydro,2.9,"MW, basis not stated",,1907,,,61.42794,5.16942,osm
+901004995,Skar kraftverk,Hydro,2.9,"MW, basis not stated",,1920,,,62.83347,8.3006,osm
+909044977,Fosse kraftverk,Hydro,25.0,"MW, basis not stated",,1954,,,60.58308,5.88418,osm
+915496321,Staffi kraftverk,Hydro,3.8,"MW, basis not stated",,2000,,,59.8669,6.08754,osm
+933251211,Sleveåne kraftverk,Hydro,5.0,"MW, basis not stated",,2017,,,60.10166,6.55224,osm
+966803128,Stølsdal krafverk,Hydro,17.0,"MW, basis not stated",,1986,,,59.31401,6.62167,osm
+903475077,Nyvikelva kraftverk,Hydro,2.1,"MW, basis not stated",,2015,,,64.81842,13.62866,osm
+976313237,Havdal kraftverk,Hydro,2.5,"MW, basis not stated",,2009,,,64.64196,13.69333,osm
+905144703,Mo kraftverk,Hydro,2.3,"MW, basis not stated",,1908,,,59.29491,9.56031,osm
+901663306,Kvernfallet kraftverk,Hydro,1.25,"MW, basis not stated",,1936,,,61.19595,11.54903,osm
+977334554,Storelvvatn kraftstasjon,Hydro,5.4,"MW, basis not stated",,2015,,,67.12334,16.19368,osm
+953561735,Tafjord 6 kraftverk,Hydro,1.8,"MW, basis not stated",,1993,,,62.13317,7.55923,osm
+946310022,Taraldsvik kraftverk,Hydro,1.5,"MW, basis not stated",,1985,,,68.4403,17.46976,osm
+908881278,Kaldåga kraftverk,Hydro,15.0,"MW, basis not stated",,1958,,,66.05297,13.33674,osm
+922498684,Steinåga kraftverk,Hydro,5.4,"MW, basis not stated",,2013,,,66.96825,14.43116,osm
+902890313,Langvann kraftverk,Hydro,5.4,"MW, basis not stated",,1978,,,66.8873,14.15309,osm
+906317247,Sørdalselva kraftverk,Hydro,1.15,"MW, basis not stated",,2008,,,60.7783,5.9476,osm
+965055012,Strandos kraftverk,Hydro,1.93,"MW, basis not stated",,2012,,,61.16435,5.53335,osm
+937596354,Syrifossen kraftverk,Hydro,2.84,"MW, basis not stated",,2010,,,60.64193,6.32474,osm
+940361893,Folkedal kraftverk,Hydro,5.0,"MW, basis not stated",,2013,,,60.50403,6.63335,osm
+941144518,Sandvand kraftverk,Hydro,1.5,"MW, basis not stated",,2020,,,58.48531,6.79124,osm
+902317209,Dalen 1 kraftverk,Hydro,4.9,"MW, basis not stated",,2010,,,59.02286,6.07049,osm
+959940594,Kvarv kraftverk,Hydro,2.2,"MW, basis not stated",,1987,,,67.46645,15.58259,osm
+966851335,Røyrvatn kraftverk,Hydro,2.7,"MW, basis not stated",,2006,,,67.31371,15.67623,osm
+944264379,Snefjellå kraftverk,Hydro,2.7,"MW, basis not stated",,2014,,,66.38486,13.99117,osm
+948990316,Holsfossen kraftverk,Hydro,2.2,"MW, basis not stated",,1914,,,61.21979,10.19772,osm
+962782887,Raua kraftstasjon,Hydro,1.0,"MW, basis not stated",,1941,,,61.27175,10.13268,osm
+989699271,Valvatn kraftverk,Hydro,1.0,"MW, basis not stated",,2010,,,69.71817,30.66697,osm
+951953834,Nisserdam kraftverk,Hydro,2.0,"MW, basis not stated",,1985,,,59.00787,8.55172,osm
+909984097,Fossheimfoss kraftverk,Hydro,1.9,"MW, basis not stated",,1994,,,61.02996,9.04905,osm
+920597203,Straumane kraftverk,Hydro,1.45,"MW, basis not stated",,2005,,,61.79236,5.35433,osm
+974216288,Kvamselva kraftverk,Hydro,2.67,"MW, basis not stated",,2016,,,61.38263,5.65413,osm
+935377654,Skyggeelva kraftverk,Hydro,4.76,"MW, basis not stated",,2010,,,61.35962,5.66758,osm
+952416142,Salsbruket kraftverk,Hydro,1.5,"MW, basis not stated",,1988,,,64.8016,11.86217,osm
+974685918,Storelva kraftverk,Hydro,8.0,"MW, basis not stated",,2019,,,65.32309,12.9953,osm
+982140556,Nydalselva kraftverk,Hydro,5.25,"MW, basis not stated",,2011,,,61.62069,6.44271,osm
+942617872,Nedrebø kraftverk,Hydro,1.42,"MW, basis not stated",,2012,,,61.53461,6.23514,osm
+979670390,Raubergfossen kraftverk,Hydro,2.7,"MW, basis not stated",,1996,,,62.94327,11.10765,osm
+958864509,Myra kraftverk,Hydro,3.7,"MW, basis not stated",,1988,,,60.42694,5.83058,osm
+937780343,Rivedal kraftverk,Hydro,3.2,"MW, basis not stated",,2005,,,61.37438,5.26166,osm
+943764498,Sør-Forså kraftverk,Hydro,1.1,"MW, basis not stated",,1985,,,68.73785,16.96238,osm
+939909703,Nord-Forså kraftverk,Hydro,1.2,"MW, basis not stated",,1957,,,68.74298,17.00409,osm
+935921133,Åvella kraftverk,Hydro,4.1,"MW, basis not stated",,2009,,,60.80075,10.11239,osm
+937837976,Åmot kraftverk,Hydro,1.8,"MW, basis not stated",,1986,,,60.78263,10.64758,osm
+901743128,Mølnåa kraftverk,Hydro,1.5,"MW, basis not stated",,2020,,,63.1987,11.1409,osm
+946793632,Høgfallet kraftverk,Hydro,1.1,"MW, basis not stated",,1989,,,60.88333,10.64532,osm
+963761946,Breiskallen kraftverk,Hydro,1.0,"MW, basis not stated",,1988,,,60.7596,10.62997,osm
+910989018,Byro kraftverk,Hydro,3.2,"MW, basis not stated",,2016,,,60.20664,6.56237,osm
+935454457,Espeelvi kraftverk,Hydro,4.56,"MW, basis not stated",,2018,,,60.20563,6.6036,osm
+971188847,Bråberg kraftverk,Hydro,1.95,"MW, basis not stated",,2018,,,60.24609,6.56317,osm
+923696853,Reisæter kraftverk,Hydro,1.45,"MW, basis not stated",,2009,,,60.24529,6.55109,osm
+939135987,Berge kraftverk,Hydro,7.96,"MW, basis not stated",,2018,,,61.37654,6.75063,osm
+929251822,Bergsfjord kraftverk,Hydro,1.1,"MW, basis not stated",,1959,,,70.24955,21.79027,osm
+943533983,Simavik kraftverk,Hydro,1.25,"MW, basis not stated",,2015,,,69.83501,19.00752,osm
+922265517,Tyttebærelva kraftverk,Hydro,1.46,"MW, basis not stated",,2014,,,69.59948,19.95846,osm
+965318879,Bentsjord kraftverk,Hydro,2.66,"MW, basis not stated",,2012,,,69.35546,20.09402,osm
+953087557,Grønlielva kraftverk,Hydro,2.4,"MW, basis not stated",,2015,,,68.97084,17.77672,osm
+978351931,Mølnelva kraftverk,Hydro,1.2,"MW, basis not stated",,2008,,,69.01552,17.92163,osm
+902797448,Mjeldeelva kraftverk,Hydro,1.64,"MW, basis not stated",,2016,,,69.54376,18.42632,osm
+930734308,Fiskefjord kraftverk,Hydro,1.5,"MW, basis not stated",,1979,,,68.56184,15.3626,osm
+917091914,Krokvatn kraftverk,Hydro,2.4,"MW, basis not stated",,1950,,,67.93937,12.98138,osm
+921445304,Hjertvatn kraftverk,Hydro,5.4,"MW, basis not stated",,1957,,,68.23754,16.74719,osm
+978112924,Kaldåga kraftverk,Hydro,2.14,"MW, basis not stated",,2019,,,68.33856,16.86622,osm
+964425063,Arneselv kraftverk,Hydro,2.5,"MW, basis not stated",,2004,,,68.34621,16.9281,osm
+938020786,Stublielva kraftverk,Hydro,3.0,"MW, basis not stated",,2014,,,68.35381,17.62343,osm
+927825474,Storå kraftverk,Hydro,1.9,"MW, basis not stated",,2011,,,68.07462,16.39133,osm
+959899027,Storvatnet kraftverk,Hydro,2.0,"MW, basis not stated",,2015,,,67.96293,15.97642,osm
+907630395,Vorma kraftverk,Hydro,1.59,"MW, basis not stated",,1939,,,63.19225,9.75734,osm
+955446302,Liavatn kraftverk,Hydro,1.8,"MW, basis not stated",,1962,,,64.84322,11.97132,osm
+912754789,Svandalen Power Station,Hydro,3.09,"MW, basis not stated","started 2020, present status not stated",2020,,,59.62495,6.24285,wikidata
+936737477,,Hydro,5.5,"MW, basis not stated","started 2021, present status not stated",2021,,,60.75809,5.69182,wikidata
+961986431,,Hydro,1.5,"MW, basis not stated","started 2021, present status not stated",2021,,,61.68431,5.83824,wikidata
+976723552,,Hydro,6.8,"MW, basis not stated","started 2021, present status not stated",2021,,,62.57229,7.64493,wikidata
+988004989,,Hydro,3.24,"MW, basis not stated","started 2021, present status not stated",2021,,,60.99872,5.42748,wikidata
+944231551,,Hydro,1.9,"MW, basis not stated","started 2021, present status not stated",2021,,,58.35063,6.6662,wikidata
+983973441,,Hydro,3.67,"MW, basis not stated","started 2021, present status not stated",2021,,,59.11378,6.20912,wikidata
+919640209,,Hydro,3.44,"MW, basis not stated","started 2021, present status not stated",2021,,,61.04998,5.5203,wikidata
+965764672,,Hydro,3.73,"MW, basis not stated","started 2021, present status not stated",2021,,,60.62883,5.81869,wikidata
+984297481,,Hydro,6.2,"MW, basis not stated","started 2021, present status not stated",2021,,,61.04659,7.52919,wikidata
+967944516,,Hydro,6.8,"MW, basis not stated","started 2021, present status not stated",2021,,,61.53892,6.05757,wikidata
+949003013,,Hydro,1.9,"MW, basis not stated","started 2021, present status not stated",2021,,,61.15575,5.40522,wikidata
+947080551,,Hydro,8.49,"MW, basis not stated","started 2022, present status not stated",2022,,,59.87611,6.40333,wikidata
+923507755,,Hydro,2.3,"MW, basis not stated","started 2021, present status not stated",2021,,,60.72871,6.17819,wikidata
+931224628,,Hydro,5.35,"MW, basis not stated","started 2021, present status not stated",2021,,,63.45609,11.57983,wikidata
+931908833,,Hydro,3.4,"MW, basis not stated","started 2022, present status not stated",2022,,,60.39849,9.61659,wikidata
+987799979,,Hydro,5.96,"MW, basis not stated","started 2022, present status not stated",2022,,,59.98734,8.72419,wikidata
+978928641,,Hydro,4.6,"MW, basis not stated","started 2022, present status not stated",2022,,,60.73526,6.1644,wikidata
+958307443,,Hydro,6.94,"MW, basis not stated","started 2022, present status not stated",2022,,,66.4585,14.33484,wikidata
+942575938,,Hydro,2.07,"MW, basis not stated","started 2022, present status not stated",2022,,,58.54795,6.52691,wikidata
+948466612,,Hydro,2.0,"MW, basis not stated","started 2022, present status not stated",2022,,,58.56134,6.5593,wikidata
+932195893,,Hydro,3.5,"MW, basis not stated","started 2022, present status not stated",2022,,,59.31627,8.13981,wikidata
+924658356,,Hydro,9.6,"MW, basis not stated","started 2022, present status not stated",2022,,,61.01418,7.49518,wikidata
+923707538,,Hydro,1.89,"MW, basis not stated","started 2022, present status not stated",2022,,,59.21563,8.79187,wikidata
+937183493,,Hydro,1.7,"MW, basis not stated","started 2022, present status not stated",2022,,,60.82281,5.53045,wikidata
+957702134,,Hydro,3.4,"MW, basis not stated","started 2022, present status not stated",2022,,,61.1595,8.71915,wikidata
+934793433,Kvævebekken power plant,Hydro,1.8,"MW, basis not stated","started 2022, present status not stated",2022,,,58.99487,6.93249,wikidata
+984242971,,Hydro,1.8,"MW, basis not stated","started 2022, present status not stated",2022,,,59.57546,7.23612,wikidata
+930724896,,Hydro,2.6,"MW, basis not stated","started 2023, present status not stated",2023,,,58.66608,7.06937,wikidata
+962101003,,Hydro,5.6,"MW, basis not stated","started 2023, present status not stated",2023,,,61.10612,6.04411,wikidata
+958565058,,Hydro,9.5,"MW, basis not stated","started 2025, present status not stated",2025,,,60.43212,8.60623,wikidata
+923933091,,Hydro,4.3,"MW, basis not stated","started 2022, present status not stated",2022,,,61.41462,6.67599,wikidata
+973563071,Eikemo Power Station,Hydro,3.8,"MW, basis not stated","started 2023, present status not stated",2023,,,60.78328,5.83739,wikidata
+903974798,Bjørgum power station,Hydro,5.495,"MW, basis not stated","started 2004, present status not stated",2004,,,58.41599,8.06139,wikidata
+970221481,Brekke power station,Hydro,1.5,"MW, basis not stated","started 1987, present status not stated",1987,,,59.43864,11.22562,wikidata
+934661594,Buer power station,Hydro,1.5,"MW, basis not stated","started 1985, present status not stated",1985,,,59.43312,11.27995,wikidata
+961469007,Børtveit power station,Hydro,1.9,"MW, basis not stated","started 1921, present status not stated",1921,,,59.89008,5.51785,wikidata
+959354198,Furebø power station,Hydro,1.08,"MW, basis not stated","started 2001, present status not stated",2001,,,61.48472,5.95632,wikidata
+913470905,Hetland power station,Hydro,1.48,"MW, basis not stated","started 1915, present status not stated",1915,,,58.52391,5.83632,wikidata
+965887754,Hølseter power station,Hydro,2.3,"MW, basis not stated","started 1980, present status not stated",1980,,,59.84611,9.29456,wikidata
+987911992,Joka power station,Hydro,1.5,"MW, basis not stated","started 2005, present status not stated",2005,,,61.05879,6.92215,wikidata
+900995417,Kjetland power station,Hydro,1.48,"MW, basis not stated","started 2004, present status not stated",2004,,,60.83147,5.52908,wikidata
+989809392,Langerak power station,Hydro,1.3,"MW, basis not stated","started 1916, present status not stated",1916,,,58.75295,7.85727,wikidata
+982357673,Lekum power station,Hydro,1.5,"MW, basis not stated","started 1992, present status not stated",1992,,,59.52293,11.24549,wikidata
+903822906,Middyr power station,Hydro,1.3,"MW, basis not stated","started 1981, present status not stated",1981,,,59.87126,7.00777,wikidata
+916442620,Muradalen power station,Hydro,4.96,"MW, basis not stated","started 1954, present status not stated",1954,,,59.97064,6.06355,wikidata
+947954743,Skjåstad power station,Hydro,2.0,"MW, basis not stated","started 2004, present status not stated",2004,,,62.06965,6.46773,wikidata
+929960151,Skonningsfoss power station,Hydro,2.3,"MW, basis not stated","started 1997, present status not stated",1997,,,59.12627,11.41817,wikidata
+933989610,Skorge power station,Hydro,1.8,"MW, basis not stated","started 1936, present status not stated",1936,,,61.9992,5.45879,wikidata
+928291249,Skulafossen power station,Hydro,4.5,"MW, basis not stated","started 1950, present status not stated",1950,,,60.27464,6.03948,wikidata
+943955872,Stegaros power station,Hydro,2.0,"MW, basis not stated","started 2002, present status not stated",2002,,,60.08339,8.28696,wikidata
+968115056,Stølsvatn power station,Hydro,1.34,"MW, basis not stated","started 2003, present status not stated",2003,,,58.72136,6.07637,wikidata
+936449550,Tveitafoss power station,Hydro,5.5,"MW, basis not stated","started 1948, present status not stated",1948,,,60.4179,7.19029,wikidata
+980647061,Vaksdal power station,Hydro,2.0,"MW, basis not stated","started 1977, present status not stated",1977,,,60.47668,5.73866,wikidata
+941603281,Vestbakken power station,Hydro,1.2,"MW, basis not stated","started 1983, present status not stated",1983,,,60.66745,10.60127,wikidata
+941520991,,Hydro,5.2,"MW, basis not stated","started 2023, present status not stated",2023,,,61.45171,7.54428,wikidata
+934426198,,Hydro,2.9,"MW, basis not stated","started 2023, present status not stated",2023,,,58.66955,6.37939,wikidata
+958750827,,Hydro,8.2,"MW, basis not stated","started 2023, present status not stated",2023,,,61.51804,9.94479,wikidata
+907739378,,Hydro,3.3,"MW, basis not stated","started 2023, present status not stated",2023,,,64.914,13.22989,wikidata
+949709807,,Hydro,9.5,"MW, basis not stated","started 2024, present status not stated",2024,,,58.59566,8.15909,wikidata
+902496599,,Hydro,2.1,"MW, basis not stated","started 2024, present status not stated",2024,,,63.36697,9.38411,wikidata
+959193504,,Hydro,3.5,"MW, basis not stated","started 2024, present status not stated",2024,,,66.99941,14.24289,wikidata
+987562650,,Hydro,3.8,"MW, basis not stated","started 2024, present status not stated",2024,,,60.40576,7.28535,wikidata
+961966533,,Hydro,1.8,"MW, basis not stated","started 2024, present status not stated",2024,,,59.15961,8.80565,wikidata
+937111155,,Hydro,7.6,"MW, basis not stated","started 2024, present status not stated",2024,,,61.09394,7.86772,wikidata
+906056373,,Hydro,3.0,"MW, basis not stated","started 2024, present status not stated",2024,,,63.91462,10.43718,wikidata
+925415482,,Hydro,5.5,"MW, basis not stated","started 2024, present status not stated",2024,,,61.45343,5.62774,wikidata
+952434503,,Hydro,1.71,"MW, basis not stated","started 2024, present status not stated",2024,,,60.90396,5.51787,wikidata
+945186639,,Hydro,2.2,"MW, basis not stated","started 2024, present status not stated",2024,,,63.35747,9.39032,wikidata
+910896154,,Hydro,30.0,"MW, basis not stated","started 2025, present status not stated",2025,,,61.1473,6.71386,wikidata
+946149249,,Hydro,2.9,"MW, basis not stated","started 2024, present status not stated",2024,,,67.02328,14.25521,wikidata
+945120229,,Hydro,3.95,"MW, basis not stated","started 2024, present status not stated",2024,,,62.99817,8.99737,wikidata
+910216395,,Hydro,2.63,"MW, basis not stated","started 2024, present status not stated",2024,,,68.65662,15.94995,wikidata
+979574608,,Hydro,3.7,"MW, basis not stated","started 2024, present status not stated",2024,,,59.32001,6.49798,wikidata
+900331210,,Hydro,2.6,"MW, basis not stated","started 2025, present status not stated",2025,,,60.78441,5.62377,wikidata
+985550369,,Hydro,1.3,"MW, basis not stated","started 2024, present status not stated",2024,,,67.53587,15.47894,wikidata
+966761532,,Hydro,3.2,"MW, basis not stated","started 2024, present status not stated",2024,,,68.61221,15.6958,wikidata
+970503407,,Hydro,3.2,"MW, basis not stated","started 2025, present status not stated",2025,,,64.14263,11.95896,wikidata
+938410674,,Hydro,8.39,"MW, basis not stated","started 2025, present status not stated",2025,,,60.08374,6.52212,wikidata
+924608386,,Hydro,3.07,"MW, basis not stated","started 2025, present status not stated",2025,,,61.63108,5.17123,wikidata
+963211915,,Hydro,2.2,"MW, basis not stated","started 2025, present status not stated",2025,,,66.03316,12.99424,wikidata
+968641566,,Hydro,2.55,"MW, basis not stated","started 2025, present status not stated",2025,,,60.97493,5.25778,wikidata
+961269624,,Hydro,2.8,"MW, basis not stated","started 2025, present status not stated",2025,,,58.29278,6.82217,wikidata
+939229782,,Hydro,2.67,"MW, basis not stated","started 2025, present status not stated",2025,,,59.83628,6.23289,wikidata
+908489757,,Hydro,3.0,"MW, basis not stated","started 2025, present status not stated",2025,,,59.85893,6.27206,wikidata
+922610588,,Hydro,3.0,"MW, basis not stated","started 2025, present status not stated",2025,,,59.75355,6.79382,wikidata
+959461317,,Hydro,2.0,"MW, basis not stated","started 2025, present status not stated",2025,,,59.27536,8.10036,wikidata
+947490034,,Hydro,2.1,"MW, basis not stated","started 2025, present status not stated",2025,,,62.08358,10.84689,wikidata
+973074639,,Hydro,3.7,"MW, basis not stated","started 2025, present status not stated",2025,,,62.63287,8.85707,wikidata
+949812294,,Hydro,9.99,"MW, basis not stated","started 2025, present status not stated",2025,,,60.63974,6.20254,wikidata
+974769123,,Hydro,7.0,"MW, basis not stated","started 2025, present status not stated",2025,,,65.64973,14.1057,wikidata
+922393023,,Hydro,5.0,"MW, basis not stated","started 2025, present status not stated",2025,,,69.06246,18.19862,wikidata
+924911707,,Hydro,2.05,"MW, basis not stated","started 2025, present status not stated",2025,,,60.07471,6.06666,wikidata
+968296216,,Hydro,6.5,"MW, basis not stated","started 2025, present status not stated",2025,,,69.57719,20.17721,wikidata
+978564935,,Hydro,15.7,"MW, basis not stated","started 2025, present status not stated",2025,,,62.57427,9.13944,wikidata
+974640361,,Hydro,2.3,"MW, basis not stated","started 2025, present status not stated",2025,,,61.99776,10.85127,wikidata
+906713422,,Hydro,2.9,"MW, basis not stated","started 2025, present status not stated",2025,,,67.70743,15.9447,wikidata
+965012547,,Hydro,1.73,"MW, basis not stated","started 2025, present status not stated",2025,,,59.29825,8.69934,wikidata
+904689660,,Hydro,6.2,"MW, basis not stated","started 2026, present status not stated",2026,,,61.72641,5.92087,wikidata
+928928190,,Hydro,3.721,"MW, basis not stated","started 2026, present status not stated",2026,,,61.92361,5.7721,wikidata
+955188858,,Hydro,3.469,"MW, basis not stated","started 2026, present status not stated",2026,,,61.19373,7.02126,wikidata
+931025314,,Hydro,2.319,"MW, basis not stated","started 2026, present status not stated",2026,,,58.51549,8.22595,wikidata
+956702926,,Hydro,1.8,"MW, basis not stated","started 2026, present status not stated",2026,,,63.91774,10.15156,wikidata
+914664574,,Hydro,1.6,"MW, basis not stated","started 2026, present status not stated",2026,,,59.03944,6.42125,wikidata
+939730616,,Hydro,4.7,"MW, basis not stated","started 2026, present status not stated",2026,,,61.80017,9.55565,wikidata
+944373133,,Hydro,2.1,"MW, basis not stated","started 2026, present status not stated",2026,,,58.53001,8.2517,wikidata
+923149312,,Hydro,2.0,"MW, basis not stated","started 2026, present status not stated",2026,,,62.02813,6.74509,wikidata
+922036783,Momrak power station,Hydro,1.0,"MW, basis not stated","started 2011, present status not stated",2011,,,59.13231,8.12481,wikidata
+909048766,Jorda power station,Hydro,2.55,"MW, basis not stated","started 2012, present status not stated",2012,,,61.69215,9.69448,wikidata
+966893090,Kviven power station,Hydro,1.6,"MW, basis not stated","started 2006, present status not stated",2006,,,62.04075,6.42208,wikidata
+931538090,Høydal power station,Hydro,1.1,"MW, basis not stated","started 1998, present status not stated",1998,,,62.06076,6.21235,wikidata
+984998162,Buset power station,Hydro,1.2,"MW, basis not stated","started 2002, present status not stated",2002,,,62.27486,6.15839,wikidata
+979753171,Myklebust power station,Hydro,2.0,"MW, basis not stated","started 2009, present status not stated",2009,,,62.2029,6.2537,wikidata
+974805605,Vikdalskraft,Hydro,1.1,"MW, basis not stated","started 2001, present status not stated",2001,,,62.49761,7.59769,wikidata
+963818678,Akslandselva power station,Hydro,1.7,"MW, basis not stated","started 2013, present status not stated",2013,,,59.70987,5.85974,wikidata
+939691393,Boge 1 power station,Hydro,1.35,"MW, basis not stated","started 2007, present status not stated",2007,,,60.4639,5.74061,wikidata
+911820047,Bordalsbekken power station,Hydro,1.8,"MW, basis not stated","started 2012, present status not stated",2012,,,59.36364,5.65535,wikidata
+909956745,Brekkefossen power station,Hydro,3.8,"MW, basis not stated","started 2018, present status not stated",2018,,,61.3113,5.517,wikidata
+926889171,Bøen power station,Hydro,1.8,"MW, basis not stated","started 2006, present status not stated",2006,,,59.15834,6.21123,wikidata
+988294532,Dalegjerdet power station,Hydro,2.3,"MW, basis not stated","started 2012, present status not stated",2012,,,62.25496,6.38391,wikidata
+981045140,Dirdal power station,Hydro,1.6,"MW, basis not stated","started 2007, present status not stated",2007,,,58.83685,6.1716,wikidata
+937972525,Draura power station,Hydro,2.5,"MW, basis not stated","started 2013, present status not stated",2013,,,62.1372,6.65141,wikidata
+989143535,Dyrkorn power station,Hydro,2.8,"MW, basis not stated","started 2011, present status not stated",2011,,,62.42068,6.94671,wikidata
+935631333,Eidsetelva power station,Hydro,1.8,"MW, basis not stated","started 2011, present status not stated",2011,,,62.03562,5.88662,wikidata
+913644654,Finnesetbekken power station,Hydro,1.428,"MW, basis not stated","started 2011, present status not stated",2011,,,60.47896,9.24953,wikidata
+973381628,Flatlandsåi power station,Hydro,1.3,"MW, basis not stated","started 2006, present status not stated",2006,,,59.35355,8.30439,wikidata
+958288349,Folkestad power station,Hydro,1.85,"MW, basis not stated","started 2006, present status not stated",2006,,,62.11791,6.02762,wikidata
+957160555,Fosstveit power station,Hydro,2.0,"MW, basis not stated","started 2008, present status not stated",2008,,,58.64141,8.90444,wikidata
+981487375,Fossåno power station,Hydro,1.9,"MW, basis not stated","started 2006, present status not stated",2006,,,59.45352,6.35787,wikidata
+935351318,Frammarsvik power station,Hydro,2.4,"MW, basis not stated","started 2008, present status not stated",2008,,,61.48385,5.63219,wikidata
+926746445,Fivlemyr power station,Hydro,2.0,"MW, basis not stated","started 1962, present status not stated",1962,,,61.6518,7.74991,wikidata
+961411746,Færåsen power station,Hydro,1.4,"MW, basis not stated","started 2009, present status not stated",2009,,,58.23458,7.29381,wikidata
+939510120,Gapestad power station,Hydro,1.5,"MW, basis not stated","started 1987, present status not stated",1987,,,59.4357,11.24175,wikidata
+952525910,Glesåa power station,Hydro,2.1,"MW, basis not stated","started 2009, present status not stated",2009,,,61.40674,11.36294,wikidata
+908126827,Grytfossen power station,Hydro,1.1,"MW, basis not stated","started 2005, present status not stated",2005,,,60.99884,9.92777,wikidata
+933283986,Grønhaug power station,Hydro,1.0,"MW, basis not stated","started 2000, present status not stated",2000,,,60.81263,5.77954,wikidata
+952022442,Kittilsviken power station,Hydro,1.9,"MW, basis not stated","started 2007, present status not stated",2007,,,60.39056,9.61222,wikidata
+975553914,Ridøla power station,Hydro,1.9,"MW, basis not stated","started 2010, present status not stated",2010,,,60.65328,8.77669,wikidata
+930108360,Vesleåni power station,Hydro,1.65,"MW, basis not stated","started 2009, present status not stated",2009,,,60.44184,9.46596,wikidata
+906203089,Vikaåne power station,Hydro,1.25,"MW, basis not stated","started 2011, present status not stated",2011,,,60.52978,7.80688,wikidata
+984926967,Ål power station,Hydro,3.2,"MW, basis not stated","started 1914, present status not stated",1914,,,60.65037,8.61233,wikidata
+946664507,Øynan power station,Hydro,1.95,"MW, basis not stated","started 2010, present status not stated",2010,,,60.50715,7.98826,wikidata
+940473583,Drivdal power station,Hydro,2.3,"MW, basis not stated","started 2008, present status not stated",2008,,,58.32275,6.53966,wikidata
+913924390,Harstveitbekken power station,Hydro,1.8,"MW, basis not stated","started 2009, present status not stated",2009,,,58.85675,8.33987,wikidata
+963768638,Haugaelva power station,Hydro,1.99,"MW, basis not stated","started 2010, present status not stated",2010,,,60.192,5.76043,wikidata
+980104316,Haukali power station,Hydro,1.65,"MW, basis not stated","started 2001, present status not stated",2001,,,58.92159,6.1785,wikidata
+955341870,Helle power station,Hydro,1.3,"MW, basis not stated","started 2007, present status not stated",2007,,,58.29664,7.35001,wikidata
+903986663,Herlandsfoss power station,Hydro,13.8,"MW, basis not stated","started 1995, present status not stated",1995,,,60.58224,5.54283,wikidata
+959997026,Hjelle power station,Hydro,2.9,"MW, basis not stated","started 2008, present status not stated",2008,,,61.69652,6.52242,wikidata
+967617470,Holdal power station,Hydro,1.24,"MW, basis not stated","started 2012, present status not stated",2012,,,59.73008,7.51463,wikidata
+925938835,Horpedal power station,Hydro,2.5,"MW, basis not stated","started 2004, present status not stated",2004,,,61.42334,6.7694,wikidata
+921942575,Hugla power station,Hydro,1.4,"MW, basis not stated","started 2004, present status not stated",2004,,,61.03995,6.61942,wikidata
+937935626,Hyelva power station,Hydro,1.33,"MW, basis not stated","started 2003, present status not stated",2003,,,61.56937,5.77811,wikidata
+976985277,Ilaget power station,Hydro,1.7,"MW, basis not stated","started 2008, present status not stated",2008,,,59.93918,6.00782,wikidata
+964291800,Jardøla Kraftverk,Hydro,5.0,"MW, basis not stated","started 2008, present status not stated",2008,,,61.75293,6.22075,wikidata
+922865757,Kråkenes power station,Hydro,2.16,"MW, basis not stated","started 2007, present status not stated",2007,,,61.48889,5.70601,wikidata
+942554363,Kveaså power station,Hydro,5.4,"MW, basis not stated","started 2011, present status not stated",2011,,,59.14596,7.53997,wikidata
+901183269,Kverninga power station,Hydro,2.8,"MW, basis not stated","started 2013, present status not stated",2013,,,61.86223,11.12073,wikidata
+978644299,Kvitefella Kraftverk,Hydro,1.3,"MW, basis not stated","started 2005, present status not stated",2005,,,61.78201,6.10953,wikidata
+949701002,Kvåle power station,Hydro,4.6,"MW, basis not stated","started 2009, present status not stated",2009,,,61.44699,7.46097,wikidata
+972834215,Kylland power station,Hydro,1.3,"MW, basis not stated","started 2010, present status not stated",2010,,,58.5417,7.42491,wikidata
+954908753,Landakraft power station,Hydro,2.0,"MW, basis not stated","started 2010, present status not stated",2010,,,59.91386,6.01505,wikidata
+931707894,Lauvlielva power station,Hydro,1.25,"MW, basis not stated","started 2012, present status not stated",2012,,,61.06966,10.02357,wikidata
+949182479,Lindåna power station,Hydro,1.5,"MW, basis not stated","started 2011, present status not stated",2011,,,58.47039,7.75531,wikidata
+957099530,Lotsberg power station,Hydro,1.5,"MW, basis not stated","started 2010, present status not stated",2010,,,61.86292,6.09888,wikidata
+933964986,Madland power station,Hydro,1.875,"MW, basis not stated","started 2010, present status not stated",2010,,,58.78292,6.0924,wikidata
+971216752,Mago D power station,Hydro,1.6,"MW, basis not stated","started 1980, present status not stated",1980,,,60.32104,11.25996,wikidata
+910013311,Litleåna power station,Hydro,3.0,"MW, basis not stated","started 2013, present status not stated",2013,,,58.50611,7.03422,wikidata
+934981014,Måren power station,Hydro,5.0,"MW, basis not stated","started 2010, present status not stated",2010,,,61.14936,6.0739,wikidata
+943780170,Nedre Neset power station,Hydro,2.56,"MW, basis not stated","started 2012, present status not stated",2012,,,58.51265,6.52408,wikidata
+956747319,Nordbøåna power station,Hydro,1.6,"MW, basis not stated","started 2012, present status not stated",2012,,,59.20321,8.50911,wikidata
+905588013,Nordlandselva power station,Hydro,2.0,"MW, basis not stated","started 2006, present status not stated",2006,,,67.07405,14.57258,wikidata
+963654422,Nørståe power station,Hydro,1.5,"MW, basis not stated","started 2006, present status not stated",2006,,,60.03733,9.14626,wikidata
+984905212,Oksarelva power station,Hydro,1.2,"MW, basis not stated","started 2011, present status not stated",2011,,,59.94651,5.96165,wikidata
+900886659,Oma power station,Hydro,1.4,"MW, basis not stated","started 2011, present status not stated",2011,,,60.22168,5.97829,wikidata
+903271970,Ramstaddal power station,Hydro,1.2,"MW, basis not stated","started 1983, present status not stated",1983,,,62.39859,6.80042,wikidata
+982476386,Reinli power station,Hydro,3.1,"MW, basis not stated","started 2008, present status not stated",2008,,,60.82748,9.51878,wikidata
+925091627,Røylandsfoss power station,Hydro,1.33,"MW, basis not stated","started 2005, present status not stated",2005,,,58.5387,7.02968,wikidata
+909802149,Sagelvi power station,Hydro,2.3,"MW, basis not stated","started 2012, present status not stated",2012,,,61.11538,6.46646,wikidata
+904532974,Sand power station,Hydro,3.5,"MW, basis not stated","started 1916, present status not stated",1916,,,59.46522,6.31937,wikidata
+977751547,Seimsdal power station,Hydro,5.5,"MW, basis not stated","started 2011, present status not stated",2011,,,61.24424,7.65621,wikidata
+900017457,Skinvik power station,Hydro,1.2,"MW, basis not stated","started 2008, present status not stated",2008,,,62.0632,6.29641,wikidata
+928285133,Skree power station,Hydro,6.9,"MW, basis not stated","started 1995, present status not stated",1995,,,59.35239,8.07631,wikidata
+942653321,Soks power station,Hydro,1.48,"MW, basis not stated","started 2009, present status not stated",2009,,,58.95849,8.32656,wikidata
+912295569,Spilling power station,Hydro,1.25,"MW, basis not stated","started 2008, present status not stated",2008,,,58.15976,7.36598,wikidata
+981741435,Stadheim power station,Hydro,4.53,"MW, basis not stated","started 2001, present status not stated",2001,,,62.0736,6.91303,wikidata
+985500930,Stedjeåna power station,Hydro,1.2,"MW, basis not stated","started 2007, present status not stated",2007,,,58.88215,8.24582,wikidata
+963779590,Steindøla power station,Hydro,2.6,"MW, basis not stated","started 2009, present status not stated",2009,,,61.8695,6.53183,wikidata
+916292705,Steine power station,Hydro,1.9,"MW, basis not stated","started 2006, present status not stated",2006,,,59.48999,6.43945,wikidata
+929494078,Storebekk power station,Hydro,2.0,"MW, basis not stated","started 2004, present status not stated",2004,,,58.653,7.60473,wikidata
+910905571,Stråpa power station,Hydro,4.4,"MW, basis not stated","started 2007, present status not stated",2007,,,59.48184,6.51092,wikidata
+909894909,Stuttgongfossen power station,Hydro,1.2,"MW, basis not stated","started 2007, present status not stated",2007,,,61.61805,8.9758,wikidata
+947757356,Sundal power station,Hydro,4.2,"MW, basis not stated","started 2006, present status not stated",2006,,,62.04861,6.33224,wikidata
+961044688,Svatsum 2 power station,Hydro,1.75,"MW, basis not stated","started 2009, present status not stated",2009,,,61.33334,9.74878,wikidata
+921316338,Sviland power station,Hydro,2.0,"MW, basis not stated","started 1908, present status not stated",1908,,,58.82865,5.83281,wikidata
+968668420,Tou Mølle power station,Hydro,1.2,"MW, basis not stated","started 1986, present status not stated",1986,,,59.06417,5.91301,wikidata
+986801078,Tronstad power station,Hydro,1.26,"MW, basis not stated","started 2012, present status not stated",2012,,,59.88297,10.24192,wikidata
+905070046,Tveiteåno power station,Hydro,1.5,"MW, basis not stated","started 2005, present status not stated",2005,,,59.50847,6.56546,wikidata
+981458596,Ufysja power station,Hydro,1.5,"MW, basis not stated","started 2005, present status not stated",2005,,,60.46778,8.22078,wikidata
+930276276,Vik power station (Vindafjord),Hydro,1.52,"MW, basis not stated","started 2011, present status not stated",2011,,,59.5905,5.6014,wikidata
+958412882,Åsedøla power station,Hydro,1.49,"MW, basis not stated","started 2001, present status not stated",2001,,,61.52044,5.79543,wikidata
+924299366,,Hydro,48.0,"MW, basis not stated","started 1975, present status not stated",1975,,,61.00381,8.08482,wikidata
+913438710,Øvstedal power station,Hydro,1.235,"MW, basis not stated","started 2012, present status not stated",2012,,,62.48222,7.16263,wikidata
+952498648,Øyadalen power station,Hydro,2.0,"MW, basis not stated","started 2008, present status not stated",2008,,,62.22886,6.28926,wikidata
+973751560,Dalane power station,Hydro,1.4,"MW, basis not stated","started 1920, present status not stated",1920,,,61.91547,6.58451,wikidata
+952746969,Hanestadnea power station,Hydro,2.465,"MW, basis not stated","started 2012, present status not stated",2012,,,61.78139,10.83732,wikidata
+948282780,Hjelledøla power station,Hydro,1.1,"MW, basis not stated","started 2006, present status not stated",2006,,,61.92072,7.18302,wikidata
+913589299,Skolten power station,Hydro,1.3,"MW, basis not stated","started 2002, present status not stated",2002,,,61.53075,5.45945,wikidata
+902132164,Skår power station,Hydro,1.4,"MW, basis not stated","started 2015, present status not stated",2015,,,62.12857,5.69775,wikidata
+938131382,Trollelva power station,Hydro,1.25,"MW, basis not stated","started 2006, present status not stated",2006,,,61.80163,6.50889,wikidata
+924508457,Skripelandsfossen power station,Hydro,2.7,"MW, basis not stated","started 2014, present status not stated",2014,,,58.56569,8.22528,wikidata
+983097102,Makkoren power station,Hydro,4.0,"MW, basis not stated","started 2012, present status not stated",2012,,,61.23998,6.24742,wikidata
+987458049,Mælafoss power station,Hydro,1.2,"MW, basis not stated","started 1918, present status not stated",1918,,,63.48874,10.9107,wikidata
+955080329,Boge 2 power station,Hydro,1.25,"MW, basis not stated","started 2008, present status not stated",2008,,,60.46233,5.75048,wikidata
+947869655,Nape power station,Hydro,1.925,"MW, basis not stated","started 2013, present status not stated",2013,,,59.19398,8.22609,wikidata
+905004107,Rime power station,Hydro,1.5,"MW, basis not stated","started 2014, present status not stated",2014,,,60.4412,9.37425,wikidata
+938705856,Vaka power station,Hydro,1.1,"MW, basis not stated","started 2014, present status not stated",2014,,,59.63435,5.7822,wikidata
+949873004,Kvitvella Elektricitetsverk,Hydro,1.55,"MW, basis not stated","started 2014, present status not stated",2014,,,60.98677,9.22715,wikidata
+959550142,Lielva power station,Hydro,1.15,"MW, basis not stated","started 2012, present status not stated",2012,,,60.37647,9.63557,wikidata
+966938840,Heiåi power station,Hydro,2.4,"MW, basis not stated","started 2012, present status not stated",2012,,,59.61778,8.43019,wikidata
+951030913,Torvikelva power station,Hydro,1.237,"MW, basis not stated","started 2012, present status not stated",2012,,,61.92071,5.79788,wikidata
+933787277,Heggtveit power station,Hydro,1.66,"MW, basis not stated","started 2015, present status not stated",2015,,,59.34093,8.0858,wikidata
+936075492,,Hydro,5.8,"MW, basis not stated","started 2021, present status not stated",2021,,,61.80564,6.52503,wikidata
+941823801,Nivla power station,Hydro,4.72,"MW, basis not stated","started 2016, present status not stated",2016,,,61.02365,7.66928,wikidata
+954093896,Bøen II power station,Hydro,2.99,"MW, basis not stated","started 2016, present status not stated",2016,,,59.16092,6.22403,wikidata
+946327207,Ortnevik power station,Hydro,1.2,"MW, basis not stated","started 2004, present status not stated",2004,,,61.10671,6.12888,wikidata
+901791277,Jølåna power station,Hydro,1.7,"MW, basis not stated","started 2011, present status not stated",2011,,,61.86165,6.22368,wikidata
+919545935,Tisleifjord power station,Hydro,1.95,"MW, basis not stated","started 2014, present status not stated",2014,,,60.84057,9.01831,wikidata
+918844477,Misfjord power station,Hydro,1.4,"MW, basis not stated","started 2012, present status not stated",2012,,,62.61478,7.04439,wikidata
+930172870,Hommsåne power station,Hydro,1.8,"MW, basis not stated","started 2016, present status not stated",2016,,,59.24013,7.53628,wikidata
+946391213,Sølia power station,Hydro,2.0,"MW, basis not stated","started 2016, present status not stated",2016,,,61.32197,5.49518,wikidata
+977489475,Kjørstad power station,Hydro,2.5,"MW, basis not stated","started 2016, present status not stated",2016,,,61.94756,5.89155,wikidata
+946193039,Gråklubben power station,Hydro,1.1,"MW, basis not stated","started 2014, present status not stated",2014,,,60.19947,5.78214,wikidata
+987966293,Kløvkraft power station,Hydro,1.4,"MW, basis not stated","started 2013, present status not stated",2013,,,59.90982,6.02937,wikidata
+923138431,Skålheim power station,Hydro,1.4,"MW, basis not stated","started 2008, present status not stated",2008,,,60.38359,6.16632,wikidata
+965284376,Hestenes power station,Hydro,1.9,"MW, basis not stated","started 2016, present status not stated",2016,,,61.83978,6.0078,wikidata
+974497755,Dravlaus power station,Hydro,4.2,"MW, basis not stated","started 2016, present status not stated",2016,,,62.12289,5.93756,wikidata
+938037002,Mannsberg power station,Hydro,3.5,"MW, basis not stated","started 2016, present status not stated",2016,,,61.27705,8.01798,wikidata
+936576934,Liaelva power station,Hydro,1.5,"MW, basis not stated","started 2016, present status not stated",2016,,,60.87149,9.45568,wikidata
+919832286,Borgåna power station,Hydro,1.95,"MW, basis not stated","started 2017, present status not stated",2017,,,59.39309,5.93069,wikidata
+906039834,Myklebust power station,Hydro,2.5,"MW, basis not stated","started 2017, present status not stated",2017,,,61.69983,6.61819,wikidata
+910863901,Strupen power station,Hydro,1.9,"MW, basis not stated","started 2017, present status not stated",2017,,,61.70457,6.62698,wikidata
+962208705,Straume power station,Hydro,5.0,"MW, basis not stated","started 2017, present status not stated",2017,,,59.06575,7.58113,wikidata
+953422708,Brekkefossen power station,Hydro,3.9,"MW, basis not stated","started 2005, present status not stated",2005,,,61.72512,5.84026,wikidata
+970454105,Kvitåi power station,Hydro,2.6,"MW, basis not stated","started 2019, present status not stated",2019,,,59.88806,8.70694,wikidata
+922853344,Trontveitåna power station,Hydro,1.2,"MW, basis not stated","started 2019, present status not stated",2019,,,59.09154,8.49099,wikidata
+937575128,,Hydro,1.1,"MW, basis not stated","started 2006, present status not stated",2006,,,62.13981,7.4398,wikidata
+930629675,Suvdal power station (Kleppsvatn),Hydro,1.5,"MW, basis not stated","started 2004, present status not stated",2004,,,59.16176,8.73048,wikidata
+959171773,,Hydro,1.4,"MW, basis not stated","started 2004, present status not stated",2004,,,59.16176,8.73048,wikidata
+916477467,Østre Neset power station,Hydro,1.639,"MW, basis not stated","started 2014, present status not stated",2014,,,58.51546,6.53704,wikidata
+923687820,Vestre Neset power station,Hydro,1.464,"MW, basis not stated","started 2014, present status not stated",2014,,,58.51546,6.53704,wikidata
+910229215,,Hydro,2.0,"MW, basis not stated","started 2008, present status not stated",2008,,,59.78812,6.17808,wikidata
+918637303,Steindal kraftverk,Hydro,4.2,"MW, basis not stated","started 2019, present status not stated",2019,,,61.53086,5.45922,wikidata
+984453653,,Hydro,3.1,"MW, basis not stated","started 2019, present status not stated",2019,,,61.53087,5.45911,wikidata
+936324614,,Hydro,1.65,"MW, basis not stated","started 2019, present status not stated",2019,,,60.18556,5.73028,wikidata
+937744290,,Hydro,2.16,"MW, basis not stated","started 2020, present status not stated",2020,,,61.61806,5.56806,wikidata
+937941269,Botna power station,Hydro,1.9,"MW, basis not stated","started 2020, present status not stated",2020,,,61.43293,6.7559,wikidata

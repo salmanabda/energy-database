@@ -1,0 +1,13 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+181432,Elektron,Data center,,,,,,,62.021601,-6.771076,osm_dc
+255000,Húsahagi wind farm,Wind,12.0,"MW, basis not stated",operating,2014.0,Elfelagid SEV [100%],Elfelagid SEV,62.0249,-6.8316,gem_wind
+255001,Tórshavn wind farm,Wind,25.0,"MW, basis not stated",operating,2022.0,Effo; Røkt,Effo; Røkt,62.0308,-6.8492,gem_wind
+910044714,Porkeri,Wind,6.3,"MW, basis not stated",,,,,61.49017,-6.7839,osm
+979468886,Neshgashi,Wind,4.5,"MW, basis not stated",,,,,62.06313,-6.70064,osm
+903086385,Julia,Wind,1.98,"MW, basis not stated",,,,,62.1664,-7.09921,osm
+956163065,Vágsverkið,Oil,9.5,"MW, basis not stated",,1982,,,61.46837,-6.80422,osm
+970047522,Fossa verkið,Hydro,6.3,"MW, basis not stated",,1953,,,62.15421,-7.14959,osm
+955932737,,Hydro,4.8,"MW, basis not stated",,1963,,,62.1506,-7.14778,osm
+926262976,Vágsverkið,Oil,9.5,"MW, basis not stated",,1982,,,61.46826,-6.80363,osm
+909395671,Elektrisitetsverkið i Botni,Hydro,3.3,"MW, basis not stated",,1921,,,61.4862,-6.86972,osm
+962445242,Eiði Hydroelectric Power Station,Hydro,21.7,"MW, basis not stated",,1987,,,62.28112,-7.07259,osm

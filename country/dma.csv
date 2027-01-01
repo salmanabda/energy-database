@@ -1,0 +1,5 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+270487,Roseau Valley 2 geothermal power plant,Geothermal,120.0,"MW, basis not stated",construction,2026.0,Government of Dominica,,15.3001,-61.3691,gem_geothermal
+270488,Roseau Valley geothermal power plant,Geothermal,10.0,"MW, basis not stated",construction,2026.0,,,15.3001,-61.3691,gem_geothermal
+914299157,Padu Power Station,Hydro,1.8,"MW, basis not stated",,1967,,,15.3195,-61.35205,osm
+943551073,Laudat Power Station,Hydro,3.42,"MW, basis not stated",,,,,15.327,-61.33656,wikidata

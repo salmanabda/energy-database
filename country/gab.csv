@@ -1,0 +1,15 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+137628,Kinguele hydroelectric plant,Hydro,58.0,"MW, basis not stated",operating,1980.0,Société d’Energie et d’Eau du Gabon,,0.455,10.281,"gem_hydro, gppd"
+137629,Owendo,Gas,77.0,"MW, basis not stated",,,,,0.3433,9.4784,gppd
+137630,Port Gentil power plant,Gas,105.0,"MW, basis not stated",operating,2013.0,,,-0.72379,8.765327,"gem_gogpt, gppd"
+137631,Grand Poubara hydroelectric plant,Hydro,160.0,"MW, basis not stated",operating,2013.0,Société d’énergie et d’eau du Gabon (SEEG) [100%],,-1.7732,13.552,"gem_hydro, gppd"
+137632,Rabi,Oil,15.51,"MW, basis not stated",,,,,-1.9,9.4833,gppd
+137633,Tchimbele hydroelectric plant,Hydro,68.0,"MW, basis not stated",operating,1980.0,Société d’Energie et d’Eau du Gabon,,0.621,10.407,"gem_hydro, gppd"
+207625,Ayémé Plaine solar farm,Solar PV,11.0,MWdc,operating,,Solen [100%],Société d’énergie et d’eau du Gabon (SEEG),0.2293,9.5315,gem_gspt
+267160,Kinguélé Aval hydroelectric plant,Hydro,35.0,"MW, basis not stated",construction,,Asonha Énergie SA,,0.3861,10.2449,gem_hydro
+267162,Petit Poubara hydroelectric plant,Hydro,38.0,"MW, basis not stated",operating,1983.0,,Société d’énergie et d’eau du Gabon (SEEG),-1.7518,13.5415,gem_hydro
+277833,Alenakiri power plant,Gas,120.0,"MW, basis not stated",operating,2013.0,Telemenia Ltd [100%],,0.314482,9.520954,gem_gogpt
+277834,Cap Lopez power plant,Gas,120.0,"MW, basis not stated",operating,,,,-0.72379,8.765327,gem_gogpt
+277835,Orinko power plant,Gas,125.0,"MW, basis not stated",construction,2027.0,Gabon Power Co [40%]; MP Energy [21%]; Wärtsilä Diesel Development Corp [5%]; Africa50 SA [33%],,0.290794,9.508917,gem_gogpt
+277836,Owendo Gas-to-Power power plant,Gas,151.0,"MW, basis not stated",operating,,,,0.290794,9.508917,gem_gogpt
+281441,Mayumba power plant,Gas,21.0,"MW, basis not stated",operating,2025.0,Perenco SA [50%]; Gabon Power Co [50%],,-3.460904,10.679226,gem_gogpt

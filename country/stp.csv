@@ -1,0 +1,5 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+237998,Santo Amaro solar farm,Solar PV,1.2,MWdc,operating,,,,0.3703,6.6937,gem_gspt
+237999,Água Casada solar farm,Solar PV,11.0,"MW, basis not stated",operating,,Scatec ASA,,0.3739,6.6708,gem_gspt
+935111242,Contador hydropower plant,Hydro,2.0,"MW, basis not stated",,,,,0.30253,6.55871,osm
+908369292,,"Biomass, waste and other",13.7,"MW, basis not stated",,,,,0.33536,6.73164,wikidata

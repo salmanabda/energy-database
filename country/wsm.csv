@@ -1,0 +1,6 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+18563,Satapuala solar farm,Solar PV,4.6,"MW, basis not stated",operating,2015.0,Sun Pacific Energy CO LTD,,-13.831899,-171.989436,"gem_gspt, osm"
+18564,Faeolo International Airport solar farm,Solar PV,2.1,MWac,operating,2016.0,,Solar for Samoa CO LTD,-13.831584,-171.987213,"gem_gspt, osm"
+18567,Faleata Racecourse solar farm,Solar PV,1.4,MWac,operating,2016.0,,Solar for Samoa CO LTD,-13.840516,-171.80814,"gem_gspt, osm"
+18615,Malaefono Solar Development,Solar PV,3.0,"MW, basis not stated",,2026.0,,,-13.824081,-171.895158,osm
+281577,Fiaga power plant,Oil,24.0,"MW, basis not stated",operating,2013.0,,,-13.88471,-171.884543,gem_gogpt

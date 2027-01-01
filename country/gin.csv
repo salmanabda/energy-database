@@ -1,0 +1,20 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+138359,Boke hydroelectric plant,Hydro,45.0,"MW, basis not stated",operating,,,,10.9333,-14.3001,"gem_hydro, gppd"
+138360,Donkea,Hydro,15.0,"MW, basis not stated",,,,,9.95,-12.995,gppd
+138361,Garafiri hydroelectric plant,Hydro,80.0,"MW, basis not stated",operating,2000.0,Electricite De Guinee SA [100%],,10.5298,-12.6626,"gem_hydro, gppd"
+138362,Grandes Chutes,Hydro,28.32,"MW, basis not stated",,,,,9.9211,-13.0986,gppd
+138363,Kaleta hydroelectric plant,Hydro,240.0,"MW, basis not stated",operating,2015.0,Electricite De Guinee SA [49%]; China International Water & Electric Corp [51%],,10.459,-13.2743,"gem_hydro, gppd"
+138364,Kamsar,Oil,26.28,"MW, basis not stated",,,,,10.6667,-14.6,gppd
+138365,Sangaredi,Oil,16.57,"MW, basis not stated",,,,,11.097,-13.79,gppd
+138366,Tinkisso,Hydro,15.0,"MW, basis not stated",,,,,10.75,-11.1167,gppd
+138367,Tombo,Oil,49.25,"MW, basis not stated",,,,,9.5092,-13.7122,gppd
+267258,Amaria hydroelectric plant,Hydro,300.0,"MW, basis not stated",construction,,,,10.3863,-13.5062,gem_hydro
+267262,Souapiti hydroelectric plant,Hydro,450.0,"MW, basis not stated",operating,2020.0,Electricite De Guinee SA [51%]; China International Water & Electric Corp [49%],,10.424,-13.253,gem_hydro
+278056,Kipé power plant,Oil,54.0,"MW, basis not stated",operating,,Electricite De Guinee SA [100%],,9.60254,-13.63675,gem_gogpt
+278057,Tè-Power power plant,Oil,50.0,"MW, basis not stated",operating,2020.0,"Endeavor Energy Holdings LLC [50%]; Energie, Environnement et Mines SA [50%]",,9.570217,-13.661755,gem_gogpt
+281447,Conakry K-Energie power plant,Gas,75.0,"MW, basis not stated",operating,2015.0,,K-Energie,9.516564,-13.705968,gem_gogpt
+281448,Kaloum 1 power plant,Oil,24.0,"MW, basis not stated",operating,,,,9.5199,-13.69705,gem_gogpt
+281449,Kaloum 2 power plant,Oil,26.0,"MW, basis not stated",operating,,,,9.5199,-13.69705,gem_gogpt
+281450,Kaloum 3 power plant,Oil,44.0,"MW, basis not stated",operating,,,,9.5199,-13.69705,gem_gogpt
+281451,Kaloum 5 power plant,Oil,30.0,"MW, basis not stated",operating,,,Electricite De Guinee,9.5199,-13.69705,gem_gogpt
+281453,Siguiri Gold Mine power plant,Oil,30.0,"MW, basis not stated",operating,2017.0,AngloGold Ashanti PLC [100%],,11.423642,-9.180022,gem_gogpt

@@ -1,0 +1,83 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+33387,Sikhotthabong solar power plant,Solar PV,5.2,"MW, basis not stated",,2018.0,,,18.010332,102.45929,osm
+33393,Sangthong solar power plant,Solar PV,2.0,"MW, basis not stated",,,,,18.164704,102.253566,osm
+33395,Naxaythong 1 & 2 solar power plant,Solar PV,9.8,"MW, basis not stated",,2017.0,,,18.161521,102.503187,osm
+36272,Hadxayfong solar power plant,Solar PV,14.0,"MW, basis not stated",,2020.0,,,17.885972,102.682467,osm
+36273,Pak Ngum 1 & 2 solar power plant,Solar PV,15.0,"MW, basis not stated",,2018.0,,,18.160999,102.862882,osm
+140012,Hongsa power station,Coal,1878.0,"MW, basis not stated",operating,2015.0,Hongsa Power Co Ltd [100%],,19.691284,101.278217,"gem_coal, gppd"
+140014,Nam Leuk hydroelectric plant,Hydro,60.0,"MW, basis not stated",operating,2000.0,EDL Generation Public [100%],,18.3149,102.3251,"gem_hydro, gppd"
+140015,Nam Lik 1-2 hydroelectric plant,Hydro,100.0,"MW, basis not stated",operating,2010.0,Electricite Du Laos [20%]; China International Water & Electric Corp [80%],Nam Lik 1-2 Power,18.7897,102.1233,"gem_hydro, gppd"
+140016,Nam Long,Hydro,5.0,"MW, basis not stated",,,"Nam Long Power Co., Ltd.",,20.9239,100.8979,gppd
+140017,Nam Nga,Hydro,14.5,"MW, basis not stated",,,Electricite de Laos (EDL),,20.1828,101.9338,gppd
+140018,Nam Ngiep 3A hydroelectric plant,Hydro,44.0,"MW, basis not stated",operating,2015.0,Chaleun Sekong Power Co Ltd [100%],,19.2885,103.3417,"gem_hydro, gppd"
+140020,Nam Ngum 4 hydroelectric plant,Hydro,240.0,"MW, basis not stated",operating,2024.0,Electricite Du Laos [100%],,19.3531,102.6058,"gem_hydro, gppd"
+140021,Nam Pha Gnai,Hydro,19.2,"MW, basis not stated",,,Nam Pha Gnai Hydropower Company Ltd.,,19.0133,102.8733,gppd
+140022,Nam Samoy,Hydro,5.0,"MW, basis not stated",,,Nam Samoy Hydropower Co.  Ltd.,,19.2954,102.3441,gppd
+140023,Nam Sana,Hydro,14.0,"MW, basis not stated",,,Electricite de Laos (EDL),,19.2047,102.3109,gppd
+140024,Nam Sim,Hydro,9.36,"MW, basis not stated",,,Electricite de Laos (EDL),,20.3457,104.3813,gppd
+140025,Nam Theun 2,Hydro,1070.0,"MW, basis not stated",,2010.0,EDF,,18.4375,102.947,gppd
+140026,Nan Mang 3 hydroelectric plant,Hydro,40.0,"MW, basis not stated",operating,2011.0,EDL-Generation Public Co,EDL-Generation Public,18.2997,102.4033,"gem_hydro, gppd"
+140028,Xe Namnoy 2 - Xe Katam !,Hydro,15.0,"MW, basis not stated",,,SV Group Co.  Ltd.,,15.1217,106.6067,gppd
+140029,Xekaman 3 hydroelectric plant,Hydro,250.0,"MW, basis not stated",operating,2013.0,Viet-Lao Power JSC [85%]; Electricite Du Laos [15%],Xekaman 3 Power,15.461,107.268,"gem_hydro, gppd"
+140030,Xenamnoy 1,Hydro,14.8,"MW, basis not stated",,,Phongsubthavy Road and Bridge Construction Company Ltd.,,15.15,106.7103,gppd
+140031,Xeset 2 hydroelectric plant,Hydro,76.0,"MW, basis not stated",operating,2009.0,EDL-Generation Public Co [100%],,15.4913,106.2802,"gem_hydro, gppd"
+184023,LaoDC,Data center,,,,,,,17.924198,102.631191,osm_dc
+232072,Khammouane Sebangphi solar farm,Solar PV,50.0,"MW, basis not stated",operating,2025.0,China Gezhouba Group Co Ltd,,17.4099,104.8485,gem_gspt
+232073,Oudomxay solar farm,Solar PV,1000.0,"MW, basis not stated",operating,2025.0,CGN Energy Technology Laos Co Ltd,,20.6436,101.8748,gem_gspt
+259989,Monsoon wind farm,Wind,600.0,"MW, basis not stated",operating,2025.0,BCPG Public Company LTD (BCPG) [45%]; Impact Energy Asia Development LTD (IEAD) [55%],Monsoon Wind Power Company,15.3934,107.2307,gem_wind
+259990,Truong Son wind farm,Wind,250.0,"MW, basis not stated",operating,2025.0,Viet-Lao Power JSC,,19.001,103.001,gem_wind
+267994,Don Sahong hydroelectric plant,Hydro,260.0,"MW, basis not stated",operating,2019.0,Mega First CORP Berhad [100%],Don Sahong Power,13.944,105.956,gem_hydro
+267995,Houay Ho hydroelectric plant,Hydro,152.0,"MW, basis not stated",operating,1999.0,Electricite Du Laos [20%]; Glow Co Ltd [67%]; Hemaray Land & Development [12%],Houay Ho Power,15.0789,106.8293,gem_hydro
+267996,Houay La Ngae hydroelectric plant,Hydro,60.0,"MW, basis not stated",operating,2023.0,Houay LaNge Power CO LTD,PECC2 POWER PLANT OPERATION & MAINTENANCE BRANCH (POM),15.8045,107.137,gem_hydro
+267997,Houay Lamphan Gnai hydroelectric plant,Hydro,88.0,"MW, basis not stated",operating,2015.0,Electricite Du Laos [100%],,15.3564,106.5865,gem_hydro
+267998,Luang Prabang hydroelectric plant,Hydro,1460.0,"MW, basis not stated",construction,2030.0,CK Power Public Co Ltd; PetroVietnam Power Corporation JSC,,20.0735,102.1875,gem_hydro
+267999,Nam Beng hydroelectric plant,Hydro,36.0,"MW, basis not stated",operating,2017.0,EDL Generation Public [10%]; China National Electrical EQUIPMENT Coporation [90%],Nam Beng Power Company,19.9459,101.2406,gem_hydro
+268000,Nam Chiane hydroelectric plant,Hydro,104.0,"MW, basis not stated",operating,2018.0,Electricite Du Laos [100%],,19.0652,103.5212,gem_hydro
+268001,Nam Emoun hydroelectric plant,Hydro,129.0,"MW, basis not stated",operating,2025.0,Song Da 5 Co; CS Energy Ltd,,15.5744,106.9694,gem_hydro
+268002,Nam Gnouang hydroelectric plant,Hydro,60.0,"MW, basis not stated",operating,2012.0,Theun Hinboun Power Co,,18.2959,104.6365,gem_hydro
+268003,Nam Hinboun 2 hydroelectric plant,Hydro,30.0,"MW, basis not stated",construction,,Electricity du Lao,,18.0246,104.4246,gem_hydro
+268004,Nam Khan 2 hydroelectric plant,Hydro,130.0,"MW, basis not stated",operating,2015.0,Electricite Du Laos [100%],EDL-Generation Public,19.6844,102.3682,gem_hydro
+268005,Nam Khan 3 hydroelectric plant,Hydro,60.0,"MW, basis not stated",operating,2016.0,Electricite du Lao-Generation public CO LTD,,19.7471,102.2227,gem_hydro
+268006,Nam Kong 1 hydroelectric plant,Hydro,160.0,"MW, basis not stated",operating,2021.0,Investment and Hydro Power Consultant Sole Co Ltd [15%]; Electricite Du Laos [20%]; China International Water & Electric Corp [65%],,14.575,106.736,gem_hydro
+268007,Nam Kong 2 hydroelectric plant,Hydro,66.0,"MW, basis not stated",operating,2018.0,Chaleun Sekong Energy Co [100%],,14.4947,106.8566,gem_hydro
+268008,Nam Kong 3 hydroelectric plant,Hydro,53.0,"MW, basis not stated",operating,2023.0,Chaleun Sekong Energy Co [100%],,14.5725,106.9194,gem_hydro
+268010,Nam Lik 1 hydroelectric plant,Hydro,65.0,"MW, basis not stated",operating,2019.0,Nam Lik 1 Power CO LTD,,18.619,102.3872,gem_hydro
+268012,Nam Mang 1 hydroelectric plant,Hydro,64.0,"MW, basis not stated",operating,2017.0,Nam Mang 1 Power CO LTD,,18.4719,103.1832,gem_hydro
+268013,Nam Mo 1 hydroelectric plant,Hydro,60.0,"MW, basis not stated",construction,,Phongsupthavy Group Co Ltd,,19.2142,103.851,gem_hydro
+268014,Nam Mo 2 hydroelectric plant,Hydro,120.0,"MW, basis not stated",construction,2026.0,Phongsubthavy Road And Bridge Construction Co Ltd [37%]; Sengchanh Construction Co [5%]; Duangchaleun Group Co [21%]; Nam Mo Co [23%]; Dong Tanh Trade Co [14%],,19.0412,104.0001,gem_hydro
+268015,Nam Neun 1 hydroelectric plant,Hydro,124.0,"MW, basis not stated",construction,2028.0,Nam Neun 1 Hydropower Sole CO LTD,,19.7082,104.0238,gem_hydro
+268016,Nam Ngiep 1 hydroelectric plant,Hydro,290.0,"MW, basis not stated",operating,2019.0,Electricity Generating Authority of Thailand (EGAT) [30%]; Kansai Electric Power Co [45%]; Lao Holdings State Enterprise [25%],Nam Ngiep 1 Power,18.647,103.542,gem_hydro
+268017,Nam Ngiep 2 hydroelectric plant,Hydro,180.0,"MW, basis not stated",operating,2015.0,Electricite Du Laos [10%]; China International Water & Electric Corp [90%],Nam Ngiep II Power,19.1262,103.3186,gem_hydro
+268019,Nam Ngum 1 hydroelectric plant,Hydro,275.0,"MW, basis not stated",operating,1971.0,Electricite Du Laos [100%],,18.531,102.547,gem_hydro
+268020,Nam Ngum 2 hydroelectric plant,Hydro,615.0,"MW, basis not stated",operating,2013.0,Electricite Du Laos [25%]; South East Asia Energy [75%],Nam Ngum 2 Power,18.753,102.777,gem_hydro
+268021,Nam Ngum 3 hydroelectric plant,Hydro,480.0,"MW, basis not stated",construction,2027.0,Electricity Generating Authority of Thailand (EGAT) [25%]; Electricite Du Laos [20%]; Charoen Sekong Energy Co [55%],,19.083,102.878,gem_hydro
+268023,Nam Ngum 5 hydroelectric plant,Hydro,120.0,"MW, basis not stated",operating,2012.0,Electricite Du Laos [15%]; Sinohydro Corp Ltd [85%],Nam Ngum 5 Power,19.3601,102.7122,gem_hydro
+268024,Nam Ou 1 hydroelectric plant,Hydro,180.0,"MW, basis not stated",operating,2019.0,Sinohydro Corp Ltd [85%]; Electricite Du Laos [15%],Nam Ou Power,20.1494,102.3174,gem_hydro
+268025,Nam Ou 2 hydroelectric plant,Hydro,120.0,"MW, basis not stated",operating,2015.0,Electricite Du Laos [15%]; Sinohydro Corp Ltd [85%],Nam Ou Power,20.387,102.451,gem_hydro
+268026,Nam Ou 3 hydroelectric plant,Hydro,210.0,"MW, basis not stated",operating,2020.0,Sinohydro Corp Ltd [85%]; Electricite Du Laos [15%],Nam Ou Power,20.724,102.668,gem_hydro
+268027,Nam Ou 4 hydroelectric plant,Hydro,132.0,"MW, basis not stated",operating,2020.0,Sinohydro Corp Ltd [85%]; Electricite Du Laos [15%],Nam Ou Power,21.104,102.498,gem_hydro
+268028,Nam Ou 5 hydroelectric plant,Hydro,240.0,"MW, basis not stated",operating,2016.0,Electricite Du Laos [15%]; Sinohydro Corp Ltd [85%],Nam Ou Power,21.411,102.344,gem_hydro
+268029,Nam Ou 6 hydroelectric plant,Hydro,180.0,"MW, basis not stated",operating,2016.0,Sinohydro Corp Ltd [85%]; Electricite Du Laos [15%],Nam Ou Power,21.769,102.195,gem_hydro
+268030,Nam Ou 7 hydroelectric plant,Hydro,210.0,"MW, basis not stated",operating,2021.0,Electricite Du Laos [15%]; Sinohydro Corp Ltd [85%],Nam Ou Power,22.088,102.258,gem_hydro
+268031,Nam Phak hydroelectric plant,Hydro,128.0,"MW, basis not stated",construction,,,,15.1769,106.2325,gem_hydro
+268032,Nam Phay hydroelectric plant,Hydro,86.0,"MW, basis not stated",operating,2017.0,Norinco International Corp Ltd; Electricite Du Laos,,19.0977,102.7147,gem_hydro
+268033,Nam San 3A hydroelectric plant,Hydro,69.0,"MW, basis not stated",operating,2016.0,BCPG Public Company LTD (BCPG),,19.1301,103.6621,gem_hydro
+268034,Nam San 3B hydroelectric plant,Hydro,45.0,"MW, basis not stated",operating,2015.0,BCPG Public Company LTD (BCPG),,19.0849,103.6201,gem_hydro
+268035,Nam Sum 1A hydroelectric plant,Hydro,50.0,"MW, basis not stated",construction,,NamSum 1A Power CO LTD,,19.9157,104.8383,gem_hydro
+268036,Nam Sum 3 hydroelectric plant,Hydro,156.0,"MW, basis not stated",operating,2025.0,Phongxubthavi Bridge Road Construction [100%],Nam Sam 3 Power,20.1499,104.509,gem_hydro
+268037,Nam Sum 3A hydroelectric plant,Hydro,45.0,"MW, basis not stated",construction,,Phongsupthavy Group Co Ltd,,20.1141,104.4101,gem_hydro
+268038,Nam Tha hydroelectric plant,Hydro,168.0,"MW, basis not stated",operating,2018.0,China Southern Power Grid Company Ltd [75%]; Electricite Du Laos [25%],Nam Tha 1 Lao Power,20.267,100.869,gem_hydro
+268039,Nam Theun 1 hydroelectric plant,Hydro,650.0,"MW, basis not stated",operating,2022.0,Phonesack Group Co Ltd [32%]; Electricite Du Laos [15%]; Chaleun Sekong Energy Co [28%]; Electricity Generating PCL [25%],Nam Theun 1 Power,18.357,104.148,gem_hydro
+268040,Nam Theun 2 hydroelectric plant,Hydro,1070.0,"MW, basis not stated",operating,2020.0,Italian-Thai Development PLC [15%]; Government Of Lao People’s Democratic Republic [25%]; Electricity Generating PCL [25%]; Electricité de France SA [35%],Nam Theun 2 Power,17.9965,104.9539,gem_hydro
+268042,Pak Beng hydroelectric plant,Hydro,912.0,"MW, basis not stated",construction,2033.0,Gulf Energy Development Public Company; Datang (Lao) Pak Beng Hydropower Co,,19.896,100.827,gem_hydro
+268043,Pak Lay hydroelectric plant,Hydro,770.0,"MW, basis not stated",construction,2032.0,Gulf Development PCL [100%],,18.4014,101.5836,gem_hydro
+268044,Theun Hinboun hydroelectric plant,Hydro,440.0,"MW, basis not stated",operating,1998.0,Electricite Du Laos [60%]; GMS Lao Co Ltd [20%]; Statkraft [20%],Theun Hinboun Power,18.2605,104.5624,gem_hydro
+268045,Xayaburi hydroelectric plant,Hydro,1285.0,"MW, basis not stated",operating,2019.0,Electricity Generating PCL [12%]; Electricite Du Laos [20%]; CK Power Public Co Ltd [42%]; Global Power Synergy Public Company (GPSC) Ltd [25%],Xayaburi Power,19.2438,101.8178,gem_hydro
+268046,Xe LaNong 1 hydroelectric plant,Hydro,70.0,"MW, basis not stated",operating,2020.0,China International Energy Development CO LTD [70%]; Dao Savanh CO LTD [15%]; Electricite Du Laos [10%]; China's Sunpaper Holding Lao CO LTD [5%],,16.3562,106.2386,gem_hydro
+268047,Xe Pian Xe Namnoy hydroelectric plant,Hydro,410.0,"MW, basis not stated",operating,2019.0,Lao Holdings State Enterprise [26%]; Korea Western Power Co Ltd [25%]; SK Engineering & Construction CO LTD (SK E&C) [24%]; Ratchaburi Electricity Generating Co Ltd [25%],Xe-Pian Xe-Namnoy Power,15.026,106.606,gem_hydro
+268048,Xekaman 1 hydroelectric plant,Hydro,322.0,"MW, basis not stated",operating,2016.0,Viet-Lao Power JSC - Song Da Corp [100%],,14.9601,107.1555,gem_hydro
+268050,Xekong 1A Downstream hydroelectric plant,Hydro,86.0,"MW, basis not stated",construction,,V&H Corp; InnoGreen Engineering Co; Song Da 6 Co; Government Of Lao People’s Democratic Republic,,14.5992,106.5542,gem_hydro
+268051,Xekong 3A hydroelectric plant,Hydro,140.0,"MW, basis not stated",construction,,Asia Investment and Development Co Ltd [100%],,15.3845,106.7789,gem_hydro
+268052,Xekong 3B hydroelectric plant,Hydro,147.0,"MW, basis not stated",construction,,Asia Investment and Development Co Ltd [100%],,15.1199,106.8233,gem_hydro
+268053,Xeset 1 hydroelectric plant,Hydro,45.0,"MW, basis not stated",operating,1990.0,EDL Generation Public [100%],,15.5034,106.2763,gem_hydro
+276041,Phonesack Xekong power station,Coal,300.0,"MW, basis not stated",construction,2028.0,Xekong Thermal Power Plant Co Ltd [100%],,15.7477,106.747,gem_coal

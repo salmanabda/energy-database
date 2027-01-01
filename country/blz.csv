@@ -1,0 +1,6 @@
+﻿Site ID,Name,Type,Capacity (MW),Capacity basis,Status,Commissioned,Owner,Operator,Latitude,Longitude,Sources
+270851,Belcogen power station,"Biomass, waste and other",27.5,"MW, basis not stated",operating,2009.0,Belize Sugar Industries Ltd [100%],Belize Sugar Industries,18.0397943,-88.5599083,gem_bioenergy
+969355996,Blair Athol Power Company Limited (BAPCoL),Oil,8.1,"MW, basis not stated",,2009,,,16.67205,-88.39101,osm
+953919551,Mollejon Dam,Hydro,25.2,"MW, basis not stated",,1995,,,16.95506,-89.04525,osm
+945521569,Chalillo,Hydro,7.3,"MW, basis not stated",,2005,,,16.86253,-89.01365,osm
+974474930,Hydro Maya,Hydro,2.8,"MW, basis not stated",,2003,,,16.31862,-88.93515,osm
